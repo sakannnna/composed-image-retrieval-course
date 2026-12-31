@@ -1,0 +1,24 @@
+[
+  {
+    "qid": "R01-top",
+    "scene": "R01",
+    "instruction": "Replace the pen on the top with an eraser.",
+    "reference": "d86acb827249560dae9d11e4c9ed48b2.png",
+    "candidates": [
+      "37113250293068ddd9a86600ae0d7c9d.png",
+      "87a928d94f4fc4bc272649300de3aa69.png",
+      "de612d05db005b64da53dc0404fb5b2e.png"
+    ]
+  },
+  {
+    "qid": "R01-bottom",
+    "scene": "R01",
+    "instruction": "Replace the pen on the bottom with an eraser.",
+    "reference": "d86acb827249560dae9d11e4c9ed48b2.png",
+    "candidates": [
+      "37113250293068ddd9a86600ae0d7c9d.png",
+      "87a928d94f4fc4bc272649300de3aa69.png",
+      "de612d05db005b64da53dc0404fb5b2e.png"
+    ]
+  }
+]

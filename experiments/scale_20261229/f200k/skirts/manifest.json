@@ -1,0 +1,56 @@
+{
+ "config": {
+  "name": "skirts",
+  "category": "skirts",
+  "shards": [
+   5,
+   6
+  ],
+  "gallery": 4096,
+  "exclude": [
+   "pants4"
+  ],
+  "aliases": "aliases_456.json"
+ },
+ "sources": [
+  {
+   "url": "https://huggingface.co/datasets/Marqo/fashion200k/resolve/b9d0e6c9c14337620e442c93f40f7906942fe893/data/data-00005-of-00009.parquet",
+   "sha256": "016d2907f628fa59e4ad4d8df0b17270607236b034f6beab8d4a839ab558b88a"
+  },
+  {
+   "url": "https://huggingface.co/datasets/Marqo/fashion200k/resolve/b9d0e6c9c14337620e442c93f40f7906942fe893/data/data-00006-of-00009.parquet",
+   "sha256": "de4bddbea3ab3b6bad08100ab9202e8eff504ea63c2bf0126d995bc05412c7ee"
+  }
+ ],
+ "filtering": {
+  "views": 34929,
+  "repeat_id_or_title": 25280,
+  "excluded_component": 1862
+ },
+ "eligible": 7787,
+ "gallery": 4096,
+ "n": 580,
+ "pairs": 290,
+ "kinds": {
+  "print": 26,
+  "color": 454,
+  "fabric": 90,
+  "cut": 10
+ },
+ "pair_support": {
+  "0": 53,
+  "1": 135,
+  "2": 102
+ },
+ "pair_conflict": 59,
+ "pairs_old_frame": 0,
+ "pairs_same_subtype": 207,
+ "files": {
+  "ids": "dd4f954246ba99ac752ed57c4ee3660cf84b5b8a2d8d39ac5ff09486fb2be16c",
+  "products": "751fe05d728447b9001a8811efc2cfd8c8e5472e89878664c75a108a76e43466",
+  "queries": "fafc4fbf986ddced3d07fa43a7852ebdbe84d5d52918dc5985f21cddc1aaf046",
+  "labels": "d0ad8d74db13a5e081d4a54632a0e769a8d3be2295646567ed50d3a26169aabc",
+  "quality": "12145746ffa1d91299e47a2ef4ee98cdb382816a2584ff17430fff5fd02547ba",
+  "dups": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ }
+}

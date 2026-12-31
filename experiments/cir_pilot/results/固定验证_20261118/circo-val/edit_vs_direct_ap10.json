@@ -1,0 +1,23 @@
+{
+  "comparison": "direct-edit pure minus original direct pure, fixed CIRCO public validation",
+  "n_queries": 220,
+  "direct_mAP10_percent": 22.21226851851852,
+  "direct_edit_mAP10_percent": 22.689907006573677,
+  "difference_percentage_points": 0.4776384880551548,
+  "paired_cluster_bootstrap_95_percentile_interval": [
+    -0.6110552291252503,
+    1.4525573064082384
+  ],
+  "clusters": 208,
+  "replicates": 10000,
+  "warning": null,
+  "query_AP10_improved": 33,
+  "query_AP10_degraded": 21,
+  "query_AP10_equal": 166,
+  "seed": 20261118,
+  "grouping": "208 connected components of reference and annotated positive image IDs, identical to frozen statistics",
+  "source_statistics_script_sha256": "912dfb9255ac82e1da93f875990ed42d830e52f8ee425fe7d147c2b0a8afe1dc",
+  "source_direct_config": "c423d02baa3cd5a3",
+  "source_direct_edit_config": "ec4ecb59128a66c1",
+  "interpretation": "Descriptive paired cluster bootstrap, no parameter selection. A confidence interval spanning zero does not establish a consistent improvement of the edited prompt. Public validation was previously inspected and annotation components may not capture all dependence."
+}

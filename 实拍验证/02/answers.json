@@ -1,0 +1,40 @@
+{
+  "scene": "R02",
+  "layout": "左右靠在同一侧（右半边）",
+  "photos": [
+    {
+      "photo": 1,
+      "original": "9b8bc81c78cd466f39c53f9f8cfd2aa9.jpg",
+      "sha256": "c8f97170ea07db3d1f51433c459614db7a700091d781e1411b9a57b9123b8bdb",
+      "orientation": 0,
+      "rotation_ccw_degrees": 0
+    },
+    {
+      "photo": 2,
+      "original": "0f20960a208197ef6bd0d0094c3366fd.jpg",
+      "sha256": "e7a2d59fec6f4d8e56a347db821e6d42105da263e3d403d3e6b0f45a2d90bdcd",
+      "orientation": 0,
+      "rotation_ccw_degrees": 90
+    },
+    {
+      "photo": 3,
+      "original": "dab1fc09ec080b3ec2482fb43eb59fb3.jpg",
+      "sha256": "d4baa94e4c722aaac31cb598deb4ad5fbf22dfdf33586d2d137390e28ebce914",
+      "orientation": 0,
+      "rotation_ccw_degrees": 90
+    },
+    {
+      "photo": 4,
+      "original": "a86fb8cd101d35b37504333f93f7dfa2.jpg",
+      "sha256": "0db3f6f586f156d93017a60f4f23d4b1382d4c7cb457ce730576795b7cfb6d44",
+      "orientation": 0,
+      "rotation_ccw_degrees": 90
+    }
+  ],
+  "reference": "9b8bc81c78cd466f39c53f9f8cfd2aa9.png",
+  "addition": "0f20960a208197ef6bd0d0094c3366fd.png",
+  "correct": {
+    "R02-left": "dab1fc09ec080b3ec2482fb43eb59fb3.png",
+    "R02-right": "a86fb8cd101d35b37504333f93f7dfa2.png"
+  }
+}

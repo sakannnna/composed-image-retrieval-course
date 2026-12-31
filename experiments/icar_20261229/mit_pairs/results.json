@@ -1,0 +1,9246 @@
+{
+ "seed": 20261229,
+ "reps": 10000,
+ "sha": {
+  "study.py": "d47641ef0b412dabdd9bc1e9a85188cf37f94169ce44f9ea6587730550a2ef4f",
+  "lock.json": "30dc493b9d101587f0c48f4bc834f29c70f7ab4367852dfef8091d55164ecb09",
+  "clip.pt": "7b879c2fc1811aa1f619af52007ee78d793c57b67f9b02db12f0817ef7894170",
+  "qwen.pt": "1a1de7f595618cd4148a5fcf3600319e277c49f70cd71566d940ad165bdefd22",
+  "predictions.json": "731fc39a9e497dc5a841fd9f5cafcbeceb070fa24464a019cb1a6e32a4f797ed"
+ },
+ "primary": {
+  "n_pairs": 468,
+  "n_nouns": 61,
+  "methods": {
+   "image": {
+    "hits": 468,
+    "first": 228,
+    "second": 240,
+    "pairs": 0,
+    "same": 468,
+    "reverse": 0,
+    "tie_pairs": 0,
+    "by_noun": {
+     "apple": {
+      "pairs": 0,
+      "n": 8
+     },
+     "basement": {
+      "pairs": 0,
+      "n": 6
+     },
+     "basket": {
+      "pairs": 0,
+      "n": 4
+     },
+     "bay": {
+      "pairs": 0,
+      "n": 6
+     },
+     "bed": {
+      "pairs": 0,
+      "n": 6
+     },
+     "boulder": {
+      "pairs": 0,
+      "n": 6
+     },
+     "bowl": {
+      "pairs": 0,
+      "n": 6
+     },
+     "branch": {
+      "pairs": 0,
+      "n": 8
+     },
+     "brass": {
+      "pairs": 0,
+      "n": 10
+     },
+     "bread": {
+      "pairs": 0,
+      "n": 10
+     },
+     "bridge": {
+      "pairs": 0,
+      "n": 6
+     },
+     "bubble": {
+      "pairs": 0,
+      "n": 8
+     },
+     "bucket": {
+      "pairs": 0,
+      "n": 6
+     },
+     "chains": {
+      "pairs": 0,
+      "n": 10
+     },
+     "chair": {
+      "pairs": 0,
+      "n": 8
+     },
+     "coast": {
+      "pairs": 0,
+      "n": 8
+     },
+     "coat": {
+      "pairs": 0,
+      "n": 8
+     },
+     "concrete": {
+      "pairs": 0,
+      "n": 6
+     },
+     "cotton": {
+      "pairs": 0,
+      "n": 10
+     },
+     "creek": {
+      "pairs": 0,
+      "n": 8
+     },
+     "dirt": {
+      "pairs": 0,
+      "n": 10
+     },
+     "dog": {
+      "pairs": 0,
+      "n": 8
+     },
+     "dust": {
+      "pairs": 0,
+      "n": 6
+     },
+     "fan": {
+      "pairs": 0,
+      "n": 10
+     },
+     "flame": {
+      "pairs": 0,
+      "n": 4
+     },
+     "flower": {
+      "pairs": 0,
+      "n": 6
+     },
+     "forest": {
+      "pairs": 0,
+      "n": 8
+     },
+     "fruit": {
+      "pairs": 0,
+      "n": 8
+     },
+     "furniture": {
+      "pairs": 0,
+      "n": 8
+     },
+     "gemstone": {
+      "pairs": 0,
+      "n": 6
+     },
+     "ground": {
+      "pairs": 0,
+      "n": 10
+     },
+     "hat": {
+      "pairs": 0,
+      "n": 6
+     },
+     "house": {
+      "pairs": 0,
+      "n": 10
+     },
+     "jewelry": {
+      "pairs": 0,
+      "n": 6
+     },
+     "jungle": {
+      "pairs": 0,
+      "n": 6
+     },
+     "key": {
+      "pairs": 0,
+      "n": 4
+     },
+     "keyboard": {
+      "pairs": 0,
+      "n": 2
+     },
+     "knife": {
+      "pairs": 0,
+      "n": 14
+     },
+     "lake": {
+      "pairs": 0,
+      "n": 10
+     },
+     "library": {
+      "pairs": 0,
+      "n": 10
+     },
+     "lightbulb": {
+      "pairs": 0,
+      "n": 12
+     },
+     "lightning": {
+      "pairs": 0,
+      "n": 4
+     },
+     "mat": {
+      "pairs": 0,
+      "n": 6
+     },
+     "palm": {
+      "pairs": 0,
+      "n": 6
+     },
+     "pants": {
+      "pairs": 0,
+      "n": 12
+     },
+     "plant": {
+      "pairs": 0,
+      "n": 12
+     },
+     "ring": {
+      "pairs": 0,
+      "n": 8
+     },
+     "rock": {
+      "pairs": 0,
+      "n": 6
+     },
+     "roots": {
+      "pairs": 0,
+      "n": 4
+     },
+     "sand": {
+      "pairs": 0,
+      "n": 8
+     },
+     "sandwich": {
+      "pairs": 0,
+      "n": 6
+     },
+     "shower": {
+      "pairs": 0,
+      "n": 8
+     },
+     "snow": {
+      "pairs": 0,
+      "n": 4
+     },
+     "steel": {
+      "pairs": 0,
+      "n": 6
+     },
+     "steps": {
+      "pairs": 0,
+      "n": 10
+     },
+     "stream": {
+      "pairs": 0,
+      "n": 10
+     },
+     "tea": {
+      "pairs": 0,
+      "n": 4
+     },
+     "tomato": {
+      "pairs": 0,
+      "n": 12
+     },
+     "tower": {
+      "pairs": 0,
+      "n": 12
+     },
+     "tree": {
+      "pairs": 0,
+      "n": 10
+     },
+     "vegetable": {
+      "pairs": 0,
+      "n": 8
+     }
+    }
+   },
+   "sentence": {
+    "hits": 584,
+    "first": 289,
+    "second": 295,
+    "pairs": 138,
+    "same": 308,
+    "reverse": 22,
+    "tie_pairs": 0,
+    "by_noun": {
+     "apple": {
+      "pairs": 4,
+      "n": 8
+     },
+     "basement": {
+      "pairs": 3,
+      "n": 6
+     },
+     "basket": {
+      "pairs": 3,
+      "n": 4
+     },
+     "bay": {
+      "pairs": 2,
+      "n": 6
+     },
+     "bed": {
+      "pairs": 2,
+      "n": 6
+     },
+     "boulder": {
+      "pairs": 3,
+      "n": 6
+     },
+     "bowl": {
+      "pairs": 1,
+      "n": 6
+     },
+     "branch": {
+      "pairs": 2,
+      "n": 8
+     },
+     "brass": {
+      "pairs": 6,
+      "n": 10
+     },
+     "bread": {
+      "pairs": 4,
+      "n": 10
+     },
+     "bridge": {
+      "pairs": 0,
+      "n": 6
+     },
+     "bubble": {
+      "pairs": 5,
+      "n": 8
+     },
+     "bucket": {
+      "pairs": 1,
+      "n": 6
+     },
+     "chains": {
+      "pairs": 2,
+      "n": 10
+     },
+     "chair": {
+      "pairs": 3,
+      "n": 8
+     },
+     "coast": {
+      "pairs": 2,
+      "n": 8
+     },
+     "coat": {
+      "pairs": 0,
+      "n": 8
+     },
+     "concrete": {
+      "pairs": 0,
+      "n": 6
+     },
+     "cotton": {
+      "pairs": 1,
+      "n": 10
+     },
+     "creek": {
+      "pairs": 2,
+      "n": 8
+     },
+     "dirt": {
+      "pairs": 1,
+      "n": 10
+     },
+     "dog": {
+      "pairs": 6,
+      "n": 8
+     },
+     "dust": {
+      "pairs": 1,
+      "n": 6
+     },
+     "fan": {
+      "pairs": 4,
+      "n": 10
+     },
+     "flame": {
+      "pairs": 1,
+      "n": 4
+     },
+     "flower": {
+      "pairs": 2,
+      "n": 6
+     },
+     "forest": {
+      "pairs": 2,
+      "n": 8
+     },
+     "fruit": {
+      "pairs": 2,
+      "n": 8
+     },
+     "furniture": {
+      "pairs": 3,
+      "n": 8
+     },
+     "gemstone": {
+      "pairs": 0,
+      "n": 6
+     },
+     "ground": {
+      "pairs": 3,
+      "n": 10
+     },
+     "hat": {
+      "pairs": 0,
+      "n": 6
+     },
+     "house": {
+      "pairs": 5,
+      "n": 10
+     },
+     "jewelry": {
+      "pairs": 2,
+      "n": 6
+     },
+     "jungle": {
+      "pairs": 1,
+      "n": 6
+     },
+     "key": {
+      "pairs": 0,
+      "n": 4
+     },
+     "keyboard": {
+      "pairs": 0,
+      "n": 2
+     },
+     "knife": {
+      "pairs": 5,
+      "n": 14
+     },
+     "lake": {
+      "pairs": 4,
+      "n": 10
+     },
+     "library": {
+      "pairs": 3,
+      "n": 10
+     },
+     "lightbulb": {
+      "pairs": 1,
+      "n": 12
+     },
+     "lightning": {
+      "pairs": 1,
+      "n": 4
+     },
+     "mat": {
+      "pairs": 2,
+      "n": 6
+     },
+     "palm": {
+      "pairs": 4,
+      "n": 6
+     },
+     "pants": {
+      "pairs": 3,
+      "n": 12
+     },
+     "plant": {
+      "pairs": 2,
+      "n": 12
+     },
+     "ring": {
+      "pairs": 5,
+      "n": 8
+     },
+     "rock": {
+      "pairs": 3,
+      "n": 6
+     },
+     "roots": {
+      "pairs": 4,
+      "n": 4
+     },
+     "sand": {
+      "pairs": 3,
+      "n": 8
+     },
+     "sandwich": {
+      "pairs": 0,
+      "n": 6
+     },
+     "shower": {
+      "pairs": 1,
+      "n": 8
+     },
+     "snow": {
+      "pairs": 0,
+      "n": 4
+     },
+     "steel": {
+      "pairs": 1,
+      "n": 6
+     },
+     "steps": {
+      "pairs": 3,
+      "n": 10
+     },
+     "stream": {
+      "pairs": 1,
+      "n": 10
+     },
+     "tea": {
+      "pairs": 1,
+      "n": 4
+     },
+     "tomato": {
+      "pairs": 4,
+      "n": 12
+     },
+     "tower": {
+      "pairs": 2,
+      "n": 12
+     },
+     "tree": {
+      "pairs": 4,
+      "n": 10
+     },
+     "vegetable": {
+      "pairs": 2,
+      "n": 8
+     }
+    }
+   },
+   "sentence_prefix": {
+    "hits": 604,
+    "first": 298,
+    "second": 306,
+    "pairs": 153,
+    "same": 298,
+    "reverse": 17,
+    "tie_pairs": 0,
+    "by_noun": {
+     "apple": {
+      "pairs": 6,
+      "n": 8
+     },
+     "basement": {
+      "pairs": 1,
+      "n": 6
+     },
+     "basket": {
+      "pairs": 3,
+      "n": 4
+     },
+     "bay": {
+      "pairs": 1,
+      "n": 6
+     },
+     "bed": {
+      "pairs": 2,
+      "n": 6
+     },
+     "boulder": {
+      "pairs": 2,
+      "n": 6
+     },
+     "bowl": {
+      "pairs": 3,
+      "n": 6
+     },
+     "branch": {
+      "pairs": 1,
+      "n": 8
+     },
+     "brass": {
+      "pairs": 4,
+      "n": 10
+     },
+     "bread": {
+      "pairs": 3,
+      "n": 10
+     },
+     "bridge": {
+      "pairs": 1,
+      "n": 6
+     },
+     "bubble": {
+      "pairs": 3,
+      "n": 8
+     },
+     "bucket": {
+      "pairs": 2,
+      "n": 6
+     },
+     "chains": {
+      "pairs": 2,
+      "n": 10
+     },
+     "chair": {
+      "pairs": 5,
+      "n": 8
+     },
+     "coast": {
+      "pairs": 4,
+      "n": 8
+     },
+     "coat": {
+      "pairs": 0,
+      "n": 8
+     },
+     "concrete": {
+      "pairs": 1,
+      "n": 6
+     },
+     "cotton": {
+      "pairs": 0,
+      "n": 10
+     },
+     "creek": {
+      "pairs": 2,
+      "n": 8
+     },
+     "dirt": {
+      "pairs": 1,
+      "n": 10
+     },
+     "dog": {
+      "pairs": 7,
+      "n": 8
+     },
+     "dust": {
+      "pairs": 2,
+      "n": 6
+     },
+     "fan": {
+      "pairs": 7,
+      "n": 10
+     },
+     "flame": {
+      "pairs": 2,
+      "n": 4
+     },
+     "flower": {
+      "pairs": 3,
+      "n": 6
+     },
+     "forest": {
+      "pairs": 3,
+      "n": 8
+     },
+     "fruit": {
+      "pairs": 5,
+      "n": 8
+     },
+     "furniture": {
+      "pairs": 5,
+      "n": 8
+     },
+     "gemstone": {
+      "pairs": 0,
+      "n": 6
+     },
+     "ground": {
+      "pairs": 5,
+      "n": 10
+     },
+     "hat": {
+      "pairs": 2,
+      "n": 6
+     },
+     "house": {
+      "pairs": 4,
+      "n": 10
+     },
+     "jewelry": {
+      "pairs": 4,
+      "n": 6
+     },
+     "jungle": {
+      "pairs": 2,
+      "n": 6
+     },
+     "key": {
+      "pairs": 0,
+      "n": 4
+     },
+     "keyboard": {
+      "pairs": 0,
+      "n": 2
+     },
+     "knife": {
+      "pairs": 4,
+      "n": 14
+     },
+     "lake": {
+      "pairs": 3,
+      "n": 10
+     },
+     "library": {
+      "pairs": 2,
+      "n": 10
+     },
+     "lightbulb": {
+      "pairs": 2,
+      "n": 12
+     },
+     "lightning": {
+      "pairs": 1,
+      "n": 4
+     },
+     "mat": {
+      "pairs": 2,
+      "n": 6
+     },
+     "palm": {
+      "pairs": 5,
+      "n": 6
+     },
+     "pants": {
+      "pairs": 5,
+      "n": 12
+     },
+     "plant": {
+      "pairs": 4,
+      "n": 12
+     },
+     "ring": {
+      "pairs": 3,
+      "n": 8
+     },
+     "rock": {
+      "pairs": 3,
+      "n": 6
+     },
+     "roots": {
+      "pairs": 2,
+      "n": 4
+     },
+     "sand": {
+      "pairs": 3,
+      "n": 8
+     },
+     "sandwich": {
+      "pairs": 1,
+      "n": 6
+     },
+     "shower": {
+      "pairs": 0,
+      "n": 8
+     },
+     "snow": {
+      "pairs": 0,
+      "n": 4
+     },
+     "steel": {
+      "pairs": 2,
+      "n": 6
+     },
+     "steps": {
+      "pairs": 3,
+      "n": 10
+     },
+     "stream": {
+      "pairs": 3,
+      "n": 10
+     },
+     "tea": {
+      "pairs": 1,
+      "n": 4
+     },
+     "tomato": {
+      "pairs": 3,
+      "n": 12
+     },
+     "tower": {
+      "pairs": 1,
+      "n": 12
+     },
+     "tree": {
+      "pairs": 2,
+      "n": 10
+     },
+     "vegetable": {
+      "pairs": 0,
+      "n": 8
+     }
+    }
+   },
+   "h_keep": {
+    "hits": 468,
+    "first": 257,
+    "second": 211,
+    "pairs": 0,
+    "same": 468,
+    "reverse": 0,
+    "tie_pairs": 0,
+    "by_noun": {
+     "apple": {
+      "pairs": 0,
+      "n": 8
+     },
+     "basement": {
+      "pairs": 0,
+      "n": 6
+     },
+     "basket": {
+      "pairs": 0,
+      "n": 4
+     },
+     "bay": {
+      "pairs": 0,
+      "n": 6
+     },
+     "bed": {
+      "pairs": 0,
+      "n": 6
+     },
+     "boulder": {
+      "pairs": 0,
+      "n": 6
+     },
+     "bowl": {
+      "pairs": 0,
+      "n": 6
+     },
+     "branch": {
+      "pairs": 0,
+      "n": 8
+     },
+     "brass": {
+      "pairs": 0,
+      "n": 10
+     },
+     "bread": {
+      "pairs": 0,
+      "n": 10
+     },
+     "bridge": {
+      "pairs": 0,
+      "n": 6
+     },
+     "bubble": {
+      "pairs": 0,
+      "n": 8
+     },
+     "bucket": {
+      "pairs": 0,
+      "n": 6
+     },
+     "chains": {
+      "pairs": 0,
+      "n": 10
+     },
+     "chair": {
+      "pairs": 0,
+      "n": 8
+     },
+     "coast": {
+      "pairs": 0,
+      "n": 8
+     },
+     "coat": {
+      "pairs": 0,
+      "n": 8
+     },
+     "concrete": {
+      "pairs": 0,
+      "n": 6
+     },
+     "cotton": {
+      "pairs": 0,
+      "n": 10
+     },
+     "creek": {
+      "pairs": 0,
+      "n": 8
+     },
+     "dirt": {
+      "pairs": 0,
+      "n": 10
+     },
+     "dog": {
+      "pairs": 0,
+      "n": 8
+     },
+     "dust": {
+      "pairs": 0,
+      "n": 6
+     },
+     "fan": {
+      "pairs": 0,
+      "n": 10
+     },
+     "flame": {
+      "pairs": 0,
+      "n": 4
+     },
+     "flower": {
+      "pairs": 0,
+      "n": 6
+     },
+     "forest": {
+      "pairs": 0,
+      "n": 8
+     },
+     "fruit": {
+      "pairs": 0,
+      "n": 8
+     },
+     "furniture": {
+      "pairs": 0,
+      "n": 8
+     },
+     "gemstone": {
+      "pairs": 0,
+      "n": 6
+     },
+     "ground": {
+      "pairs": 0,
+      "n": 10
+     },
+     "hat": {
+      "pairs": 0,
+      "n": 6
+     },
+     "house": {
+      "pairs": 0,
+      "n": 10
+     },
+     "jewelry": {
+      "pairs": 0,
+      "n": 6
+     },
+     "jungle": {
+      "pairs": 0,
+      "n": 6
+     },
+     "key": {
+      "pairs": 0,
+      "n": 4
+     },
+     "keyboard": {
+      "pairs": 0,
+      "n": 2
+     },
+     "knife": {
+      "pairs": 0,
+      "n": 14
+     },
+     "lake": {
+      "pairs": 0,
+      "n": 10
+     },
+     "library": {
+      "pairs": 0,
+      "n": 10
+     },
+     "lightbulb": {
+      "pairs": 0,
+      "n": 12
+     },
+     "lightning": {
+      "pairs": 0,
+      "n": 4
+     },
+     "mat": {
+      "pairs": 0,
+      "n": 6
+     },
+     "palm": {
+      "pairs": 0,
+      "n": 6
+     },
+     "pants": {
+      "pairs": 0,
+      "n": 12
+     },
+     "plant": {
+      "pairs": 0,
+      "n": 12
+     },
+     "ring": {
+      "pairs": 0,
+      "n": 8
+     },
+     "rock": {
+      "pairs": 0,
+      "n": 6
+     },
+     "roots": {
+      "pairs": 0,
+      "n": 4
+     },
+     "sand": {
+      "pairs": 0,
+      "n": 8
+     },
+     "sandwich": {
+      "pairs": 0,
+      "n": 6
+     },
+     "shower": {
+      "pairs": 0,
+      "n": 8
+     },
+     "snow": {
+      "pairs": 0,
+      "n": 4
+     },
+     "steel": {
+      "pairs": 0,
+      "n": 6
+     },
+     "steps": {
+      "pairs": 0,
+      "n": 10
+     },
+     "stream": {
+      "pairs": 0,
+      "n": 10
+     },
+     "tea": {
+      "pairs": 0,
+      "n": 4
+     },
+     "tomato": {
+      "pairs": 0,
+      "n": 12
+     },
+     "tower": {
+      "pairs": 0,
+      "n": 12
+     },
+     "tree": {
+      "pairs": 0,
+      "n": 10
+     },
+     "vegetable": {
+      "pairs": 0,
+      "n": 8
+     }
+    }
+   },
+   "value_clip": {
+    "hits": 625,
+    "first": 304,
+    "second": 321,
+    "pairs": 179,
+    "same": 267,
+    "reverse": 22,
+    "tie_pairs": 0,
+    "by_noun": {
+     "apple": {
+      "pairs": 7,
+      "n": 8
+     },
+     "basement": {
+      "pairs": 0,
+      "n": 6
+     },
+     "basket": {
+      "pairs": 4,
+      "n": 4
+     },
+     "bay": {
+      "pairs": 1,
+      "n": 6
+     },
+     "bed": {
+      "pairs": 4,
+      "n": 6
+     },
+     "boulder": {
+      "pairs": 3,
+      "n": 6
+     },
+     "bowl": {
+      "pairs": 5,
+      "n": 6
+     },
+     "branch": {
+      "pairs": 1,
+      "n": 8
+     },
+     "brass": {
+      "pairs": 7,
+      "n": 10
+     },
+     "bread": {
+      "pairs": 3,
+      "n": 10
+     },
+     "bridge": {
+      "pairs": 2,
+      "n": 6
+     },
+     "bubble": {
+      "pairs": 2,
+      "n": 8
+     },
+     "bucket": {
+      "pairs": 2,
+      "n": 6
+     },
+     "chains": {
+      "pairs": 8,
+      "n": 10
+     },
+     "chair": {
+      "pairs": 4,
+      "n": 8
+     },
+     "coast": {
+      "pairs": 3,
+      "n": 8
+     },
+     "coat": {
+      "pairs": 2,
+      "n": 8
+     },
+     "concrete": {
+      "pairs": 2,
+      "n": 6
+     },
+     "cotton": {
+      "pairs": 2,
+      "n": 10
+     },
+     "creek": {
+      "pairs": 1,
+      "n": 8
+     },
+     "dirt": {
+      "pairs": 0,
+      "n": 10
+     },
+     "dog": {
+      "pairs": 6,
+      "n": 8
+     },
+     "dust": {
+      "pairs": 2,
+      "n": 6
+     },
+     "fan": {
+      "pairs": 6,
+      "n": 10
+     },
+     "flame": {
+      "pairs": 0,
+      "n": 4
+     },
+     "flower": {
+      "pairs": 3,
+      "n": 6
+     },
+     "forest": {
+      "pairs": 2,
+      "n": 8
+     },
+     "fruit": {
+      "pairs": 7,
+      "n": 8
+     },
+     "furniture": {
+      "pairs": 5,
+      "n": 8
+     },
+     "gemstone": {
+      "pairs": 0,
+      "n": 6
+     },
+     "ground": {
+      "pairs": 4,
+      "n": 10
+     },
+     "hat": {
+      "pairs": 2,
+      "n": 6
+     },
+     "house": {
+      "pairs": 1,
+      "n": 10
+     },
+     "jewelry": {
+      "pairs": 4,
+      "n": 6
+     },
+     "jungle": {
+      "pairs": 1,
+      "n": 6
+     },
+     "key": {
+      "pairs": 1,
+      "n": 4
+     },
+     "keyboard": {
+      "pairs": 0,
+      "n": 2
+     },
+     "knife": {
+      "pairs": 6,
+      "n": 14
+     },
+     "lake": {
+      "pairs": 5,
+      "n": 10
+     },
+     "library": {
+      "pairs": 6,
+      "n": 10
+     },
+     "lightbulb": {
+      "pairs": 3,
+      "n": 12
+     },
+     "lightning": {
+      "pairs": 3,
+      "n": 4
+     },
+     "mat": {
+      "pairs": 1,
+      "n": 6
+     },
+     "palm": {
+      "pairs": 5,
+      "n": 6
+     },
+     "pants": {
+      "pairs": 3,
+      "n": 12
+     },
+     "plant": {
+      "pairs": 6,
+      "n": 12
+     },
+     "ring": {
+      "pairs": 5,
+      "n": 8
+     },
+     "rock": {
+      "pairs": 3,
+      "n": 6
+     },
+     "roots": {
+      "pairs": 1,
+      "n": 4
+     },
+     "sand": {
+      "pairs": 3,
+      "n": 8
+     },
+     "sandwich": {
+      "pairs": 2,
+      "n": 6
+     },
+     "shower": {
+      "pairs": 1,
+      "n": 8
+     },
+     "snow": {
+      "pairs": 1,
+      "n": 4
+     },
+     "steel": {
+      "pairs": 2,
+      "n": 6
+     },
+     "steps": {
+      "pairs": 2,
+      "n": 10
+     },
+     "stream": {
+      "pairs": 4,
+      "n": 10
+     },
+     "tea": {
+      "pairs": 2,
+      "n": 4
+     },
+     "tomato": {
+      "pairs": 2,
+      "n": 12
+     },
+     "tower": {
+      "pairs": 2,
+      "n": 12
+     },
+     "tree": {
+      "pairs": 4,
+      "n": 10
+     },
+     "vegetable": {
+      "pairs": 0,
+      "n": 8
+     }
+    }
+   },
+   "value_qa": {
+    "hits": 709,
+    "first": 350,
+    "second": 359,
+    "pairs": 264,
+    "same": 181,
+    "reverse": 23,
+    "tie_pairs": 0,
+    "by_noun": {
+     "apple": {
+      "pairs": 8,
+      "n": 8
+     },
+     "basement": {
+      "pairs": 3,
+      "n": 6
+     },
+     "basket": {
+      "pairs": 3,
+      "n": 4
+     },
+     "bay": {
+      "pairs": 4,
+      "n": 6
+     },
+     "bed": {
+      "pairs": 6,
+      "n": 6
+     },
+     "boulder": {
+      "pairs": 4,
+      "n": 6
+     },
+     "bowl": {
+      "pairs": 5,
+      "n": 6
+     },
+     "branch": {
+      "pairs": 6,
+      "n": 8
+     },
+     "brass": {
+      "pairs": 10,
+      "n": 10
+     },
+     "bread": {
+      "pairs": 6,
+      "n": 10
+     },
+     "bridge": {
+      "pairs": 6,
+      "n": 6
+     },
+     "bubble": {
+      "pairs": 5,
+      "n": 8
+     },
+     "bucket": {
+      "pairs": 1,
+      "n": 6
+     },
+     "chains": {
+      "pairs": 8,
+      "n": 10
+     },
+     "chair": {
+      "pairs": 4,
+      "n": 8
+     },
+     "coast": {
+      "pairs": 3,
+      "n": 8
+     },
+     "coat": {
+      "pairs": 3,
+      "n": 8
+     },
+     "concrete": {
+      "pairs": 3,
+      "n": 6
+     },
+     "cotton": {
+      "pairs": 6,
+      "n": 10
+     },
+     "creek": {
+      "pairs": 4,
+      "n": 8
+     },
+     "dirt": {
+      "pairs": 3,
+      "n": 10
+     },
+     "dog": {
+      "pairs": 4,
+      "n": 8
+     },
+     "dust": {
+      "pairs": 4,
+      "n": 6
+     },
+     "fan": {
+      "pairs": 6,
+      "n": 10
+     },
+     "flame": {
+      "pairs": 0,
+      "n": 4
+     },
+     "flower": {
+      "pairs": 2,
+      "n": 6
+     },
+     "forest": {
+      "pairs": 5,
+      "n": 8
+     },
+     "fruit": {
+      "pairs": 7,
+      "n": 8
+     },
+     "furniture": {
+      "pairs": 2,
+      "n": 8
+     },
+     "gemstone": {
+      "pairs": 1,
+      "n": 6
+     },
+     "ground": {
+      "pairs": 5,
+      "n": 10
+     },
+     "hat": {
+      "pairs": 1,
+      "n": 6
+     },
+     "house": {
+      "pairs": 5,
+      "n": 10
+     },
+     "jewelry": {
+      "pairs": 1,
+      "n": 6
+     },
+     "jungle": {
+      "pairs": 1,
+      "n": 6
+     },
+     "key": {
+      "pairs": 3,
+      "n": 4
+     },
+     "keyboard": {
+      "pairs": 0,
+      "n": 2
+     },
+     "knife": {
+      "pairs": 5,
+      "n": 14
+     },
+     "lake": {
+      "pairs": 7,
+      "n": 10
+     },
+     "library": {
+      "pairs": 5,
+      "n": 10
+     },
+     "lightbulb": {
+      "pairs": 5,
+      "n": 12
+     },
+     "lightning": {
+      "pairs": 2,
+      "n": 4
+     },
+     "mat": {
+      "pairs": 3,
+      "n": 6
+     },
+     "palm": {
+      "pairs": 6,
+      "n": 6
+     },
+     "pants": {
+      "pairs": 6,
+      "n": 12
+     },
+     "plant": {
+      "pairs": 7,
+      "n": 12
+     },
+     "ring": {
+      "pairs": 5,
+      "n": 8
+     },
+     "rock": {
+      "pairs": 3,
+      "n": 6
+     },
+     "roots": {
+      "pairs": 4,
+      "n": 4
+     },
+     "sand": {
+      "pairs": 3,
+      "n": 8
+     },
+     "sandwich": {
+      "pairs": 2,
+      "n": 6
+     },
+     "shower": {
+      "pairs": 4,
+      "n": 8
+     },
+     "snow": {
+      "pairs": 2,
+      "n": 4
+     },
+     "steel": {
+      "pairs": 4,
+      "n": 6
+     },
+     "steps": {
+      "pairs": 6,
+      "n": 10
+     },
+     "stream": {
+      "pairs": 7,
+      "n": 10
+     },
+     "tea": {
+      "pairs": 3,
+      "n": 4
+     },
+     "tomato": {
+      "pairs": 9,
+      "n": 12
+     },
+     "tower": {
+      "pairs": 7,
+      "n": 12
+     },
+     "tree": {
+      "pairs": 9,
+      "n": 10
+     },
+     "vegetable": {
+      "pairs": 2,
+      "n": 8
+     }
+    }
+   },
+   "target_fixed": {
+    "hits": 683,
+    "first": 338,
+    "second": 345,
+    "pairs": 232,
+    "same": 219,
+    "reverse": 17,
+    "tie_pairs": 0,
+    "by_noun": {
+     "apple": {
+      "pairs": 8,
+      "n": 8
+     },
+     "basement": {
+      "pairs": 2,
+      "n": 6
+     },
+     "basket": {
+      "pairs": 4,
+      "n": 4
+     },
+     "bay": {
+      "pairs": 2,
+      "n": 6
+     },
+     "bed": {
+      "pairs": 5,
+      "n": 6
+     },
+     "boulder": {
+      "pairs": 3,
+      "n": 6
+     },
+     "bowl": {
+      "pairs": 5,
+      "n": 6
+     },
+     "branch": {
+      "pairs": 3,
+      "n": 8
+     },
+     "brass": {
+      "pairs": 10,
+      "n": 10
+     },
+     "bread": {
+      "pairs": 5,
+      "n": 10
+     },
+     "bridge": {
+      "pairs": 5,
+      "n": 6
+     },
+     "bubble": {
+      "pairs": 4,
+      "n": 8
+     },
+     "bucket": {
+      "pairs": 1,
+      "n": 6
+     },
+     "chains": {
+      "pairs": 8,
+      "n": 10
+     },
+     "chair": {
+      "pairs": 5,
+      "n": 8
+     },
+     "coast": {
+      "pairs": 4,
+      "n": 8
+     },
+     "coat": {
+      "pairs": 3,
+      "n": 8
+     },
+     "concrete": {
+      "pairs": 3,
+      "n": 6
+     },
+     "cotton": {
+      "pairs": 3,
+      "n": 10
+     },
+     "creek": {
+      "pairs": 3,
+      "n": 8
+     },
+     "dirt": {
+      "pairs": 1,
+      "n": 10
+     },
+     "dog": {
+      "pairs": 6,
+      "n": 8
+     },
+     "dust": {
+      "pairs": 2,
+      "n": 6
+     },
+     "fan": {
+      "pairs": 6,
+      "n": 10
+     },
+     "flame": {
+      "pairs": 0,
+      "n": 4
+     },
+     "flower": {
+      "pairs": 2,
+      "n": 6
+     },
+     "forest": {
+      "pairs": 4,
+      "n": 8
+     },
+     "fruit": {
+      "pairs": 7,
+      "n": 8
+     },
+     "furniture": {
+      "pairs": 5,
+      "n": 8
+     },
+     "gemstone": {
+      "pairs": 0,
+      "n": 6
+     },
+     "ground": {
+      "pairs": 4,
+      "n": 10
+     },
+     "hat": {
+      "pairs": 2,
+      "n": 6
+     },
+     "house": {
+      "pairs": 5,
+      "n": 10
+     },
+     "jewelry": {
+      "pairs": 3,
+      "n": 6
+     },
+     "jungle": {
+      "pairs": 1,
+      "n": 6
+     },
+     "key": {
+      "pairs": 1,
+      "n": 4
+     },
+     "keyboard": {
+      "pairs": 0,
+      "n": 2
+     },
+     "knife": {
+      "pairs": 9,
+      "n": 14
+     },
+     "lake": {
+      "pairs": 6,
+      "n": 10
+     },
+     "library": {
+      "pairs": 7,
+      "n": 10
+     },
+     "lightbulb": {
+      "pairs": 4,
+      "n": 12
+     },
+     "lightning": {
+      "pairs": 3,
+      "n": 4
+     },
+     "mat": {
+      "pairs": 1,
+      "n": 6
+     },
+     "palm": {
+      "pairs": 6,
+      "n": 6
+     },
+     "pants": {
+      "pairs": 4,
+      "n": 12
+     },
+     "plant": {
+      "pairs": 6,
+      "n": 12
+     },
+     "ring": {
+      "pairs": 5,
+      "n": 8
+     },
+     "rock": {
+      "pairs": 3,
+      "n": 6
+     },
+     "roots": {
+      "pairs": 4,
+      "n": 4
+     },
+     "sand": {
+      "pairs": 4,
+      "n": 8
+     },
+     "sandwich": {
+      "pairs": 2,
+      "n": 6
+     },
+     "shower": {
+      "pairs": 2,
+      "n": 8
+     },
+     "snow": {
+      "pairs": 1,
+      "n": 4
+     },
+     "steel": {
+      "pairs": 2,
+      "n": 6
+     },
+     "steps": {
+      "pairs": 3,
+      "n": 10
+     },
+     "stream": {
+      "pairs": 4,
+      "n": 10
+     },
+     "tea": {
+      "pairs": 2,
+      "n": 4
+     },
+     "tomato": {
+      "pairs": 4,
+      "n": 12
+     },
+     "tower": {
+      "pairs": 7,
+      "n": 12
+     },
+     "tree": {
+      "pairs": 8,
+      "n": 10
+     },
+     "vegetable": {
+      "pairs": 0,
+      "n": 8
+     }
+    }
+   },
+   "target_fit": {
+    "hits": 701,
+    "first": 352,
+    "second": 349,
+    "pairs": 251,
+    "same": 199,
+    "reverse": 18,
+    "tie_pairs": 0,
+    "by_noun": {
+     "apple": {
+      "pairs": 8,
+      "n": 8
+     },
+     "basement": {
+      "pairs": 3,
+      "n": 6
+     },
+     "basket": {
+      "pairs": 4,
+      "n": 4
+     },
+     "bay": {
+      "pairs": 4,
+      "n": 6
+     },
+     "bed": {
+      "pairs": 6,
+      "n": 6
+     },
+     "boulder": {
+      "pairs": 4,
+      "n": 6
+     },
+     "bowl": {
+      "pairs": 6,
+      "n": 6
+     },
+     "branch": {
+      "pairs": 6,
+      "n": 8
+     },
+     "brass": {
+      "pairs": 10,
+      "n": 10
+     },
+     "bread": {
+      "pairs": 5,
+      "n": 10
+     },
+     "bridge": {
+      "pairs": 5,
+      "n": 6
+     },
+     "bubble": {
+      "pairs": 4,
+      "n": 8
+     },
+     "bucket": {
+      "pairs": 1,
+      "n": 6
+     },
+     "chains": {
+      "pairs": 8,
+      "n": 10
+     },
+     "chair": {
+      "pairs": 6,
+      "n": 8
+     },
+     "coast": {
+      "pairs": 4,
+      "n": 8
+     },
+     "coat": {
+      "pairs": 3,
+      "n": 8
+     },
+     "concrete": {
+      "pairs": 3,
+      "n": 6
+     },
+     "cotton": {
+      "pairs": 3,
+      "n": 10
+     },
+     "creek": {
+      "pairs": 3,
+      "n": 8
+     },
+     "dirt": {
+      "pairs": 1,
+      "n": 10
+     },
+     "dog": {
+      "pairs": 7,
+      "n": 8
+     },
+     "dust": {
+      "pairs": 2,
+      "n": 6
+     },
+     "fan": {
+      "pairs": 6,
+      "n": 10
+     },
+     "flame": {
+      "pairs": 0,
+      "n": 4
+     },
+     "flower": {
+      "pairs": 2,
+      "n": 6
+     },
+     "forest": {
+      "pairs": 5,
+      "n": 8
+     },
+     "fruit": {
+      "pairs": 7,
+      "n": 8
+     },
+     "furniture": {
+      "pairs": 4,
+      "n": 8
+     },
+     "gemstone": {
+      "pairs": 0,
+      "n": 6
+     },
+     "ground": {
+      "pairs": 5,
+      "n": 10
+     },
+     "hat": {
+      "pairs": 1,
+      "n": 6
+     },
+     "house": {
+      "pairs": 6,
+      "n": 10
+     },
+     "jewelry": {
+      "pairs": 2,
+      "n": 6
+     },
+     "jungle": {
+      "pairs": 1,
+      "n": 6
+     },
+     "key": {
+      "pairs": 1,
+      "n": 4
+     },
+     "keyboard": {
+      "pairs": 0,
+      "n": 2
+     },
+     "knife": {
+      "pairs": 8,
+      "n": 14
+     },
+     "lake": {
+      "pairs": 6,
+      "n": 10
+     },
+     "library": {
+      "pairs": 7,
+      "n": 10
+     },
+     "lightbulb": {
+      "pairs": 3,
+      "n": 12
+     },
+     "lightning": {
+      "pairs": 3,
+      "n": 4
+     },
+     "mat": {
+      "pairs": 2,
+      "n": 6
+     },
+     "palm": {
+      "pairs": 6,
+      "n": 6
+     },
+     "pants": {
+      "pairs": 4,
+      "n": 12
+     },
+     "plant": {
+      "pairs": 5,
+      "n": 12
+     },
+     "ring": {
+      "pairs": 4,
+      "n": 8
+     },
+     "rock": {
+      "pairs": 3,
+      "n": 6
+     },
+     "roots": {
+      "pairs": 4,
+      "n": 4
+     },
+     "sand": {
+      "pairs": 4,
+      "n": 8
+     },
+     "sandwich": {
+      "pairs": 2,
+      "n": 6
+     },
+     "shower": {
+      "pairs": 2,
+      "n": 8
+     },
+     "snow": {
+      "pairs": 2,
+      "n": 4
+     },
+     "steel": {
+      "pairs": 2,
+      "n": 6
+     },
+     "steps": {
+      "pairs": 7,
+      "n": 10
+     },
+     "stream": {
+      "pairs": 5,
+      "n": 10
+     },
+     "tea": {
+      "pairs": 2,
+      "n": 4
+     },
+     "tomato": {
+      "pairs": 6,
+      "n": 12
+     },
+     "tower": {
+      "pairs": 8,
+      "n": 12
+     },
+     "tree": {
+      "pairs": 9,
+      "n": 10
+     },
+     "vegetable": {
+      "pairs": 1,
+      "n": 8
+     }
+    }
+   },
+   "no_keep": {
+    "hits": 701,
+    "first": 352,
+    "second": 349,
+    "pairs": 251,
+    "same": 199,
+    "reverse": 18,
+    "tie_pairs": 0,
+    "by_noun": {
+     "apple": {
+      "pairs": 8,
+      "n": 8
+     },
+     "basement": {
+      "pairs": 3,
+      "n": 6
+     },
+     "basket": {
+      "pairs": 4,
+      "n": 4
+     },
+     "bay": {
+      "pairs": 4,
+      "n": 6
+     },
+     "bed": {
+      "pairs": 6,
+      "n": 6
+     },
+     "boulder": {
+      "pairs": 4,
+      "n": 6
+     },
+     "bowl": {
+      "pairs": 6,
+      "n": 6
+     },
+     "branch": {
+      "pairs": 6,
+      "n": 8
+     },
+     "brass": {
+      "pairs": 10,
+      "n": 10
+     },
+     "bread": {
+      "pairs": 5,
+      "n": 10
+     },
+     "bridge": {
+      "pairs": 5,
+      "n": 6
+     },
+     "bubble": {
+      "pairs": 4,
+      "n": 8
+     },
+     "bucket": {
+      "pairs": 1,
+      "n": 6
+     },
+     "chains": {
+      "pairs": 8,
+      "n": 10
+     },
+     "chair": {
+      "pairs": 6,
+      "n": 8
+     },
+     "coast": {
+      "pairs": 4,
+      "n": 8
+     },
+     "coat": {
+      "pairs": 3,
+      "n": 8
+     },
+     "concrete": {
+      "pairs": 3,
+      "n": 6
+     },
+     "cotton": {
+      "pairs": 3,
+      "n": 10
+     },
+     "creek": {
+      "pairs": 3,
+      "n": 8
+     },
+     "dirt": {
+      "pairs": 1,
+      "n": 10
+     },
+     "dog": {
+      "pairs": 7,
+      "n": 8
+     },
+     "dust": {
+      "pairs": 2,
+      "n": 6
+     },
+     "fan": {
+      "pairs": 6,
+      "n": 10
+     },
+     "flame": {
+      "pairs": 0,
+      "n": 4
+     },
+     "flower": {
+      "pairs": 2,
+      "n": 6
+     },
+     "forest": {
+      "pairs": 5,
+      "n": 8
+     },
+     "fruit": {
+      "pairs": 7,
+      "n": 8
+     },
+     "furniture": {
+      "pairs": 4,
+      "n": 8
+     },
+     "gemstone": {
+      "pairs": 0,
+      "n": 6
+     },
+     "ground": {
+      "pairs": 5,
+      "n": 10
+     },
+     "hat": {
+      "pairs": 1,
+      "n": 6
+     },
+     "house": {
+      "pairs": 6,
+      "n": 10
+     },
+     "jewelry": {
+      "pairs": 2,
+      "n": 6
+     },
+     "jungle": {
+      "pairs": 1,
+      "n": 6
+     },
+     "key": {
+      "pairs": 1,
+      "n": 4
+     },
+     "keyboard": {
+      "pairs": 0,
+      "n": 2
+     },
+     "knife": {
+      "pairs": 8,
+      "n": 14
+     },
+     "lake": {
+      "pairs": 6,
+      "n": 10
+     },
+     "library": {
+      "pairs": 7,
+      "n": 10
+     },
+     "lightbulb": {
+      "pairs": 3,
+      "n": 12
+     },
+     "lightning": {
+      "pairs": 3,
+      "n": 4
+     },
+     "mat": {
+      "pairs": 2,
+      "n": 6
+     },
+     "palm": {
+      "pairs": 6,
+      "n": 6
+     },
+     "pants": {
+      "pairs": 4,
+      "n": 12
+     },
+     "plant": {
+      "pairs": 5,
+      "n": 12
+     },
+     "ring": {
+      "pairs": 4,
+      "n": 8
+     },
+     "rock": {
+      "pairs": 3,
+      "n": 6
+     },
+     "roots": {
+      "pairs": 4,
+      "n": 4
+     },
+     "sand": {
+      "pairs": 4,
+      "n": 8
+     },
+     "sandwich": {
+      "pairs": 2,
+      "n": 6
+     },
+     "shower": {
+      "pairs": 2,
+      "n": 8
+     },
+     "snow": {
+      "pairs": 2,
+      "n": 4
+     },
+     "steel": {
+      "pairs": 2,
+      "n": 6
+     },
+     "steps": {
+      "pairs": 7,
+      "n": 10
+     },
+     "stream": {
+      "pairs": 5,
+      "n": 10
+     },
+     "tea": {
+      "pairs": 2,
+      "n": 4
+     },
+     "tomato": {
+      "pairs": 6,
+      "n": 12
+     },
+     "tower": {
+      "pairs": 8,
+      "n": 12
+     },
+     "tree": {
+      "pairs": 9,
+      "n": 10
+     },
+     "vegetable": {
+      "pairs": 1,
+      "n": 8
+     }
+    }
+   },
+   "keep_fixed": {
+    "hits": 653,
+    "first": 331,
+    "second": 322,
+    "pairs": 197,
+    "same": 259,
+    "reverse": 12,
+    "tie_pairs": 0,
+    "by_noun": {
+     "apple": {
+      "pairs": 7,
+      "n": 8
+     },
+     "basement": {
+      "pairs": 1,
+      "n": 6
+     },
+     "basket": {
+      "pairs": 3,
+      "n": 4
+     },
+     "bay": {
+      "pairs": 0,
+      "n": 6
+     },
+     "bed": {
+      "pairs": 5,
+      "n": 6
+     },
+     "boulder": {
+      "pairs": 4,
+      "n": 6
+     },
+     "bowl": {
+      "pairs": 4,
+      "n": 6
+     },
+     "branch": {
+      "pairs": 3,
+      "n": 8
+     },
+     "brass": {
+      "pairs": 9,
+      "n": 10
+     },
+     "bread": {
+      "pairs": 4,
+      "n": 10
+     },
+     "bridge": {
+      "pairs": 4,
+      "n": 6
+     },
+     "bubble": {
+      "pairs": 4,
+      "n": 8
+     },
+     "bucket": {
+      "pairs": 1,
+      "n": 6
+     },
+     "chains": {
+      "pairs": 6,
+      "n": 10
+     },
+     "chair": {
+      "pairs": 4,
+      "n": 8
+     },
+     "coast": {
+      "pairs": 3,
+      "n": 8
+     },
+     "coat": {
+      "pairs": 1,
+      "n": 8
+     },
+     "concrete": {
+      "pairs": 3,
+      "n": 6
+     },
+     "cotton": {
+      "pairs": 4,
+      "n": 10
+     },
+     "creek": {
+      "pairs": 2,
+      "n": 8
+     },
+     "dirt": {
+      "pairs": 1,
+      "n": 10
+     },
+     "dog": {
+      "pairs": 6,
+      "n": 8
+     },
+     "dust": {
+      "pairs": 2,
+      "n": 6
+     },
+     "fan": {
+      "pairs": 5,
+      "n": 10
+     },
+     "flame": {
+      "pairs": 1,
+      "n": 4
+     },
+     "flower": {
+      "pairs": 3,
+      "n": 6
+     },
+     "forest": {
+      "pairs": 5,
+      "n": 8
+     },
+     "fruit": {
+      "pairs": 7,
+      "n": 8
+     },
+     "furniture": {
+      "pairs": 3,
+      "n": 8
+     },
+     "gemstone": {
+      "pairs": 0,
+      "n": 6
+     },
+     "ground": {
+      "pairs": 4,
+      "n": 10
+     },
+     "hat": {
+      "pairs": 1,
+      "n": 6
+     },
+     "house": {
+      "pairs": 5,
+      "n": 10
+     },
+     "jewelry": {
+      "pairs": 2,
+      "n": 6
+     },
+     "jungle": {
+      "pairs": 1,
+      "n": 6
+     },
+     "key": {
+      "pairs": 1,
+      "n": 4
+     },
+     "keyboard": {
+      "pairs": 0,
+      "n": 2
+     },
+     "knife": {
+      "pairs": 6,
+      "n": 14
+     },
+     "lake": {
+      "pairs": 3,
+      "n": 10
+     },
+     "library": {
+      "pairs": 6,
+      "n": 10
+     },
+     "lightbulb": {
+      "pairs": 5,
+      "n": 12
+     },
+     "lightning": {
+      "pairs": 1,
+      "n": 4
+     },
+     "mat": {
+      "pairs": 2,
+      "n": 6
+     },
+     "palm": {
+      "pairs": 5,
+      "n": 6
+     },
+     "pants": {
+      "pairs": 5,
+      "n": 12
+     },
+     "plant": {
+      "pairs": 5,
+      "n": 12
+     },
+     "ring": {
+      "pairs": 4,
+      "n": 8
+     },
+     "rock": {
+      "pairs": 2,
+      "n": 6
+     },
+     "roots": {
+      "pairs": 3,
+      "n": 4
+     },
+     "sand": {
+      "pairs": 4,
+      "n": 8
+     },
+     "sandwich": {
+      "pairs": 0,
+      "n": 6
+     },
+     "shower": {
+      "pairs": 2,
+      "n": 8
+     },
+     "snow": {
+      "pairs": 1,
+      "n": 4
+     },
+     "steel": {
+      "pairs": 1,
+      "n": 6
+     },
+     "steps": {
+      "pairs": 3,
+      "n": 10
+     },
+     "stream": {
+      "pairs": 4,
+      "n": 10
+     },
+     "tea": {
+      "pairs": 1,
+      "n": 4
+     },
+     "tomato": {
+      "pairs": 6,
+      "n": 12
+     },
+     "tower": {
+      "pairs": 4,
+      "n": 12
+     },
+     "tree": {
+      "pairs": 5,
+      "n": 10
+     },
+     "vegetable": {
+      "pairs": 0,
+      "n": 8
+     }
+    }
+   },
+   "keep_value": {
+    "hits": 639,
+    "first": 329,
+    "second": 310,
+    "pairs": 182,
+    "same": 275,
+    "reverse": 11,
+    "tie_pairs": 0,
+    "by_noun": {
+     "apple": {
+      "pairs": 6,
+      "n": 8
+     },
+     "basement": {
+      "pairs": 1,
+      "n": 6
+     },
+     "basket": {
+      "pairs": 3,
+      "n": 4
+     },
+     "bay": {
+      "pairs": 0,
+      "n": 6
+     },
+     "bed": {
+      "pairs": 4,
+      "n": 6
+     },
+     "boulder": {
+      "pairs": 4,
+      "n": 6
+     },
+     "bowl": {
+      "pairs": 4,
+      "n": 6
+     },
+     "branch": {
+      "pairs": 4,
+      "n": 8
+     },
+     "brass": {
+      "pairs": 8,
+      "n": 10
+     },
+     "bread": {
+      "pairs": 5,
+      "n": 10
+     },
+     "bridge": {
+      "pairs": 4,
+      "n": 6
+     },
+     "bubble": {
+      "pairs": 4,
+      "n": 8
+     },
+     "bucket": {
+      "pairs": 2,
+      "n": 6
+     },
+     "chains": {
+      "pairs": 3,
+      "n": 10
+     },
+     "chair": {
+      "pairs": 5,
+      "n": 8
+     },
+     "coast": {
+      "pairs": 3,
+      "n": 8
+     },
+     "coat": {
+      "pairs": 2,
+      "n": 8
+     },
+     "concrete": {
+      "pairs": 3,
+      "n": 6
+     },
+     "cotton": {
+      "pairs": 5,
+      "n": 10
+     },
+     "creek": {
+      "pairs": 2,
+      "n": 8
+     },
+     "dirt": {
+      "pairs": 1,
+      "n": 10
+     },
+     "dog": {
+      "pairs": 4,
+      "n": 8
+     },
+     "dust": {
+      "pairs": 1,
+      "n": 6
+     },
+     "fan": {
+      "pairs": 4,
+      "n": 10
+     },
+     "flame": {
+      "pairs": 1,
+      "n": 4
+     },
+     "flower": {
+      "pairs": 3,
+      "n": 6
+     },
+     "forest": {
+      "pairs": 6,
+      "n": 8
+     },
+     "fruit": {
+      "pairs": 6,
+      "n": 8
+     },
+     "furniture": {
+      "pairs": 3,
+      "n": 8
+     },
+     "gemstone": {
+      "pairs": 0,
+      "n": 6
+     },
+     "ground": {
+      "pairs": 4,
+      "n": 10
+     },
+     "hat": {
+      "pairs": 1,
+      "n": 6
+     },
+     "house": {
+      "pairs": 6,
+      "n": 10
+     },
+     "jewelry": {
+      "pairs": 2,
+      "n": 6
+     },
+     "jungle": {
+      "pairs": 1,
+      "n": 6
+     },
+     "key": {
+      "pairs": 1,
+      "n": 4
+     },
+     "keyboard": {
+      "pairs": 0,
+      "n": 2
+     },
+     "knife": {
+      "pairs": 4,
+      "n": 14
+     },
+     "lake": {
+      "pairs": 4,
+      "n": 10
+     },
+     "library": {
+      "pairs": 7,
+      "n": 10
+     },
+     "lightbulb": {
+      "pairs": 3,
+      "n": 12
+     },
+     "lightning": {
+      "pairs": 0,
+      "n": 4
+     },
+     "mat": {
+      "pairs": 2,
+      "n": 6
+     },
+     "palm": {
+      "pairs": 3,
+      "n": 6
+     },
+     "pants": {
+      "pairs": 4,
+      "n": 12
+     },
+     "plant": {
+      "pairs": 4,
+      "n": 12
+     },
+     "ring": {
+      "pairs": 5,
+      "n": 8
+     },
+     "rock": {
+      "pairs": 1,
+      "n": 6
+     },
+     "roots": {
+      "pairs": 2,
+      "n": 4
+     },
+     "sand": {
+      "pairs": 4,
+      "n": 8
+     },
+     "sandwich": {
+      "pairs": 1,
+      "n": 6
+     },
+     "shower": {
+      "pairs": 2,
+      "n": 8
+     },
+     "snow": {
+      "pairs": 1,
+      "n": 4
+     },
+     "steel": {
+      "pairs": 2,
+      "n": 6
+     },
+     "steps": {
+      "pairs": 2,
+      "n": 10
+     },
+     "stream": {
+      "pairs": 4,
+      "n": 10
+     },
+     "tea": {
+      "pairs": 0,
+      "n": 4
+     },
+     "tomato": {
+      "pairs": 4,
+      "n": 12
+     },
+     "tower": {
+      "pairs": 2,
+      "n": 12
+     },
+     "tree": {
+      "pairs": 5,
+      "n": 10
+     },
+     "vegetable": {
+      "pairs": 0,
+      "n": 8
+     }
+    }
+   }
+  },
+  "contrasts": {
+   "keep_value-image": {
+    "pairs": {
+     "pp": 38.88888888888889,
+     "ci": [
+      33.74473050286059,
+      44.18103448275862
+     ],
+     "gains": 182,
+     "losses": 0
+    },
+    "hits": {
+     "pp": 18.269230769230766,
+     "ci": [
+      15.434782608695652,
+      21.153846153846153
+     ],
+     "gains": 182,
+     "losses": 11
+    }
+   },
+   "keep_value-sentence": {
+    "pairs": {
+     "pp": 9.401709401709402,
+     "ci": [
+      4.398027080427708,
+      14.565217391304348
+     ],
+     "gains": 102,
+     "losses": 58
+    },
+    "hits": {
+     "pp": 5.876068376068376,
+     "ci": [
+      2.9787234042553195,
+      8.755274261603375
+     ],
+     "gains": 119,
+     "losses": 64
+    }
+   },
+   "keep_value-sentence_prefix": {
+    "pairs": {
+     "pp": 6.196581196581197,
+     "ci": [
+      0.6912442396313364,
+      11.752158034528552
+     ],
+     "gains": 88,
+     "losses": 59
+    },
+    "hits": {
+     "pp": 3.7393162393162394,
+     "ci": [
+      0.6637168141592921,
+      6.771006944444442
+     ],
+     "gains": 101,
+     "losses": 67
+    }
+   },
+   "keep_value-h_keep": {
+    "pairs": {
+     "pp": 38.88888888888889,
+     "ci": [
+      33.74473050286059,
+      44.18103448275862
+     ],
+     "gains": 182,
+     "losses": 0
+    },
+    "hits": {
+     "pp": 18.269230769230766,
+     "ci": [
+      15.434782608695652,
+      21.153846153846153
+     ],
+     "gains": 182,
+     "losses": 11
+    }
+   },
+   "keep_value-value_clip": {
+    "pairs": {
+     "pp": 0.641025641025641,
+     "ci": [
+      -4.832279828230852,
+      5.942622950819672
+     ],
+     "gains": 67,
+     "losses": 64
+    },
+    "hits": {
+     "pp": 1.4957264957264957,
+     "ci": [
+      -1.4444444444444444,
+      4.3210853258321595
+     ],
+     "gains": 82,
+     "losses": 69
+    }
+   },
+   "keep_value-value_qa": {
+    "pairs": {
+     "pp": -17.52136752136752,
+     "ci": [
+      -22.727272727272727,
+      -12.324981543004808
+     ],
+     "gains": 35,
+     "losses": 117
+    },
+    "hits": {
+     "pp": -7.478632478632479,
+     "ci": [
+      -10.758196721311474,
+      -4.2025420435274174
+     ],
+     "gains": 52,
+     "losses": 122
+    }
+   },
+   "keep_value-target_fixed": {
+    "pairs": {
+     "pp": -10.683760683760683,
+     "ci": [
+      -15.466220452990804,
+      -5.966983803375242
+     ],
+     "gains": 26,
+     "losses": 76
+    },
+    "hits": {
+     "pp": -4.700854700854701,
+     "ci": [
+      -7.370549851874554,
+      -1.9736159641843207
+     ],
+     "gains": 37,
+     "losses": 81
+    }
+   },
+   "keep_value-target_fit": {
+    "pairs": {
+     "pp": -14.743589743589745,
+     "ci": [
+      -19.823788546255507,
+      -9.745625137574292
+     ],
+     "gains": 22,
+     "losses": 91
+    },
+    "hits": {
+     "pp": -6.623931623931624,
+     "ci": [
+      -9.468167119692568,
+      -3.829787234042553
+     ],
+     "gains": 33,
+     "losses": 95
+    }
+   },
+   "keep_value-no_keep": {
+    "pairs": {
+     "pp": -14.743589743589745,
+     "ci": [
+      -19.823788546255507,
+      -9.745625137574292
+     ],
+     "gains": 22,
+     "losses": 91
+    },
+    "hits": {
+     "pp": -6.623931623931624,
+     "ci": [
+      -9.468167119692568,
+      -3.829787234042553
+     ],
+     "gains": 33,
+     "losses": 95
+    }
+   },
+   "keep_value-keep_fixed": {
+    "pairs": {
+     "pp": -3.205128205128205,
+     "ci": [
+      -6.223175965665236,
+      -0.2066115702479339
+     ],
+     "gains": 14,
+     "losses": 29
+    },
+    "hits": {
+     "pp": -1.4957264957264957,
+     "ci": [
+      -3.070175438596491,
+      0.10548523206751054
+     ],
+     "gains": 18,
+     "losses": 32
+    }
+   },
+   "value_clip-sentence_prefix": {
+    "pairs": {
+     "pp": 5.555555555555555,
+     "ci": [
+      0.6786565977742449,
+      10.64281037192247
+     ],
+     "gains": 69,
+     "losses": 43
+    },
+    "hits": {
+     "pp": 2.2435897435897436,
+     "ci": [
+      -0.32054721030042915,
+      4.845814977973569
+     ],
+     "gains": 80,
+     "losses": 59
+    }
+   },
+   "value_clip-sentence": {
+    "pairs": {
+     "pp": 8.76068376068376,
+     "ci": [
+      2.6198461970151348,
+      14.937821328792712
+     ],
+     "gains": 91,
+     "losses": 50
+    },
+    "hits": {
+     "pp": 4.38034188034188,
+     "ci": [
+      1.1133040935672516,
+      7.668098613947571
+     ],
+     "gains": 105,
+     "losses": 66
+    }
+   },
+   "value_qa-value_clip": {
+    "pairs": {
+     "pp": 18.162393162393162,
+     "ci": [
+      11.894273127753303,
+      24.56531109445277
+     ],
+     "gains": 135,
+     "losses": 50
+    },
+    "hits": {
+     "pp": 8.974358974358974,
+     "ci": [
+      4.867181556080567,
+      13.090139316008246
+     ],
+     "gains": 147,
+     "losses": 64
+    }
+   },
+   "target_fit-value_qa": {
+    "pairs": {
+     "pp": -2.7777777777777777,
+     "ci": [
+      -6.926566080977845,
+      1.4522821576763485
+     ],
+     "gains": 36,
+     "losses": 49
+    },
+    "hits": {
+     "pp": -0.8547008547008548,
+     "ci": [
+      -3.5088185890257555,
+      1.8368119975262824
+     ],
+     "gains": 48,
+     "losses": 54
+    }
+   }
+  }
+ },
+ "restricted": {
+  "n_pairs": 466,
+  "n_nouns": 60,
+  "methods": {
+   "image": {
+    "hits": 466,
+    "first": 226,
+    "second": 240,
+    "pairs": 0,
+    "same": 466,
+    "reverse": 0,
+    "tie_pairs": 0,
+    "by_noun": {
+     "apple": {
+      "pairs": 0,
+      "n": 8
+     },
+     "basement": {
+      "pairs": 0,
+      "n": 6
+     },
+     "basket": {
+      "pairs": 0,
+      "n": 4
+     },
+     "bay": {
+      "pairs": 0,
+      "n": 6
+     },
+     "bed": {
+      "pairs": 0,
+      "n": 6
+     },
+     "boulder": {
+      "pairs": 0,
+      "n": 6
+     },
+     "bowl": {
+      "pairs": 0,
+      "n": 6
+     },
+     "branch": {
+      "pairs": 0,
+      "n": 8
+     },
+     "brass": {
+      "pairs": 0,
+      "n": 10
+     },
+     "bread": {
+      "pairs": 0,
+      "n": 10
+     },
+     "bridge": {
+      "pairs": 0,
+      "n": 6
+     },
+     "bubble": {
+      "pairs": 0,
+      "n": 8
+     },
+     "bucket": {
+      "pairs": 0,
+      "n": 6
+     },
+     "chains": {
+      "pairs": 0,
+      "n": 10
+     },
+     "chair": {
+      "pairs": 0,
+      "n": 8
+     },
+     "coast": {
+      "pairs": 0,
+      "n": 8
+     },
+     "coat": {
+      "pairs": 0,
+      "n": 8
+     },
+     "concrete": {
+      "pairs": 0,
+      "n": 6
+     },
+     "cotton": {
+      "pairs": 0,
+      "n": 10
+     },
+     "creek": {
+      "pairs": 0,
+      "n": 8
+     },
+     "dirt": {
+      "pairs": 0,
+      "n": 10
+     },
+     "dog": {
+      "pairs": 0,
+      "n": 8
+     },
+     "dust": {
+      "pairs": 0,
+      "n": 6
+     },
+     "fan": {
+      "pairs": 0,
+      "n": 10
+     },
+     "flame": {
+      "pairs": 0,
+      "n": 4
+     },
+     "flower": {
+      "pairs": 0,
+      "n": 6
+     },
+     "forest": {
+      "pairs": 0,
+      "n": 8
+     },
+     "fruit": {
+      "pairs": 0,
+      "n": 8
+     },
+     "furniture": {
+      "pairs": 0,
+      "n": 8
+     },
+     "gemstone": {
+      "pairs": 0,
+      "n": 6
+     },
+     "ground": {
+      "pairs": 0,
+      "n": 10
+     },
+     "hat": {
+      "pairs": 0,
+      "n": 6
+     },
+     "house": {
+      "pairs": 0,
+      "n": 10
+     },
+     "jewelry": {
+      "pairs": 0,
+      "n": 6
+     },
+     "jungle": {
+      "pairs": 0,
+      "n": 6
+     },
+     "key": {
+      "pairs": 0,
+      "n": 4
+     },
+     "knife": {
+      "pairs": 0,
+      "n": 14
+     },
+     "lake": {
+      "pairs": 0,
+      "n": 10
+     },
+     "library": {
+      "pairs": 0,
+      "n": 10
+     },
+     "lightbulb": {
+      "pairs": 0,
+      "n": 12
+     },
+     "lightning": {
+      "pairs": 0,
+      "n": 4
+     },
+     "mat": {
+      "pairs": 0,
+      "n": 6
+     },
+     "palm": {
+      "pairs": 0,
+      "n": 6
+     },
+     "pants": {
+      "pairs": 0,
+      "n": 12
+     },
+     "plant": {
+      "pairs": 0,
+      "n": 12
+     },
+     "ring": {
+      "pairs": 0,
+      "n": 8
+     },
+     "rock": {
+      "pairs": 0,
+      "n": 6
+     },
+     "roots": {
+      "pairs": 0,
+      "n": 4
+     },
+     "sand": {
+      "pairs": 0,
+      "n": 8
+     },
+     "sandwich": {
+      "pairs": 0,
+      "n": 6
+     },
+     "shower": {
+      "pairs": 0,
+      "n": 8
+     },
+     "snow": {
+      "pairs": 0,
+      "n": 4
+     },
+     "steel": {
+      "pairs": 0,
+      "n": 6
+     },
+     "steps": {
+      "pairs": 0,
+      "n": 10
+     },
+     "stream": {
+      "pairs": 0,
+      "n": 10
+     },
+     "tea": {
+      "pairs": 0,
+      "n": 4
+     },
+     "tomato": {
+      "pairs": 0,
+      "n": 12
+     },
+     "tower": {
+      "pairs": 0,
+      "n": 12
+     },
+     "tree": {
+      "pairs": 0,
+      "n": 10
+     },
+     "vegetable": {
+      "pairs": 0,
+      "n": 8
+     }
+    }
+   },
+   "sentence": {
+    "hits": 582,
+    "first": 287,
+    "second": 295,
+    "pairs": 138,
+    "same": 306,
+    "reverse": 22,
+    "tie_pairs": 0,
+    "by_noun": {
+     "apple": {
+      "pairs": 4,
+      "n": 8
+     },
+     "basement": {
+      "pairs": 3,
+      "n": 6
+     },
+     "basket": {
+      "pairs": 3,
+      "n": 4
+     },
+     "bay": {
+      "pairs": 2,
+      "n": 6
+     },
+     "bed": {
+      "pairs": 2,
+      "n": 6
+     },
+     "boulder": {
+      "pairs": 3,
+      "n": 6
+     },
+     "bowl": {
+      "pairs": 1,
+      "n": 6
+     },
+     "branch": {
+      "pairs": 2,
+      "n": 8
+     },
+     "brass": {
+      "pairs": 6,
+      "n": 10
+     },
+     "bread": {
+      "pairs": 4,
+      "n": 10
+     },
+     "bridge": {
+      "pairs": 0,
+      "n": 6
+     },
+     "bubble": {
+      "pairs": 5,
+      "n": 8
+     },
+     "bucket": {
+      "pairs": 1,
+      "n": 6
+     },
+     "chains": {
+      "pairs": 2,
+      "n": 10
+     },
+     "chair": {
+      "pairs": 3,
+      "n": 8
+     },
+     "coast": {
+      "pairs": 2,
+      "n": 8
+     },
+     "coat": {
+      "pairs": 0,
+      "n": 8
+     },
+     "concrete": {
+      "pairs": 0,
+      "n": 6
+     },
+     "cotton": {
+      "pairs": 1,
+      "n": 10
+     },
+     "creek": {
+      "pairs": 2,
+      "n": 8
+     },
+     "dirt": {
+      "pairs": 1,
+      "n": 10
+     },
+     "dog": {
+      "pairs": 6,
+      "n": 8
+     },
+     "dust": {
+      "pairs": 1,
+      "n": 6
+     },
+     "fan": {
+      "pairs": 4,
+      "n": 10
+     },
+     "flame": {
+      "pairs": 1,
+      "n": 4
+     },
+     "flower": {
+      "pairs": 2,
+      "n": 6
+     },
+     "forest": {
+      "pairs": 2,
+      "n": 8
+     },
+     "fruit": {
+      "pairs": 2,
+      "n": 8
+     },
+     "furniture": {
+      "pairs": 3,
+      "n": 8
+     },
+     "gemstone": {
+      "pairs": 0,
+      "n": 6
+     },
+     "ground": {
+      "pairs": 3,
+      "n": 10
+     },
+     "hat": {
+      "pairs": 0,
+      "n": 6
+     },
+     "house": {
+      "pairs": 5,
+      "n": 10
+     },
+     "jewelry": {
+      "pairs": 2,
+      "n": 6
+     },
+     "jungle": {
+      "pairs": 1,
+      "n": 6
+     },
+     "key": {
+      "pairs": 0,
+      "n": 4
+     },
+     "knife": {
+      "pairs": 5,
+      "n": 14
+     },
+     "lake": {
+      "pairs": 4,
+      "n": 10
+     },
+     "library": {
+      "pairs": 3,
+      "n": 10
+     },
+     "lightbulb": {
+      "pairs": 1,
+      "n": 12
+     },
+     "lightning": {
+      "pairs": 1,
+      "n": 4
+     },
+     "mat": {
+      "pairs": 2,
+      "n": 6
+     },
+     "palm": {
+      "pairs": 4,
+      "n": 6
+     },
+     "pants": {
+      "pairs": 3,
+      "n": 12
+     },
+     "plant": {
+      "pairs": 2,
+      "n": 12
+     },
+     "ring": {
+      "pairs": 5,
+      "n": 8
+     },
+     "rock": {
+      "pairs": 3,
+      "n": 6
+     },
+     "roots": {
+      "pairs": 4,
+      "n": 4
+     },
+     "sand": {
+      "pairs": 3,
+      "n": 8
+     },
+     "sandwich": {
+      "pairs": 0,
+      "n": 6
+     },
+     "shower": {
+      "pairs": 1,
+      "n": 8
+     },
+     "snow": {
+      "pairs": 0,
+      "n": 4
+     },
+     "steel": {
+      "pairs": 1,
+      "n": 6
+     },
+     "steps": {
+      "pairs": 3,
+      "n": 10
+     },
+     "stream": {
+      "pairs": 1,
+      "n": 10
+     },
+     "tea": {
+      "pairs": 1,
+      "n": 4
+     },
+     "tomato": {
+      "pairs": 4,
+      "n": 12
+     },
+     "tower": {
+      "pairs": 2,
+      "n": 12
+     },
+     "tree": {
+      "pairs": 4,
+      "n": 10
+     },
+     "vegetable": {
+      "pairs": 2,
+      "n": 8
+     }
+    }
+   },
+   "sentence_prefix": {
+    "hits": 602,
+    "first": 296,
+    "second": 306,
+    "pairs": 153,
+    "same": 296,
+    "reverse": 17,
+    "tie_pairs": 0,
+    "by_noun": {
+     "apple": {
+      "pairs": 6,
+      "n": 8
+     },
+     "basement": {
+      "pairs": 1,
+      "n": 6
+     },
+     "basket": {
+      "pairs": 3,
+      "n": 4
+     },
+     "bay": {
+      "pairs": 1,
+      "n": 6
+     },
+     "bed": {
+      "pairs": 2,
+      "n": 6
+     },
+     "boulder": {
+      "pairs": 2,
+      "n": 6
+     },
+     "bowl": {
+      "pairs": 3,
+      "n": 6
+     },
+     "branch": {
+      "pairs": 1,
+      "n": 8
+     },
+     "brass": {
+      "pairs": 4,
+      "n": 10
+     },
+     "bread": {
+      "pairs": 3,
+      "n": 10
+     },
+     "bridge": {
+      "pairs": 1,
+      "n": 6
+     },
+     "bubble": {
+      "pairs": 3,
+      "n": 8
+     },
+     "bucket": {
+      "pairs": 2,
+      "n": 6
+     },
+     "chains": {
+      "pairs": 2,
+      "n": 10
+     },
+     "chair": {
+      "pairs": 5,
+      "n": 8
+     },
+     "coast": {
+      "pairs": 4,
+      "n": 8
+     },
+     "coat": {
+      "pairs": 0,
+      "n": 8
+     },
+     "concrete": {
+      "pairs": 1,
+      "n": 6
+     },
+     "cotton": {
+      "pairs": 0,
+      "n": 10
+     },
+     "creek": {
+      "pairs": 2,
+      "n": 8
+     },
+     "dirt": {
+      "pairs": 1,
+      "n": 10
+     },
+     "dog": {
+      "pairs": 7,
+      "n": 8
+     },
+     "dust": {
+      "pairs": 2,
+      "n": 6
+     },
+     "fan": {
+      "pairs": 7,
+      "n": 10
+     },
+     "flame": {
+      "pairs": 2,
+      "n": 4
+     },
+     "flower": {
+      "pairs": 3,
+      "n": 6
+     },
+     "forest": {
+      "pairs": 3,
+      "n": 8
+     },
+     "fruit": {
+      "pairs": 5,
+      "n": 8
+     },
+     "furniture": {
+      "pairs": 5,
+      "n": 8
+     },
+     "gemstone": {
+      "pairs": 0,
+      "n": 6
+     },
+     "ground": {
+      "pairs": 5,
+      "n": 10
+     },
+     "hat": {
+      "pairs": 2,
+      "n": 6
+     },
+     "house": {
+      "pairs": 4,
+      "n": 10
+     },
+     "jewelry": {
+      "pairs": 4,
+      "n": 6
+     },
+     "jungle": {
+      "pairs": 2,
+      "n": 6
+     },
+     "key": {
+      "pairs": 0,
+      "n": 4
+     },
+     "knife": {
+      "pairs": 4,
+      "n": 14
+     },
+     "lake": {
+      "pairs": 3,
+      "n": 10
+     },
+     "library": {
+      "pairs": 2,
+      "n": 10
+     },
+     "lightbulb": {
+      "pairs": 2,
+      "n": 12
+     },
+     "lightning": {
+      "pairs": 1,
+      "n": 4
+     },
+     "mat": {
+      "pairs": 2,
+      "n": 6
+     },
+     "palm": {
+      "pairs": 5,
+      "n": 6
+     },
+     "pants": {
+      "pairs": 5,
+      "n": 12
+     },
+     "plant": {
+      "pairs": 4,
+      "n": 12
+     },
+     "ring": {
+      "pairs": 3,
+      "n": 8
+     },
+     "rock": {
+      "pairs": 3,
+      "n": 6
+     },
+     "roots": {
+      "pairs": 2,
+      "n": 4
+     },
+     "sand": {
+      "pairs": 3,
+      "n": 8
+     },
+     "sandwich": {
+      "pairs": 1,
+      "n": 6
+     },
+     "shower": {
+      "pairs": 0,
+      "n": 8
+     },
+     "snow": {
+      "pairs": 0,
+      "n": 4
+     },
+     "steel": {
+      "pairs": 2,
+      "n": 6
+     },
+     "steps": {
+      "pairs": 3,
+      "n": 10
+     },
+     "stream": {
+      "pairs": 3,
+      "n": 10
+     },
+     "tea": {
+      "pairs": 1,
+      "n": 4
+     },
+     "tomato": {
+      "pairs": 3,
+      "n": 12
+     },
+     "tower": {
+      "pairs": 1,
+      "n": 12
+     },
+     "tree": {
+      "pairs": 2,
+      "n": 10
+     },
+     "vegetable": {
+      "pairs": 0,
+      "n": 8
+     }
+    }
+   },
+   "h_keep": {
+    "hits": 466,
+    "first": 255,
+    "second": 211,
+    "pairs": 0,
+    "same": 466,
+    "reverse": 0,
+    "tie_pairs": 0,
+    "by_noun": {
+     "apple": {
+      "pairs": 0,
+      "n": 8
+     },
+     "basement": {
+      "pairs": 0,
+      "n": 6
+     },
+     "basket": {
+      "pairs": 0,
+      "n": 4
+     },
+     "bay": {
+      "pairs": 0,
+      "n": 6
+     },
+     "bed": {
+      "pairs": 0,
+      "n": 6
+     },
+     "boulder": {
+      "pairs": 0,
+      "n": 6
+     },
+     "bowl": {
+      "pairs": 0,
+      "n": 6
+     },
+     "branch": {
+      "pairs": 0,
+      "n": 8
+     },
+     "brass": {
+      "pairs": 0,
+      "n": 10
+     },
+     "bread": {
+      "pairs": 0,
+      "n": 10
+     },
+     "bridge": {
+      "pairs": 0,
+      "n": 6
+     },
+     "bubble": {
+      "pairs": 0,
+      "n": 8
+     },
+     "bucket": {
+      "pairs": 0,
+      "n": 6
+     },
+     "chains": {
+      "pairs": 0,
+      "n": 10
+     },
+     "chair": {
+      "pairs": 0,
+      "n": 8
+     },
+     "coast": {
+      "pairs": 0,
+      "n": 8
+     },
+     "coat": {
+      "pairs": 0,
+      "n": 8
+     },
+     "concrete": {
+      "pairs": 0,
+      "n": 6
+     },
+     "cotton": {
+      "pairs": 0,
+      "n": 10
+     },
+     "creek": {
+      "pairs": 0,
+      "n": 8
+     },
+     "dirt": {
+      "pairs": 0,
+      "n": 10
+     },
+     "dog": {
+      "pairs": 0,
+      "n": 8
+     },
+     "dust": {
+      "pairs": 0,
+      "n": 6
+     },
+     "fan": {
+      "pairs": 0,
+      "n": 10
+     },
+     "flame": {
+      "pairs": 0,
+      "n": 4
+     },
+     "flower": {
+      "pairs": 0,
+      "n": 6
+     },
+     "forest": {
+      "pairs": 0,
+      "n": 8
+     },
+     "fruit": {
+      "pairs": 0,
+      "n": 8
+     },
+     "furniture": {
+      "pairs": 0,
+      "n": 8
+     },
+     "gemstone": {
+      "pairs": 0,
+      "n": 6
+     },
+     "ground": {
+      "pairs": 0,
+      "n": 10
+     },
+     "hat": {
+      "pairs": 0,
+      "n": 6
+     },
+     "house": {
+      "pairs": 0,
+      "n": 10
+     },
+     "jewelry": {
+      "pairs": 0,
+      "n": 6
+     },
+     "jungle": {
+      "pairs": 0,
+      "n": 6
+     },
+     "key": {
+      "pairs": 0,
+      "n": 4
+     },
+     "knife": {
+      "pairs": 0,
+      "n": 14
+     },
+     "lake": {
+      "pairs": 0,
+      "n": 10
+     },
+     "library": {
+      "pairs": 0,
+      "n": 10
+     },
+     "lightbulb": {
+      "pairs": 0,
+      "n": 12
+     },
+     "lightning": {
+      "pairs": 0,
+      "n": 4
+     },
+     "mat": {
+      "pairs": 0,
+      "n": 6
+     },
+     "palm": {
+      "pairs": 0,
+      "n": 6
+     },
+     "pants": {
+      "pairs": 0,
+      "n": 12
+     },
+     "plant": {
+      "pairs": 0,
+      "n": 12
+     },
+     "ring": {
+      "pairs": 0,
+      "n": 8
+     },
+     "rock": {
+      "pairs": 0,
+      "n": 6
+     },
+     "roots": {
+      "pairs": 0,
+      "n": 4
+     },
+     "sand": {
+      "pairs": 0,
+      "n": 8
+     },
+     "sandwich": {
+      "pairs": 0,
+      "n": 6
+     },
+     "shower": {
+      "pairs": 0,
+      "n": 8
+     },
+     "snow": {
+      "pairs": 0,
+      "n": 4
+     },
+     "steel": {
+      "pairs": 0,
+      "n": 6
+     },
+     "steps": {
+      "pairs": 0,
+      "n": 10
+     },
+     "stream": {
+      "pairs": 0,
+      "n": 10
+     },
+     "tea": {
+      "pairs": 0,
+      "n": 4
+     },
+     "tomato": {
+      "pairs": 0,
+      "n": 12
+     },
+     "tower": {
+      "pairs": 0,
+      "n": 12
+     },
+     "tree": {
+      "pairs": 0,
+      "n": 10
+     },
+     "vegetable": {
+      "pairs": 0,
+      "n": 8
+     }
+    }
+   },
+   "value_clip": {
+    "hits": 623,
+    "first": 302,
+    "second": 321,
+    "pairs": 179,
+    "same": 265,
+    "reverse": 22,
+    "tie_pairs": 0,
+    "by_noun": {
+     "apple": {
+      "pairs": 7,
+      "n": 8
+     },
+     "basement": {
+      "pairs": 0,
+      "n": 6
+     },
+     "basket": {
+      "pairs": 4,
+      "n": 4
+     },
+     "bay": {
+      "pairs": 1,
+      "n": 6
+     },
+     "bed": {
+      "pairs": 4,
+      "n": 6
+     },
+     "boulder": {
+      "pairs": 3,
+      "n": 6
+     },
+     "bowl": {
+      "pairs": 5,
+      "n": 6
+     },
+     "branch": {
+      "pairs": 1,
+      "n": 8
+     },
+     "brass": {
+      "pairs": 7,
+      "n": 10
+     },
+     "bread": {
+      "pairs": 3,
+      "n": 10
+     },
+     "bridge": {
+      "pairs": 2,
+      "n": 6
+     },
+     "bubble": {
+      "pairs": 2,
+      "n": 8
+     },
+     "bucket": {
+      "pairs": 2,
+      "n": 6
+     },
+     "chains": {
+      "pairs": 8,
+      "n": 10
+     },
+     "chair": {
+      "pairs": 4,
+      "n": 8
+     },
+     "coast": {
+      "pairs": 3,
+      "n": 8
+     },
+     "coat": {
+      "pairs": 2,
+      "n": 8
+     },
+     "concrete": {
+      "pairs": 2,
+      "n": 6
+     },
+     "cotton": {
+      "pairs": 2,
+      "n": 10
+     },
+     "creek": {
+      "pairs": 1,
+      "n": 8
+     },
+     "dirt": {
+      "pairs": 0,
+      "n": 10
+     },
+     "dog": {
+      "pairs": 6,
+      "n": 8
+     },
+     "dust": {
+      "pairs": 2,
+      "n": 6
+     },
+     "fan": {
+      "pairs": 6,
+      "n": 10
+     },
+     "flame": {
+      "pairs": 0,
+      "n": 4
+     },
+     "flower": {
+      "pairs": 3,
+      "n": 6
+     },
+     "forest": {
+      "pairs": 2,
+      "n": 8
+     },
+     "fruit": {
+      "pairs": 7,
+      "n": 8
+     },
+     "furniture": {
+      "pairs": 5,
+      "n": 8
+     },
+     "gemstone": {
+      "pairs": 0,
+      "n": 6
+     },
+     "ground": {
+      "pairs": 4,
+      "n": 10
+     },
+     "hat": {
+      "pairs": 2,
+      "n": 6
+     },
+     "house": {
+      "pairs": 1,
+      "n": 10
+     },
+     "jewelry": {
+      "pairs": 4,
+      "n": 6
+     },
+     "jungle": {
+      "pairs": 1,
+      "n": 6
+     },
+     "key": {
+      "pairs": 1,
+      "n": 4
+     },
+     "knife": {
+      "pairs": 6,
+      "n": 14
+     },
+     "lake": {
+      "pairs": 5,
+      "n": 10
+     },
+     "library": {
+      "pairs": 6,
+      "n": 10
+     },
+     "lightbulb": {
+      "pairs": 3,
+      "n": 12
+     },
+     "lightning": {
+      "pairs": 3,
+      "n": 4
+     },
+     "mat": {
+      "pairs": 1,
+      "n": 6
+     },
+     "palm": {
+      "pairs": 5,
+      "n": 6
+     },
+     "pants": {
+      "pairs": 3,
+      "n": 12
+     },
+     "plant": {
+      "pairs": 6,
+      "n": 12
+     },
+     "ring": {
+      "pairs": 5,
+      "n": 8
+     },
+     "rock": {
+      "pairs": 3,
+      "n": 6
+     },
+     "roots": {
+      "pairs": 1,
+      "n": 4
+     },
+     "sand": {
+      "pairs": 3,
+      "n": 8
+     },
+     "sandwich": {
+      "pairs": 2,
+      "n": 6
+     },
+     "shower": {
+      "pairs": 1,
+      "n": 8
+     },
+     "snow": {
+      "pairs": 1,
+      "n": 4
+     },
+     "steel": {
+      "pairs": 2,
+      "n": 6
+     },
+     "steps": {
+      "pairs": 2,
+      "n": 10
+     },
+     "stream": {
+      "pairs": 4,
+      "n": 10
+     },
+     "tea": {
+      "pairs": 2,
+      "n": 4
+     },
+     "tomato": {
+      "pairs": 2,
+      "n": 12
+     },
+     "tower": {
+      "pairs": 2,
+      "n": 12
+     },
+     "tree": {
+      "pairs": 4,
+      "n": 10
+     },
+     "vegetable": {
+      "pairs": 0,
+      "n": 8
+     }
+    }
+   },
+   "value_qa": {
+    "hits": 707,
+    "first": 348,
+    "second": 359,
+    "pairs": 264,
+    "same": 179,
+    "reverse": 23,
+    "tie_pairs": 0,
+    "by_noun": {
+     "apple": {
+      "pairs": 8,
+      "n": 8
+     },
+     "basement": {
+      "pairs": 3,
+      "n": 6
+     },
+     "basket": {
+      "pairs": 3,
+      "n": 4
+     },
+     "bay": {
+      "pairs": 4,
+      "n": 6
+     },
+     "bed": {
+      "pairs": 6,
+      "n": 6
+     },
+     "boulder": {
+      "pairs": 4,
+      "n": 6
+     },
+     "bowl": {
+      "pairs": 5,
+      "n": 6
+     },
+     "branch": {
+      "pairs": 6,
+      "n": 8
+     },
+     "brass": {
+      "pairs": 10,
+      "n": 10
+     },
+     "bread": {
+      "pairs": 6,
+      "n": 10
+     },
+     "bridge": {
+      "pairs": 6,
+      "n": 6
+     },
+     "bubble": {
+      "pairs": 5,
+      "n": 8
+     },
+     "bucket": {
+      "pairs": 1,
+      "n": 6
+     },
+     "chains": {
+      "pairs": 8,
+      "n": 10
+     },
+     "chair": {
+      "pairs": 4,
+      "n": 8
+     },
+     "coast": {
+      "pairs": 3,
+      "n": 8
+     },
+     "coat": {
+      "pairs": 3,
+      "n": 8
+     },
+     "concrete": {
+      "pairs": 3,
+      "n": 6
+     },
+     "cotton": {
+      "pairs": 6,
+      "n": 10
+     },
+     "creek": {
+      "pairs": 4,
+      "n": 8
+     },
+     "dirt": {
+      "pairs": 3,
+      "n": 10
+     },
+     "dog": {
+      "pairs": 4,
+      "n": 8
+     },
+     "dust": {
+      "pairs": 4,
+      "n": 6
+     },
+     "fan": {
+      "pairs": 6,
+      "n": 10
+     },
+     "flame": {
+      "pairs": 0,
+      "n": 4
+     },
+     "flower": {
+      "pairs": 2,
+      "n": 6
+     },
+     "forest": {
+      "pairs": 5,
+      "n": 8
+     },
+     "fruit": {
+      "pairs": 7,
+      "n": 8
+     },
+     "furniture": {
+      "pairs": 2,
+      "n": 8
+     },
+     "gemstone": {
+      "pairs": 1,
+      "n": 6
+     },
+     "ground": {
+      "pairs": 5,
+      "n": 10
+     },
+     "hat": {
+      "pairs": 1,
+      "n": 6
+     },
+     "house": {
+      "pairs": 5,
+      "n": 10
+     },
+     "jewelry": {
+      "pairs": 1,
+      "n": 6
+     },
+     "jungle": {
+      "pairs": 1,
+      "n": 6
+     },
+     "key": {
+      "pairs": 3,
+      "n": 4
+     },
+     "knife": {
+      "pairs": 5,
+      "n": 14
+     },
+     "lake": {
+      "pairs": 7,
+      "n": 10
+     },
+     "library": {
+      "pairs": 5,
+      "n": 10
+     },
+     "lightbulb": {
+      "pairs": 5,
+      "n": 12
+     },
+     "lightning": {
+      "pairs": 2,
+      "n": 4
+     },
+     "mat": {
+      "pairs": 3,
+      "n": 6
+     },
+     "palm": {
+      "pairs": 6,
+      "n": 6
+     },
+     "pants": {
+      "pairs": 6,
+      "n": 12
+     },
+     "plant": {
+      "pairs": 7,
+      "n": 12
+     },
+     "ring": {
+      "pairs": 5,
+      "n": 8
+     },
+     "rock": {
+      "pairs": 3,
+      "n": 6
+     },
+     "roots": {
+      "pairs": 4,
+      "n": 4
+     },
+     "sand": {
+      "pairs": 3,
+      "n": 8
+     },
+     "sandwich": {
+      "pairs": 2,
+      "n": 6
+     },
+     "shower": {
+      "pairs": 4,
+      "n": 8
+     },
+     "snow": {
+      "pairs": 2,
+      "n": 4
+     },
+     "steel": {
+      "pairs": 4,
+      "n": 6
+     },
+     "steps": {
+      "pairs": 6,
+      "n": 10
+     },
+     "stream": {
+      "pairs": 7,
+      "n": 10
+     },
+     "tea": {
+      "pairs": 3,
+      "n": 4
+     },
+     "tomato": {
+      "pairs": 9,
+      "n": 12
+     },
+     "tower": {
+      "pairs": 7,
+      "n": 12
+     },
+     "tree": {
+      "pairs": 9,
+      "n": 10
+     },
+     "vegetable": {
+      "pairs": 2,
+      "n": 8
+     }
+    }
+   },
+   "target_fixed": {
+    "hits": 681,
+    "first": 336,
+    "second": 345,
+    "pairs": 232,
+    "same": 217,
+    "reverse": 17,
+    "tie_pairs": 0,
+    "by_noun": {
+     "apple": {
+      "pairs": 8,
+      "n": 8
+     },
+     "basement": {
+      "pairs": 2,
+      "n": 6
+     },
+     "basket": {
+      "pairs": 4,
+      "n": 4
+     },
+     "bay": {
+      "pairs": 2,
+      "n": 6
+     },
+     "bed": {
+      "pairs": 5,
+      "n": 6
+     },
+     "boulder": {
+      "pairs": 3,
+      "n": 6
+     },
+     "bowl": {
+      "pairs": 5,
+      "n": 6
+     },
+     "branch": {
+      "pairs": 3,
+      "n": 8
+     },
+     "brass": {
+      "pairs": 10,
+      "n": 10
+     },
+     "bread": {
+      "pairs": 5,
+      "n": 10
+     },
+     "bridge": {
+      "pairs": 5,
+      "n": 6
+     },
+     "bubble": {
+      "pairs": 4,
+      "n": 8
+     },
+     "bucket": {
+      "pairs": 1,
+      "n": 6
+     },
+     "chains": {
+      "pairs": 8,
+      "n": 10
+     },
+     "chair": {
+      "pairs": 5,
+      "n": 8
+     },
+     "coast": {
+      "pairs": 4,
+      "n": 8
+     },
+     "coat": {
+      "pairs": 3,
+      "n": 8
+     },
+     "concrete": {
+      "pairs": 3,
+      "n": 6
+     },
+     "cotton": {
+      "pairs": 3,
+      "n": 10
+     },
+     "creek": {
+      "pairs": 3,
+      "n": 8
+     },
+     "dirt": {
+      "pairs": 1,
+      "n": 10
+     },
+     "dog": {
+      "pairs": 6,
+      "n": 8
+     },
+     "dust": {
+      "pairs": 2,
+      "n": 6
+     },
+     "fan": {
+      "pairs": 6,
+      "n": 10
+     },
+     "flame": {
+      "pairs": 0,
+      "n": 4
+     },
+     "flower": {
+      "pairs": 2,
+      "n": 6
+     },
+     "forest": {
+      "pairs": 4,
+      "n": 8
+     },
+     "fruit": {
+      "pairs": 7,
+      "n": 8
+     },
+     "furniture": {
+      "pairs": 5,
+      "n": 8
+     },
+     "gemstone": {
+      "pairs": 0,
+      "n": 6
+     },
+     "ground": {
+      "pairs": 4,
+      "n": 10
+     },
+     "hat": {
+      "pairs": 2,
+      "n": 6
+     },
+     "house": {
+      "pairs": 5,
+      "n": 10
+     },
+     "jewelry": {
+      "pairs": 3,
+      "n": 6
+     },
+     "jungle": {
+      "pairs": 1,
+      "n": 6
+     },
+     "key": {
+      "pairs": 1,
+      "n": 4
+     },
+     "knife": {
+      "pairs": 9,
+      "n": 14
+     },
+     "lake": {
+      "pairs": 6,
+      "n": 10
+     },
+     "library": {
+      "pairs": 7,
+      "n": 10
+     },
+     "lightbulb": {
+      "pairs": 4,
+      "n": 12
+     },
+     "lightning": {
+      "pairs": 3,
+      "n": 4
+     },
+     "mat": {
+      "pairs": 1,
+      "n": 6
+     },
+     "palm": {
+      "pairs": 6,
+      "n": 6
+     },
+     "pants": {
+      "pairs": 4,
+      "n": 12
+     },
+     "plant": {
+      "pairs": 6,
+      "n": 12
+     },
+     "ring": {
+      "pairs": 5,
+      "n": 8
+     },
+     "rock": {
+      "pairs": 3,
+      "n": 6
+     },
+     "roots": {
+      "pairs": 4,
+      "n": 4
+     },
+     "sand": {
+      "pairs": 4,
+      "n": 8
+     },
+     "sandwich": {
+      "pairs": 2,
+      "n": 6
+     },
+     "shower": {
+      "pairs": 2,
+      "n": 8
+     },
+     "snow": {
+      "pairs": 1,
+      "n": 4
+     },
+     "steel": {
+      "pairs": 2,
+      "n": 6
+     },
+     "steps": {
+      "pairs": 3,
+      "n": 10
+     },
+     "stream": {
+      "pairs": 4,
+      "n": 10
+     },
+     "tea": {
+      "pairs": 2,
+      "n": 4
+     },
+     "tomato": {
+      "pairs": 4,
+      "n": 12
+     },
+     "tower": {
+      "pairs": 7,
+      "n": 12
+     },
+     "tree": {
+      "pairs": 8,
+      "n": 10
+     },
+     "vegetable": {
+      "pairs": 0,
+      "n": 8
+     }
+    }
+   },
+   "target_fit": {
+    "hits": 699,
+    "first": 350,
+    "second": 349,
+    "pairs": 251,
+    "same": 197,
+    "reverse": 18,
+    "tie_pairs": 0,
+    "by_noun": {
+     "apple": {
+      "pairs": 8,
+      "n": 8
+     },
+     "basement": {
+      "pairs": 3,
+      "n": 6
+     },
+     "basket": {
+      "pairs": 4,
+      "n": 4
+     },
+     "bay": {
+      "pairs": 4,
+      "n": 6
+     },
+     "bed": {
+      "pairs": 6,
+      "n": 6
+     },
+     "boulder": {
+      "pairs": 4,
+      "n": 6
+     },
+     "bowl": {
+      "pairs": 6,
+      "n": 6
+     },
+     "branch": {
+      "pairs": 6,
+      "n": 8
+     },
+     "brass": {
+      "pairs": 10,
+      "n": 10
+     },
+     "bread": {
+      "pairs": 5,
+      "n": 10
+     },
+     "bridge": {
+      "pairs": 5,
+      "n": 6
+     },
+     "bubble": {
+      "pairs": 4,
+      "n": 8
+     },
+     "bucket": {
+      "pairs": 1,
+      "n": 6
+     },
+     "chains": {
+      "pairs": 8,
+      "n": 10
+     },
+     "chair": {
+      "pairs": 6,
+      "n": 8
+     },
+     "coast": {
+      "pairs": 4,
+      "n": 8
+     },
+     "coat": {
+      "pairs": 3,
+      "n": 8
+     },
+     "concrete": {
+      "pairs": 3,
+      "n": 6
+     },
+     "cotton": {
+      "pairs": 3,
+      "n": 10
+     },
+     "creek": {
+      "pairs": 3,
+      "n": 8
+     },
+     "dirt": {
+      "pairs": 1,
+      "n": 10
+     },
+     "dog": {
+      "pairs": 7,
+      "n": 8
+     },
+     "dust": {
+      "pairs": 2,
+      "n": 6
+     },
+     "fan": {
+      "pairs": 6,
+      "n": 10
+     },
+     "flame": {
+      "pairs": 0,
+      "n": 4
+     },
+     "flower": {
+      "pairs": 2,
+      "n": 6
+     },
+     "forest": {
+      "pairs": 5,
+      "n": 8
+     },
+     "fruit": {
+      "pairs": 7,
+      "n": 8
+     },
+     "furniture": {
+      "pairs": 4,
+      "n": 8
+     },
+     "gemstone": {
+      "pairs": 0,
+      "n": 6
+     },
+     "ground": {
+      "pairs": 5,
+      "n": 10
+     },
+     "hat": {
+      "pairs": 1,
+      "n": 6
+     },
+     "house": {
+      "pairs": 6,
+      "n": 10
+     },
+     "jewelry": {
+      "pairs": 2,
+      "n": 6
+     },
+     "jungle": {
+      "pairs": 1,
+      "n": 6
+     },
+     "key": {
+      "pairs": 1,
+      "n": 4
+     },
+     "knife": {
+      "pairs": 8,
+      "n": 14
+     },
+     "lake": {
+      "pairs": 6,
+      "n": 10
+     },
+     "library": {
+      "pairs": 7,
+      "n": 10
+     },
+     "lightbulb": {
+      "pairs": 3,
+      "n": 12
+     },
+     "lightning": {
+      "pairs": 3,
+      "n": 4
+     },
+     "mat": {
+      "pairs": 2,
+      "n": 6
+     },
+     "palm": {
+      "pairs": 6,
+      "n": 6
+     },
+     "pants": {
+      "pairs": 4,
+      "n": 12
+     },
+     "plant": {
+      "pairs": 5,
+      "n": 12
+     },
+     "ring": {
+      "pairs": 4,
+      "n": 8
+     },
+     "rock": {
+      "pairs": 3,
+      "n": 6
+     },
+     "roots": {
+      "pairs": 4,
+      "n": 4
+     },
+     "sand": {
+      "pairs": 4,
+      "n": 8
+     },
+     "sandwich": {
+      "pairs": 2,
+      "n": 6
+     },
+     "shower": {
+      "pairs": 2,
+      "n": 8
+     },
+     "snow": {
+      "pairs": 2,
+      "n": 4
+     },
+     "steel": {
+      "pairs": 2,
+      "n": 6
+     },
+     "steps": {
+      "pairs": 7,
+      "n": 10
+     },
+     "stream": {
+      "pairs": 5,
+      "n": 10
+     },
+     "tea": {
+      "pairs": 2,
+      "n": 4
+     },
+     "tomato": {
+      "pairs": 6,
+      "n": 12
+     },
+     "tower": {
+      "pairs": 8,
+      "n": 12
+     },
+     "tree": {
+      "pairs": 9,
+      "n": 10
+     },
+     "vegetable": {
+      "pairs": 1,
+      "n": 8
+     }
+    }
+   },
+   "no_keep": {
+    "hits": 699,
+    "first": 350,
+    "second": 349,
+    "pairs": 251,
+    "same": 197,
+    "reverse": 18,
+    "tie_pairs": 0,
+    "by_noun": {
+     "apple": {
+      "pairs": 8,
+      "n": 8
+     },
+     "basement": {
+      "pairs": 3,
+      "n": 6
+     },
+     "basket": {
+      "pairs": 4,
+      "n": 4
+     },
+     "bay": {
+      "pairs": 4,
+      "n": 6
+     },
+     "bed": {
+      "pairs": 6,
+      "n": 6
+     },
+     "boulder": {
+      "pairs": 4,
+      "n": 6
+     },
+     "bowl": {
+      "pairs": 6,
+      "n": 6
+     },
+     "branch": {
+      "pairs": 6,
+      "n": 8
+     },
+     "brass": {
+      "pairs": 10,
+      "n": 10
+     },
+     "bread": {
+      "pairs": 5,
+      "n": 10
+     },
+     "bridge": {
+      "pairs": 5,
+      "n": 6
+     },
+     "bubble": {
+      "pairs": 4,
+      "n": 8
+     },
+     "bucket": {
+      "pairs": 1,
+      "n": 6
+     },
+     "chains": {
+      "pairs": 8,
+      "n": 10
+     },
+     "chair": {
+      "pairs": 6,
+      "n": 8
+     },
+     "coast": {
+      "pairs": 4,
+      "n": 8
+     },
+     "coat": {
+      "pairs": 3,
+      "n": 8
+     },
+     "concrete": {
+      "pairs": 3,
+      "n": 6
+     },
+     "cotton": {
+      "pairs": 3,
+      "n": 10
+     },
+     "creek": {
+      "pairs": 3,
+      "n": 8
+     },
+     "dirt": {
+      "pairs": 1,
+      "n": 10
+     },
+     "dog": {
+      "pairs": 7,
+      "n": 8
+     },
+     "dust": {
+      "pairs": 2,
+      "n": 6
+     },
+     "fan": {
+      "pairs": 6,
+      "n": 10
+     },
+     "flame": {
+      "pairs": 0,
+      "n": 4
+     },
+     "flower": {
+      "pairs": 2,
+      "n": 6
+     },
+     "forest": {
+      "pairs": 5,
+      "n": 8
+     },
+     "fruit": {
+      "pairs": 7,
+      "n": 8
+     },
+     "furniture": {
+      "pairs": 4,
+      "n": 8
+     },
+     "gemstone": {
+      "pairs": 0,
+      "n": 6
+     },
+     "ground": {
+      "pairs": 5,
+      "n": 10
+     },
+     "hat": {
+      "pairs": 1,
+      "n": 6
+     },
+     "house": {
+      "pairs": 6,
+      "n": 10
+     },
+     "jewelry": {
+      "pairs": 2,
+      "n": 6
+     },
+     "jungle": {
+      "pairs": 1,
+      "n": 6
+     },
+     "key": {
+      "pairs": 1,
+      "n": 4
+     },
+     "knife": {
+      "pairs": 8,
+      "n": 14
+     },
+     "lake": {
+      "pairs": 6,
+      "n": 10
+     },
+     "library": {
+      "pairs": 7,
+      "n": 10
+     },
+     "lightbulb": {
+      "pairs": 3,
+      "n": 12
+     },
+     "lightning": {
+      "pairs": 3,
+      "n": 4
+     },
+     "mat": {
+      "pairs": 2,
+      "n": 6
+     },
+     "palm": {
+      "pairs": 6,
+      "n": 6
+     },
+     "pants": {
+      "pairs": 4,
+      "n": 12
+     },
+     "plant": {
+      "pairs": 5,
+      "n": 12
+     },
+     "ring": {
+      "pairs": 4,
+      "n": 8
+     },
+     "rock": {
+      "pairs": 3,
+      "n": 6
+     },
+     "roots": {
+      "pairs": 4,
+      "n": 4
+     },
+     "sand": {
+      "pairs": 4,
+      "n": 8
+     },
+     "sandwich": {
+      "pairs": 2,
+      "n": 6
+     },
+     "shower": {
+      "pairs": 2,
+      "n": 8
+     },
+     "snow": {
+      "pairs": 2,
+      "n": 4
+     },
+     "steel": {
+      "pairs": 2,
+      "n": 6
+     },
+     "steps": {
+      "pairs": 7,
+      "n": 10
+     },
+     "stream": {
+      "pairs": 5,
+      "n": 10
+     },
+     "tea": {
+      "pairs": 2,
+      "n": 4
+     },
+     "tomato": {
+      "pairs": 6,
+      "n": 12
+     },
+     "tower": {
+      "pairs": 8,
+      "n": 12
+     },
+     "tree": {
+      "pairs": 9,
+      "n": 10
+     },
+     "vegetable": {
+      "pairs": 1,
+      "n": 8
+     }
+    }
+   },
+   "keep_fixed": {
+    "hits": 651,
+    "first": 329,
+    "second": 322,
+    "pairs": 197,
+    "same": 257,
+    "reverse": 12,
+    "tie_pairs": 0,
+    "by_noun": {
+     "apple": {
+      "pairs": 7,
+      "n": 8
+     },
+     "basement": {
+      "pairs": 1,
+      "n": 6
+     },
+     "basket": {
+      "pairs": 3,
+      "n": 4
+     },
+     "bay": {
+      "pairs": 0,
+      "n": 6
+     },
+     "bed": {
+      "pairs": 5,
+      "n": 6
+     },
+     "boulder": {
+      "pairs": 4,
+      "n": 6
+     },
+     "bowl": {
+      "pairs": 4,
+      "n": 6
+     },
+     "branch": {
+      "pairs": 3,
+      "n": 8
+     },
+     "brass": {
+      "pairs": 9,
+      "n": 10
+     },
+     "bread": {
+      "pairs": 4,
+      "n": 10
+     },
+     "bridge": {
+      "pairs": 4,
+      "n": 6
+     },
+     "bubble": {
+      "pairs": 4,
+      "n": 8
+     },
+     "bucket": {
+      "pairs": 1,
+      "n": 6
+     },
+     "chains": {
+      "pairs": 6,
+      "n": 10
+     },
+     "chair": {
+      "pairs": 4,
+      "n": 8
+     },
+     "coast": {
+      "pairs": 3,
+      "n": 8
+     },
+     "coat": {
+      "pairs": 1,
+      "n": 8
+     },
+     "concrete": {
+      "pairs": 3,
+      "n": 6
+     },
+     "cotton": {
+      "pairs": 4,
+      "n": 10
+     },
+     "creek": {
+      "pairs": 2,
+      "n": 8
+     },
+     "dirt": {
+      "pairs": 1,
+      "n": 10
+     },
+     "dog": {
+      "pairs": 6,
+      "n": 8
+     },
+     "dust": {
+      "pairs": 2,
+      "n": 6
+     },
+     "fan": {
+      "pairs": 5,
+      "n": 10
+     },
+     "flame": {
+      "pairs": 1,
+      "n": 4
+     },
+     "flower": {
+      "pairs": 3,
+      "n": 6
+     },
+     "forest": {
+      "pairs": 5,
+      "n": 8
+     },
+     "fruit": {
+      "pairs": 7,
+      "n": 8
+     },
+     "furniture": {
+      "pairs": 3,
+      "n": 8
+     },
+     "gemstone": {
+      "pairs": 0,
+      "n": 6
+     },
+     "ground": {
+      "pairs": 4,
+      "n": 10
+     },
+     "hat": {
+      "pairs": 1,
+      "n": 6
+     },
+     "house": {
+      "pairs": 5,
+      "n": 10
+     },
+     "jewelry": {
+      "pairs": 2,
+      "n": 6
+     },
+     "jungle": {
+      "pairs": 1,
+      "n": 6
+     },
+     "key": {
+      "pairs": 1,
+      "n": 4
+     },
+     "knife": {
+      "pairs": 6,
+      "n": 14
+     },
+     "lake": {
+      "pairs": 3,
+      "n": 10
+     },
+     "library": {
+      "pairs": 6,
+      "n": 10
+     },
+     "lightbulb": {
+      "pairs": 5,
+      "n": 12
+     },
+     "lightning": {
+      "pairs": 1,
+      "n": 4
+     },
+     "mat": {
+      "pairs": 2,
+      "n": 6
+     },
+     "palm": {
+      "pairs": 5,
+      "n": 6
+     },
+     "pants": {
+      "pairs": 5,
+      "n": 12
+     },
+     "plant": {
+      "pairs": 5,
+      "n": 12
+     },
+     "ring": {
+      "pairs": 4,
+      "n": 8
+     },
+     "rock": {
+      "pairs": 2,
+      "n": 6
+     },
+     "roots": {
+      "pairs": 3,
+      "n": 4
+     },
+     "sand": {
+      "pairs": 4,
+      "n": 8
+     },
+     "sandwich": {
+      "pairs": 0,
+      "n": 6
+     },
+     "shower": {
+      "pairs": 2,
+      "n": 8
+     },
+     "snow": {
+      "pairs": 1,
+      "n": 4
+     },
+     "steel": {
+      "pairs": 1,
+      "n": 6
+     },
+     "steps": {
+      "pairs": 3,
+      "n": 10
+     },
+     "stream": {
+      "pairs": 4,
+      "n": 10
+     },
+     "tea": {
+      "pairs": 1,
+      "n": 4
+     },
+     "tomato": {
+      "pairs": 6,
+      "n": 12
+     },
+     "tower": {
+      "pairs": 4,
+      "n": 12
+     },
+     "tree": {
+      "pairs": 5,
+      "n": 10
+     },
+     "vegetable": {
+      "pairs": 0,
+      "n": 8
+     }
+    }
+   },
+   "keep_value": {
+    "hits": 637,
+    "first": 327,
+    "second": 310,
+    "pairs": 182,
+    "same": 273,
+    "reverse": 11,
+    "tie_pairs": 0,
+    "by_noun": {
+     "apple": {
+      "pairs": 6,
+      "n": 8
+     },
+     "basement": {
+      "pairs": 1,
+      "n": 6
+     },
+     "basket": {
+      "pairs": 3,
+      "n": 4
+     },
+     "bay": {
+      "pairs": 0,
+      "n": 6
+     },
+     "bed": {
+      "pairs": 4,
+      "n": 6
+     },
+     "boulder": {
+      "pairs": 4,
+      "n": 6
+     },
+     "bowl": {
+      "pairs": 4,
+      "n": 6
+     },
+     "branch": {
+      "pairs": 4,
+      "n": 8
+     },
+     "brass": {
+      "pairs": 8,
+      "n": 10
+     },
+     "bread": {
+      "pairs": 5,
+      "n": 10
+     },
+     "bridge": {
+      "pairs": 4,
+      "n": 6
+     },
+     "bubble": {
+      "pairs": 4,
+      "n": 8
+     },
+     "bucket": {
+      "pairs": 2,
+      "n": 6
+     },
+     "chains": {
+      "pairs": 3,
+      "n": 10
+     },
+     "chair": {
+      "pairs": 5,
+      "n": 8
+     },
+     "coast": {
+      "pairs": 3,
+      "n": 8
+     },
+     "coat": {
+      "pairs": 2,
+      "n": 8
+     },
+     "concrete": {
+      "pairs": 3,
+      "n": 6
+     },
+     "cotton": {
+      "pairs": 5,
+      "n": 10
+     },
+     "creek": {
+      "pairs": 2,
+      "n": 8
+     },
+     "dirt": {
+      "pairs": 1,
+      "n": 10
+     },
+     "dog": {
+      "pairs": 4,
+      "n": 8
+     },
+     "dust": {
+      "pairs": 1,
+      "n": 6
+     },
+     "fan": {
+      "pairs": 4,
+      "n": 10
+     },
+     "flame": {
+      "pairs": 1,
+      "n": 4
+     },
+     "flower": {
+      "pairs": 3,
+      "n": 6
+     },
+     "forest": {
+      "pairs": 6,
+      "n": 8
+     },
+     "fruit": {
+      "pairs": 6,
+      "n": 8
+     },
+     "furniture": {
+      "pairs": 3,
+      "n": 8
+     },
+     "gemstone": {
+      "pairs": 0,
+      "n": 6
+     },
+     "ground": {
+      "pairs": 4,
+      "n": 10
+     },
+     "hat": {
+      "pairs": 1,
+      "n": 6
+     },
+     "house": {
+      "pairs": 6,
+      "n": 10
+     },
+     "jewelry": {
+      "pairs": 2,
+      "n": 6
+     },
+     "jungle": {
+      "pairs": 1,
+      "n": 6
+     },
+     "key": {
+      "pairs": 1,
+      "n": 4
+     },
+     "knife": {
+      "pairs": 4,
+      "n": 14
+     },
+     "lake": {
+      "pairs": 4,
+      "n": 10
+     },
+     "library": {
+      "pairs": 7,
+      "n": 10
+     },
+     "lightbulb": {
+      "pairs": 3,
+      "n": 12
+     },
+     "lightning": {
+      "pairs": 0,
+      "n": 4
+     },
+     "mat": {
+      "pairs": 2,
+      "n": 6
+     },
+     "palm": {
+      "pairs": 3,
+      "n": 6
+     },
+     "pants": {
+      "pairs": 4,
+      "n": 12
+     },
+     "plant": {
+      "pairs": 4,
+      "n": 12
+     },
+     "ring": {
+      "pairs": 5,
+      "n": 8
+     },
+     "rock": {
+      "pairs": 1,
+      "n": 6
+     },
+     "roots": {
+      "pairs": 2,
+      "n": 4
+     },
+     "sand": {
+      "pairs": 4,
+      "n": 8
+     },
+     "sandwich": {
+      "pairs": 1,
+      "n": 6
+     },
+     "shower": {
+      "pairs": 2,
+      "n": 8
+     },
+     "snow": {
+      "pairs": 1,
+      "n": 4
+     },
+     "steel": {
+      "pairs": 2,
+      "n": 6
+     },
+     "steps": {
+      "pairs": 2,
+      "n": 10
+     },
+     "stream": {
+      "pairs": 4,
+      "n": 10
+     },
+     "tea": {
+      "pairs": 0,
+      "n": 4
+     },
+     "tomato": {
+      "pairs": 4,
+      "n": 12
+     },
+     "tower": {
+      "pairs": 2,
+      "n": 12
+     },
+     "tree": {
+      "pairs": 5,
+      "n": 10
+     },
+     "vegetable": {
+      "pairs": 0,
+      "n": 8
+     }
+    }
+   }
+  },
+  "contrasts": {
+   "keep_value-image": {
+    "pairs": {
+     "pp": 39.05579399141631,
+     "ci": [
+      33.92070484581498,
+      44.4672131147541
+     ],
+     "gains": 182,
+     "losses": 0
+    },
+    "hits": {
+     "pp": 18.34763948497854,
+     "ci": [
+      15.552995391705068,
+      21.271929824561404
+     ],
+     "gains": 182,
+     "losses": 11
+    }
+   },
+   "keep_value-sentence": {
+    "pairs": {
+     "pp": 9.44206008583691,
+     "ci": [
+      4.3478260869565215,
+      14.60929326218874
+     ],
+     "gains": 102,
+     "losses": 58
+    },
+    "hits": {
+     "pp": 5.901287553648069,
+     "ci": [
+      2.9474377087079375,
+      8.881646911700738
+     ],
+     "gains": 119,
+     "losses": 64
+    }
+   },
+   "keep_value-sentence_prefix": {
+    "pairs": {
+     "pp": 6.223175965665236,
+     "ci": [
+      0.8264462809917356,
+      11.790393013100436
+     ],
+     "gains": 88,
+     "losses": 59
+    },
+    "hits": {
+     "pp": 3.755364806866953,
+     "ci": [
+      0.7575757575757576,
+      6.726468654888612
+     ],
+     "gains": 101,
+     "losses": 67
+    }
+   },
+   "keep_value-h_keep": {
+    "pairs": {
+     "pp": 39.05579399141631,
+     "ci": [
+      33.92070484581498,
+      44.4672131147541
+     ],
+     "gains": 182,
+     "losses": 0
+    },
+    "hits": {
+     "pp": 18.34763948497854,
+     "ci": [
+      15.552995391705068,
+      21.271929824561404
+     ],
+     "gains": 182,
+     "losses": 11
+    }
+   },
+   "keep_value-value_clip": {
+    "pairs": {
+     "pp": 0.6437768240343348,
+     "ci": [
+      -4.852694074157051,
+      6.061117936117928
+     ],
+     "gains": 67,
+     "losses": 64
+    },
+    "hits": {
+     "pp": 1.502145922746781,
+     "ci": [
+      -1.4508928571428572,
+      4.430379746835443
+     ],
+     "gains": 82,
+     "losses": 69
+    }
+   },
+   "keep_value-value_qa": {
+    "pairs": {
+     "pp": -17.59656652360515,
+     "ci": [
+      -22.68911781580102,
+      -12.385321100917432
+     ],
+     "gains": 35,
+     "losses": 117
+    },
+    "hits": {
+     "pp": -7.510729613733906,
+     "ci": [
+      -10.684668217106143,
+      -4.205531944892041
+     ],
+     "gains": 52,
+     "losses": 122
+    }
+   },
+   "keep_value-target_fixed": {
+    "pairs": {
+     "pp": -10.72961373390558,
+     "ci": [
+      -15.652500466504947,
+      -6.092436974789916
+     ],
+     "gains": 26,
+     "losses": 76
+    },
+    "hits": {
+     "pp": -4.721030042918455,
+     "ci": [
+      -7.432505242311277,
+      -2.0560554746977195
+     ],
+     "gains": 37,
+     "losses": 81
+    }
+   },
+   "keep_value-target_fit": {
+    "pairs": {
+     "pp": -14.806866952789699,
+     "ci": [
+      -20.0,
+      -9.868421052631579
+     ],
+     "gains": 22,
+     "losses": 91
+    },
+    "hits": {
+     "pp": -6.652360515021459,
+     "ci": [
+      -9.57452170555937,
+      -3.862660944206009
+     ],
+     "gains": 33,
+     "losses": 95
+    }
+   },
+   "keep_value-no_keep": {
+    "pairs": {
+     "pp": -14.806866952789699,
+     "ci": [
+      -20.0,
+      -9.868421052631579
+     ],
+     "gains": 22,
+     "losses": 91
+    },
+    "hits": {
+     "pp": -6.652360515021459,
+     "ci": [
+      -9.57452170555937,
+      -3.862660944206009
+     ],
+     "gains": 33,
+     "losses": 95
+    }
+   },
+   "keep_value-keep_fixed": {
+    "pairs": {
+     "pp": -3.2188841201716736,
+     "ci": [
+      -6.304347826086956,
+      -0.21739130434782608
+     ],
+     "gains": 14,
+     "losses": 29
+    },
+    "hits": {
+     "pp": -1.502145922746781,
+     "ci": [
+      -3.125,
+      0.10417756276150612
+     ],
+     "gains": 18,
+     "losses": 32
+    }
+   },
+   "value_clip-sentence_prefix": {
+    "pairs": {
+     "pp": 5.579399141630901,
+     "ci": [
+      0.8162435705989713,
+      10.652173913043478
+     ],
+     "gains": 69,
+     "losses": 43
+    },
+    "hits": {
+     "pp": 2.2532188841201717,
+     "ci": [
+      -0.336322869955157,
+      4.864253393665159
+     ],
+     "gains": 80,
+     "losses": 59
+    }
+   },
+   "value_clip-sentence": {
+    "pairs": {
+     "pp": 8.798283261802576,
+     "ci": [
+      2.6859504132231407,
+      15.000514403292174
+     ],
+     "gains": 91,
+     "losses": 50
+    },
+    "hits": {
+     "pp": 4.399141630901288,
+     "ci": [
+      1.0775862068965518,
+      7.716082930756843
+     ],
+     "gains": 105,
+     "losses": 66
+    }
+   },
+   "value_qa-value_clip": {
+    "pairs": {
+     "pp": 18.240343347639485,
+     "ci": [
+      11.874928652968036,
+      24.545657467532465
+     ],
+     "gains": 135,
+     "losses": 50
+    },
+    "hits": {
+     "pp": 9.012875536480687,
+     "ci": [
+      4.870058039305827,
+      13.085127160904253
+     ],
+     "gains": 147,
+     "losses": 64
+    }
+   },
+   "target_fit-value_qa": {
+    "pairs": {
+     "pp": -2.7896995708154506,
+     "ci": [
+      -7.017637178051511,
+      1.4285714285714286
+     ],
+     "gains": 36,
+     "losses": 49
+    },
+    "hits": {
+     "pp": -0.8583690987124464,
+     "ci": [
+      -3.5256410256410255,
+      1.8320175052779712
+     ],
+     "gains": 48,
+     "losses": 54
+    }
+   }
+  }
+ },
+ "extended": {
+  "n_pairs": 495,
+  "n_nouns": 61,
+  "methods": {
+   "image": {
+    "hits": 495,
+    "first": 241,
+    "second": 254,
+    "pairs": 0,
+    "same": 495,
+    "reverse": 0,
+    "tie_pairs": 0,
+    "by_noun": {
+     "apple": {
+      "pairs": 0,
+      "n": 8
+     },
+     "basement": {
+      "pairs": 0,
+      "n": 7
+     },
+     "basket": {
+      "pairs": 0,
+      "n": 5
+     },
+     "bay": {
+      "pairs": 0,
+      "n": 7
+     },
+     "bed": {
+      "pairs": 0,
+      "n": 7
+     },
+     "boulder": {
+      "pairs": 0,
+      "n": 7
+     },
+     "bowl": {
+      "pairs": 0,
+      "n": 6
+     },
+     "branch": {
+      "pairs": 0,
+      "n": 8
+     },
+     "brass": {
+      "pairs": 0,
+      "n": 10
+     },
+     "bread": {
+      "pairs": 0,
+      "n": 10
+     },
+     "bridge": {
+      "pairs": 0,
+      "n": 7
+     },
+     "bubble": {
+      "pairs": 0,
+      "n": 9
+     },
+     "bucket": {
+      "pairs": 0,
+      "n": 7
+     },
+     "chains": {
+      "pairs": 0,
+      "n": 10
+     },
+     "chair": {
+      "pairs": 0,
+      "n": 8
+     },
+     "coast": {
+      "pairs": 0,
+      "n": 9
+     },
+     "coat": {
+      "pairs": 0,
+      "n": 8
+     },
+     "concrete": {
+      "pairs": 0,
+      "n": 7
+     },
+     "cotton": {
+      "pairs": 0,
+      "n": 10
+     },
+     "creek": {
+      "pairs": 0,
+      "n": 9
+     },
+     "dirt": {
+      "pairs": 0,
+      "n": 10
+     },
+     "dog": {
+      "pairs": 0,
+      "n": 8
+     },
+     "dust": {
+      "pairs": 0,
+      "n": 6
+     },
+     "fan": {
+      "pairs": 0,
+      "n": 10
+     },
+     "flame": {
+      "pairs": 0,
+      "n": 4
+     },
+     "flower": {
+      "pairs": 0,
+      "n": 7
+     },
+     "forest": {
+      "pairs": 0,
+      "n": 9
+     },
+     "fruit": {
+      "pairs": 0,
+      "n": 9
+     },
+     "furniture": {
+      "pairs": 0,
+      "n": 8
+     },
+     "gemstone": {
+      "pairs": 0,
+      "n": 6
+     },
+     "ground": {
+      "pairs": 0,
+      "n": 10
+     },
+     "hat": {
+      "pairs": 0,
+      "n": 6
+     },
+     "house": {
+      "pairs": 0,
+      "n": 10
+     },
+     "jewelry": {
+      "pairs": 0,
+      "n": 6
+     },
+     "jungle": {
+      "pairs": 0,
+      "n": 7
+     },
+     "key": {
+      "pairs": 0,
+      "n": 5
+     },
+     "keyboard": {
+      "pairs": 0,
+      "n": 3
+     },
+     "knife": {
+      "pairs": 0,
+      "n": 14
+     },
+     "lake": {
+      "pairs": 0,
+      "n": 11
+     },
+     "library": {
+      "pairs": 0,
+      "n": 10
+     },
+     "lightbulb": {
+      "pairs": 0,
+      "n": 12
+     },
+     "lightning": {
+      "pairs": 0,
+      "n": 5
+     },
+     "mat": {
+      "pairs": 0,
+      "n": 7
+     },
+     "palm": {
+      "pairs": 0,
+      "n": 6
+     },
+     "pants": {
+      "pairs": 0,
+      "n": 12
+     },
+     "plant": {
+      "pairs": 0,
+      "n": 12
+     },
+     "ring": {
+      "pairs": 0,
+      "n": 8
+     },
+     "rock": {
+      "pairs": 0,
+      "n": 7
+     },
+     "roots": {
+      "pairs": 0,
+      "n": 4
+     },
+     "sand": {
+      "pairs": 0,
+      "n": 8
+     },
+     "sandwich": {
+      "pairs": 0,
+      "n": 7
+     },
+     "shower": {
+      "pairs": 0,
+      "n": 9
+     },
+     "snow": {
+      "pairs": 0,
+      "n": 5
+     },
+     "steel": {
+      "pairs": 0,
+      "n": 7
+     },
+     "steps": {
+      "pairs": 0,
+      "n": 10
+     },
+     "stream": {
+      "pairs": 0,
+      "n": 11
+     },
+     "tea": {
+      "pairs": 0,
+      "n": 5
+     },
+     "tomato": {
+      "pairs": 0,
+      "n": 12
+     },
+     "tower": {
+      "pairs": 0,
+      "n": 12
+     },
+     "tree": {
+      "pairs": 0,
+      "n": 10
+     },
+     "vegetable": {
+      "pairs": 0,
+      "n": 8
+     }
+    }
+   },
+   "sentence": {
+    "hits": 617,
+    "first": 309,
+    "second": 308,
+    "pairs": 144,
+    "same": 329,
+    "reverse": 22,
+    "tie_pairs": 0,
+    "by_noun": {
+     "apple": {
+      "pairs": 4,
+      "n": 8
+     },
+     "basement": {
+      "pairs": 3,
+      "n": 7
+     },
+     "basket": {
+      "pairs": 3,
+      "n": 5
+     },
+     "bay": {
+      "pairs": 3,
+      "n": 7
+     },
+     "bed": {
+      "pairs": 2,
+      "n": 7
+     },
+     "boulder": {
+      "pairs": 3,
+      "n": 7
+     },
+     "bowl": {
+      "pairs": 1,
+      "n": 6
+     },
+     "branch": {
+      "pairs": 2,
+      "n": 8
+     },
+     "brass": {
+      "pairs": 6,
+      "n": 10
+     },
+     "bread": {
+      "pairs": 4,
+      "n": 10
+     },
+     "bridge": {
+      "pairs": 0,
+      "n": 7
+     },
+     "bubble": {
+      "pairs": 5,
+      "n": 9
+     },
+     "bucket": {
+      "pairs": 2,
+      "n": 7
+     },
+     "chains": {
+      "pairs": 2,
+      "n": 10
+     },
+     "chair": {
+      "pairs": 3,
+      "n": 8
+     },
+     "coast": {
+      "pairs": 3,
+      "n": 9
+     },
+     "coat": {
+      "pairs": 0,
+      "n": 8
+     },
+     "concrete": {
+      "pairs": 1,
+      "n": 7
+     },
+     "cotton": {
+      "pairs": 1,
+      "n": 10
+     },
+     "creek": {
+      "pairs": 2,
+      "n": 9
+     },
+     "dirt": {
+      "pairs": 1,
+      "n": 10
+     },
+     "dog": {
+      "pairs": 6,
+      "n": 8
+     },
+     "dust": {
+      "pairs": 1,
+      "n": 6
+     },
+     "fan": {
+      "pairs": 4,
+      "n": 10
+     },
+     "flame": {
+      "pairs": 1,
+      "n": 4
+     },
+     "flower": {
+      "pairs": 2,
+      "n": 7
+     },
+     "forest": {
+      "pairs": 2,
+      "n": 9
+     },
+     "fruit": {
+      "pairs": 2,
+      "n": 9
+     },
+     "furniture": {
+      "pairs": 3,
+      "n": 8
+     },
+     "gemstone": {
+      "pairs": 0,
+      "n": 6
+     },
+     "ground": {
+      "pairs": 3,
+      "n": 10
+     },
+     "hat": {
+      "pairs": 0,
+      "n": 6
+     },
+     "house": {
+      "pairs": 5,
+      "n": 10
+     },
+     "jewelry": {
+      "pairs": 2,
+      "n": 6
+     },
+     "jungle": {
+      "pairs": 1,
+      "n": 7
+     },
+     "key": {
+      "pairs": 0,
+      "n": 5
+     },
+     "keyboard": {
+      "pairs": 0,
+      "n": 3
+     },
+     "knife": {
+      "pairs": 5,
+      "n": 14
+     },
+     "lake": {
+      "pairs": 4,
+      "n": 11
+     },
+     "library": {
+      "pairs": 3,
+      "n": 10
+     },
+     "lightbulb": {
+      "pairs": 1,
+      "n": 12
+     },
+     "lightning": {
+      "pairs": 1,
+      "n": 5
+     },
+     "mat": {
+      "pairs": 3,
+      "n": 7
+     },
+     "palm": {
+      "pairs": 4,
+      "n": 6
+     },
+     "pants": {
+      "pairs": 3,
+      "n": 12
+     },
+     "plant": {
+      "pairs": 2,
+      "n": 12
+     },
+     "ring": {
+      "pairs": 5,
+      "n": 8
+     },
+     "rock": {
+      "pairs": 3,
+      "n": 7
+     },
+     "roots": {
+      "pairs": 4,
+      "n": 4
+     },
+     "sand": {
+      "pairs": 3,
+      "n": 8
+     },
+     "sandwich": {
+      "pairs": 0,
+      "n": 7
+     },
+     "shower": {
+      "pairs": 1,
+      "n": 9
+     },
+     "snow": {
+      "pairs": 0,
+      "n": 5
+     },
+     "steel": {
+      "pairs": 1,
+      "n": 7
+     },
+     "steps": {
+      "pairs": 3,
+      "n": 10
+     },
+     "stream": {
+      "pairs": 2,
+      "n": 11
+     },
+     "tea": {
+      "pairs": 1,
+      "n": 5
+     },
+     "tomato": {
+      "pairs": 4,
+      "n": 12
+     },
+     "tower": {
+      "pairs": 2,
+      "n": 12
+     },
+     "tree": {
+      "pairs": 4,
+      "n": 10
+     },
+     "vegetable": {
+      "pairs": 2,
+      "n": 8
+     }
+    }
+   },
+   "sentence_prefix": {
+    "hits": 639,
+    "first": 316,
+    "second": 323,
+    "pairs": 162,
+    "same": 315,
+    "reverse": 18,
+    "tie_pairs": 0,
+    "by_noun": {
+     "apple": {
+      "pairs": 6,
+      "n": 8
+     },
+     "basement": {
+      "pairs": 1,
+      "n": 7
+     },
+     "basket": {
+      "pairs": 4,
+      "n": 5
+     },
+     "bay": {
+      "pairs": 1,
+      "n": 7
+     },
+     "bed": {
+      "pairs": 3,
+      "n": 7
+     },
+     "boulder": {
+      "pairs": 2,
+      "n": 7
+     },
+     "bowl": {
+      "pairs": 3,
+      "n": 6
+     },
+     "branch": {
+      "pairs": 1,
+      "n": 8
+     },
+     "brass": {
+      "pairs": 4,
+      "n": 10
+     },
+     "bread": {
+      "pairs": 3,
+      "n": 10
+     },
+     "bridge": {
+      "pairs": 2,
+      "n": 7
+     },
+     "bubble": {
+      "pairs": 3,
+      "n": 9
+     },
+     "bucket": {
+      "pairs": 2,
+      "n": 7
+     },
+     "chains": {
+      "pairs": 2,
+      "n": 10
+     },
+     "chair": {
+      "pairs": 5,
+      "n": 8
+     },
+     "coast": {
+      "pairs": 5,
+      "n": 9
+     },
+     "coat": {
+      "pairs": 0,
+      "n": 8
+     },
+     "concrete": {
+      "pairs": 2,
+      "n": 7
+     },
+     "cotton": {
+      "pairs": 0,
+      "n": 10
+     },
+     "creek": {
+      "pairs": 2,
+      "n": 9
+     },
+     "dirt": {
+      "pairs": 1,
+      "n": 10
+     },
+     "dog": {
+      "pairs": 7,
+      "n": 8
+     },
+     "dust": {
+      "pairs": 2,
+      "n": 6
+     },
+     "fan": {
+      "pairs": 7,
+      "n": 10
+     },
+     "flame": {
+      "pairs": 2,
+      "n": 4
+     },
+     "flower": {
+      "pairs": 3,
+      "n": 7
+     },
+     "forest": {
+      "pairs": 4,
+      "n": 9
+     },
+     "fruit": {
+      "pairs": 6,
+      "n": 9
+     },
+     "furniture": {
+      "pairs": 5,
+      "n": 8
+     },
+     "gemstone": {
+      "pairs": 0,
+      "n": 6
+     },
+     "ground": {
+      "pairs": 5,
+      "n": 10
+     },
+     "hat": {
+      "pairs": 2,
+      "n": 6
+     },
+     "house": {
+      "pairs": 4,
+      "n": 10
+     },
+     "jewelry": {
+      "pairs": 4,
+      "n": 6
+     },
+     "jungle": {
+      "pairs": 2,
+      "n": 7
+     },
+     "key": {
+      "pairs": 0,
+      "n": 5
+     },
+     "keyboard": {
+      "pairs": 1,
+      "n": 3
+     },
+     "knife": {
+      "pairs": 4,
+      "n": 14
+     },
+     "lake": {
+      "pairs": 3,
+      "n": 11
+     },
+     "library": {
+      "pairs": 2,
+      "n": 10
+     },
+     "lightbulb": {
+      "pairs": 2,
+      "n": 12
+     },
+     "lightning": {
+      "pairs": 1,
+      "n": 5
+     },
+     "mat": {
+      "pairs": 3,
+      "n": 7
+     },
+     "palm": {
+      "pairs": 5,
+      "n": 6
+     },
+     "pants": {
+      "pairs": 5,
+      "n": 12
+     },
+     "plant": {
+      "pairs": 4,
+      "n": 12
+     },
+     "ring": {
+      "pairs": 3,
+      "n": 8
+     },
+     "rock": {
+      "pairs": 3,
+      "n": 7
+     },
+     "roots": {
+      "pairs": 2,
+      "n": 4
+     },
+     "sand": {
+      "pairs": 3,
+      "n": 8
+     },
+     "sandwich": {
+      "pairs": 1,
+      "n": 7
+     },
+     "shower": {
+      "pairs": 0,
+      "n": 9
+     },
+     "snow": {
+      "pairs": 0,
+      "n": 5
+     },
+     "steel": {
+      "pairs": 2,
+      "n": 7
+     },
+     "steps": {
+      "pairs": 3,
+      "n": 10
+     },
+     "stream": {
+      "pairs": 3,
+      "n": 11
+     },
+     "tea": {
+      "pairs": 1,
+      "n": 5
+     },
+     "tomato": {
+      "pairs": 3,
+      "n": 12
+     },
+     "tower": {
+      "pairs": 1,
+      "n": 12
+     },
+     "tree": {
+      "pairs": 2,
+      "n": 10
+     },
+     "vegetable": {
+      "pairs": 0,
+      "n": 8
+     }
+    }
+   },
+   "h_keep": {
+    "hits": 495,
+    "first": 271,
+    "second": 224,
+    "pairs": 0,
+    "same": 495,
+    "reverse": 0,
+    "tie_pairs": 0,
+    "by_noun": {
+     "apple": {
+      "pairs": 0,
+      "n": 8
+     },
+     "basement": {
+      "pairs": 0,
+      "n": 7
+     },
+     "basket": {
+      "pairs": 0,
+      "n": 5
+     },
+     "bay": {
+      "pairs": 0,
+      "n": 7
+     },
+     "bed": {
+      "pairs": 0,
+      "n": 7
+     },
+     "boulder": {
+      "pairs": 0,
+      "n": 7
+     },
+     "bowl": {
+      "pairs": 0,
+      "n": 6
+     },
+     "branch": {
+      "pairs": 0,
+      "n": 8
+     },
+     "brass": {
+      "pairs": 0,
+      "n": 10
+     },
+     "bread": {
+      "pairs": 0,
+      "n": 10
+     },
+     "bridge": {
+      "pairs": 0,
+      "n": 7
+     },
+     "bubble": {
+      "pairs": 0,
+      "n": 9
+     },
+     "bucket": {
+      "pairs": 0,
+      "n": 7
+     },
+     "chains": {
+      "pairs": 0,
+      "n": 10
+     },
+     "chair": {
+      "pairs": 0,
+      "n": 8
+     },
+     "coast": {
+      "pairs": 0,
+      "n": 9
+     },
+     "coat": {
+      "pairs": 0,
+      "n": 8
+     },
+     "concrete": {
+      "pairs": 0,
+      "n": 7
+     },
+     "cotton": {
+      "pairs": 0,
+      "n": 10
+     },
+     "creek": {
+      "pairs": 0,
+      "n": 9
+     },
+     "dirt": {
+      "pairs": 0,
+      "n": 10
+     },
+     "dog": {
+      "pairs": 0,
+      "n": 8
+     },
+     "dust": {
+      "pairs": 0,
+      "n": 6
+     },
+     "fan": {
+      "pairs": 0,
+      "n": 10
+     },
+     "flame": {
+      "pairs": 0,
+      "n": 4
+     },
+     "flower": {
+      "pairs": 0,
+      "n": 7
+     },
+     "forest": {
+      "pairs": 0,
+      "n": 9
+     },
+     "fruit": {
+      "pairs": 0,
+      "n": 9
+     },
+     "furniture": {
+      "pairs": 0,
+      "n": 8
+     },
+     "gemstone": {
+      "pairs": 0,
+      "n": 6
+     },
+     "ground": {
+      "pairs": 0,
+      "n": 10
+     },
+     "hat": {
+      "pairs": 0,
+      "n": 6
+     },
+     "house": {
+      "pairs": 0,
+      "n": 10
+     },
+     "jewelry": {
+      "pairs": 0,
+      "n": 6
+     },
+     "jungle": {
+      "pairs": 0,
+      "n": 7
+     },
+     "key": {
+      "pairs": 0,
+      "n": 5
+     },
+     "keyboard": {
+      "pairs": 0,
+      "n": 3
+     },
+     "knife": {
+      "pairs": 0,
+      "n": 14
+     },
+     "lake": {
+      "pairs": 0,
+      "n": 11
+     },
+     "library": {
+      "pairs": 0,
+      "n": 10
+     },
+     "lightbulb": {
+      "pairs": 0,
+      "n": 12
+     },
+     "lightning": {
+      "pairs": 0,
+      "n": 5
+     },
+     "mat": {
+      "pairs": 0,
+      "n": 7
+     },
+     "palm": {
+      "pairs": 0,
+      "n": 6
+     },
+     "pants": {
+      "pairs": 0,
+      "n": 12
+     },
+     "plant": {
+      "pairs": 0,
+      "n": 12
+     },
+     "ring": {
+      "pairs": 0,
+      "n": 8
+     },
+     "rock": {
+      "pairs": 0,
+      "n": 7
+     },
+     "roots": {
+      "pairs": 0,
+      "n": 4
+     },
+     "sand": {
+      "pairs": 0,
+      "n": 8
+     },
+     "sandwich": {
+      "pairs": 0,
+      "n": 7
+     },
+     "shower": {
+      "pairs": 0,
+      "n": 9
+     },
+     "snow": {
+      "pairs": 0,
+      "n": 5
+     },
+     "steel": {
+      "pairs": 0,
+      "n": 7
+     },
+     "steps": {
+      "pairs": 0,
+      "n": 10
+     },
+     "stream": {
+      "pairs": 0,
+      "n": 11
+     },
+     "tea": {
+      "pairs": 0,
+      "n": 5
+     },
+     "tomato": {
+      "pairs": 0,
+      "n": 12
+     },
+     "tower": {
+      "pairs": 0,
+      "n": 12
+     },
+     "tree": {
+      "pairs": 0,
+      "n": 10
+     },
+     "vegetable": {
+      "pairs": 0,
+      "n": 8
+     }
+    }
+   },
+   "value_clip": {
+    "hits": 661,
+    "first": 324,
+    "second": 337,
+    "pairs": 189,
+    "same": 283,
+    "reverse": 23,
+    "tie_pairs": 0,
+    "by_noun": {
+     "apple": {
+      "pairs": 7,
+      "n": 8
+     },
+     "basement": {
+      "pairs": 0,
+      "n": 7
+     },
+     "basket": {
+      "pairs": 5,
+      "n": 5
+     },
+     "bay": {
+      "pairs": 1,
+      "n": 7
+     },
+     "bed": {
+      "pairs": 5,
+      "n": 7
+     },
+     "boulder": {
+      "pairs": 4,
+      "n": 7
+     },
+     "bowl": {
+      "pairs": 5,
+      "n": 6
+     },
+     "branch": {
+      "pairs": 1,
+      "n": 8
+     },
+     "brass": {
+      "pairs": 7,
+      "n": 10
+     },
+     "bread": {
+      "pairs": 3,
+      "n": 10
+     },
+     "bridge": {
+      "pairs": 3,
+      "n": 7
+     },
+     "bubble": {
+      "pairs": 2,
+      "n": 9
+     },
+     "bucket": {
+      "pairs": 2,
+      "n": 7
+     },
+     "chains": {
+      "pairs": 8,
+      "n": 10
+     },
+     "chair": {
+      "pairs": 4,
+      "n": 8
+     },
+     "coast": {
+      "pairs": 3,
+      "n": 9
+     },
+     "coat": {
+      "pairs": 2,
+      "n": 8
+     },
+     "concrete": {
+      "pairs": 3,
+      "n": 7
+     },
+     "cotton": {
+      "pairs": 2,
+      "n": 10
+     },
+     "creek": {
+      "pairs": 1,
+      "n": 9
+     },
+     "dirt": {
+      "pairs": 0,
+      "n": 10
+     },
+     "dog": {
+      "pairs": 6,
+      "n": 8
+     },
+     "dust": {
+      "pairs": 2,
+      "n": 6
+     },
+     "fan": {
+      "pairs": 6,
+      "n": 10
+     },
+     "flame": {
+      "pairs": 0,
+      "n": 4
+     },
+     "flower": {
+      "pairs": 3,
+      "n": 7
+     },
+     "forest": {
+      "pairs": 2,
+      "n": 9
+     },
+     "fruit": {
+      "pairs": 8,
+      "n": 9
+     },
+     "furniture": {
+      "pairs": 5,
+      "n": 8
+     },
+     "gemstone": {
+      "pairs": 0,
+      "n": 6
+     },
+     "ground": {
+      "pairs": 4,
+      "n": 10
+     },
+     "hat": {
+      "pairs": 2,
+      "n": 6
+     },
+     "house": {
+      "pairs": 1,
+      "n": 10
+     },
+     "jewelry": {
+      "pairs": 4,
+      "n": 6
+     },
+     "jungle": {
+      "pairs": 1,
+      "n": 7
+     },
+     "key": {
+      "pairs": 1,
+      "n": 5
+     },
+     "keyboard": {
+      "pairs": 0,
+      "n": 3
+     },
+     "knife": {
+      "pairs": 6,
+      "n": 14
+     },
+     "lake": {
+      "pairs": 5,
+      "n": 11
+     },
+     "library": {
+      "pairs": 6,
+      "n": 10
+     },
+     "lightbulb": {
+      "pairs": 3,
+      "n": 12
+     },
+     "lightning": {
+      "pairs": 4,
+      "n": 5
+     },
+     "mat": {
+      "pairs": 1,
+      "n": 7
+     },
+     "palm": {
+      "pairs": 5,
+      "n": 6
+     },
+     "pants": {
+      "pairs": 3,
+      "n": 12
+     },
+     "plant": {
+      "pairs": 6,
+      "n": 12
+     },
+     "ring": {
+      "pairs": 5,
+      "n": 8
+     },
+     "rock": {
+      "pairs": 4,
+      "n": 7
+     },
+     "roots": {
+      "pairs": 1,
+      "n": 4
+     },
+     "sand": {
+      "pairs": 3,
+      "n": 8
+     },
+     "sandwich": {
+      "pairs": 2,
+      "n": 7
+     },
+     "shower": {
+      "pairs": 1,
+      "n": 9
+     },
+     "snow": {
+      "pairs": 2,
+      "n": 5
+     },
+     "steel": {
+      "pairs": 2,
+      "n": 7
+     },
+     "steps": {
+      "pairs": 2,
+      "n": 10
+     },
+     "stream": {
+      "pairs": 5,
+      "n": 11
+     },
+     "tea": {
+      "pairs": 2,
+      "n": 5
+     },
+     "tomato": {
+      "pairs": 2,
+      "n": 12
+     },
+     "tower": {
+      "pairs": 2,
+      "n": 12
+     },
+     "tree": {
+      "pairs": 4,
+      "n": 10
+     },
+     "vegetable": {
+      "pairs": 0,
+      "n": 8
+     }
+    }
+   },
+   "value_qa": {
+    "hits": 751,
+    "first": 370,
+    "second": 381,
+    "pairs": 281,
+    "same": 189,
+    "reverse": 25,
+    "tie_pairs": 0,
+    "by_noun": {
+     "apple": {
+      "pairs": 8,
+      "n": 8
+     },
+     "basement": {
+      "pairs": 3,
+      "n": 7
+     },
+     "basket": {
+      "pairs": 3,
+      "n": 5
+     },
+     "bay": {
+      "pairs": 4,
+      "n": 7
+     },
+     "bed": {
+      "pairs": 7,
+      "n": 7
+     },
+     "boulder": {
+      "pairs": 5,
+      "n": 7
+     },
+     "bowl": {
+      "pairs": 5,
+      "n": 6
+     },
+     "branch": {
+      "pairs": 6,
+      "n": 8
+     },
+     "brass": {
+      "pairs": 10,
+      "n": 10
+     },
+     "bread": {
+      "pairs": 6,
+      "n": 10
+     },
+     "bridge": {
+      "pairs": 7,
+      "n": 7
+     },
+     "bubble": {
+      "pairs": 6,
+      "n": 9
+     },
+     "bucket": {
+      "pairs": 1,
+      "n": 7
+     },
+     "chains": {
+      "pairs": 8,
+      "n": 10
+     },
+     "chair": {
+      "pairs": 4,
+      "n": 8
+     },
+     "coast": {
+      "pairs": 3,
+      "n": 9
+     },
+     "coat": {
+      "pairs": 3,
+      "n": 8
+     },
+     "concrete": {
+      "pairs": 4,
+      "n": 7
+     },
+     "cotton": {
+      "pairs": 6,
+      "n": 10
+     },
+     "creek": {
+      "pairs": 5,
+      "n": 9
+     },
+     "dirt": {
+      "pairs": 3,
+      "n": 10
+     },
+     "dog": {
+      "pairs": 4,
+      "n": 8
+     },
+     "dust": {
+      "pairs": 4,
+      "n": 6
+     },
+     "fan": {
+      "pairs": 6,
+      "n": 10
+     },
+     "flame": {
+      "pairs": 0,
+      "n": 4
+     },
+     "flower": {
+      "pairs": 3,
+      "n": 7
+     },
+     "forest": {
+      "pairs": 5,
+      "n": 9
+     },
+     "fruit": {
+      "pairs": 8,
+      "n": 9
+     },
+     "furniture": {
+      "pairs": 2,
+      "n": 8
+     },
+     "gemstone": {
+      "pairs": 1,
+      "n": 6
+     },
+     "ground": {
+      "pairs": 5,
+      "n": 10
+     },
+     "hat": {
+      "pairs": 1,
+      "n": 6
+     },
+     "house": {
+      "pairs": 5,
+      "n": 10
+     },
+     "jewelry": {
+      "pairs": 1,
+      "n": 6
+     },
+     "jungle": {
+      "pairs": 1,
+      "n": 7
+     },
+     "key": {
+      "pairs": 4,
+      "n": 5
+     },
+     "keyboard": {
+      "pairs": 0,
+      "n": 3
+     },
+     "knife": {
+      "pairs": 5,
+      "n": 14
+     },
+     "lake": {
+      "pairs": 8,
+      "n": 11
+     },
+     "library": {
+      "pairs": 5,
+      "n": 10
+     },
+     "lightbulb": {
+      "pairs": 5,
+      "n": 12
+     },
+     "lightning": {
+      "pairs": 3,
+      "n": 5
+     },
+     "mat": {
+      "pairs": 4,
+      "n": 7
+     },
+     "palm": {
+      "pairs": 6,
+      "n": 6
+     },
+     "pants": {
+      "pairs": 6,
+      "n": 12
+     },
+     "plant": {
+      "pairs": 7,
+      "n": 12
+     },
+     "ring": {
+      "pairs": 5,
+      "n": 8
+     },
+     "rock": {
+      "pairs": 4,
+      "n": 7
+     },
+     "roots": {
+      "pairs": 4,
+      "n": 4
+     },
+     "sand": {
+      "pairs": 3,
+      "n": 8
+     },
+     "sandwich": {
+      "pairs": 2,
+      "n": 7
+     },
+     "shower": {
+      "pairs": 5,
+      "n": 9
+     },
+     "snow": {
+      "pairs": 3,
+      "n": 5
+     },
+     "steel": {
+      "pairs": 5,
+      "n": 7
+     },
+     "steps": {
+      "pairs": 6,
+      "n": 10
+     },
+     "stream": {
+      "pairs": 7,
+      "n": 11
+     },
+     "tea": {
+      "pairs": 4,
+      "n": 5
+     },
+     "tomato": {
+      "pairs": 9,
+      "n": 12
+     },
+     "tower": {
+      "pairs": 7,
+      "n": 12
+     },
+     "tree": {
+      "pairs": 9,
+      "n": 10
+     },
+     "vegetable": {
+      "pairs": 2,
+      "n": 8
+     }
+    }
+   },
+   "target_fixed": {
+    "hits": 723,
+    "first": 359,
+    "second": 364,
+    "pairs": 245,
+    "same": 233,
+    "reverse": 17,
+    "tie_pairs": 0,
+    "by_noun": {
+     "apple": {
+      "pairs": 8,
+      "n": 8
+     },
+     "basement": {
+      "pairs": 2,
+      "n": 7
+     },
+     "basket": {
+      "pairs": 5,
+      "n": 5
+     },
+     "bay": {
+      "pairs": 2,
+      "n": 7
+     },
+     "bed": {
+      "pairs": 6,
+      "n": 7
+     },
+     "boulder": {
+      "pairs": 4,
+      "n": 7
+     },
+     "bowl": {
+      "pairs": 5,
+      "n": 6
+     },
+     "branch": {
+      "pairs": 3,
+      "n": 8
+     },
+     "brass": {
+      "pairs": 10,
+      "n": 10
+     },
+     "bread": {
+      "pairs": 5,
+      "n": 10
+     },
+     "bridge": {
+      "pairs": 6,
+      "n": 7
+     },
+     "bubble": {
+      "pairs": 5,
+      "n": 9
+     },
+     "bucket": {
+      "pairs": 1,
+      "n": 7
+     },
+     "chains": {
+      "pairs": 8,
+      "n": 10
+     },
+     "chair": {
+      "pairs": 5,
+      "n": 8
+     },
+     "coast": {
+      "pairs": 4,
+      "n": 9
+     },
+     "coat": {
+      "pairs": 3,
+      "n": 8
+     },
+     "concrete": {
+      "pairs": 4,
+      "n": 7
+     },
+     "cotton": {
+      "pairs": 3,
+      "n": 10
+     },
+     "creek": {
+      "pairs": 3,
+      "n": 9
+     },
+     "dirt": {
+      "pairs": 1,
+      "n": 10
+     },
+     "dog": {
+      "pairs": 6,
+      "n": 8
+     },
+     "dust": {
+      "pairs": 2,
+      "n": 6
+     },
+     "fan": {
+      "pairs": 6,
+      "n": 10
+     },
+     "flame": {
+      "pairs": 0,
+      "n": 4
+     },
+     "flower": {
+      "pairs": 3,
+      "n": 7
+     },
+     "forest": {
+      "pairs": 4,
+      "n": 9
+     },
+     "fruit": {
+      "pairs": 8,
+      "n": 9
+     },
+     "furniture": {
+      "pairs": 5,
+      "n": 8
+     },
+     "gemstone": {
+      "pairs": 0,
+      "n": 6
+     },
+     "ground": {
+      "pairs": 4,
+      "n": 10
+     },
+     "hat": {
+      "pairs": 2,
+      "n": 6
+     },
+     "house": {
+      "pairs": 5,
+      "n": 10
+     },
+     "jewelry": {
+      "pairs": 3,
+      "n": 6
+     },
+     "jungle": {
+      "pairs": 1,
+      "n": 7
+     },
+     "key": {
+      "pairs": 1,
+      "n": 5
+     },
+     "keyboard": {
+      "pairs": 1,
+      "n": 3
+     },
+     "knife": {
+      "pairs": 9,
+      "n": 14
+     },
+     "lake": {
+      "pairs": 7,
+      "n": 11
+     },
+     "library": {
+      "pairs": 7,
+      "n": 10
+     },
+     "lightbulb": {
+      "pairs": 4,
+      "n": 12
+     },
+     "lightning": {
+      "pairs": 4,
+      "n": 5
+     },
+     "mat": {
+      "pairs": 1,
+      "n": 7
+     },
+     "palm": {
+      "pairs": 6,
+      "n": 6
+     },
+     "pants": {
+      "pairs": 4,
+      "n": 12
+     },
+     "plant": {
+      "pairs": 6,
+      "n": 12
+     },
+     "ring": {
+      "pairs": 5,
+      "n": 8
+     },
+     "rock": {
+      "pairs": 4,
+      "n": 7
+     },
+     "roots": {
+      "pairs": 4,
+      "n": 4
+     },
+     "sand": {
+      "pairs": 4,
+      "n": 8
+     },
+     "sandwich": {
+      "pairs": 2,
+      "n": 7
+     },
+     "shower": {
+      "pairs": 2,
+      "n": 9
+     },
+     "snow": {
+      "pairs": 2,
+      "n": 5
+     },
+     "steel": {
+      "pairs": 2,
+      "n": 7
+     },
+     "steps": {
+      "pairs": 3,
+      "n": 10
+     },
+     "stream": {
+      "pairs": 4,
+      "n": 11
+     },
+     "tea": {
+      "pairs": 2,
+      "n": 5
+     },
+     "tomato": {
+      "pairs": 4,
+      "n": 12
+     },
+     "tower": {
+      "pairs": 7,
+      "n": 12
+     },
+     "tree": {
+      "pairs": 8,
+      "n": 10
+     },
+     "vegetable": {
+      "pairs": 0,
+      "n": 8
+     }
+    }
+   },
+   "target_fit": {
+    "hits": 741,
+    "first": 374,
+    "second": 367,
+    "pairs": 264,
+    "same": 213,
+    "reverse": 18,
+    "tie_pairs": 0,
+    "by_noun": {
+     "apple": {
+      "pairs": 8,
+      "n": 8
+     },
+     "basement": {
+      "pairs": 3,
+      "n": 7
+     },
+     "basket": {
+      "pairs": 5,
+      "n": 5
+     },
+     "bay": {
+      "pairs": 4,
+      "n": 7
+     },
+     "bed": {
+      "pairs": 7,
+      "n": 7
+     },
+     "boulder": {
+      "pairs": 5,
+      "n": 7
+     },
+     "bowl": {
+      "pairs": 6,
+      "n": 6
+     },
+     "branch": {
+      "pairs": 6,
+      "n": 8
+     },
+     "brass": {
+      "pairs": 10,
+      "n": 10
+     },
+     "bread": {
+      "pairs": 5,
+      "n": 10
+     },
+     "bridge": {
+      "pairs": 6,
+      "n": 7
+     },
+     "bubble": {
+      "pairs": 5,
+      "n": 9
+     },
+     "bucket": {
+      "pairs": 1,
+      "n": 7
+     },
+     "chains": {
+      "pairs": 8,
+      "n": 10
+     },
+     "chair": {
+      "pairs": 6,
+      "n": 8
+     },
+     "coast": {
+      "pairs": 4,
+      "n": 9
+     },
+     "coat": {
+      "pairs": 3,
+      "n": 8
+     },
+     "concrete": {
+      "pairs": 4,
+      "n": 7
+     },
+     "cotton": {
+      "pairs": 3,
+      "n": 10
+     },
+     "creek": {
+      "pairs": 3,
+      "n": 9
+     },
+     "dirt": {
+      "pairs": 1,
+      "n": 10
+     },
+     "dog": {
+      "pairs": 7,
+      "n": 8
+     },
+     "dust": {
+      "pairs": 2,
+      "n": 6
+     },
+     "fan": {
+      "pairs": 6,
+      "n": 10
+     },
+     "flame": {
+      "pairs": 0,
+      "n": 4
+     },
+     "flower": {
+      "pairs": 3,
+      "n": 7
+     },
+     "forest": {
+      "pairs": 5,
+      "n": 9
+     },
+     "fruit": {
+      "pairs": 8,
+      "n": 9
+     },
+     "furniture": {
+      "pairs": 4,
+      "n": 8
+     },
+     "gemstone": {
+      "pairs": 0,
+      "n": 6
+     },
+     "ground": {
+      "pairs": 5,
+      "n": 10
+     },
+     "hat": {
+      "pairs": 1,
+      "n": 6
+     },
+     "house": {
+      "pairs": 6,
+      "n": 10
+     },
+     "jewelry": {
+      "pairs": 2,
+      "n": 6
+     },
+     "jungle": {
+      "pairs": 1,
+      "n": 7
+     },
+     "key": {
+      "pairs": 1,
+      "n": 5
+     },
+     "keyboard": {
+      "pairs": 0,
+      "n": 3
+     },
+     "knife": {
+      "pairs": 8,
+      "n": 14
+     },
+     "lake": {
+      "pairs": 7,
+      "n": 11
+     },
+     "library": {
+      "pairs": 7,
+      "n": 10
+     },
+     "lightbulb": {
+      "pairs": 3,
+      "n": 12
+     },
+     "lightning": {
+      "pairs": 4,
+      "n": 5
+     },
+     "mat": {
+      "pairs": 2,
+      "n": 7
+     },
+     "palm": {
+      "pairs": 6,
+      "n": 6
+     },
+     "pants": {
+      "pairs": 4,
+      "n": 12
+     },
+     "plant": {
+      "pairs": 5,
+      "n": 12
+     },
+     "ring": {
+      "pairs": 4,
+      "n": 8
+     },
+     "rock": {
+      "pairs": 4,
+      "n": 7
+     },
+     "roots": {
+      "pairs": 4,
+      "n": 4
+     },
+     "sand": {
+      "pairs": 4,
+      "n": 8
+     },
+     "sandwich": {
+      "pairs": 2,
+      "n": 7
+     },
+     "shower": {
+      "pairs": 3,
+      "n": 9
+     },
+     "snow": {
+      "pairs": 3,
+      "n": 5
+     },
+     "steel": {
+      "pairs": 2,
+      "n": 7
+     },
+     "steps": {
+      "pairs": 7,
+      "n": 10
+     },
+     "stream": {
+      "pairs": 5,
+      "n": 11
+     },
+     "tea": {
+      "pairs": 2,
+      "n": 5
+     },
+     "tomato": {
+      "pairs": 6,
+      "n": 12
+     },
+     "tower": {
+      "pairs": 8,
+      "n": 12
+     },
+     "tree": {
+      "pairs": 9,
+      "n": 10
+     },
+     "vegetable": {
+      "pairs": 1,
+      "n": 8
+     }
+    }
+   },
+   "no_keep": {
+    "hits": 741,
+    "first": 374,
+    "second": 367,
+    "pairs": 264,
+    "same": 213,
+    "reverse": 18,
+    "tie_pairs": 0,
+    "by_noun": {
+     "apple": {
+      "pairs": 8,
+      "n": 8
+     },
+     "basement": {
+      "pairs": 3,
+      "n": 7
+     },
+     "basket": {
+      "pairs": 5,
+      "n": 5
+     },
+     "bay": {
+      "pairs": 4,
+      "n": 7
+     },
+     "bed": {
+      "pairs": 7,
+      "n": 7
+     },
+     "boulder": {
+      "pairs": 5,
+      "n": 7
+     },
+     "bowl": {
+      "pairs": 6,
+      "n": 6
+     },
+     "branch": {
+      "pairs": 6,
+      "n": 8
+     },
+     "brass": {
+      "pairs": 10,
+      "n": 10
+     },
+     "bread": {
+      "pairs": 5,
+      "n": 10
+     },
+     "bridge": {
+      "pairs": 6,
+      "n": 7
+     },
+     "bubble": {
+      "pairs": 5,
+      "n": 9
+     },
+     "bucket": {
+      "pairs": 1,
+      "n": 7
+     },
+     "chains": {
+      "pairs": 8,
+      "n": 10
+     },
+     "chair": {
+      "pairs": 6,
+      "n": 8
+     },
+     "coast": {
+      "pairs": 4,
+      "n": 9
+     },
+     "coat": {
+      "pairs": 3,
+      "n": 8
+     },
+     "concrete": {
+      "pairs": 4,
+      "n": 7
+     },
+     "cotton": {
+      "pairs": 3,
+      "n": 10
+     },
+     "creek": {
+      "pairs": 3,
+      "n": 9
+     },
+     "dirt": {
+      "pairs": 1,
+      "n": 10
+     },
+     "dog": {
+      "pairs": 7,
+      "n": 8
+     },
+     "dust": {
+      "pairs": 2,
+      "n": 6
+     },
+     "fan": {
+      "pairs": 6,
+      "n": 10
+     },
+     "flame": {
+      "pairs": 0,
+      "n": 4
+     },
+     "flower": {
+      "pairs": 3,
+      "n": 7
+     },
+     "forest": {
+      "pairs": 5,
+      "n": 9
+     },
+     "fruit": {
+      "pairs": 8,
+      "n": 9
+     },
+     "furniture": {
+      "pairs": 4,
+      "n": 8
+     },
+     "gemstone": {
+      "pairs": 0,
+      "n": 6
+     },
+     "ground": {
+      "pairs": 5,
+      "n": 10
+     },
+     "hat": {
+      "pairs": 1,
+      "n": 6
+     },
+     "house": {
+      "pairs": 6,
+      "n": 10
+     },
+     "jewelry": {
+      "pairs": 2,
+      "n": 6
+     },
+     "jungle": {
+      "pairs": 1,
+      "n": 7
+     },
+     "key": {
+      "pairs": 1,
+      "n": 5
+     },
+     "keyboard": {
+      "pairs": 0,
+      "n": 3
+     },
+     "knife": {
+      "pairs": 8,
+      "n": 14
+     },
+     "lake": {
+      "pairs": 7,
+      "n": 11
+     },
+     "library": {
+      "pairs": 7,
+      "n": 10
+     },
+     "lightbulb": {
+      "pairs": 3,
+      "n": 12
+     },
+     "lightning": {
+      "pairs": 4,
+      "n": 5
+     },
+     "mat": {
+      "pairs": 2,
+      "n": 7
+     },
+     "palm": {
+      "pairs": 6,
+      "n": 6
+     },
+     "pants": {
+      "pairs": 4,
+      "n": 12
+     },
+     "plant": {
+      "pairs": 5,
+      "n": 12
+     },
+     "ring": {
+      "pairs": 4,
+      "n": 8
+     },
+     "rock": {
+      "pairs": 4,
+      "n": 7
+     },
+     "roots": {
+      "pairs": 4,
+      "n": 4
+     },
+     "sand": {
+      "pairs": 4,
+      "n": 8
+     },
+     "sandwich": {
+      "pairs": 2,
+      "n": 7
+     },
+     "shower": {
+      "pairs": 3,
+      "n": 9
+     },
+     "snow": {
+      "pairs": 3,
+      "n": 5
+     },
+     "steel": {
+      "pairs": 2,
+      "n": 7
+     },
+     "steps": {
+      "pairs": 7,
+      "n": 10
+     },
+     "stream": {
+      "pairs": 5,
+      "n": 11
+     },
+     "tea": {
+      "pairs": 2,
+      "n": 5
+     },
+     "tomato": {
+      "pairs": 6,
+      "n": 12
+     },
+     "tower": {
+      "pairs": 8,
+      "n": 12
+     },
+     "tree": {
+      "pairs": 9,
+      "n": 10
+     },
+     "vegetable": {
+      "pairs": 1,
+      "n": 8
+     }
+    }
+   },
+   "keep_fixed": {
+    "hits": 691,
+    "first": 351,
+    "second": 340,
+    "pairs": 208,
+    "same": 275,
+    "reverse": 12,
+    "tie_pairs": 0,
+    "by_noun": {
+     "apple": {
+      "pairs": 7,
+      "n": 8
+     },
+     "basement": {
+      "pairs": 1,
+      "n": 7
+     },
+     "basket": {
+      "pairs": 4,
+      "n": 5
+     },
+     "bay": {
+      "pairs": 0,
+      "n": 7
+     },
+     "bed": {
+      "pairs": 6,
+      "n": 7
+     },
+     "boulder": {
+      "pairs": 5,
+      "n": 7
+     },
+     "bowl": {
+      "pairs": 4,
+      "n": 6
+     },
+     "branch": {
+      "pairs": 3,
+      "n": 8
+     },
+     "brass": {
+      "pairs": 9,
+      "n": 10
+     },
+     "bread": {
+      "pairs": 4,
+      "n": 10
+     },
+     "bridge": {
+      "pairs": 5,
+      "n": 7
+     },
+     "bubble": {
+      "pairs": 5,
+      "n": 9
+     },
+     "bucket": {
+      "pairs": 1,
+      "n": 7
+     },
+     "chains": {
+      "pairs": 6,
+      "n": 10
+     },
+     "chair": {
+      "pairs": 4,
+      "n": 8
+     },
+     "coast": {
+      "pairs": 3,
+      "n": 9
+     },
+     "coat": {
+      "pairs": 1,
+      "n": 8
+     },
+     "concrete": {
+      "pairs": 4,
+      "n": 7
+     },
+     "cotton": {
+      "pairs": 4,
+      "n": 10
+     },
+     "creek": {
+      "pairs": 2,
+      "n": 9
+     },
+     "dirt": {
+      "pairs": 1,
+      "n": 10
+     },
+     "dog": {
+      "pairs": 6,
+      "n": 8
+     },
+     "dust": {
+      "pairs": 2,
+      "n": 6
+     },
+     "fan": {
+      "pairs": 5,
+      "n": 10
+     },
+     "flame": {
+      "pairs": 1,
+      "n": 4
+     },
+     "flower": {
+      "pairs": 3,
+      "n": 7
+     },
+     "forest": {
+      "pairs": 5,
+      "n": 9
+     },
+     "fruit": {
+      "pairs": 8,
+      "n": 9
+     },
+     "furniture": {
+      "pairs": 3,
+      "n": 8
+     },
+     "gemstone": {
+      "pairs": 0,
+      "n": 6
+     },
+     "ground": {
+      "pairs": 4,
+      "n": 10
+     },
+     "hat": {
+      "pairs": 1,
+      "n": 6
+     },
+     "house": {
+      "pairs": 5,
+      "n": 10
+     },
+     "jewelry": {
+      "pairs": 2,
+      "n": 6
+     },
+     "jungle": {
+      "pairs": 1,
+      "n": 7
+     },
+     "key": {
+      "pairs": 1,
+      "n": 5
+     },
+     "keyboard": {
+      "pairs": 0,
+      "n": 3
+     },
+     "knife": {
+      "pairs": 6,
+      "n": 14
+     },
+     "lake": {
+      "pairs": 4,
+      "n": 11
+     },
+     "library": {
+      "pairs": 6,
+      "n": 10
+     },
+     "lightbulb": {
+      "pairs": 5,
+      "n": 12
+     },
+     "lightning": {
+      "pairs": 2,
+      "n": 5
+     },
+     "mat": {
+      "pairs": 3,
+      "n": 7
+     },
+     "palm": {
+      "pairs": 5,
+      "n": 6
+     },
+     "pants": {
+      "pairs": 5,
+      "n": 12
+     },
+     "plant": {
+      "pairs": 5,
+      "n": 12
+     },
+     "ring": {
+      "pairs": 4,
+      "n": 8
+     },
+     "rock": {
+      "pairs": 2,
+      "n": 7
+     },
+     "roots": {
+      "pairs": 3,
+      "n": 4
+     },
+     "sand": {
+      "pairs": 4,
+      "n": 8
+     },
+     "sandwich": {
+      "pairs": 0,
+      "n": 7
+     },
+     "shower": {
+      "pairs": 2,
+      "n": 9
+     },
+     "snow": {
+      "pairs": 2,
+      "n": 5
+     },
+     "steel": {
+      "pairs": 1,
+      "n": 7
+     },
+     "steps": {
+      "pairs": 3,
+      "n": 10
+     },
+     "stream": {
+      "pairs": 4,
+      "n": 11
+     },
+     "tea": {
+      "pairs": 1,
+      "n": 5
+     },
+     "tomato": {
+      "pairs": 6,
+      "n": 12
+     },
+     "tower": {
+      "pairs": 4,
+      "n": 12
+     },
+     "tree": {
+      "pairs": 5,
+      "n": 10
+     },
+     "vegetable": {
+      "pairs": 0,
+      "n": 8
+     }
+    }
+   },
+   "keep_value": {
+    "hits": 677,
+    "first": 349,
+    "second": 328,
+    "pairs": 193,
+    "same": 291,
+    "reverse": 11,
+    "tie_pairs": 0,
+    "by_noun": {
+     "apple": {
+      "pairs": 6,
+      "n": 8
+     },
+     "basement": {
+      "pairs": 1,
+      "n": 7
+     },
+     "basket": {
+      "pairs": 4,
+      "n": 5
+     },
+     "bay": {
+      "pairs": 0,
+      "n": 7
+     },
+     "bed": {
+      "pairs": 5,
+      "n": 7
+     },
+     "boulder": {
+      "pairs": 5,
+      "n": 7
+     },
+     "bowl": {
+      "pairs": 4,
+      "n": 6
+     },
+     "branch": {
+      "pairs": 4,
+      "n": 8
+     },
+     "brass": {
+      "pairs": 8,
+      "n": 10
+     },
+     "bread": {
+      "pairs": 5,
+      "n": 10
+     },
+     "bridge": {
+      "pairs": 5,
+      "n": 7
+     },
+     "bubble": {
+      "pairs": 5,
+      "n": 9
+     },
+     "bucket": {
+      "pairs": 2,
+      "n": 7
+     },
+     "chains": {
+      "pairs": 3,
+      "n": 10
+     },
+     "chair": {
+      "pairs": 5,
+      "n": 8
+     },
+     "coast": {
+      "pairs": 3,
+      "n": 9
+     },
+     "coat": {
+      "pairs": 2,
+      "n": 8
+     },
+     "concrete": {
+      "pairs": 4,
+      "n": 7
+     },
+     "cotton": {
+      "pairs": 5,
+      "n": 10
+     },
+     "creek": {
+      "pairs": 2,
+      "n": 9
+     },
+     "dirt": {
+      "pairs": 1,
+      "n": 10
+     },
+     "dog": {
+      "pairs": 4,
+      "n": 8
+     },
+     "dust": {
+      "pairs": 1,
+      "n": 6
+     },
+     "fan": {
+      "pairs": 4,
+      "n": 10
+     },
+     "flame": {
+      "pairs": 1,
+      "n": 4
+     },
+     "flower": {
+      "pairs": 3,
+      "n": 7
+     },
+     "forest": {
+      "pairs": 6,
+      "n": 9
+     },
+     "fruit": {
+      "pairs": 7,
+      "n": 9
+     },
+     "furniture": {
+      "pairs": 3,
+      "n": 8
+     },
+     "gemstone": {
+      "pairs": 0,
+      "n": 6
+     },
+     "ground": {
+      "pairs": 4,
+      "n": 10
+     },
+     "hat": {
+      "pairs": 1,
+      "n": 6
+     },
+     "house": {
+      "pairs": 6,
+      "n": 10
+     },
+     "jewelry": {
+      "pairs": 2,
+      "n": 6
+     },
+     "jungle": {
+      "pairs": 1,
+      "n": 7
+     },
+     "key": {
+      "pairs": 1,
+      "n": 5
+     },
+     "keyboard": {
+      "pairs": 0,
+      "n": 3
+     },
+     "knife": {
+      "pairs": 4,
+      "n": 14
+     },
+     "lake": {
+      "pairs": 5,
+      "n": 11
+     },
+     "library": {
+      "pairs": 7,
+      "n": 10
+     },
+     "lightbulb": {
+      "pairs": 3,
+      "n": 12
+     },
+     "lightning": {
+      "pairs": 1,
+      "n": 5
+     },
+     "mat": {
+      "pairs": 3,
+      "n": 7
+     },
+     "palm": {
+      "pairs": 3,
+      "n": 6
+     },
+     "pants": {
+      "pairs": 4,
+      "n": 12
+     },
+     "plant": {
+      "pairs": 4,
+      "n": 12
+     },
+     "ring": {
+      "pairs": 5,
+      "n": 8
+     },
+     "rock": {
+      "pairs": 1,
+      "n": 7
+     },
+     "roots": {
+      "pairs": 2,
+      "n": 4
+     },
+     "sand": {
+      "pairs": 4,
+      "n": 8
+     },
+     "sandwich": {
+      "pairs": 1,
+      "n": 7
+     },
+     "shower": {
+      "pairs": 2,
+      "n": 9
+     },
+     "snow": {
+      "pairs": 2,
+      "n": 5
+     },
+     "steel": {
+      "pairs": 2,
+      "n": 7
+     },
+     "steps": {
+      "pairs": 2,
+      "n": 10
+     },
+     "stream": {
+      "pairs": 4,
+      "n": 11
+     },
+     "tea": {
+      "pairs": 0,
+      "n": 5
+     },
+     "tomato": {
+      "pairs": 4,
+      "n": 12
+     },
+     "tower": {
+      "pairs": 2,
+      "n": 12
+     },
+     "tree": {
+      "pairs": 5,
+      "n": 10
+     },
+     "vegetable": {
+      "pairs": 0,
+      "n": 8
+     }
+    }
+   }
+  },
+  "contrasts": {
+   "keep_value-image": {
+    "pairs": {
+     "pp": 38.98989898989899,
+     "ci": [
+      33.763170352336516,
+      44.37753974477793
+     ],
+     "gains": 193,
+     "losses": 0
+    },
+    "hits": {
+     "pp": 18.383838383838384,
+     "ci": [
+      15.553184537997469,
+      21.30024428274428
+     ],
+     "gains": 193,
+     "losses": 11
+    }
+   },
+   "keep_value-sentence": {
+    "pairs": {
+     "pp": 9.8989898989899,
+     "ci": [
+      4.8679456313624385,
+      15.068493150684931
+     ],
+     "gains": 111,
+     "losses": 62
+    },
+    "hits": {
+     "pp": 6.0606060606060606,
+     "ci": [
+      3.1512391541982647,
+      8.928571428571429
+     ],
+     "gains": 128,
+     "losses": 68
+    }
+   },
+   "keep_value-sentence_prefix": {
+    "pairs": {
+     "pp": 6.262626262626263,
+     "ci": [
+      0.8473682328541802,
+      11.696061963419183
+     ],
+     "gains": 93,
+     "losses": 62
+    },
+    "hits": {
+     "pp": 3.8383838383838382,
+     "ci": [
+      0.8474128354893038,
+      6.800019157088123
+     ],
+     "gains": 107,
+     "losses": 70
+    }
+   },
+   "keep_value-h_keep": {
+    "pairs": {
+     "pp": 38.98989898989899,
+     "ci": [
+      33.763170352336516,
+      44.37753974477793
+     ],
+     "gains": 193,
+     "losses": 0
+    },
+    "hits": {
+     "pp": 18.383838383838384,
+     "ci": [
+      15.553184537997469,
+      21.30024428274428
+     ],
+     "gains": 193,
+     "losses": 11
+    }
+   },
+   "keep_value-value_clip": {
+    "pairs": {
+     "pp": 0.8080808080808081,
+     "ci": [
+      -4.5738045738045745,
+      6.048544606854837
+     ],
+     "gains": 70,
+     "losses": 66
+    },
+    "hits": {
+     "pp": 1.6161616161616161,
+     "ci": [
+      -1.294820717131474,
+      4.435483870967742
+     ],
+     "gains": 86,
+     "losses": 71
+    }
+   },
+   "keep_value-value_qa": {
+    "pairs": {
+     "pp": -17.77777777777778,
+     "ci": [
+      -22.920892494929006,
+      -12.633722141682297
+     ],
+     "gains": 36,
+     "losses": 124
+    },
+    "hits": {
+     "pp": -7.474747474747474,
+     "ci": [
+      -10.735617871717066,
+      -4.1577884938880825
+     ],
+     "gains": 55,
+     "losses": 129
+    }
+   },
+   "keep_value-target_fixed": {
+    "pairs": {
+     "pp": -10.505050505050505,
+     "ci": [
+      -15.157490675507669,
+      -5.893909626719057
+     ],
+     "gains": 27,
+     "losses": 79
+    },
+    "hits": {
+     "pp": -4.646464646464646,
+     "ci": [
+      -7.23147089854053,
+      -2.02987660581474
+     ],
+     "gains": 38,
+     "losses": 84
+    }
+   },
+   "keep_value-target_fit": {
+    "pairs": {
+     "pp": -14.343434343434344,
+     "ci": [
+      -19.148936170212767,
+      -9.619238476953909
+     ],
+     "gains": 23,
+     "losses": 94
+    },
+    "hits": {
+     "pp": -6.4646464646464645,
+     "ci": [
+      -9.166666666666666,
+      -3.8135593220338984
+     ],
+     "gains": 34,
+     "losses": 98
+    }
+   },
+   "keep_value-no_keep": {
+    "pairs": {
+     "pp": -14.343434343434344,
+     "ci": [
+      -19.148936170212767,
+      -9.619238476953909
+     ],
+     "gains": 23,
+     "losses": 94
+    },
+    "hits": {
+     "pp": -6.4646464646464645,
+     "ci": [
+      -9.166666666666666,
+      -3.8135593220338984
+     ],
+     "gains": 34,
+     "losses": 98
+    }
+   },
+   "keep_value-keep_fixed": {
+    "pairs": {
+     "pp": -3.0303030303030303,
+     "ci": [
+      -5.905511811023622,
+      -0.19568516083659504
+     ],
+     "gains": 14,
+     "losses": 29
+    },
+    "hits": {
+     "pp": -1.4141414141414141,
+     "ci": [
+      -2.9106290024964725,
+      0.0996065637649004
+     ],
+     "gains": 18,
+     "losses": 32
+    }
+   },
+   "value_clip-sentence_prefix": {
+    "pairs": {
+     "pp": 5.454545454545454,
+     "ci": [
+      0.42194092827004215,
+      10.600072765072763
+     ],
+     "gains": 74,
+     "losses": 47
+    },
+    "hits": {
+     "pp": 2.2222222222222223,
+     "ci": [
+      -0.4098571043861716,
+      4.8582995951417
+     ],
+     "gains": 85,
+     "losses": 63
+    }
+   },
+   "value_clip-sentence": {
+    "pairs": {
+     "pp": 9.090909090909092,
+     "ci": [
+      2.8515564623326846,
+      15.473887814313347
+     ],
+     "gains": 99,
+     "losses": 54
+    },
+    "hits": {
+     "pp": 4.444444444444445,
+     "ci": [
+      1.1021492985971943,
+      7.764024712567727
+     ],
+     "gains": 113,
+     "losses": 71
+    }
+   },
+   "value_qa-value_clip": {
+    "pairs": {
+     "pp": 18.585858585858585,
+     "ci": [
+      12.4031007751938,
+      24.897959183673468
+     ],
+     "gains": 144,
+     "losses": 52
+    },
+    "hits": {
+     "pp": 9.090909090909092,
+     "ci": [
+      4.999755381604697,
+      13.2495164410058
+     ],
+     "gains": 156,
+     "losses": 68
+    }
+   },
+   "target_fit-value_qa": {
+    "pairs": {
+     "pp": -3.4343434343434343,
+     "ci": [
+      -7.740908107838325,
+      0.9690392865206585
+     ],
+     "gains": 37,
+     "losses": 54
+    },
+    "hits": {
+     "pp": -1.0101010101010102,
+     "ci": [
+      -3.7864445425125037,
+      1.804734863018954
+     ],
+     "gains": 51,
+     "losses": 59
+    }
+   }
+  }
+ }
+}

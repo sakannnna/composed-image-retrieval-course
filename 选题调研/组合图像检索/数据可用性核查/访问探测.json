@@ -1,0 +1,168 @@
+{
+  "date": "2026-10-25",
+  "results": [
+    {
+      "name": "circo_val",
+      "url": "https://raw.githubusercontent.com/miccunifi/CIRCO/main/annotations/val.json",
+      "status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "length": "111978",
+      "range": null,
+      "received": 111978,
+      "signature": "5b0a202020207b0a20202020",
+      "queries": 220,
+      "first": {
+        "reference_img_id": 271520,
+        "target_img_id": 355099,
+        "relative_caption": "shows two people and has a more colorful background",
+        "shared_concept": "a girl with a traditional Chinese umbrella",
+        "gt_img_ids": [
+          355099,
+          528417,
+          534704
+        ],
+        "id": 0,
+        "semantic_aspects": [
+          "cardinality",
+          "statement_with_conjunction",
+          "comparative_statement",
+          "spatial_relations_background"
+        ]
+      }
+    },
+    {
+      "name": "coco_images_https",
+      "url": "https://images.cocodataset.org/zips/unlabeled2017.zip",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'images.cocodataset.org'. (_ssl.c:1010)>"
+    },
+    {
+      "name": "coco_images_http",
+      "url": "http://images.cocodataset.org/zips/unlabeled2017.zip",
+      "status": 206,
+      "content_type": "application/zip",
+      "length": "65536",
+      "range": "bytes 0-65535/20126613414",
+      "received": 64,
+      "signature": "504b03040a0000000000e59b"
+    },
+    {
+      "name": "coco_info",
+      "url": "http://images.cocodataset.org/annotations/image_info_unlabeled2017.zip",
+      "status": 206,
+      "content_type": "application/zip",
+      "length": "65536",
+      "range": "bytes 0-65535/4902013",
+      "received": 64,
+      "signature": "504b03041400000008002a7b"
+    },
+    {
+      "name": "icir_api",
+      "url": "https://huggingface.co/api/datasets/billpsomas/icir/tree/main?recursive=true&limit=1000",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "length": "26517",
+      "range": null,
+      "received": 26517,
+      "signature": "5b7b2274797065223a226469",
+      "listed_files": 84,
+      "listed_total_bytes": 66463169204,
+      "examples": [
+        {
+          "path": ".gitattributes",
+          "size": 2528
+        },
+        {
+          "path": "LICENSE",
+          "size": 20849
+        },
+        {
+          "path": "README.md",
+          "size": 3254
+        },
+        {
+          "path": "VERSION.txt",
+          "size": 225
+        },
+        {
+          "path": "annotations/database_files.csv",
+          "size": 68469332
+        }
+      ],
+      "next": null
+    },
+    {
+      "name": "hqedit_api",
+      "url": "https://huggingface.co/api/datasets/UCSC-VLAA/HQ-Edit/tree/main?recursive=true&limit=1000",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "length": "188053",
+      "range": null,
+      "received": 188053,
+      "signature": "5b7b2274797065223a226469",
+      "listed_files": 610,
+      "listed_total_bytes": 319096465034,
+      "examples": [
+        {
+          "path": ".gitattributes",
+          "size": 2307
+        },
+        {
+          "path": "README.md",
+          "size": 2316
+        },
+        {
+          "path": "data/HQ-Edit_0.parquet",
+          "size": 524429865
+        },
+        {
+          "path": "data/HQ-Edit_1.parquet",
+          "size": 526040748
+        },
+        {
+          "path": "data/HQ-Edit_10.parquet",
+          "size": 524422421
+        }
+      ],
+      "next": null
+    },
+    {
+      "name": "fashion_meta",
+      "url": "https://api.github.com/repos/hongwang600/fashion-iq-metadata/contents",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "length": "754",
+      "range": null,
+      "received": 754,
+      "signature": "5b7b226e616d65223a22696d",
+      "files": [
+        "image_url"
+      ]
+    },
+    {
+      "name": "macir_drive",
+      "url": "https://drive.google.com/drive/folders/1n-rkVgvnFJ49JxJL9bl2UPefaw3uTqhW",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "length": null,
+      "range": null,
+      "received": 311083,
+      "signature": "3c21444f4354595045206874",
+      "title": [
+        "MACIR - Google 云端硬盘",
+        "Compressed archive"
+      ],
+      "archive_names": [
+        "this.tar",
+        "e.tar",
+        "f.tar",
+        "a.tar",
+        "x22MACIR_dataset.zip",
+        "MACIR_dataset.zip",
+        "b.tar",
+        "manifest.json",
+        "d.tar",
+        "g.tar"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+ "fields": [
+  "leg length of the pants",
+  "main color of the garment",
+  "presence of a large printed graphic on the front of the garment"
+ ],
+ "job_sha": "34bdd55ce333791da7e63139335292d499ae49ac13643bd7bd691c7c645f5193",
+ "images": 1782,
+ "vectors": 1828,
+ "blocks": [
+  {
+   "start": 0,
+   "pictures": 192,
+   "vectors": 196,
+   "batch": 10,
+   "seconds": 6.650439099990763,
+   "max_allocated_MiB": 3830.74853515625,
+   "max_reserved_MiB": 3986.0
+  },
+  {
+   "start": 192,
+   "pictures": 192,
+   "vectors": 197,
+   "batch": 10,
+   "seconds": 5.606578700011596,
+   "max_allocated_MiB": 3830.74853515625,
+   "max_reserved_MiB": 3986.0
+  },
+  {
+   "start": 384,
+   "pictures": 192,
+   "vectors": 196,
+   "batch": 10,
+   "seconds": 5.7279363999841735,
+   "max_allocated_MiB": 3830.74853515625,
+   "max_reserved_MiB": 3986.0
+  },
+  {
+   "start": 576,
+   "pictures": 192,
+   "vectors": 199,
+   "batch": 10,
+   "seconds": 5.889700599946082,
+   "max_allocated_MiB": 3830.74853515625,
+   "max_reserved_MiB": 3986.0
+  },
+  {
+   "start": 768,
+   "pictures": 192,
+   "vectors": 198,
+   "batch": 10,
+   "seconds": 5.734541399986483,
+   "max_allocated_MiB": 3830.74853515625,
+   "max_reserved_MiB": 3986.0
+  },
+  {
+   "start": 960,
+   "pictures": 192,
+   "vectors": 194,
+   "batch": 10,
+   "seconds": 5.718209799961187,
+   "max_allocated_MiB": 3830.74853515625,
+   "max_reserved_MiB": 3986.0
+  },
+  {
+   "start": 1152,
+   "pictures": 192,
+   "vectors": 195,
+   "batch": 10,
+   "seconds": 6.094535999931395,
+   "max_allocated_MiB": 3830.74853515625,
+   "max_reserved_MiB": 3988.0
+  },
+  {
+   "start": 1344,
+   "pictures": 192,
+   "vectors": 197,
+   "batch": 10,
+   "seconds": 5.619753499981016,
+   "max_allocated_MiB": 3830.74853515625,
+   "max_reserved_MiB": 3988.0
+  },
+  {
+   "start": 1536,
+   "pictures": 192,
+   "vectors": 199,
+   "batch": 10,
+   "seconds": 5.678098300006241,
+   "max_allocated_MiB": 3830.74853515625,
+   "max_reserved_MiB": 3988.0
+  },
+  {
+   "start": 1728,
+   "pictures": 54,
+   "vectors": 57,
+   "batch": 10,
+   "seconds": 1.8725579000310972,
+   "max_allocated_MiB": 3830.74853515625,
+   "max_reserved_MiB": 3988.0
+  }
+ ],
+ "compute_s": 54.59235169983003,
+ "max_allocated_MiB": 3830.74853515625
+}

@@ -1,0 +1,27 @@
+{
+  "checkpoint_md5": "7d945f84acee4b28af3cdf7484bd66e4",
+  "reference": "official MagicLens large / JAX CPU",
+  "per_example": [
+    {
+      "id": "q001",
+      "cosine": 0.9999999999986722,
+      "max_abs": 2.3379107005894184e-07
+    },
+    {
+      "id": "q002",
+      "cosine": 0.9999999999978779,
+      "max_abs": 2.384185791015625e-07
+    },
+    {
+      "id": "d9440f2c7d5461ed17e5.png",
+      "cosine": 0.9999999999911182,
+      "max_abs": 4.973262548446655e-07
+    }
+  ],
+  "token_ids_match": true,
+  "criteria": {
+    "cosine_min": 0.999,
+    "max_abs_max": 0.005
+  },
+  "passed": true
+}

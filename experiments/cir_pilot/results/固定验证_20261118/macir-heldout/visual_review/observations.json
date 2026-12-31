@@ -1,0 +1,126 @@
+{
+  "dataset": "MA-CIR held-out",
+  "mode": "direct pure",
+  "config_hash": "c423d02baa3cd5a3",
+  "all_queries_complete": true,
+  "total_queries": 1621,
+  "selection_rule": {
+    "improvement": "target becomes rank1 from old rank2..10; sort by old_target_rank descending, then numeric query_id ascending; first2",
+    "degradation": "target leaves old rank1; sort by new_target_rank descending, then numeric query_id ascending; first2"
+  },
+  "selection_file": ".\\experiments\\cir_pilot\\results\\固定验证_20261118\\macir-heldout\\visual_review\\selection.json",
+  "inspection": "Codex read-only visual inspection of original local images, plus full-frame aspect-preserving comparison sheets. GT duplicates the new top1 for improvements and the old top1 for degradations. No crops, image generation, GPU inference, label edits, ranking edits, prompt changes, or direct-edit result inspection.",
+  "reviewer": "Codex; observations are not human-adjudicated ground truth",
+  "limitations": "Four deterministic extreme-rank cases illustrate observed behavior, not random-sample error proportions. Mechanistic explanations are interpretations, not causal proof.",
+  "cases": [
+    {
+      "kind": "improved",
+      "query_id": 208,
+      "caption": "Make the mouse into a clock",
+      "condition_type": "replace",
+      "composition_type": "naive_object",
+      "target_rank_before": 10,
+      "target_rank_after": 1,
+      "images": {
+        "reference": "6243603118_f07a628653_o.jpg",
+        "lincir_top1": "6243603118_f07a628653_o_edit_4.jpg",
+        "direct_top1": "6243603118_f07a628653_o_edit_5.jpg",
+        "target": "6243603118_f07a628653_o_edit_5.jpg"
+      },
+      "paths": {
+        "reference": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\6243603118_f07a628653_o.jpg",
+        "lincir_top1": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\6243603118_f07a628653_o_edit_4.jpg",
+        "direct_top1": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\6243603118_f07a628653_o_edit_5.jpg",
+        "target": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\6243603118_f07a628653_o_edit_5.jpg",
+        "comparison": ".\\experiments\\cir_pilot\\results\\固定验证_20261118\\macir-heldout\\visual_review\\images\\q208_comparison.png"
+      },
+      "observation": "参考图桌面前方有键盘，键盘右侧有白色鼠标。LinCIR首位把键盘所在位置换成了大钟，但右侧鼠标仍在；新首位/标注目标保留键盘，并把原鼠标位置换为小钟。",
+      "interpretation": "明确改善：候选都包含钟，重排在此例区分了替换鼠标与替换键盘，兼顾被修改对象和无关对象保留。",
+      "judgment": "visually_supported_improvement",
+      "annotation_ambiguity": "本次所看三张唯一图没有明显目标歧义；不据此断言图库中不存在其他合理答案。",
+      "review_focus": "对照鼠标所在位置是否仍有鼠标，并检查键盘是否保留。"
+    },
+    {
+      "kind": "improved",
+      "query_id": 369,
+      "caption": "Attach a bird that has its back to the camera and is standing still.",
+      "condition_type": "add",
+      "composition_type": "action",
+      "target_rank_before": 10,
+      "target_rank_after": 1,
+      "images": {
+        "reference": "6821613087_af6f14453e_o_edit_3.jpg",
+        "lincir_top1": "5826983005_00ec3fae13_o_edit_3.jpg",
+        "direct_top1": "6821613087_af6f14453e_o_edit_1.jpg",
+        "target": "6821613087_af6f14453e_o_edit_1.jpg"
+      },
+      "paths": {
+        "reference": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\6821613087_af6f14453e_o_edit_3.jpg",
+        "lincir_top1": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\5826983005_00ec3fae13_o_edit_3.jpg",
+        "direct_top1": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\6821613087_af6f14453e_o_edit_1.jpg",
+        "target": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\6821613087_af6f14453e_o_edit_1.jpg",
+        "comparison": ".\\experiments\\cir_pilot\\results\\固定验证_20261118\\macir-heldout\\visual_review\\images\\q369_comparison.png"
+      },
+      "observation": "参考图是无鸟的沙土地面。LinCIR首位也是另一幅地面照片，未见要求添加的鸟。新首位/标注目标保留参考地面，并出现一只背部朝相机、头略向侧方、双脚站立的鸟。",
+      "interpretation": "明确改善：克服仅匹配地面纹理/背景、忽略新增主体的结果；鸟的朝向和站姿也与指令大致相符。",
+      "judgment": "visually_supported_improvement",
+      "annotation_ambiguity": "单帧能观察站姿，不能严格证明运动学意义的静止；鸟存在与否的差异明确。",
+      "review_focus": "先确认鸟是否出现，再看背部朝向和站姿；不要只判断背景相似。"
+    },
+    {
+      "kind": "degraded",
+      "query_id": 177,
+      "caption": "Clear the cat is standing upright",
+      "condition_type": "remove",
+      "composition_type": "action",
+      "target_rank_before": 1,
+      "target_rank_after": 9,
+      "images": {
+        "reference": "9282885068_00ec40588c_o.jpg",
+        "lincir_top1": "9282885068_00ec40588c_o_edit_2.jpg",
+        "direct_top1": "9282885068_00ec40588c_o_edit_1.jpg",
+        "target": "9282885068_00ec40588c_o_edit_2.jpg"
+      },
+      "paths": {
+        "reference": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\9282885068_00ec40588c_o.jpg",
+        "lincir_top1": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\9282885068_00ec40588c_o_edit_2.jpg",
+        "direct_top1": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\9282885068_00ec40588c_o_edit_1.jpg",
+        "target": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\9282885068_00ec40588c_o_edit_2.jpg",
+        "comparison": ".\\experiments\\cir_pilot\\results\\固定验证_20261118\\macir-heldout\\visual_review\\images\\q177_comparison.png"
+      },
+      "observation": "参考图有两只猫：后方偏左的猫身体较直立，右下方的猫卧坐。LinCIR首位/标注目标删除了后方直立猫，保留右下猫；VLM新首位则保留直立猫、删掉右下猫。",
+      "interpretation": "按数据集删除意图是明确误伤：指令所指的直立猫反而保留。现象同时符合删除极性处理失败或动作指代绑定失败，不能仅凭排名断言模型内部是哪一种原因。",
+      "judgment": "visually_supported_degradation_with_instruction_ambiguity",
+      "annotation_ambiguity": "原句 Clear the cat is standing upright 语法不自然，Clear 可被误解为使其更清晰。删除意图下GT与图像一致，但建议同学复核指令歧义，不把该例写成无歧义的纯视觉失败。",
+      "review_focus": "先统一将Clear解释为移除，再指出需要移除的是后方直立猫；分别核查两个候选删掉了哪只猫。"
+    },
+    {
+      "kind": "degraded",
+      "query_id": 623,
+      "caption": "Substitute a fox that is leaning toward the other fox and appears to be nuzzling or grooming it with a hyena",
+      "condition_type": "replace",
+      "composition_type": "action",
+      "target_rank_before": 1,
+      "target_rank_after": 9,
+      "images": {
+        "reference": "15013294535_674943d7f0_o.jpg",
+        "lincir_top1": "15013294535_674943d7f0_o_edit_4.jpg",
+        "direct_top1": "15013294535_674943d7f0_o_edit_6.jpg",
+        "target": "15013294535_674943d7f0_o_edit_4.jpg"
+      },
+      "paths": {
+        "reference": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\15013294535_674943d7f0_o.jpg",
+        "lincir_top1": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\15013294535_674943d7f0_o_edit_4.jpg",
+        "direct_top1": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\15013294535_674943d7f0_o_edit_6.jpg",
+        "target": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\15013294535_674943d7f0_o_edit_4.jpg",
+        "comparison": ".\\experiments\\cir_pilot\\results\\固定验证_20261118\\macir-heldout\\visual_review\\images\\q623_comparison.png"
+      },
+      "observation": "参考图中右侧狐狸倾身靠近左侧狐狸，嘴部接触其头部。LinCIR首位/标注目标把右侧狐狸替换为鬣狗，并保留左侧狐狸；VLM新首位保留两只原狐狸，只在右上角新增了一部分鬣狗。",
+      "interpretation": "明确误伤：满足出现鬣狗的正向词面条件，却未完成旧对象消失和指定对象替换，是把替换近似成添加的可见例子。",
+      "judgment": "visually_supported_degradation",
+      "annotation_ambiguity": "目标与新首位均有明显合成编辑痕迹，目标中的鬣狗不完全保持原接触姿势；但句中的动作主要用于定位原图中要替换的右侧狐狸。新首位两只狐狸仍在，与替换要求的矛盾清楚。",
+      "review_focus": "数清原来的两只狐狸是否仍都存在；鬣狗应替换右侧倾身狐狸，不能只在角落增加。"
+    }
+  ],
+  "rankings_unchanged_sha256_verified": true
+}

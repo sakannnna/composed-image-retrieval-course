@@ -1,0 +1,110 @@
+{
+  "negation": {
+    "url": "https://huggingface.co/datasets/code-kunkun/FISD/resolve/71bc5c6407f5f4cf5100520b369dd2e6d2675f37/annotations/negation_triplets_200.json",
+    "sha256": "d4d7e7a047905ea22b92866ab7deadcd1141f441d5d4c1d995c7144553056e39",
+    "queries": 200,
+    "fields": [
+      "reference_image",
+      "target_image",
+      "instruction",
+      "hard_negative_image"
+    ],
+    "unique_image_paths": 600,
+    "every_row_has_required_fields": true,
+    "sample_shape": {
+      "reference_image": "images/negation/1/image1_511113.png",
+      "target_image": "images/negation/1/image2_511113.png",
+      "hard_negative_image": "images/negation/1/hard_negative_final.png"
+    }
+  },
+  "cardinality": {
+    "url": "https://huggingface.co/datasets/code-kunkun/FISD/resolve/71bc5c6407f5f4cf5100520b369dd2e6d2675f37/annotations/cardinality_triplets_200.json",
+    "sha256": "e4abc0f418541b139f1e944de6c208ca4620e9822811589dd21fd677c56d81e5",
+    "queries": 200,
+    "fields": [
+      "reference_image",
+      "target_image",
+      "hard_negative_image",
+      "instruction"
+    ],
+    "unique_image_paths": 600,
+    "every_row_has_required_fields": true,
+    "sample_shape": {
+      "reference_image": "images/cardinality/coco_cardinality/bowl/8_1.png",
+      "target_image": "images/cardinality/coco_cardinality/bowl/9_1.png",
+      "hard_negative_image": "images/cardinality/coco_cardinality/bowl/2_1.png"
+    }
+  },
+  "addition": {
+    "url": "https://huggingface.co/datasets/code-kunkun/FISD/resolve/71bc5c6407f5f4cf5100520b369dd2e6d2675f37/annotations/addition_triplets_200.json",
+    "sha256": "c9876a3f0050ab5820ceee20e6ab2b7e63412939250c33e455908f98b7c9fe92",
+    "queries": 200,
+    "fields": [
+      "reference_image",
+      "target_image",
+      "instruction",
+      "hard_negative_image"
+    ],
+    "unique_image_paths": 600,
+    "every_row_has_required_fields": true,
+    "sample_shape": {
+      "reference_image": "images/addition/4/0.png",
+      "target_image": "images/addition/4/1.png",
+      "hard_negative_image": "images/addition/4/hard_negative_final.png"
+    }
+  },
+  "change": {
+    "url": "https://huggingface.co/datasets/code-kunkun/FISD/resolve/71bc5c6407f5f4cf5100520b369dd2e6d2675f37/annotations/change_triplets_200.json",
+    "sha256": "9f6dbb5977b6089d6c6de08bf44fa4607e897d87173b1c4d5a41177e4b5b204d",
+    "queries": 200,
+    "fields": [
+      "reference_image",
+      "target_image",
+      "instruction",
+      "hard_negative_image"
+    ],
+    "unique_image_paths": 600,
+    "every_row_has_required_fields": true,
+    "sample_shape": {
+      "reference_image": "images/change/3/image1_842772.png",
+      "target_image": "images/change/3/image2_842772.png",
+      "hard_negative_image": "images/change/3/hard_negative_final.png"
+    }
+  },
+  "background": {
+    "url": "https://huggingface.co/datasets/code-kunkun/FISD/resolve/71bc5c6407f5f4cf5100520b369dd2e6d2675f37/annotations/background_triplets_200.json",
+    "sha256": "4488aa7ded03012c52359bde9524d1c9767735e462f893ebe30c181ab74e3672",
+    "queries": 200,
+    "fields": [
+      "reference_image",
+      "target_image",
+      "instruction",
+      "hard_negative_image"
+    ],
+    "unique_image_paths": 600,
+    "every_row_has_required_fields": true,
+    "sample_shape": {
+      "reference_image": "images/background/0/image1_753856.png",
+      "target_image": "images/background/0/image2_753856.png",
+      "hard_negative_image": "images/background/0/hard_negative.png"
+    }
+  },
+  "complex": {
+    "url": "https://huggingface.co/datasets/code-kunkun/FISD/resolve/71bc5c6407f5f4cf5100520b369dd2e6d2675f37/annotations/complex_triplets_200.json",
+    "sha256": "699c8b24a1d984d7834e05f8703c9049d179cf43d631c949c90a0fb81018f10a",
+    "queries": 200,
+    "fields": [
+      "reference_image",
+      "target_image",
+      "hard_negative_image",
+      "instruction"
+    ],
+    "unique_image_paths": 600,
+    "every_row_has_required_fields": true,
+    "sample_shape": {
+      "reference_image": "images/complex_instruction_sdxl/1/reference_image_949747.png",
+      "target_image": "images/complex_instruction_sdxl/1/target_image_949747.png",
+      "hard_negative_image": "images/complex_instruction_sdxl/1/hard_negative.png"
+    }
+  }
+}

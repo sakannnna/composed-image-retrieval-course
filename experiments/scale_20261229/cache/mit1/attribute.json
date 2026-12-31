@@ -1,0 +1,86 @@
+{
+ "fields": [
+  "main subject or object in the scene",
+  "main color of the garment",
+  "presence of a large printed graphic on the front of the garment"
+ ],
+ "job_sha": "1bc2646a435396140d843d47b40a24ce0ad8e8c423b5ba0edf866a803e600730",
+ "images": 1464,
+ "vectors": 1464,
+ "blocks": [
+  {
+   "start": 0,
+   "pictures": 192,
+   "vectors": 192,
+   "batch": 10,
+   "seconds": 9.16951599996537,
+   "max_allocated_MiB": 3721.65673828125,
+   "max_reserved_MiB": 3758.0
+  },
+  {
+   "start": 192,
+   "pictures": 192,
+   "vectors": 192,
+   "batch": 10,
+   "seconds": 7.91286229994148,
+   "max_allocated_MiB": 3721.6572265625,
+   "max_reserved_MiB": 3758.0
+  },
+  {
+   "start": 384,
+   "pictures": 192,
+   "vectors": 192,
+   "batch": 10,
+   "seconds": 7.520561199984513,
+   "max_allocated_MiB": 3721.6572265625,
+   "max_reserved_MiB": 3758.0
+  },
+  {
+   "start": 576,
+   "pictures": 192,
+   "vectors": 192,
+   "batch": 10,
+   "seconds": 8.204890200053342,
+   "max_allocated_MiB": 3721.6572265625,
+   "max_reserved_MiB": 3758.0
+  },
+  {
+   "start": 768,
+   "pictures": 192,
+   "vectors": 192,
+   "batch": 10,
+   "seconds": 7.880583700025454,
+   "max_allocated_MiB": 3721.6572265625,
+   "max_reserved_MiB": 3758.0
+  },
+  {
+   "start": 960,
+   "pictures": 192,
+   "vectors": 192,
+   "batch": 10,
+   "seconds": 7.589437499991618,
+   "max_allocated_MiB": 3721.6572265625,
+   "max_reserved_MiB": 3758.0
+  },
+  {
+   "start": 1152,
+   "pictures": 192,
+   "vectors": 192,
+   "batch": 10,
+   "seconds": 7.264606800046749,
+   "max_allocated_MiB": 3721.6572265625,
+   "max_reserved_MiB": 3758.0
+  },
+  {
+   "start": 1344,
+   "pictures": 120,
+   "vectors": 120,
+   "batch": 10,
+   "seconds": 5.110080700018443,
+   "max_allocated_MiB": 3721.6572265625,
+   "max_reserved_MiB": 3758.0
+  }
+ ],
+ "compute_s": 60.65253840002697,
+ "max_allocated_MiB": 3721.6572265625
+}

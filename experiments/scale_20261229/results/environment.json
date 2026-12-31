@@ -1,0 +1,14 @@
+{
+ "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+ "torch": "2.6.0+cu124",
+ "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+ "vram_MiB": 8187.5,
+ "cuda": "12.4",
+ "packages": {
+  "transformers": "4.36.2",
+  "pillow": "13.0.0",
+  "numpy": "1.26.4",
+  "pyarrow": "19.0.1",
+  "requests": "2.34.2"
+ }
+}

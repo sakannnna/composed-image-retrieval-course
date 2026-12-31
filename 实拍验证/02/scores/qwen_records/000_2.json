@@ -1,0 +1,24 @@
+{
+  "query_id": "R02-left",
+  "reference": "9b8bc81c78cd466f39c53f9f8cfd2aa9.png",
+  "candidate": "dab1fc09ec080b3ec2482fb43eb59fb3.png",
+  "key": "349749b38c890fd2a8606e033a781672c19b37429506b125e741773a568f51a3",
+  "status": "ok",
+  "yes_logit": 33.75,
+  "no_logit": 30.875,
+  "margin": 2.875,
+  "conditional_yes_probability": 0.9465966820716858,
+  "image_grid_thw": [
+    [
+      1,
+      24,
+      32
+    ],
+    [
+      1,
+      24,
+      32
+    ]
+  ],
+  "input_tokens": 494
+}

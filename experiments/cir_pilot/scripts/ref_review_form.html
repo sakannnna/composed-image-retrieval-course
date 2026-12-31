@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>图文检索 · 组员 __ROLE__ 独立看图</title>
+<style>
+*{box-sizing:border-box} body{margin:0;background:#f7f6f2;color:#202d31;font:16px/1.55 "Microsoft YaHei",system-ui,sans-serif}
+main{max-width:1140px;margin:auto;padding:24px clamp(14px,3vw,42px) 40px}
+h1{font-size:clamp(23px,3vw,31px);line-height:1.3;margin:0 0 5px}
+button,select,input,textarea{font:inherit} button,select{cursor:pointer} button:focus-visible,select:focus-visible,label:has(input:focus-visible),textarea:focus-visible{outline:3px solid #377ba0;outline-offset:3px}
+button,select,.filepick{background:#fff;color:#203139;border:1px solid #aab5b4;border-radius:6px;padding:6px 12px}
+button:disabled{opacity:.45;cursor:default} .action{background:#175c51;color:white;border-color:#175c51}
+.row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+details{font-size:14px;margin:11px 0;border-top:1px solid #d5dad6;border-bottom:1px solid #d5dad6;padding:6px 0}details p{margin:4px 0}summary{cursor:pointer}
+.pictures{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0}
+.pictures figure{margin:0;min-width:0}.pictures figcaption{font-weight:650;margin-bottom:4px}.pictures button{display:block;width:100%;padding:0;border:0;background:#e9eae6;cursor:zoom-in}
+.pictures img{display:block;width:100%;height:clamp(100px,23vw,255px);object-fit:contain}
+fieldset{padding:8px 0 12px;border:0;border-bottom:1px solid #d5dad6;margin:9px 0 12px}legend{padding:0;line-height:1.5;font-size:18px;font-weight:630;overflow-wrap:anywhere}
+.caption{display:block;font-size:12px;font-weight:600;color:#586764;font-family:system-ui,sans-serif}
+.options{display:flex;gap:7px;flex-wrap:wrap}.options label{display:flex;align-items:center;gap:5px;background:white;border:1px solid #b5bfbb;border-radius:5px;padding:6px 10px;cursor:pointer}.options label:has(input:checked){background:#dfefe6;border-color:#287365}
+input[type=radio]{accent-color:#176454;margin:0}textarea{width:100%;height:44px;resize:vertical;display:block;border:1px solid #afbab6;border-radius:4px;margin-top:3px;padding:5px 8px}
+.secondary{font-size:14px;color:#485b5b}.controls{margin:13px 0}.progress{font-size:15px;font-weight:600}
+#msg{min-height:1.6em;color:#164d46;margin-top:6px}.tools{display:flex;gap:7px;align-items:center;flex-wrap:wrap}.filepick{cursor:pointer}
+dialog{background:#192020;border:0;border-radius:7px;padding:6px;max-width:97vw;max-height:94vh;color:white}dialog::backdrop{background:rgba(9,13,16,.82)}dialog img{display:block;max-width:89vw;max-height:78vh;object-fit:contain;margin:0 auto}dialog form{text-align:right}
+@media(max-width:600px){main{padding-top:14px}.pictures{gap:4px}.options{gap:5px}.options label{padding:5px 7px;font-size:14px}.controls select{max-width:32vw}.secondary{font-size:13px}legend{font-size:16px}}
+</style>
+<main>
+  <div class="row"><h1>图文检索独立看图 · 组员 __ROLE__</h1><span class="progress" id="progress"></span></div>
+  <p class="secondary">参考同一张原图，分别判断图 A、图 B 能否满足两条英文修改要求。点图可放大。</p>
+  <details open><summary>判断与保存说明</summary>
+    <p>逐句比较原图和两张候选。若两张都符合或都不符合，按实际情况选择。遇到语句歧义、物体看不清或无法决定额外变化是否可接受，选“无法判断”，可在备注写原因。</p>
+    <p>常见动词：add / include / incorporate 表示加入，remove / erase / discard 表示移除，replace X with Y 或 exchange X for Y 表示把 X 换成 Y。</p>
+    <p>请独立完成 50 组。页面会在当前浏览器尝试保存进度，也可中途导出再载入。全部填完后，将导出的 <b>review___ROLE__.json</b> 交给组长。</p>
+  </details>
+  <div class="row controls"><b id="current"></b><div class="tools"><button id="prev" type="button">上一组</button><select id="jump" aria-label="跳至一组"></select><button id="next" type="button">下一组</button></div></div>
+  <div id="pictures" class="pictures"></div>
+  <section id="questions" aria-label="本组判断"></section>
+  <label class="secondary">本组备注（选填）<textarea id="note" maxlength="1500"></textarea></label>
+  <div class="row controls"><button type="button" id="nextUnanswered">转到下一处未填</button><div class="tools"><button type="button" id="import">载入我的进度</button><input id="file" type="file" accept=".json,application/json" hidden><button class="action" type="button" id="export">导出答卷</button></div></div>
+  <div id="msg" role="status" aria-live="polite"></div>
+</main>
+<dialog id="enlarge"><form method="dialog"><button>关闭</button></form><img id="bigPic" alt=""></dialog>
+<script type="application/json" id="payload">__PAYLOAD__</script>
+<script>
+'use strict';
+const study=JSON.parse(document.getElementById('payload').textContent);
+const lookup=id=>document.getElementById(id);
+const choices=[['a','仅图 A'],['b','仅图 B'],['both','两张都符合'],['neither','两张都不符合'],['uncertain','无法判断']];
+const allowed=new Set(choices.map(x=>x[0]));
+const names=['参考图','图 A','图 B'];
+const storeKey='cir-private-review-'+study.study_id+'-'+study.reviewer;
+let responses=study.items.map(q=>({pair_id:q.id,answers:[null,null],note:''}));
+let pos=0,canStore=true;
+function count(){return responses.reduce((s,r)=>s+r.answers.filter(a=>a!==null).length,0);}
+function envelope(){return {version:study.version,study_id:study.study_id,reviewer:study.reviewer,responses,completed_questions:count()};}
+function validate(data){
+  if(data.version!==study.version||data.study_id!==study.study_id||data.reviewer!==study.reviewer||!Array.isArray(data.responses)||data.responses.length!==study.items.length)return false;
+  return data.responses.every((r,i)=>r&&r.pair_id===study.items[i].id&&Array.isArray(r.answers)&&r.answers.length===2&&r.answers.every(a=>a===null||allowed.has(a))&&typeof r.note==='string'&&r.note.length<=1500);
+}
+function save(){
+  try{localStorage.setItem(storeKey,JSON.stringify({...envelope(),position:pos}));}
+  catch{canStore=false;lookup('msg').textContent='当前浏览器无法保存进度。离开前请导出答卷，下次载入即可继续。';}
+}
+function blankNode(tag,cls,txt){const el=document.createElement(tag);if(cls)el.className=cls;if(txt!==undefined)el.textContent=txt;return el;}
+function refresh(){
+  const n=count(); lookup('progress').textContent='已填 '+n+' / '+(study.items.length*2)+' 条';
+  const options=lookup('jump').options;
+  responses.forEach((r,i)=>{options[i].textContent=(i+1)+' / '+study.items.length+(r.answers.every(a=>a!==null)?' ✓':'');});
+  lookup('export').textContent=n===study.items.length*2?'导出完整答卷':'导出当前进度';
+}
+function showImage(src,name){
+  const dlg=lookup('enlarge'), img=lookup('bigPic'); img.src=src;img.alt=name;
+  if(typeof dlg.showModal==='function')dlg.showModal(); else {dlg.setAttribute('open','');dlg.scrollIntoView();}
+}
+function render(){
+  const row=study.items[pos],ans=responses[pos];
+  lookup('current').textContent='第 '+(pos+1)+' 组'; lookup('jump').value=String(pos);
+  lookup('prev').disabled=pos===0;lookup('next').disabled=pos===study.items.length-1;
+  const pics=lookup('pictures');pics.replaceChildren();
+  row.images.forEach((src,i)=>{const fig=blankNode('figure'),btn=blankNode('button');btn.type='button';btn.setAttribute('aria-label','放大'+names[i]);const img=blankNode('img');img.src=src;img.alt=names[i];btn.append(img);btn.onclick=()=>showImage(src,names[i]);fig.append(blankNode('figcaption',null,names[i]),btn);pics.append(fig);});
+  const qs=lookup('questions');qs.replaceChildren();
+  row.instructions.forEach((instruction,i)=>{
+    const field=blankNode('fieldset'),legend=blankNode('legend');legend.append(blankNode('span','caption','指令 '+(i+1)),document.createTextNode(instruction));field.append(legend);
+    const group=blankNode('div','options');
+    choices.forEach(([code,label])=>{const lab=blankNode('label'),inp=blankNode('input');inp.type='radio';inp.name='q'+i;inp.value=code;inp.checked=ans.answers[i]===code;
+      inp.onchange=()=>{ans.answers[i]=code;refresh();save();};lab.append(inp,document.createTextNode(label));group.append(lab);});field.append(group);qs.append(field);
+  });
+  lookup('note').value=ans.note; refresh();
+}
+function gotoIndex(i){if(i<0||i>=study.items.length)return;pos=i;render();save();lookup('current').scrollIntoView({block:'nearest'});}
+for(let i=0;i<study.items.length;i++){const opt=blankNode('option');opt.value=String(i);lookup('jump').append(opt);}
+try{const cached=JSON.parse(localStorage.getItem(storeKey));if(cached&&validate(cached)){responses=cached.responses;if(Number.isInteger(cached.position)&&cached.position>=0&&cached.position<responses.length)pos=cached.position;}}
+catch{canStore=false;}
+lookup('prev').onclick=()=>gotoIndex(pos-1);lookup('next').onclick=()=>gotoIndex(pos+1);
+lookup('jump').onchange=e=>gotoIndex(Number(e.target.value));
+lookup('note').oninput=e=>{responses[pos].note=e.target.value;save();};
+lookup('nextUnanswered').onclick=()=>{
+  for(let j=1;j<=responses.length;j++){const i=(pos+j)%responses.length;if(responses[i].answers.includes(null)){gotoIndex(i);return;}}
+  lookup('msg').textContent='100 条均已填写，可以导出完整答卷。';
+};
+lookup('export').onclick=()=>{
+  const result={...envelope(),exported_at:new Date().toISOString()};
+  const url=URL.createObjectURL(new Blob([JSON.stringify(result,null,2)],{type:'application/json'}));
+  const a=blankNode('a');a.href=url;a.download='review_'+study.reviewer+'.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);
+  lookup('msg').textContent='已发起导出（'+count()+' / 100 条）。请在浏览器的下载位置查看答卷。';
+};
+lookup('import').onclick=()=>lookup('file').click();
+lookup('file').onchange=async e=>{
+  const file=e.target.files[0];if(!file)return;
+  try{
+    const data=JSON.parse(await file.text());
+    if(!validate(data))throw new Error('答卷与本页面的组员、样本或选项不匹配。');
+    if((count()||responses.some(r=>r.note))&&!confirm('用所选文件替换本页当前进度？'))return;
+    responses=data.responses;const missing=responses.findIndex(r=>r.answers.includes(null));pos=missing>=0?missing:0;render();save();
+    lookup('msg').textContent='已载入 '+count()+' / 100 条。'+(canStore?'':' 离开前请导出保存。');
+  }catch(error){lookup('msg').textContent='载入失败。'+error.message;}finally{e.target.value='';}
+};
+lookup('enlarge').addEventListener('click',e=>{if(e.target===lookup('enlarge'))lookup('enlarge').close();});
+if(!canStore)lookup('msg').textContent='当前浏览器可能无法保存进度。离开前请导出答卷。';
+render();
+</script>
+</html>

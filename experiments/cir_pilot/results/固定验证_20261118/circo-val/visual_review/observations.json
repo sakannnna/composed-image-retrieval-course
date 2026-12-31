@@ -1,0 +1,130 @@
+{
+  "selection_rule": "Among all 220 CIRCO public validation queries, select two largest positive and two largest negative changes in per-query AP@10 for direct pure versus identical LinCIR baseline. Break ties by ascending query ID. No visual cherry-picking.",
+  "mode": "direct pure",
+  "dataset": "CIRCO public validation",
+  "inspection": "Viewed original full-frame JPEG bytes extracted from the verified local COCO ZIP; no crop or generated visual evidence.",
+  "cases": [
+    {
+      "kind": "improved",
+      "query_id": 59,
+      "caption": "has a laptop in front of them",
+      "shared_concept": "a person in a hospital bed",
+      "ap10_before": 0.125,
+      "ap10_after": 1.0,
+      "delta_ap10": 0.875,
+      "images": {
+        "reference": 534261,
+        "lincir_top1": 256797,
+        "direct_top1": 97877
+      },
+      "paths": {
+        "reference": ".\\experiments\\cir_pilot\\results\\固定验证_20261118\\circo-val\\visual_review\\images\\000000534261.jpg",
+        "lincir_top1": ".\\experiments\\cir_pilot\\results\\固定验证_20261118\\circo-val\\visual_review\\images\\000000256797.jpg",
+        "direct_top1": ".\\experiments\\cir_pilot\\results\\固定验证_20261118\\circo-val\\visual_review\\images\\000000097877.jpg"
+      },
+      "lincir_top1_annotated": false,
+      "direct_top1_annotated": true,
+      "gt_img_ids": [
+        97877
+      ],
+      "observation": "参考图是在病床上、穿病号服的人，旁边可见医疗设备。LinCIR首位是普通卧室里坐在床边用笔记本电脑的人；它满足电脑条件，但病房/病床语境明显较弱。VLM首位仍是带医疗设备的病床场景，床前桌上放着笔记本电脑。",
+      "interpretation": "明确改善：兼顾新增电脑条件和参考图的核心场景，而不是只匹配人、床、电脑等单个物体。",
+      "positive_rank_change": "唯一标注正例由第8名升到第1名。",
+      "judgment": "visually_supported_improvement"
+    },
+    {
+      "kind": "improved",
+      "query_id": 27,
+      "caption": "has the same color and is next to a mailbox",
+      "shared_concept": "a red fire hydrant",
+      "ap10_before": 0.14285714285714285,
+      "ap10_after": 1.0,
+      "delta_ap10": 0.8571428571428572,
+      "images": {
+        "reference": 54657,
+        "lincir_top1": 84768,
+        "direct_top1": 17854
+      },
+      "paths": {
+        "reference": ".\\experiments\\cir_pilot\\results\\固定验证_20261118\\circo-val\\visual_review\\images\\000000054657.jpg",
+        "lincir_top1": ".\\experiments\\cir_pilot\\results\\固定验证_20261118\\circo-val\\visual_review\\images\\000000084768.jpg",
+        "direct_top1": ".\\experiments\\cir_pilot\\results\\固定验证_20261118\\circo-val\\visual_review\\images\\000000017854.jpg"
+      },
+      "lincir_top1_annotated": false,
+      "direct_top1_annotated": true,
+      "gt_img_ids": [
+        17854
+      ],
+      "observation": "参考消防栓是红色/橙红色。LinCIR首位同时有邮筒和消防栓，但邮筒左侧较小的消防栓为黄色。VLM首位是红色消防栓和旁边的蓝色邮筒。",
+      "interpretation": "明确改善：同时满足same color与next to a mailbox，修正了只满足邮筒相关性、忽略参考颜色的结果。",
+      "positive_rank_change": "唯一标注正例由第7名升到第1名。",
+      "judgment": "visually_supported_improvement"
+    },
+    {
+      "kind": "degraded",
+      "query_id": 129,
+      "caption": "shows an open kitchen in the background",
+      "shared_concept": "people eating at a dining table in a restaurant",
+      "ap10_before": 0.3333333333333333,
+      "ap10_after": 0.08333333333333333,
+      "delta_ap10": -0.25,
+      "images": {
+        "reference": 405343,
+        "lincir_top1": 134757,
+        "direct_top1": 317700
+      },
+      "paths": {
+        "reference": ".\\experiments\\cir_pilot\\results\\固定验证_20261118\\circo-val\\visual_review\\images\\000000405343.jpg",
+        "lincir_top1": ".\\experiments\\cir_pilot\\results\\固定验证_20261118\\circo-val\\visual_review\\images\\000000134757.jpg",
+        "direct_top1": ".\\experiments\\cir_pilot\\results\\固定验证_20261118\\circo-val\\visual_review\\images\\000000317700.jpg"
+      },
+      "lincir_top1_annotated": true,
+      "direct_top1_annotated": false,
+      "gt_img_ids": [
+        463191,
+        134757,
+        523797
+      ],
+      "observation": "参考图是多人在餐桌旁就餐。LinCIR首位前方有就餐者，后方可直接看到开放式厨房和工作人员。VLM首位左侧有人就餐，但画面最突出的厨师和备餐区域位于右侧前景，后方也有工作人员和部分厨房区域。",
+      "interpretation": "可观察到VLM强化了餐厅/厨房共现，却较少区分厨房是否位于就餐场景的背景。不过VLM图片本身仍包含用餐者与开放厨房，可能是语义可接受但未标注的结果，不能仅因AP下降判定绝对错误。",
+      "positive_rank_change": "原首位标注正例降至第4名；另外两条正例仍在第11和157名。VLM新首位原来第10名，未列为正例。",
+      "judgment": "annotation_sensitive_degradation_with_possible_spatial_mismatch"
+    },
+    {
+      "kind": "degraded",
+      "query_id": 174,
+      "caption": "is on a table next to a lamp",
+      "shared_concept": "a vase containing flowers",
+      "ap10_before": 0.5,
+      "ap10_after": 0.3333333333333333,
+      "delta_ap10": -0.16666666666666669,
+      "images": {
+        "reference": 270915,
+        "lincir_top1": 46069,
+        "direct_top1": 267442
+      },
+      "paths": {
+        "reference": ".\\experiments\\cir_pilot\\results\\固定验证_20261118\\circo-val\\visual_review\\images\\000000270915.jpg",
+        "lincir_top1": ".\\experiments\\cir_pilot\\results\\固定验证_20261118\\circo-val\\visual_review\\images\\000000046069.jpg",
+        "direct_top1": ".\\experiments\\cir_pilot\\results\\固定验证_20261118\\circo-val\\visual_review\\images\\000000267442.jpg"
+      },
+      "lincir_top1_annotated": true,
+      "direct_top1_annotated": false,
+      "gt_img_ids": [
+        335996,
+        46069,
+        165985
+      ],
+      "observation": "参考图是插花花瓶。LinCIR首位中花瓶与台灯放在同一张桌面上并排。VLM首位中花瓶仍置于桌面，但发光灯具是悬挂在上方偏左的吊灯。",
+      "interpretation": "退化更像关系约束变弱：花瓶和灯都出现了，但由明确同桌并排变成上方悬挂。next to的日常解释仍有宽窄之分，因此应描述成相邻关系匹配较弱，不能把所有非标注图直接判错。",
+      "positive_rank_change": "原首位标注正例降至第2名，另一正例仍在第4名；AP@10从0.5降至1/3。",
+      "judgment": "weaker_spatial_relation_match"
+    }
+  ],
+  "conclusion": "这四个固定挑选案例显示：收益可来自同时核对修改条件和应保留的参考语境/属性；损失可能来自空间关系较松，以及标注正例不穷尽带来的评估边界。这是四例的视觉解释，不是全220条的失败比例统计。",
+  "constraints": [
+    "No rankings, prompts, or labels were changed.",
+    "No MA-CIR heldout cases inspected.",
+    "No GPU inference or paper search performed."
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "yes_logit": 31.375,
+  "no_logit": 31.25,
+  "margin": 0.125,
+  "yes_probability": 0.531209409236908,
+  "no_probability": 0.4687906503677368,
+  "grid_thw": [
+    [
+      1,
+      30,
+      24
+    ]
+  ],
+  "input_tokens": 275,
+  "seconds": 0.08789210001123138,
+  "peak_allocated_MiB": 4104.50341796875,
+  "peak_reserved_MiB": 4128.0,
+  "image_sha256": "c60aaf0feacd31fc3c5fd26d2568a6d47e10a83c15a1c11716a586bf6348414e",
+  "cache_key": "2611f2507cab403a0b27a479afd7e006c5cfb50c997bc9319648992605a7f61e",
+  "prompt_sha256": "3daf26e17a60f8ce33cddb55e189d7a3ffe5bb6ef5277cfcbc802dcb83207202"
+}

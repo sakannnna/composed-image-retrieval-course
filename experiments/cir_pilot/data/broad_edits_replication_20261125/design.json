@@ -1,0 +1,338 @@
+[
+  {
+    "id": "helmet",
+    "types": [
+      "颜色",
+      "花纹"
+    ],
+    "scene": "A single adult bicycle helmet on a workshop shelf viewed from the side",
+    "states": [
+      "red helmet, completely plain shell",
+      "white helmet, completely plain shell",
+      "red helmet, large black lightning bolt on side",
+      "white helmet, large black lightning bolt on side"
+    ],
+    "instructions": [
+      [
+        "Give the helmet a red base color",
+        "Give the helmet a white base color"
+      ],
+      [
+        "Leave the shell free of graphics",
+        "Put a black lightning bolt on the shell"
+      ]
+    ],
+    "preserve": [
+      "the base color of the helmet",
+      "the graphic on the helmet"
+    ]
+  },
+  {
+    "id": "cushion",
+    "types": [
+      "颜色",
+      "花纹"
+    ],
+    "scene": "One square cushion propped on a wicker outdoor sofa",
+    "states": [
+      "golden yellow cushion, unpatterned fabric",
+      "turquoise cushion, unpatterned fabric",
+      "golden yellow cushion, large black checker pattern on fabric",
+      "turquoise cushion, large black checker pattern on fabric"
+    ],
+    "instructions": [
+      [
+        "I'd like a golden yellow cushion",
+        "I'd like a turquoise cushion"
+      ],
+      [
+        "Use unpatterned fabric",
+        "Give the fabric a black check pattern"
+      ]
+    ],
+    "preserve": [
+      "the cushion's base color",
+      "the fabric pattern"
+    ]
+  },
+  {
+    "id": "bakery",
+    "types": [
+      "数量",
+      "增删"
+    ],
+    "scene": "Bakery display with a wooden board holding croissants and room for a pair of silver serving tongs beside the board",
+    "states": [
+      "one croissant, bare counter beside board, no tongs",
+      "three separate croissants, bare counter beside board, no tongs",
+      "one croissant, silver tongs beside board",
+      "three separate croissants, silver tongs beside board"
+    ],
+    "instructions": [
+      [
+        "Set out just one croissant on the board",
+        "Set out three croissants on the board"
+      ],
+      [
+        "Take the tongs off the counter",
+        "Put serving tongs beside the board"
+      ]
+    ],
+    "preserve": [
+      "the number of croissants",
+      "whether serving tongs are present"
+    ]
+  },
+  {
+    "id": "music",
+    "types": [
+      "数量",
+      "增删"
+    ],
+    "scene": "Top-down close photo of a music shop counter with large separate blue triangular guitar picks on a small mat and space for a black tuning fork outside the mat",
+    "states": [
+      "one blue guitar pick, no tuning fork",
+      "three blue guitar picks, no tuning fork",
+      "one blue guitar pick, one prominent black U-shaped tuning fork beside the mat",
+      "three blue guitar picks, one prominent black U-shaped tuning fork beside the mat"
+    ],
+    "instructions": [
+      [
+        "Show a single guitar pick on the mat",
+        "Show three guitar picks on the mat"
+      ],
+      [
+        "Clear away the tuning fork",
+        "Lay a tuning fork beside the mat"
+      ]
+    ],
+    "preserve": [
+      "the number of guitar picks",
+      "whether the tuning fork is present"
+    ]
+  },
+  {
+    "id": "camera",
+    "types": [
+      "对象替换",
+      "相对位置"
+    ],
+    "scene": "Close shot looking down at a vintage camera on a photo studio work surface, and exactly one accessory beside it",
+    "states": [
+      "large round black lens cap, accessory left of camera",
+      "yellow roll of tape, accessory left of camera",
+      "large round black lens cap, accessory right of camera",
+      "yellow roll of tape, accessory right of camera"
+    ],
+    "instructions": [
+      [
+        "Use a lens cap as the accessory",
+        "Use a yellow roll of tape as the accessory"
+      ],
+      [
+        "Set the accessory on the camera's left as seen in the picture",
+        "Set the accessory on the camera's right as seen in the picture"
+      ]
+    ],
+    "preserve": [
+      "the identity of the accessory",
+      "which side of the camera holds the accessory"
+    ]
+  },
+  {
+    "id": "birdhouse",
+    "types": [
+      "对象替换",
+      "相对位置"
+    ],
+    "scene": "Front view of a freestanding birdhouse centered on a garden ledge, exactly one distinct object next to it fully visible on the ledge",
+    "states": [
+      "one brown pine cone, object left of birdhouse",
+      "one bright yellow rubber duck, object left of birdhouse",
+      "one brown pine cone, object right of birdhouse",
+      "one bright yellow rubber duck, object right of birdhouse"
+    ],
+    "instructions": [
+      [
+        "Put a pine cone in place of the small object",
+        "Put a rubber duck in place of the small object"
+      ],
+      [
+        "Move the object to the left of the birdhouse",
+        "Move the object to the right of the birdhouse"
+      ]
+    ],
+    "preserve": [
+      "the identity of the object beside the birdhouse",
+      "its position relative to the birdhouse"
+    ]
+  },
+  {
+    "id": "mirror",
+    "types": [
+      "主体款式",
+      "背景材质"
+    ],
+    "scene": "A mirror mounted on a bathroom wall, softly reflecting only a plain ceiling",
+    "states": [
+      "round mirror with thin brass frame, white subway tile wall",
+      "square mirror with thick dark frame, white subway tile wall",
+      "round mirror with thin brass frame, dark slate stone wall",
+      "square mirror with thick dark frame, dark slate stone wall"
+    ],
+    "instructions": [
+      [
+        "Fit a round brass-framed mirror",
+        "Fit a square dark-framed mirror"
+      ],
+      [
+        "Finish the wall in white subway tile",
+        "Finish the wall in dark slate"
+      ]
+    ],
+    "preserve": [
+      "the style of the mirror",
+      "the wall finish"
+    ]
+  },
+  {
+    "id": "clock",
+    "types": [
+      "主体款式",
+      "背景材质"
+    ],
+    "scene": "One wall clock mounted by itself in a railway waiting hall",
+    "states": [
+      "round analog clock with hands, warm cork wall",
+      "rectangular digital clock with LED digits, warm cork wall",
+      "round analog clock with hands, bare gray concrete wall",
+      "rectangular digital clock with LED digits, bare gray concrete wall"
+    ],
+    "instructions": [
+      [
+        "Use a round clock with hands",
+        "Switch to a rectangular digital clock"
+      ],
+      [
+        "Cover the wall with warm cork",
+        "Give the wall a bare concrete finish"
+      ]
+    ],
+    "preserve": [
+      "the type of clock",
+      "the wall material"
+    ]
+  },
+  {
+    "id": "toolbox",
+    "types": [
+      "颜色",
+      "开合状态"
+    ],
+    "scene": "A rigid painted metal toolbox on a mechanic's workbench, exterior visible in each case",
+    "states": [
+      "red metal toolbox, lid fully shut",
+      "blue metal toolbox, lid fully shut",
+      "red metal toolbox, lid fully open with empty compartment visible",
+      "blue metal toolbox, lid fully open with empty compartment visible"
+    ],
+    "instructions": [
+      [
+        "Repaint the toolbox red",
+        "Repaint the toolbox blue"
+      ],
+      [
+        "Shut the toolbox lid",
+        "Lift the toolbox lid wide open"
+      ]
+    ],
+    "preserve": [
+      "the exterior color of the toolbox",
+      "whether the toolbox is open or shut"
+    ]
+  },
+  {
+    "id": "fan",
+    "types": [
+      "颜色",
+      "开合状态"
+    ],
+    "scene": "A traditional paper folding hand fan lying on a dark lacquer counter. Show whole fan, no hands",
+    "states": [
+      "pink paper, fan folded into a narrow bundle",
+      "yellow paper, fan folded into a narrow bundle",
+      "pink paper, fan fully opened in semicircle",
+      "yellow paper, fan fully opened in semicircle"
+    ],
+    "instructions": [
+      [
+        "Use pink paper for the fan",
+        "Use yellow paper for the fan"
+      ],
+      [
+        "Fold the fan all the way shut",
+        "Spread the fan fully open"
+      ]
+    ],
+    "preserve": [
+      "the color of the paper",
+      "whether the fan is spread or folded"
+    ]
+  },
+  {
+    "id": "bus",
+    "types": [
+      "主体朝向",
+      "光照时间"
+    ],
+    "scene": "A single stationary city bus seen directly side-on at a mountain bus stop; distinct broad front windscreen and flat rear; lighting must let us see the bus in all views",
+    "states": [
+      "bus front points LEFT, bright noon",
+      "bus front points RIGHT, bright noon",
+      "bus front points LEFT, night under streetlamps",
+      "bus front points RIGHT, night under streetlamps"
+    ],
+    "instructions": [
+      [
+        "Turn the bus so its front points left",
+        "Turn the bus so its front points right"
+      ],
+      [
+        "Show the stop at noon",
+        "Show the stop at night under the streetlights"
+      ]
+    ],
+    "preserve": [
+      "which direction the bus faces",
+      "the time of day"
+    ]
+  },
+  {
+    "id": "horse",
+    "types": [
+      "主体朝向",
+      "光照时间"
+    ],
+    "scene": "Side view of a single brown horse standing in an open paddock with a fence, head clearly visible",
+    "states": [
+      "horse head points left, sunny daytime",
+      "horse head points right, sunny daytime",
+      "horse head points left, orange sunset",
+      "horse head points right, orange sunset"
+    ],
+    "instructions": [
+      [
+        "Have the horse face left",
+        "Have the horse face right"
+      ],
+      [
+        "Show the paddock in daylight under a high sun",
+        "Show the paddock at sunset"
+      ]
+    ],
+    "preserve": [
+      "which direction the horse faces",
+      "the lighting and time of day"
+    ]
+  }
+]

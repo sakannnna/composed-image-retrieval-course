@@ -1,0 +1,290 @@
+[
+  {
+    "id": "tea",
+    "types": [
+      "颜色",
+      "花纹"
+    ],
+    "instructions": [
+      [
+        "Make the teapot blue",
+        "Make the teapot yellow"
+      ],
+      [
+        "Make the teapot plain",
+        "Give the teapot black polka dots"
+      ]
+    ],
+    "scene": "A single ceramic teapot on a breakfast table next to a folded linen napkin. The spout always points right. Two independent changes: glaze color (cobalt blue or lemon yellow), and surface decoration (perfectly plain or large black polka dots).",
+    "states": [
+      "blue plain teapot",
+      "yellow plain teapot",
+      "blue teapot with black polka dots",
+      "yellow teapot with black polka dots"
+    ]
+  },
+  {
+    "id": "scarf",
+    "types": [
+      "颜色",
+      "花纹"
+    ],
+    "instructions": [
+      [
+        "Make the scarf violet",
+        "Make the scarf green"
+      ],
+      [
+        "Make the scarf plain",
+        "Give the scarf broad white stripes"
+      ]
+    ],
+    "scene": "A scarf laid flat on gray linen, outer shape constant. Solid base color is violet or bright green. Pattern is either plain or broad white stripes.",
+    "states": [
+      "plain violet scarf",
+      "plain green scarf",
+      "white-striped violet scarf",
+      "white-striped green scarf"
+    ]
+  },
+  {
+    "id": "fruit",
+    "types": [
+      "数量",
+      "增删"
+    ],
+    "instructions": [
+      [
+        "Leave exactly one apple in the bowl",
+        "Have exactly three apples in the bowl"
+      ],
+      [
+        "Remove the spoon beside the bowl",
+        "Add a spoon beside the bowl"
+      ]
+    ],
+    "scene": "A dark green shallow bowl on a kitchen island. Two independent changes: number of red apples inside the bowl (one or three), and presence of one silver spoon on the counter beside the bowl (absent or present). Make all apples fully visible and separate, spoon never overlaps the bowl.",
+    "states": [
+      "one apple, no spoon",
+      "three apples, no spoon",
+      "one apple, spoon present",
+      "three apples, spoon present"
+    ]
+  },
+  {
+    "id": "plant",
+    "types": [
+      "数量",
+      "增删"
+    ],
+    "instructions": [
+      [
+        "Leave exactly one tulip flower in the pot",
+        "Have exactly three tulip flowers in the pot"
+      ],
+      [
+        "Remove the hand trowel beside the pot",
+        "Add a hand trowel beside the pot"
+      ]
+    ],
+    "scene": "A terracotta plant pot on a greenhouse bench has one or three upright yellow tulip blossoms. A small red hand trowel on bench beside pot is absent or present.",
+    "states": [
+      "one blossom, no trowel",
+      "three blossoms, no trowel",
+      "one blossom, trowel beside pot",
+      "three blossoms, trowel beside pot"
+    ]
+  },
+  {
+    "id": "reading",
+    "types": [
+      "对象替换",
+      "相对位置"
+    ],
+    "instructions": [
+      [
+        "Replace the small object with a brass key",
+        "Replace the small object with a red eraser"
+      ],
+      [
+        "Place the small object to the left of the notebook",
+        "Place the small object to the right of the notebook"
+      ]
+    ],
+    "scene": "A closed gray notebook on pale oak in a library. A small object is placed beside it. Two independent changes: identity of that object (a single brass key or a single red eraser), and position of that object relative to notebook (left or right).",
+    "states": [
+      "brass key on left of notebook",
+      "red eraser on left of notebook",
+      "brass key on right of notebook",
+      "red eraser on right of notebook"
+    ]
+  },
+  {
+    "id": "bench",
+    "types": [
+      "对象替换",
+      "相对位置"
+    ],
+    "instructions": [
+      [
+        "Replace the object beside the bench with a soccer ball",
+        "Replace the object beside the bench with an orange traffic cone"
+      ],
+      [
+        "Place the object to the left of the bench",
+        "Place the object to the right of the bench"
+      ]
+    ],
+    "scene": "A park bench in a courtyard viewed head-on with either a soccer ball or an orange traffic cone beside it. The object stands on the ground on the left or right of the bench.",
+    "states": [
+      "soccer ball to left of bench",
+      "orange traffic cone to left of bench",
+      "soccer ball to right of bench",
+      "orange traffic cone to right of bench"
+    ]
+  },
+  {
+    "id": "room",
+    "types": [
+      "主体款式",
+      "背景材质"
+    ],
+    "instructions": [
+      [
+        "Use a black metal folding chair",
+        "Use a blue upholstered armchair"
+      ],
+      [
+        "Change the wall to red brick",
+        "Change the wall to pale wood planks"
+      ]
+    ],
+    "scene": "Front-on interior photo of the same empty reading nook. One chair centered, no other furniture. Two independent changes: background wall material (red exposed brick or pale vertical wood planks), and chair style (black metal folding chair or blue upholstered armchair).",
+    "states": [
+      "metal folding chair, red brick wall",
+      "blue upholstered armchair, red brick wall",
+      "metal folding chair, pale wood wall",
+      "blue upholstered armchair, pale wood wall"
+    ]
+  },
+  {
+    "id": "lamp",
+    "types": [
+      "主体款式",
+      "背景材质"
+    ],
+    "instructions": [
+      [
+        "Use a white drum lampshade",
+        "Use a red cone lampshade"
+      ],
+      [
+        "Change the wall to gray exposed stone",
+        "Change the wall to blue floral wallpaper"
+      ]
+    ],
+    "scene": "A single illuminated floor lamp centrally in a living room, front view. Lamp either has a white drum shade or a red cone shade. Wall is either gray exposed stonework or blue floral wallpaper.",
+    "states": [
+      "white drum shade, gray stone wall",
+      "red cone shade, gray stone wall",
+      "white drum shade, blue floral wallpaper",
+      "red cone shade, blue floral wallpaper"
+    ]
+  },
+  {
+    "id": "case",
+    "types": [
+      "颜色",
+      "开合状态"
+    ],
+    "instructions": [
+      [
+        "Make the suitcase green",
+        "Make the suitcase orange"
+      ],
+      [
+        "Close the suitcase",
+        "Open the suitcase"
+      ]
+    ],
+    "scene": "A small rigid suitcase sitting on a hotel room floor near a plain wall, photographed from a fixed elevated three-quarter angle. Two independent changes: suitcase shell color (green or orange), and lid state (fully closed or wide open showing empty beige interior). The shell color is clearly visible even when open.",
+    "states": [
+      "closed green suitcase",
+      "closed orange suitcase",
+      "open green suitcase",
+      "open orange suitcase"
+    ]
+  },
+  {
+    "id": "umbrella",
+    "types": [
+      "颜色",
+      "开合状态"
+    ],
+    "instructions": [
+      [
+        "Make the umbrella yellow",
+        "Make the umbrella red"
+      ],
+      [
+        "Fold up the umbrella",
+        "Open the umbrella"
+      ]
+    ],
+    "scene": "A single umbrella with a straight vertical shaft hanging upright tip-up from an unobtrusive stand outdoors. Canopy yellow or red. Folded tight or spread fully open. Same color even when folded.",
+    "states": [
+      "folded yellow umbrella",
+      "folded red umbrella",
+      "fully open yellow umbrella",
+      "fully open red umbrella"
+    ]
+  },
+  {
+    "id": "bicycle",
+    "types": [
+      "主体朝向",
+      "光照时间"
+    ],
+    "instructions": [
+      [
+        "Turn the bicycle to face left",
+        "Turn the bicycle to face right"
+      ],
+      [
+        "Show the scene in bright midday light",
+        "Show the scene at dusk"
+      ]
+    ],
+    "scene": "Same roadside rural scene, dry asphalt and a low wooden fence, a single commuter bicycle seen in broadside. Two independent changes: bicycle faces left or right (front wheel, handlebars and headlamp clearly distinguish front), time is bright midday or blue-hour dusk (still visible bicycle).",
+    "states": [
+      "left-facing bicycle, midday",
+      "right-facing bicycle, midday",
+      "left-facing bicycle, dusk",
+      "right-facing bicycle, dusk"
+    ]
+  },
+  {
+    "id": "boat",
+    "types": [
+      "主体朝向",
+      "光照时间"
+    ],
+    "instructions": [
+      [
+        "Turn the bow of the boat to the left",
+        "Turn the bow of the boat to the right"
+      ],
+      [
+        "Show the scene in bright midday light",
+        "Show the scene at sunset"
+      ]
+    ],
+    "scene": "A single little motorboat floating still in a lake, side-on, outboard engine at stern, pointed bow at front. Bow points left or right. Background and lighting midday daylight or pink sunset.",
+    "states": [
+      "bow to left, midday",
+      "bow to right, midday",
+      "bow to left, sunset",
+      "bow to right, sunset"
+    ]
+  }
+]

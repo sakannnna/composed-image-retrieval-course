@@ -1,0 +1,83 @@
+{
+  "lincir": {
+    "overall": {
+      "n": 220,
+      "mAP@5": 10.593055555555555,
+      "mAP@10": 12.266743326118325,
+      "mAP@25": 13.81772337201177,
+      "mAP@50": 14.516974938503505,
+      "single_target_R@5": 21.818181818181817,
+      "single_target_R@10": 35.90909090909091,
+      "single_target_R@25": 51.81818181818182,
+      "single_target_R@50": 62.72727272727273,
+      "any_annotated_positive_top1_percent": 14.545454545454545,
+      "semantic_mAP@10": {
+        "addition": 11.381820436507937,
+        "cardinality": 15.533390533390532,
+        "comparative_statement": 8.215892857142856,
+        "compare_change": 10.466092961732498,
+        "direct_addressing": 13.4875033346672,
+        "negation": 4.917091836734694,
+        "spatial_relations_background": 14.034460978835977,
+        "statement_with_conjunction": 11.09827477739063,
+        "viewpoint": 8.157793209876543
+      }
+    },
+    "kept_original_order": 220,
+    "invalid_query_fallbacks": 0
+  },
+  "direct_pure": {
+    "overall": {
+      "n": 220,
+      "mAP@5": 23.001010101010102,
+      "mAP@10": 22.212268518518517,
+      "mAP@25": 23.761922806836207,
+      "mAP@50": 24.461174373327943,
+      "single_target_R@5": 35.0,
+      "single_target_R@10": 35.90909090909091,
+      "single_target_R@25": 51.81818181818182,
+      "single_target_R@50": 62.72727272727273,
+      "any_annotated_positive_top1_percent": 33.18181818181818,
+      "semantic_mAP@10": {
+        "addition": 21.940848214285715,
+        "cardinality": 23.82968682968683,
+        "comparative_statement": 19.4375,
+        "compare_change": 20.460271317829452,
+        "direct_addressing": 21.375572451202704,
+        "negation": 11.904761904761905,
+        "spatial_relations_background": 24.958055555555553,
+        "statement_with_conjunction": 21.30050248419151,
+        "viewpoint": 17.737176660787775
+      }
+    },
+    "kept_original_order": 0,
+    "invalid_query_fallbacks": 0
+  },
+  "gap0p50": {
+    "overall": {
+      "n": 220,
+      "mAP@5": 20.562878787878788,
+      "mAP@10": 20.4044221981722,
+      "mAP@25": 21.955970425883827,
+      "mAP@50": 22.655221992375555,
+      "single_target_R@5": 32.27272727272727,
+      "single_target_R@10": 35.90909090909091,
+      "single_target_R@25": 51.81818181818182,
+      "single_target_R@50": 62.72727272727273,
+      "any_annotated_positive_top1_percent": 31.363636363636363,
+      "semantic_mAP@10": {
+        "addition": 20.657035383597883,
+        "cardinality": 22.08097383097383,
+        "comparative_statement": 17.217261904761905,
+        "compare_change": 18.935746585455888,
+        "direct_addressing": 19.642117958294428,
+        "negation": 11.904761904761905,
+        "spatial_relations_background": 23.53853174603175,
+        "statement_with_conjunction": 19.700207284810944,
+        "viewpoint": 15.649801587301589
+      }
+    },
+    "kept_original_order": 78,
+    "invalid_query_fallbacks": 0
+  }
+}

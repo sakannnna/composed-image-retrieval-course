@@ -1,0 +1,24 @@
+{
+  "query_id": "R01-bottom",
+  "reference": "d86acb827249560dae9d11e4c9ed48b2.png",
+  "candidate": "37113250293068ddd9a86600ae0d7c9d.png",
+  "key": "9fc46007cb15a70038514205db514fe7d5e54be178a6017a06b4bd2e96c999f1",
+  "status": "ok",
+  "yes_logit": 32.25,
+  "no_logit": 30.75,
+  "margin": 1.5,
+  "conditional_yes_probability": 0.8175744414329529,
+  "image_grid_thw": [
+    [
+      1,
+      32,
+      24
+    ],
+    [
+      1,
+      32,
+      24
+    ]
+  ],
+  "input_tokens": 493
+}

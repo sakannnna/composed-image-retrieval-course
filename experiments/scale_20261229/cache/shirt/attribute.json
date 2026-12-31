@@ -1,0 +1,257 @@
+{
+ "fields": [
+  "sleeve length of the garment",
+  "main color of the garment",
+  "presence of a large printed graphic on the front of the garment"
+ ],
+ "job_sha": "3916f598a41ec84c46f7c01fca31c763790b2291d3c3eea7c62e088f7c64f36a",
+ "images": 5071,
+ "vectors": 7715,
+ "blocks": [
+  {
+   "start": 0,
+   "pictures": 192,
+   "vectors": 320,
+   "batch": 10,
+   "seconds": 20.005795400007628,
+   "max_allocated_MiB": 3874.57373046875,
+   "max_reserved_MiB": 4098.0
+  },
+  {
+   "start": 192,
+   "pictures": 192,
+   "vectors": 311,
+   "batch": 10,
+   "seconds": 18.228171200025827,
+   "max_allocated_MiB": 3874.57373046875,
+   "max_reserved_MiB": 4098.0
+  },
+  {
+   "start": 384,
+   "pictures": 192,
+   "vectors": 306,
+   "batch": 10,
+   "seconds": 18.45484999998007,
+   "max_allocated_MiB": 3874.57373046875,
+   "max_reserved_MiB": 4098.0
+  },
+  {
+   "start": 576,
+   "pictures": 192,
+   "vectors": 316,
+   "batch": 10,
+   "seconds": 19.041694999905303,
+   "max_allocated_MiB": 3874.57373046875,
+   "max_reserved_MiB": 4098.0
+  },
+  {
+   "start": 768,
+   "pictures": 192,
+   "vectors": 298,
+   "batch": 10,
+   "seconds": 15.492156799999066,
+   "max_allocated_MiB": 3874.57373046875,
+   "max_reserved_MiB": 4098.0
+  },
+  {
+   "start": 960,
+   "pictures": 192,
+   "vectors": 308,
+   "batch": 10,
+   "seconds": 20.29413359996397,
+   "max_allocated_MiB": 3874.57373046875,
+   "max_reserved_MiB": 4098.0
+  },
+  {
+   "start": 1152,
+   "pictures": 192,
+   "vectors": 287,
+   "batch": 10,
+   "seconds": 20.254111299989745,
+   "max_allocated_MiB": 3878.49951171875,
+   "max_reserved_MiB": 4098.0
+  },
+  {
+   "start": 1344,
+   "pictures": 192,
+   "vectors": 293,
+   "batch": 10,
+   "seconds": 17.98094060004223,
+   "max_allocated_MiB": 3878.49951171875,
+   "max_reserved_MiB": 4098.0
+  },
+  {
+   "start": 1536,
+   "pictures": 192,
+   "vectors": 304,
+   "batch": 10,
+   "seconds": 18.983232699916698,
+   "max_allocated_MiB": 3878.49951171875,
+   "max_reserved_MiB": 4098.0
+  },
+  {
+   "start": 1728,
+   "pictures": 192,
+   "vectors": 309,
+   "batch": 10,
+   "seconds": 19.06429000000935,
+   "max_allocated_MiB": 3878.49951171875,
+   "max_reserved_MiB": 4098.0
+  },
+  {
+   "start": 1920,
+   "pictures": 192,
+   "vectors": 282,
+   "batch": 10,
+   "seconds": 18.230502200080082,
+   "max_allocated_MiB": 3878.49951171875,
+   "max_reserved_MiB": 4098.0
+  },
+  {
+   "start": 2112,
+   "pictures": 192,
+   "vectors": 280,
+   "batch": 10,
+   "seconds": 18.046170599991456,
+   "max_allocated_MiB": 3878.49951171875,
+   "max_reserved_MiB": 4098.0
+  },
+  {
+   "start": 2304,
+   "pictures": 192,
+   "vectors": 289,
+   "batch": 10,
+   "seconds": 18.041146800038405,
+   "max_allocated_MiB": 3878.49951171875,
+   "max_reserved_MiB": 4098.0
+  },
+  {
+   "start": 2496,
+   "pictures": 192,
+   "vectors": 293,
+   "batch": 10,
+   "seconds": 18.122619400033727,
+   "max_allocated_MiB": 3878.49951171875,
+   "max_reserved_MiB": 4098.0
+  },
+  {
+   "start": 2688,
+   "pictures": 192,
+   "vectors": 291,
+   "batch": 10,
+   "seconds": 17.871594200027175,
+   "max_allocated_MiB": 3878.49951171875,
+   "max_reserved_MiB": 4100.0
+  },
+  {
+   "start": 2880,
+   "pictures": 192,
+   "vectors": 295,
+   "batch": 10,
+   "seconds": 11.79736419999972,
+   "max_allocated_MiB": 3878.49951171875,
+   "max_reserved_MiB": 4100.0
+  },
+  {
+   "start": 3072,
+   "pictures": 192,
+   "vectors": 278,
+   "batch": 10,
+   "seconds": 15.186882900074124,
+   "max_allocated_MiB": 3878.49951171875,
+   "max_reserved_MiB": 4100.0
+  },
+  {
+   "start": 3264,
+   "pictures": 192,
+   "vectors": 308,
+   "batch": 10,
+   "seconds": 15.444847899954766,
+   "max_allocated_MiB": 3878.49951171875,
+   "max_reserved_MiB": 4100.0
+  },
+  {
+   "start": 3456,
+   "pictures": 192,
+   "vectors": 290,
+   "batch": 10,
+   "seconds": 11.797876800061204,
+   "max_allocated_MiB": 3878.49951171875,
+   "max_reserved_MiB": 4100.0
+  },
+  {
+   "start": 3648,
+   "pictures": 192,
+   "vectors": 274,
+   "batch": 10,
+   "seconds": 11.467947100056335,
+   "max_allocated_MiB": 3881.140625,
+   "max_reserved_MiB": 4100.0
+  },
+  {
+   "start": 3840,
+   "pictures": 192,
+   "vectors": 294,
+   "batch": 10,
+   "seconds": 11.704654900007881,
+   "max_allocated_MiB": 3881.140625,
+   "max_reserved_MiB": 4100.0
+  },
+  {
+   "start": 4032,
+   "pictures": 192,
+   "vectors": 286,
+   "batch": 10,
+   "seconds": 11.202954799984582,
+   "max_allocated_MiB": 3881.140625,
+   "max_reserved_MiB": 4100.0
+  },
+  {
+   "start": 4224,
+   "pictures": 192,
+   "vectors": 274,
+   "batch": 10,
+   "seconds": 10.616398000041954,
+   "max_allocated_MiB": 3881.140625,
+   "max_reserved_MiB": 4100.0
+  },
+  {
+   "start": 4416,
+   "pictures": 192,
+   "vectors": 274,
+   "batch": 10,
+   "seconds": 11.291760600055568,
+   "max_allocated_MiB": 3881.140625,
+   "max_reserved_MiB": 4100.0
+  },
+  {
+   "start": 4608,
+   "pictures": 192,
+   "vectors": 268,
+   "batch": 10,
+   "seconds": 11.95936099998653,
+   "max_allocated_MiB": 3881.140625,
+   "max_reserved_MiB": 4100.0
+  },
+  {
+   "start": 4800,
+   "pictures": 192,
+   "vectors": 283,
+   "batch": 10,
+   "seconds": 11.760824100114405,
+   "max_allocated_MiB": 3881.140625,
+   "max_reserved_MiB": 4100.0
+  },
+  {
+   "start": 4992,
+   "pictures": 79,
+   "vectors": 104,
+   "batch": 10,
+   "seconds": 4.648511999985203,
+   "max_allocated_MiB": 3881.140625,
+   "max_reserved_MiB": 4100.0
+  }
+ ],
+ "compute_s": 416.990794100333,
+ "max_allocated_MiB": 3881.140625
+}

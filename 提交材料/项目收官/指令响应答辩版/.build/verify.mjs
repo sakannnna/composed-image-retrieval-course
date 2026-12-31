@@ -1,0 +1,6 @@
+import path from 'node:path'
+import {finalizePresentation} from 'file:///~/.codex/plugins/cache/openai-primary-runtime/presentations/26.1221.11919/skills/presentations/container_tools/artifact_tool_utils.mjs'
+const sk='~/.codex/plugins/cache/openai-primary-runtime/presentations/26.1221.11919/skills/presentations/container_tools/'
+let r=await finalizePresentation({workspaceDir:path.resolve('..'),candidatePath:path.resolve('draft.pptx'),finalPath:path.resolve('out/validated.pptx'),pythonExecutable:'~/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe',integrityValidatorPath:sk+'inspect_presentation_package_integrity.py',layoutValidatorPath:sk+'inspect_presentation_layout_geometry.py',layoutArgs:['--expected-slide-size-emu','12192000,6858000','--validate-bullet-geometry',...[2,4,6,7,8,9,10,12,13,15,16,17,18,19,20].flatMap(n=>['--require-native-table-slide',String(n)])],explicitTotalSlideCount:20,requiredNativeTableOwnerSlides:[2,4,6,7,8,9,10,12,13,15,16,17,18,19,20],requiredNativeChartOwnerSlides:[6],materializeLiteralChartWorkbooks:true,chartSources:{'ppt/slides/charts/chart1.xml':'属性干预与迁移，单层向量替换，48 组原首词平均对数概率增量。'},fontPolicy:{basis:'design',families:['Microsoft YaHei']},verifyArtifactToolImport:true,receiptPath:path.resolve('validation.json')});console.log(JSON.stringify(r).slice(-700))
+
+

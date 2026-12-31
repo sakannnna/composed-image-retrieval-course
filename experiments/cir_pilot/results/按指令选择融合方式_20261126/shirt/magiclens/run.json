@@ -1,0 +1,13 @@
+{
+  "model": "MagicLens CLIP-Large",
+  "official_checkpoint_md5": "7d945f84acee4b28af3cdf7484bd66e4",
+  "device": "cuda",
+  "control": "normalize(normalize(image) + normalize(text)); image-only gallery.",
+  "scoring_seconds": 523.8349667000002,
+  "queries": 2038,
+  "gallery": 6346,
+  "manifest_sha256": "14972b4072388eaf79c39c76ebeefe69dee3c583f1f8c4f3f4603d0f9bfc8498",
+  "text_sha256": "8a5eeab18a8ecd2b75acfd2e946b7fdba0aeb47446c30f5e07c2847471e87d37",
+  "exclusion": "reference only",
+  "tie_handling": "stable in official gallery order"
+}

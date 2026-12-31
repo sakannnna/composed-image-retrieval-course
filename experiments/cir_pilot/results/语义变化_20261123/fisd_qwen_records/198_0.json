@@ -1,0 +1,24 @@
+{
+  "query_id": 199,
+  "reference": ".\\experiments\\cir_pilot\\data\\FISD\\change\\blind\\199\\ref.png",
+  "candidate": ".\\experiments\\cir_pilot\\data\\FISD\\change\\blind\\199\\a.png",
+  "key": "ca33f8ae0497ebdbb9965d1ff48e7db38805883b09ac9fc3c30d6b375cd3c21c",
+  "status": "ok",
+  "yes_logit": 34.0,
+  "no_logit": 30.875,
+  "margin": 3.125,
+  "conditional_yes_probability": 0.957912266254425,
+  "image_grid_thw": [
+    [
+      1,
+      28,
+      28
+    ],
+    [
+      1,
+      28,
+      28
+    ]
+  ],
+  "input_tokens": 503
+}

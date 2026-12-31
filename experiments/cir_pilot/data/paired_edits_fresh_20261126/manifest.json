@@ -1,0 +1,265 @@
+{
+  "seed": 20261126,
+  "scenes": {
+    "sneaker": {
+      "name": "帆布运动鞋",
+      "axes": [
+        "鞋面颜色",
+        "鞋带颜色"
+      ],
+      "layout": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_files": [
+        "0711c3356843fc4b4b88.png",
+        "087c6cb98905e254a201.png",
+        "b64d105f0ac59a6c34eb.png",
+        "03d4c0e406fa8caf199e.png"
+      ],
+      "board_sha256": "d2416ac3fa7514ae2fbc52a4c8d1caa171a33615791502dd03b84209fe7b8666",
+      "crop_margin_px": 8
+    },
+    "pancake": {
+      "name": "莓果松饼",
+      "axes": [
+        "浆果种类",
+        "黄油有无"
+      ],
+      "layout": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "state_files": [
+        "f8a4183ab98442427059.png",
+        "cd4ec0542067770a7065.png",
+        "727d15bf685571f21625.png",
+        "c7b79ae6273d4e113d51.png"
+      ],
+      "board_sha256": "d157cdcedd679216c18c2594c8f9bcd5f8e92a8fa2aae45ebe739be17fe20c2e",
+      "crop_margin_px": 8
+    },
+    "mailbox": {
+      "name": "美式邮箱",
+      "axes": [
+        "箱门状态",
+        "侧旗位置"
+      ],
+      "layout": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "state_files": [
+        "a4d22d2fbde859778b07.png",
+        "c7d2df994b661ba0b868.png",
+        "4560cdf6259ebde89638.png",
+        "0b7a676228d9899f0266.png"
+      ],
+      "board_sha256": "d34c4f122b7cc9a032ee2c859c9fdf489944c9bc46ce1777c7b90c6783b2cf80",
+      "crop_margin_px": 8
+    },
+    "lighthouse": {
+      "name": "海岸灯塔",
+      "axes": [
+        "塔身条纹颜色",
+        "天气"
+      ],
+      "layout": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "state_files": [
+        "8368747747c108fa79f4.png",
+        "fb5a93044d7801d142be.png",
+        "1936ea4cbe63c5c51aaf.png",
+        "4971d1fc13ef225c8f3f.png"
+      ],
+      "board_sha256": "3fd331fbc0ee21d38dfac01546b904a4cbf09a53cdf8ce434478ae5cfbad5154",
+      "crop_margin_px": 8
+    },
+    "sushi": {
+      "name": "握寿司餐盘",
+      "axes": [
+        "寿司数量",
+        "餐盘颜色"
+      ],
+      "layout": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "state_files": [
+        "d46a17b80c676eec6b9f.png",
+        "9e5ad09a66a82994842e.png",
+        "c31555908006c9094b96.png",
+        "de54aad805e0481a9db6.png"
+      ],
+      "board_sha256": "ba2e51e819acd89e83eb1be37565dc83f05121e92172960fec17a94c0097fe31",
+      "crop_margin_px": 8
+    },
+    "pitcher": {
+      "name": "陶壶与柠檬",
+      "axes": [
+        "容器种类",
+        "柠檬左右位置"
+      ],
+      "layout": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "state_files": [
+        "3e882ca632ac1e49c749.png",
+        "6bcf5a82356fda53e5c7.png",
+        "8d115274ff443cdfa2f1.png",
+        "5787f3e61835717b6314.png"
+      ],
+      "board_sha256": "39ca94495ae1f3e9c9da91f0c1505bda7e39a3ed83cedb293b21bf2bb5446285",
+      "crop_margin_px": 8
+    },
+    "washer": {
+      "name": "洗衣机",
+      "axes": [
+        "滚筒门状态",
+        "毛巾颜色"
+      ],
+      "layout": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "state_files": [
+        "3a8afa3f14771bb82f01.png",
+        "b155495faf4e837a1c33.png",
+        "b110ad028937480880b9.png",
+        "ee74646d95d1743cdb16.png"
+      ],
+      "board_sha256": "22a7cc2a301d79f2b760579a34bedbcc2fe3ba2ca8391c784d7c20abf29fd651",
+      "crop_margin_px": 8
+    },
+    "easel": {
+      "name": "画架上的图形",
+      "axes": [
+        "图形形状",
+        "图形颜色"
+      ],
+      "layout": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "state_files": [
+        "7a85a43ddad802abbc43.png",
+        "2d948fa64a26f815f88f.png",
+        "0001aebf864c30e5148c.png",
+        "7d2bdc7d99660d6c2cc7.png"
+      ],
+      "board_sha256": "b8b741c391514936ddcb02f3030f97ec4666569d461519f3341938b9e7e811f4",
+      "crop_margin_px": 8
+    },
+    "chess": {
+      "name": "棋子静物",
+      "axes": [
+        "白色棋子类型",
+        "黑卒有无"
+      ],
+      "layout": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "state_files": [
+        "63966deac61ac0a9ac77.png",
+        "f48247c929ef2f843f55.png",
+        "7450503cf4fe91fcf582.png",
+        "2ebdd66b35a21f800940.png"
+      ],
+      "board_sha256": "d54362a98ef1d5a47a91f1fba3582ed61e619ca0d16bc0e889cf87e335b30ee2",
+      "crop_margin_px": 8
+    },
+    "tent": {
+      "name": "营地帐篷",
+      "axes": [
+        "帐篷门状态",
+        "昼夜"
+      ],
+      "layout": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "state_files": [
+        "9ff66c846a9bef9f28bc.png",
+        "c73ae6cbd15843464e98.png",
+        "019e017bfcfddf2f7d0c.png",
+        "0fe79e42d5a682c57163.png"
+      ],
+      "board_sha256": "6a068ae1a2cba20808cad078ce4e672e473397e2180525d452636df0e36024c8",
+      "crop_margin_px": 8
+    },
+    "train": {
+      "name": "玩具火车桥",
+      "axes": [
+        "车头朝向",
+        "桥梁材料"
+      ],
+      "layout": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "state_files": [
+        "fdf60066b41d1e940a61.png",
+        "0b12870f002261efad72.png",
+        "804c2bf6e166a8a8dfe3.png",
+        "f29258ea6cc17eb2441b.png"
+      ],
+      "board_sha256": "532afa2f65ed7ccadb34c149f3f2cf60660e639464e83225dd3e35d09e7dc8f2",
+      "crop_margin_px": 8
+    },
+    "soap": {
+      "name": "浴室里的香皂与毛巾",
+      "axes": [
+        "香皂轮廓",
+        "毛巾形态"
+      ],
+      "layout": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "state_files": [
+        "da5708c54226502ebf21.png",
+        "ea5f03cad8b657c723cb.png",
+        "30eb57f5d5ad99bc05cc.png",
+        "d2fbe0c17d2acd1e31ae.png"
+      ],
+      "board_sha256": "5406a07ed5ea13f7d1af64a1713e1454a1789d86cbd6e44dc398cc88f6aac0fa",
+      "crop_margin_px": 8
+    }
+  },
+  "questions": 144,
+  "sha256": {
+    "design.json": "fb60e3c69bb5d649a7e1499d7c5cb5e26aa22704d5ebe58a95b3691c71bfe92c",
+    "visual_audit.json": "8f8ec3feddcbdb06c0ea2d82dfb7b483ed90dead69662429fc1fd8f769515611",
+    "queries.json": "9de8f5c87a6ca5d31b507e5a80dded8e2ad81d9060fa546192656160c29718ad",
+    "answers.json": "99570fc76c5c971282eb65f1c65bed2b6089ac79a86b4de27fc3406867ed4ed6",
+    "实验口径.md": "df31e2111a20aa1914a3da3e78a944d23a51c9edc390990b4ee7db4a54744582"
+  }
+}

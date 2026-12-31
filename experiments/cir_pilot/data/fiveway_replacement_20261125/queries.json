@@ -1,0 +1,2252 @@
+[
+  {
+    "qid": "q5d31235b42201870cf",
+    "scene": "Cd9785ac1",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the leftmost sandwich with a spoon. Keep the other sandwich.",
+    "reference": "000000009914.jpg",
+    "candidates": [
+      "000000567825.jpg",
+      "000000070048.jpg",
+      "000000293044.jpg",
+      "000000528399.jpg",
+      "000000088269.jpg"
+    ]
+  },
+  {
+    "qid": "q68ac94a7a8085bcdc0",
+    "scene": "Cd9785ac1",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the rightmost sandwich with a spoon. Keep the other sandwich.",
+    "reference": "000000009914.jpg",
+    "candidates": [
+      "000000567825.jpg",
+      "000000070048.jpg",
+      "000000293044.jpg",
+      "000000528399.jpg",
+      "000000088269.jpg"
+    ]
+  },
+  {
+    "qid": "qa5d15917072f42736c",
+    "scene": "Cd9785ac1",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever sandwich takes up more of the reference photo with a spoon. Keep their left-to-right order.",
+    "reference": "000000009914.jpg",
+    "candidates": [
+      "000000567825.jpg",
+      "000000070048.jpg",
+      "000000293044.jpg",
+      "000000528399.jpg",
+      "000000088269.jpg"
+    ]
+  },
+  {
+    "qid": "qd982d1480ec5f0cf72",
+    "scene": "Cd9785ac1",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever sandwich takes up more of the reference photo with a spoon. Keep their left-to-right order.",
+    "reference": "000000255747.jpg",
+    "candidates": [
+      "000000567825.jpg",
+      "000000070048.jpg",
+      "000000293044.jpg",
+      "000000528399.jpg",
+      "000000088269.jpg"
+    ]
+  },
+  {
+    "qid": "qb5a4545ef6857dadab",
+    "scene": "C1a9967fa",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the topmost chair with a potted plant. Keep the other chair.",
+    "reference": "000000480936.jpg",
+    "candidates": [
+      "000000022892.jpg",
+      "000000555972.jpg",
+      "000000246968.jpg",
+      "000000580410.jpg",
+      "000000415238.jpg"
+    ]
+  },
+  {
+    "qid": "q1f603849bfd758620e",
+    "scene": "C1a9967fa",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the bottommost chair with a potted plant. Keep the other chair.",
+    "reference": "000000480936.jpg",
+    "candidates": [
+      "000000022892.jpg",
+      "000000555972.jpg",
+      "000000246968.jpg",
+      "000000580410.jpg",
+      "000000415238.jpg"
+    ]
+  },
+  {
+    "qid": "qf61002183e9deaf008",
+    "scene": "C1a9967fa",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever chair takes up more of the reference photo with a potted plant. Keep their top-to-bottom order.",
+    "reference": "000000480936.jpg",
+    "candidates": [
+      "000000022892.jpg",
+      "000000555972.jpg",
+      "000000246968.jpg",
+      "000000580410.jpg",
+      "000000415238.jpg"
+    ]
+  },
+  {
+    "qid": "qa4d3c6df2598efb971",
+    "scene": "C1a9967fa",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever chair takes up more of the reference photo with a potted plant. Keep their top-to-bottom order.",
+    "reference": "000000180101.jpg",
+    "candidates": [
+      "000000022892.jpg",
+      "000000555972.jpg",
+      "000000246968.jpg",
+      "000000580410.jpg",
+      "000000415238.jpg"
+    ]
+  },
+  {
+    "qid": "q0822ec564b3f43605a",
+    "scene": "C6dcf8b86",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the leftmost chair with a couch. Keep the other chair.",
+    "reference": "000000185802.jpg",
+    "candidates": [
+      "000000462614.jpg",
+      "000000486040.jpg",
+      "000000415716.jpg",
+      "000000004495.jpg",
+      "000000530061.jpg"
+    ]
+  },
+  {
+    "qid": "q16118a115ea582f9ba",
+    "scene": "C6dcf8b86",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the rightmost chair with a couch. Keep the other chair.",
+    "reference": "000000185802.jpg",
+    "candidates": [
+      "000000462614.jpg",
+      "000000486040.jpg",
+      "000000415716.jpg",
+      "000000004495.jpg",
+      "000000530061.jpg"
+    ]
+  },
+  {
+    "qid": "qa9f8c7fee69b0da57c",
+    "scene": "C6dcf8b86",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever chair takes up more of the reference photo with a couch. Keep their left-to-right order.",
+    "reference": "000000185802.jpg",
+    "candidates": [
+      "000000462614.jpg",
+      "000000486040.jpg",
+      "000000415716.jpg",
+      "000000004495.jpg",
+      "000000530061.jpg"
+    ]
+  },
+  {
+    "qid": "qbb6def99b004f331df",
+    "scene": "C6dcf8b86",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever chair takes up more of the reference photo with a couch. Keep their left-to-right order.",
+    "reference": "000000375430.jpg",
+    "candidates": [
+      "000000462614.jpg",
+      "000000486040.jpg",
+      "000000415716.jpg",
+      "000000004495.jpg",
+      "000000530061.jpg"
+    ]
+  },
+  {
+    "qid": "qe3a333c41914ae90f3",
+    "scene": "C876847bf",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the topmost cup with a hot dog. Keep the other cup.",
+    "reference": "000000088040.jpg",
+    "candidates": [
+      "000000157601.jpg",
+      "000000038678.jpg",
+      "000000378605.jpg",
+      "000000183965.jpg",
+      "000000319617.jpg"
+    ]
+  },
+  {
+    "qid": "qbeb0c4bcb9d20d5c44",
+    "scene": "C876847bf",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the bottommost cup with a hot dog. Keep the other cup.",
+    "reference": "000000088040.jpg",
+    "candidates": [
+      "000000157601.jpg",
+      "000000038678.jpg",
+      "000000378605.jpg",
+      "000000183965.jpg",
+      "000000319617.jpg"
+    ]
+  },
+  {
+    "qid": "qf662179712f90a9f41",
+    "scene": "C876847bf",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever cup takes up more of the reference photo with a hot dog. Keep their top-to-bottom order.",
+    "reference": "000000088040.jpg",
+    "candidates": [
+      "000000157601.jpg",
+      "000000038678.jpg",
+      "000000378605.jpg",
+      "000000183965.jpg",
+      "000000319617.jpg"
+    ]
+  },
+  {
+    "qid": "q70e7fb776d5bd3cb87",
+    "scene": "C876847bf",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever cup takes up more of the reference photo with a hot dog. Keep their top-to-bottom order.",
+    "reference": "000000578922.jpg",
+    "candidates": [
+      "000000157601.jpg",
+      "000000038678.jpg",
+      "000000378605.jpg",
+      "000000183965.jpg",
+      "000000319617.jpg"
+    ]
+  },
+  {
+    "qid": "q658cd0747a23b1d335",
+    "scene": "C9378ead9",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the leftmost couch with a dining table. Keep the other couch.",
+    "reference": "000000271728.jpg",
+    "candidates": [
+      "000000017899.jpg",
+      "000000395701.jpg",
+      "000000013729.jpg",
+      "000000097337.jpg",
+      "000000036936.jpg"
+    ]
+  },
+  {
+    "qid": "q886cb5691917cf4ed4",
+    "scene": "C9378ead9",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the rightmost couch with a dining table. Keep the other couch.",
+    "reference": "000000271728.jpg",
+    "candidates": [
+      "000000017899.jpg",
+      "000000395701.jpg",
+      "000000013729.jpg",
+      "000000097337.jpg",
+      "000000036936.jpg"
+    ]
+  },
+  {
+    "qid": "qf06d03991cdf2ccd04",
+    "scene": "C9378ead9",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever couch takes up more of the reference photo with a dining table. Keep their left-to-right order.",
+    "reference": "000000271728.jpg",
+    "candidates": [
+      "000000017899.jpg",
+      "000000395701.jpg",
+      "000000013729.jpg",
+      "000000097337.jpg",
+      "000000036936.jpg"
+    ]
+  },
+  {
+    "qid": "q175516af5fd932beea",
+    "scene": "C9378ead9",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever couch takes up more of the reference photo with a dining table. Keep their left-to-right order.",
+    "reference": "000000537991.jpg",
+    "candidates": [
+      "000000017899.jpg",
+      "000000395701.jpg",
+      "000000013729.jpg",
+      "000000097337.jpg",
+      "000000036936.jpg"
+    ]
+  },
+  {
+    "qid": "qe55c6d588cee65e559",
+    "scene": "Cabbb4486",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the topmost bowl with a pizza. Keep the other bowl.",
+    "reference": "000000116362.jpg",
+    "candidates": [
+      "000000551660.jpg",
+      "000000167572.jpg",
+      "000000532129.jpg",
+      "000000360393.jpg",
+      "000000456143.jpg"
+    ]
+  },
+  {
+    "qid": "q5b6c3ed8a932fd7019",
+    "scene": "Cabbb4486",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the bottommost bowl with a pizza. Keep the other bowl.",
+    "reference": "000000116362.jpg",
+    "candidates": [
+      "000000551660.jpg",
+      "000000167572.jpg",
+      "000000532129.jpg",
+      "000000360393.jpg",
+      "000000456143.jpg"
+    ]
+  },
+  {
+    "qid": "q10add96bcd50380eb8",
+    "scene": "Cabbb4486",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever bowl takes up more of the reference photo with a pizza. Keep their top-to-bottom order.",
+    "reference": "000000116362.jpg",
+    "candidates": [
+      "000000551660.jpg",
+      "000000167572.jpg",
+      "000000532129.jpg",
+      "000000360393.jpg",
+      "000000456143.jpg"
+    ]
+  },
+  {
+    "qid": "q23900b1afdb377fbe6",
+    "scene": "Cabbb4486",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever bowl takes up more of the reference photo with a pizza. Keep their top-to-bottom order.",
+    "reference": "000000554291.jpg",
+    "candidates": [
+      "000000551660.jpg",
+      "000000167572.jpg",
+      "000000532129.jpg",
+      "000000360393.jpg",
+      "000000456143.jpg"
+    ]
+  },
+  {
+    "qid": "q6f895ec5d422c75033",
+    "scene": "Ca0820c84",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the leftmost tv with a mouse. Keep the other tv.",
+    "reference": "000000000139.jpg",
+    "candidates": [
+      "000000366225.jpg",
+      "000000555009.jpg",
+      "000000476810.jpg",
+      "000000346638.jpg",
+      "000000222735.jpg"
+    ]
+  },
+  {
+    "qid": "q3d098f774ebda870c2",
+    "scene": "Ca0820c84",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the rightmost tv with a mouse. Keep the other tv.",
+    "reference": "000000000139.jpg",
+    "candidates": [
+      "000000366225.jpg",
+      "000000555009.jpg",
+      "000000476810.jpg",
+      "000000346638.jpg",
+      "000000222735.jpg"
+    ]
+  },
+  {
+    "qid": "q44e905ff0cc7a0ad9c",
+    "scene": "Ca0820c84",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever tv takes up more of the reference photo with a mouse. Keep their left-to-right order.",
+    "reference": "000000000139.jpg",
+    "candidates": [
+      "000000366225.jpg",
+      "000000555009.jpg",
+      "000000476810.jpg",
+      "000000346638.jpg",
+      "000000222735.jpg"
+    ]
+  },
+  {
+    "qid": "qa9219888d4220fa536",
+    "scene": "Ca0820c84",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever tv takes up more of the reference photo with a mouse. Keep their left-to-right order.",
+    "reference": "000000198641.jpg",
+    "candidates": [
+      "000000366225.jpg",
+      "000000555009.jpg",
+      "000000476810.jpg",
+      "000000346638.jpg",
+      "000000222735.jpg"
+    ]
+  },
+  {
+    "qid": "q49ead7450852b1b712",
+    "scene": "C1858b8e0",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the topmost dining table with a cup. Keep the other dining table.",
+    "reference": "000000441247.jpg",
+    "candidates": [
+      "000000312192.jpg",
+      "000000293858.jpg",
+      "000000308430.jpg",
+      "000000356531.jpg",
+      "000000151938.jpg"
+    ]
+  },
+  {
+    "qid": "q24524cfbde32b5df73",
+    "scene": "C1858b8e0",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the bottommost dining table with a cup. Keep the other dining table.",
+    "reference": "000000441247.jpg",
+    "candidates": [
+      "000000312192.jpg",
+      "000000293858.jpg",
+      "000000308430.jpg",
+      "000000356531.jpg",
+      "000000151938.jpg"
+    ]
+  },
+  {
+    "qid": "q266870e6fc2593154b",
+    "scene": "C1858b8e0",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever dining table takes up more of the reference photo with a cup. Keep their top-to-bottom order.",
+    "reference": "000000441247.jpg",
+    "candidates": [
+      "000000312192.jpg",
+      "000000293858.jpg",
+      "000000308430.jpg",
+      "000000356531.jpg",
+      "000000151938.jpg"
+    ]
+  },
+  {
+    "qid": "qc2f4df59bd381565ee",
+    "scene": "C1858b8e0",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever dining table takes up more of the reference photo with a cup. Keep their top-to-bottom order.",
+    "reference": "000000277051.jpg",
+    "candidates": [
+      "000000312192.jpg",
+      "000000293858.jpg",
+      "000000308430.jpg",
+      "000000356531.jpg",
+      "000000151938.jpg"
+    ]
+  },
+  {
+    "qid": "q1c0725f2e19aea9f4b",
+    "scene": "Cd28fc6ff",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the leftmost bottle with a fork. Keep the other bottle.",
+    "reference": "000000532058.jpg",
+    "candidates": [
+      "000000559513.jpg",
+      "000000248314.jpg",
+      "000000512476.jpg",
+      "000000191580.jpg",
+      "000000520871.jpg"
+    ]
+  },
+  {
+    "qid": "q04596fdb5367c9c5ef",
+    "scene": "Cd28fc6ff",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the rightmost bottle with a fork. Keep the other bottle.",
+    "reference": "000000532058.jpg",
+    "candidates": [
+      "000000559513.jpg",
+      "000000248314.jpg",
+      "000000512476.jpg",
+      "000000191580.jpg",
+      "000000520871.jpg"
+    ]
+  },
+  {
+    "qid": "qb43dba16bf10a60617",
+    "scene": "Cd28fc6ff",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever bottle takes up more of the reference photo with a fork. Keep their left-to-right order.",
+    "reference": "000000532058.jpg",
+    "candidates": [
+      "000000559513.jpg",
+      "000000248314.jpg",
+      "000000512476.jpg",
+      "000000191580.jpg",
+      "000000520871.jpg"
+    ]
+  },
+  {
+    "qid": "qc6ed739bf9334aa531",
+    "scene": "Cd28fc6ff",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever bottle takes up more of the reference photo with a fork. Keep their left-to-right order.",
+    "reference": "000000145781.jpg",
+    "candidates": [
+      "000000559513.jpg",
+      "000000248314.jpg",
+      "000000512476.jpg",
+      "000000191580.jpg",
+      "000000520871.jpg"
+    ]
+  },
+  {
+    "qid": "q21792eecd24e5622b7",
+    "scene": "Cc2ed2b7b",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the topmost couch with a dog. Keep the other couch.",
+    "reference": "000000195842.jpg",
+    "candidates": [
+      "000000241326.jpg",
+      "000000189806.jpg",
+      "000000546717.jpg",
+      "000000060449.jpg",
+      "000000482917.jpg"
+    ]
+  },
+  {
+    "qid": "q1688d229e61004d006",
+    "scene": "Cc2ed2b7b",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the bottommost couch with a dog. Keep the other couch.",
+    "reference": "000000195842.jpg",
+    "candidates": [
+      "000000241326.jpg",
+      "000000189806.jpg",
+      "000000546717.jpg",
+      "000000060449.jpg",
+      "000000482917.jpg"
+    ]
+  },
+  {
+    "qid": "q5bb6781ea7ffb74d40",
+    "scene": "Cc2ed2b7b",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever couch takes up more of the reference photo with a dog. Keep their top-to-bottom order.",
+    "reference": "000000195842.jpg",
+    "candidates": [
+      "000000241326.jpg",
+      "000000189806.jpg",
+      "000000546717.jpg",
+      "000000060449.jpg",
+      "000000482917.jpg"
+    ]
+  },
+  {
+    "qid": "q9b19c70ddc4f21b1a1",
+    "scene": "Cc2ed2b7b",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever couch takes up more of the reference photo with a dog. Keep their top-to-bottom order.",
+    "reference": "000000084362.jpg",
+    "candidates": [
+      "000000241326.jpg",
+      "000000189806.jpg",
+      "000000546717.jpg",
+      "000000060449.jpg",
+      "000000482917.jpg"
+    ]
+  },
+  {
+    "qid": "qf7108de75da903caee",
+    "scene": "Ccdf440c0",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the leftmost cup with a sandwich. Keep the other cup.",
+    "reference": "000000465806.jpg",
+    "candidates": [
+      "000000351609.jpg",
+      "000000318114.jpg",
+      "000000279730.jpg",
+      "000000488166.jpg",
+      "000000344100.jpg"
+    ]
+  },
+  {
+    "qid": "q6f353b043fe17f5f31",
+    "scene": "Ccdf440c0",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the rightmost cup with a sandwich. Keep the other cup.",
+    "reference": "000000465806.jpg",
+    "candidates": [
+      "000000351609.jpg",
+      "000000318114.jpg",
+      "000000279730.jpg",
+      "000000488166.jpg",
+      "000000344100.jpg"
+    ]
+  },
+  {
+    "qid": "q4627742a0eec90e322",
+    "scene": "Ccdf440c0",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever cup takes up more of the reference photo with a sandwich. Keep their left-to-right order.",
+    "reference": "000000465806.jpg",
+    "candidates": [
+      "000000351609.jpg",
+      "000000318114.jpg",
+      "000000279730.jpg",
+      "000000488166.jpg",
+      "000000344100.jpg"
+    ]
+  },
+  {
+    "qid": "q9947d60764f49ffbc1",
+    "scene": "Ccdf440c0",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever cup takes up more of the reference photo with a sandwich. Keep their left-to-right order.",
+    "reference": "000000054605.jpg",
+    "candidates": [
+      "000000351609.jpg",
+      "000000318114.jpg",
+      "000000279730.jpg",
+      "000000488166.jpg",
+      "000000344100.jpg"
+    ]
+  },
+  {
+    "qid": "q0b7269e5d89d1fd727",
+    "scene": "C5b07a87e",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the topmost pizza with a cup. Keep the other pizza.",
+    "reference": "000000197022.jpg",
+    "candidates": [
+      "000000062808.jpg",
+      "000000479448.jpg",
+      "000000324927.jpg",
+      "000000146489.jpg",
+      "000000441491.jpg"
+    ]
+  },
+  {
+    "qid": "qe9eae609cc586d06ec",
+    "scene": "C5b07a87e",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the bottommost pizza with a cup. Keep the other pizza.",
+    "reference": "000000197022.jpg",
+    "candidates": [
+      "000000062808.jpg",
+      "000000479448.jpg",
+      "000000324927.jpg",
+      "000000146489.jpg",
+      "000000441491.jpg"
+    ]
+  },
+  {
+    "qid": "qa5c40f517079cf59b6",
+    "scene": "C5b07a87e",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever pizza takes up more of the reference photo with a cup. Keep their top-to-bottom order.",
+    "reference": "000000197022.jpg",
+    "candidates": [
+      "000000062808.jpg",
+      "000000479448.jpg",
+      "000000324927.jpg",
+      "000000146489.jpg",
+      "000000441491.jpg"
+    ]
+  },
+  {
+    "qid": "qc2d4e37f971a63468d",
+    "scene": "C5b07a87e",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever pizza takes up more of the reference photo with a cup. Keep their top-to-bottom order.",
+    "reference": "000000474167.jpg",
+    "candidates": [
+      "000000062808.jpg",
+      "000000479448.jpg",
+      "000000324927.jpg",
+      "000000146489.jpg",
+      "000000441491.jpg"
+    ]
+  },
+  {
+    "qid": "q0894884beaa13016ce",
+    "scene": "Caf91f50d",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the leftmost bowl with a wine glass. Keep the other bowl.",
+    "reference": "000000529528.jpg",
+    "candidates": [
+      "000000304984.jpg",
+      "000000558854.jpg",
+      "000000091779.jpg",
+      "000000529762.jpg",
+      "000000018575.jpg"
+    ]
+  },
+  {
+    "qid": "qe5ba0829ac8e042337",
+    "scene": "Caf91f50d",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the rightmost bowl with a wine glass. Keep the other bowl.",
+    "reference": "000000529528.jpg",
+    "candidates": [
+      "000000304984.jpg",
+      "000000558854.jpg",
+      "000000091779.jpg",
+      "000000529762.jpg",
+      "000000018575.jpg"
+    ]
+  },
+  {
+    "qid": "q2dd196dd7b04d32f65",
+    "scene": "Caf91f50d",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever bowl takes up more of the reference photo with a wine glass. Keep their left-to-right order.",
+    "reference": "000000529528.jpg",
+    "candidates": [
+      "000000304984.jpg",
+      "000000558854.jpg",
+      "000000091779.jpg",
+      "000000529762.jpg",
+      "000000018575.jpg"
+    ]
+  },
+  {
+    "qid": "q98a63dc75c42816688",
+    "scene": "Caf91f50d",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever bowl takes up more of the reference photo with a wine glass. Keep their left-to-right order.",
+    "reference": "000000489305.jpg",
+    "candidates": [
+      "000000304984.jpg",
+      "000000558854.jpg",
+      "000000091779.jpg",
+      "000000529762.jpg",
+      "000000018575.jpg"
+    ]
+  },
+  {
+    "qid": "q934bf2dc283d7c123d",
+    "scene": "Ce2a5d19d",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the topmost chair with a keyboard. Keep the other chair.",
+    "reference": "000000242934.jpg",
+    "candidates": [
+      "000000302030.jpg",
+      "000000026465.jpg",
+      "000000240023.jpg",
+      "000000195918.jpg",
+      "000000386352.jpg"
+    ]
+  },
+  {
+    "qid": "qd0c3f3549698343c7c",
+    "scene": "Ce2a5d19d",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the bottommost chair with a keyboard. Keep the other chair.",
+    "reference": "000000242934.jpg",
+    "candidates": [
+      "000000302030.jpg",
+      "000000026465.jpg",
+      "000000240023.jpg",
+      "000000195918.jpg",
+      "000000386352.jpg"
+    ]
+  },
+  {
+    "qid": "qe4c7aee39219211f64",
+    "scene": "Ce2a5d19d",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever chair takes up more of the reference photo with a keyboard. Keep their top-to-bottom order.",
+    "reference": "000000242934.jpg",
+    "candidates": [
+      "000000302030.jpg",
+      "000000026465.jpg",
+      "000000240023.jpg",
+      "000000195918.jpg",
+      "000000386352.jpg"
+    ]
+  },
+  {
+    "qid": "q668417db006f3f4185",
+    "scene": "Ce2a5d19d",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever chair takes up more of the reference photo with a keyboard. Keep their top-to-bottom order.",
+    "reference": "000000106235.jpg",
+    "candidates": [
+      "000000302030.jpg",
+      "000000026465.jpg",
+      "000000240023.jpg",
+      "000000195918.jpg",
+      "000000386352.jpg"
+    ]
+  },
+  {
+    "qid": "q92d44444bab33b852e",
+    "scene": "Ce81afe32",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the leftmost car with a bus. Keep the other car.",
+    "reference": "000000228942.jpg",
+    "candidates": [
+      "000000243867.jpg",
+      "000000213605.jpg",
+      "000000114770.jpg",
+      "000000520009.jpg",
+      "000000134886.jpg"
+    ]
+  },
+  {
+    "qid": "qa5e07904c8e46f6168",
+    "scene": "Ce81afe32",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the rightmost car with a bus. Keep the other car.",
+    "reference": "000000228942.jpg",
+    "candidates": [
+      "000000243867.jpg",
+      "000000213605.jpg",
+      "000000114770.jpg",
+      "000000520009.jpg",
+      "000000134886.jpg"
+    ]
+  },
+  {
+    "qid": "q73674c5cefd4d3b140",
+    "scene": "Ce81afe32",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever car takes up more of the reference photo with a bus. Keep their left-to-right order.",
+    "reference": "000000228942.jpg",
+    "candidates": [
+      "000000243867.jpg",
+      "000000213605.jpg",
+      "000000114770.jpg",
+      "000000520009.jpg",
+      "000000134886.jpg"
+    ]
+  },
+  {
+    "qid": "q83d8d34010bd2dfd83",
+    "scene": "Ce81afe32",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever car takes up more of the reference photo with a bus. Keep their left-to-right order.",
+    "reference": "000000279714.jpg",
+    "candidates": [
+      "000000243867.jpg",
+      "000000213605.jpg",
+      "000000114770.jpg",
+      "000000520009.jpg",
+      "000000134886.jpg"
+    ]
+  },
+  {
+    "qid": "qe1c707e27658851cce",
+    "scene": "C0f057bfa",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the topmost couch with a dining table. Keep the other couch.",
+    "reference": "000000092091.jpg",
+    "candidates": [
+      "000000458410.jpg",
+      "000000543581.jpg",
+      "000000101420.jpg",
+      "000000326082.jpg",
+      "000000013923.jpg"
+    ]
+  },
+  {
+    "qid": "q6cac441516f3b4f265",
+    "scene": "C0f057bfa",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the bottommost couch with a dining table. Keep the other couch.",
+    "reference": "000000092091.jpg",
+    "candidates": [
+      "000000458410.jpg",
+      "000000543581.jpg",
+      "000000101420.jpg",
+      "000000326082.jpg",
+      "000000013923.jpg"
+    ]
+  },
+  {
+    "qid": "qb7db0e90c07c4de9a5",
+    "scene": "C0f057bfa",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever couch takes up more of the reference photo with a dining table. Keep their top-to-bottom order.",
+    "reference": "000000092091.jpg",
+    "candidates": [
+      "000000458410.jpg",
+      "000000543581.jpg",
+      "000000101420.jpg",
+      "000000326082.jpg",
+      "000000013923.jpg"
+    ]
+  },
+  {
+    "qid": "qce2fd0361924cb9610",
+    "scene": "C0f057bfa",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever couch takes up more of the reference photo with a dining table. Keep their top-to-bottom order.",
+    "reference": "000000455937.jpg",
+    "candidates": [
+      "000000458410.jpg",
+      "000000543581.jpg",
+      "000000101420.jpg",
+      "000000326082.jpg",
+      "000000013923.jpg"
+    ]
+  },
+  {
+    "qid": "q0f90af9946576fe1af",
+    "scene": "C8bbbffdc",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the leftmost dining table with a refrigerator. Keep the other dining table.",
+    "reference": "000000312421.jpg",
+    "candidates": [
+      "000000529568.jpg",
+      "000000571313.jpg",
+      "000000189475.jpg",
+      "000000136355.jpg",
+      "000000298396.jpg"
+    ]
+  },
+  {
+    "qid": "qc3fc11ad695cd62afa",
+    "scene": "C8bbbffdc",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the rightmost dining table with a refrigerator. Keep the other dining table.",
+    "reference": "000000312421.jpg",
+    "candidates": [
+      "000000529568.jpg",
+      "000000571313.jpg",
+      "000000189475.jpg",
+      "000000136355.jpg",
+      "000000298396.jpg"
+    ]
+  },
+  {
+    "qid": "qe1984ad8d0aaa4d733",
+    "scene": "C8bbbffdc",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever dining table takes up more of the reference photo with a refrigerator. Keep their left-to-right order.",
+    "reference": "000000312421.jpg",
+    "candidates": [
+      "000000529568.jpg",
+      "000000571313.jpg",
+      "000000189475.jpg",
+      "000000136355.jpg",
+      "000000298396.jpg"
+    ]
+  },
+  {
+    "qid": "q72234fa770ed3cab2e",
+    "scene": "C8bbbffdc",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever dining table takes up more of the reference photo with a refrigerator. Keep their left-to-right order.",
+    "reference": "000000189752.jpg",
+    "candidates": [
+      "000000529568.jpg",
+      "000000571313.jpg",
+      "000000189475.jpg",
+      "000000136355.jpg",
+      "000000298396.jpg"
+    ]
+  },
+  {
+    "qid": "q9eabff7fe61d70d1e6",
+    "scene": "C9f1d68cd",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the topmost chair with a cat. Keep the other chair.",
+    "reference": "000000146363.jpg",
+    "candidates": [
+      "000000206579.jpg",
+      "000000174231.jpg",
+      "000000231831.jpg",
+      "000000213445.jpg",
+      "000000180487.jpg"
+    ]
+  },
+  {
+    "qid": "qe209de4fd5d43b24d6",
+    "scene": "C9f1d68cd",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the bottommost chair with a cat. Keep the other chair.",
+    "reference": "000000146363.jpg",
+    "candidates": [
+      "000000206579.jpg",
+      "000000174231.jpg",
+      "000000231831.jpg",
+      "000000213445.jpg",
+      "000000180487.jpg"
+    ]
+  },
+  {
+    "qid": "qc0c80d9da1952eede3",
+    "scene": "C9f1d68cd",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever chair takes up more of the reference photo with a cat. Keep their top-to-bottom order.",
+    "reference": "000000146363.jpg",
+    "candidates": [
+      "000000206579.jpg",
+      "000000174231.jpg",
+      "000000231831.jpg",
+      "000000213445.jpg",
+      "000000180487.jpg"
+    ]
+  },
+  {
+    "qid": "q4b6e9ee72e73e4eedc",
+    "scene": "C9f1d68cd",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever chair takes up more of the reference photo with a cat. Keep their top-to-bottom order.",
+    "reference": "000000290163.jpg",
+    "candidates": [
+      "000000206579.jpg",
+      "000000174231.jpg",
+      "000000231831.jpg",
+      "000000213445.jpg",
+      "000000180487.jpg"
+    ]
+  },
+  {
+    "qid": "q813fb8f2bc7ce03a5d",
+    "scene": "C1475afc2",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the leftmost potted plant with a tv. Keep the other potted plant.",
+    "reference": "000000386210.jpg",
+    "candidates": [
+      "000000127182.jpg",
+      "000000037740.jpg",
+      "000000448076.jpg",
+      "000000405970.jpg",
+      "000000522007.jpg"
+    ]
+  },
+  {
+    "qid": "q33d81e33eb352c048b",
+    "scene": "C1475afc2",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the rightmost potted plant with a tv. Keep the other potted plant.",
+    "reference": "000000386210.jpg",
+    "candidates": [
+      "000000127182.jpg",
+      "000000037740.jpg",
+      "000000448076.jpg",
+      "000000405970.jpg",
+      "000000522007.jpg"
+    ]
+  },
+  {
+    "qid": "q68def0c83e431185ba",
+    "scene": "C1475afc2",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever potted plant takes up more of the reference photo with a tv. Keep their left-to-right order.",
+    "reference": "000000386210.jpg",
+    "candidates": [
+      "000000127182.jpg",
+      "000000037740.jpg",
+      "000000448076.jpg",
+      "000000405970.jpg",
+      "000000522007.jpg"
+    ]
+  },
+  {
+    "qid": "qee326abc6237e2e453",
+    "scene": "C1475afc2",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever potted plant takes up more of the reference photo with a tv. Keep their left-to-right order.",
+    "reference": "000000314264.jpg",
+    "candidates": [
+      "000000127182.jpg",
+      "000000037740.jpg",
+      "000000448076.jpg",
+      "000000405970.jpg",
+      "000000522007.jpg"
+    ]
+  },
+  {
+    "qid": "qfc822823b10377473a",
+    "scene": "C0677b76b",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the leftmost truck with a motorcycle. Keep the other truck.",
+    "reference": "000000569565.jpg",
+    "candidates": [
+      "000000357737.jpg",
+      "000000140203.jpg",
+      "000000085376.jpg",
+      "000000142585.jpg",
+      "000000498286.jpg"
+    ]
+  },
+  {
+    "qid": "q4c1980d3f480991101",
+    "scene": "C0677b76b",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the rightmost truck with a motorcycle. Keep the other truck.",
+    "reference": "000000569565.jpg",
+    "candidates": [
+      "000000357737.jpg",
+      "000000140203.jpg",
+      "000000085376.jpg",
+      "000000142585.jpg",
+      "000000498286.jpg"
+    ]
+  },
+  {
+    "qid": "q98e3be4011481a186a",
+    "scene": "C0677b76b",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever truck takes up more of the reference photo with a motorcycle. Keep their left-to-right order.",
+    "reference": "000000569565.jpg",
+    "candidates": [
+      "000000357737.jpg",
+      "000000140203.jpg",
+      "000000085376.jpg",
+      "000000142585.jpg",
+      "000000498286.jpg"
+    ]
+  },
+  {
+    "qid": "qa77d2bf82bb38caa0f",
+    "scene": "C0677b76b",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever truck takes up more of the reference photo with a motorcycle. Keep their left-to-right order.",
+    "reference": "000000310072.jpg",
+    "candidates": [
+      "000000357737.jpg",
+      "000000140203.jpg",
+      "000000085376.jpg",
+      "000000142585.jpg",
+      "000000498286.jpg"
+    ]
+  },
+  {
+    "qid": "q153de70c6ad25d2dea",
+    "scene": "Cbbf0fc4a",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the leftmost suitcase with a handbag. Keep the other suitcase.",
+    "reference": "000000286458.jpg",
+    "candidates": [
+      "000000202339.jpg",
+      "000000442323.jpg",
+      "000000370478.jpg",
+      "000000261318.jpg",
+      "000000023023.jpg"
+    ]
+  },
+  {
+    "qid": "q72777a1b69da8fdc0e",
+    "scene": "Cbbf0fc4a",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the rightmost suitcase with a handbag. Keep the other suitcase.",
+    "reference": "000000286458.jpg",
+    "candidates": [
+      "000000202339.jpg",
+      "000000442323.jpg",
+      "000000370478.jpg",
+      "000000261318.jpg",
+      "000000023023.jpg"
+    ]
+  },
+  {
+    "qid": "qd9f69cf17e000b49ea",
+    "scene": "Cbbf0fc4a",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever suitcase takes up more of the reference photo with a handbag. Keep their left-to-right order.",
+    "reference": "000000286458.jpg",
+    "candidates": [
+      "000000202339.jpg",
+      "000000442323.jpg",
+      "000000370478.jpg",
+      "000000261318.jpg",
+      "000000023023.jpg"
+    ]
+  },
+  {
+    "qid": "q7d2f0e0f6dadba4585",
+    "scene": "Cbbf0fc4a",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever suitcase takes up more of the reference photo with a handbag. Keep their left-to-right order.",
+    "reference": "000000445722.jpg",
+    "candidates": [
+      "000000202339.jpg",
+      "000000442323.jpg",
+      "000000370478.jpg",
+      "000000261318.jpg",
+      "000000023023.jpg"
+    ]
+  },
+  {
+    "qid": "q3f7fa52d89c0e18ad2",
+    "scene": "C07ea07ee",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the leftmost cat with a laptop. Keep the other cat.",
+    "reference": "000000187236.jpg",
+    "candidates": [
+      "000000051008.jpg",
+      "000000077396.jpg",
+      "000000456292.jpg",
+      "000000327769.jpg",
+      "000000115885.jpg"
+    ]
+  },
+  {
+    "qid": "qbe2886b12041431b70",
+    "scene": "C07ea07ee",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the rightmost cat with a laptop. Keep the other cat.",
+    "reference": "000000187236.jpg",
+    "candidates": [
+      "000000051008.jpg",
+      "000000077396.jpg",
+      "000000456292.jpg",
+      "000000327769.jpg",
+      "000000115885.jpg"
+    ]
+  },
+  {
+    "qid": "q271c5160dffb68ebe6",
+    "scene": "C07ea07ee",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever cat takes up more of the reference photo with a laptop. Keep their left-to-right order.",
+    "reference": "000000187236.jpg",
+    "candidates": [
+      "000000051008.jpg",
+      "000000077396.jpg",
+      "000000456292.jpg",
+      "000000327769.jpg",
+      "000000115885.jpg"
+    ]
+  },
+  {
+    "qid": "q541cb60645933ed496",
+    "scene": "C07ea07ee",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever cat takes up more of the reference photo with a laptop. Keep their left-to-right order.",
+    "reference": "000000398810.jpg",
+    "candidates": [
+      "000000051008.jpg",
+      "000000077396.jpg",
+      "000000456292.jpg",
+      "000000327769.jpg",
+      "000000115885.jpg"
+    ]
+  },
+  {
+    "qid": "qe4e7b626e91d8d361e",
+    "scene": "Ca35de77b",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the leftmost refrigerator with a dining table. Keep the other refrigerator.",
+    "reference": "000000168593.jpg",
+    "candidates": [
+      "000000237928.jpg",
+      "000000037777.jpg",
+      "000000530836.jpg",
+      "000000074209.jpg",
+      "000000488075.jpg"
+    ]
+  },
+  {
+    "qid": "q2d9a1f50dc8ed4a0cf",
+    "scene": "Ca35de77b",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the rightmost refrigerator with a dining table. Keep the other refrigerator.",
+    "reference": "000000168593.jpg",
+    "candidates": [
+      "000000237928.jpg",
+      "000000037777.jpg",
+      "000000530836.jpg",
+      "000000074209.jpg",
+      "000000488075.jpg"
+    ]
+  },
+  {
+    "qid": "qe8d306fba154af8157",
+    "scene": "Ca35de77b",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever refrigerator takes up more of the reference photo with a dining table. Keep their left-to-right order.",
+    "reference": "000000168593.jpg",
+    "candidates": [
+      "000000237928.jpg",
+      "000000037777.jpg",
+      "000000530836.jpg",
+      "000000074209.jpg",
+      "000000488075.jpg"
+    ]
+  },
+  {
+    "qid": "qfe50e7247cfc6aeb26",
+    "scene": "Ca35de77b",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever refrigerator takes up more of the reference photo with a dining table. Keep their left-to-right order.",
+    "reference": "000000117908.jpg",
+    "candidates": [
+      "000000237928.jpg",
+      "000000037777.jpg",
+      "000000530836.jpg",
+      "000000074209.jpg",
+      "000000488075.jpg"
+    ]
+  },
+  {
+    "qid": "q0f1707e52b762d3d96",
+    "scene": "C6f26afe4",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the leftmost chair with an umbrella. Keep the other chair.",
+    "reference": "000000181753.jpg",
+    "candidates": [
+      "000000121506.jpg",
+      "000000067534.jpg",
+      "000000040083.jpg",
+      "000000150224.jpg",
+      "000000163682.jpg"
+    ]
+  },
+  {
+    "qid": "q8d07b78f7db5c04621",
+    "scene": "C6f26afe4",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the rightmost chair with an umbrella. Keep the other chair.",
+    "reference": "000000181753.jpg",
+    "candidates": [
+      "000000121506.jpg",
+      "000000067534.jpg",
+      "000000040083.jpg",
+      "000000150224.jpg",
+      "000000163682.jpg"
+    ]
+  },
+  {
+    "qid": "q57ba4af56054d6f2cd",
+    "scene": "C6f26afe4",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever chair takes up more of the reference photo with an umbrella. Keep their left-to-right order.",
+    "reference": "000000181753.jpg",
+    "candidates": [
+      "000000121506.jpg",
+      "000000067534.jpg",
+      "000000040083.jpg",
+      "000000150224.jpg",
+      "000000163682.jpg"
+    ]
+  },
+  {
+    "qid": "qe7f00d41688fc5028a",
+    "scene": "C6f26afe4",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever chair takes up more of the reference photo with an umbrella. Keep their left-to-right order.",
+    "reference": "000000482719.jpg",
+    "candidates": [
+      "000000121506.jpg",
+      "000000067534.jpg",
+      "000000040083.jpg",
+      "000000150224.jpg",
+      "000000163682.jpg"
+    ]
+  },
+  {
+    "qid": "q96101d47fc2a53a1ed",
+    "scene": "C92977b1f",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the leftmost cup with a cake. Keep the other cup.",
+    "reference": "000000347335.jpg",
+    "candidates": [
+      "000000117425.jpg",
+      "000000450100.jpg",
+      "000000323151.jpg",
+      "000000231822.jpg",
+      "000000307172.jpg"
+    ]
+  },
+  {
+    "qid": "qf30cf81b830b416ca1",
+    "scene": "C92977b1f",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the rightmost cup with a cake. Keep the other cup.",
+    "reference": "000000347335.jpg",
+    "candidates": [
+      "000000117425.jpg",
+      "000000450100.jpg",
+      "000000323151.jpg",
+      "000000231822.jpg",
+      "000000307172.jpg"
+    ]
+  },
+  {
+    "qid": "q9668b4f2395e3b2244",
+    "scene": "C92977b1f",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever cup takes up more of the reference photo with a cake. Keep their left-to-right order.",
+    "reference": "000000347335.jpg",
+    "candidates": [
+      "000000117425.jpg",
+      "000000450100.jpg",
+      "000000323151.jpg",
+      "000000231822.jpg",
+      "000000307172.jpg"
+    ]
+  },
+  {
+    "qid": "qb979022f0ab634932f",
+    "scene": "C92977b1f",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever cup takes up more of the reference photo with a cake. Keep their left-to-right order.",
+    "reference": "000000256518.jpg",
+    "candidates": [
+      "000000117425.jpg",
+      "000000450100.jpg",
+      "000000323151.jpg",
+      "000000231822.jpg",
+      "000000307172.jpg"
+    ]
+  },
+  {
+    "qid": "q7d1160d213dc55a04d",
+    "scene": "Cf338e446",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the leftmost bowl with a bottle. Keep the other bowl.",
+    "reference": "000000066817.jpg",
+    "candidates": [
+      "000000110999.jpg",
+      "000000141821.jpg",
+      "000000562059.jpg",
+      "000000470121.jpg",
+      "000000533206.jpg"
+    ]
+  },
+  {
+    "qid": "qcf5ac355f5b543660b",
+    "scene": "Cf338e446",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the rightmost bowl with a bottle. Keep the other bowl.",
+    "reference": "000000066817.jpg",
+    "candidates": [
+      "000000110999.jpg",
+      "000000141821.jpg",
+      "000000562059.jpg",
+      "000000470121.jpg",
+      "000000533206.jpg"
+    ]
+  },
+  {
+    "qid": "qb6693363bcc3ae9685",
+    "scene": "Cf338e446",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever bowl takes up more of the reference photo with a bottle. Keep their left-to-right order.",
+    "reference": "000000066817.jpg",
+    "candidates": [
+      "000000110999.jpg",
+      "000000141821.jpg",
+      "000000562059.jpg",
+      "000000470121.jpg",
+      "000000533206.jpg"
+    ]
+  },
+  {
+    "qid": "q550f000daf54f95b2d",
+    "scene": "Cf338e446",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever bowl takes up more of the reference photo with a bottle. Keep their left-to-right order.",
+    "reference": "000000175535.jpg",
+    "candidates": [
+      "000000110999.jpg",
+      "000000141821.jpg",
+      "000000562059.jpg",
+      "000000470121.jpg",
+      "000000533206.jpg"
+    ]
+  },
+  {
+    "qid": "q6ba63a6bf4dddd0136",
+    "scene": "Cd0947f1b",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the leftmost couch with a chair. Keep the other couch.",
+    "reference": "000000324258.jpg",
+    "candidates": [
+      "000000125778.jpg",
+      "000000540962.jpg",
+      "000000541773.jpg",
+      "000000344621.jpg",
+      "000000233825.jpg"
+    ]
+  },
+  {
+    "qid": "qf8cbadfdc31e187e18",
+    "scene": "Cd0947f1b",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the rightmost couch with a chair. Keep the other couch.",
+    "reference": "000000324258.jpg",
+    "candidates": [
+      "000000125778.jpg",
+      "000000540962.jpg",
+      "000000541773.jpg",
+      "000000344621.jpg",
+      "000000233825.jpg"
+    ]
+  },
+  {
+    "qid": "qe06c72482a8577ede5",
+    "scene": "Cd0947f1b",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever couch takes up more of the reference photo with a chair. Keep their left-to-right order.",
+    "reference": "000000324258.jpg",
+    "candidates": [
+      "000000125778.jpg",
+      "000000540962.jpg",
+      "000000541773.jpg",
+      "000000344621.jpg",
+      "000000233825.jpg"
+    ]
+  },
+  {
+    "qid": "q15ed7888a47e403001",
+    "scene": "Cd0947f1b",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever couch takes up more of the reference photo with a chair. Keep their left-to-right order.",
+    "reference": "000000177015.jpg",
+    "candidates": [
+      "000000125778.jpg",
+      "000000540962.jpg",
+      "000000541773.jpg",
+      "000000344621.jpg",
+      "000000233825.jpg"
+    ]
+  },
+  {
+    "qid": "qb53c86606a4c38085b",
+    "scene": "C434631cf",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the leftmost car with a truck. Keep the other car.",
+    "reference": "000000394510.jpg",
+    "candidates": [
+      "000000141597.jpg",
+      "000000429011.jpg",
+      "000000507667.jpg",
+      "000000230008.jpg",
+      "000000521052.jpg"
+    ]
+  },
+  {
+    "qid": "q13df36af4d9f5e06c9",
+    "scene": "C434631cf",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the rightmost car with a truck. Keep the other car.",
+    "reference": "000000394510.jpg",
+    "candidates": [
+      "000000141597.jpg",
+      "000000429011.jpg",
+      "000000507667.jpg",
+      "000000230008.jpg",
+      "000000521052.jpg"
+    ]
+  },
+  {
+    "qid": "qdf7a83d8d60fa798cc",
+    "scene": "C434631cf",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever car takes up more of the reference photo with a truck. Keep their left-to-right order.",
+    "reference": "000000394510.jpg",
+    "candidates": [
+      "000000141597.jpg",
+      "000000429011.jpg",
+      "000000507667.jpg",
+      "000000230008.jpg",
+      "000000521052.jpg"
+    ]
+  },
+  {
+    "qid": "qf2862b1c7ea9d86221",
+    "scene": "C434631cf",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever car takes up more of the reference photo with a truck. Keep their left-to-right order.",
+    "reference": "000000397351.jpg",
+    "candidates": [
+      "000000141597.jpg",
+      "000000429011.jpg",
+      "000000507667.jpg",
+      "000000230008.jpg",
+      "000000521052.jpg"
+    ]
+  },
+  {
+    "qid": "q11ec3da7a0a764ac96",
+    "scene": "C3df59cb6",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the leftmost truck with a bus. Keep the other truck.",
+    "reference": "000000401862.jpg",
+    "candidates": [
+      "000000414510.jpg",
+      "000000313588.jpg",
+      "000000377946.jpg",
+      "000000367680.jpg",
+      "000000476704.jpg"
+    ]
+  },
+  {
+    "qid": "q3d8d35a3b88bd60d38",
+    "scene": "C3df59cb6",
+    "source": "coco",
+    "family": "explicit",
+    "instruction": "Replace the rightmost truck with a bus. Keep the other truck.",
+    "reference": "000000401862.jpg",
+    "candidates": [
+      "000000414510.jpg",
+      "000000313588.jpg",
+      "000000377946.jpg",
+      "000000367680.jpg",
+      "000000476704.jpg"
+    ]
+  },
+  {
+    "qid": "q0d21d9c9ab31cfe105",
+    "scene": "C3df59cb6",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever truck takes up more of the reference photo with a bus. Keep their left-to-right order.",
+    "reference": "000000401862.jpg",
+    "candidates": [
+      "000000414510.jpg",
+      "000000313588.jpg",
+      "000000377946.jpg",
+      "000000367680.jpg",
+      "000000476704.jpg"
+    ]
+  },
+  {
+    "qid": "qd59e42b3358a588bea",
+    "scene": "C3df59cb6",
+    "source": "coco",
+    "family": "reference",
+    "instruction": "Replace whichever truck takes up more of the reference photo with a bus. Keep their left-to-right order.",
+    "reference": "000000365745.jpg",
+    "candidates": [
+      "000000414510.jpg",
+      "000000313588.jpg",
+      "000000377946.jpg",
+      "000000367680.jpg",
+      "000000476704.jpg"
+    ]
+  },
+  {
+    "qid": "q7b2cbf2ce5b45b3ef4",
+    "scene": "G01",
+    "source": "generated",
+    "family": "explicit",
+    "instruction": "Replace the leftmost banana with an orange. Keep the other banana.",
+    "reference": "gfaf61360a352ce74b3.png",
+    "candidates": [
+      "g1ac99c13892dd529a1.png",
+      "g8b92d8a28f87c4445e.png",
+      "g835ea2f89afc232170.png",
+      "g80d2f8a33e5090f065.png",
+      "g5714ccad0e80ae57db.png"
+    ]
+  },
+  {
+    "qid": "q2898f65568b17e9936",
+    "scene": "G01",
+    "source": "generated",
+    "family": "explicit",
+    "instruction": "Replace the rightmost banana with an orange. Keep the other banana.",
+    "reference": "gfaf61360a352ce74b3.png",
+    "candidates": [
+      "g1ac99c13892dd529a1.png",
+      "g8b92d8a28f87c4445e.png",
+      "g835ea2f89afc232170.png",
+      "g80d2f8a33e5090f065.png",
+      "g5714ccad0e80ae57db.png"
+    ]
+  },
+  {
+    "qid": "q3bb8b85f73257d2772",
+    "scene": "G02",
+    "source": "generated",
+    "family": "explicit",
+    "instruction": "Replace the topmost book with a cell phone. Keep the other book.",
+    "reference": "g9115d39e68821f4c34.png",
+    "candidates": [
+      "gce6aa647d3e6255aa2.png",
+      "g75b2886ca4b1bc81bd.png",
+      "g73d63b0be3bd59bcd9.png",
+      "g2cffa96602b8186521.png",
+      "gca49a2c13c212a783d.png"
+    ]
+  },
+  {
+    "qid": "q9807da113d40132795",
+    "scene": "G02",
+    "source": "generated",
+    "family": "explicit",
+    "instruction": "Replace the bottommost book with a cell phone. Keep the other book.",
+    "reference": "g9115d39e68821f4c34.png",
+    "candidates": [
+      "gce6aa647d3e6255aa2.png",
+      "g75b2886ca4b1bc81bd.png",
+      "g73d63b0be3bd59bcd9.png",
+      "g2cffa96602b8186521.png",
+      "gca49a2c13c212a783d.png"
+    ]
+  },
+  {
+    "qid": "q6a0896621212f93035",
+    "scene": "G04",
+    "source": "generated",
+    "family": "explicit",
+    "instruction": "Replace the topmost toothbrush with a spoon. Keep the other toothbrush.",
+    "reference": "gd2fa7151d63d5d9040.png",
+    "candidates": [
+      "g63bd598aa1b16e8dc0.png",
+      "g03c77126c9efdd40f3.png",
+      "g4937d999452aaf7d32.png",
+      "ga4c91604adc6ced8b0.png",
+      "g32d785bf4081723def.png"
+    ]
+  },
+  {
+    "qid": "q07a2c9da47b7df9117",
+    "scene": "G04",
+    "source": "generated",
+    "family": "explicit",
+    "instruction": "Replace the bottommost toothbrush with a spoon. Keep the other toothbrush.",
+    "reference": "gd2fa7151d63d5d9040.png",
+    "candidates": [
+      "g63bd598aa1b16e8dc0.png",
+      "g03c77126c9efdd40f3.png",
+      "g4937d999452aaf7d32.png",
+      "ga4c91604adc6ced8b0.png",
+      "g32d785bf4081723def.png"
+    ]
+  },
+  {
+    "qid": "qd4b013bfee72f3865c",
+    "scene": "P02",
+    "source": "composite",
+    "family": "explicit",
+    "instruction": "Replace the topmost dog with a cat. Keep the other dog.",
+    "reference": "pd362597dc32091b08d.png",
+    "candidates": [
+      "p2d41f7f051fe3008d2.png",
+      "pacc55040bfa3f8aabd.png",
+      "pd2cf645361da405a83.png",
+      "p206309a00a62c64bd2.png",
+      "pde39154d40b3ebc1f0.png"
+    ]
+  },
+  {
+    "qid": "qa9211ac827dfdb2118",
+    "scene": "P02",
+    "source": "composite",
+    "family": "explicit",
+    "instruction": "Replace the bottommost dog with a cat. Keep the other dog.",
+    "reference": "pd362597dc32091b08d.png",
+    "candidates": [
+      "p2d41f7f051fe3008d2.png",
+      "pacc55040bfa3f8aabd.png",
+      "pd2cf645361da405a83.png",
+      "p206309a00a62c64bd2.png",
+      "pde39154d40b3ebc1f0.png"
+    ]
+  },
+  {
+    "qid": "q57fa26b44bf8c9e956",
+    "scene": "P05",
+    "source": "composite",
+    "family": "explicit",
+    "instruction": "Replace the leftmost cup with a bottle. Keep the other cup.",
+    "reference": "p6e981583b240764736.png",
+    "candidates": [
+      "pa0128051a81eaa8f0b.png",
+      "p5f31f37aea496edf72.png",
+      "pbcf2c4a6a50c1387c0.png",
+      "pfaa43fef63043b2ee7.png",
+      "p099921d8da0f423e7b.png"
+    ]
+  },
+  {
+    "qid": "q6f6d3fe6f1803e9408",
+    "scene": "P05",
+    "source": "composite",
+    "family": "explicit",
+    "instruction": "Replace the rightmost cup with a bottle. Keep the other cup.",
+    "reference": "p6e981583b240764736.png",
+    "candidates": [
+      "pa0128051a81eaa8f0b.png",
+      "p5f31f37aea496edf72.png",
+      "pbcf2c4a6a50c1387c0.png",
+      "pfaa43fef63043b2ee7.png",
+      "p099921d8da0f423e7b.png"
+    ]
+  },
+  {
+    "qid": "qed28ff25ab6acbadfc",
+    "scene": "P06",
+    "source": "composite",
+    "family": "explicit",
+    "instruction": "Replace the topmost cat with a dog. Keep the other cat.",
+    "reference": "p10615a3a9684eed61f.png",
+    "candidates": [
+      "p357681434717badbbd.png",
+      "p1ce02e01c185bf3288.png",
+      "p6f01c257c551ca22b3.png",
+      "pc80420429bd8932ef2.png",
+      "p36e3ed34582feabeec.png"
+    ]
+  },
+  {
+    "qid": "q76d1afb6e69ea20a1d",
+    "scene": "P06",
+    "source": "composite",
+    "family": "explicit",
+    "instruction": "Replace the bottommost cat with a dog. Keep the other cat.",
+    "reference": "p10615a3a9684eed61f.png",
+    "candidates": [
+      "p357681434717badbbd.png",
+      "p1ce02e01c185bf3288.png",
+      "p6f01c257c551ca22b3.png",
+      "pc80420429bd8932ef2.png",
+      "p36e3ed34582feabeec.png"
+    ]
+  },
+  {
+    "qid": "q4422a25c02c2e45f32",
+    "scene": "P07",
+    "source": "composite",
+    "family": "explicit",
+    "instruction": "Replace the leftmost cow with a horse. Keep the other cow.",
+    "reference": "p1c6945e062f2bc9400.png",
+    "candidates": [
+      "p17455d2191e72805dd.png",
+      "p512cea502ddd937fc4.png",
+      "p355ce84efdeecdcbbc.png",
+      "p8d731108899efa1cc9.png",
+      "p87936749d923064eb0.png"
+    ]
+  },
+  {
+    "qid": "qa1ae6051d7f3ffe988",
+    "scene": "P07",
+    "source": "composite",
+    "family": "explicit",
+    "instruction": "Replace the rightmost cow with a horse. Keep the other cow.",
+    "reference": "p1c6945e062f2bc9400.png",
+    "candidates": [
+      "p17455d2191e72805dd.png",
+      "p512cea502ddd937fc4.png",
+      "p355ce84efdeecdcbbc.png",
+      "p8d731108899efa1cc9.png",
+      "p87936749d923064eb0.png"
+    ]
+  },
+  {
+    "qid": "qeac1dd7a416d0208d9",
+    "scene": "P08",
+    "source": "composite",
+    "family": "explicit",
+    "instruction": "Replace the topmost bicycle with a motorcycle. Keep the other bicycle.",
+    "reference": "pb1159a8d06a71a1bc1.png",
+    "candidates": [
+      "p94d8bc77a6dad8a2b7.png",
+      "pdb324766e006c3ce60.png",
+      "p115a873ad6bbddbb99.png",
+      "p938daab52bf3c6fb87.png",
+      "pa7a3d410908fa73f2f.png"
+    ]
+  },
+  {
+    "qid": "q766b4799974001c29a",
+    "scene": "P08",
+    "source": "composite",
+    "family": "explicit",
+    "instruction": "Replace the bottommost bicycle with a motorcycle. Keep the other bicycle.",
+    "reference": "pb1159a8d06a71a1bc1.png",
+    "candidates": [
+      "p94d8bc77a6dad8a2b7.png",
+      "pdb324766e006c3ce60.png",
+      "p115a873ad6bbddbb99.png",
+      "p938daab52bf3c6fb87.png",
+      "pa7a3d410908fa73f2f.png"
+    ]
+  },
+  {
+    "qid": "q0be413a2a2f9f5ae14",
+    "scene": "P09",
+    "source": "composite",
+    "family": "explicit",
+    "instruction": "Replace the leftmost laptop with a keyboard. Keep the other laptop.",
+    "reference": "p40d653a075c1a8b17d.png",
+    "candidates": [
+      "p24c5af9db19455c7cd.png",
+      "pa686e5d261a1fa8b15.png",
+      "pdd291b6972139d6d52.png",
+      "pc2942d4346293fe419.png",
+      "p38e610323588ee230b.png"
+    ]
+  },
+  {
+    "qid": "q23a0b30a99c64529a2",
+    "scene": "P09",
+    "source": "composite",
+    "family": "explicit",
+    "instruction": "Replace the rightmost laptop with a keyboard. Keep the other laptop.",
+    "reference": "p40d653a075c1a8b17d.png",
+    "candidates": [
+      "p24c5af9db19455c7cd.png",
+      "pa686e5d261a1fa8b15.png",
+      "pdd291b6972139d6d52.png",
+      "pc2942d4346293fe419.png",
+      "p38e610323588ee230b.png"
+    ]
+  },
+  {
+    "qid": "q603ae9d1b9944c9a3a",
+    "scene": "P10",
+    "source": "composite",
+    "family": "explicit",
+    "instruction": "Replace the topmost sandwich with a pizza. Keep the other sandwich.",
+    "reference": "p0cd423c958ddba44c3.png",
+    "candidates": [
+      "p9673a9130b7eaff987.png",
+      "pbfee313925de9700fa.png",
+      "p6af661b57e8168a7d7.png",
+      "p67d676278cd065bb91.png",
+      "p24bfca74f1893e24ef.png"
+    ]
+  },
+  {
+    "qid": "qefe0544e35411d5b9a",
+    "scene": "P10",
+    "source": "composite",
+    "family": "explicit",
+    "instruction": "Replace the bottommost sandwich with a pizza. Keep the other sandwich.",
+    "reference": "p0cd423c958ddba44c3.png",
+    "candidates": [
+      "p9673a9130b7eaff987.png",
+      "pbfee313925de9700fa.png",
+      "p6af661b57e8168a7d7.png",
+      "p67d676278cd065bb91.png",
+      "p24bfca74f1893e24ef.png"
+    ]
+  },
+  {
+    "qid": "q182b23794e53680bd0",
+    "scene": "P11",
+    "source": "composite",
+    "family": "explicit",
+    "instruction": "Replace the leftmost bird with a giraffe. Keep the other bird.",
+    "reference": "p4ee63e2538b80487e9.png",
+    "candidates": [
+      "pf053a966997d2e2aaa.png",
+      "p06a082efbba9ddc59e.png",
+      "p867fb004d8105e13ce.png",
+      "p6be00878283415ddd1.png",
+      "pa90fb39cdfa663e7a7.png"
+    ]
+  },
+  {
+    "qid": "qae9345ab18f8f4a38a",
+    "scene": "P11",
+    "source": "composite",
+    "family": "explicit",
+    "instruction": "Replace the rightmost bird with a giraffe. Keep the other bird.",
+    "reference": "p4ee63e2538b80487e9.png",
+    "candidates": [
+      "pf053a966997d2e2aaa.png",
+      "p06a082efbba9ddc59e.png",
+      "p867fb004d8105e13ce.png",
+      "p6be00878283415ddd1.png",
+      "pa90fb39cdfa663e7a7.png"
+    ]
+  },
+  {
+    "qid": "qbc090c6093cc720611",
+    "scene": "P13",
+    "source": "composite",
+    "family": "explicit",
+    "instruction": "Replace the leftmost suitcase with a backpack. Keep the other suitcase.",
+    "reference": "p21a5a78fdac8722afc.png",
+    "candidates": [
+      "pe104b043c8b5aee6dc.png",
+      "p00e8b8eeaaffa056df.png",
+      "p2b181ce1bdb6d1a1d4.png",
+      "p2443745d01920bfc17.png",
+      "p49fb5b0c1c0c9c9287.png"
+    ]
+  },
+  {
+    "qid": "qa1fe09e68fb40e9ae4",
+    "scene": "P13",
+    "source": "composite",
+    "family": "explicit",
+    "instruction": "Replace the rightmost suitcase with a backpack. Keep the other suitcase.",
+    "reference": "p21a5a78fdac8722afc.png",
+    "candidates": [
+      "pe104b043c8b5aee6dc.png",
+      "p00e8b8eeaaffa056df.png",
+      "p2b181ce1bdb6d1a1d4.png",
+      "p2443745d01920bfc17.png",
+      "p49fb5b0c1c0c9c9287.png"
+    ]
+  },
+  {
+    "qid": "q21e2eed8075e6fae46",
+    "scene": "P15",
+    "source": "composite",
+    "family": "explicit",
+    "instruction": "Replace the leftmost clock with a vase. Keep the other clock.",
+    "reference": "p4a7e5ad35a2446fc26.png",
+    "candidates": [
+      "p617922a9095941f1de.png",
+      "p09a3871945a2bef0ff.png",
+      "paedd5f8a5ffd9d5a7f.png",
+      "p1b54ef5b254d1a8dbb.png",
+      "p087b67d1c6f4930314.png"
+    ]
+  },
+  {
+    "qid": "q210713eed05dc1539c",
+    "scene": "P15",
+    "source": "composite",
+    "family": "explicit",
+    "instruction": "Replace the rightmost clock with a vase. Keep the other clock.",
+    "reference": "p4a7e5ad35a2446fc26.png",
+    "candidates": [
+      "p617922a9095941f1de.png",
+      "p09a3871945a2bef0ff.png",
+      "paedd5f8a5ffd9d5a7f.png",
+      "p1b54ef5b254d1a8dbb.png",
+      "p087b67d1c6f4930314.png"
+    ]
+  },
+  {
+    "qid": "q979fdbb5abe37fd42a",
+    "scene": "P16",
+    "source": "composite",
+    "family": "explicit",
+    "instruction": "Replace the topmost truck with a car. Keep the other truck.",
+    "reference": "p70e3339b541e27278b.png",
+    "candidates": [
+      "p1cc02882413c454824.png",
+      "pc8acae4d8e9d0f11a8.png",
+      "pb4fafef315af930062.png",
+      "pba81eb39dec35bb109.png",
+      "p37b60d83ad4f691de1.png"
+    ]
+  },
+  {
+    "qid": "q39ae54d3776a3f2c14",
+    "scene": "P16",
+    "source": "composite",
+    "family": "explicit",
+    "instruction": "Replace the bottommost truck with a car. Keep the other truck.",
+    "reference": "p70e3339b541e27278b.png",
+    "candidates": [
+      "p1cc02882413c454824.png",
+      "pc8acae4d8e9d0f11a8.png",
+      "pb4fafef315af930062.png",
+      "pba81eb39dec35bb109.png",
+      "p37b60d83ad4f691de1.png"
+    ]
+  },
+  {
+    "qid": "q03b290fa2b5ddd9b68",
+    "scene": "P17",
+    "source": "composite",
+    "family": "explicit",
+    "instruction": "Replace the leftmost elephant with a zebra. Keep the other elephant.",
+    "reference": "pa88643ea739e854084.png",
+    "candidates": [
+      "pd3390ba5552c17deb8.png",
+      "pd3bc3fb1e35b3c34d3.png",
+      "p98330bd92377eaa308.png",
+      "pb1f33c4e14defa6c3a.png",
+      "pbefe0bf12c09ae04f7.png"
+    ]
+  },
+  {
+    "qid": "q11e0988c32c6604d64",
+    "scene": "P17",
+    "source": "composite",
+    "family": "explicit",
+    "instruction": "Replace the rightmost elephant with a zebra. Keep the other elephant.",
+    "reference": "pa88643ea739e854084.png",
+    "candidates": [
+      "pd3390ba5552c17deb8.png",
+      "pd3bc3fb1e35b3c34d3.png",
+      "p98330bd92377eaa308.png",
+      "pb1f33c4e14defa6c3a.png",
+      "pbefe0bf12c09ae04f7.png"
+    ]
+  },
+  {
+    "qid": "q99e261c076a7ccb7b1",
+    "scene": "P19",
+    "source": "composite",
+    "family": "explicit",
+    "instruction": "Replace the leftmost teddy bear with a backpack. Keep the other teddy bear.",
+    "reference": "p3c5a3267b1511ab4bf.png",
+    "candidates": [
+      "p610dc0cd5776ac50b7.png",
+      "p20320ccc2e01b2943f.png",
+      "padb483daacd526f56c.png",
+      "p03801bf73921a8f036.png",
+      "pe778d517e1df1d482c.png"
+    ]
+  },
+  {
+    "qid": "q3ff5b26027520372b8",
+    "scene": "P19",
+    "source": "composite",
+    "family": "explicit",
+    "instruction": "Replace the rightmost teddy bear with a backpack. Keep the other teddy bear.",
+    "reference": "p3c5a3267b1511ab4bf.png",
+    "candidates": [
+      "p610dc0cd5776ac50b7.png",
+      "p20320ccc2e01b2943f.png",
+      "padb483daacd526f56c.png",
+      "p03801bf73921a8f036.png",
+      "pe778d517e1df1d482c.png"
+    ]
+  },
+  {
+    "qid": "q02a77735a4c787c77a",
+    "scene": "P20",
+    "source": "composite",
+    "family": "explicit",
+    "instruction": "Replace the topmost motorcycle with a bicycle. Keep the other motorcycle.",
+    "reference": "p67ee16e22816caef77.png",
+    "candidates": [
+      "p4d5f964bd21b1af49b.png",
+      "p3038ed12763e8e6d72.png",
+      "p592061b59d86f6ee0f.png",
+      "pa43d41c71e3009e426.png",
+      "p9b448ea1d61cc8c099.png"
+    ]
+  },
+  {
+    "qid": "qb620b0622631a8250a",
+    "scene": "P20",
+    "source": "composite",
+    "family": "explicit",
+    "instruction": "Replace the bottommost motorcycle with a bicycle. Keep the other motorcycle.",
+    "reference": "p67ee16e22816caef77.png",
+    "candidates": [
+      "p4d5f964bd21b1af49b.png",
+      "p3038ed12763e8e6d72.png",
+      "p592061b59d86f6ee0f.png",
+      "pa43d41c71e3009e426.png",
+      "p9b448ea1d61cc8c099.png"
+    ]
+  }
+]

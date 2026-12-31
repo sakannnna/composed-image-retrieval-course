@@ -1,0 +1,7213 @@
+{
+  "groups": {
+    "all": {
+      "pairs": 50,
+      "families": 48,
+      "active_queries_per_pair": {
+        "2": 12,
+        "0": 38
+      },
+      "methods": {
+        "lincir": {
+          "both_strict": 17,
+          "instruction_hits": 59,
+          "ties": 0
+        },
+        "no_reference": {
+          "both_strict": 15,
+          "instruction_hits": 58,
+          "ties": 3
+        },
+        "full": {
+          "both_strict": 22,
+          "instruction_hits": 70,
+          "ties": 8
+        },
+        "aligned": {
+          "both_strict": 25,
+          "instruction_hits": 72,
+          "ties": 5
+        },
+        "shifted": {
+          "both_strict": 26,
+          "instruction_hits": 74,
+          "ties": 2
+        },
+        "position": {
+          "both_strict": 26,
+          "instruction_hits": 74,
+          "ties": 6
+        },
+        "reverse": {
+          "both_strict": 16,
+          "instruction_hits": 58,
+          "ties": 6
+        },
+        "both": {
+          "both_strict": 33,
+          "instruction_hits": 81,
+          "ties": 2
+        }
+      },
+      "contrasts": {
+        "aligned_minus_full": {
+          "gains": 7,
+          "losses": 4,
+          "interval": {
+            "difference_percentage_points": 6.0,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              -6.25,
+              18.75
+            ],
+            "clusters": 48,
+            "replicates": 10000,
+            "warning": null
+          }
+        },
+        "aligned_minus_shifted": {
+          "gains": 4,
+          "losses": 5,
+          "interval": {
+            "difference_percentage_points": -2.0,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              -14.000000000000002,
+              10.0
+            ],
+            "clusters": 48,
+            "replicates": 10000,
+            "warning": null
+          }
+        },
+        "position_minus_full": {
+          "gains": 4,
+          "losses": 0,
+          "interval": {
+            "difference_percentage_points": 8.0,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              1.9230769230769231,
+              16.3265306122449
+            ],
+            "clusters": 48,
+            "replicates": 10000,
+            "warning": null
+          }
+        },
+        "reverse_minus_full": {
+          "gains": 0,
+          "losses": 6,
+          "interval": {
+            "difference_percentage_points": -12.0,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              -22.0,
+              -3.9215686274509802
+            ],
+            "clusters": 48,
+            "replicates": 10000,
+            "warning": null
+          }
+        },
+        "both_minus_full": {
+          "gains": 12,
+          "losses": 1,
+          "interval": {
+            "difference_percentage_points": 22.0,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              11.538461538461538,
+              34.69387755102041
+            ],
+            "clusters": 48,
+            "replicates": 10000,
+            "warning": null
+          }
+        },
+        "both_minus_position": {
+          "gains": 8,
+          "losses": 1,
+          "interval": {
+            "difference_percentage_points": 14.000000000000002,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              5.769230769230769,
+              24.489795918367346
+            ],
+            "clusters": 48,
+            "replicates": 10000,
+            "warning": null
+          }
+        }
+      }
+    },
+    "clear": {
+      "pairs": 33,
+      "families": 31,
+      "active_queries_per_pair": {
+        "2": 11,
+        "0": 22
+      },
+      "methods": {
+        "lincir": {
+          "both_strict": 12,
+          "instruction_hits": 41,
+          "ties": 0
+        },
+        "no_reference": {
+          "both_strict": 12,
+          "instruction_hits": 43,
+          "ties": 1
+        },
+        "full": {
+          "both_strict": 17,
+          "instruction_hits": 48,
+          "ties": 6
+        },
+        "aligned": {
+          "both_strict": 19,
+          "instruction_hits": 51,
+          "ties": 4
+        },
+        "shifted": {
+          "both_strict": 21,
+          "instruction_hits": 52,
+          "ties": 1
+        },
+        "position": {
+          "both_strict": 21,
+          "instruction_hits": 52,
+          "ties": 4
+        },
+        "reverse": {
+          "both_strict": 11,
+          "instruction_hits": 36,
+          "ties": 4
+        },
+        "both": {
+          "both_strict": 24,
+          "instruction_hits": 56,
+          "ties": 2
+        }
+      },
+      "contrasts": {
+        "aligned_minus_full": {
+          "gains": 5,
+          "losses": 3,
+          "interval": {
+            "difference_percentage_points": 6.0606060606060606,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              -9.67741935483871,
+              22.58064516129032
+            ],
+            "clusters": 31,
+            "replicates": 10000,
+            "warning": null
+          }
+        },
+        "aligned_minus_shifted": {
+          "gains": 1,
+          "losses": 3,
+          "interval": {
+            "difference_percentage_points": -6.0606060606060606,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              -18.75,
+              5.88235294117647
+            ],
+            "clusters": 31,
+            "replicates": 10000,
+            "warning": null
+          }
+        },
+        "position_minus_full": {
+          "gains": 4,
+          "losses": 0,
+          "interval": {
+            "difference_percentage_points": 12.121212121212121,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              2.941176470588235,
+              25.0
+            ],
+            "clusters": 31,
+            "replicates": 10000,
+            "warning": null
+          }
+        },
+        "reverse_minus_full": {
+          "gains": 0,
+          "losses": 6,
+          "interval": {
+            "difference_percentage_points": -18.181818181818183,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              -32.25806451612903,
+              -6.0606060606060606
+            ],
+            "clusters": 31,
+            "replicates": 10000,
+            "warning": null
+          }
+        },
+        "both_minus_full": {
+          "gains": 8,
+          "losses": 1,
+          "interval": {
+            "difference_percentage_points": 21.21212121212121,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              8.823529411764707,
+              36.36363636363637
+            ],
+            "clusters": 31,
+            "replicates": 10000,
+            "warning": null
+          }
+        },
+        "both_minus_position": {
+          "gains": 4,
+          "losses": 1,
+          "interval": {
+            "difference_percentage_points": 9.090909090909092,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              0.0,
+              20.588235294117645
+            ],
+            "clusters": 31,
+            "replicates": 10000,
+            "warning": null
+          }
+        }
+      }
+    },
+    "any_direction": {
+      "pairs": 12,
+      "families": 12,
+      "active_queries_per_pair": {
+        "2": 12
+      },
+      "methods": {
+        "lincir": {
+          "both_strict": 4,
+          "instruction_hits": 16,
+          "ties": 0
+        },
+        "no_reference": {
+          "both_strict": 5,
+          "instruction_hits": 17,
+          "ties": 1
+        },
+        "full": {
+          "both_strict": 8,
+          "instruction_hits": 20,
+          "ties": 2
+        },
+        "aligned": {
+          "both_strict": 10,
+          "instruction_hits": 22,
+          "ties": 1
+        },
+        "shifted": {
+          "both_strict": 9,
+          "instruction_hits": 20,
+          "ties": 2
+        },
+        "position": {
+          "both_strict": 12,
+          "instruction_hits": 24,
+          "ties": 0
+        },
+        "reverse": {
+          "both_strict": 2,
+          "instruction_hits": 8,
+          "ties": 0
+        },
+        "both": {
+          "both_strict": 12,
+          "instruction_hits": 24,
+          "ties": 0
+        }
+      },
+      "contrasts": {
+        "aligned_minus_full": {
+          "gains": 3,
+          "losses": 1,
+          "interval": {
+            "difference_percentage_points": 16.666666666666664,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              -16.666666666666664,
+              50.0
+            ],
+            "clusters": 12,
+            "replicates": 10000,
+            "warning": "Few independent annotation components; interval unstable"
+          }
+        },
+        "aligned_minus_shifted": {
+          "gains": 2,
+          "losses": 1,
+          "interval": {
+            "difference_percentage_points": 8.333333333333332,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              -16.666666666666664,
+              33.33333333333333
+            ],
+            "clusters": 12,
+            "replicates": 10000,
+            "warning": "Few independent annotation components; interval unstable"
+          }
+        },
+        "position_minus_full": {
+          "gains": 4,
+          "losses": 0,
+          "interval": {
+            "difference_percentage_points": 33.33333333333333,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              8.333333333333332,
+              58.333333333333336
+            ],
+            "clusters": 12,
+            "replicates": 10000,
+            "warning": "Few independent annotation components; interval unstable"
+          }
+        },
+        "reverse_minus_full": {
+          "gains": 0,
+          "losses": 6,
+          "interval": {
+            "difference_percentage_points": -50.0,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              -75.0,
+              -25.0
+            ],
+            "clusters": 12,
+            "replicates": 10000,
+            "warning": "Few independent annotation components; interval unstable"
+          }
+        },
+        "both_minus_full": {
+          "gains": 4,
+          "losses": 0,
+          "interval": {
+            "difference_percentage_points": 33.33333333333333,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              8.333333333333332,
+              58.333333333333336
+            ],
+            "clusters": 12,
+            "replicates": 10000,
+            "warning": "Few independent annotation components; interval unstable"
+          }
+        },
+        "both_minus_position": {
+          "gains": 0,
+          "losses": 0,
+          "interval": {
+            "difference_percentage_points": 0.0,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              0.0,
+              0.0
+            ],
+            "clusters": 12,
+            "replicates": 10000,
+            "warning": "Few independent annotation components; interval unstable"
+          }
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "pair_id": "P001",
+      "category": "clear_agrees_with_official",
+      "family": "6395167611_1c33d5418f_o",
+      "active_queries": 2,
+      "query_ids": [
+        1169,
+        1273
+      ],
+      "targets": [
+        "6395167611_1c33d5418f_o_edit_2.jpg",
+        "6395167611_1c33d5418f_o_edit_1.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.335344523191452,
+              0.3278459906578064
+            ],
+            [
+              0.35844334959983826,
+              0.34257906675338745
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              0.375,
+              -0.75
+            ],
+            [
+              -2.125,
+              1.25
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "full": {
+          "matrix": [
+            [
+              1.875,
+              1.875
+            ],
+            [
+              1.5,
+              2.75
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 1
+        },
+        "aligned": {
+          "matrix": [
+            [
+              2.125,
+              1.75
+            ],
+            [
+              1.875,
+              2.875
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "shifted": {
+          "matrix": [
+            [
+              2.125,
+              1.75
+            ],
+            [
+              1.625,
+              2.5
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "position": {
+          "matrix": [
+            [
+              2.1792069135243075,
+              0.8479548305675524
+            ],
+            [
+              1.1957930864756923,
+              3.777045169432448
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "reverse": {
+          "matrix": [
+            [
+              1.5707930864756923,
+              2.902045169432448
+            ],
+            [
+              1.8042069135243077,
+              1.7229548305675524
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 0,
+          "ties": 0
+        },
+        "both": {
+          "matrix": [
+            [
+              3.2570443644913567,
+              2.084933824616748
+            ],
+            [
+              2.2736305374427412,
+              5.014024163481643
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "pair_id": "P002",
+      "category": "disagreement",
+      "family": "4105506924_9ae4758416_o",
+      "active_queries": 0,
+      "query_ids": [
+        1060,
+        1226
+      ],
+      "targets": [
+        "4105506924_9ae4758416_o_edit_2.jpg",
+        "4105506924_9ae4758416_o_edit_5.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.2854961156845093,
+              0.27031633257865906
+            ],
+            [
+              0.26950398087501526,
+              0.3494778871536255
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              -1.25,
+              -0.5
+            ],
+            [
+              -3.5,
+              0.125
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "full": {
+          "matrix": [
+            [
+              2.625,
+              1.625
+            ],
+            [
+              -0.25,
+              1.25
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "aligned": {
+          "matrix": [
+            [
+              2.25,
+              1.25
+            ],
+            [
+              0.0,
+              2.125
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "shifted": {
+          "matrix": [
+            [
+              2.375,
+              1.25
+            ],
+            [
+              0.375,
+              1.625
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "position": {
+          "matrix": [
+            [
+              2.625,
+              1.625
+            ],
+            [
+              -0.25,
+              1.25
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "reverse": {
+          "matrix": [
+            [
+              2.625,
+              1.625
+            ],
+            [
+              -0.25,
+              1.25
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "both": {
+          "matrix": [
+            [
+              3.7692638201082103,
+              0.8910634192635483
+            ],
+            [
+              -0.25,
+              1.25
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "pair_id": "P003",
+      "category": "clear_agrees_with_official",
+      "family": "3848828176_dc7df2d079_o",
+      "active_queries": 0,
+      "query_ids": [
+        35,
+        1379
+      ],
+      "targets": [
+        "3848828176_dc7df2d079_o_edit_5.jpg",
+        "3848828176_dc7df2d079_o_edit_4.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.33716481924057007,
+              0.32320618629455566
+            ],
+            [
+              0.3225347399711609,
+              0.28579971194267273
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              -1.0,
+              -1.25
+            ],
+            [
+              -0.25,
+              -0.5
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "full": {
+          "matrix": [
+            [
+              0.5,
+              0.0
+            ],
+            [
+              3.25,
+              2.75
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "aligned": {
+          "matrix": [
+            [
+              0.75,
+              0.875
+            ],
+            [
+              3.5,
+              3.625
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "shifted": {
+          "matrix": [
+            [
+              0.875,
+              0.625
+            ],
+            [
+              3.625,
+              3.125
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "position": {
+          "matrix": [
+            [
+              0.5,
+              0.0
+            ],
+            [
+              3.25,
+              2.75
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "reverse": {
+          "matrix": [
+            [
+              0.5,
+              0.0
+            ],
+            [
+              3.25,
+              2.75
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "both": {
+          "matrix": [
+            [
+              0.5,
+              0.0
+            ],
+            [
+              3.25,
+              2.75
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "pair_id": "P004",
+      "category": "clear_agrees_with_official",
+      "family": "5070013914_3ab4b05dd4_o",
+      "active_queries": 2,
+      "query_ids": [
+        884,
+        969
+      ],
+      "targets": [
+        "5070013914_3ab4b05dd4_o_edit_5.jpg",
+        "5070013914_3ab4b05dd4_o_edit_1.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.3270588219165802,
+              0.30392777919769287
+            ],
+            [
+              0.31032657623291016,
+              0.31916770339012146
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              0.125,
+              -2.25
+            ],
+            [
+              0.5,
+              -2.125
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "full": {
+          "matrix": [
+            [
+              2.75,
+              0.125
+            ],
+            [
+              1.125,
+              3.0
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "aligned": {
+          "matrix": [
+            [
+              2.125,
+              0.125
+            ],
+            [
+              0.625,
+              2.625
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "shifted": {
+          "matrix": [
+            [
+              2.125,
+              0.25
+            ],
+            [
+              1.25,
+              2.125
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "position": {
+          "matrix": [
+            [
+              3.7731131236583377,
+              -0.47357462851766874
+            ],
+            [
+              0.10188687634166227,
+              3.5985746285176687
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "reverse": {
+          "matrix": [
+            [
+              1.7268868763416623,
+              0.7235746285176687
+            ],
+            [
+              2.1481131236583377,
+              2.4014253714823313
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "both": {
+          "matrix": [
+            [
+              3.7731131236583377,
+              -0.47357462851766874
+            ],
+            [
+              0.26632916202652424,
+              4.846100482195316
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "pair_id": "P005",
+      "category": "disagreement",
+      "family": "8250986478_9504271bd9_o",
+      "active_queries": 0,
+      "query_ids": [
+        1288,
+        1903
+      ],
+      "targets": [
+        "8250986478_9504271bd9_o_edit_2.jpg",
+        "8250986478_9504271bd9_o_edit_5.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.26498687267303467,
+              0.2513465881347656
+            ],
+            [
+              0.26711606979370117,
+              0.2914150059223175
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              -4.125,
+              -3.25
+            ],
+            [
+              -4.25,
+              -3.75
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "full": {
+          "matrix": [
+            [
+              -0.25,
+              -0.125
+            ],
+            [
+              -0.5,
+              -0.125
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "aligned": {
+          "matrix": [
+            [
+              -0.25,
+              -0.375
+            ],
+            [
+              -0.25,
+              0.125
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "shifted": {
+          "matrix": [
+            [
+              -0.5,
+              -0.25
+            ],
+            [
+              -0.75,
+              0.0
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "position": {
+          "matrix": [
+            [
+              -0.25,
+              -0.125
+            ],
+            [
+              -0.5,
+              -0.125
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "reverse": {
+          "matrix": [
+            [
+              -0.25,
+              -0.125
+            ],
+            [
+              -0.5,
+              -0.125
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "both": {
+          "matrix": [
+            [
+              -0.21080494348416084,
+              -0.24330091183909258
+            ],
+            [
+              -0.5,
+              -0.125
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "pair_id": "P006",
+      "category": "clear_agrees_with_official",
+      "family": "4973040389_b710202428_o",
+      "active_queries": 2,
+      "query_ids": [
+        1347,
+        1487
+      ],
+      "targets": [
+        "4973040389_b710202428_o_edit_1.jpg",
+        "4973040389_b710202428_o_edit_2.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.27492085099220276,
+              0.2726692855358124
+            ],
+            [
+              0.2779591977596283,
+              0.2738134264945984
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              0.25,
+              -0.75
+            ],
+            [
+              -2.0,
+              0.0
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "full": {
+          "matrix": [
+            [
+              3.125,
+              3.5
+            ],
+            [
+              2.125,
+              3.625
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "aligned": {
+          "matrix": [
+            [
+              3.25,
+              3.125
+            ],
+            [
+              2.25,
+              3.0
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "shifted": {
+          "matrix": [
+            [
+              3.5,
+              3.5
+            ],
+            [
+              2.375,
+              3.375
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 1
+        },
+        "position": {
+          "matrix": [
+            [
+              3.911090095865846,
+              3.5531457445950987
+            ],
+            [
+              1.338909904134154,
+              3.5718542554049013
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "reverse": {
+          "matrix": [
+            [
+              2.338909904134154,
+              3.4468542554049013
+            ],
+            [
+              2.911090095865846,
+              3.6781457445950987
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "both": {
+          "matrix": [
+            [
+              3.9616120386583287,
+              3.5831896833033925
+            ],
+            [
+              1.3894318469266365,
+              3.601898194113195
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "pair_id": "P007",
+      "category": "disagreement",
+      "family": "5653242957_ee17f662a2_o",
+      "active_queries": 2,
+      "query_ids": [
+        1318,
+        1746
+      ],
+      "targets": [
+        "5653242957_ee17f662a2_o_edit_4.jpg",
+        "5653242957_ee17f662a2_o_edit_1.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.25687354803085327,
+              0.25120145082473755
+            ],
+            [
+              0.2259557545185089,
+              0.26788148283958435
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              -1.875,
+              -3.125
+            ],
+            [
+              0.875,
+              0.375
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "full": {
+          "matrix": [
+            [
+              1.0,
+              0.75
+            ],
+            [
+              2.25,
+              3.125
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "aligned": {
+          "matrix": [
+            [
+              1.0,
+              0.75
+            ],
+            [
+              2.25,
+              2.75
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "shifted": {
+          "matrix": [
+            [
+              0.5,
+              0.5
+            ],
+            [
+              2.0,
+              2.875
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 1
+        },
+        "position": {
+          "matrix": [
+            [
+              0.06588827004052644,
+              -0.10691919374341485
+            ],
+            [
+              1.3158882700405266,
+              2.2680808062565854
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "reverse": {
+          "matrix": [
+            [
+              1.9341117299594734,
+              1.6069191937434149
+            ],
+            [
+              3.1841117299594734,
+              3.9819191937434146
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "both": {
+          "matrix": [
+            [
+              0.06588827004052644,
+              -0.10691919374341485
+            ],
+            [
+              1.2534366678077369,
+              2.1220191389186454
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "pair_id": "P008",
+      "category": "clear_agrees_with_official",
+      "family": "7222841158_f12d8e39e9_o",
+      "active_queries": 0,
+      "query_ids": [
+        218,
+        1831
+      ],
+      "targets": [
+        "7222841158_f12d8e39e9_o_edit_6.jpg",
+        "7222841158_f12d8e39e9_o_edit_1.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.36437782645225525,
+              0.2515805959701538
+            ],
+            [
+              0.24731123447418213,
+              0.26214611530303955
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              1.625,
+              -4.25
+            ],
+            [
+              3.875,
+              -0.125
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "full": {
+          "matrix": [
+            [
+              4.5,
+              -0.75
+            ],
+            [
+              3.875,
+              3.375
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "aligned": {
+          "matrix": [
+            [
+              4.75,
+              -0.5
+            ],
+            [
+              3.875,
+              3.375
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "shifted": {
+          "matrix": [
+            [
+              4.5,
+              -0.5
+            ],
+            [
+              3.875,
+              3.375
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "position": {
+          "matrix": [
+            [
+              4.5,
+              -0.75
+            ],
+            [
+              3.875,
+              3.375
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "reverse": {
+          "matrix": [
+            [
+              4.5,
+              -0.75
+            ],
+            [
+              3.875,
+              3.375
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "both": {
+          "matrix": [
+            [
+              4.5,
+              -0.75
+            ],
+            [
+              2.505406764809284,
+              3.6951094275118956
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "pair_id": "P009",
+      "category": "disagreement",
+      "family": "3221956035_6668d5848f_o",
+      "active_queries": 0,
+      "query_ids": [
+        801,
+        975
+      ],
+      "targets": [
+        "3221956035_6668d5848f_o_edit_6.jpg",
+        "3221956035_6668d5848f_o_edit_4.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.3047282099723816,
+              0.32355639338493347
+            ],
+            [
+              0.2714020013809204,
+              0.26812198758125305
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 0,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              -1.0,
+              0.5
+            ],
+            [
+              0.375,
+              -1.25
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 0,
+          "ties": 0
+        },
+        "full": {
+          "matrix": [
+            [
+              2.375,
+              3.625
+            ],
+            [
+              2.625,
+              2.875
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "aligned": {
+          "matrix": [
+            [
+              3.125,
+              3.625
+            ],
+            [
+              2.5,
+              2.875
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "shifted": {
+          "matrix": [
+            [
+              2.25,
+              3.75
+            ],
+            [
+              2.625,
+              3.0
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "position": {
+          "matrix": [
+            [
+              2.375,
+              3.625
+            ],
+            [
+              2.625,
+              2.875
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "reverse": {
+          "matrix": [
+            [
+              2.375,
+              3.625
+            ],
+            [
+              2.625,
+              2.875
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "both": {
+          "matrix": [
+            [
+              4.170599506453976,
+              3.1915125595532743
+            ],
+            [
+              2.625,
+              2.875
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "pair_id": "P010",
+      "category": "clear_agrees_with_official",
+      "family": "3798167191_6939c5d733_o",
+      "active_queries": 0,
+      "query_ids": [
+        1491,
+        1825
+      ],
+      "targets": [
+        "3798167191_6939c5d733_o_edit_2.jpg",
+        "3798167191_6939c5d733_o_edit_4.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.3296409845352173,
+              0.32334545254707336
+            ],
+            [
+              0.292593389749527,
+              0.3653976619243622
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              -2.0,
+              -1.125
+            ],
+            [
+              -3.375,
+              0.25
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "full": {
+          "matrix": [
+            [
+              2.375,
+              1.75
+            ],
+            [
+              -1.125,
+              2.75
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "aligned": {
+          "matrix": [
+            [
+              2.25,
+              1.75
+            ],
+            [
+              -1.25,
+              2.125
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "shifted": {
+          "matrix": [
+            [
+              2.375,
+              1.75
+            ],
+            [
+              -1.25,
+              2.5
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "position": {
+          "matrix": [
+            [
+              2.375,
+              1.75
+            ],
+            [
+              -1.125,
+              2.75
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "reverse": {
+          "matrix": [
+            [
+              2.375,
+              1.75
+            ],
+            [
+              -1.125,
+              2.75
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "both": {
+          "matrix": [
+            [
+              2.8197652842694803,
+              1.6103015914290222
+            ],
+            [
+              -1.125,
+              2.75
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "pair_id": "P011",
+      "category": "clear_agrees_with_official",
+      "family": "16929899801_ffc01fb2c8_o",
+      "active_queries": 0,
+      "query_ids": [
+        1198,
+        1678
+      ],
+      "targets": [
+        "16929899801_ffc01fb2c8_o_edit_5.jpg",
+        "16929899801_ffc01fb2c8_o_edit_4.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.2893850803375244,
+              0.2955116629600525
+            ],
+            [
+              0.32765841484069824,
+              0.3284110128879547
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              -3.75,
+              -2.25
+            ],
+            [
+              -3.125,
+              -1.875
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "full": {
+          "matrix": [
+            [
+              -0.25,
+              -0.625
+            ],
+            [
+              0.875,
+              0.125
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "aligned": {
+          "matrix": [
+            [
+              0.0,
+              -0.25
+            ],
+            [
+              1.625,
+              1.25
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "shifted": {
+          "matrix": [
+            [
+              -0.25,
+              -0.625
+            ],
+            [
+              0.75,
+              0.125
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "position": {
+          "matrix": [
+            [
+              -0.25,
+              -0.625
+            ],
+            [
+              0.875,
+              0.125
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "reverse": {
+          "matrix": [
+            [
+              -0.25,
+              -0.625
+            ],
+            [
+              0.875,
+              0.125
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "both": {
+          "matrix": [
+            [
+              -0.25,
+              -0.625
+            ],
+            [
+              0.875,
+              0.125
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "pair_id": "P012",
+      "category": "clear_agrees_with_official",
+      "family": "7222841158_f12d8e39e9_o",
+      "active_queries": 0,
+      "query_ids": [
+        302,
+        852
+      ],
+      "targets": [
+        "7222841158_f12d8e39e9_o_edit_1.jpg",
+        "7222841158_f12d8e39e9_o_edit_2.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.2419384866952896,
+              0.20673684775829315
+            ],
+            [
+              0.24869900941848755,
+              0.2892197370529175
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              -1.0,
+              -2.625
+            ],
+            [
+              -4.0,
+              -0.125
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "full": {
+          "matrix": [
+            [
+              2.375,
+              1.75
+            ],
+            [
+              0.75,
+              2.125
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "aligned": {
+          "matrix": [
+            [
+              2.75,
+              2.125
+            ],
+            [
+              0.75,
+              3.0
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "shifted": {
+          "matrix": [
+            [
+              2.625,
+              2.0
+            ],
+            [
+              1.0,
+              2.125
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "position": {
+          "matrix": [
+            [
+              2.375,
+              1.75
+            ],
+            [
+              0.75,
+              2.125
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "reverse": {
+          "matrix": [
+            [
+              2.375,
+              1.75
+            ],
+            [
+              0.75,
+              2.125
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "both": {
+          "matrix": [
+            [
+              4.216822665779625,
+              2.070036451656307
+            ],
+            [
+              2.591822665779625,
+              2.445036451656307
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "pair_id": "P013",
+      "category": "clear_agrees_with_official",
+      "family": "16382354384_a77683d5e8_o",
+      "active_queries": 0,
+      "query_ids": [
+        116,
+        549
+      ],
+      "targets": [
+        "16382354384_a77683d5e8_o_edit_4.jpg",
+        "16382354384_a77683d5e8_o_edit_5.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.34595680236816406,
+              0.321811318397522
+            ],
+            [
+              0.36484700441360474,
+              0.34563320875167847
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              -3.125,
+              -4.125
+            ],
+            [
+              -1.375,
+              -2.375
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "full": {
+          "matrix": [
+            [
+              1.0,
+              -0.25
+            ],
+            [
+              3.375,
+              3.625
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "aligned": {
+          "matrix": [
+            [
+              0.5,
+              0.25
+            ],
+            [
+              3.125,
+              3.875
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "shifted": {
+          "matrix": [
+            [
+              0.375,
+              -0.375
+            ],
+            [
+              2.625,
+              3.5
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "position": {
+          "matrix": [
+            [
+              1.0,
+              -0.25
+            ],
+            [
+              3.375,
+              3.625
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "reverse": {
+          "matrix": [
+            [
+              1.0,
+              -0.25
+            ],
+            [
+              3.375,
+              3.625
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "both": {
+          "matrix": [
+            [
+              1.0,
+              -0.25
+            ],
+            [
+              3.375,
+              3.625
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "pair_id": "P014",
+      "category": "clear_agrees_with_official",
+      "family": "3241320709_82c37830ea_o",
+      "active_queries": 2,
+      "query_ids": [
+        98,
+        843
+      ],
+      "targets": [
+        "3241320709_82c37830ea_o_edit_4.jpg",
+        "3241320709_82c37830ea_o_edit_2.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.33335456252098083,
+              0.30109021067619324
+            ],
+            [
+              0.3393217921257019,
+              0.32591432332992554
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              1.0,
+              -5.25
+            ],
+            [
+              0.5,
+              1.5
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "full": {
+          "matrix": [
+            [
+              3.75,
+              -1.125
+            ],
+            [
+              2.625,
+              3.0
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "aligned": {
+          "matrix": [
+            [
+              3.75,
+              -1.125
+            ],
+            [
+              2.375,
+              2.75
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "shifted": {
+          "matrix": [
+            [
+              3.625,
+              -1.375
+            ],
+            [
+              2.375,
+              2.75
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "position": {
+          "matrix": [
+            [
+              4.7563090613410015,
+              -1.997863974982876
+            ],
+            [
+              1.6186909386589985,
+              3.872863974982876
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "reverse": {
+          "matrix": [
+            [
+              2.7436909386589985,
+              -0.25213602501712395
+            ],
+            [
+              3.6313090613410015,
+              2.127136025017124
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "both": {
+          "matrix": [
+            [
+              4.7563090613410015,
+              -1.997863974982876
+            ],
+            [
+              2.470585912746534,
+              5.191912667245054
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "pair_id": "P015",
+      "category": "clear_agrees_with_official",
+      "family": "301456293_ffc99ac489_o",
+      "active_queries": 2,
+      "query_ids": [
+        342,
+        1243
+      ],
+      "targets": [
+        "301456293_ffc99ac489_o_edit_4.jpg",
+        "301456293_ffc99ac489_o_edit_5.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.3064749836921692,
+              0.31188973784446716
+            ],
+            [
+              0.302120566368103,
+              0.30742764472961426
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              1.75,
+              0.875
+            ],
+            [
+              -2.125,
+              1.5
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "full": {
+          "matrix": [
+            [
+              3.375,
+              2.875
+            ],
+            [
+              1.125,
+              3.125
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "aligned": {
+          "matrix": [
+            [
+              3.125,
+              3.0
+            ],
+            [
+              1.5,
+              2.625
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "shifted": {
+          "matrix": [
+            [
+              3.5,
+              3.0
+            ],
+            [
+              0.875,
+              2.625
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "position": {
+          "matrix": [
+            [
+              4.327749328345339,
+              1.869638632029583
+            ],
+            [
+              0.17225067165466124,
+              4.130361367970417
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "reverse": {
+          "matrix": [
+            [
+              2.4222506716546612,
+              3.880361367970417
+            ],
+            [
+              2.0777493283453388,
+              2.119638632029583
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "both": {
+          "matrix": [
+            [
+              4.327749328345339,
+              1.869638632029583
+            ],
+            [
+              0.17225067165466124,
+              4.130361367970417
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "pair_id": "P016",
+      "category": "clear_agrees_with_official",
+      "family": "1435886653_b9e31561db_o",
+      "active_queries": 2,
+      "query_ids": [
+        956,
+        1503
+      ],
+      "targets": [
+        "1435886653_b9e31561db_o_edit_4.jpg",
+        "1435886653_b9e31561db_o_edit_5.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.3413248658180237,
+              0.3228643238544464
+            ],
+            [
+              0.3614943325519562,
+              0.34940317273139954
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              -0.5,
+              0.375
+            ],
+            [
+              -0.875,
+              2.0
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "full": {
+          "matrix": [
+            [
+              1.75,
+              3.0
+            ],
+            [
+              4.125,
+              5.5
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "aligned": {
+          "matrix": [
+            [
+              2.75,
+              2.875
+            ],
+            [
+              4.625,
+              5.375
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "shifted": {
+          "matrix": [
+            [
+              1.625,
+              2.0
+            ],
+            [
+              4.25,
+              4.125
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 0,
+          "ties": 0
+        },
+        "position": {
+          "matrix": [
+            [
+              2.652560929707255,
+              2.1914563217048055
+            ],
+            [
+              3.222439070292745,
+              6.3085436782951945
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "reverse": {
+          "matrix": [
+            [
+              0.847439070292745,
+              3.8085436782951945
+            ],
+            [
+              5.0275609297072545,
+              4.6914563217048055
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 0,
+          "ties": 0
+        },
+        "both": {
+          "matrix": [
+            [
+              2.652560929707255,
+              2.1914563217048055
+            ],
+            [
+              3.222439070292745,
+              6.3085436782951945
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "pair_id": "P017",
+      "category": "clear_agrees_with_official",
+      "family": "3467338552_58dc427cd4_o",
+      "active_queries": 0,
+      "query_ids": [
+        524,
+        988
+      ],
+      "targets": [
+        "3467338552_58dc427cd4_o_edit_1.jpg",
+        "3467338552_58dc427cd4_o_edit_2.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.3610272705554962,
+              0.36248812079429626
+            ],
+            [
+              0.34835556149482727,
+              0.3303024470806122
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 0,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              -1.875,
+              1.5
+            ],
+            [
+              1.125,
+              -3.125
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 0,
+          "ties": 0
+        },
+        "full": {
+          "matrix": [
+            [
+              3.5,
+              3.5
+            ],
+            [
+              3.5,
+              3.5
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 0,
+          "ties": 2
+        },
+        "aligned": {
+          "matrix": [
+            [
+              4.125,
+              3.375
+            ],
+            [
+              3.625,
+              3.125
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "shifted": {
+          "matrix": [
+            [
+              3.5,
+              3.0
+            ],
+            [
+              3.625,
+              3.0
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "position": {
+          "matrix": [
+            [
+              3.5,
+              3.5
+            ],
+            [
+              3.5,
+              3.5
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 0,
+          "ties": 2
+        },
+        "reverse": {
+          "matrix": [
+            [
+              3.5,
+              3.5
+            ],
+            [
+              3.5,
+              3.5
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 0,
+          "ties": 2
+        },
+        "both": {
+          "matrix": [
+            [
+              5.097989115107939,
+              5.057844593345475
+            ],
+            [
+              5.097989115107939,
+              5.057844593345475
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "pair_id": "P018",
+      "category": "clear_agrees_with_official",
+      "family": "20999566789_c19917e1e5_o",
+      "active_queries": 0,
+      "query_ids": [
+        860,
+        1561
+      ],
+      "targets": [
+        "20999566789_c19917e1e5_o_edit_4.jpg",
+        "20999566789_c19917e1e5_o_edit_2.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.3268921673297882,
+              0.3763803243637085
+            ],
+            [
+              0.350638747215271,
+              0.33303624391555786
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 0,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              -1.375,
+              -2.5
+            ],
+            [
+              1.875,
+              -3.5
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "full": {
+          "matrix": [
+            [
+              2.875,
+              1.125
+            ],
+            [
+              2.125,
+              3.5
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "aligned": {
+          "matrix": [
+            [
+              2.75,
+              0.875
+            ],
+            [
+              1.625,
+              3.375
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "shifted": {
+          "matrix": [
+            [
+              1.75,
+              0.875
+            ],
+            [
+              1.625,
+              3.25
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "position": {
+          "matrix": [
+            [
+              2.875,
+              1.125
+            ],
+            [
+              2.125,
+              3.5
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "reverse": {
+          "matrix": [
+            [
+              2.875,
+              1.125
+            ],
+            [
+              2.125,
+              3.5
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "both": {
+          "matrix": [
+            [
+              2.875,
+              1.125
+            ],
+            [
+              2.979222854389535,
+              5.116099890565243
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "pair_id": "P019",
+      "category": "disagreement",
+      "family": "8113981728_48f9cf284b_o",
+      "active_queries": 0,
+      "query_ids": [
+        1631,
+        1674
+      ],
+      "targets": [
+        "8113981728_48f9cf284b_o_edit_6.jpg",
+        "8113981728_48f9cf284b_o_edit_1.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.3222103714942932,
+              0.29694777727127075
+            ],
+            [
+              0.33400988578796387,
+              0.3032311797142029
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              0.125,
+              -3.125
+            ],
+            [
+              1.5,
+              -3.125
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "full": {
+          "matrix": [
+            [
+              3.25,
+              -0.75
+            ],
+            [
+              2.0,
+              2.625
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "aligned": {
+          "matrix": [
+            [
+              3.25,
+              -0.125
+            ],
+            [
+              1.875,
+              2.75
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "shifted": {
+          "matrix": [
+            [
+              3.375,
+              -0.125
+            ],
+            [
+              2.0,
+              2.625
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "position": {
+          "matrix": [
+            [
+              3.25,
+              -0.75
+            ],
+            [
+              2.0,
+              2.625
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "reverse": {
+          "matrix": [
+            [
+              3.25,
+              -0.75
+            ],
+            [
+              2.0,
+              2.625
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "both": {
+          "matrix": [
+            [
+              5.016174662575235,
+              -2.366246604722522
+            ],
+            [
+              0.23382533742476497,
+              4.241246604722522
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "pair_id": "P020",
+      "category": "disagreement",
+      "family": "12103945813_b6024f4edd_o",
+      "active_queries": 0,
+      "query_ids": [
+        46,
+        1827
+      ],
+      "targets": [
+        "12103945813_b6024f4edd_o_edit_5.jpg",
+        "12103945813_b6024f4edd_o_edit_2.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.32181379199028015,
+              0.29570943117141724
+            ],
+            [
+              0.3060091435909271,
+              0.30113378167152405
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              -1.5,
+              -4.5
+            ],
+            [
+              0.25,
+              0.25
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 1
+        },
+        "full": {
+          "matrix": [
+            [
+              3.125,
+              -0.625
+            ],
+            [
+              3.0,
+              2.25
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "aligned": {
+          "matrix": [
+            [
+              3.625,
+              -0.625
+            ],
+            [
+              2.875,
+              2.5
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "shifted": {
+          "matrix": [
+            [
+              2.75,
+              -0.75
+            ],
+            [
+              2.875,
+              2.5
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "position": {
+          "matrix": [
+            [
+              3.125,
+              -0.625
+            ],
+            [
+              3.0,
+              2.25
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "reverse": {
+          "matrix": [
+            [
+              3.125,
+              -0.625
+            ],
+            [
+              3.0,
+              2.25
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "both": {
+          "matrix": [
+            [
+              3.125,
+              -0.625
+            ],
+            [
+              3.755002036070498,
+              3.4036105967803065
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "pair_id": "P021",
+      "category": "disagreement",
+      "family": "4571117484_d90c26c944_o",
+      "active_queries": 0,
+      "query_ids": [
+        1191,
+        1527
+      ],
+      "targets": [
+        "4571117484_d90c26c944_o_edit_4.jpg",
+        "4571117484_d90c26c944_o_edit_6.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.2360135167837143,
+              0.33585870265960693
+            ],
+            [
+              0.2968158721923828,
+              0.2956394553184509
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 0,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              -1.875,
+              -1.375
+            ],
+            [
+              -0.25,
+              0.625
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "full": {
+          "matrix": [
+            [
+              0.875,
+              1.5
+            ],
+            [
+              1.5,
+              2.0
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "aligned": {
+          "matrix": [
+            [
+              1.375,
+              1.75
+            ],
+            [
+              2.0,
+              1.875
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 0,
+          "ties": 0
+        },
+        "shifted": {
+          "matrix": [
+            [
+              0.625,
+              1.625
+            ],
+            [
+              1.125,
+              1.75
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "position": {
+          "matrix": [
+            [
+              0.875,
+              1.5
+            ],
+            [
+              1.5,
+              2.0
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "reverse": {
+          "matrix": [
+            [
+              0.875,
+              1.5
+            ],
+            [
+              1.5,
+              2.0
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "both": {
+          "matrix": [
+            [
+              0.875,
+              1.5
+            ],
+            [
+              1.7704432659018208,
+              1.6239394379842966
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 0,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "pair_id": "P022",
+      "category": "clear_agrees_with_official",
+      "family": "8300262512_82d8dbb8b1_o",
+      "active_queries": 0,
+      "query_ids": [
+        864,
+        1629
+      ],
+      "targets": [
+        "8300262512_82d8dbb8b1_o_edit_4.jpg",
+        "8300262512_82d8dbb8b1_o_edit_5.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.2911284267902374,
+              0.3456173837184906
+            ],
+            [
+              0.30001360177993774,
+              0.3389700949192047
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              -1.625,
+              -3.375
+            ],
+            [
+              -0.375,
+              0.125
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "full": {
+          "matrix": [
+            [
+              2.125,
+              1.375
+            ],
+            [
+              3.0,
+              2.75
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "aligned": {
+          "matrix": [
+            [
+              2.75,
+              2.25
+            ],
+            [
+              3.75,
+              3.125
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "shifted": {
+          "matrix": [
+            [
+              1.375,
+              1.75
+            ],
+            [
+              2.25,
+              3.125
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "position": {
+          "matrix": [
+            [
+              2.125,
+              1.375
+            ],
+            [
+              3.0,
+              2.75
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "reverse": {
+          "matrix": [
+            [
+              2.125,
+              1.375
+            ],
+            [
+              3.0,
+              2.75
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "both": {
+          "matrix": [
+            [
+              2.125,
+              1.375
+            ],
+            [
+              3.0,
+              2.75
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "pair_id": "P023",
+      "category": "clear_agrees_with_official",
+      "family": "5017871533_d0730e19f2_o",
+      "active_queries": 2,
+      "query_ids": [
+        415,
+        568
+      ],
+      "targets": [
+        "5017871533_d0730e19f2_o_edit_1.jpg",
+        "5017871533_d0730e19f2_o_edit_5.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.3224591314792633,
+              0.3023855686187744
+            ],
+            [
+              0.30146464705467224,
+              0.3197762966156006
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              -1.0,
+              3.0
+            ],
+            [
+              -4.75,
+              -0.125
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "full": {
+          "matrix": [
+            [
+              3.125,
+              2.25
+            ],
+            [
+              -1.375,
+              1.75
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "aligned": {
+          "matrix": [
+            [
+              3.0,
+              2.125
+            ],
+            [
+              -1.375,
+              2.5
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "shifted": {
+          "matrix": [
+            [
+              2.875,
+              1.75
+            ],
+            [
+              -1.625,
+              1.5
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "position": {
+          "matrix": [
+            [
+              3.991140015531005,
+              1.6215907368290239
+            ],
+            [
+              -2.241140015531005,
+              2.378409263170976
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "reverse": {
+          "matrix": [
+            [
+              2.258859984468995,
+              2.878409263170976
+            ],
+            [
+              -0.5088599844689948,
+              1.1215907368290239
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "both": {
+          "matrix": [
+            [
+              5.750915257834606,
+              2.3806645742367496
+            ],
+            [
+              -2.241140015531005,
+              2.378409263170976
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "pair_id": "P024",
+      "category": "clear_agrees_with_official",
+      "family": "2747973415_ea92f80354_o",
+      "active_queries": 0,
+      "query_ids": [
+        229,
+        279
+      ],
+      "targets": [
+        "2747973415_ea92f80354_o_edit_1.jpg",
+        "2747973415_ea92f80354_o_edit_2.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.32885199785232544,
+              0.29758086800575256
+            ],
+            [
+              0.3175338804721832,
+              0.2847060561180115
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              -0.375,
+              -0.75
+            ],
+            [
+              -0.5,
+              3.125
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "full": {
+          "matrix": [
+            [
+              3.75,
+              3.375
+            ],
+            [
+              2.25,
+              4.875
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "aligned": {
+          "matrix": [
+            [
+              4.375,
+              3.25
+            ],
+            [
+              2.375,
+              4.875
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "shifted": {
+          "matrix": [
+            [
+              3.75,
+              3.125
+            ],
+            [
+              2.125,
+              4.375
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "position": {
+          "matrix": [
+            [
+              3.75,
+              3.375
+            ],
+            [
+              2.25,
+              4.875
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "reverse": {
+          "matrix": [
+            [
+              3.75,
+              3.375
+            ],
+            [
+              2.25,
+              4.875
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "both": {
+          "matrix": [
+            [
+              4.648686178969899,
+              3.457923168751591
+            ],
+            [
+              3.1486861789698994,
+              4.957923168751591
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "pair_id": "P025",
+      "category": "clear_agrees_with_official",
+      "family": "4714887021_9f3da53271_o",
+      "active_queries": 0,
+      "query_ids": [
+        1533,
+        1818
+      ],
+      "targets": [
+        "4714887021_9f3da53271_o_edit_3.jpg",
+        "4714887021_9f3da53271_o_edit_1.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.32602712512016296,
+              0.3011629283428192
+            ],
+            [
+              0.30251628160476685,
+              0.3189079761505127
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              0.125,
+              -4.5
+            ],
+            [
+              -0.25,
+              1.0
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "full": {
+          "matrix": [
+            [
+              4.375,
+              1.125
+            ],
+            [
+              2.25,
+              4.75
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "aligned": {
+          "matrix": [
+            [
+              3.25,
+              1.25
+            ],
+            [
+              2.75,
+              4.375
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "shifted": {
+          "matrix": [
+            [
+              3.875,
+              1.75
+            ],
+            [
+              2.25,
+              4.625
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "position": {
+          "matrix": [
+            [
+              4.375,
+              1.125
+            ],
+            [
+              2.25,
+              4.75
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "reverse": {
+          "matrix": [
+            [
+              4.375,
+              1.125
+            ],
+            [
+              2.25,
+              4.75
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "both": {
+          "matrix": [
+            [
+              4.155665947818762,
+              1.0851336182776865
+            ],
+            [
+              2.0306659478187616,
+              4.710133618277687
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "pair_id": "P026",
+      "category": "disagreement",
+      "family": "3175380_d0a684dfa1_o",
+      "active_queries": 0,
+      "query_ids": [
+        691,
+        1753
+      ],
+      "targets": [
+        "3175380_d0a684dfa1_o_edit_4.jpg",
+        "3175380_d0a684dfa1_o_edit_5.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.30915018916130066,
+              0.3781474232673645
+            ],
+            [
+              0.30726194381713867,
+              0.29153972864151
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 0,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              -4.0,
+              -0.625
+            ],
+            [
+              -1.0,
+              -2.25
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 0,
+          "ties": 0
+        },
+        "full": {
+          "matrix": [
+            [
+              3.125,
+              4.875
+            ],
+            [
+              0.875,
+              1.125
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "aligned": {
+          "matrix": [
+            [
+              3.75,
+              4.5
+            ],
+            [
+              0.75,
+              1.5
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "shifted": {
+          "matrix": [
+            [
+              3.0,
+              4.75
+            ],
+            [
+              1.125,
+              1.375
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "position": {
+          "matrix": [
+            [
+              3.125,
+              4.875
+            ],
+            [
+              0.875,
+              1.125
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "reverse": {
+          "matrix": [
+            [
+              3.125,
+              4.875
+            ],
+            [
+              0.875,
+              1.125
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "both": {
+          "matrix": [
+            [
+              3.125,
+              4.875
+            ],
+            [
+              0.875,
+              1.125
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "pair_id": "P027",
+      "category": "clear_reversed",
+      "family": "6330335146_f6f4b6ddec_o",
+      "active_queries": 0,
+      "query_ids": [
+        865,
+        1585
+      ],
+      "targets": [
+        "6330335146_f6f4b6ddec_o_edit_2.jpg",
+        "6330335146_f6f4b6ddec_o_edit_1.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.2770349681377411,
+              0.26703503727912903
+            ],
+            [
+              0.27472439408302307,
+              0.2520332336425781
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              -0.875,
+              -1.375
+            ],
+            [
+              -2.25,
+              -2.0
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "full": {
+          "matrix": [
+            [
+              1.375,
+              1.375
+            ],
+            [
+              2.0,
+              2.75
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 1
+        },
+        "aligned": {
+          "matrix": [
+            [
+              1.625,
+              1.5
+            ],
+            [
+              2.0,
+              2.875
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "shifted": {
+          "matrix": [
+            [
+              1.25,
+              1.375
+            ],
+            [
+              1.75,
+              3.0
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "position": {
+          "matrix": [
+            [
+              1.375,
+              1.375
+            ],
+            [
+              2.0,
+              2.75
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 1
+        },
+        "reverse": {
+          "matrix": [
+            [
+              1.375,
+              1.375
+            ],
+            [
+              2.0,
+              2.75
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 1
+        },
+        "both": {
+          "matrix": [
+            [
+              1.1083604006222587,
+              1.174525869154968
+            ],
+            [
+              1.7333604006222587,
+              2.549525869154968
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "pair_id": "P028",
+      "category": "clear_agrees_with_official",
+      "family": "19139336490_031961167b_o",
+      "active_queries": 2,
+      "query_ids": [
+        230,
+        1692
+      ],
+      "targets": [
+        "19139336490_031961167b_o_edit_2.jpg",
+        "19139336490_031961167b_o_edit_1.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.3057636618614197,
+              0.3209174871444702
+            ],
+            [
+              0.28467485308647156,
+              0.3056096136569977
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              -0.625,
+              -0.875
+            ],
+            [
+              0.375,
+              0.0
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "full": {
+          "matrix": [
+            [
+              3.25,
+              2.875
+            ],
+            [
+              3.375,
+              3.375
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 1
+        },
+        "aligned": {
+          "matrix": [
+            [
+              3.0,
+              1.875
+            ],
+            [
+              2.875,
+              3.0
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "shifted": {
+          "matrix": [
+            [
+              3.125,
+              3.0
+            ],
+            [
+              3.375,
+              3.625
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "position": {
+          "matrix": [
+            [
+              4.159988999693258,
+              1.8634413282698505
+            ],
+            [
+              2.465011000306742,
+              4.38655867173015
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "reverse": {
+          "matrix": [
+            [
+              2.340011000306742,
+              3.8865586717301497
+            ],
+            [
+              4.284988999693258,
+              2.3634413282698503
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 0,
+          "ties": 0
+        },
+        "both": {
+          "matrix": [
+            [
+              5.781518963830825,
+              3.3948751011487985
+            ],
+            [
+              4.086540964444309,
+              5.917992444609098
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "pair_id": "P029",
+      "category": "clear_agrees_with_official",
+      "family": "9129045473_30f06dd6ca_o",
+      "active_queries": 0,
+      "query_ids": [
+        160,
+        1837
+      ],
+      "targets": [
+        "9129045473_30f06dd6ca_o_edit_2.jpg",
+        "9129045473_30f06dd6ca_o_edit_1.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.2977536916732788,
+              0.3255862295627594
+            ],
+            [
+              0.2492298036813736,
+              0.3347654938697815
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              -1.375,
+              -2.625
+            ],
+            [
+              -4.0,
+              1.875
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "full": {
+          "matrix": [
+            [
+              1.625,
+              0.625
+            ],
+            [
+              -0.875,
+              3.125
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "aligned": {
+          "matrix": [
+            [
+              1.0,
+              0.5
+            ],
+            [
+              -0.125,
+              2.875
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "shifted": {
+          "matrix": [
+            [
+              2.125,
+              1.25
+            ],
+            [
+              -0.125,
+              2.5
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "position": {
+          "matrix": [
+            [
+              1.625,
+              0.625
+            ],
+            [
+              -0.875,
+              3.125
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "reverse": {
+          "matrix": [
+            [
+              1.625,
+              0.625
+            ],
+            [
+              -0.875,
+              3.125
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "both": {
+          "matrix": [
+            [
+              3.5049696230172875,
+              2.5252860329028026
+            ],
+            [
+              1.0049696230172878,
+              5.025286032902803
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "pair_id": "P030",
+      "category": "clear_agrees_with_official",
+      "family": "7704588078_3d98fbed67_o",
+      "active_queries": 2,
+      "query_ids": [
+        412,
+        1639
+      ],
+      "targets": [
+        "7704588078_3d98fbed67_o_edit_1.jpg",
+        "7704588078_3d98fbed67_o_edit_2.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.3405718505382538,
+              0.3397608995437622
+            ],
+            [
+              0.34494635462760925,
+              0.3508537709712982
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              -0.625,
+              -0.625
+            ],
+            [
+              -2.125,
+              -0.125
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 1
+        },
+        "full": {
+          "matrix": [
+            [
+              2.625,
+              2.125
+            ],
+            [
+              1.375,
+              1.75
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "aligned": {
+          "matrix": [
+            [
+              2.5,
+              2.0
+            ],
+            [
+              1.25,
+              1.75
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "shifted": {
+          "matrix": [
+            [
+              2.375,
+              2.125
+            ],
+            [
+              1.375,
+              1.5
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "position": {
+          "matrix": [
+            [
+              3.355096335866316,
+              1.4309783767857795
+            ],
+            [
+              0.6449036641336839,
+              2.4440216232142205
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "reverse": {
+          "matrix": [
+            [
+              1.8949036641336838,
+              2.8190216232142205
+            ],
+            [
+              2.105096335866316,
+              1.0559783767857795
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 0,
+          "ties": 0
+        },
+        "both": {
+          "matrix": [
+            [
+              4.812058178367569,
+              2.914832900300151
+            ],
+            [
+              2.1018655066349368,
+              3.927876146728592
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "pair_id": "P031",
+      "category": "disagreement",
+      "family": "2629076964_a6dbcf67dd_o",
+      "active_queries": 0,
+      "query_ids": [
+        457,
+        1126
+      ],
+      "targets": [
+        "2629076964_a6dbcf67dd_o_edit_2.jpg",
+        "2629076964_a6dbcf67dd_o_edit_1.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.27357542514801025,
+              0.29590892791748047
+            ],
+            [
+              0.2829991579055786,
+              0.2701956331729889
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 0,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              -0.75,
+              0.125
+            ],
+            [
+              0.25,
+              -1.625
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 0,
+          "ties": 0
+        },
+        "full": {
+          "matrix": [
+            [
+              3.125,
+              2.875
+            ],
+            [
+              2.875,
+              3.375
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "aligned": {
+          "matrix": [
+            [
+              2.75,
+              2.875
+            ],
+            [
+              2.5,
+              3.125
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "shifted": {
+          "matrix": [
+            [
+              2.875,
+              2.625
+            ],
+            [
+              2.625,
+              3.125
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "position": {
+          "matrix": [
+            [
+              3.125,
+              2.875
+            ],
+            [
+              2.875,
+              3.375
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "reverse": {
+          "matrix": [
+            [
+              3.125,
+              2.875
+            ],
+            [
+              2.875,
+              3.375
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "both": {
+          "matrix": [
+            [
+              3.332406630762254,
+              3.0632785661451556
+            ],
+            [
+              3.082406630762254,
+              3.5632785661451556
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "pair_id": "P032",
+      "category": "clear_agrees_with_official",
+      "family": "4754217517_c6822bdf5d_o",
+      "active_queries": 2,
+      "query_ids": [
+        361,
+        685
+      ],
+      "targets": [
+        "4754217517_c6822bdf5d_o_edit_1.jpg",
+        "4754217517_c6822bdf5d_o_edit_2.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.27323827147483826,
+              0.27511245012283325
+            ],
+            [
+              0.2658114731311798,
+              0.2711724042892456
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              -1.25,
+              -1.5
+            ],
+            [
+              -1.375,
+              -1.25
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "full": {
+          "matrix": [
+            [
+              2.375,
+              2.25
+            ],
+            [
+              1.75,
+              2.125
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "aligned": {
+          "matrix": [
+            [
+              2.0,
+              2.0
+            ],
+            [
+              1.375,
+              1.875
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 1
+        },
+        "shifted": {
+          "matrix": [
+            [
+              2.5,
+              2.375
+            ],
+            [
+              1.625,
+              2.0
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "position": {
+          "matrix": [
+            [
+              3.3137876222452607,
+              1.2858568726623274
+            ],
+            [
+              0.8112123777547394,
+              3.089143127337673
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "reverse": {
+          "matrix": [
+            [
+              1.4362123777547393,
+              3.214143127337673
+            ],
+            [
+              2.6887876222452607,
+              1.1608568726623274
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 0,
+          "ties": 0
+        },
+        "both": {
+          "matrix": [
+            [
+              4.86261686438395,
+              2.859948425100611
+            ],
+            [
+              2.360041619893429,
+              4.663234679775956
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "pair_id": "P033",
+      "category": "clear_agrees_with_official",
+      "family": "12497314793_60de88be8b_o",
+      "active_queries": 0,
+      "query_ids": [
+        432,
+        451
+      ],
+      "targets": [
+        "12497314793_60de88be8b_o_edit_5.jpg",
+        "12497314793_60de88be8b_o_edit_1.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.31312239170074463,
+              0.2763853669166565
+            ],
+            [
+              0.31589439511299133,
+              0.2544541358947754
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              -1.5,
+              -3.5
+            ],
+            [
+              -0.375,
+              -1.5
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "full": {
+          "matrix": [
+            [
+              3.5,
+              -0.125
+            ],
+            [
+              1.375,
+              1.25
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "aligned": {
+          "matrix": [
+            [
+              0.25,
+              -0.25
+            ],
+            [
+              1.25,
+              1.25
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 1
+        },
+        "shifted": {
+          "matrix": [
+            [
+              3.375,
+              -0.125
+            ],
+            [
+              1.375,
+              1.625
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "position": {
+          "matrix": [
+            [
+              3.5,
+              -0.125
+            ],
+            [
+              1.375,
+              1.25
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "reverse": {
+          "matrix": [
+            [
+              3.5,
+              -0.125
+            ],
+            [
+              1.375,
+              1.25
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "both": {
+          "matrix": [
+            [
+              3.5,
+              -0.125
+            ],
+            [
+              1.5923644198314717,
+              2.9897576404143917
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "pair_id": "P034",
+      "category": "disagreement",
+      "family": "1429766138_c12e7c8e93_o",
+      "active_queries": 0,
+      "query_ids": [
+        1033,
+        1326
+      ],
+      "targets": [
+        "1429766138_c12e7c8e93_o_edit_6.jpg",
+        "1429766138_c12e7c8e93_o_edit_4.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.2428143471479416,
+              0.25484004616737366
+            ],
+            [
+              0.25643235445022583,
+              0.2675594687461853
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              -0.375,
+              1.5
+            ],
+            [
+              -2.0,
+              -2.125
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 0,
+          "ties": 0
+        },
+        "full": {
+          "matrix": [
+            [
+              2.125,
+              3.625
+            ],
+            [
+              1.625,
+              2.25
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "aligned": {
+          "matrix": [
+            [
+              2.0,
+              3.625
+            ],
+            [
+              1.625,
+              2.5
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "shifted": {
+          "matrix": [
+            [
+              2.25,
+              3.375
+            ],
+            [
+              1.5,
+              1.625
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "position": {
+          "matrix": [
+            [
+              2.125,
+              3.625
+            ],
+            [
+              1.625,
+              2.25
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "reverse": {
+          "matrix": [
+            [
+              2.125,
+              3.625
+            ],
+            [
+              1.625,
+              2.25
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "both": {
+          "matrix": [
+            [
+              2.950292363944574,
+              4.182461672138556
+            ],
+            [
+              1.625,
+              2.25
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "pair_id": "P035",
+      "category": "clear_agrees_with_official",
+      "family": "4111539786_aa6640c72c_o",
+      "active_queries": 2,
+      "query_ids": [
+        832,
+        890
+      ],
+      "targets": [
+        "4111539786_aa6640c72c_o_edit_4.jpg",
+        "4111539786_aa6640c72c_o_edit_5.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.275786817073822,
+              0.2786640524864197
+            ],
+            [
+              0.27358970046043396,
+              0.27789437770843506
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              0.875,
+              2.375
+            ],
+            [
+              -0.25,
+              1.125
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "full": {
+          "matrix": [
+            [
+              4.375,
+              3.875
+            ],
+            [
+              3.0,
+              3.25
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "aligned": {
+          "matrix": [
+            [
+              4.375,
+              3.875
+            ],
+            [
+              3.25,
+              3.5
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "shifted": {
+          "matrix": [
+            [
+              3.5,
+              3.375
+            ],
+            [
+              2.5,
+              3.125
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "position": {
+          "matrix": [
+            [
+              5.310224628704725,
+              2.9107981946681445
+            ],
+            [
+              2.064775371295276,
+              4.2142018053318555
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "reverse": {
+          "matrix": [
+            [
+              3.439775371295276,
+              4.8392018053318555
+            ],
+            [
+              3.935224628704724,
+              2.2857981946681445
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 0,
+          "ties": 0
+        },
+        "both": {
+          "matrix": [
+            [
+              5.310224628704725,
+              2.9107981946681445
+            ],
+            [
+              2.064775371295276,
+              4.2142018053318555
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "pair_id": "P036",
+      "category": "disagreement",
+      "family": "3884311555_ce6f37b3fa_o",
+      "active_queries": 0,
+      "query_ids": [
+        894,
+        1905
+      ],
+      "targets": [
+        "3884311555_ce6f37b3fa_o_edit_2.jpg",
+        "3884311555_ce6f37b3fa_o_edit_5.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.30101683735847473,
+              0.29844024777412415
+            ],
+            [
+              0.3005538284778595,
+              0.33384743332862854
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              0.0,
+              -1.75
+            ],
+            [
+              -8.75,
+              -6.0
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "full": {
+          "matrix": [
+            [
+              2.25,
+              2.25
+            ],
+            [
+              -3.5,
+              -1.25
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 1
+        },
+        "aligned": {
+          "matrix": [
+            [
+              2.125,
+              2.25
+            ],
+            [
+              -3.0,
+              -0.75
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "shifted": {
+          "matrix": [
+            [
+              2.375,
+              2.25
+            ],
+            [
+              -3.125,
+              -0.875
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "position": {
+          "matrix": [
+            [
+              2.25,
+              2.25
+            ],
+            [
+              -3.5,
+              -1.25
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 1
+        },
+        "reverse": {
+          "matrix": [
+            [
+              2.25,
+              2.25
+            ],
+            [
+              -3.5,
+              -1.25
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 1
+        },
+        "both": {
+          "matrix": [
+            [
+              3.9306781043656156,
+              1.944193762875969
+            ],
+            [
+              -3.5,
+              -1.25
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "pair_id": "P037",
+      "category": "disagreement",
+      "family": "5416814311_4bba0a0c30_o",
+      "active_queries": 0,
+      "query_ids": [
+        260,
+        840
+      ],
+      "targets": [
+        "5416814311_4bba0a0c30_o_edit_5.jpg",
+        "5416814311_4bba0a0c30_o_edit_4.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.2816820442676544,
+              0.3499569892883301
+            ],
+            [
+              0.3029683232307434,
+              0.31976932287216187
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              -1.75,
+              -1.125
+            ],
+            [
+              -4.0,
+              -4.0
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 0,
+          "ties": 1
+        },
+        "full": {
+          "matrix": [
+            [
+              1.75,
+              1.125
+            ],
+            [
+              1.75,
+              0.125
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "aligned": {
+          "matrix": [
+            [
+              1.25,
+              1.25
+            ],
+            [
+              1.375,
+              1.125
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 0,
+          "ties": 1
+        },
+        "shifted": {
+          "matrix": [
+            [
+              1.25,
+              0.875
+            ],
+            [
+              1.75,
+              0.25
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "position": {
+          "matrix": [
+            [
+              1.75,
+              1.125
+            ],
+            [
+              1.75,
+              0.125
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "reverse": {
+          "matrix": [
+            [
+              1.75,
+              1.125
+            ],
+            [
+              1.75,
+              0.125
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "both": {
+          "matrix": [
+            [
+              1.75,
+              1.125
+            ],
+            [
+              1.75,
+              0.125
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "pair_id": "P038",
+      "category": "clear_agrees_with_official",
+      "family": "15982003555_778e5124b6_o",
+      "active_queries": 0,
+      "query_ids": [
+        812,
+        1258
+      ],
+      "targets": [
+        "15982003555_778e5124b6_o_edit_1.jpg",
+        "15982003555_778e5124b6_o_edit_7.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.3337927758693695,
+              0.3342289328575134
+            ],
+            [
+              0.3019852042198181,
+              0.29299724102020264
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 0,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              -1.875,
+              -2.25
+            ],
+            [
+              0.5,
+              -0.375
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "full": {
+          "matrix": [
+            [
+              1.625,
+              1.125
+            ],
+            [
+              2.25,
+              2.25
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 1
+        },
+        "aligned": {
+          "matrix": [
+            [
+              2.0,
+              1.25
+            ],
+            [
+              2.125,
+              2.375
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "shifted": {
+          "matrix": [
+            [
+              1.625,
+              1.5
+            ],
+            [
+              2.0,
+              2.375
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "position": {
+          "matrix": [
+            [
+              1.625,
+              1.125
+            ],
+            [
+              2.25,
+              2.25
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 1
+        },
+        "reverse": {
+          "matrix": [
+            [
+              1.625,
+              1.125
+            ],
+            [
+              2.25,
+              2.25
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 1
+        },
+        "both": {
+          "matrix": [
+            [
+              2.7768239667231667,
+              0.951822294403908
+            ],
+            [
+              2.25,
+              2.25
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 1
+        }
+      }
+    },
+    {
+      "pair_id": "P039",
+      "category": "clear_agrees_with_official",
+      "family": "16689620466_88781c1e41_o",
+      "active_queries": 0,
+      "query_ids": [
+        104,
+        131
+      ],
+      "targets": [
+        "16689620466_88781c1e41_o_edit_6.jpg",
+        "16689620466_88781c1e41_o_edit_3.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.32705214619636536,
+              0.3211571276187897
+            ],
+            [
+              0.30998167395591736,
+              0.3109494745731354
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              -0.125,
+              0.5
+            ],
+            [
+              -0.875,
+              0.25
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "full": {
+          "matrix": [
+            [
+              2.75,
+              2.625
+            ],
+            [
+              1.75,
+              2.5
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "aligned": {
+          "matrix": [
+            [
+              2.75,
+              2.75
+            ],
+            [
+              1.875,
+              2.875
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 1
+        },
+        "shifted": {
+          "matrix": [
+            [
+              2.625,
+              3.0
+            ],
+            [
+              1.875,
+              2.625
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "position": {
+          "matrix": [
+            [
+              2.75,
+              2.625
+            ],
+            [
+              1.75,
+              2.5
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "reverse": {
+          "matrix": [
+            [
+              2.75,
+              2.625
+            ],
+            [
+              1.75,
+              2.5
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "both": {
+          "matrix": [
+            [
+              2.75,
+              2.625
+            ],
+            [
+              1.8723407005760628,
+              3.814224686031209
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "pair_id": "P040",
+      "category": "clear_agrees_with_official",
+      "family": "14710925530_0c6ce1a85b_o",
+      "active_queries": 0,
+      "query_ids": [
+        301,
+        1635
+      ],
+      "targets": [
+        "14710925530_0c6ce1a85b_o_edit_1.jpg",
+        "14710925530_0c6ce1a85b_o_edit_5.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.34520238637924194,
+              0.3022114038467407
+            ],
+            [
+              0.2921465039253235,
+              0.3408636748790741
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              -1.0,
+              1.25
+            ],
+            [
+              -1.25,
+              1.0
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "full": {
+          "matrix": [
+            [
+              2.75,
+              1.375
+            ],
+            [
+              2.25,
+              2.25
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 1
+        },
+        "aligned": {
+          "matrix": [
+            [
+              2.875,
+              1.5
+            ],
+            [
+              2.375,
+              2.5
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "shifted": {
+          "matrix": [
+            [
+              2.375,
+              1.25
+            ],
+            [
+              2.125,
+              2.375
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "position": {
+          "matrix": [
+            [
+              2.75,
+              1.375
+            ],
+            [
+              2.25,
+              2.25
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 1
+        },
+        "reverse": {
+          "matrix": [
+            [
+              2.75,
+              1.375
+            ],
+            [
+              2.25,
+              2.25
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 1
+        },
+        "both": {
+          "matrix": [
+            [
+              4.695478056597234,
+              1.1357335569949574
+            ],
+            [
+              2.25,
+              2.25
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 1
+        }
+      }
+    },
+    {
+      "pair_id": "P041",
+      "category": "disagreement",
+      "family": "2920027764_1cdced3057_o",
+      "active_queries": 0,
+      "query_ids": [
+        1101,
+        1824
+      ],
+      "targets": [
+        "2920027764_1cdced3057_o_edit_1.jpg",
+        "2920027764_1cdced3057_o_edit_4.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.24047599732875824,
+              0.2813926935195923
+            ],
+            [
+              0.22895413637161255,
+              0.2799753248691559
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              -0.125,
+              -0.625
+            ],
+            [
+              -2.625,
+              -1.375
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "full": {
+          "matrix": [
+            [
+              2.375,
+              2.75
+            ],
+            [
+              -1.0,
+              1.375
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "aligned": {
+          "matrix": [
+            [
+              2.625,
+              3.0
+            ],
+            [
+              -0.625,
+              1.625
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "shifted": {
+          "matrix": [
+            [
+              2.25,
+              2.875
+            ],
+            [
+              -1.0,
+              1.25
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "position": {
+          "matrix": [
+            [
+              2.375,
+              2.75
+            ],
+            [
+              -1.0,
+              1.375
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "reverse": {
+          "matrix": [
+            [
+              2.375,
+              2.75
+            ],
+            [
+              -1.0,
+              1.375
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "both": {
+          "matrix": [
+            [
+              3.0517789299811744,
+              2.659535410751395
+            ],
+            [
+              -1.0,
+              1.375
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "pair_id": "P042",
+      "category": "clear_agrees_with_official",
+      "family": "5208130749_6dd62e75d9_o",
+      "active_queries": 0,
+      "query_ids": [
+        234,
+        480
+      ],
+      "targets": [
+        "5208130749_6dd62e75d9_o_edit_5.jpg",
+        "5208130749_6dd62e75d9_o_edit_1.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.3380016088485718,
+              0.26687806844711304
+            ],
+            [
+              0.31436729431152344,
+              0.3283775746822357
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              -3.0,
+              -6.25
+            ],
+            [
+              -1.25,
+              -2.375
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "full": {
+          "matrix": [
+            [
+              1.625,
+              -2.5
+            ],
+            [
+              1.625,
+              1.0
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "aligned": {
+          "matrix": [
+            [
+              2.0,
+              -2.5
+            ],
+            [
+              1.375,
+              0.875
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "shifted": {
+          "matrix": [
+            [
+              2.375,
+              -2.75
+            ],
+            [
+              1.125,
+              0.875
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "position": {
+          "matrix": [
+            [
+              1.625,
+              -2.5
+            ],
+            [
+              1.625,
+              1.0
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "reverse": {
+          "matrix": [
+            [
+              1.625,
+              -2.5
+            ],
+            [
+              1.625,
+              1.0
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "both": {
+          "matrix": [
+            [
+              1.625,
+              -2.5
+            ],
+            [
+              0.6562353637700646,
+              2.071040023698373
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "pair_id": "P043",
+      "category": "disagreement",
+      "family": "17333933346_9ab5e323c6_o",
+      "active_queries": 0,
+      "query_ids": [
+        470,
+        1578
+      ],
+      "targets": [
+        "17333933346_9ab5e323c6_o_edit_4.jpg",
+        "17333933346_9ab5e323c6_o_edit_5.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.3306809961795807,
+              0.3784647583961487
+            ],
+            [
+              0.34227967262268066,
+              0.3806700110435486
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              -1.5,
+              1.875
+            ],
+            [
+              -1.125,
+              0.75
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "full": {
+          "matrix": [
+            [
+              1.875,
+              3.625
+            ],
+            [
+              2.0,
+              3.75
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "aligned": {
+          "matrix": [
+            [
+              2.5,
+              2.875
+            ],
+            [
+              2.5,
+              2.875
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "shifted": {
+          "matrix": [
+            [
+              2.375,
+              3.125
+            ],
+            [
+              2.375,
+              3.0
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "position": {
+          "matrix": [
+            [
+              1.875,
+              3.625
+            ],
+            [
+              2.0,
+              3.75
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "reverse": {
+          "matrix": [
+            [
+              1.875,
+              3.625
+            ],
+            [
+              2.0,
+              3.75
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "both": {
+          "matrix": [
+            [
+              1.875,
+              3.625
+            ],
+            [
+              2.0,
+              3.75
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "pair_id": "P044",
+      "category": "disagreement",
+      "family": "11409661743_0a7a3d5059_o",
+      "active_queries": 0,
+      "query_ids": [
+        512,
+        1715
+      ],
+      "targets": [
+        "11409661743_0a7a3d5059_o_edit_5.jpg",
+        "11409661743_0a7a3d5059_o_edit_2.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.2876628637313843,
+              0.24316519498825073
+            ],
+            [
+              0.2827589809894562,
+              0.2946714460849762
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              0.625,
+              -2.875
+            ],
+            [
+              -0.5,
+              -2.0
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "full": {
+          "matrix": [
+            [
+              3.875,
+              1.625
+            ],
+            [
+              2.25,
+              4.125
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "aligned": {
+          "matrix": [
+            [
+              3.0,
+              1.125
+            ],
+            [
+              1.875,
+              3.25
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "shifted": {
+          "matrix": [
+            [
+              3.25,
+              1.875
+            ],
+            [
+              1.875,
+              4.125
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "position": {
+          "matrix": [
+            [
+              3.875,
+              1.625
+            ],
+            [
+              2.25,
+              4.125
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "reverse": {
+          "matrix": [
+            [
+              3.875,
+              1.625
+            ],
+            [
+              2.25,
+              4.125
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "both": {
+          "matrix": [
+            [
+              3.875,
+              1.625
+            ],
+            [
+              2.610745259641192,
+              5.489757404339559
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "pair_id": "P045",
+      "category": "clear_agrees_with_official",
+      "family": "6336015146_7a334e983f_o",
+      "active_queries": 0,
+      "query_ids": [
+        244,
+        1129
+      ],
+      "targets": [
+        "6336015146_7a334e983f_o_edit_5.jpg",
+        "6336015146_7a334e983f_o_edit_4.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.26652175188064575,
+              0.2989010512828827
+            ],
+            [
+              0.3135512173175812,
+              0.32911938428878784
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              -0.75,
+              -0.25
+            ],
+            [
+              -0.875,
+              -0.25
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "full": {
+          "matrix": [
+            [
+              1.125,
+              1.625
+            ],
+            [
+              3.75,
+              3.25
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 0,
+          "ties": 0
+        },
+        "aligned": {
+          "matrix": [
+            [
+              1.25,
+              1.5
+            ],
+            [
+              3.375,
+              4.25
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "shifted": {
+          "matrix": [
+            [
+              1.125,
+              1.375
+            ],
+            [
+              3.375,
+              3.125
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 0,
+          "ties": 0
+        },
+        "position": {
+          "matrix": [
+            [
+              1.125,
+              1.625
+            ],
+            [
+              3.75,
+              3.25
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 0,
+          "ties": 0
+        },
+        "reverse": {
+          "matrix": [
+            [
+              1.125,
+              1.625
+            ],
+            [
+              3.75,
+              3.25
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 0,
+          "ties": 0
+        },
+        "both": {
+          "matrix": [
+            [
+              1.125,
+              1.625
+            ],
+            [
+              3.75,
+              3.25
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 0,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "pair_id": "P046",
+      "category": "clear_agrees_with_official",
+      "family": "1795867315_f1b4f239f8_o",
+      "active_queries": 0,
+      "query_ids": [
+        245,
+        1256
+      ],
+      "targets": [
+        "1795867315_f1b4f239f8_o_edit_3.jpg",
+        "1795867315_f1b4f239f8_o_edit_2.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.29997825622558594,
+              0.32684749364852905
+            ],
+            [
+              0.319286048412323,
+              0.30336302518844604
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 0,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              1.375,
+              2.25
+            ],
+            [
+              1.25,
+              0.75
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 0,
+          "ties": 0
+        },
+        "full": {
+          "matrix": [
+            [
+              3.625,
+              3.125
+            ],
+            [
+              3.25,
+              3.0
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "aligned": {
+          "matrix": [
+            [
+              3.0,
+              3.0
+            ],
+            [
+              3.0,
+              3.25
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 1
+        },
+        "shifted": {
+          "matrix": [
+            [
+              3.25,
+              3.375
+            ],
+            [
+              3.0,
+              3.375
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "position": {
+          "matrix": [
+            [
+              3.625,
+              3.125
+            ],
+            [
+              3.25,
+              3.0
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "reverse": {
+          "matrix": [
+            [
+              3.625,
+              3.125
+            ],
+            [
+              3.25,
+              3.0
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "both": {
+          "matrix": [
+            [
+              4.164051438492071,
+              3.9950778441154258
+            ],
+            [
+              3.789051438492071,
+              3.8700778441154258
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "pair_id": "P047",
+      "category": "clear_agrees_with_official",
+      "family": "83986167_aa2a65a73f_o",
+      "active_queries": 0,
+      "query_ids": [
+        1357,
+        1828
+      ],
+      "targets": [
+        "83986167_aa2a65a73f_o_edit_2.jpg",
+        "83986167_aa2a65a73f_o_edit_1.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.34321215748786926,
+              0.34159231185913086
+            ],
+            [
+              0.2867116630077362,
+              0.3537047803401947
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              1.0,
+              -3.5
+            ],
+            [
+              -3.875,
+              -0.875
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "full": {
+          "matrix": [
+            [
+              3.75,
+              2.125
+            ],
+            [
+              0.875,
+              3.0
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "aligned": {
+          "matrix": [
+            [
+              3.875,
+              4.125
+            ],
+            [
+              1.0,
+              2.75
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "shifted": {
+          "matrix": [
+            [
+              4.25,
+              1.75
+            ],
+            [
+              1.125,
+              2.625
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "position": {
+          "matrix": [
+            [
+              3.75,
+              2.125
+            ],
+            [
+              0.875,
+              3.0
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "reverse": {
+          "matrix": [
+            [
+              3.75,
+              2.125
+            ],
+            [
+              0.875,
+              3.0
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "both": {
+          "matrix": [
+            [
+              3.8771844102096233,
+              2.700112722902952
+            ],
+            [
+              1.0021844102096233,
+              3.575112722902952
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "pair_id": "P048",
+      "category": "clear_agrees_with_official",
+      "family": "3467338552_58dc427cd4_o",
+      "active_queries": 0,
+      "query_ids": [
+        899,
+        1210
+      ],
+      "targets": [
+        "3467338552_58dc427cd4_o_edit_8.jpg",
+        "3467338552_58dc427cd4_o_edit_9.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.3939063847064972,
+              0.38657277822494507
+            ],
+            [
+              0.32469141483306885,
+              0.3654645085334778
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              -0.5,
+              -4.75
+            ],
+            [
+              -5.375,
+              -1.625
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "full": {
+          "matrix": [
+            [
+              4.375,
+              -1.625
+            ],
+            [
+              -2.625,
+              3.0
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "aligned": {
+          "matrix": [
+            [
+              4.5,
+              -1.25
+            ],
+            [
+              -2.75,
+              3.375
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "shifted": {
+          "matrix": [
+            [
+              4.25,
+              -1.25
+            ],
+            [
+              -2.875,
+              3.25
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "position": {
+          "matrix": [
+            [
+              4.375,
+              -1.625
+            ],
+            [
+              -2.625,
+              3.0
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "reverse": {
+          "matrix": [
+            [
+              4.375,
+              -1.625
+            ],
+            [
+              -2.625,
+              3.0
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        },
+        "both": {
+          "matrix": [
+            [
+              6.007133652366374,
+              -0.059319319634001166
+            ],
+            [
+              -0.9928663476336257,
+              4.565680680365999
+            ]
+          ],
+          "both_strict": true,
+          "instruction_hits": 2,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "pair_id": "P049",
+      "category": "clear_agrees_with_official",
+      "family": "2814860138_d89eb89e76_o",
+      "active_queries": 0,
+      "query_ids": [
+        1224,
+        1637
+      ],
+      "targets": [
+        "2814860138_d89eb89e76_o_edit_1.jpg",
+        "2814860138_d89eb89e76_o_edit_2.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.32123327255249023,
+              0.2738356590270996
+            ],
+            [
+              0.3060549795627594,
+              0.2843857705593109
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              -0.125,
+              0.25
+            ],
+            [
+              -1.75,
+              -0.375
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "full": {
+          "matrix": [
+            [
+              4.375,
+              2.25
+            ],
+            [
+              4.375,
+              3.5
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "aligned": {
+          "matrix": [
+            [
+              0.75,
+              1.375
+            ],
+            [
+              3.625,
+              3.375
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 0,
+          "ties": 0
+        },
+        "shifted": {
+          "matrix": [
+            [
+              4.75,
+              1.625
+            ],
+            [
+              5.0,
+              3.5
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "position": {
+          "matrix": [
+            [
+              4.375,
+              2.25
+            ],
+            [
+              4.375,
+              3.5
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "reverse": {
+          "matrix": [
+            [
+              4.375,
+              2.25
+            ],
+            [
+              4.375,
+              3.5
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "both": {
+          "matrix": [
+            [
+              5.262006055485142,
+              2.479049172372363
+            ],
+            [
+              5.262006055485142,
+              3.729049172372363
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "pair_id": "P050",
+      "category": "disagreement",
+      "family": "129832125_044a720855_o",
+      "active_queries": 0,
+      "query_ids": [
+        632,
+        915
+      ],
+      "targets": [
+        "129832125_044a720855_o_edit_5.jpg",
+        "129832125_044a720855_o_edit_4.jpg"
+      ],
+      "methods": {
+        "lincir": {
+          "matrix": [
+            [
+              0.2931063771247864,
+              0.27340033650398254
+            ],
+            [
+              0.3122439384460449,
+              0.2883644104003906
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "no_reference": {
+          "matrix": [
+            [
+              0.5,
+              -0.125
+            ],
+            [
+              -2.125,
+              -2.25
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "full": {
+          "matrix": [
+            [
+              1.625,
+              1.375
+            ],
+            [
+              0.0,
+              -0.125
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "aligned": {
+          "matrix": [
+            [
+              2.25,
+              2.625
+            ],
+            [
+              1.125,
+              1.625
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "shifted": {
+          "matrix": [
+            [
+              1.5,
+              2.375
+            ],
+            [
+              0.125,
+              1.0
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "position": {
+          "matrix": [
+            [
+              1.625,
+              1.375
+            ],
+            [
+              0.0,
+              -0.125
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "reverse": {
+          "matrix": [
+            [
+              1.625,
+              1.375
+            ],
+            [
+              0.0,
+              -0.125
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        },
+        "both": {
+          "matrix": [
+            [
+              1.625,
+              1.375
+            ],
+            [
+              0.0,
+              -0.125
+            ]
+          ],
+          "both_strict": false,
+          "instruction_hits": 1,
+          "ties": 0
+        }
+      }
+    }
+  ]
+}

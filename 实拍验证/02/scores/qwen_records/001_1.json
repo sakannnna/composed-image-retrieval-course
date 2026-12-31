@@ -1,0 +1,24 @@
+{
+  "query_id": "R02-right",
+  "reference": "9b8bc81c78cd466f39c53f9f8cfd2aa9.png",
+  "candidate": "a86fb8cd101d35b37504333f93f7dfa2.png",
+  "key": "fd9c64eec5ea0a9e7d3f0b2286ad1f33bb8a0641e8e08b87a0036799fdc8ba3c",
+  "status": "ok",
+  "yes_logit": 35.0,
+  "no_logit": 30.875,
+  "margin": 4.125,
+  "conditional_yes_probability": 0.9840936064720154,
+  "image_grid_thw": [
+    [
+      1,
+      24,
+      32
+    ],
+    [
+      1,
+      24,
+      32
+    ]
+  ],
+  "input_tokens": 494
+}

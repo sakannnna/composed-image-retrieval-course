@@ -1,0 +1,107 @@
+{
+  "selection": "Among all 220 CIRCO public validation queries, select two largest positive and two largest negative changes in per-query AP@10 for direct pure versus identical LinCIR baseline. Break ties by ascending query ID. No visual cherry-picking.",
+  "source_config_hash": "c423d02baa3cd5a3",
+  "cases": [
+    {
+      "kind": "improved",
+      "query_id": 59,
+      "caption": "has a laptop in front of them",
+      "shared_concept": "a person in a hospital bed",
+      "ap10_before": 0.125,
+      "ap10_after": 1.0,
+      "delta_ap10": 0.875,
+      "images": {
+        "reference": 534261,
+        "lincir_top1": 256797,
+        "direct_top1": 97877
+      },
+      "paths": {
+        "reference": ".\\experiments\\cir_pilot\\results\\固定验证_20261118\\circo-val\\visual_review\\images\\000000534261.jpg",
+        "lincir_top1": ".\\experiments\\cir_pilot\\results\\固定验证_20261118\\circo-val\\visual_review\\images\\000000256797.jpg",
+        "direct_top1": ".\\experiments\\cir_pilot\\results\\固定验证_20261118\\circo-val\\visual_review\\images\\000000097877.jpg"
+      },
+      "lincir_top1_annotated": false,
+      "direct_top1_annotated": true,
+      "gt_img_ids": [
+        97877
+      ]
+    },
+    {
+      "kind": "improved",
+      "query_id": 27,
+      "caption": "has the same color and is next to a mailbox",
+      "shared_concept": "a red fire hydrant",
+      "ap10_before": 0.14285714285714285,
+      "ap10_after": 1.0,
+      "delta_ap10": 0.8571428571428572,
+      "images": {
+        "reference": 54657,
+        "lincir_top1": 84768,
+        "direct_top1": 17854
+      },
+      "paths": {
+        "reference": ".\\experiments\\cir_pilot\\results\\固定验证_20261118\\circo-val\\visual_review\\images\\000000054657.jpg",
+        "lincir_top1": ".\\experiments\\cir_pilot\\results\\固定验证_20261118\\circo-val\\visual_review\\images\\000000084768.jpg",
+        "direct_top1": ".\\experiments\\cir_pilot\\results\\固定验证_20261118\\circo-val\\visual_review\\images\\000000017854.jpg"
+      },
+      "lincir_top1_annotated": false,
+      "direct_top1_annotated": true,
+      "gt_img_ids": [
+        17854
+      ]
+    },
+    {
+      "kind": "degraded",
+      "query_id": 129,
+      "caption": "shows an open kitchen in the background",
+      "shared_concept": "people eating at a dining table in a restaurant",
+      "ap10_before": 0.3333333333333333,
+      "ap10_after": 0.08333333333333333,
+      "delta_ap10": -0.25,
+      "images": {
+        "reference": 405343,
+        "lincir_top1": 134757,
+        "direct_top1": 317700
+      },
+      "paths": {
+        "reference": ".\\experiments\\cir_pilot\\results\\固定验证_20261118\\circo-val\\visual_review\\images\\000000405343.jpg",
+        "lincir_top1": ".\\experiments\\cir_pilot\\results\\固定验证_20261118\\circo-val\\visual_review\\images\\000000134757.jpg",
+        "direct_top1": ".\\experiments\\cir_pilot\\results\\固定验证_20261118\\circo-val\\visual_review\\images\\000000317700.jpg"
+      },
+      "lincir_top1_annotated": true,
+      "direct_top1_annotated": false,
+      "gt_img_ids": [
+        463191,
+        134757,
+        523797
+      ]
+    },
+    {
+      "kind": "degraded",
+      "query_id": 174,
+      "caption": "is on a table next to a lamp",
+      "shared_concept": "a vase containing flowers",
+      "ap10_before": 0.5,
+      "ap10_after": 0.3333333333333333,
+      "delta_ap10": -0.16666666666666669,
+      "images": {
+        "reference": 270915,
+        "lincir_top1": 46069,
+        "direct_top1": 267442
+      },
+      "paths": {
+        "reference": ".\\experiments\\cir_pilot\\results\\固定验证_20261118\\circo-val\\visual_review\\images\\000000270915.jpg",
+        "lincir_top1": ".\\experiments\\cir_pilot\\results\\固定验证_20261118\\circo-val\\visual_review\\images\\000000046069.jpg",
+        "direct_top1": ".\\experiments\\cir_pilot\\results\\固定验证_20261118\\circo-val\\visual_review\\images\\000000267442.jpg"
+      },
+      "lincir_top1_annotated": true,
+      "direct_top1_annotated": false,
+      "gt_img_ids": [
+        335996,
+        46069,
+        165985
+      ]
+    }
+  ],
+  "label_caution": "Positive annotations are not exhaustive; visually plausible non-annotated results are not relabelled."
+}

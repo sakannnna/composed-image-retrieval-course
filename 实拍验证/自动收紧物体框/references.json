@@ -1,0 +1,555 @@
+[
+  {
+    "key": "8d40794bebfb7d5a83be",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\3564158884_899c5676e2_o.jpg",
+    "old": "a photo of giraffe",
+    "split": "dev",
+    "image_sha": "811559c1f2407653c90730994da0f14e88e086f2ff871a684824ab898c25b41e"
+  },
+  {
+    "key": "3383021d7fb100068c0f",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\6855337825_bc676cf812_o.jpg",
+    "old": "a photo of knife",
+    "split": "dev",
+    "image_sha": "b62a88ca9cf79107b942f1bebeed325e1287d69b0f22b1681832d802a8a198a9"
+  },
+  {
+    "key": "8d142866cd23e6ef46ee",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\4726438383_4f31817fbc_o.jpg",
+    "old": "a photo of rat",
+    "split": "dev",
+    "image_sha": "7b5814f886f9394aee1fbafb2e00fbadbcec3c3b381db930e34caae91d1760a5"
+  },
+  {
+    "key": "3011cee2c17e9331816d",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\3032065490_1050f64c2c_o.jpg",
+    "old": "a photo of deer",
+    "split": "dev",
+    "image_sha": "961e898531f45fa524dca004c23c91bf876f6b216116ad1bb6dbd42c77d4f907"
+  },
+  {
+    "key": "9b03312c790631e85221",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\558030590_17b5ecf0e8_o.jpg",
+    "old": "a photo of fish",
+    "split": "dev",
+    "image_sha": "206ca96c76ce2a37f86e1ca2d282b78ef89ab4fa7ca7c6c5047f98f2fd73f3ea"
+  },
+  {
+    "key": "0a298d32be14f9b8c988",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\8456422100_c7743aa45a_o.jpg",
+    "old": "a photo of vehicle",
+    "split": "dev",
+    "image_sha": "c599ca27696bb3935cebce032f192d875680c3aac4d937c07f6074b01230453d"
+  },
+  {
+    "key": "624e4509ec0713ca59f1",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\8560038139_1d69eb4571_o.jpg",
+    "old": "a photo of dog",
+    "split": "dev",
+    "image_sha": "af2cefa0c5baa40d07d5b3b9dbb8429a01c0d66779cbaec39e62ee25fe74d804"
+  },
+  {
+    "key": "6d81c4d9cb2cf81fbdbe",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\2066042092_26a78de4e9_o.jpg",
+    "old": "a photo of dog",
+    "split": "dev",
+    "image_sha": "7b4230e038117cf97905c60315ef5423f1525df79622d8403b81a9b5e40e7a19"
+  },
+  {
+    "key": "7ec45399e5fd626697e3",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\2770851915_3e7c76fa2d_o.jpg",
+    "old": "a photo of bird",
+    "split": "dev",
+    "image_sha": "632cfebc557c940a74eb4868ed5eabf65da6cb022549f5f8890d1e417bb9d93a"
+  },
+  {
+    "key": "c5d584cdef93ea527c84",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\3558172108_7642b70c9d_o.jpg",
+    "old": "a photo of panda scuplture",
+    "split": "dev",
+    "image_sha": "0f12c102680e02f9be633a29b28e484ee6ce85b672d830dce1f74e1862567911"
+  },
+  {
+    "key": "74f65ef713381a50e380",
+    "image": ".\\实拍验证\\02\\images\\9b8bc81c78cd466f39c53f9f8cfd2aa9.png",
+    "old": "a photo of bottle cap",
+    "split": "02",
+    "image_sha": "f4bad9ffe71812e89d053ce638d20cdf172a539f3e12ce89d840198ffeccd97e"
+  },
+  {
+    "key": "a3bff7b05fac5692a720",
+    "image": ".\\实拍验证\\01\\images\\d86acb827249560dae9d11e4c9ed48b2.png",
+    "old": "a photo of pen",
+    "split": "01",
+    "image_sha": "138413438d0940832ead9b4df59c844e9f49f7d2d0bcee37a6383bf043974cc1"
+  },
+  {
+    "key": "40c9023dde9be56eb55b",
+    "image": ".\\experiments\\cir_pilot\\data\\instance_replacement\\images\\I01_6f5787b7.jpg",
+    "old": "a photo of mug",
+    "split": "new",
+    "image_sha": "933f2eededae3d6b5669e65206408451624cd8cd72fa76dc7803897db5da0485"
+  },
+  {
+    "key": "19c7dda7bd9b7554fa5e",
+    "image": ".\\experiments\\cir_pilot\\data\\instance_replacement\\images\\I02_1e3f1be7.jpg",
+    "old": "a photo of apple",
+    "split": "new",
+    "image_sha": "beaa172ac5621d6ddea560cc265c3975d86f478f9a66e8c539540b9506e35ab3"
+  },
+  {
+    "key": "660f2df67ae63793a2d9",
+    "image": ".\\experiments\\cir_pilot\\data\\instance_replacement\\images\\I03_c147ec71.jpg",
+    "old": "a photo of flowerpot",
+    "split": "new",
+    "image_sha": "9dd2beda1da2f5a7a0e001298679967d46a666d6ef9eeb88a823e32d69c526ff"
+  },
+  {
+    "key": "9ee7c05631f942eaab13",
+    "image": ".\\experiments\\cir_pilot\\data\\instance_replacement\\images\\I04_12458193.jpg",
+    "old": "a photo of notebook",
+    "split": "new",
+    "image_sha": "c82a19a6b83b99169a3b10446b22f4a08d70f5e7001c3cd256149dbf4ec68ad4"
+  },
+  {
+    "key": "85be28a59762d4a92486",
+    "image": ".\\experiments\\cir_pilot\\data\\instance_replacement\\images\\I05_400cfb61.jpg",
+    "old": "a photo of shuttlecock",
+    "split": "new",
+    "image_sha": "023743e77ff262bbe37836212e2870e06281634747544fb6f6c6d96309dc4cf8"
+  },
+  {
+    "key": "8268e317103850ab9ab3",
+    "image": ".\\experiments\\cir_pilot\\data\\instance_replacement\\images\\I06_46533ee5.jpg",
+    "old": "a photo of wooden block",
+    "split": "new",
+    "image_sha": "0b9986ef9fe0233f5e372dcf3b57da59b45209e5be8367c2fcf4f32b674969b2"
+  },
+  {
+    "key": "7d965f50fe103d355d53",
+    "image": ".\\experiments\\cir_pilot\\data\\instance_replacement\\images\\I07_33bee7d7.jpg",
+    "old": "a photo of spoon",
+    "split": "new",
+    "image_sha": "4951b4d38d5eedadf3c20ff53b9ca4746171446eb8fa59948376d237d86bd904"
+  },
+  {
+    "key": "e3a1580e49bef60a55d7",
+    "image": ".\\experiments\\cir_pilot\\data\\instance_replacement\\images\\I08_55247fab.jpg",
+    "old": "a photo of clothespin",
+    "split": "new",
+    "image_sha": "2575b590d702dbaa01340b141bb49a7d593a63e153b29e85c474d2662af6cabf"
+  },
+  {
+    "key": "cd686ba9a44d664eab68",
+    "image": ".\\experiments\\cir_pilot\\data\\instance_replacement\\images\\I09_e1f7877f.jpg",
+    "old": "a photo of bottle",
+    "split": "new",
+    "image_sha": "9ee9865b80ce819b62c9d104e4038fd98c5280cb1e0402e13c6ffeac759feb60"
+  },
+  {
+    "key": "ab451720c7b6dd22877b",
+    "image": ".\\experiments\\cir_pilot\\data\\instance_replacement\\images\\I10_872de367.jpg",
+    "old": "a photo of cupcake liner",
+    "split": "new",
+    "image_sha": "3dee08f85d3c0b2d6945c25b350d46c50cb8e154ff8d42ba1d8341c6aa1349c5"
+  },
+  {
+    "key": "51ae7e921e6973fc8c54",
+    "image": ".\\experiments\\cir_pilot\\data\\instance_replacement\\images\\I11_fa2359d2.jpg",
+    "old": "a photo of spool",
+    "split": "new",
+    "image_sha": "d14a4afd8005da8f751af56d2703f7d309465213c948ae23e5117f40d8c96179"
+  },
+  {
+    "key": "49bb5e9d60dc5b536839",
+    "image": ".\\experiments\\cir_pilot\\data\\instance_replacement\\images\\I12_3018eb45.jpg",
+    "old": "a photo of teacup",
+    "split": "new",
+    "image_sha": "96ed31a0d7e6f3207c7fae93e819351f29a60b49d8dd5f693f34edb5443b5faf"
+  },
+  {
+    "key": "befc821ede46e6b3da94",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\8320708182_e2e5586a90_o.jpg",
+    "old": "a photo of donut",
+    "split": "holdout",
+    "image_sha": "1dcbb2cf3be64b67360c9df0bd72f16763dc6706c7e697edd06aa8190e484776"
+  },
+  {
+    "key": "f7e0234e00b55727dcba",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\4754217517_c6822bdf5d_o.jpg",
+    "old": "a photo of camera",
+    "split": "holdout",
+    "image_sha": "0d59a499ef66489ca58c1e4e356be9cf7a28b0eb3d5fadd0cb2ed2b8457595fe"
+  },
+  {
+    "key": "155caa98850032052322",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\7139960799_a70a84d7df_o.jpg",
+    "old": "a photo of aircraft",
+    "split": "holdout",
+    "image_sha": "1bccbda2028c8819866f8c64a5769535cd912b675d1485f8b0cb8a015a71b6c1"
+  },
+  {
+    "key": "15c08319b63b82e2cb74",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\5278697924_7565672823_o.jpg",
+    "old": "a photo of device",
+    "split": "holdout",
+    "image_sha": "4733d6b36c9fb0cef4ae9d8f8f788c99191966b11e27de6a4d6169ec024b05bc"
+  },
+  {
+    "key": "af7dc50e870f56cca4d9",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\3241320709_82c37830ea_o.jpg",
+    "old": "a photo of piece",
+    "split": "holdout",
+    "image_sha": "e8f19efd55b79513feac0c2c487fe60df4d44558b434fdb4bc304d29c0771b9d"
+  },
+  {
+    "key": "a1e078452264ceeccefb",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\3231048955_c5c15cfc74_o.jpg",
+    "old": "a photo of bird",
+    "split": "holdout",
+    "image_sha": "b3118f6cad980772a05bf2571645f6279e3e61960ad813f6633f9a735983a248"
+  },
+  {
+    "key": "714d84073f7973c0d962",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\6433689_90a600eeae_o.jpg",
+    "old": "a photo of object from image",
+    "split": "holdout",
+    "image_sha": "6f1c7559754c33fab07e1887a55eb6f08c4309dfe7c2539dfa6849fedcdc6925"
+  },
+  {
+    "key": "f7c4df38eb7b9dc28a33",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\5589209883_d4e85eb8c2_o.jpg",
+    "old": "a photo of animal",
+    "split": "holdout",
+    "image_sha": "f55a18350bf01491fcf7309a60818dd6a9ce461609b079904364ce53a56a9ecd"
+  },
+  {
+    "key": "431044afad7ab8bd17df",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\9643319089_17ecf98d65_o.jpg",
+    "old": "a photo of egg",
+    "split": "holdout",
+    "image_sha": "cc1156f7d189e4e3d6f8526ab6702b4bc701f795adbb94bcdb270e87bc3592ce"
+  },
+  {
+    "key": "92de41954434a5e5e5fd",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\419350391_14a347fb7b_o.jpg",
+    "old": "a photo of bird",
+    "split": "holdout",
+    "image_sha": "16fbbcf209ffb7ca03b94df53ab445269dfa0d689e4f5a912638e5f156011e23"
+  },
+  {
+    "key": "4f56cb3b1032aa46fd44",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\215155186_5c4ce4fbfc_o.jpg",
+    "old": "a photo of animal",
+    "split": "holdout",
+    "image_sha": "c9cf0756f6eca12f6d945f47613d59939c68a9b680821d93668b4476e7dbe146"
+  },
+  {
+    "key": "b378ae1b960a27e66adf",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\5604175375_1745e96f25_o.jpg",
+    "old": "a photo of animal",
+    "split": "holdout",
+    "image_sha": "3baf6d3cd589703aca09ed0157e88a2b7bd387c0d4a14584756cb32e91c4be5c"
+  },
+  {
+    "key": "41801aea18712f7ec27b",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\3957332524_b6c5460f5b_o.jpg",
+    "old": "a photo of friut",
+    "split": "holdout",
+    "image_sha": "cd7037a001c65ca4b1400002bb8c319c279d308f47fec2bef27489ae57b27c38"
+  },
+  {
+    "key": "6b8af90bc0f891a7fea3",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\5208130749_6dd62e75d9_o.jpg",
+    "old": "a photo of bird",
+    "split": "holdout",
+    "image_sha": "d3a574ec5c13eb9a3ca197f8c6e8b44d1f84c979b6949563bfa55606b35b4d92"
+  },
+  {
+    "key": "3ab131f197cd4993b927",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\15202858944_9d55d0e453_o.jpg",
+    "old": "a photo of crab",
+    "split": "holdout",
+    "image_sha": "8e60eb5097df2c5728fbfb6e90035fed8860395c030e766bdeadeb24de6f24ce"
+  },
+  {
+    "key": "dcbbf237f114572c6514",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\8603866360_981c48201b_o.jpg",
+    "old": "a photo of food",
+    "split": "holdout",
+    "image_sha": "058fbd111ee97f55ecbc44701d6ac1ab0758ea93f218844c7a9b9daa3e12718d"
+  },
+  {
+    "key": "a4f46ed1bd79e0da09de",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\21382763650_5f545bf75a_o.jpg",
+    "old": "a photo of pencake",
+    "split": "holdout",
+    "image_sha": "1c20b4dd084f506a74f65346d32fe4307d2d5fa80895588deda8c77eb2997e99"
+  },
+  {
+    "key": "e59892ad44f4ecac6098",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\15775095916_0e7830e3f0_o.jpg",
+    "old": "a photo of people and aircraft",
+    "split": "holdout",
+    "image_sha": "58fa0fc3923893ee6a6a9962eea42a1987e0117c9c8269c9f68481f9dbe9ecc4"
+  },
+  {
+    "key": "3e6b8161955449801c74",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\301456293_ffc99ac489_o.jpg",
+    "old": "a photo of animal",
+    "split": "holdout",
+    "image_sha": "35a74c7bd50b76ba6e2eaa80f6cfdd4bf9b01098080206c2ccd336d76076daea"
+  },
+  {
+    "key": "20f014b0d940e47edc76",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\47761992_5cb5707d02_o.jpg",
+    "old": "a photo of meerkat",
+    "split": "holdout",
+    "image_sha": "18ade4c487b83ad80191926bf344a559703cae05c770b8b3e10b9e91ee6d83c1"
+  },
+  {
+    "key": "e48e71a11880bd197c38",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\3635119875_a4a248a797_o.jpg",
+    "old": "a photo of box",
+    "split": "holdout",
+    "image_sha": "213f6de63ed7e7c07e82b6f8efd7fcccbc5bcc7c1c998bf35c4436d9476c0099"
+  },
+  {
+    "key": "1273962089d8b5da980b",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\303152843_1f9ea8f87e_o.jpg",
+    "old": "a photo of animal",
+    "split": "holdout",
+    "image_sha": "4df319a12a17cdbe7add1fc43dc3288907a1f9cddac6bcb652c8d7c6fe9269e3"
+  },
+  {
+    "key": "2a18985ddf256108b656",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\18582844199_b8e18ce0df_o.jpg",
+    "old": "a photo of animal",
+    "split": "holdout",
+    "image_sha": "08ef6153bb003bf693d4f3c119e74af1f10e4e4d82f247208f9fc62958d680d7"
+  },
+  {
+    "key": "b110d623600e0cc27be8",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\4973040389_b710202428_o.jpg",
+    "old": "a photo of animal",
+    "split": "holdout",
+    "image_sha": "018aa36fedb6bd64c412ae16474de47a30504d9c130c11200a3f04639c012f44"
+  },
+  {
+    "key": "d9fd07ebb36b24058678",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\139994906_b5ea95adab_o.jpg",
+    "old": "a photo of animal",
+    "split": "holdout",
+    "image_sha": "85ac76f6c61c6f3798f7b19f707e79bb9c57b3c9dfc6cc2173e10a2d6aa2224a"
+  },
+  {
+    "key": "4268a17c8ebdf37499fd",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\4972066783_bf8ce9fd4e_o.jpg",
+    "old": "a photo of vegetable",
+    "split": "holdout",
+    "image_sha": "3e8e00ab3a55e3e13ed09f13b89a024446175b282595a012616dbe83ebfbfe64"
+  },
+  {
+    "key": "faec255feccdff4245f6",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\5017871533_d0730e19f2_o.jpg",
+    "old": "a photo of weapon",
+    "split": "holdout",
+    "image_sha": "f1db464a7c0d52da3f59e2c1929a60eb2ad0045e413facfede4a9f8c7697bf84"
+  },
+  {
+    "key": "54bbd4a87dfa777df9a1",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\4032405238_0ebb5ce486_o.jpg",
+    "old": "a photo of person",
+    "split": "holdout",
+    "image_sha": "5bc8a4690939d7fb38e7faf49e3979c47af42a62e30e86bfbc43b75b41ed3fe8"
+  },
+  {
+    "key": "7617708a8117a43fa632",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\4171168627_2f42818736_o.jpg",
+    "old": "a photo of friut",
+    "split": "holdout",
+    "image_sha": "94b104702d5d5e7c4423e24f3c19e5dc5a42f2e92b4994e996c039a187de8522"
+  },
+  {
+    "key": "abf57a06d29a5431d5f1",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\154893862_73a44c7c0e_o.jpg",
+    "old": "a photo of plane",
+    "split": "holdout",
+    "image_sha": "0f6f68461af7e56ab4ae4d68c33e316458ab075e16c5f5065e274e8c3a71c0aa"
+  },
+  {
+    "key": "1b1cbce137b4ad93baf8",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\21447569378_e5993b6018_o.jpg",
+    "old": "a photo of lemon",
+    "split": "holdout",
+    "image_sha": "b546187fad5b141089c415e9c767895a11c177b94f6041eab4ecc535740fd74a"
+  },
+  {
+    "key": "409ada8e5a8b162baa3f",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\5812323552_2bde208119_o.jpg",
+    "old": "a photo of helipcopter",
+    "split": "holdout",
+    "image_sha": "61197011c5139967cb3d59c867e89b0c45efc5cdc42d5cad0c3e28ff707e1ba5"
+  },
+  {
+    "key": "98409f429496ab31ab63",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\8006948020_cb5d41e426_o.jpg",
+    "old": "a photo of aircraft",
+    "split": "holdout",
+    "image_sha": "295d8b4a9113dc3d65bd119adc65603f20736e47e6c7a3c8916d2a25e1dbceca"
+  },
+  {
+    "key": "9738173ff665bf9275e1",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\3953466378_3706c60ab0_o.jpg",
+    "old": "a photo of bread from image",
+    "split": "holdout",
+    "image_sha": "f926588c5ac1e8eb9254f324a7d0d4c654aaaa0d30dbcba4acdf12b9672a8b1f"
+  },
+  {
+    "key": "c314dc46260465e59971",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\4111539786_aa6640c72c_o.jpg",
+    "old": "a photo of bird",
+    "split": "holdout",
+    "image_sha": "033008701a0f5ea341a8c13e0c006daaabd746d1161a2834a1f5c2a05d41505b"
+  },
+  {
+    "key": "93e9d516d6a2ec5bb99b",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\3346626262_4d5b636821_o.jpg",
+    "old": "a photo of fruit",
+    "split": "holdout",
+    "image_sha": "cc769b7722fd888b882a6d80212b717d940200cc58e77a5b441e2d7ed51f7a89"
+  },
+  {
+    "key": "5274dcae712e46cc1a43",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\5070013914_3ab4b05dd4_o.jpg",
+    "old": "a photo of dice",
+    "split": "holdout",
+    "image_sha": "cd18e7702161e55db442c2ea569496feaa4dc4279692885744d7d85e904b6073"
+  },
+  {
+    "key": "92b8b82a3c9331c646be",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\6386028829_1aa651598e_o.jpg",
+    "old": "a photo of dolphin",
+    "split": "holdout",
+    "image_sha": "49fa755c7de9aeee92d90a042b71dee4b90976d8814444f844198f86cd46880f"
+  },
+  {
+    "key": "f5c959f5f766d0ad8c6a",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\7704588078_3d98fbed67_o.jpg",
+    "old": "a photo of fruit",
+    "split": "holdout",
+    "image_sha": "2dc7f863c7c010535e6ab3ea52fd4b7c4c7a038df8d2437fe26095ff010304b3"
+  },
+  {
+    "key": "7d0a6cb166e9128779d9",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\1435886653_b9e31561db_o.jpg",
+    "old": "a photo of animal",
+    "split": "holdout",
+    "image_sha": "ebcb3a0905e220ca5b59ccc6c29dbb4093b5c1ccc05907f8083eec5573240d80"
+  },
+  {
+    "key": "c06abf6eb5a17f7db89c",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\15899542340_c148f6651d_o.jpg",
+    "old": "a photo of kiwi",
+    "split": "holdout",
+    "image_sha": "97d3dafeb66dad26f1743e99f52c5501db61be2f215d2c67ba791e9ad3f2e788"
+  },
+  {
+    "key": "e44cf60114647bef6b70",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\20007288014_fc2f975bfa_o.jpg",
+    "old": "a photo of animal",
+    "split": "holdout",
+    "image_sha": "365972c4f51fdfc8c2724c744594b47fbaad3de91f7e5a1a449b3f7c879f4de0"
+  },
+  {
+    "key": "0ba1c007a4fcb92cecef",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\16578464617_df1ac5e167_o.jpg",
+    "old": "a photo of something",
+    "split": "holdout",
+    "image_sha": "80c98fd4513c26943e52cc85db88675ecf2cf578e5ef702dbf07d52528ae2a42"
+  },
+  {
+    "key": "0163a2f459a6f921e923",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\3369802942_173d66c4ff_o.jpg",
+    "old": "a photo of animal",
+    "split": "holdout",
+    "image_sha": "4e7d909bfc71fe0ee3a1336c08cffa4a5d7f9a438fe84b8593f10e94a66c3967"
+  },
+  {
+    "key": "ff07b60310c1695bb3e3",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\3634015608_bf2e276710_o.jpg",
+    "old": "a photo of fruit",
+    "split": "holdout",
+    "image_sha": "b016703dd5bfd8a52a1c03be084fb246aae660bf20bf5c7c008ef75068811846"
+  },
+  {
+    "key": "4001f565eae91f9e5dca",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\11285673_cb5e242171_o.jpg",
+    "old": "a photo of cup",
+    "split": "holdout",
+    "image_sha": "6eb0e27e24aa03c74f2c9c06fc96546118e9b4800da4f48a8498f053bcff5c9c"
+  },
+  {
+    "key": "803a9a60e71e0c22179e",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\3120458646_0585b01f3d_o.jpg",
+    "old": "a photo of bread",
+    "split": "holdout",
+    "image_sha": "9a82074eb63ba1e27705112f3b5075e2ffade0d0439778ed2e39ce3977e74c0a"
+  },
+  {
+    "key": "b0d16b2af6e365710a8e",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\2199050997_70181841df_o.jpg",
+    "old": "a photo of animal",
+    "split": "holdout",
+    "image_sha": "7f6101ef13b477423b7b06af07a74525bae6ea95b6112545fdfb09709a954018"
+  },
+  {
+    "key": "1bb558dbf56740a5453c",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\2471138966_0611b8f078_o.jpg",
+    "old": "a photo of coffee cup",
+    "split": "holdout",
+    "image_sha": "3cfe106ff1c2d31009c3d0e7bdf32f0252f0410a03e59e208cb8c5f1c52a253c"
+  },
+  {
+    "key": "226f04dc67e479392a0c",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\15796819179_18daa4aa5a_o.jpg",
+    "old": "a photo of bread",
+    "split": "holdout",
+    "image_sha": "23f9195435b270d980961e117756c7a2fd418b1de09b09126b893f4b8982aa75"
+  },
+  {
+    "key": "5bd787e22e3a7e968a14",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\6302186_f84314c963_o.jpg",
+    "old": "a photo of animal",
+    "split": "holdout",
+    "image_sha": "9a08683a180eff5e5318ec259bfcb2b8ab3544bb258608417d66723dcd5f9e8b"
+  },
+  {
+    "key": "868fcc428e2eb7212b57",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\5653242957_ee17f662a2_o.jpg",
+    "old": "a photo of animal",
+    "split": "holdout",
+    "image_sha": "3d9901fee8142523f400b2280a2bbb6a1649bb3ee97ae8b4268edb3c5b1a349f"
+  },
+  {
+    "key": "da5e20c61e6f5935664d",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\6244642668_4eaab69b4e_o.jpg",
+    "old": "a photo of deer sculpture",
+    "split": "holdout",
+    "image_sha": "895d9fb2379dd1dc8b99b66ff7d03384a1109266a1d617c6e984de26ebafe791"
+  },
+  {
+    "key": "38cbc4bda1fd8921d578",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\4233793154_e6301601ba_o.jpg",
+    "old": "a photo of clock",
+    "split": "holdout",
+    "image_sha": "9ad55503752e4937aec8f914e5475899e707994cdd2ae8b2770cf0ef621a8a15"
+  },
+  {
+    "key": "8586ea524420fec0e42d",
+    "image": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\9269341148_c7483fc994_o.jpg",
+    "old": "a photo of bird",
+    "split": "holdout",
+    "image_sha": "f80ec6f489efa4db6adc3214b665bfdef9d1bccee710269daf4909ffa032ba1a"
+  }
+]

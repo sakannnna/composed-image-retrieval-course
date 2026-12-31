@@ -1,0 +1,5364 @@
+{
+  "source_table": "https://huggingface.co/datasets/amitakamath2/whatsup/resolve/6b031aa79f1b104a5af284bbca5cac4bbc04b7c1/data/train-00000-of-00001.parquet",
+  "sha256": "e1559335175aeda746bff788313032a0cd56f317be6fc8803ca6f32ec1652604",
+  "source_labels": "https://huggingface.co/datasets/amitakamath2/whatsup_vlms/resolve/373b38706ec0f20a2506f61d6e7cae92aa89da31/test.json",
+  "label_sha256": "01d82cd7d48265200dd2b4d27626cd199faada75e93afcaddda66a8d14951689",
+  "photos": [
+    {
+      "file": "apple_left_of_armchair.jpeg",
+      "subject": "apple",
+      "relation": "left_of",
+      "anchor": "armchair",
+      "caption": "A apple to the left of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "16b788895b0f6cc1b81de0dedb78b2a0df1a8ef7c75929204c7fc2a6a6bf764a"
+    },
+    {
+      "file": "apple_on_armchair.jpeg",
+      "subject": "apple",
+      "relation": "on",
+      "anchor": "armchair",
+      "caption": "A apple on a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "e4434630a2ad57269b914dfe8d41a513e65099fc307827cfc5bcaa3756b310fd"
+    },
+    {
+      "file": "apple_right_of_armchair.jpeg",
+      "subject": "apple",
+      "relation": "right_of",
+      "anchor": "armchair",
+      "caption": "A apple to the right of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "3e3474d7254c590caef6d1f43c745840bffb37ab89a6870ec08bf789387471bd"
+    },
+    {
+      "file": "apple_under_armchair.jpeg",
+      "subject": "apple",
+      "relation": "under",
+      "anchor": "armchair",
+      "caption": "A apple under a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "150ad3080eb1d2aafc5e0163d9979875e6c8ba8429a798267d5183f194afaa60"
+    },
+    {
+      "file": "ball-of-yarn_left_of_chair.jpeg",
+      "subject": "ball-of-yarn",
+      "relation": "left_of",
+      "anchor": "chair",
+      "caption": "A ball of yarn to the left of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "c5be3df4920db36b7d2a3761c43924493d944c105d3b2667f7f9a4f4f287238c"
+    },
+    {
+      "file": "ball-of-yarn_left_of_table.jpeg",
+      "subject": "ball-of-yarn",
+      "relation": "left_of",
+      "anchor": "table",
+      "caption": "A ball of yarn to the left of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "3a1ed08c6c1964acbe0a2acb8352b392a9d3c74041e6a122d282d6ff6b50e7d0"
+    },
+    {
+      "file": "ball-of-yarn_on_chair.jpeg",
+      "subject": "ball-of-yarn",
+      "relation": "on",
+      "anchor": "chair",
+      "caption": "A ball of yarn on a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "475b03b16b9b7909d6c096f38143bcdcc0689d16f289bce242807133a49f0b66"
+    },
+    {
+      "file": "ball-of-yarn_on_table.jpeg",
+      "subject": "ball-of-yarn",
+      "relation": "on",
+      "anchor": "table",
+      "caption": "A ball of yarn on a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "985115b2eb480f9656578c25d19a0301f1f008881f586bbd6aa5d3a9fad7f831"
+    },
+    {
+      "file": "ball-of-yarn_right_of_chair.jpeg",
+      "subject": "ball-of-yarn",
+      "relation": "right_of",
+      "anchor": "chair",
+      "caption": "A ball of yarn to the right of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "36222d0120cba4601a6d1bdd1bf45d303fa552e45f07e1c00a98d6bd7102aa65"
+    },
+    {
+      "file": "ball-of-yarn_right_of_table.jpeg",
+      "subject": "ball-of-yarn",
+      "relation": "right_of",
+      "anchor": "table",
+      "caption": "A ball of yarn to the right of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "267ac67430814c137fee953b9762683955f149da38893e09a1d66303fa72b8ed"
+    },
+    {
+      "file": "ball-of-yarn_under_chair.jpeg",
+      "subject": "ball-of-yarn",
+      "relation": "under",
+      "anchor": "chair",
+      "caption": "A ball of yarn under a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "305f0bfd59f56298e8aec3da831232d7f8532a8576d5c7db2cabdea6f49a541a"
+    },
+    {
+      "file": "ball-of-yarn_under_table.jpeg",
+      "subject": "ball-of-yarn",
+      "relation": "under",
+      "anchor": "table",
+      "caption": "A ball of yarn under a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "f13b5b76280ac427a9c6422225d33dccc11207e866ab446183a161da880ec43f"
+    },
+    {
+      "file": "banana_left_of_chair.jpeg",
+      "subject": "banana",
+      "relation": "left_of",
+      "anchor": "chair",
+      "caption": "A banana to the left of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "8aebdb94f37dcdeeba0e696f2e555dec9461237d3b75f295ab4903478dd50c8b"
+    },
+    {
+      "file": "banana_left_of_table.jpeg",
+      "subject": "banana",
+      "relation": "left_of",
+      "anchor": "table",
+      "caption": "A banana to the left of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "cb43387611204fb9df938a3ea0433aa2ae91be70444ddd1555bb0172dff91f82"
+    },
+    {
+      "file": "banana_on_chair.jpeg",
+      "subject": "banana",
+      "relation": "on",
+      "anchor": "chair",
+      "caption": "A banana on a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "cdecc3a2b7bcdbd93e0ccd1cdb80f8ca89a41c16f72797879bf637c91193b098"
+    },
+    {
+      "file": "banana_on_table.jpeg",
+      "subject": "banana",
+      "relation": "on",
+      "anchor": "table",
+      "caption": "A banana on a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "b0d41736a95bfeb48c2fdc0c2fd9cdd4f3c93a340c497914bd6f34409dcc9aab"
+    },
+    {
+      "file": "banana_right_of_chair.jpeg",
+      "subject": "banana",
+      "relation": "right_of",
+      "anchor": "chair",
+      "caption": "A banana to the right of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "382214188e94d28bd61550a4b9ea4aa804e37a0554b0cac2e47a7e877396e0bd"
+    },
+    {
+      "file": "banana_right_of_table.jpeg",
+      "subject": "banana",
+      "relation": "right_of",
+      "anchor": "table",
+      "caption": "A banana to the right of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "a5ff249b46317c33804894a98c71437989b00401cffa7497b27811c928b6de65"
+    },
+    {
+      "file": "banana_under_chair.jpeg",
+      "subject": "banana",
+      "relation": "under",
+      "anchor": "chair",
+      "caption": "A banana under a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "bf5b57525344cdd2f715a4681ceea0284952f5abb5e9715b771396f8c53a865c"
+    },
+    {
+      "file": "banana_under_table.jpeg",
+      "subject": "banana",
+      "relation": "under",
+      "anchor": "table",
+      "caption": "A banana under a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "f0425b8c74fb0241c1769f415240abea273e0937afaa18bc3ecae2bde702b020"
+    },
+    {
+      "file": "banjo_left_of_armchair.jpeg",
+      "subject": "banjo",
+      "relation": "left_of",
+      "anchor": "armchair",
+      "caption": "A banjo to the left of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "8b8cdb6729a34b1fdc33efc34bb0ae46fc235c7cdb5daa3c285edf82d9f5181c"
+    },
+    {
+      "file": "banjo_on_armchair.jpeg",
+      "subject": "banjo",
+      "relation": "on",
+      "anchor": "armchair",
+      "caption": "A banjo on a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "9478e0f24fc8560df4cf65d0baab607856b99d5402a58235e778d4d6ccacf0fa"
+    },
+    {
+      "file": "banjo_right_of_armchair.jpeg",
+      "subject": "banjo",
+      "relation": "right_of",
+      "anchor": "armchair",
+      "caption": "A banjo to the right of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "da69644146083af6d487ca67808c256baf38c51f03913b22f14d57c8c5f504db"
+    },
+    {
+      "file": "banjo_under_armchair.jpeg",
+      "subject": "banjo",
+      "relation": "under",
+      "anchor": "armchair",
+      "caption": "A banjo under a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "3bd41140046f2115ffd8862c98042ed3dbc580dff69a1477679bb9f505308fd7"
+    },
+    {
+      "file": "beer-bottle_left_of_armchair.jpeg",
+      "subject": "beer-bottle",
+      "relation": "left_of",
+      "anchor": "armchair",
+      "caption": "A beer bottle to the left of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "ad8cbd0bdc8f13dce0766b8fb2233f953447b989ae30d94fbb10daaf917a0e48"
+    },
+    {
+      "file": "beer-bottle_left_of_chair.jpeg",
+      "subject": "beer-bottle",
+      "relation": "left_of",
+      "anchor": "chair",
+      "caption": "A beer bottle to the left of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "8eb779f48f462843bfaee73ffafdc49283487141f08db549923d8e10e3e97c44"
+    },
+    {
+      "file": "beer-bottle_on_armchair.jpeg",
+      "subject": "beer-bottle",
+      "relation": "on",
+      "anchor": "armchair",
+      "caption": "A beer bottle on a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "67807a586a0f425e79e087feef685b0ee1fc26eb12e12876cccb8f31725923c0"
+    },
+    {
+      "file": "beer-bottle_on_chair.jpeg",
+      "subject": "beer-bottle",
+      "relation": "on",
+      "anchor": "chair",
+      "caption": "A beer bottle on a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "7dfc039e42a4e0bb5b91acfefa9bdc8d75bcf1fd8163247e001b389e5493da48"
+    },
+    {
+      "file": "beer-bottle_right_of_armchair.jpeg",
+      "subject": "beer-bottle",
+      "relation": "right_of",
+      "anchor": "armchair",
+      "caption": "A beer bottle to the right of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "26069e03891efbccc6df3f44dc512a3d24464a0c998b6a67e9cca61634e4badc"
+    },
+    {
+      "file": "beer-bottle_right_of_chair.jpeg",
+      "subject": "beer-bottle",
+      "relation": "right_of",
+      "anchor": "chair",
+      "caption": "A beer bottle to the right of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "23511e20e81e76e5ae225bbc26ebe8a1ff321a660179b01e006e928f146aa78b"
+    },
+    {
+      "file": "beer-bottle_under_armchair.jpeg",
+      "subject": "beer-bottle",
+      "relation": "under",
+      "anchor": "armchair",
+      "caption": "A beer bottle under a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "fed2987e9713c2caf21a76fa4fc56cb2c649e646c44547b0d944b7834ee30d33"
+    },
+    {
+      "file": "beer-bottle_under_chair.jpeg",
+      "subject": "beer-bottle",
+      "relation": "under",
+      "anchor": "chair",
+      "caption": "A beer bottle under a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "f75d3448b9beaf76fc1972887e1619db1437da2446d08f80b06522ba8c49d8e9"
+    },
+    {
+      "file": "blanket_left_of_chair.jpeg",
+      "subject": "blanket",
+      "relation": "left_of",
+      "anchor": "chair",
+      "caption": "A blanket to the left of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "4497c9b81cd7d7823a84707d6248eb2d5403b5b94e323d866b4c8d647c4e392b"
+    },
+    {
+      "file": "blanket_on_chair.jpeg",
+      "subject": "blanket",
+      "relation": "on",
+      "anchor": "chair",
+      "caption": "A blanket on a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "c757e4c175020a12b15a12ef9771e524e1decd683cd5f02f49129ecc7b0172e1"
+    },
+    {
+      "file": "blanket_right_of_chair.jpeg",
+      "subject": "blanket",
+      "relation": "right_of",
+      "anchor": "chair",
+      "caption": "A blanket to the right of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "2bc774296ce836e27903ef0bf7b790350904555aedffba3f9d02294a925159f8"
+    },
+    {
+      "file": "blanket_under_chair.jpeg",
+      "subject": "blanket",
+      "relation": "under",
+      "anchor": "chair",
+      "caption": "A blanket under a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "58ae4a944b1c05959f84e2bb3820a25fba9afbb93e8c6dbf2f433cb3dd702bd2"
+    },
+    {
+      "file": "book_left_of_armchair.jpeg",
+      "subject": "book",
+      "relation": "left_of",
+      "anchor": "armchair",
+      "caption": "A book to the left of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "b5f4f71fa72304893b71023ed129ae793410b3921ada7705caee3fd7a1838e12"
+    },
+    {
+      "file": "book_left_of_chair.jpeg",
+      "subject": "book",
+      "relation": "left_of",
+      "anchor": "chair",
+      "caption": "A book to the left of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "947de4234ac066e44283ab2ab54528b72cb8cfe4901129a18fa2d724050ec65d"
+    },
+    {
+      "file": "book_left_of_table.jpeg",
+      "subject": "book",
+      "relation": "left_of",
+      "anchor": "table",
+      "caption": "A book to the left of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "555d4de8c4328d7fc0fd68b9ef5ed71aa2230cb31d2b29934204875382e59eaf"
+    },
+    {
+      "file": "book_on_armchair.jpeg",
+      "subject": "book",
+      "relation": "on",
+      "anchor": "armchair",
+      "caption": "A book on a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "0295af24b8741f8c1de0a600d5f836767ebe978e59a1f4a85e8ca28107cdaffb"
+    },
+    {
+      "file": "book_on_chair.jpeg",
+      "subject": "book",
+      "relation": "on",
+      "anchor": "chair",
+      "caption": "A book on a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "e5935ec386a8bdffab394736c03a14ef0caa1670306a68626fa2b634f30f5da3"
+    },
+    {
+      "file": "book_on_table.jpeg",
+      "subject": "book",
+      "relation": "on",
+      "anchor": "table",
+      "caption": "A book on a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "10ab3c94ffb13bf075e575c4e85a6efc42b3128ee340e041d35d2bfc558848a0"
+    },
+    {
+      "file": "book_right_of_armchair.jpeg",
+      "subject": "book",
+      "relation": "right_of",
+      "anchor": "armchair",
+      "caption": "A book to the right of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "38a9ff688c99835c1d6fc331d40409a8ef0bd25e4f76551dc96fc1bcd4596cf3"
+    },
+    {
+      "file": "book_right_of_chair.jpeg",
+      "subject": "book",
+      "relation": "right_of",
+      "anchor": "chair",
+      "caption": "A book to the right of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "438f3786a0956356498bead757f16a2c681d3d45f66b2d2dac618f8871be3c19"
+    },
+    {
+      "file": "book_right_of_table.jpeg",
+      "subject": "book",
+      "relation": "right_of",
+      "anchor": "table",
+      "caption": "A book to the right of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "c73fa9aa3aacd91f7aa35df40e9cce06c5cb7985f017d0b9f53226b01691ec1f"
+    },
+    {
+      "file": "book_under_armchair.jpeg",
+      "subject": "book",
+      "relation": "under",
+      "anchor": "armchair",
+      "caption": "A book under a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "cb3f66410172955eb7148cc2bbf8ff37756099eb79187497fe2b1ed641c24f13"
+    },
+    {
+      "file": "book_under_chair.jpeg",
+      "subject": "book",
+      "relation": "under",
+      "anchor": "chair",
+      "caption": "A book under a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "9e47e97c43def790cfd2fec7a95d4b142c76b5d03f9d04e2a52d8ffd8c49965f"
+    },
+    {
+      "file": "book_under_table.jpeg",
+      "subject": "book",
+      "relation": "under",
+      "anchor": "table",
+      "caption": "A book under a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "83f30159b796db80466e08976bdfa0fca923f49528b9d552a97227da964b3f61"
+    },
+    {
+      "file": "bottle-of-mustard_left_of_chair.jpeg",
+      "subject": "bottle-of-mustard",
+      "relation": "left_of",
+      "anchor": "chair",
+      "caption": "A bottle of mustard to the left of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "821049fb67b759c7b263ce7b77b93d4e3deefd5ad5adb75f9be44433f4e0986c"
+    },
+    {
+      "file": "bottle-of-mustard_on_chair.jpeg",
+      "subject": "bottle-of-mustard",
+      "relation": "on",
+      "anchor": "chair",
+      "caption": "A bottle of mustard on a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "4204f6b57f859c049845b075bede07ab0ef86c896e194800be094127d13a79d3"
+    },
+    {
+      "file": "bottle-of-mustard_right_of_chair.jpeg",
+      "subject": "bottle-of-mustard",
+      "relation": "right_of",
+      "anchor": "chair",
+      "caption": "A bottle of mustard to the right of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "dd3950f080f232171bc45640f59deafca135fa083d692168fd5dd0f0d695aefa"
+    },
+    {
+      "file": "bottle-of-mustard_under_chair.jpeg",
+      "subject": "bottle-of-mustard",
+      "relation": "under",
+      "anchor": "chair",
+      "caption": "A bottle of mustard under a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "ab92f21c9ad85e803a5dc14429663c6ebf91aacd93768304c2a59a0eeffbc14a"
+    },
+    {
+      "file": "bottle-of-orange-juice_left_of_chair.jpeg",
+      "subject": "bottle-of-orange-juice",
+      "relation": "left_of",
+      "anchor": "chair",
+      "caption": "A bottle of orange juice to the left of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "7a58b85421c21d6b91dddb6e9b07a36879f4cddfbe4ae1e45433c6f3cec7a399"
+    },
+    {
+      "file": "bottle-of-orange-juice_on_chair.jpeg",
+      "subject": "bottle-of-orange-juice",
+      "relation": "on",
+      "anchor": "chair",
+      "caption": "A bottle of orange juice on a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "42515ca3453b36a403e1658f56b16c8423435e06d8a757f4dd8c25b70e18f65f"
+    },
+    {
+      "file": "bottle-of-orange-juice_right_of_chair.jpeg",
+      "subject": "bottle-of-orange-juice",
+      "relation": "right_of",
+      "anchor": "chair",
+      "caption": "A bottle of orange juice to the right of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "17872ee9ddd0e262b51a9dd3089ef2315119dc3d8365e647321c6e9f44987046"
+    },
+    {
+      "file": "bottle-of-orange-juice_under_chair.jpeg",
+      "subject": "bottle-of-orange-juice",
+      "relation": "under",
+      "anchor": "chair",
+      "caption": "A bottle of orange juice under a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "32f795710238ca3da3aeba116e2ef75013a133ad71576e80d9596a0531e454a3"
+    },
+    {
+      "file": "bottle_left_of_armchair.jpeg",
+      "subject": "bottle",
+      "relation": "left_of",
+      "anchor": "armchair",
+      "caption": "A bottle to the left of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "a8fff52f86ec6bf1c22e09bb3d920725bad80b224843e70456b6fee6256e5420"
+    },
+    {
+      "file": "bottle_left_of_chair.jpeg",
+      "subject": "bottle",
+      "relation": "left_of",
+      "anchor": "chair",
+      "caption": "A bottle to the left of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "bcc2d3c05380dc636284221e13feb9221262a1124839af52f46feb6cedaebf1a"
+    },
+    {
+      "file": "bottle_left_of_table.jpeg",
+      "subject": "bottle",
+      "relation": "left_of",
+      "anchor": "table",
+      "caption": "A bottle to the left of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "3135e6defcc33808daaa06895385824a62d8f9a7be91248cd7025f9980179d9e"
+    },
+    {
+      "file": "bottle_on_armchair.jpeg",
+      "subject": "bottle",
+      "relation": "on",
+      "anchor": "armchair",
+      "caption": "A bottle on a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "30390845163959047ceb92d64bc34e4d6d39bfd30f1a4a4f02d31f5ff2f44af9"
+    },
+    {
+      "file": "bottle_on_chair.jpeg",
+      "subject": "bottle",
+      "relation": "on",
+      "anchor": "chair",
+      "caption": "A bottle on a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "89d19d9f02fe85fddfe6e9bf5cd8b6322d9527948c0211b8b083d0aedcd2eddc"
+    },
+    {
+      "file": "bottle_on_table.jpeg",
+      "subject": "bottle",
+      "relation": "on",
+      "anchor": "table",
+      "caption": "A bottle on a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "aed3f39e2285f9d680af30612dbc4b016485b5c7a107a58032137325f3f15112"
+    },
+    {
+      "file": "bottle_right_of_armchair.jpeg",
+      "subject": "bottle",
+      "relation": "right_of",
+      "anchor": "armchair",
+      "caption": "A bottle to the right of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "0676cb569e12cd38e6fa526cb10569344bcc7874a02cf69d8c999796cd627016"
+    },
+    {
+      "file": "bottle_right_of_chair.jpeg",
+      "subject": "bottle",
+      "relation": "right_of",
+      "anchor": "chair",
+      "caption": "A bottle to the right of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "cacf4a1f65fdd4a18815f7c74b82de9b52324349c21d91e5aeca797a5383fcc5"
+    },
+    {
+      "file": "bottle_right_of_table.jpeg",
+      "subject": "bottle",
+      "relation": "right_of",
+      "anchor": "table",
+      "caption": "A bottle to the right of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "6585497ec4880c5328b05698285213759cf92e0de48ec2705701d683cdb08797"
+    },
+    {
+      "file": "bottle_under_armchair.jpeg",
+      "subject": "bottle",
+      "relation": "under",
+      "anchor": "armchair",
+      "caption": "A bottle under a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "9138813b7226ec960f5a22aa0ec155bb6358de3fded8c2f31ce59dd6596dae76"
+    },
+    {
+      "file": "bottle_under_chair.jpeg",
+      "subject": "bottle",
+      "relation": "under",
+      "anchor": "chair",
+      "caption": "A bottle under a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "80202486d1c2cde031ae55440afc58adf422413385f4ae5c49acb6409d03ed1a"
+    },
+    {
+      "file": "bottle_under_table.jpeg",
+      "subject": "bottle",
+      "relation": "under",
+      "anchor": "table",
+      "caption": "A bottle under a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "a564293cd1f5c480d028f855427dcb470c6793570d33b2eea98e1105c822cde0"
+    },
+    {
+      "file": "bowl_left_of_armchair.jpeg",
+      "subject": "bowl",
+      "relation": "left_of",
+      "anchor": "armchair",
+      "caption": "A bowl to the left of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "f0a66cee4d66c53d8e52efedd77c6b6a4592fc63828de7ca74ebf5ceb7adb2a3"
+    },
+    {
+      "file": "bowl_left_of_chair.jpeg",
+      "subject": "bowl",
+      "relation": "left_of",
+      "anchor": "chair",
+      "caption": "A bowl to the left of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "90e6929ca5939b4fa757041f8c595ef20000e11103d448bbc7c575ba96b668b8"
+    },
+    {
+      "file": "bowl_left_of_table.jpeg",
+      "subject": "bowl",
+      "relation": "left_of",
+      "anchor": "table",
+      "caption": "A bowl to the left of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "48b75765d352ab4abef063fc1e0802d21e97c5b832b6f5983c98a53b1700403f"
+    },
+    {
+      "file": "bowl_on_armchair.jpeg",
+      "subject": "bowl",
+      "relation": "on",
+      "anchor": "armchair",
+      "caption": "A bowl on a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "156e50ed9df7698c840f26bc67f4e8515218a0ee555f3f1a0b29431d57b118d0"
+    },
+    {
+      "file": "bowl_on_chair.jpeg",
+      "subject": "bowl",
+      "relation": "on",
+      "anchor": "chair",
+      "caption": "A bowl on a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "f8c505386f32bd48405da3e753cc098484b6709ff1049ded99413ed884273127"
+    },
+    {
+      "file": "bowl_on_table.jpeg",
+      "subject": "bowl",
+      "relation": "on",
+      "anchor": "table",
+      "caption": "A bowl on a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "57acc9695a0af0e12622439d83ec9c1f0ff9ce91425ef6a8df0e2043ec69277f"
+    },
+    {
+      "file": "bowl_right_of_armchair.jpeg",
+      "subject": "bowl",
+      "relation": "right_of",
+      "anchor": "armchair",
+      "caption": "A bowl to the right of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "cc81e0078fe8326673ac574d3593ea0ec3b9e076981eadb5530bdc429c66ba30"
+    },
+    {
+      "file": "bowl_right_of_chair.jpeg",
+      "subject": "bowl",
+      "relation": "right_of",
+      "anchor": "chair",
+      "caption": "A bowl to the right of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "4d8169b77c16cb5a6a68a143cdc99d1df08c099c4851159734ac6c8aa2bb4077"
+    },
+    {
+      "file": "bowl_right_of_table.jpeg",
+      "subject": "bowl",
+      "relation": "right_of",
+      "anchor": "table",
+      "caption": "A bowl to the right of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "a816caac8812b6f8c8cdca3c7bfda40bce6e9248d72fa6dd1057dd06938ccf63"
+    },
+    {
+      "file": "bowl_under_armchair.jpeg",
+      "subject": "bowl",
+      "relation": "under",
+      "anchor": "armchair",
+      "caption": "A bowl under a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "c1a4311419fdb7a41d428e6312ec641e2c0960e1b730a698a34deae7ff7ef04f"
+    },
+    {
+      "file": "bowl_under_chair.jpeg",
+      "subject": "bowl",
+      "relation": "under",
+      "anchor": "chair",
+      "caption": "A bowl under a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "eef8604943a1b74e4a4a1e0c8603f7d02e6909a2c90c89d147dbaec8110b26ee"
+    },
+    {
+      "file": "bowl_under_table.jpeg",
+      "subject": "bowl",
+      "relation": "under",
+      "anchor": "table",
+      "caption": "A bowl under a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "2c28b942c9652e88d81ec6ea29de12ee4273756c9972736ce27864f811dc164b"
+    },
+    {
+      "file": "box_left_of_chair.jpeg",
+      "subject": "box",
+      "relation": "left_of",
+      "anchor": "chair",
+      "caption": "A box to the left of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "c12ab99d0597dff0b171fa05f76e82283fb5aab78c79fd0b7d2efa52a684ae40"
+    },
+    {
+      "file": "box_on_chair.jpeg",
+      "subject": "box",
+      "relation": "on",
+      "anchor": "chair",
+      "caption": "A box on a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "eccce6d15d05f75c01cf3a366935c5f69b8a67790abdc61c6a6c3341cd09ed9e"
+    },
+    {
+      "file": "box_right_of_chair.jpeg",
+      "subject": "box",
+      "relation": "right_of",
+      "anchor": "chair",
+      "caption": "A box to the right of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "4792558b78f968927e1deb31e66bd716136658fa62cfd3182a32f08f5f522ebf"
+    },
+    {
+      "file": "box_under_chair.jpeg",
+      "subject": "box",
+      "relation": "under",
+      "anchor": "chair",
+      "caption": "A box under a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "f785479b2c232328ed6ae6dcdf66c34b102fd7e0f0367233e1a96616425fc743"
+    },
+    {
+      "file": "bread_left_of_armchair.jpeg",
+      "subject": "bread",
+      "relation": "left_of",
+      "anchor": "armchair",
+      "caption": "A bread to the left of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "d2a9468f69feae46ac3d6e658d872373af0c89353de8bcffd2907bdda6bf0a95"
+    },
+    {
+      "file": "bread_on_armchair.jpeg",
+      "subject": "bread",
+      "relation": "on",
+      "anchor": "armchair",
+      "caption": "A bread on a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "48b2f825128e6c32f14844ad1d966c4e6486ee96f642b3ad5f958e0897b8d604"
+    },
+    {
+      "file": "bread_right_of_armchair.jpeg",
+      "subject": "bread",
+      "relation": "right_of",
+      "anchor": "armchair",
+      "caption": "A bread to the right of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "e2cf6625809d25e5c0cb6e809ee11afa52c70f264d415b52a111897d6ff94bec"
+    },
+    {
+      "file": "bread_under_armchair.jpeg",
+      "subject": "bread",
+      "relation": "under",
+      "anchor": "armchair",
+      "caption": "A bread under a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "d0f528248326e2193386d284da2ddb188b8f8baac6c899a950947cc7f5798b9e"
+    },
+    {
+      "file": "can_left_of_armchair.jpeg",
+      "subject": "can",
+      "relation": "left_of",
+      "anchor": "armchair",
+      "caption": "A can to the left of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "b9bf7f56b19f310765fe1e3d6cbd8661c0a055ebf1f79d36561ca2e193df0d4f"
+    },
+    {
+      "file": "can_left_of_chair.jpeg",
+      "subject": "can",
+      "relation": "left_of",
+      "anchor": "chair",
+      "caption": "A can to the left of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "0fdf98731516ab304cf9f658f55ac2bc1655d72b8d0b3897aef33ce126ebe10b"
+    },
+    {
+      "file": "can_on_armchair.jpeg",
+      "subject": "can",
+      "relation": "on",
+      "anchor": "armchair",
+      "caption": "A can on a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "bdaba2f8e24ad32c79ae3c2f221f838a42e0cfe0494aa182451ee99109ae59ba"
+    },
+    {
+      "file": "can_on_chair.jpeg",
+      "subject": "can",
+      "relation": "on",
+      "anchor": "chair",
+      "caption": "A can on a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "5a768880acbab4b65914271f92f729ddb8bc7a5b633fd532956c54506c849272"
+    },
+    {
+      "file": "can_right_of_armchair.jpeg",
+      "subject": "can",
+      "relation": "right_of",
+      "anchor": "armchair",
+      "caption": "A can to the right of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "a6911761f9b0c39530276ebd37937b5e49a3d958812214521793368f31cb01c4"
+    },
+    {
+      "file": "can_right_of_chair.jpeg",
+      "subject": "can",
+      "relation": "right_of",
+      "anchor": "chair",
+      "caption": "A can to the right of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "b3485b530aa6e74f3d5bf4c9b7ee33026ad6dfd46e4a1981253bd65922b34a50"
+    },
+    {
+      "file": "can_under_armchair.jpeg",
+      "subject": "can",
+      "relation": "under",
+      "anchor": "armchair",
+      "caption": "A can under a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "22c1fa3ef29b3efe3d580f5922f65d2b66117ca5390d05e4df25dd4d77373479"
+    },
+    {
+      "file": "can_under_chair.jpeg",
+      "subject": "can",
+      "relation": "under",
+      "anchor": "chair",
+      "caption": "A can under a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "721331fa9abe833bc9353d40b914ca40f3715aab3df0945878b3387a95d247df"
+    },
+    {
+      "file": "cap_left_of_armchair.jpeg",
+      "subject": "cap",
+      "relation": "left_of",
+      "anchor": "armchair",
+      "caption": "A cap to the left of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "1e0ca44caa1755f0f9f6a82b7f59021d0401901e35ac765e547ff547ac88e92f"
+    },
+    {
+      "file": "cap_left_of_chair.jpeg",
+      "subject": "cap",
+      "relation": "left_of",
+      "anchor": "chair",
+      "caption": "A cap to the left of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "24e747bbd28e190f3b09fa282a6988ded0ef0d2a96bf29b2aaeb5623801b882e"
+    },
+    {
+      "file": "cap_left_of_table.jpeg",
+      "subject": "cap",
+      "relation": "left_of",
+      "anchor": "table",
+      "caption": "A cap to the left of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "6cf63d4090abbae33b5953bc16c907f790d39beb42174af78e1547f867b81204"
+    },
+    {
+      "file": "cap_on_armchair.jpeg",
+      "subject": "cap",
+      "relation": "on",
+      "anchor": "armchair",
+      "caption": "A cap on a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "8d240e5387003d69d553355ac9c7868f334f0b452c2ce12a45ab1018181e956f"
+    },
+    {
+      "file": "cap_on_chair.jpeg",
+      "subject": "cap",
+      "relation": "on",
+      "anchor": "chair",
+      "caption": "A cap on a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "244deca76924376a2d38e15ead4c6fbda28ea54bb86801e892ae3f3888dc43b8"
+    },
+    {
+      "file": "cap_on_table.jpeg",
+      "subject": "cap",
+      "relation": "on",
+      "anchor": "table",
+      "caption": "A cap on a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "d7179fddf34c1ae40cb11147f85fd0b58e9a19498f31c5de35fec67293b39883"
+    },
+    {
+      "file": "cap_right_of_armchair.jpeg",
+      "subject": "cap",
+      "relation": "right_of",
+      "anchor": "armchair",
+      "caption": "A cap to the right of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "89d76504b40534c653cbee1f834ece768b58bee0599ce21d25cd66a10a7f54c3"
+    },
+    {
+      "file": "cap_right_of_chair.jpeg",
+      "subject": "cap",
+      "relation": "right_of",
+      "anchor": "chair",
+      "caption": "A cap to the right of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "ed7099df3e0d2cb75d38d461435ae0ee8ef8b1f8de1e69c1ad6e5e13fba6e410"
+    },
+    {
+      "file": "cap_right_of_table.jpeg",
+      "subject": "cap",
+      "relation": "right_of",
+      "anchor": "table",
+      "caption": "A cap to the right of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "e27df1ded0b5fbd4ba3e8925ce5e55dd4855c3bd3a5f963a068c6eb2a1bdea18"
+    },
+    {
+      "file": "cap_under_armchair.jpeg",
+      "subject": "cap",
+      "relation": "under",
+      "anchor": "armchair",
+      "caption": "A cap under a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "0155d990fdb02eb18170a8451a73c4131051f42be8370e3abaad3cf40ad2cfc9"
+    },
+    {
+      "file": "cap_under_chair.jpeg",
+      "subject": "cap",
+      "relation": "under",
+      "anchor": "chair",
+      "caption": "A cap under a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "498e674dc7dfbcd58bbbda1bc200c7355b5b7b48a111ad21003aa40405c9de8b"
+    },
+    {
+      "file": "cap_under_table.jpeg",
+      "subject": "cap",
+      "relation": "under",
+      "anchor": "table",
+      "caption": "A cap under a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "a8ad609c3963c10d5c4a2b27397d289ada2098bdb376d1eecf3f10bd3048e633"
+    },
+    {
+      "file": "cup_left_of_armchair.jpeg",
+      "subject": "cup",
+      "relation": "left_of",
+      "anchor": "armchair",
+      "caption": "A cup to the left of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "4bc15688d1f094230cdc399ad907a1db5761a9d71a188e791d88491f72b9d13d"
+    },
+    {
+      "file": "cup_left_of_chair.jpeg",
+      "subject": "cup",
+      "relation": "left_of",
+      "anchor": "chair",
+      "caption": "A cup to the left of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "dcbc7e25b65f94c6fc81ddcfd8790ca9d02a13293066b86cc78db7b1877d4688"
+    },
+    {
+      "file": "cup_left_of_table.jpeg",
+      "subject": "cup",
+      "relation": "left_of",
+      "anchor": "table",
+      "caption": "A cup to the left of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "9d053d374c51e5324e1c43f6d018dfb8b2ee1e75494388d80ec6f627bebceec0"
+    },
+    {
+      "file": "cup_on_armchair.jpeg",
+      "subject": "cup",
+      "relation": "on",
+      "anchor": "armchair",
+      "caption": "A cup on a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "3784ffc1f401191199d9b7804a88865a2abbdedeb8ad909261f04cd06ab27ac6"
+    },
+    {
+      "file": "cup_on_chair.jpeg",
+      "subject": "cup",
+      "relation": "on",
+      "anchor": "chair",
+      "caption": "A cup on a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "cd94019fc476cfe262288735ac1443858305ec91d19956aace6ddcd3d890ade7"
+    },
+    {
+      "file": "cup_on_table.jpeg",
+      "subject": "cup",
+      "relation": "on",
+      "anchor": "table",
+      "caption": "A cup on a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "2db8af28b78596607452709e4603bdf995c3c55b3d478e53d0596c8328b8a96e"
+    },
+    {
+      "file": "cup_right_of_armchair.jpeg",
+      "subject": "cup",
+      "relation": "right_of",
+      "anchor": "armchair",
+      "caption": "A cup to the right of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "32079483433ab5dd72339d10c52ae4f414c7408e2c0d1f6168fe0dd8620491f5"
+    },
+    {
+      "file": "cup_right_of_chair.jpeg",
+      "subject": "cup",
+      "relation": "right_of",
+      "anchor": "chair",
+      "caption": "A cup to the right of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "2be065b4f5ff07b8d13199fbd1c2135a8228267b13ea94c95cf2b3753187d4b1"
+    },
+    {
+      "file": "cup_right_of_table.jpeg",
+      "subject": "cup",
+      "relation": "right_of",
+      "anchor": "table",
+      "caption": "A cup to the right of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "538b765d32ad73df3f0ceae9dc7e4097f749a74319317c83a3eaef915b5baa31"
+    },
+    {
+      "file": "cup_under_armchair.jpeg",
+      "subject": "cup",
+      "relation": "under",
+      "anchor": "armchair",
+      "caption": "A cup under a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "3825664e173ad2b2bf45607f3e2d8bae3e24d7fa27290f22e0a8b5588096b43c"
+    },
+    {
+      "file": "cup_under_chair.jpeg",
+      "subject": "cup",
+      "relation": "under",
+      "anchor": "chair",
+      "caption": "A cup under a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "8e2069844d30d2e743352d12927dc6d6c7637dab5ccfa83b9f6a63115613bb06"
+    },
+    {
+      "file": "cup_under_table.jpeg",
+      "subject": "cup",
+      "relation": "under",
+      "anchor": "table",
+      "caption": "A cup under a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "a04276fda336a98e5c929e3c7e107d3cb30a6299f095c2de2cbb9549402f6ffc"
+    },
+    {
+      "file": "dog_left_of_table.jpeg",
+      "subject": "dog",
+      "relation": "left_of",
+      "anchor": "table",
+      "caption": "A dog to the left of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "71323add4ceae784bb85198f42455a14b2bca1b65ec65ec024c5635ca0d16f66"
+    },
+    {
+      "file": "dog_on_table.jpeg",
+      "subject": "dog",
+      "relation": "on",
+      "anchor": "table",
+      "caption": "A dog on a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "9f765f4fb0e5c81507139249eb7ff69de8a057f778cb1be8018c519ffaf49320"
+    },
+    {
+      "file": "dog_right_of_table.jpeg",
+      "subject": "dog",
+      "relation": "right_of",
+      "anchor": "table",
+      "caption": "A dog to the right of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "2532d0caa7ae64539798bf2c91dfbd3bad10a6f3a69bb87fb13095ed14d3ae78"
+    },
+    {
+      "file": "dog_under_table.jpeg",
+      "subject": "dog",
+      "relation": "under",
+      "anchor": "table",
+      "caption": "A dog under a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "c493651cf6184216f5736ed72e8de0e11c78d86e61b0d5e3d2635fa75f2074ad"
+    },
+    {
+      "file": "dragonfruit_left_of_chair.jpeg",
+      "subject": "dragonfruit",
+      "relation": "left_of",
+      "anchor": "chair",
+      "caption": "A dragonfruit to the left of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "0133b519bdc629f95244c8191397acce470c6f475441bf5a0b2e1afac23d2bc8"
+    },
+    {
+      "file": "dragonfruit_left_of_table.jpeg",
+      "subject": "dragonfruit",
+      "relation": "left_of",
+      "anchor": "table",
+      "caption": "A dragonfruit to the left of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "ff808b42fc36e8de1c52f98ddf5b1cca15b578a4cde16d30cb665a26ac536dd4"
+    },
+    {
+      "file": "dragonfruit_on_chair.jpeg",
+      "subject": "dragonfruit",
+      "relation": "on",
+      "anchor": "chair",
+      "caption": "A dragonfruit on a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "8ef292461a0dd301fc5bdd8ee7e57eca9b701a384354b4f2cde66a483afc3cea"
+    },
+    {
+      "file": "dragonfruit_on_table.jpeg",
+      "subject": "dragonfruit",
+      "relation": "on",
+      "anchor": "table",
+      "caption": "A dragonfruit on a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "4c8e984b213e542b501bcb2777ba8d24e309cf1c990204805a03b2a2dfd00909"
+    },
+    {
+      "file": "dragonfruit_right_of_chair.jpeg",
+      "subject": "dragonfruit",
+      "relation": "right_of",
+      "anchor": "chair",
+      "caption": "A dragonfruit to the right of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "8621e5eaa499c8d637d7633a4956b02f74a87405ff2eda9b2eba6af0f9cb10e7"
+    },
+    {
+      "file": "dragonfruit_right_of_table.jpeg",
+      "subject": "dragonfruit",
+      "relation": "right_of",
+      "anchor": "table",
+      "caption": "A dragonfruit to the right of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "12fd209f5cac30bc6b2f45361e2a419e5f365da6f38b074813c5aecb96c938c9"
+    },
+    {
+      "file": "dragonfruit_under_chair.jpeg",
+      "subject": "dragonfruit",
+      "relation": "under",
+      "anchor": "chair",
+      "caption": "A dragonfruit under a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "2f348ce114354c978a1efead9b702e7146b7eab725873077b239a8ab1c04b6ef"
+    },
+    {
+      "file": "dragonfruit_under_table.jpeg",
+      "subject": "dragonfruit",
+      "relation": "under",
+      "anchor": "table",
+      "caption": "A dragonfruit under a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "35777b7e263f9992bb03cc9ef1ec88a8630bed5c5e610583893c8ae536d0e76d"
+    },
+    {
+      "file": "glass_left_of_armchair.jpeg",
+      "subject": "glass",
+      "relation": "left_of",
+      "anchor": "armchair",
+      "caption": "A glass to the left of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "d80af0ec34e6032bed029a4635ef1c0f9eb4f43ac0f63025cc54803bf744167b"
+    },
+    {
+      "file": "glass_on_armchair.jpeg",
+      "subject": "glass",
+      "relation": "on",
+      "anchor": "armchair",
+      "caption": "A glass on a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "3ab990db241f26e8c6dfcd7a47bac4a07a03ec104ad4f7832e24fa47d8bbf1eb"
+    },
+    {
+      "file": "glass_right_of_armchair.jpeg",
+      "subject": "glass",
+      "relation": "right_of",
+      "anchor": "armchair",
+      "caption": "A glass to the right of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "ab80176dc30b72094134d6edd9d198075778f6104937aca73abd4c77fd0ee959"
+    },
+    {
+      "file": "glass_under_armchair.jpeg",
+      "subject": "glass",
+      "relation": "under",
+      "anchor": "armchair",
+      "caption": "A glass under a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "614a7999e9ba846c1d8c90c2de396f77e362a1249bea679f5631fda2a8c49adf"
+    },
+    {
+      "file": "glasses_left_of_armchair.jpeg",
+      "subject": "glasses",
+      "relation": "left_of",
+      "anchor": "armchair",
+      "caption": "A glasses to the left of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "9aa9991f49e5649de1d3e86c776587771f0949e016f810326675200f5a4c9d2d"
+    },
+    {
+      "file": "glasses_on_armchair.jpeg",
+      "subject": "glasses",
+      "relation": "on",
+      "anchor": "armchair",
+      "caption": "A glasses on a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "c76aece685d468d39fa4bcf64294734ec532d190dd66dc6e0e96173cf57f12ff"
+    },
+    {
+      "file": "glasses_right_of_armchair.jpeg",
+      "subject": "glasses",
+      "relation": "right_of",
+      "anchor": "armchair",
+      "caption": "A glasses to the right of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "70d467cde86a7432611428ad86401083dbd61283b60d5d404d36bba7993ebbb0"
+    },
+    {
+      "file": "glasses_under_armchair.jpeg",
+      "subject": "glasses",
+      "relation": "under",
+      "anchor": "armchair",
+      "caption": "A glasses under a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "81eb301b4066555a1a1d29a2be12853a4169f9617c3ea0d16679d0091d5f2751"
+    },
+    {
+      "file": "glove_left_of_armchair.jpeg",
+      "subject": "glove",
+      "relation": "left_of",
+      "anchor": "armchair",
+      "caption": "A glove to the left of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "45bc46939f3f09960dec0d66f31aa2d72f2f642db967668e83b389e67425c819"
+    },
+    {
+      "file": "glove_on_armchair.jpeg",
+      "subject": "glove",
+      "relation": "on",
+      "anchor": "armchair",
+      "caption": "A glove on a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "45b15c822bfcdd112a523dbb4b79c54dbb895ca0d178734b42becebd79b4815b"
+    },
+    {
+      "file": "glove_right_of_armchair.jpeg",
+      "subject": "glove",
+      "relation": "right_of",
+      "anchor": "armchair",
+      "caption": "A glove to the right of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "599c7732e960f3a8fb39afbf6db373d39f2c5e1ccfa8546dfe8a37a26904de0d"
+    },
+    {
+      "file": "glove_under_armchair.jpeg",
+      "subject": "glove",
+      "relation": "under",
+      "anchor": "armchair",
+      "caption": "A glove under a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "42da3c354d49bbd0e4cd80e435c3a4fad039429d674f8ca7eb6136a80a4ab881"
+    },
+    {
+      "file": "hat_left_of_chair.jpeg",
+      "subject": "hat",
+      "relation": "left_of",
+      "anchor": "chair",
+      "caption": "A hat to the left of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "f6c4b29bf1f0ebe23cd69f57375894ac6c3adafe9db80e489fdfa49f3fcb0240"
+    },
+    {
+      "file": "hat_on_chair.jpeg",
+      "subject": "hat",
+      "relation": "on",
+      "anchor": "chair",
+      "caption": "A hat on a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "852a2f9ab969452bc811e4c27aa31f2fb7d1d38b532837eeecd392e7378783f1"
+    },
+    {
+      "file": "hat_right_of_chair.jpeg",
+      "subject": "hat",
+      "relation": "right_of",
+      "anchor": "chair",
+      "caption": "A hat to the right of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "b4f28ca5c88b5fc26c75ec1e4f738730cfbaa3f0b219743f298f14cc71ddc909"
+    },
+    {
+      "file": "hat_under_chair.jpeg",
+      "subject": "hat",
+      "relation": "under",
+      "anchor": "chair",
+      "caption": "A hat under a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "0455ede75620210a5303f6143517db948b7ced400be28941f9d342c4af84b825"
+    },
+    {
+      "file": "headphones_left_of_armchair.jpeg",
+      "subject": "headphones",
+      "relation": "left_of",
+      "anchor": "armchair",
+      "caption": "A headphones to the left of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "c7611458c62569517fc064fed43a956e15d5ca9dc0a4c66611c79b234771def3"
+    },
+    {
+      "file": "headphones_left_of_chair.jpeg",
+      "subject": "headphones",
+      "relation": "left_of",
+      "anchor": "chair",
+      "caption": "A headphones to the left of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "e65b500d37e41b69181bbf3cb3d595338a04c3146889ee5e416aad0cfa909ea5"
+    },
+    {
+      "file": "headphones_on_armchair.jpeg",
+      "subject": "headphones",
+      "relation": "on",
+      "anchor": "armchair",
+      "caption": "A headphones on a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "40aef0ab9121289b9cdff014e66d272fd6c77642e3b950758450764545b003bf"
+    },
+    {
+      "file": "headphones_on_chair.jpeg",
+      "subject": "headphones",
+      "relation": "on",
+      "anchor": "chair",
+      "caption": "A headphones on a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "017857889318033a5486c0392cdb0a1822a1067bbf4b3d578fd26a7125c9f006"
+    },
+    {
+      "file": "headphones_right_of_armchair.jpeg",
+      "subject": "headphones",
+      "relation": "right_of",
+      "anchor": "armchair",
+      "caption": "A headphones to the right of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "9ec65d1bb143e8e868df7708e8662e39921f431c18f52c59986477e8d7679cd4"
+    },
+    {
+      "file": "headphones_right_of_chair.jpeg",
+      "subject": "headphones",
+      "relation": "right_of",
+      "anchor": "chair",
+      "caption": "A headphones to the right of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "f499d91c2b4969317ad57eea1260056792e8b6f6557ca929444ebd8822d23f72"
+    },
+    {
+      "file": "headphones_under_armchair.jpeg",
+      "subject": "headphones",
+      "relation": "under",
+      "anchor": "armchair",
+      "caption": "A headphones under a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "5ace4fb7c364680054ecf69f082f393386299ed819b23b02ae5ac2e4f17b52b6"
+    },
+    {
+      "file": "headphones_under_chair.jpeg",
+      "subject": "headphones",
+      "relation": "under",
+      "anchor": "chair",
+      "caption": "A headphones under a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "ff60b14bd83784a6bd0c313adbf0b859d13976612e1dd68d9079c87baa485970"
+    },
+    {
+      "file": "helmet_left_of_chair.jpeg",
+      "subject": "helmet",
+      "relation": "left_of",
+      "anchor": "chair",
+      "caption": "A helmet to the left of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "b35d3fbaa253193ab954b69184e51a3eeac3aaa567c1c68b1c22ec0c1700e73b"
+    },
+    {
+      "file": "helmet_left_of_table.jpeg",
+      "subject": "helmet",
+      "relation": "left_of",
+      "anchor": "table",
+      "caption": "A helmet to the left of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "4615acaebb23bdf6f63726615d1aa576b2fea77109e8f83799da2b3a37771cfd"
+    },
+    {
+      "file": "helmet_on_chair.jpeg",
+      "subject": "helmet",
+      "relation": "on",
+      "anchor": "chair",
+      "caption": "A helmet on a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "5253f152387d51c1bc15eafdc6cad0238fc164432609dfaa1ae332e3ec20b578"
+    },
+    {
+      "file": "helmet_on_table.jpeg",
+      "subject": "helmet",
+      "relation": "on",
+      "anchor": "table",
+      "caption": "A helmet on a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "45e3f3a5b68a51903c87ccd114b5930ebcc2f66b8d5ab98008a403aa363e52b8"
+    },
+    {
+      "file": "helmet_right_of_chair.jpeg",
+      "subject": "helmet",
+      "relation": "right_of",
+      "anchor": "chair",
+      "caption": "A helmet to the right of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "9a73d0dfd056de6e2852dcea150118c7953b39bfd9851bd73d4190ac947a2beb"
+    },
+    {
+      "file": "helmet_right_of_table.jpeg",
+      "subject": "helmet",
+      "relation": "right_of",
+      "anchor": "table",
+      "caption": "A helmet to the right of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "2ce6c5f03903aa6098848d7f016f7247e9c5e3f6b966da3e12c5e612cfc48668"
+    },
+    {
+      "file": "helmet_under_chair.jpeg",
+      "subject": "helmet",
+      "relation": "under",
+      "anchor": "chair",
+      "caption": "A helmet under a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "784405f7d437d72afd938c6ec08e6b5dd8d654751ed3416c259d66c31d1564fc"
+    },
+    {
+      "file": "helmet_under_table.jpeg",
+      "subject": "helmet",
+      "relation": "under",
+      "anchor": "table",
+      "caption": "A helmet under a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "43f67f1e4eac5f105aed2210db187d448fb4b2f4676a99b805dbc32c962dc75d"
+    },
+    {
+      "file": "kettle_left_of_chair.jpeg",
+      "subject": "kettle",
+      "relation": "left_of",
+      "anchor": "chair",
+      "caption": "A kettle to the left of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "7822cb526b4d5b973cce8ea4cd9141f22da1c7a5488b0f9ea6f28fb7e44af2dc"
+    },
+    {
+      "file": "kettle_left_of_table.jpeg",
+      "subject": "kettle",
+      "relation": "left_of",
+      "anchor": "table",
+      "caption": "A kettle to the left of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "e60d85b03caef8b554f6d360d69c47c404a286134f1df7ece5fa684e29c81c5b"
+    },
+    {
+      "file": "kettle_on_chair.jpeg",
+      "subject": "kettle",
+      "relation": "on",
+      "anchor": "chair",
+      "caption": "A kettle on a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "6325f7e717854af8f734733fd910767acd64d8ed01e70d3411ccb7280d561de1"
+    },
+    {
+      "file": "kettle_on_table.jpeg",
+      "subject": "kettle",
+      "relation": "on",
+      "anchor": "table",
+      "caption": "A kettle on a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "5aff85abcfb30f5d495d361c69ea96f628bd5fd7aa1bd3e9c3284106ba19b3c3"
+    },
+    {
+      "file": "kettle_right_of_chair.jpeg",
+      "subject": "kettle",
+      "relation": "right_of",
+      "anchor": "chair",
+      "caption": "A kettle to the right of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "d6f8da1240a90f33287f8bcf35b3c794d8070c74ad3f23700cb6f3e494131f8d"
+    },
+    {
+      "file": "kettle_right_of_table.jpeg",
+      "subject": "kettle",
+      "relation": "right_of",
+      "anchor": "table",
+      "caption": "A kettle to the right of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "e4c0a0fd81a711ba1678529d65f620c7fe09ba0e5c440ad79100e3e8dde0f5a9"
+    },
+    {
+      "file": "kettle_under_chair.jpeg",
+      "subject": "kettle",
+      "relation": "under",
+      "anchor": "chair",
+      "caption": "A kettle under a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "09f4bd829f47d29f73f87066bbefd19ff68f2638f956381eb71b2c4db465b93e"
+    },
+    {
+      "file": "kettle_under_table.jpeg",
+      "subject": "kettle",
+      "relation": "under",
+      "anchor": "table",
+      "caption": "A kettle under a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "30f4abf5ed419cdf43b4649f886e8719062e5003c4a72e149ac8b3b407e73103"
+    },
+    {
+      "file": "knife_left_of_chair.jpeg",
+      "subject": "knife",
+      "relation": "left_of",
+      "anchor": "chair",
+      "caption": "A knife to the left of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "284280c619fb2948046cfe4c177557dfc8187781e38deb5e8d2260712e748ba8"
+    },
+    {
+      "file": "knife_left_of_table.jpeg",
+      "subject": "knife",
+      "relation": "left_of",
+      "anchor": "table",
+      "caption": "A knife to the left of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "5f8bc773efdd08901e0a5d423c5c4592c85367121baf7a0f6ce2d2b2567375aa"
+    },
+    {
+      "file": "knife_on_chair.jpeg",
+      "subject": "knife",
+      "relation": "on",
+      "anchor": "chair",
+      "caption": "A knife on a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "de91b95a353a102b25a03e047e1657a13dffe89972c125a4b67dca543bc2788a"
+    },
+    {
+      "file": "knife_on_table.jpeg",
+      "subject": "knife",
+      "relation": "on",
+      "anchor": "table",
+      "caption": "A knife on a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "e5e3de9913152edb0e086f24f426706f972cb47fa1d5f3a4f44a9dfdac049983"
+    },
+    {
+      "file": "knife_right_of_chair.jpeg",
+      "subject": "knife",
+      "relation": "right_of",
+      "anchor": "chair",
+      "caption": "A knife to the right of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "601609b2fa56ec60961b41664d2dbb9a8069e8f6e1c2dde2c5e51947813fda1b"
+    },
+    {
+      "file": "knife_right_of_table.jpeg",
+      "subject": "knife",
+      "relation": "right_of",
+      "anchor": "table",
+      "caption": "A knife to the right of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "39600a4217a46ede05444dff11c03c7bf46579b2a72aab021ab057b2cdc0addc"
+    },
+    {
+      "file": "knife_under_chair.jpeg",
+      "subject": "knife",
+      "relation": "under",
+      "anchor": "chair",
+      "caption": "A knife under a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "3991f4fac2f3f8a1cacd796697e671993ada26eb53c40361f8b5fc41eefb2dc8"
+    },
+    {
+      "file": "knife_under_table.jpeg",
+      "subject": "knife",
+      "relation": "under",
+      "anchor": "table",
+      "caption": "A knife under a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "59e453f30b5d1046b1e60915b0d2521580498be69a464e769e2baa6623612534"
+    },
+    {
+      "file": "lamp_left_of_chair.jpeg",
+      "subject": "lamp",
+      "relation": "left_of",
+      "anchor": "chair",
+      "caption": "A lamp to the left of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "2bc1dbc8b7f33d1ec707bbe91eeb2496982e865617cfc7f65b209fc03ee32cca"
+    },
+    {
+      "file": "lamp_left_of_table.jpeg",
+      "subject": "lamp",
+      "relation": "left_of",
+      "anchor": "table",
+      "caption": "A lamp to the left of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "8d5eedb95f0c9e867a62616e8be85c7393119ad2d90283b12d23ddda01670e70"
+    },
+    {
+      "file": "lamp_on_chair.jpeg",
+      "subject": "lamp",
+      "relation": "on",
+      "anchor": "chair",
+      "caption": "A lamp on a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "4f50ea12b4f11e33c488ddd4f6165145f076ec3610ea52289850f16c0431d23a"
+    },
+    {
+      "file": "lamp_on_table.jpeg",
+      "subject": "lamp",
+      "relation": "on",
+      "anchor": "table",
+      "caption": "A lamp on a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "c7af3b89d9a5c6e5e3f15a83d368fcd0c606adbbca01256bb49ea0a3d9dcc1ba"
+    },
+    {
+      "file": "lamp_right_of_chair.jpeg",
+      "subject": "lamp",
+      "relation": "right_of",
+      "anchor": "chair",
+      "caption": "A lamp to the right of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "282b3c388578976cf4183e6fcf6545e06078027223ea22de109e16e80ce78ec5"
+    },
+    {
+      "file": "lamp_right_of_table.jpeg",
+      "subject": "lamp",
+      "relation": "right_of",
+      "anchor": "table",
+      "caption": "A lamp to the right of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "810461f03bf38eb0fe5d41e81d539b8907af5ff25e79d0f2c8bd74453ca64ccf"
+    },
+    {
+      "file": "lamp_under_chair.jpeg",
+      "subject": "lamp",
+      "relation": "under",
+      "anchor": "chair",
+      "caption": "A lamp under a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "e43858c66c1da343ff282617eeba3affce4c33d3e01b5c947644a4b1b2425e7f"
+    },
+    {
+      "file": "lamp_under_table.jpeg",
+      "subject": "lamp",
+      "relation": "under",
+      "anchor": "table",
+      "caption": "A lamp under a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "6f8dab229451a8421a47602b4e45f7c5e11e6123bba3801c527113102d2dbeef"
+    },
+    {
+      "file": "laptop_left_of_armchair.jpeg",
+      "subject": "laptop",
+      "relation": "left_of",
+      "anchor": "armchair",
+      "caption": "A laptop to the left of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "c4c5defed0c4e8fec8e3eb3cf493a5c3b68285f968659164dbacd8b8091aef3f"
+    },
+    {
+      "file": "laptop_left_of_chair.jpeg",
+      "subject": "laptop",
+      "relation": "left_of",
+      "anchor": "chair",
+      "caption": "A laptop to the left of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "17763b4b5aaa764755d2f4715f2f4e339d8710e22b2e2426ab416c4013af3cc2"
+    },
+    {
+      "file": "laptop_on_armchair.jpeg",
+      "subject": "laptop",
+      "relation": "on",
+      "anchor": "armchair",
+      "caption": "A laptop on a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "425ebfb2410b75996cc72387677262f8dc6c751791e5fefeaae723dde488acb3"
+    },
+    {
+      "file": "laptop_on_chair.jpeg",
+      "subject": "laptop",
+      "relation": "on",
+      "anchor": "chair",
+      "caption": "A laptop on a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "4ca0db684e56e52e6a139f625b122cc703c61a9810a3bf59d37a5fa2617c8221"
+    },
+    {
+      "file": "laptop_right_of_armchair.jpeg",
+      "subject": "laptop",
+      "relation": "right_of",
+      "anchor": "armchair",
+      "caption": "A laptop to the right of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "740dae282a8af78ba0c2ddf8e5161f26f6eee3a2c70e30b0dd567d01f3204318"
+    },
+    {
+      "file": "laptop_right_of_chair.jpeg",
+      "subject": "laptop",
+      "relation": "right_of",
+      "anchor": "chair",
+      "caption": "A laptop to the right of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "364c41ebe266e07ec6e4249dc0df382cba446a8cf39434d2d4a82413acf88e0d"
+    },
+    {
+      "file": "laptop_under_armchair.jpeg",
+      "subject": "laptop",
+      "relation": "under",
+      "anchor": "armchair",
+      "caption": "A laptop under a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "642f5749d3aaeb22506cd153e6a7756c20820866fa9aae86be8f7d2286b9a617"
+    },
+    {
+      "file": "laptop_under_chair.jpeg",
+      "subject": "laptop",
+      "relation": "under",
+      "anchor": "chair",
+      "caption": "A laptop under a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "4747680b60b1c3f619c71fd449833faab742cf44790e003fa9aac8c18180d1b4"
+    },
+    {
+      "file": "lemon_left_of_chair.jpeg",
+      "subject": "lemon",
+      "relation": "left_of",
+      "anchor": "chair",
+      "caption": "A lemon to the left of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "d3e604ea666f11bf88bc1d08eef9948b68cbedecf624d1b2e270090024530d54"
+    },
+    {
+      "file": "lemon_left_of_table.jpeg",
+      "subject": "lemon",
+      "relation": "left_of",
+      "anchor": "table",
+      "caption": "A lemon to the left of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "a1093f19d5111423ff5c3742b55c6dec7138cd48d03626597dd8b5b635e3f71f"
+    },
+    {
+      "file": "lemon_on_chair.jpeg",
+      "subject": "lemon",
+      "relation": "on",
+      "anchor": "chair",
+      "caption": "A lemon on a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "43ce5f2e9817cb7ed56af9a5d90a6a8f9d7dcc189e6c1c813da5182e34fc6387"
+    },
+    {
+      "file": "lemon_on_table.jpeg",
+      "subject": "lemon",
+      "relation": "on",
+      "anchor": "table",
+      "caption": "A lemon on a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "9bd1ef78f49c2a41183713a2ec847f6a10d7e7b1bf4806fa57a9b78689199521"
+    },
+    {
+      "file": "lemon_right_of_chair.jpeg",
+      "subject": "lemon",
+      "relation": "right_of",
+      "anchor": "chair",
+      "caption": "A lemon to the right of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "edeafba363e21dec13b11b4b9fcf3494052f1e0df9d16e1b961a7fdec4d8c504"
+    },
+    {
+      "file": "lemon_right_of_table.jpeg",
+      "subject": "lemon",
+      "relation": "right_of",
+      "anchor": "table",
+      "caption": "A lemon to the right of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "2fa857365c3feb04334858d9a2ffe4c16f76b205256f9e5ed809e4a16fff8caf"
+    },
+    {
+      "file": "lemon_under_chair.jpeg",
+      "subject": "lemon",
+      "relation": "under",
+      "anchor": "chair",
+      "caption": "A lemon under a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "c9ae68a82146c6742310a7cdeb705880e6449466977fc0b228bbfc3109080ba0"
+    },
+    {
+      "file": "lemon_under_table.jpeg",
+      "subject": "lemon",
+      "relation": "under",
+      "anchor": "table",
+      "caption": "A lemon under a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "e349ccf4a8a072712f21c4171e44ef7de9a5ed6ac8518c85845ece7119ca0f79"
+    },
+    {
+      "file": "microphone_left_of_chair.jpeg",
+      "subject": "microphone",
+      "relation": "left_of",
+      "anchor": "chair",
+      "caption": "A microphone to the left of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "5f1e52d12fadf8a07caaa158c466627294a91ed1571e3550ca827582ed093e6c"
+    },
+    {
+      "file": "microphone_on_chair.jpeg",
+      "subject": "microphone",
+      "relation": "on",
+      "anchor": "chair",
+      "caption": "A microphone on a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "bd9dd2876ac81b650bcc001013e7998cec6308a69514e5e0e8021a0984e06a0c"
+    },
+    {
+      "file": "microphone_right_of_chair.jpeg",
+      "subject": "microphone",
+      "relation": "right_of",
+      "anchor": "chair",
+      "caption": "A microphone to the right of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "c182dca29b26d7468422e9b00a58b55998f36662120c3ae26fbffcdf0bc1d738"
+    },
+    {
+      "file": "microphone_under_chair.jpeg",
+      "subject": "microphone",
+      "relation": "under",
+      "anchor": "chair",
+      "caption": "A microphone under a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "29d040b7d8cf49374b4e09bd0279852f88fa73087132f7a5d6ef8c40b8fa55c6"
+    },
+    {
+      "file": "mug_left_of_armchair.jpeg",
+      "subject": "mug",
+      "relation": "left_of",
+      "anchor": "armchair",
+      "caption": "A mug to the left of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "ef0127781f64e99f0324e18f6897b2ea9f89857edb12893f73886287eb3549bf"
+    },
+    {
+      "file": "mug_left_of_chair.jpeg",
+      "subject": "mug",
+      "relation": "left_of",
+      "anchor": "chair",
+      "caption": "A mug to the left of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "14f0db36491e79435f72cf1446962dc33829cacbebdeaffa1bf68ea35361f9d9"
+    },
+    {
+      "file": "mug_left_of_table.jpeg",
+      "subject": "mug",
+      "relation": "left_of",
+      "anchor": "table",
+      "caption": "A mug to the left of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "fa4e98e74547755f69c16287bd492179e2586f8c968839367afa113e9f43a561"
+    },
+    {
+      "file": "mug_on_armchair.jpeg",
+      "subject": "mug",
+      "relation": "on",
+      "anchor": "armchair",
+      "caption": "A mug on a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "f0b1ca948d2e290577d9552fa30862287bcb60a2526d5ccd8e51e61b078874cd"
+    },
+    {
+      "file": "mug_on_chair.jpeg",
+      "subject": "mug",
+      "relation": "on",
+      "anchor": "chair",
+      "caption": "A mug on a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "56522972de74ad796a5bcdd0827758d469f81a7843fc757ad2bc10b0b4d35dca"
+    },
+    {
+      "file": "mug_on_table.jpeg",
+      "subject": "mug",
+      "relation": "on",
+      "anchor": "table",
+      "caption": "A mug on a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "948672a6f74df363c275cb21c386d4095c6d2c56c84847664ae6fb0737eb246f"
+    },
+    {
+      "file": "mug_right_of_armchair.jpeg",
+      "subject": "mug",
+      "relation": "right_of",
+      "anchor": "armchair",
+      "caption": "A mug to the right of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "5dbf16a8eb9e05f84d21fcaf3d25f1d2f4266bd58fb8cd9ee84031e03ac2fac6"
+    },
+    {
+      "file": "mug_right_of_chair.jpeg",
+      "subject": "mug",
+      "relation": "right_of",
+      "anchor": "chair",
+      "caption": "A mug to the right of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "440444d8c3bcc5da73fde53f27f3435981b67b87d157b24aab7e5e5af69782d2"
+    },
+    {
+      "file": "mug_right_of_table.jpeg",
+      "subject": "mug",
+      "relation": "right_of",
+      "anchor": "table",
+      "caption": "A mug to the right of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "6ccb0d9bb1cb18fdd1eaa4c86cb661f56a27d4d1b9c49ca6764d8a38b3d227eb"
+    },
+    {
+      "file": "mug_under_armchair.jpeg",
+      "subject": "mug",
+      "relation": "under",
+      "anchor": "armchair",
+      "caption": "A mug under a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "1ab288bb09f56fea31fb17538e63d980ac4e7f42af38c1c14bf8b5cf5b8367ba"
+    },
+    {
+      "file": "mug_under_chair.jpeg",
+      "subject": "mug",
+      "relation": "under",
+      "anchor": "chair",
+      "caption": "A mug under a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "2476b0e484bffae351bfe9bfef1b11b3a019d7d5d26a0fde56308f78e66d8c6c"
+    },
+    {
+      "file": "mug_under_table.jpeg",
+      "subject": "mug",
+      "relation": "under",
+      "anchor": "table",
+      "caption": "A mug under a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "b0efdc51f73e11c745947f15fd3f2e93079f964e38a63d1394018d79c0307ef7"
+    },
+    {
+      "file": "notepad_left_of_armchair.jpeg",
+      "subject": "notepad",
+      "relation": "left_of",
+      "anchor": "armchair",
+      "caption": "A notepad to the left of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "be5fc1e6b0bede2443a2c6e640089abdf810fca4c3c3ccda4d546977c27dcd67"
+    },
+    {
+      "file": "notepad_on_armchair.jpeg",
+      "subject": "notepad",
+      "relation": "on",
+      "anchor": "armchair",
+      "caption": "A notepad on a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "aad1d87a52548ec20ea0576169dd67460e23152d0e3ad56f8469a1f7563445a1"
+    },
+    {
+      "file": "notepad_right_of_armchair.jpeg",
+      "subject": "notepad",
+      "relation": "right_of",
+      "anchor": "armchair",
+      "caption": "A notepad to the right of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "cc590e24e429a29c7441a87ea2dcffa2e8cd840e289b16936ab166e3d089f805"
+    },
+    {
+      "file": "notepad_under_armchair.jpeg",
+      "subject": "notepad",
+      "relation": "under",
+      "anchor": "armchair",
+      "caption": "A notepad under a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "59bb7671e8025949b0b36f8885bddc2d9140f75499378ff16ef6ff65f8d14507"
+    },
+    {
+      "file": "orange_left_of_armchair.jpeg",
+      "subject": "orange",
+      "relation": "left_of",
+      "anchor": "armchair",
+      "caption": "A orange to the left of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "55c67de0a4e536589a383d952a07157600b400b70f12028f95be648b78861dcb"
+    },
+    {
+      "file": "orange_left_of_chair.jpeg",
+      "subject": "orange",
+      "relation": "left_of",
+      "anchor": "chair",
+      "caption": "A orange to the left of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "5695aa2dc13423500113c761ed58b7ea2b6aee6bb2d514b59db2ec750b10bc85"
+    },
+    {
+      "file": "orange_left_of_table.jpeg",
+      "subject": "orange",
+      "relation": "left_of",
+      "anchor": "table",
+      "caption": "A orange to the left of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "e56ae30e0d5f14928fb57be15be546ff50b2275c2a875350f2f04c2be410ee99"
+    },
+    {
+      "file": "orange_on_armchair.jpeg",
+      "subject": "orange",
+      "relation": "on",
+      "anchor": "armchair",
+      "caption": "A orange on a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "e8fe42432df2db71a32866e09aa894a55f7e89fce0fd698305fa639eadd073fb"
+    },
+    {
+      "file": "orange_on_chair.jpeg",
+      "subject": "orange",
+      "relation": "on",
+      "anchor": "chair",
+      "caption": "A orange on a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "9c431a36b92fbe3cd72547620c5cee7f953ef237296fa22f9b1ceea7d9cc86d2"
+    },
+    {
+      "file": "orange_on_table.jpeg",
+      "subject": "orange",
+      "relation": "on",
+      "anchor": "table",
+      "caption": "A orange on a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "6441657eeb392eb15a15d53ea956cb95f8470f97ec759e9c8cfc41619be6d28a"
+    },
+    {
+      "file": "orange_right_of_armchair.jpeg",
+      "subject": "orange",
+      "relation": "right_of",
+      "anchor": "armchair",
+      "caption": "A orange to the right of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "cf3812f5cdbab40f7fd9a044722bb50564de974646ea646b29a0a35437f36f02"
+    },
+    {
+      "file": "orange_right_of_chair.jpeg",
+      "subject": "orange",
+      "relation": "right_of",
+      "anchor": "chair",
+      "caption": "A orange to the right of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "5ecc9fa84e3c9a376169382db06bbdc0e569e8bfd747e38142d2291f42f79b2c"
+    },
+    {
+      "file": "orange_right_of_table.jpeg",
+      "subject": "orange",
+      "relation": "right_of",
+      "anchor": "table",
+      "caption": "A orange to the right of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "774ad40f0116699bb97139b062c64108c64f85508f384146d64b63af29fe275e"
+    },
+    {
+      "file": "orange_under_armchair.jpeg",
+      "subject": "orange",
+      "relation": "under",
+      "anchor": "armchair",
+      "caption": "A orange under a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "9cb7c65a089d89cd6499dd3eb6e8398adfeef88771b958e38fec0a7042562981"
+    },
+    {
+      "file": "orange_under_chair.jpeg",
+      "subject": "orange",
+      "relation": "under",
+      "anchor": "chair",
+      "caption": "A orange under a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "30556ad395814fdde252599a589a13a1651d96bc57aa3a90ca76e47f6cecfe79"
+    },
+    {
+      "file": "orange_under_table.jpeg",
+      "subject": "orange",
+      "relation": "under",
+      "anchor": "table",
+      "caption": "A orange under a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "38248baa9de5331fe3bacff9d7a363f912f460b856391d8e70c9b17274e64f65"
+    },
+    {
+      "file": "oven-mitt_left_of_chair.jpeg",
+      "subject": "oven-mitt",
+      "relation": "left_of",
+      "anchor": "chair",
+      "caption": "A oven mitt to the left of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "b6fe0c24da7e498506718c1893eb96e28e93ae3f584816d7ac88828c0dd8a225"
+    },
+    {
+      "file": "oven-mitt_on_chair.jpeg",
+      "subject": "oven-mitt",
+      "relation": "on",
+      "anchor": "chair",
+      "caption": "A oven mitt on a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "e66a6ede3a06e52911bd042ea865b457f9ce9e2ebeec7a4e802c232f01b46a8f"
+    },
+    {
+      "file": "oven-mitt_right_of_chair.jpeg",
+      "subject": "oven-mitt",
+      "relation": "right_of",
+      "anchor": "chair",
+      "caption": "A oven mitt to the right of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "8287027d1aed5979d69d8d6c58aec2cd188d0e00f53efcd1f682df3de8c18d81"
+    },
+    {
+      "file": "oven-mitt_under_chair.jpeg",
+      "subject": "oven-mitt",
+      "relation": "under",
+      "anchor": "chair",
+      "caption": "A oven mitt under a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "8f78b756d4560625635c61f8c9737605628f9d1e2b020c9e4de961165e81e2a5"
+    },
+    {
+      "file": "painting_left_of_chair.jpeg",
+      "subject": "painting",
+      "relation": "left_of",
+      "anchor": "chair",
+      "caption": "A painting to the left of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "8499d17464c75c10e7aba56775e0649f77ce8fe41da2421104aefe023c7e822c"
+    },
+    {
+      "file": "painting_left_of_table.jpeg",
+      "subject": "painting",
+      "relation": "left_of",
+      "anchor": "table",
+      "caption": "A painting to the left of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "c2a0489520eb34304a0646ae3530eec7f2a074bbb1706331b79f8173d349f1a3"
+    },
+    {
+      "file": "painting_on_chair.jpeg",
+      "subject": "painting",
+      "relation": "on",
+      "anchor": "chair",
+      "caption": "A painting on a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "ef7e7df3f9c814dfb332f7570d5b4b84280c441dfae9001c649807be502f4ed7"
+    },
+    {
+      "file": "painting_on_table.jpeg",
+      "subject": "painting",
+      "relation": "on",
+      "anchor": "table",
+      "caption": "A painting on a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "25a92712a4733a8cb7632a9331ea37944028106bbc7caa101000612d05d21fa8"
+    },
+    {
+      "file": "painting_right_of_chair.jpeg",
+      "subject": "painting",
+      "relation": "right_of",
+      "anchor": "chair",
+      "caption": "A painting to the right of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "22c455de62e7c093e2119b85397bbdb6f6e9ac0d46652d051d8484331dda41f7"
+    },
+    {
+      "file": "painting_right_of_table.jpeg",
+      "subject": "painting",
+      "relation": "right_of",
+      "anchor": "table",
+      "caption": "A painting to the right of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "85f9cad8639ba776c743540012553fccd59a27441aff4e83b87a4053a3a2d4cf"
+    },
+    {
+      "file": "painting_under_chair.jpeg",
+      "subject": "painting",
+      "relation": "under",
+      "anchor": "chair",
+      "caption": "A painting under a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "2fc5bdec3b454ff94d61c7ee61c05b395777df312b6c49a178c48c67205cfb46"
+    },
+    {
+      "file": "painting_under_table.jpeg",
+      "subject": "painting",
+      "relation": "under",
+      "anchor": "table",
+      "caption": "A painting under a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "5c50377780dabd53e1f8b5eb10a18c206caed82b1d4c54122d9d915f1d03567c"
+    },
+    {
+      "file": "pan_left_of_armchair.jpeg",
+      "subject": "pan",
+      "relation": "left_of",
+      "anchor": "armchair",
+      "caption": "A pan to the left of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "5bb1adb777b589531971f8a9a166b59f458a35aae41d271091cc0f0bad035bbd"
+    },
+    {
+      "file": "pan_left_of_chair.jpeg",
+      "subject": "pan",
+      "relation": "left_of",
+      "anchor": "chair",
+      "caption": "A pan to the left of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "53151b06c967272a25f35fb6cc1aa6f9c79897f17c280ff22305ee21b59b82e1"
+    },
+    {
+      "file": "pan_on_armchair.jpeg",
+      "subject": "pan",
+      "relation": "on",
+      "anchor": "armchair",
+      "caption": "A pan on a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "11cb901021d00c3b6b4765e8ca8024adbd35437c8d6fc5da727ea63ffec2dd52"
+    },
+    {
+      "file": "pan_on_chair.jpeg",
+      "subject": "pan",
+      "relation": "on",
+      "anchor": "chair",
+      "caption": "A pan on a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "c55812100aca98b571013394102773a12bc6d1afcf16fdadae6eff6a636c89d3"
+    },
+    {
+      "file": "pan_right_of_armchair.jpeg",
+      "subject": "pan",
+      "relation": "right_of",
+      "anchor": "armchair",
+      "caption": "A pan to the right of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "7a7a25685617b9f99eab144df3c024bc56b8673fd7e9b9448697d9372f808f97"
+    },
+    {
+      "file": "pan_right_of_chair.jpeg",
+      "subject": "pan",
+      "relation": "right_of",
+      "anchor": "chair",
+      "caption": "A pan to the right of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "79149444ecb0ff12f8d87c6e22bdc9681bac637c00a58dd92ce43aea7984c5ea"
+    },
+    {
+      "file": "pan_under_armchair.jpeg",
+      "subject": "pan",
+      "relation": "under",
+      "anchor": "armchair",
+      "caption": "A pan under a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "c3ad330acb6f3318a6356ef5e10d3670fd084fa9c0c065f22266324ce967bedd"
+    },
+    {
+      "file": "pan_under_chair.jpeg",
+      "subject": "pan",
+      "relation": "under",
+      "anchor": "chair",
+      "caption": "A pan under a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "9ab6e42c7354c5d5f320f6a2dee21535b1d6edb6d28a636072bf8b7469ec6385"
+    },
+    {
+      "file": "phone_left_of_armchair.jpeg",
+      "subject": "phone",
+      "relation": "left_of",
+      "anchor": "armchair",
+      "caption": "A phone to the left of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "e9f3df394b0e69d71c1bcd45060d4cc0acb9847e339c7c147018910ab535d460"
+    },
+    {
+      "file": "phone_left_of_table.jpeg",
+      "subject": "phone",
+      "relation": "left_of",
+      "anchor": "table",
+      "caption": "A phone to the left of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "1b3f4a5c827aa97d9b4a4a749f6dcd17c9d0def258bc2e6cc7277250e7f1d964"
+    },
+    {
+      "file": "phone_on_armchair.jpeg",
+      "subject": "phone",
+      "relation": "on",
+      "anchor": "armchair",
+      "caption": "A phone on a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "bdfab7c31d0c01eb1ce8bcdc52858577d3a9c67b65952864218388f3aac332d6"
+    },
+    {
+      "file": "phone_on_table.jpeg",
+      "subject": "phone",
+      "relation": "on",
+      "anchor": "table",
+      "caption": "A phone on a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "d7d9dc38640ac65a06929afcc8fad4e7d7bea7d610595b5c389e9520ade8ebbd"
+    },
+    {
+      "file": "phone_right_of_armchair.jpeg",
+      "subject": "phone",
+      "relation": "right_of",
+      "anchor": "armchair",
+      "caption": "A phone to the right of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "c1cb15b170c29a97edcdc2d05c51949e0bcb45f24a102098d520e24e60053fff"
+    },
+    {
+      "file": "phone_right_of_table.jpeg",
+      "subject": "phone",
+      "relation": "right_of",
+      "anchor": "table",
+      "caption": "A phone to the right of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "270553d1c3764b9d84074131488284da56fd751c6078cfb7045b58a715883242"
+    },
+    {
+      "file": "phone_under_armchair.jpeg",
+      "subject": "phone",
+      "relation": "under",
+      "anchor": "armchair",
+      "caption": "A phone under a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "695cccfaeb35a4a4f079399160cd2296d669774dbbd13c1f1bb70744ed9ddf1f"
+    },
+    {
+      "file": "phone_under_table.jpeg",
+      "subject": "phone",
+      "relation": "under",
+      "anchor": "table",
+      "caption": "A phone under a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "865dc2257dc4abab52889d6a05dd7d259f190cbfdbc19284c9f963828948a556"
+    },
+    {
+      "file": "photograph_left_of_chair.jpeg",
+      "subject": "photograph",
+      "relation": "left_of",
+      "anchor": "chair",
+      "caption": "A photograph to the left of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "c08d9a537b5da2cae31323c499f9043e473591b6278bfbcbeea41489d1b0231a"
+    },
+    {
+      "file": "photograph_on_chair.jpeg",
+      "subject": "photograph",
+      "relation": "on",
+      "anchor": "chair",
+      "caption": "A photograph on a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "cc470c9a6601e8882495dad283b2bf2013fdfd31c5a0e47995631f492a23f720"
+    },
+    {
+      "file": "photograph_right_of_chair.jpeg",
+      "subject": "photograph",
+      "relation": "right_of",
+      "anchor": "chair",
+      "caption": "A photograph to the right of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "552eb5342d6281046223fee8caa0f71c873505afe735d5df97b9b46fd8ad83d0"
+    },
+    {
+      "file": "photograph_under_chair.jpeg",
+      "subject": "photograph",
+      "relation": "under",
+      "anchor": "chair",
+      "caption": "A photograph under a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "821bf603491ca93696ef60458f72ce2e1185140ebff10d67bb0e3d9dd40b6b84"
+    },
+    {
+      "file": "pillow_left_of_armchair.jpeg",
+      "subject": "pillow",
+      "relation": "left_of",
+      "anchor": "armchair",
+      "caption": "A pillow to the left of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "d405faa9a6705804fdd4b7f63c8d6596e8c800edad59a5e0c5684ea1397ad007"
+    },
+    {
+      "file": "pillow_left_of_chair.jpeg",
+      "subject": "pillow",
+      "relation": "left_of",
+      "anchor": "chair",
+      "caption": "A pillow to the left of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "78e8f4e54bff0d54266eb893c41c34e42a2a074e2c8df9ad0d1c5193bc0fe7d5"
+    },
+    {
+      "file": "pillow_left_of_table.jpeg",
+      "subject": "pillow",
+      "relation": "left_of",
+      "anchor": "table",
+      "caption": "A pillow to the left of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "e3edef5254983fefbed541ac2add2cb03df1f4824c3977c84f63acd0bfa605bc"
+    },
+    {
+      "file": "pillow_on_armchair.jpeg",
+      "subject": "pillow",
+      "relation": "on",
+      "anchor": "armchair",
+      "caption": "A pillow on a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "697c111c57c0f18766e6370c04528bbf8f92afdf24301f4fd2b72a708380fdf9"
+    },
+    {
+      "file": "pillow_on_chair.jpeg",
+      "subject": "pillow",
+      "relation": "on",
+      "anchor": "chair",
+      "caption": "A pillow on a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "028523dda9d463226323228ab1f3abfe9733e5641e83322cc541ece1610fed4b"
+    },
+    {
+      "file": "pillow_on_table.jpeg",
+      "subject": "pillow",
+      "relation": "on",
+      "anchor": "table",
+      "caption": "A pillow on a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "93ffc5a1981ee25cd7d97316d70424c346a5050e6e8dc31b7cf1e6f1712b2a66"
+    },
+    {
+      "file": "pillow_right_of_armchair.jpeg",
+      "subject": "pillow",
+      "relation": "right_of",
+      "anchor": "armchair",
+      "caption": "A pillow to the right of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "ce861b477d8404b4376da39cd9aa5eb9933ba77708c03cd93aab492aa1b81baf"
+    },
+    {
+      "file": "pillow_right_of_chair.jpeg",
+      "subject": "pillow",
+      "relation": "right_of",
+      "anchor": "chair",
+      "caption": "A pillow to the right of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "22b1213f92f2de7e407cab984ea20e8139b92a06dbeeb95800f8971861098b31"
+    },
+    {
+      "file": "pillow_right_of_table.jpeg",
+      "subject": "pillow",
+      "relation": "right_of",
+      "anchor": "table",
+      "caption": "A pillow to the right of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "2c660b1ee2330a8a983dd60a395a3a0ce65adc7caad2892b622252e2c21195ed"
+    },
+    {
+      "file": "pillow_under_armchair.jpeg",
+      "subject": "pillow",
+      "relation": "under",
+      "anchor": "armchair",
+      "caption": "A pillow under a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "7a1e35df32c9e5e28ae30a3c710c368d62b5ca2ef6b0ed6d0a37434ed757139d"
+    },
+    {
+      "file": "pillow_under_chair.jpeg",
+      "subject": "pillow",
+      "relation": "under",
+      "anchor": "chair",
+      "caption": "A pillow under a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "e5abfe988ecdad5f3e1a7bb5f3b7381b902bb3ec568fc2c7aa5b95152d1f47db"
+    },
+    {
+      "file": "pillow_under_table.jpeg",
+      "subject": "pillow",
+      "relation": "under",
+      "anchor": "table",
+      "caption": "A pillow under a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "fbfc3a30b8e9211b1b13a859fcd34f705eac3a192d0966e9bf066e6a00c5852f"
+    },
+    {
+      "file": "plant_left_of_chair.jpeg",
+      "subject": "plant",
+      "relation": "left_of",
+      "anchor": "chair",
+      "caption": "A plant to the left of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "2d08e647e582f55a9a025eab59b8d48299e7368dbc3507131775d43112a2b527"
+    },
+    {
+      "file": "plant_left_of_table.jpeg",
+      "subject": "plant",
+      "relation": "left_of",
+      "anchor": "table",
+      "caption": "A plant to the left of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "49c0cae39e7262869138a5c2dc61e4a7616adabac1bd074de5f64f3b37370768"
+    },
+    {
+      "file": "plant_on_chair.jpeg",
+      "subject": "plant",
+      "relation": "on",
+      "anchor": "chair",
+      "caption": "A plant on a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "04d365b63321b92136432842223ef769b864d69b20e64d9dbd7370b5dc3b6049"
+    },
+    {
+      "file": "plant_on_table.jpeg",
+      "subject": "plant",
+      "relation": "on",
+      "anchor": "table",
+      "caption": "A plant on a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "d88f1c2aeb4765be7df986d3fb58f523faeea6072600ca6e4ede847632796673"
+    },
+    {
+      "file": "plant_right_of_chair.jpeg",
+      "subject": "plant",
+      "relation": "right_of",
+      "anchor": "chair",
+      "caption": "A plant to the right of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "50de0dccaa0d46ef57054a7c02f08a81028d56f0832583f3f26868b4f8c828a2"
+    },
+    {
+      "file": "plant_right_of_table.jpeg",
+      "subject": "plant",
+      "relation": "right_of",
+      "anchor": "table",
+      "caption": "A plant to the right of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "5494350d9a1f6770ea647d6235ea1e220b979566207beca0507f4a2533d42a05"
+    },
+    {
+      "file": "plant_under_chair.jpeg",
+      "subject": "plant",
+      "relation": "under",
+      "anchor": "chair",
+      "caption": "A plant under a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "17ffbd3ec53d582e461d71477422928191792e3ef78032f2bf7135ad48aca10d"
+    },
+    {
+      "file": "plant_under_table.jpeg",
+      "subject": "plant",
+      "relation": "under",
+      "anchor": "table",
+      "caption": "A plant under a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "350d4ea595790991a60d29cda22da323d15369236106775710d081f5edaf0a77"
+    },
+    {
+      "file": "plate_left_of_armchair.jpeg",
+      "subject": "plate",
+      "relation": "left_of",
+      "anchor": "armchair",
+      "caption": "A plate to the left of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "96aa9ff09c43c86dd3e1da3668b447cb7a1702c70c5c666009f6e35768c3d64a"
+    },
+    {
+      "file": "plate_left_of_chair.jpeg",
+      "subject": "plate",
+      "relation": "left_of",
+      "anchor": "chair",
+      "caption": "A plate to the left of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "09935f9a3ba64b575104591ceef875f0e3e12c460099333d269b82b1d57eeca3"
+    },
+    {
+      "file": "plate_left_of_table.jpeg",
+      "subject": "plate",
+      "relation": "left_of",
+      "anchor": "table",
+      "caption": "A plate to the left of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "6d32bc8363c643600fb11888c5e0d3c1b47672130ebd3ba00a39610e242564e2"
+    },
+    {
+      "file": "plate_on_armchair.jpeg",
+      "subject": "plate",
+      "relation": "on",
+      "anchor": "armchair",
+      "caption": "A plate on a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "7b6e638a76cf2f87790cb7206ec57b77161a6ae73f65557497f103f1fe0f4058"
+    },
+    {
+      "file": "plate_on_chair.jpeg",
+      "subject": "plate",
+      "relation": "on",
+      "anchor": "chair",
+      "caption": "A plate on a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "5deda8e7184bf431057647a55435f939d44f0b906818827005a8f9f0ef99e9f4"
+    },
+    {
+      "file": "plate_on_table.jpeg",
+      "subject": "plate",
+      "relation": "on",
+      "anchor": "table",
+      "caption": "A plate on a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "1dcccad1f9e37b77ff3c09bf0f3a2bc6363fd4a321a7852bebe59816cd4d0630"
+    },
+    {
+      "file": "plate_right_of_armchair.jpeg",
+      "subject": "plate",
+      "relation": "right_of",
+      "anchor": "armchair",
+      "caption": "A plate to the right of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "1a5c151909e1460024db230e3e2db51a478bb81889a8fbf177cb535cd24099b9"
+    },
+    {
+      "file": "plate_right_of_chair.jpeg",
+      "subject": "plate",
+      "relation": "right_of",
+      "anchor": "chair",
+      "caption": "A plate to the right of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "565cf883ab4236ee823eb2ea48df41979f7e14edba1249bb01b8a74319ec7866"
+    },
+    {
+      "file": "plate_right_of_table.jpeg",
+      "subject": "plate",
+      "relation": "right_of",
+      "anchor": "table",
+      "caption": "A plate to the right of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "6f6a3a7ce3c05164a7baba1345e0589001c14f23aa4596b06fa20a5415e331f6"
+    },
+    {
+      "file": "plate_under_armchair.jpeg",
+      "subject": "plate",
+      "relation": "under",
+      "anchor": "armchair",
+      "caption": "A plate under a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "09853108fb19067af6efcebabb2788c4266075effe0c999b57b9b7312adcf497"
+    },
+    {
+      "file": "plate_under_chair.jpeg",
+      "subject": "plate",
+      "relation": "under",
+      "anchor": "chair",
+      "caption": "A plate under a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "b7f30093da981a9599e0845f8569cfd7b9d4938356a96a1429c309aa4483910c"
+    },
+    {
+      "file": "plate_under_table.jpeg",
+      "subject": "plate",
+      "relation": "under",
+      "anchor": "table",
+      "caption": "A plate under a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "77aea3dc4515eeec3e211247e02df64dc1c1395b7b5a34165353985cd0e6f5f1"
+    },
+    {
+      "file": "pot_left_of_chair.jpeg",
+      "subject": "pot",
+      "relation": "left_of",
+      "anchor": "chair",
+      "caption": "A pot to the left of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "c194fefdd73e0c29d71ff12f7338c59dc29d1e40458be5b093e00c3ac9ffaf83"
+    },
+    {
+      "file": "pot_on_chair.jpeg",
+      "subject": "pot",
+      "relation": "on",
+      "anchor": "chair",
+      "caption": "A pot on a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "cfa3ce50d5973be5092fecc38a35bb9293d269d1cee76bc2eb2b7e843ac682c0"
+    },
+    {
+      "file": "pot_right_of_chair.jpeg",
+      "subject": "pot",
+      "relation": "right_of",
+      "anchor": "chair",
+      "caption": "A pot to the right of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "85ef1a0a400a873bf33845ea80e78417e4dc2e319c6f4ad6c47f08d6e49a9891"
+    },
+    {
+      "file": "pot_under_chair.jpeg",
+      "subject": "pot",
+      "relation": "under",
+      "anchor": "chair",
+      "caption": "A pot under a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "ac11048eb2fe8f0dc747951956cbb19cb279987c565dccef69f7819086464f91"
+    },
+    {
+      "file": "remote_left_of_armchair.jpeg",
+      "subject": "remote",
+      "relation": "left_of",
+      "anchor": "armchair",
+      "caption": "A remote to the left of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "e87dd746613343f404705e916fa932b9dbb840658ed38db4dd52c9e0bb194824"
+    },
+    {
+      "file": "remote_left_of_chair.jpeg",
+      "subject": "remote",
+      "relation": "left_of",
+      "anchor": "chair",
+      "caption": "A remote to the left of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "250b8b5c4361e9e8e53a08db9bc963dda429cbd398202672ef929c086498733a"
+    },
+    {
+      "file": "remote_on_armchair.jpeg",
+      "subject": "remote",
+      "relation": "on",
+      "anchor": "armchair",
+      "caption": "A remote on a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "0276a2a331e20bc8e4da16c1c49ae4871cdc27e63f1c38dc88ee03ac41b11843"
+    },
+    {
+      "file": "remote_on_chair.jpeg",
+      "subject": "remote",
+      "relation": "on",
+      "anchor": "chair",
+      "caption": "A remote on a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "abf7b3a1e1049ddc3a8f7be7dead620a86d710b64fbd4867e8e02d624e79887c"
+    },
+    {
+      "file": "remote_right_of_armchair.jpeg",
+      "subject": "remote",
+      "relation": "right_of",
+      "anchor": "armchair",
+      "caption": "A remote to the right of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "e72d862456725b2d5c1c847d44c057e0ab1a212c9582d775cb1cf4124ab6733c"
+    },
+    {
+      "file": "remote_right_of_chair.jpeg",
+      "subject": "remote",
+      "relation": "right_of",
+      "anchor": "chair",
+      "caption": "A remote to the right of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "8567b0c24a16b9cdc5a39eff321c42d3cf69325c587fb7831746146e2dcce8fa"
+    },
+    {
+      "file": "remote_under_armchair.jpeg",
+      "subject": "remote",
+      "relation": "under",
+      "anchor": "armchair",
+      "caption": "A remote under a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "0937c8250f23d0f1745ce7c44457af8a7eabc3b5acbb2465f4263ba9c1110a2a"
+    },
+    {
+      "file": "remote_under_chair.jpeg",
+      "subject": "remote",
+      "relation": "under",
+      "anchor": "chair",
+      "caption": "A remote under a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "e72ce6a7d205a4d0ae8c6054bfe5081f65dafb40d88e2ec17acad08dadc58c85"
+    },
+    {
+      "file": "rose_left_of_armchair.jpeg",
+      "subject": "rose",
+      "relation": "left_of",
+      "anchor": "armchair",
+      "caption": "A rose to the left of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "6c69e745bab9ac00d7eb7f5ee0ec85bdcb9e82bb496dc33dd5517fae2923aac6"
+    },
+    {
+      "file": "rose_on_armchair.jpeg",
+      "subject": "rose",
+      "relation": "on",
+      "anchor": "armchair",
+      "caption": "A rose on a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "4c05cb968af377742627eff82fb1900332e352f581cb299e4ebc18c489c59e17"
+    },
+    {
+      "file": "rose_right_of_armchair.jpeg",
+      "subject": "rose",
+      "relation": "right_of",
+      "anchor": "armchair",
+      "caption": "A rose to the right of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "f73819c0fc2c932d155fd686bb3459b636eb2fedb17b882f5e69a80545816bd6"
+    },
+    {
+      "file": "rose_under_armchair.jpeg",
+      "subject": "rose",
+      "relation": "under",
+      "anchor": "armchair",
+      "caption": "A rose under a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "a9e6384d9d8d280257436bf4ed1472a0ef026134f44338d39e01602c7c8eebd8"
+    },
+    {
+      "file": "scarf_left_of_armchair.jpeg",
+      "subject": "scarf",
+      "relation": "left_of",
+      "anchor": "armchair",
+      "caption": "A scarf to the left of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "9f8b72c363a8394229e0ba0fd7b78fb82a68975287928a9457763683760ab16c"
+    },
+    {
+      "file": "scarf_left_of_chair.jpeg",
+      "subject": "scarf",
+      "relation": "left_of",
+      "anchor": "chair",
+      "caption": "A scarf to the left of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "6e548a716b0a5389c809d1f455c6d2e227dea06084de31746249dae4e875e028"
+    },
+    {
+      "file": "scarf_left_of_table.jpeg",
+      "subject": "scarf",
+      "relation": "left_of",
+      "anchor": "table",
+      "caption": "A scarf to the left of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "045df64c29aebfe56e0235c7a01a9a3474878e94325d5dd5222602212172af41"
+    },
+    {
+      "file": "scarf_on_armchair.jpeg",
+      "subject": "scarf",
+      "relation": "on",
+      "anchor": "armchair",
+      "caption": "A scarf on a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "6f18fbe292e997eeb71a6bd063c68e77771d4019f42347b3f2ae2e9c88263ede"
+    },
+    {
+      "file": "scarf_on_chair.jpeg",
+      "subject": "scarf",
+      "relation": "on",
+      "anchor": "chair",
+      "caption": "A scarf on a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "5fa5249ee1dd70e55fa5f41c420f168011873fcf0efaad1852d4279ac676d210"
+    },
+    {
+      "file": "scarf_on_table.jpeg",
+      "subject": "scarf",
+      "relation": "on",
+      "anchor": "table",
+      "caption": "A scarf on a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "39ccf467bec42f08e2bb1a229a35d7d3e66660083d126fc3f4d7d0051d2cb276"
+    },
+    {
+      "file": "scarf_right_of_armchair.jpeg",
+      "subject": "scarf",
+      "relation": "right_of",
+      "anchor": "armchair",
+      "caption": "A scarf to the right of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "5313a6538917dd0a72ca113002b91a167be22d339159b5608800777a85f2791b"
+    },
+    {
+      "file": "scarf_right_of_chair.jpeg",
+      "subject": "scarf",
+      "relation": "right_of",
+      "anchor": "chair",
+      "caption": "A scarf to the right of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "59e1d90534015eae6d42f559292657d1efe58c1aa14038e7af8aae32c12e3316"
+    },
+    {
+      "file": "scarf_right_of_table.jpeg",
+      "subject": "scarf",
+      "relation": "right_of",
+      "anchor": "table",
+      "caption": "A scarf to the right of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "732a86ff385c7c577d5896ab37f4c5a2183d7f671d91d8917db07bb596895e03"
+    },
+    {
+      "file": "scarf_under_armchair.jpeg",
+      "subject": "scarf",
+      "relation": "under",
+      "anchor": "armchair",
+      "caption": "A scarf under a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "8b5d4fc6f1dfda5ad0f5b3a6f4a8e34bb1cd4e5e8b6d68e973ff3d609626f6c1"
+    },
+    {
+      "file": "scarf_under_chair.jpeg",
+      "subject": "scarf",
+      "relation": "under",
+      "anchor": "chair",
+      "caption": "A scarf under a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "66d421bf48cd17360d1a9a438697aa65b8bbbfbaf9990369a0af987a2f1bfccc"
+    },
+    {
+      "file": "scarf_under_table.jpeg",
+      "subject": "scarf",
+      "relation": "under",
+      "anchor": "table",
+      "caption": "A scarf under a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "4abc9b8cc14b653e33f02961bc3c388a5e799d8ea8c4a5edcde5ac9ef642c7c0"
+    },
+    {
+      "file": "scissors_left_of_chair.jpeg",
+      "subject": "scissors",
+      "relation": "left_of",
+      "anchor": "chair",
+      "caption": "A scissors to the left of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "af362e09de95d3e5c9d451c2affae2eaec4c78af76a4602fb92302ccc9575866"
+    },
+    {
+      "file": "scissors_left_of_table.jpeg",
+      "subject": "scissors",
+      "relation": "left_of",
+      "anchor": "table",
+      "caption": "A scissors to the left of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "c8e4c53d7e8b1ce1a7047ec91d3464bd0f47fbcf49ccf83bfb881a9603a039cc"
+    },
+    {
+      "file": "scissors_on_chair.jpeg",
+      "subject": "scissors",
+      "relation": "on",
+      "anchor": "chair",
+      "caption": "A scissors on a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "afe1414456cbc4f7a27be44b8783123d40eb951f1510408f85bfb9519a2f5138"
+    },
+    {
+      "file": "scissors_on_table.jpeg",
+      "subject": "scissors",
+      "relation": "on",
+      "anchor": "table",
+      "caption": "A scissors on a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "d79a8d8cfc6cc4b16c2217aebe6be884238f044c7ea37108a0cab1646d3e29cc"
+    },
+    {
+      "file": "scissors_right_of_chair.jpeg",
+      "subject": "scissors",
+      "relation": "right_of",
+      "anchor": "chair",
+      "caption": "A scissors to the right of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "60ebb6e8ee67a74cb07ae407860a37a0d339e3c85882aaf9f19b173b4a46b670"
+    },
+    {
+      "file": "scissors_right_of_table.jpeg",
+      "subject": "scissors",
+      "relation": "right_of",
+      "anchor": "table",
+      "caption": "A scissors to the right of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "38bf092772e3cdda2f86084cf19bfa5282bb337d59aae4d2ac1a248168221c3c"
+    },
+    {
+      "file": "scissors_under_chair.jpeg",
+      "subject": "scissors",
+      "relation": "under",
+      "anchor": "chair",
+      "caption": "A scissors under a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "b0cf089230fa6609833e2036da3d006ef8589bb2632b57626bb182e3bf540c35"
+    },
+    {
+      "file": "scissors_under_table.jpeg",
+      "subject": "scissors",
+      "relation": "under",
+      "anchor": "table",
+      "caption": "A scissors under a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "b12a56078d94081a65026353840df7d8bf9cd2c34f7e3cad66636faa005f0385"
+    },
+    {
+      "file": "shoes_left_of_chair.jpeg",
+      "subject": "shoes",
+      "relation": "left_of",
+      "anchor": "chair",
+      "caption": "A shoes to the left of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "666c8277dc86dd980d120f34f26c4e53360821f01959189cfeee008b58e810e1"
+    },
+    {
+      "file": "shoes_on_chair.jpeg",
+      "subject": "shoes",
+      "relation": "on",
+      "anchor": "chair",
+      "caption": "A shoes on a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "f94c3b6732b155adc815e2449b508bcf97727709c2586184bc3fcf2f3fa3bfc3"
+    },
+    {
+      "file": "shoes_right_of_chair.jpeg",
+      "subject": "shoes",
+      "relation": "right_of",
+      "anchor": "chair",
+      "caption": "A shoes to the right of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "007ed0e45d2af1d404bac81fd34d4343f06f3a3c0ad388ef4ca4308fa6f043a6"
+    },
+    {
+      "file": "shoes_under_chair.jpeg",
+      "subject": "shoes",
+      "relation": "under",
+      "anchor": "chair",
+      "caption": "A shoes under a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "fd2f86b5d42ab73561c8c9b53eb39cf8e63753cd72dae6cb30e90b3a2d331c44"
+    },
+    {
+      "file": "soda-can_left_of_armchair.jpeg",
+      "subject": "soda-can",
+      "relation": "left_of",
+      "anchor": "armchair",
+      "caption": "A soda can to the left of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "1a7a28cea7af71fd054dfbf7fa7b022bf24c106734b90945ab054f26eeac582d"
+    },
+    {
+      "file": "soda-can_on_armchair.jpeg",
+      "subject": "soda-can",
+      "relation": "on",
+      "anchor": "armchair",
+      "caption": "A soda can on a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "befe19b0df71bfa28d3117b8513f99a084904ba35a7e24eaa9c532e6c57f8d4d"
+    },
+    {
+      "file": "soda-can_right_of_armchair.jpeg",
+      "subject": "soda-can",
+      "relation": "right_of",
+      "anchor": "armchair",
+      "caption": "A soda can to the right of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "1150eb0cb434c51b92ba7ae33bfc8162f9dfe2326c3634f2718c957444c53299"
+    },
+    {
+      "file": "soda-can_under_armchair.jpeg",
+      "subject": "soda-can",
+      "relation": "under",
+      "anchor": "armchair",
+      "caption": "A soda can under a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "9ae1c1a0f983057ee0f1cf6d4429b4e060a48e817cbfb3a422155ec684818020"
+    },
+    {
+      "file": "spatula_left_of_chair.jpeg",
+      "subject": "spatula",
+      "relation": "left_of",
+      "anchor": "chair",
+      "caption": "A spatula to the left of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "6283dfe04990963b912afceeb40ca0e52fdc948ed7613176a64cba9c2a7cc835"
+    },
+    {
+      "file": "spatula_left_of_table.jpeg",
+      "subject": "spatula",
+      "relation": "left_of",
+      "anchor": "table",
+      "caption": "A spatula to the left of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "13a1fccd36bdfd77697c82568cc751c8cee3ca81f72a751742ec7fa8803c9810"
+    },
+    {
+      "file": "spatula_on_chair.jpeg",
+      "subject": "spatula",
+      "relation": "on",
+      "anchor": "chair",
+      "caption": "A spatula on a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "c7d1609d9c2d9f0a4fda4c41585f73a6efbcc591d351fd5b032c5695eb812624"
+    },
+    {
+      "file": "spatula_on_table.jpeg",
+      "subject": "spatula",
+      "relation": "on",
+      "anchor": "table",
+      "caption": "A spatula on a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "2a24575db74c125e0ff387a4f76627164834b1361bef6614e610ba0dae074c77"
+    },
+    {
+      "file": "spatula_right_of_chair.jpeg",
+      "subject": "spatula",
+      "relation": "right_of",
+      "anchor": "chair",
+      "caption": "A spatula to the right of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "fe282f90c26843e654529017dd689302b8326e1ec3bb5257d50739944ab2e168"
+    },
+    {
+      "file": "spatula_right_of_table.jpeg",
+      "subject": "spatula",
+      "relation": "right_of",
+      "anchor": "table",
+      "caption": "A spatula to the right of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "62e4643a4bc0683005fdd9e990bb6f896f2f041e469b536f480f2b055436586b"
+    },
+    {
+      "file": "spatula_under_chair.jpeg",
+      "subject": "spatula",
+      "relation": "under",
+      "anchor": "chair",
+      "caption": "A spatula under a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "37903528a9c7cc289af0cae10d6441498e4515ae8ff19e149844caaa17aeef1e"
+    },
+    {
+      "file": "spatula_under_table.jpeg",
+      "subject": "spatula",
+      "relation": "under",
+      "anchor": "table",
+      "caption": "A spatula under a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "7538e552e26b5493a39525c8ffc5f327143758d9a046f37e79e3cace2c1cfd89"
+    },
+    {
+      "file": "sunglasses_left_of_armchair.jpeg",
+      "subject": "sunglasses",
+      "relation": "left_of",
+      "anchor": "armchair",
+      "caption": "A sunglasses to the left of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "b1cb2cb80795b3593a44db7a1f0f37fda6cbdbb044c68b57eb12ac478ec308ff"
+    },
+    {
+      "file": "sunglasses_left_of_chair.jpeg",
+      "subject": "sunglasses",
+      "relation": "left_of",
+      "anchor": "chair",
+      "caption": "A sunglasses to the left of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "bd4f2d400903e1a60101d009a45bb9a193540c4c41fcc132fd3d4b9bbeff9cd3"
+    },
+    {
+      "file": "sunglasses_left_of_table.jpeg",
+      "subject": "sunglasses",
+      "relation": "left_of",
+      "anchor": "table",
+      "caption": "A sunglasses to the left of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "cd7de74ec0d7f5fdef200ef765dd15e7fab0a533f61a34a19b161dbef13cec6f"
+    },
+    {
+      "file": "sunglasses_on_armchair.jpeg",
+      "subject": "sunglasses",
+      "relation": "on",
+      "anchor": "armchair",
+      "caption": "A sunglasses on a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "5dc9d2a0bd840974b1fb18288586101e20ae5907bb9efa1a79afbd341b6e83ae"
+    },
+    {
+      "file": "sunglasses_on_chair.jpeg",
+      "subject": "sunglasses",
+      "relation": "on",
+      "anchor": "chair",
+      "caption": "A sunglasses on a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "58312fbbddf018391020fb0c366d123abbafc4d6b91213cb68c81c3f68ffb387"
+    },
+    {
+      "file": "sunglasses_on_table.jpeg",
+      "subject": "sunglasses",
+      "relation": "on",
+      "anchor": "table",
+      "caption": "A sunglasses on a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "4964ac99c0abc7e78bdbd0d9496277895a15a0b86adc212296619c5f372591aa"
+    },
+    {
+      "file": "sunglasses_right_of_armchair.jpeg",
+      "subject": "sunglasses",
+      "relation": "right_of",
+      "anchor": "armchair",
+      "caption": "A sunglasses to the right of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "63136835b3522d8f3d6e267bf1e08cfb72d6e19d7e78cb07717c3ba4f2882c48"
+    },
+    {
+      "file": "sunglasses_right_of_chair.jpeg",
+      "subject": "sunglasses",
+      "relation": "right_of",
+      "anchor": "chair",
+      "caption": "A sunglasses to the right of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "db00814e411865560ad4519da6946e24324ccb51b647db461f70f46089dee75d"
+    },
+    {
+      "file": "sunglasses_right_of_table.jpeg",
+      "subject": "sunglasses",
+      "relation": "right_of",
+      "anchor": "table",
+      "caption": "A sunglasses to the right of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "bc9d204631fb8b96b90883fc8cfa71246687e73871a53af7dd44aa055c352be8"
+    },
+    {
+      "file": "sunglasses_under_armchair.jpeg",
+      "subject": "sunglasses",
+      "relation": "under",
+      "anchor": "armchair",
+      "caption": "A sunglasses under a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "c3ca4e6caa222a3c492f3b9d0be45f80208eaa563b360fa341954cd003e4a70b"
+    },
+    {
+      "file": "sunglasses_under_chair.jpeg",
+      "subject": "sunglasses",
+      "relation": "under",
+      "anchor": "chair",
+      "caption": "A sunglasses under a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "9b57ec7aac7065f54a3f83c544c160f0b0b56e68b29a140ebf94b7bb889cc347"
+    },
+    {
+      "file": "sunglasses_under_table.jpeg",
+      "subject": "sunglasses",
+      "relation": "under",
+      "anchor": "table",
+      "caption": "A sunglasses under a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "53014d0fcbdee2fbfd06a511b7ca6ac4e7379392b1dba08f2b258e19e95b00f6"
+    },
+    {
+      "file": "tape_left_of_armchair.jpeg",
+      "subject": "tape",
+      "relation": "left_of",
+      "anchor": "armchair",
+      "caption": "A tape to the left of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "e1d72d314e082746f619ac30a3ff6b0b451c50e1109bbff8f17340a17a73649f"
+    },
+    {
+      "file": "tape_on_armchair.jpeg",
+      "subject": "tape",
+      "relation": "on",
+      "anchor": "armchair",
+      "caption": "A tape on a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "4134f051dc27dd2985b6e29fb76b6d5ec4a2c29fc9ff8e7fa018739dc3e6b401"
+    },
+    {
+      "file": "tape_right_of_armchair.jpeg",
+      "subject": "tape",
+      "relation": "right_of",
+      "anchor": "armchair",
+      "caption": "A tape to the right of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "5530733eb98063f81eb92b4d55431df360bb4f71ddcd4eb611b3296ba67a4033"
+    },
+    {
+      "file": "tape_under_armchair.jpeg",
+      "subject": "tape",
+      "relation": "under",
+      "anchor": "armchair",
+      "caption": "A tape under a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "ecb53e7271232edabbd787d14984e2acf1276cf33b634d570d49c0e9d6d58497"
+    },
+    {
+      "file": "toilet-roll_left_of_chair.jpeg",
+      "subject": "toilet-roll",
+      "relation": "left_of",
+      "anchor": "chair",
+      "caption": "A toilet roll to the left of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "65ac834d27fd2ab04b1b47984b624860da9003065fe43d716b25972eb40f9654"
+    },
+    {
+      "file": "toilet-roll_left_of_table.jpeg",
+      "subject": "toilet-roll",
+      "relation": "left_of",
+      "anchor": "table",
+      "caption": "A toilet roll to the left of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "8bbde34a48d158e9989d16612467f6b310aa193f63765edeecd8a1bb91b1d54c"
+    },
+    {
+      "file": "toilet-roll_on_chair.jpeg",
+      "subject": "toilet-roll",
+      "relation": "on",
+      "anchor": "chair",
+      "caption": "A toilet roll on a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "e7e92287b73398794117305ed195d82403b41072db29b58437f53c136380ce61"
+    },
+    {
+      "file": "toilet-roll_on_table.jpeg",
+      "subject": "toilet-roll",
+      "relation": "on",
+      "anchor": "table",
+      "caption": "A toilet roll on a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "62d635a1e80b888b7b6a137d90f42f51c7ded89ffee8c71f8fd2990f5f63fd13"
+    },
+    {
+      "file": "toilet-roll_right_of_chair.jpeg",
+      "subject": "toilet-roll",
+      "relation": "right_of",
+      "anchor": "chair",
+      "caption": "A toilet roll to the right of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "aa9d86227f9293341cc75c0e5c49674019357352d27747a82a7ad6ca8aa6c1f8"
+    },
+    {
+      "file": "toilet-roll_right_of_table.jpeg",
+      "subject": "toilet-roll",
+      "relation": "right_of",
+      "anchor": "table",
+      "caption": "A toilet roll to the right of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "ca01eaa7bbf612bec59a1d1d3d9f7d362b2e8d4227e8c852e0b6f631d03ef39a"
+    },
+    {
+      "file": "toilet-roll_under_chair.jpeg",
+      "subject": "toilet-roll",
+      "relation": "under",
+      "anchor": "chair",
+      "caption": "A toilet roll under a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "d4920943f6eeb29f894a43d5dd0ca60ac2deee2b22f4607bb51f6064d6b9e771"
+    },
+    {
+      "file": "toilet-roll_under_table.jpeg",
+      "subject": "toilet-roll",
+      "relation": "under",
+      "anchor": "table",
+      "caption": "A toilet roll under a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "f017d71854ea3e87d63991f4c2b5fab67cd97190462db9187328b60a826ccc3a"
+    },
+    {
+      "file": "toy-cactus_left_of_chair.jpeg",
+      "subject": "toy-cactus",
+      "relation": "left_of",
+      "anchor": "chair",
+      "caption": "A toy cactus to the left of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "07e4a9be3b1a151b67faab7986fe77d28d0035cfb21b5b38d024c0cf616c7f98"
+    },
+    {
+      "file": "toy-cactus_on_chair.jpeg",
+      "subject": "toy-cactus",
+      "relation": "on",
+      "anchor": "chair",
+      "caption": "A toy cactus on a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "74dcb64f8bbeb8d8121c94c1830221e2186c021b95332e993061298576c7442a"
+    },
+    {
+      "file": "toy-cactus_right_of_chair.jpeg",
+      "subject": "toy-cactus",
+      "relation": "right_of",
+      "anchor": "chair",
+      "caption": "A toy cactus to the right of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "c5fb3fc05f510cb49d7db5bf375ff1e0d2420e2dd21f306d2094c14e09f8a52e"
+    },
+    {
+      "file": "toy-cactus_under_chair.jpeg",
+      "subject": "toy-cactus",
+      "relation": "under",
+      "anchor": "chair",
+      "caption": "A toy cactus under a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "f0fea1c57fd7554ee10576acf0d7f8d5be0dcc9862f47be0db1f62dade575de7"
+    },
+    {
+      "file": "vase_left_of_chair.jpeg",
+      "subject": "vase",
+      "relation": "left_of",
+      "anchor": "chair",
+      "caption": "A vase to the left of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "0481b4a3672fee8a7e28597ca62fa3708bb773d6b425f5313bcc27c3f48b13db"
+    },
+    {
+      "file": "vase_on_chair.jpeg",
+      "subject": "vase",
+      "relation": "on",
+      "anchor": "chair",
+      "caption": "A vase on a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "4422ce05cee42e850713722bc3a400db94e0bd40c477d066177e323f6d47bb0c"
+    },
+    {
+      "file": "vase_right_of_chair.jpeg",
+      "subject": "vase",
+      "relation": "right_of",
+      "anchor": "chair",
+      "caption": "A vase to the right of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "9223a36e7b0ea58504cfa253beef044d7503eeb56cbe85bcd1bd05b3506b450a"
+    },
+    {
+      "file": "vase_under_chair.jpeg",
+      "subject": "vase",
+      "relation": "under",
+      "anchor": "chair",
+      "caption": "A vase under a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "6a7e804ba9a58e3e049302277eedddd6a814f61dc925b3730248419e13122433"
+    },
+    {
+      "file": "water-bottle_left_of_armchair.jpeg",
+      "subject": "water-bottle",
+      "relation": "left_of",
+      "anchor": "armchair",
+      "caption": "A water bottle to the left of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "d17a38b1c5e6cce29e6899fde28b61a2771add3c3592a528604005199decab00"
+    },
+    {
+      "file": "water-bottle_left_of_chair.jpeg",
+      "subject": "water-bottle",
+      "relation": "left_of",
+      "anchor": "chair",
+      "caption": "A water bottle to the left of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "29118d4a05e8c978d4d667feb7414abbbfbffbedc65d7523fb7c7bfe2040f2a5"
+    },
+    {
+      "file": "water-bottle_on_armchair.jpeg",
+      "subject": "water-bottle",
+      "relation": "on",
+      "anchor": "armchair",
+      "caption": "A water bottle on a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "be4234a8e989907b8631058448b1a15312e4ab0b21f899e215156d597cd085a9"
+    },
+    {
+      "file": "water-bottle_on_chair.jpeg",
+      "subject": "water-bottle",
+      "relation": "on",
+      "anchor": "chair",
+      "caption": "A water bottle on a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "19b139e557355adeaeeee474ed5f4a4976c150da2c69a25831999e6a1ed3c00c"
+    },
+    {
+      "file": "water-bottle_right_of_armchair.jpeg",
+      "subject": "water-bottle",
+      "relation": "right_of",
+      "anchor": "armchair",
+      "caption": "A water bottle to the right of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "3eafe7762346931d552a13242ca35be08fdb0ebd1c026a9d9e7997e422802fb4"
+    },
+    {
+      "file": "water-bottle_right_of_chair.jpeg",
+      "subject": "water-bottle",
+      "relation": "right_of",
+      "anchor": "chair",
+      "caption": "A water bottle to the right of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "e788f792b484f1682666f937ad97b5ee70fd1c7bc7c8b36bc85decb350532673"
+    },
+    {
+      "file": "water-bottle_under_armchair.jpeg",
+      "subject": "water-bottle",
+      "relation": "under",
+      "anchor": "armchair",
+      "caption": "A water bottle under a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "9a2b4f9029e83013def78571653ae724055de7411024d72afb43a8c0422344bb"
+    },
+    {
+      "file": "water-bottle_under_chair.jpeg",
+      "subject": "water-bottle",
+      "relation": "under",
+      "anchor": "chair",
+      "caption": "A water bottle under a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "d67151b9c8d0a10dfc9633bab1da7caa9c6f707d395aa67932783152dffe86a5"
+    },
+    {
+      "file": "water-filter_left_of_chair.jpeg",
+      "subject": "water-filter",
+      "relation": "left_of",
+      "anchor": "chair",
+      "caption": "A water filter to the left of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "bb99e50d299a54322c4ebd61976e37b403b37f5f4417a55ce25cfe72993cd154"
+    },
+    {
+      "file": "water-filter_on_chair.jpeg",
+      "subject": "water-filter",
+      "relation": "on",
+      "anchor": "chair",
+      "caption": "A water filter on a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "f849247d3e361613475f534b3c5c51ed87d02ca29bc271f8a4069c757609b540"
+    },
+    {
+      "file": "water-filter_right_of_chair.jpeg",
+      "subject": "water-filter",
+      "relation": "right_of",
+      "anchor": "chair",
+      "caption": "A water filter to the right of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "c4cbc4c9e069c3cf38b79b56453699e7def0009a3ef6fc328f047f5ce0e380f7"
+    },
+    {
+      "file": "water-filter_under_chair.jpeg",
+      "subject": "water-filter",
+      "relation": "under",
+      "anchor": "chair",
+      "caption": "A water filter under a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "2739e1e4fb588e3d44749224160aedd4f3b978362deb8baf5c4f713b88c81be9"
+    },
+    {
+      "file": "wineglass_left_of_armchair.jpeg",
+      "subject": "wineglass",
+      "relation": "left_of",
+      "anchor": "armchair",
+      "caption": "A wineglass to the left of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "fae8fb366bff3ee6a1323becd180720c7b64aa36e4934f0be2f1bbfd5be9b71e"
+    },
+    {
+      "file": "wineglass_left_of_chair.jpeg",
+      "subject": "wineglass",
+      "relation": "left_of",
+      "anchor": "chair",
+      "caption": "A wineglass to the left of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "351e6ae051dd725fd5921c73c713e04d18c95b49e349a33ec1b4cd52388f4fdb"
+    },
+    {
+      "file": "wineglass_left_of_table.jpeg",
+      "subject": "wineglass",
+      "relation": "left_of",
+      "anchor": "table",
+      "caption": "A wineglass to the left of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "5911cce0d79580d35b207b818e4dca201c39b8aff5a6ea4de1cd0a555ab07bbf"
+    },
+    {
+      "file": "wineglass_on_armchair.jpeg",
+      "subject": "wineglass",
+      "relation": "on",
+      "anchor": "armchair",
+      "caption": "A wineglass on a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "a91d6e1fea8305539443b10ad0faf07c3f983103fa84ac782edb6938d33256de"
+    },
+    {
+      "file": "wineglass_on_chair.jpeg",
+      "subject": "wineglass",
+      "relation": "on",
+      "anchor": "chair",
+      "caption": "A wineglass on a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "0e435bf4baf8929a425c746bb84c298118885f6a4122c8e5fff584110df2b7b6"
+    },
+    {
+      "file": "wineglass_on_table.jpeg",
+      "subject": "wineglass",
+      "relation": "on",
+      "anchor": "table",
+      "caption": "A wineglass on a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "8772e47fee249ce0c8d4575d0f196d050263578d375dc2eeba5c2397b3af8126"
+    },
+    {
+      "file": "wineglass_right_of_armchair.jpeg",
+      "subject": "wineglass",
+      "relation": "right_of",
+      "anchor": "armchair",
+      "caption": "A wineglass to the right of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "3bb2207ad7c535069fa218013e4d4f046e115f577ccf1dd16c4518e387a87608"
+    },
+    {
+      "file": "wineglass_right_of_chair.jpeg",
+      "subject": "wineglass",
+      "relation": "right_of",
+      "anchor": "chair",
+      "caption": "A wineglass to the right of a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "a4727e1a98ebfbcb858104f9a9e1a7af3c5283a1d3f936dd9732a808f8b68253"
+    },
+    {
+      "file": "wineglass_right_of_table.jpeg",
+      "subject": "wineglass",
+      "relation": "right_of",
+      "anchor": "table",
+      "caption": "A wineglass to the right of a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "16e18302280ff5938b601b6d95a0764fc1b8ed2100c112ca85bac0b422f29d6f"
+    },
+    {
+      "file": "wineglass_under_armchair.jpeg",
+      "subject": "wineglass",
+      "relation": "under",
+      "anchor": "armchair",
+      "caption": "A wineglass under a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "40fe30cbdd6fb5a389b623c685afa22c2bb2d2656e662412aee415408454387e"
+    },
+    {
+      "file": "wineglass_under_chair.jpeg",
+      "subject": "wineglass",
+      "relation": "under",
+      "anchor": "chair",
+      "caption": "A wineglass under a chair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "bf6340fdeb5e34d28a3b4a0f74215f80b1af9dfdacc1c18251107604f9190b56"
+    },
+    {
+      "file": "wineglass_under_table.jpeg",
+      "subject": "wineglass",
+      "relation": "under",
+      "anchor": "table",
+      "caption": "A wineglass under a table",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "ec4dacb12a22b58d01148c2017a058f53ff1d693dfd0dc00fd661d5df0eacf15"
+    },
+    {
+      "file": "yarn_left_of_armchair.jpeg",
+      "subject": "yarn",
+      "relation": "left_of",
+      "anchor": "armchair",
+      "caption": "A yarn to the left of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "20e7481c698930909438bb6b21c9335623b12915a66d7e73f3af176e7709b8dd"
+    },
+    {
+      "file": "yarn_on_armchair.jpeg",
+      "subject": "yarn",
+      "relation": "on",
+      "anchor": "armchair",
+      "caption": "A yarn on a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "6a6966dbee36e1116db5ee4fd6fcad1f14a4703379a0d462f42fafa19cdce8d6"
+    },
+    {
+      "file": "yarn_right_of_armchair.jpeg",
+      "subject": "yarn",
+      "relation": "right_of",
+      "anchor": "armchair",
+      "caption": "A yarn to the right of a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "f4ff031337a26fb71083c7822968faed0511a7bec8a6151644a4f2a510979a60"
+    },
+    {
+      "file": "yarn_under_armchair.jpeg",
+      "subject": "yarn",
+      "relation": "under",
+      "anchor": "armchair",
+      "caption": "A yarn under a armchair",
+      "size": [
+        1280,
+        960
+      ],
+      "orientation": 1,
+      "sha256": "8d5320efdfd5f89a622d743892b96e7c5e6c289cbb9bde09dcd1c716c341fc20"
+    }
+  ]
+}

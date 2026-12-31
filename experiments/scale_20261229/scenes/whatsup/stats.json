@@ -1,0 +1,29 @@
+{
+ "name": "whatsup",
+ "gallery": 400,
+ "unique_image_sha256": 400,
+ "queries": 1200,
+ "unique_references": 400,
+ "unique_targets": 400,
+ "endpoint_images": 400,
+ "ordered_pairs": 1200,
+ "unordered_pairs": 600,
+ "unique_texts": 936,
+ "unique_ref_text": 1200,
+ "groups": 50,
+ "kinds": {
+  "object": 400,
+  "position": 400,
+  "both": 400
+ },
+ "operations": {
+  "object": 400,
+  "position": 400,
+  "both": 400
+ },
+ "sources": {
+  "data/whatsup_paired_transfer_20261126/queries.json": "0636cd4c4183fe6f73321ed68ce8a5c80edd0570aed8e8cd5c605545446f27f8",
+  "data/whatsup_paired_transfer_20261126/answers.json": "da4fff9f732f412a278a0821d73008264392aef9b967e17a06f86835e2de7080",
+  "data/whatsup_paired_transfer_20261126/manifest.json": "4ec4b1e5ee5bc6a7167dd8949c7983430cd7c924e1fcccd6110f6ea7a8133f8a"
+ }
+}

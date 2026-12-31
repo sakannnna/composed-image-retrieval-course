@@ -1,0 +1,23 @@
+{
+  "model": {
+    "path": ".\\experiments\\cir_pilot\\weights\\Qwen3-VL-2B-Instruct",
+    "config.json_sha256": "bec4b3d446efa05807365c9e1cec03ac590836879d02f3a6da879971154bdd3b",
+    "download_manifest.json_sha256": "c6a1d03b84b5dbd52f83b3353be072ebb463ab738cbaf25d9ee56020591d43f0",
+    "weights": [
+      {
+        "name": "model.safetensors",
+        "bytes": 4255140312,
+        "mtime_ns": 1794940397558927100
+      }
+    ]
+  },
+  "max_pixels": 200704,
+  "min_pixels": 4096,
+  "dtype": "bfloat16",
+  "attention": "sdpa",
+  "generation": "greedy",
+  "max_new_tokens": 96,
+  "transformers": "4.57.3",
+  "prompt_sha256": "1230fb78b5e5d4ba25f98f562e706a80e2d9e614c48d3ddd6a8843d0c7a9a447",
+  "mode": "structured"
+}

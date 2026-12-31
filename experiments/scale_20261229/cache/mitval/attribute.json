@@ -1,0 +1,41 @@
+{
+ "fields": [
+  "main subject or object in the scene",
+  "main color of the garment",
+  "presence of a large printed graphic on the front of the garment"
+ ],
+ "job_sha": "2e12c9075b2651dc079f67032c2b9076f27c32b66da463b27d78e364dd3a7a20",
+ "images": 491,
+ "vectors": 491,
+ "blocks": [
+  {
+   "start": 0,
+   "pictures": 192,
+   "vectors": 192,
+   "batch": 10,
+   "seconds": 5.301478900015354,
+   "max_allocated_MiB": 3721.65673828125,
+   "max_reserved_MiB": 3758.0
+  },
+  {
+   "start": 192,
+   "pictures": 192,
+   "vectors": 192,
+   "batch": 10,
+   "seconds": 4.9130906000500545,
+   "max_allocated_MiB": 3721.6572265625,
+   "max_reserved_MiB": 3758.0
+  },
+  {
+   "start": 384,
+   "pictures": 107,
+   "vectors": 107,
+   "batch": 10,
+   "seconds": 2.730240499950014,
+   "max_allocated_MiB": 3721.6572265625,
+   "max_reserved_MiB": 3758.0
+  }
+ ],
+ "compute_s": 12.944810000015423,
+ "max_allocated_MiB": 3721.6572265625
+}

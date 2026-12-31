@@ -1,0 +1,39 @@
+{
+  "dev": {
+    "n": 19,
+    "methods": {
+      "coarse": {
+        "correct": 12,
+        "changed": 0,
+        "gains": 0,
+        "losses": 0,
+        "other_or_unknown": 7,
+        "paired": 9,
+        "both": 4
+      },
+      "automatic": {
+        "correct": 11,
+        "changed": 1,
+        "gains": 0,
+        "losses": 1,
+        "other_or_unknown": 8,
+        "paired": 9,
+        "both": 3
+      },
+      "size_control": {
+        "correct": 11,
+        "changed": 1,
+        "gains": 0,
+        "losses": 1,
+        "other_or_unknown": 8,
+        "paired": 9,
+        "both": 3
+      }
+    },
+    "distinct_coarse_windows": {
+      "grounded": 14,
+      "weak_overlap": 4,
+      "ambiguous_pair": 2
+    }
+  }
+}

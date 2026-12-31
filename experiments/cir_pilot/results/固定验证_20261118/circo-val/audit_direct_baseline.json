@@ -1,0 +1,66 @@
+{
+  "dataset": "circo-val",
+  "mode": "direct",
+  "n": 220,
+  "baseline_path": ".\\experiments\\cir_pilot\\results\\circo\\lincir_rankings.json",
+  "baseline_sha256": "4e8f7397d48e0b2074f3b2a607b0d32f7560afe1267f92db64618f5214ed4c1f",
+  "reference_filtering": "none, unchanged official CIRCO/LinCIR protocol",
+  "reference_present_in_baseline_top10_queries": 121,
+  "input_fields_whitelisted": true,
+  "candidate_source_exact_saved_lincir_top10": true,
+  "candidate_target_injection_detected": false,
+  "baseline_metrics": {
+    "n": 220,
+    "mAP@5": 10.593055555555555,
+    "mAP@10": 12.266743326118325,
+    "mAP@25": 13.817723372011772,
+    "mAP@50": 14.516974938503505,
+    "single_target_R@5": 21.818181818181817,
+    "single_target_R@10": 35.90909090909091,
+    "single_target_R@25": 51.81818181818182,
+    "single_target_R@50": 62.72727272727273,
+    "any_annotated_positive_top1_percent": 14.545454545454545,
+    "semantic_mAP@10": {
+      "comparative_statement": 8.215892857142856,
+      "compare_change": 10.466092961732498,
+      "spatial_relations_background": 14.034460978835977,
+      "viewpoint": 8.157793209876543,
+      "direct_addressing": 13.4875033346672,
+      "statement_with_conjunction": 11.09827477739063,
+      "addition": 11.381820436507937,
+      "negation": 4.917091836734694,
+      "cardinality": 15.533390533390532
+    }
+  },
+  "checks": [
+    "Exact frozen split/public validation query IDs.",
+    "Inference tasks contain only reference, instruction and saved LinCIR candidates; no target/condition labels.",
+    "MA-CIR excludes reference; CIRCO preserves official unfiltered gallery.",
+    "Metrics independently recomputed from original annotations."
+  ],
+  "official_scorer_sha256": "bd9441d88ad4dcf56f6c49bd748a6cd201dc8b76380ee4a36210d04be4eb192a",
+  "official_evaluator_results": {
+    "lincir": {
+      "mAP@5": 10.593055555555557,
+      "mAP@10": 12.266743326118327,
+      "mAP@25": 13.81772337201177,
+      "mAP@50": 14.516974938503505,
+      "single_target_R@5": 21.818181818181817,
+      "single_target_R@10": 35.90909090909091,
+      "single_target_R@25": 51.81818181818182,
+      "single_target_R@50": 62.727272727272734,
+      "semantic_mAP@10": {
+        "cardinality": 15.533390533390534,
+        "addition": 11.381820436507937,
+        "negation": 4.917091836734693,
+        "direct_addressing": 13.4875033346672,
+        "compare_change": 10.466092961732496,
+        "comparative_statement": 8.215892857142856,
+        "statement_with_conjunction": 11.098274777390632,
+        "spatial_relations_background": 14.034460978835977,
+        "viewpoint": 8.157793209876543
+      }
+    }
+  },
+  "passed": true
+}

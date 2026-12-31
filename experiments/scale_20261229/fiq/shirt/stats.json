@@ -1,0 +1,32 @@
+{
+ "source": "shirt",
+ "gallery": 5998,
+ "queries": 1817,
+ "used_products": 2797,
+ "unique_references": 1399,
+ "unique_targets": 1817,
+ "unordered_pairs": 1800,
+ "components_with_queries": 999,
+ "max_component": 16,
+ "kind": {
+  "color+graphic": 723,
+  "sleeve+color+graphic": 151,
+  "color": 479,
+  "sleeve+graphic": 49,
+  "other": 25,
+  "sleeve+color": 259,
+  "sleeve": 52,
+  "graphic": 79
+ },
+ "guard": {
+  "0": 1306,
+  "None": 151,
+  "1": 101,
+  "2": 259
+ },
+ "mode": {
+  "inferred": 1666,
+  "none": 151
+ },
+ "parser_sha256": "f95f75043e3cabbbdd729b5f6eda1a68dfa44cdcca83aa0e5ac4046bddb3ffb4"
+}

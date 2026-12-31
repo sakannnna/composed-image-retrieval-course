@@ -1,0 +1,439 @@
+{
+  "scope": "Post-hoc development score ablation; same 25 queries and cached predictions; no new model calls",
+  "source_sha256": "035abeea442d5ab7425086662ea9280c2f751416214ebcddb54110ed6a0440b9",
+  "config_hash": "c73d68755c60a4af",
+  "formula": "w * original rank prior + (1-w) * mean condition satisfaction; whole-query fallback unchanged",
+  "results": [
+    {
+      "prior_weight": 0,
+      "n": 25,
+      "metrics": {
+        "R@1": 24.0,
+        "R@5": 68.0,
+        "R@10": 88.0
+      },
+      "gained_ids": [
+        1599,
+        1412,
+        1158
+      ],
+      "lost_ids": [
+        869,
+        1478
+      ],
+      "rows": [
+        {
+          "query_id": 928,
+          "base_rank": 2,
+          "target_rank": 2
+        },
+        {
+          "query_id": 1279,
+          "base_rank": 6,
+          "target_rank": 9
+        },
+        {
+          "query_id": 1387,
+          "base_rank": 5,
+          "target_rank": 2
+        },
+        {
+          "query_id": 225,
+          "base_rank": 8,
+          "target_rank": 8
+        },
+        {
+          "query_id": 1040,
+          "base_rank": 2,
+          "target_rank": 2
+        },
+        {
+          "query_id": 1308,
+          "base_rank": 2,
+          "target_rank": 4
+        },
+        {
+          "query_id": 382,
+          "base_rank": 18,
+          "target_rank": 18
+        },
+        {
+          "query_id": 367,
+          "base_rank": 4,
+          "target_rank": 3
+        },
+        {
+          "query_id": 1599,
+          "base_rank": 2,
+          "target_rank": 1
+        },
+        {
+          "query_id": 31,
+          "base_rank": 7,
+          "target_rank": 4
+        },
+        {
+          "query_id": 1412,
+          "base_rank": 3,
+          "target_rank": 1
+        },
+        {
+          "query_id": 869,
+          "base_rank": 1,
+          "target_rank": 2
+        },
+        {
+          "query_id": 1158,
+          "base_rank": 2,
+          "target_rank": 1
+        },
+        {
+          "query_id": 1207,
+          "base_rank": 44,
+          "target_rank": 44
+        },
+        {
+          "query_id": 1386,
+          "base_rank": 2,
+          "target_rank": 3
+        },
+        {
+          "query_id": 1844,
+          "base_rank": 1,
+          "target_rank": 1
+        },
+        {
+          "query_id": 1555,
+          "base_rank": 1,
+          "target_rank": 1
+        },
+        {
+          "query_id": 772,
+          "base_rank": 203,
+          "target_rank": 203
+        },
+        {
+          "query_id": 1461,
+          "base_rank": 5,
+          "target_rank": 3
+        },
+        {
+          "query_id": 1478,
+          "base_rank": 1,
+          "target_rank": 4
+        },
+        {
+          "query_id": 1293,
+          "base_rank": 1,
+          "target_rank": 1
+        },
+        {
+          "query_id": 1284,
+          "base_rank": 10,
+          "target_rank": 10
+        },
+        {
+          "query_id": 1036,
+          "base_rank": 4,
+          "target_rank": 10
+        },
+        {
+          "query_id": 749,
+          "base_rank": 4,
+          "target_rank": 4
+        },
+        {
+          "query_id": 1377,
+          "base_rank": 7,
+          "target_rank": 7
+        }
+      ]
+    },
+    {
+      "prior_weight": 0.2,
+      "n": 25,
+      "metrics": {
+        "R@1": 24.0,
+        "R@5": 68.0,
+        "R@10": 88.0
+      },
+      "gained_ids": [
+        1599,
+        1412,
+        1158
+      ],
+      "lost_ids": [
+        869,
+        1478
+      ],
+      "rows": [
+        {
+          "query_id": 928,
+          "base_rank": 2,
+          "target_rank": 2
+        },
+        {
+          "query_id": 1279,
+          "base_rank": 6,
+          "target_rank": 9
+        },
+        {
+          "query_id": 1387,
+          "base_rank": 5,
+          "target_rank": 2
+        },
+        {
+          "query_id": 225,
+          "base_rank": 8,
+          "target_rank": 8
+        },
+        {
+          "query_id": 1040,
+          "base_rank": 2,
+          "target_rank": 2
+        },
+        {
+          "query_id": 1308,
+          "base_rank": 2,
+          "target_rank": 3
+        },
+        {
+          "query_id": 382,
+          "base_rank": 18,
+          "target_rank": 18
+        },
+        {
+          "query_id": 367,
+          "base_rank": 4,
+          "target_rank": 3
+        },
+        {
+          "query_id": 1599,
+          "base_rank": 2,
+          "target_rank": 1
+        },
+        {
+          "query_id": 31,
+          "base_rank": 7,
+          "target_rank": 4
+        },
+        {
+          "query_id": 1412,
+          "base_rank": 3,
+          "target_rank": 1
+        },
+        {
+          "query_id": 869,
+          "base_rank": 1,
+          "target_rank": 2
+        },
+        {
+          "query_id": 1158,
+          "base_rank": 2,
+          "target_rank": 1
+        },
+        {
+          "query_id": 1207,
+          "base_rank": 44,
+          "target_rank": 44
+        },
+        {
+          "query_id": 1386,
+          "base_rank": 2,
+          "target_rank": 2
+        },
+        {
+          "query_id": 1844,
+          "base_rank": 1,
+          "target_rank": 1
+        },
+        {
+          "query_id": 1555,
+          "base_rank": 1,
+          "target_rank": 1
+        },
+        {
+          "query_id": 772,
+          "base_rank": 203,
+          "target_rank": 203
+        },
+        {
+          "query_id": 1461,
+          "base_rank": 5,
+          "target_rank": 3
+        },
+        {
+          "query_id": 1478,
+          "base_rank": 1,
+          "target_rank": 3
+        },
+        {
+          "query_id": 1293,
+          "base_rank": 1,
+          "target_rank": 1
+        },
+        {
+          "query_id": 1284,
+          "base_rank": 10,
+          "target_rank": 10
+        },
+        {
+          "query_id": 1036,
+          "base_rank": 4,
+          "target_rank": 10
+        },
+        {
+          "query_id": 749,
+          "base_rank": 4,
+          "target_rank": 4
+        },
+        {
+          "query_id": 1377,
+          "base_rank": 7,
+          "target_rank": 7
+        }
+      ]
+    },
+    {
+      "prior_weight": 0.5,
+      "n": 25,
+      "metrics": {
+        "R@1": 28.0,
+        "R@5": 68.0,
+        "R@10": 88.0
+      },
+      "gained_ids": [
+        1599,
+        1158
+      ],
+      "lost_ids": [],
+      "rows": [
+        {
+          "query_id": 928,
+          "base_rank": 2,
+          "target_rank": 2
+        },
+        {
+          "query_id": 1279,
+          "base_rank": 6,
+          "target_rank": 7
+        },
+        {
+          "query_id": 1387,
+          "base_rank": 5,
+          "target_rank": 4
+        },
+        {
+          "query_id": 225,
+          "base_rank": 8,
+          "target_rank": 8
+        },
+        {
+          "query_id": 1040,
+          "base_rank": 2,
+          "target_rank": 2
+        },
+        {
+          "query_id": 1308,
+          "base_rank": 2,
+          "target_rank": 2
+        },
+        {
+          "query_id": 382,
+          "base_rank": 18,
+          "target_rank": 18
+        },
+        {
+          "query_id": 367,
+          "base_rank": 4,
+          "target_rank": 4
+        },
+        {
+          "query_id": 1599,
+          "base_rank": 2,
+          "target_rank": 1
+        },
+        {
+          "query_id": 31,
+          "base_rank": 7,
+          "target_rank": 7
+        },
+        {
+          "query_id": 1412,
+          "base_rank": 3,
+          "target_rank": 2
+        },
+        {
+          "query_id": 869,
+          "base_rank": 1,
+          "target_rank": 1
+        },
+        {
+          "query_id": 1158,
+          "base_rank": 2,
+          "target_rank": 1
+        },
+        {
+          "query_id": 1207,
+          "base_rank": 44,
+          "target_rank": 44
+        },
+        {
+          "query_id": 1386,
+          "base_rank": 2,
+          "target_rank": 2
+        },
+        {
+          "query_id": 1844,
+          "base_rank": 1,
+          "target_rank": 1
+        },
+        {
+          "query_id": 1555,
+          "base_rank": 1,
+          "target_rank": 1
+        },
+        {
+          "query_id": 772,
+          "base_rank": 203,
+          "target_rank": 203
+        },
+        {
+          "query_id": 1461,
+          "base_rank": 5,
+          "target_rank": 5
+        },
+        {
+          "query_id": 1478,
+          "base_rank": 1,
+          "target_rank": 1
+        },
+        {
+          "query_id": 1293,
+          "base_rank": 1,
+          "target_rank": 1
+        },
+        {
+          "query_id": 1284,
+          "base_rank": 10,
+          "target_rank": 10
+        },
+        {
+          "query_id": 1036,
+          "base_rank": 4,
+          "target_rank": 5
+        },
+        {
+          "query_id": 749,
+          "base_rank": 4,
+          "target_rank": 4
+        },
+        {
+          "query_id": 1377,
+          "base_rank": 7,
+          "target_rank": 7
+        }
+      ]
+    }
+  ]
+}

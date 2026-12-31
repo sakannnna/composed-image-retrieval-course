@@ -1,0 +1,203 @@
+{
+ "fields": [
+  "sleeve length of the garment",
+  "main color of the garment",
+  "presence of a large printed graphic on the front of the garment"
+ ],
+ "job_sha": "5634cb5b5868007eb93b13d0e8b33ed7a985f2ce2dfc2b3ab020dd11da24940d",
+ "images": 3862,
+ "vectors": 5940,
+ "blocks": [
+  {
+   "start": 0,
+   "pictures": 192,
+   "vectors": 285,
+   "batch": 10,
+   "seconds": 9.572241200017743,
+   "max_allocated_MiB": 3873.90380859375,
+   "max_reserved_MiB": 4098.0
+  },
+  {
+   "start": 192,
+   "pictures": 192,
+   "vectors": 294,
+   "batch": 10,
+   "seconds": 8.95108460006304,
+   "max_allocated_MiB": 3873.99365234375,
+   "max_reserved_MiB": 4098.0
+  },
+  {
+   "start": 384,
+   "pictures": 192,
+   "vectors": 331,
+   "batch": 10,
+   "seconds": 11.394925700034946,
+   "max_allocated_MiB": 3873.99365234375,
+   "max_reserved_MiB": 4098.0
+  },
+  {
+   "start": 576,
+   "pictures": 192,
+   "vectors": 316,
+   "batch": 10,
+   "seconds": 12.122267000027932,
+   "max_allocated_MiB": 3873.99365234375,
+   "max_reserved_MiB": 4100.0
+  },
+  {
+   "start": 768,
+   "pictures": 192,
+   "vectors": 295,
+   "batch": 10,
+   "seconds": 12.428786900010891,
+   "max_allocated_MiB": 3873.99365234375,
+   "max_reserved_MiB": 4100.0
+  },
+  {
+   "start": 960,
+   "pictures": 192,
+   "vectors": 292,
+   "batch": 10,
+   "seconds": 12.993879699963145,
+   "max_allocated_MiB": 3873.99365234375,
+   "max_reserved_MiB": 4100.0
+  },
+  {
+   "start": 1152,
+   "pictures": 192,
+   "vectors": 289,
+   "batch": 10,
+   "seconds": 16.550666900002398,
+   "max_allocated_MiB": 3873.99365234375,
+   "max_reserved_MiB": 4100.0
+  },
+  {
+   "start": 1344,
+   "pictures": 192,
+   "vectors": 284,
+   "batch": 10,
+   "seconds": 14.133741899975576,
+   "max_allocated_MiB": 3873.99365234375,
+   "max_reserved_MiB": 4100.0
+  },
+  {
+   "start": 1536,
+   "pictures": 192,
+   "vectors": 303,
+   "batch": 10,
+   "seconds": 12.709017999935895,
+   "max_allocated_MiB": 3880.0732421875,
+   "max_reserved_MiB": 4100.0
+  },
+  {
+   "start": 1728,
+   "pictures": 192,
+   "vectors": 299,
+   "batch": 10,
+   "seconds": 11.82604449999053,
+   "max_allocated_MiB": 3880.0732421875,
+   "max_reserved_MiB": 4100.0
+  },
+  {
+   "start": 1920,
+   "pictures": 192,
+   "vectors": 285,
+   "batch": 10,
+   "seconds": 11.956968800048344,
+   "max_allocated_MiB": 3880.0732421875,
+   "max_reserved_MiB": 4100.0
+  },
+  {
+   "start": 2112,
+   "pictures": 192,
+   "vectors": 298,
+   "batch": 10,
+   "seconds": 12.029158900026232,
+   "max_allocated_MiB": 3880.0732421875,
+   "max_reserved_MiB": 4100.0
+  },
+  {
+   "start": 2304,
+   "pictures": 192,
+   "vectors": 280,
+   "batch": 10,
+   "seconds": 12.882789600058459,
+   "max_allocated_MiB": 3880.0732421875,
+   "max_reserved_MiB": 4100.0
+  },
+  {
+   "start": 2496,
+   "pictures": 192,
+   "vectors": 293,
+   "batch": 10,
+   "seconds": 12.47543069999665,
+   "max_allocated_MiB": 3880.0732421875,
+   "max_reserved_MiB": 4100.0
+  },
+  {
+   "start": 2688,
+   "pictures": 192,
+   "vectors": 299,
+   "batch": 10,
+   "seconds": 13.573853599955328,
+   "max_allocated_MiB": 3880.0732421875,
+   "max_reserved_MiB": 4100.0
+  },
+  {
+   "start": 2880,
+   "pictures": 192,
+   "vectors": 297,
+   "batch": 10,
+   "seconds": 14.04519000009168,
+   "max_allocated_MiB": 3880.0732421875,
+   "max_reserved_MiB": 4100.0
+  },
+  {
+   "start": 3072,
+   "pictures": 192,
+   "vectors": 289,
+   "batch": 10,
+   "seconds": 12.489876899984665,
+   "max_allocated_MiB": 3880.0732421875,
+   "max_reserved_MiB": 4100.0
+  },
+  {
+   "start": 3264,
+   "pictures": 192,
+   "vectors": 300,
+   "batch": 10,
+   "seconds": 12.924134900094941,
+   "max_allocated_MiB": 3880.0732421875,
+   "max_reserved_MiB": 4100.0
+  },
+  {
+   "start": 3456,
+   "pictures": 192,
+   "vectors": 296,
+   "batch": 10,
+   "seconds": 14.19603830005508,
+   "max_allocated_MiB": 3880.0732421875,
+   "max_reserved_MiB": 4100.0
+  },
+  {
+   "start": 3648,
+   "pictures": 192,
+   "vectors": 284,
+   "batch": 10,
+   "seconds": 13.217032399959862,
+   "max_allocated_MiB": 3880.0732421875,
+   "max_reserved_MiB": 4100.0
+  },
+  {
+   "start": 3840,
+   "pictures": 22,
+   "vectors": 31,
+   "batch": 10,
+   "seconds": 1.426887199981138,
+   "max_allocated_MiB": 3880.0732421875,
+   "max_reserved_MiB": 4100.0
+  }
+ ],
+ "compute_s": 253.90001770027447,
+ "max_allocated_MiB": 3880.0732421875
+}

@@ -1,0 +1,24 @@
+{
+  "query_id": "q123-1",
+  "reference": "f6bec1ee4ff1c61d6718.png",
+  "candidate": "e31527b8e1700dabb8ff.png",
+  "key": "9a3edc21aa518095a72f509698e726d68268edd097c276f4f0c7a2f7e17c0dea",
+  "status": "ok",
+  "yes_logit": 33.25,
+  "no_logit": 30.25,
+  "margin": 3.0,
+  "conditional_yes_probability": 0.9525741338729858,
+  "image_grid_thw": [
+    [
+      1,
+      28,
+      28
+    ],
+    [
+      1,
+      28,
+      28
+    ]
+  ],
+  "input_tokens": 506
+}

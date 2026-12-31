@@ -1,0 +1,27 @@
+{
+  "dataset": "macir-heldout",
+  "mode": "direct",
+  "n": 1621,
+  "baseline_path": ".\\experiments\\cir_pilot\\results\\固定验证_20261118\\baselines\\macir_heldout\\lincir_rankings.json",
+  "baseline_sha256": "9d99f950bf226e859fb34e65189ada9aa49d2b8f98456f765a42e178b9060ecd",
+  "reference_filtering": "remove reference, unchanged MA-CIR protocol",
+  "reference_present_in_baseline_top10_queries": 0,
+  "input_fields_whitelisted": true,
+  "candidate_source_exact_saved_lincir_top10": true,
+  "candidate_target_injection_detected": false,
+  "baseline_metrics": {
+    "n": 1621,
+    "R@1": 25.046267735965454,
+    "R@5": 75.13880320789636,
+    "R@10": 88.03207896360271,
+    "gained_top1_ids": [],
+    "lost_top1_ids": []
+  },
+  "checks": [
+    "Exact frozen split/public validation query IDs.",
+    "Inference tasks contain only reference, instruction and saved LinCIR candidates; no target/condition labels.",
+    "MA-CIR excludes reference; CIRCO preserves official unfiltered gallery.",
+    "Metrics independently recomputed from original annotations."
+  ],
+  "passed": true
+}

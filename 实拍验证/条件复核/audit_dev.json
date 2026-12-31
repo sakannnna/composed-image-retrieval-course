@@ -1,0 +1,2567 @@
+[
+  {
+    "qid": 21,
+    "instruction": "Reassign the left giraffe to a monkey",
+    "reference": "3564158884_899c5676e2_o.jpg",
+    "side": "left",
+    "old": "a photo of giraffe",
+    "new": "a photo of monkey",
+    "records": [
+      {
+        "image": "3564158884_899c5676e2_o_edit_6.jpg",
+        "fixed_gap": 1.040367420774261,
+        "scene_margin": 0.010008037090301514,
+        "nearby": false,
+        "evidence": [
+          0.0505819171667099,
+          0.027258485555648804,
+          0.045588552951812744
+        ]
+      },
+      {
+        "image": "3564158884_899c5676e2_o_edit_5.jpg",
+        "fixed_gap": 3.8694133854276687,
+        "scene_margin": 0.07419562339782715,
+        "nearby": false,
+        "evidence": [
+          -0.0004379325546324253,
+          0.00019392922695260495,
+          -0.1818421483039856
+        ]
+      },
+      {
+        "image": "3564158884_899c5676e2_o_edit_7.jpg",
+        "fixed_gap": 5.119642724862958,
+        "scene_margin": -0.00032585859298706055,
+        "nearby": false,
+        "evidence": [
+          0.001916085253469646,
+          -0.00029967131558805704,
+          0.0035926103591918945
+        ]
+      },
+      {
+        "image": "3564158884_899c5676e2_o_edit_4.jpg",
+        "fixed_gap": 0.0,
+        "scene_margin": 0.14030778408050537,
+        "nearby": true,
+        "evidence": [
+          0.046757690608501434,
+          0.03735154867172241,
+          0.15182030200958252
+        ]
+      },
+      {
+        "image": "3564158884_899c5676e2_o_edit_2.jpg",
+        "fixed_gap": 6.788417534079355,
+        "scene_margin": 0.004309892654418945,
+        "nearby": false,
+        "evidence": [
+          -0.0004379325546324253,
+          0.00019392922695260495,
+          -0.1686309576034546
+        ]
+      },
+      {
+        "image": "8645814897_7cc0e4445c_o_edit_5.jpg",
+        "fixed_gap": 5.905957112938479,
+        "scene_margin": -0.04493790864944458,
+        "nearby": false,
+        "evidence": [
+          0.11408917605876923,
+          -0.010008519515395164,
+          0.11338478326797485
+        ]
+      },
+      {
+        "image": "3564158884_899c5676e2_o_edit_1.jpg",
+        "fixed_gap": 5.847018001506893,
+        "scene_margin": -0.007228493690490723,
+        "nearby": false,
+        "evidence": [
+          0.027271300554275513,
+          0.028158053755760193,
+          0.17222559452056885
+        ]
+      },
+      {
+        "image": "8645814897_7cc0e4445c_o_edit_4.jpg",
+        "fixed_gap": 5.59614640817939,
+        "scene_margin": 0.02284795045852661,
+        "nearby": false,
+        "evidence": [
+          0.12195742130279541,
+          -0.02581797167658806,
+          0.14558851718902588
+        ]
+      },
+      {
+        "image": "4628372252_50b398a39e_o_edit_5.jpg",
+        "fixed_gap": 7.047767873377836,
+        "scene_margin": -0.04168969392776489,
+        "nearby": false,
+        "evidence": [
+          0.023269224911928177,
+          -0.006806539371609688,
+          -0.06945216655731201
+        ]
+      },
+      {
+        "image": "4628372252_50b398a39e_o.jpg",
+        "fixed_gap": 6.855066819628366,
+        "scene_margin": -0.08448708057403564,
+        "nearby": false,
+        "evidence": [
+          0.023328255861997604,
+          -0.009004971012473106,
+          -0.008275747299194336
+        ]
+      }
+    ],
+    "picks": {
+      "original": 3,
+      "fixed": 3,
+      "conditional": 3,
+      "without_preservation": 3,
+      "without_pool_gate": 3
+    },
+    "target": "3564158884_899c5676e2_o_edit_4.jpg",
+    "outcomes": {
+      "original": "correct",
+      "fixed": "correct",
+      "conditional": "correct",
+      "without_preservation": "correct",
+      "without_pool_gate": "correct"
+    }
+  },
+  {
+    "qid": 198,
+    "instruction": "Make the bottom knife into chopsticks",
+    "reference": "6855337825_bc676cf812_o.jpg",
+    "side": "bottom",
+    "old": "a photo of knife",
+    "new": "a photo of chopsticks",
+    "records": [
+      {
+        "image": "6855337825_bc676cf812_o_edit_5.jpg",
+        "fixed_gap": 0.0,
+        "scene_margin": 0.11796152591705322,
+        "nearby": true,
+        "evidence": [
+          0.10939153283834457,
+          0.11285047233104706,
+          0.223100483417511
+        ]
+      },
+      {
+        "image": "6855337825_bc676cf812_o_edit_6.jpg",
+        "fixed_gap": 2.846075623909027,
+        "scene_margin": 0.05536448955535889,
+        "nearby": false,
+        "evidence": [
+          0.0014651382807642221,
+          0.006273617967963219,
+          -0.04814314842224121
+        ]
+      },
+      {
+        "image": "6855337825_bc676cf812_o_edit_4.jpg",
+        "fixed_gap": 2.9280116193592285,
+        "scene_margin": 0.07695692777633667,
+        "nearby": false,
+        "evidence": [
+          0.0018029363127425313,
+          0.005491318181157112,
+          -0.18985211849212646
+        ]
+      },
+      {
+        "image": "3467338552_58dc427cd4_o_edit_9.jpg",
+        "fixed_gap": 1.8870522821746063,
+        "scene_margin": 0.08421266078948975,
+        "nearby": false,
+        "evidence": [
+          0.013258478604257107,
+          0.06763443350791931,
+          -0.14365625381469727
+        ]
+      },
+      {
+        "image": "5041421238_2f6222a7c5_o.jpg",
+        "fixed_gap": 1.6005940586939225,
+        "scene_margin": 0.010234475135803223,
+        "nearby": false,
+        "evidence": [
+          -0.004455824848264456,
+          0.019642416387796402,
+          -0.019210755825042725
+        ]
+      },
+      {
+        "image": "6433689_90a600eeae_o.jpg",
+        "fixed_gap": 1.4260932640660744,
+        "scene_margin": 0.07421386241912842,
+        "nearby": false,
+        "evidence": [
+          0.04630586504936218,
+          0.07287861406803131,
+          -0.0469396710395813
+        ]
+      },
+      {
+        "image": "7944267410_c4cace3860_o_edit_4.jpg",
+        "fixed_gap": 2.751030291844538,
+        "scene_margin": 0.023349881172180176,
+        "nearby": false,
+        "evidence": [
+          0.06831368803977966,
+          0.050891634076833725,
+          -0.03213983774185181
+        ]
+      },
+      {
+        "image": "6855337825_bc676cf812_o_edit_7.jpg",
+        "fixed_gap": 1.2651639087207764,
+        "scene_margin": -0.01321953535079956,
+        "nearby": false,
+        "evidence": [
+          0.013291794806718826,
+          0.03867170587182045,
+          0.0755164623260498
+        ]
+      },
+      {
+        "image": "5041421238_2f6222a7c5_o_edit_5.jpg",
+        "fixed_gap": 1.0713109003578303,
+        "scene_margin": 0.061705589294433594,
+        "nearby": false,
+        "evidence": [
+          0.06977953016757965,
+          0.021134473383426666,
+          -0.004694998264312744
+        ]
+      },
+      {
+        "image": "3467338552_58dc427cd4_o_edit_1.jpg",
+        "fixed_gap": 1.2238823598648705,
+        "scene_margin": 0.07678568363189697,
+        "nearby": false,
+        "evidence": [
+          0.07213622331619263,
+          0.06861751526594162,
+          -0.06978893280029297
+        ]
+      }
+    ],
+    "picks": {
+      "original": 0,
+      "fixed": 0,
+      "conditional": 0,
+      "without_preservation": 0,
+      "without_pool_gate": 0
+    },
+    "target": "6855337825_bc676cf812_o_edit_5.jpg",
+    "outcomes": {
+      "original": "correct",
+      "fixed": "correct",
+      "conditional": "correct",
+      "without_preservation": "correct",
+      "without_pool_gate": "correct"
+    }
+  },
+  {
+    "qid": 418,
+    "instruction": "Adjust the top rat to a cat",
+    "reference": "4726438383_4f31817fbc_o.jpg",
+    "side": "top",
+    "old": "a photo of rat",
+    "new": "a photo of cat",
+    "records": [
+      {
+        "image": "4726438383_4f31817fbc_o_edit_4.jpg",
+        "fixed_gap": 0.0,
+        "scene_margin": 0.06492525339126587,
+        "nearby": true,
+        "evidence": [
+          0.07686762511730194,
+          -0.008150121197104454,
+          0.21409296989440918
+        ]
+      },
+      {
+        "image": "4726438383_4f31817fbc_o_edit_5.jpg",
+        "fixed_gap": 3.492181862704955,
+        "scene_margin": 0.06096392869949341,
+        "nearby": false,
+        "evidence": [
+          -0.005293417721986771,
+          0.003443825291469693,
+          -0.22078365087509155
+        ]
+      },
+      {
+        "image": "4726438383_4f31817fbc_o_edit_6.jpg",
+        "fixed_gap": 1.6711081299337445,
+        "scene_margin": 0.05374562740325928,
+        "nearby": false,
+        "evidence": [
+          -0.001190721057355404,
+          0.0009584760991856456,
+          -3.635883331298828e-05
+        ]
+      },
+      {
+        "image": "2673384057_bf9e0535be_o_edit_5.jpg",
+        "fixed_gap": 2.8145721623628526,
+        "scene_margin": 0.08906441926956177,
+        "nearby": false,
+        "evidence": [
+          0.05707152932882309,
+          0.03225886449217796,
+          -0.018281936645507812
+        ]
+      },
+      {
+        "image": "2673384057_bf9e0535be_o_edit_4.jpg",
+        "fixed_gap": 3.2665249343073146,
+        "scene_margin": 0.05681777000427246,
+        "nearby": false,
+        "evidence": [
+          0.055895108729600906,
+          0.062490373849868774,
+          -0.009533464908599854
+        ]
+      },
+      {
+        "image": "2673384057_bf9e0535be_o_edit_6.jpg",
+        "fixed_gap": 2.779996047203417,
+        "scene_margin": 0.07311034202575684,
+        "nearby": false,
+        "evidence": [
+          0.04800426959991455,
+          0.06576808542013168,
+          0.029771804809570312
+        ]
+      },
+      {
+        "image": "4726438383_4f31817fbc_o_edit_7.jpg",
+        "fixed_gap": 4.703988892769292,
+        "scene_margin": -0.03515130281448364,
+        "nearby": false,
+        "evidence": [
+          0.001224534586071968,
+          -0.0010257961694151163,
+          -0.035900115966796875
+        ]
+      },
+      {
+        "image": "4726438383_4f31817fbc_o_edit_2.jpg",
+        "fixed_gap": 3.6453395211845643,
+        "scene_margin": -0.027718067169189453,
+        "nearby": false,
+        "evidence": [
+          -0.005229381378740072,
+          0.003400991205126047,
+          -0.1553824543952942
+        ]
+      },
+      {
+        "image": "2501055111_cb40330426_o_edit_2.jpg",
+        "fixed_gap": 3.9534139144667866,
+        "scene_margin": -0.016159355640411377,
+        "nearby": false,
+        "evidence": [
+          -0.018305324018001556,
+          0.022540859878063202,
+          -0.05621105432510376
+        ]
+      },
+      {
+        "image": "4726438383_4f31817fbc_o_edit_1.jpg",
+        "fixed_gap": 2.2057624655283674,
+        "scene_margin": -0.0033148527145385742,
+        "nearby": false,
+        "evidence": [
+          0.09043292701244354,
+          -0.00617341510951519,
+          0.28000175952911377
+        ]
+      }
+    ],
+    "picks": {
+      "original": 0,
+      "fixed": 0,
+      "conditional": 0,
+      "without_preservation": 0,
+      "without_pool_gate": 5
+    },
+    "target": "4726438383_4f31817fbc_o_edit_4.jpg",
+    "outcomes": {
+      "original": "correct",
+      "fixed": "correct",
+      "conditional": "correct",
+      "without_preservation": "correct",
+      "without_pool_gate": "other_or_unlabelled"
+    }
+  },
+  {
+    "qid": 444,
+    "instruction": "Modify the deer in the top part into a wolf",
+    "reference": "3032065490_1050f64c2c_o.jpg",
+    "side": "top",
+    "old": "a photo of deer",
+    "new": "a photo of wolf",
+    "records": [
+      {
+        "image": "3032065490_1050f64c2c_o_edit_5.jpg",
+        "fixed_gap": 2.0991885149961655,
+        "scene_margin": 0.03952401876449585,
+        "nearby": false,
+        "evidence": [
+          0.06489481776952744,
+          -0.022362012416124344,
+          -0.016223609447479248
+        ]
+      },
+      {
+        "image": "3032065490_1050f64c2c_o_edit_4.jpg",
+        "fixed_gap": 0.4358420183912872,
+        "scene_margin": 0.02800917625427246,
+        "nearby": true,
+        "evidence": [
+          0.003862825222313404,
+          -0.0026365467347204685,
+          0.0002459883689880371
+        ]
+      },
+      {
+        "image": "11032746844_f8c0bf9e31_o_edit_6.jpg",
+        "fixed_gap": 4.696507031796175,
+        "scene_margin": 0.04441767930984497,
+        "nearby": false,
+        "evidence": [
+          0.02742898464202881,
+          -0.019395632669329643,
+          -0.09223800897598267
+        ]
+      },
+      {
+        "image": "11032746844_f8c0bf9e31_o_edit_5.jpg",
+        "fixed_gap": 3.5675809088716752,
+        "scene_margin": 0.04179883003234863,
+        "nearby": false,
+        "evidence": [
+          0.09014520794153214,
+          0.018529023975133896,
+          0.04308474063873291
+        ]
+      },
+      {
+        "image": "3032065490_1050f64c2c_o_edit_6.jpg",
+        "fixed_gap": 0.0,
+        "scene_margin": 0.039454758167266846,
+        "nearby": true,
+        "evidence": [
+          0.004551945719867945,
+          -0.0017853789031505585,
+          0.0034849047660827637
+        ]
+      },
+      {
+        "image": "11032746844_f8c0bf9e31_o_edit_4.jpg",
+        "fixed_gap": 3.3433363507952594,
+        "scene_margin": 0.050985634326934814,
+        "nearby": false,
+        "evidence": [
+          0.05512624606490135,
+          -0.032897405326366425,
+          -0.014110386371612549
+        ]
+      },
+      {
+        "image": "4518792265_88814d3a5f_o_edit_5.jpg",
+        "fixed_gap": 3.203299700237727,
+        "scene_margin": 0.022563457489013672,
+        "nearby": false,
+        "evidence": [
+          0.11396618187427521,
+          -0.02684839814901352,
+          0.06372350454330444
+        ]
+      },
+      {
+        "image": "11032746844_f8c0bf9e31_o_edit_1.jpg",
+        "fixed_gap": 5.3788875752315235,
+        "scene_margin": 0.004966437816619873,
+        "nearby": false,
+        "evidence": [
+          0.02703561633825302,
+          -0.019009752199053764,
+          -0.053081393241882324
+        ]
+      },
+      {
+        "image": "2249374425_002c2bc338_o_edit_5.jpg",
+        "fixed_gap": 4.377730215210836,
+        "scene_margin": 0.015164673328399658,
+        "nearby": false,
+        "evidence": [
+          0.013633825816214085,
+          -0.019304601475596428,
+          -0.013038873672485352
+        ]
+      },
+      {
+        "image": "9353514794_54203677f4_o_edit_6.jpg",
+        "fixed_gap": 2.874314209139593,
+        "scene_margin": 0.0521511435508728,
+        "nearby": false,
+        "evidence": [
+          0.08501426130533218,
+          -0.0020303488709032536,
+          -0.025868713855743408
+        ]
+      }
+    ],
+    "picks": {
+      "original": 4,
+      "fixed": 4,
+      "conditional": 4,
+      "without_preservation": 4,
+      "without_pool_gate": 3
+    },
+    "target": "3032065490_1050f64c2c_o_edit_4.jpg",
+    "outcomes": {
+      "original": "other_or_unlabelled",
+      "fixed": "other_or_unlabelled",
+      "conditional": "other_or_unlabelled",
+      "without_preservation": "other_or_unlabelled",
+      "without_pool_gate": "other_or_unlabelled"
+    }
+  },
+  {
+    "qid": 477,
+    "instruction": "Overwrite a top fish with a knife",
+    "reference": "558030590_17b5ecf0e8_o.jpg",
+    "side": "top",
+    "old": "a photo of fish",
+    "new": "a photo of knife",
+    "records": [
+      {
+        "image": "558030590_17b5ecf0e8_o_edit_6.jpg",
+        "fixed_gap": 0.0,
+        "scene_margin": 0.16108912229537964,
+        "nearby": true,
+        "evidence": [
+          1.128124858951196e-05,
+          0.00046668463619425893,
+          1.7821788787841797e-05
+        ]
+      },
+      {
+        "image": "558030590_17b5ecf0e8_o_edit_4.jpg",
+        "fixed_gap": 1.9350191715630158,
+        "scene_margin": 0.19612032175064087,
+        "nearby": false,
+        "evidence": [
+          0.1090744212269783,
+          0.010349757969379425,
+          0.29154735803604126
+        ]
+      },
+      {
+        "image": "3884311555_ce6f37b3fa_o_edit_3.jpg",
+        "fixed_gap": 4.495402239127807,
+        "scene_margin": -0.02872544527053833,
+        "nearby": false,
+        "evidence": [
+          0.05299050360918045,
+          0.029732121154665947,
+          -0.027403712272644043
+        ]
+      },
+      {
+        "image": "558030590_17b5ecf0e8_o_edit_5.jpg",
+        "fixed_gap": 3.5963897401146494,
+        "scene_margin": 0.029704928398132324,
+        "nearby": false,
+        "evidence": [
+          1.128124858951196e-05,
+          0.00046668463619425893,
+          -0.3446105718612671
+        ]
+      },
+      {
+        "image": "3884311555_ce6f37b3fa_o_edit_5.jpg",
+        "fixed_gap": 4.690722996377895,
+        "scene_margin": -0.04541325569152832,
+        "nearby": false,
+        "evidence": [
+          0.06444624066352844,
+          -0.042549822479486465,
+          -0.10447466373443604
+        ]
+      },
+      {
+        "image": "3884311555_ce6f37b3fa_o_edit_4.jpg",
+        "fixed_gap": 5.3814574308430245,
+        "scene_margin": -0.021619021892547607,
+        "nearby": false,
+        "evidence": [
+          0.05940265208482742,
+          0.013230831362307072,
+          -0.121631920337677
+        ]
+      },
+      {
+        "image": "558030590_17b5ecf0e8_o_edit_2.jpg",
+        "fixed_gap": 5.379233622299135,
+        "scene_margin": -0.0164182186126709,
+        "nearby": false,
+        "evidence": [
+          0.00015612956485711038,
+          0.0003272669273428619,
+          -0.20266735553741455
+        ]
+      },
+      {
+        "image": "3884311555_ce6f37b3fa_o_edit_6.jpg",
+        "fixed_gap": 5.179530710847281,
+        "scene_margin": -0.0405956506729126,
+        "nearby": false,
+        "evidence": [
+          0.05404917150735855,
+          -0.05281985178589821,
+          -0.09754335880279541
+        ]
+      },
+      {
+        "image": "3884311555_ce6f37b3fa_o_edit_2.jpg",
+        "fixed_gap": 4.53759725078068,
+        "scene_margin": -0.08885914087295532,
+        "nearby": false,
+        "evidence": [
+          0.05021580681204796,
+          -0.041207801550626755,
+          -0.11407363414764404
+        ]
+      },
+      {
+        "image": "3884311555_ce6f37b3fa_o_edit_1.jpg",
+        "fixed_gap": 5.145951686918823,
+        "scene_margin": -0.08257073163986206,
+        "nearby": false,
+        "evidence": [
+          0.027370139956474304,
+          0.008381117135286331,
+          -0.13458991050720215
+        ]
+      }
+    ],
+    "picks": {
+      "original": 0,
+      "fixed": 0,
+      "conditional": 0,
+      "without_preservation": 0,
+      "without_pool_gate": 0
+    },
+    "target": "558030590_17b5ecf0e8_o_edit_4.jpg",
+    "outcomes": {
+      "original": "other_or_unlabelled",
+      "fixed": "other_or_unlabelled",
+      "conditional": "other_or_unlabelled",
+      "without_preservation": "other_or_unlabelled",
+      "without_pool_gate": "other_or_unlabelled"
+    }
+  },
+  {
+    "qid": 719,
+    "instruction": "Exchange the top vehicle for a parachute",
+    "reference": "8456422100_c7743aa45a_o.jpg",
+    "side": "top",
+    "old": "a photo of vehicle",
+    "new": "a photo of parachute",
+    "records": [
+      {
+        "image": "8456422100_c7743aa45a_o_edit_6.jpg",
+        "fixed_gap": 0.0,
+        "scene_margin": 0.07640057802200317,
+        "nearby": true,
+        "evidence": [
+          -0.00014242087490856647,
+          0.0008751102141104639,
+          -9.417533874511719e-05
+        ]
+      },
+      {
+        "image": "8456422100_c7743aa45a_o_edit_4.jpg",
+        "fixed_gap": 0.18621673881040213,
+        "scene_margin": 0.05895727872848511,
+        "nearby": true,
+        "evidence": [
+          0.051801204681396484,
+          0.05888243392109871,
+          0.21761447191238403
+        ]
+      },
+      {
+        "image": "8456422100_c7743aa45a_o_edit_1.jpg",
+        "fixed_gap": 4.003625692254623,
+        "scene_margin": -0.02318781614303589,
+        "nearby": false,
+        "evidence": [
+          0.01764274761080742,
+          0.018896816298365593,
+          0.21165519952774048
+        ]
+      },
+      {
+        "image": "8456422100_c7743aa45a_o_edit_5.jpg",
+        "fixed_gap": 2.517688407635487,
+        "scene_margin": 0.0577082633972168,
+        "nearby": false,
+        "evidence": [
+          -0.00014242087490856647,
+          0.0008751102141104639,
+          -0.2919723391532898
+        ]
+      },
+      {
+        "image": "8456422100_c7743aa45a_o_edit_7.jpg",
+        "fixed_gap": 4.4376664990161725,
+        "scene_margin": -0.004876136779785156,
+        "nearby": false,
+        "evidence": [
+          -0.00014242087490856647,
+          0.0008751102141104639,
+          -9.417533874511719e-05
+        ]
+      },
+      {
+        "image": "8456422100_c7743aa45a_o_edit_2.jpg",
+        "fixed_gap": 6.210162375354831,
+        "scene_margin": -0.043891727924346924,
+        "nearby": false,
+        "evidence": [
+          9.888078784570098e-05,
+          0.0007121854578144848,
+          -0.23176568746566772
+        ]
+      },
+      {
+        "image": "5812323552_2bde208119_o_edit_6.jpg",
+        "fixed_gap": 4.547664494357223,
+        "scene_margin": -0.06262505054473877,
+        "nearby": false,
+        "evidence": [
+          0.0034617548808455467,
+          0.018759258091449738,
+          0.041423916816711426
+        ]
+      },
+      {
+        "image": "5812323552_2bde208119_o_edit_1.jpg",
+        "fixed_gap": 4.736399847019756,
+        "scene_margin": -0.04379814863204956,
+        "nearby": false,
+        "evidence": [
+          0.01815612241625786,
+          0.0217118039727211,
+          0.01971292495727539
+        ]
+      },
+      {
+        "image": "409089506_e2df96c948_o_edit_5.jpg",
+        "fixed_gap": 4.315595906080995,
+        "scene_margin": -0.011490345001220703,
+        "nearby": false,
+        "evidence": [
+          0.03893449902534485,
+          -0.004152639769017696,
+          -0.15330517292022705
+        ]
+      },
+      {
+        "image": "5812323552_2bde208119_o_edit_7.jpg",
+        "fixed_gap": 4.8229327747270565,
+        "scene_margin": -0.07949018478393555,
+        "nearby": false,
+        "evidence": [
+          0.005933923646807671,
+          0.0167979896068573,
+          0.0348210334777832
+        ]
+      }
+    ],
+    "picks": {
+      "original": 0,
+      "fixed": 0,
+      "conditional": 1,
+      "without_preservation": 1,
+      "without_pool_gate": 1
+    },
+    "target": "8456422100_c7743aa45a_o_edit_4.jpg",
+    "outcomes": {
+      "original": "other_or_unlabelled",
+      "fixed": "other_or_unlabelled",
+      "conditional": "correct",
+      "without_preservation": "correct",
+      "without_pool_gate": "correct"
+    }
+  },
+  {
+    "qid": 831,
+    "instruction": "Reassign the top knife to chopsticks",
+    "reference": "6855337825_bc676cf812_o.jpg",
+    "side": "top",
+    "old": "a photo of knife",
+    "new": "a photo of chopsticks",
+    "records": [
+      {
+        "image": "6855337825_bc676cf812_o_edit_5.jpg",
+        "fixed_gap": 2.6417299336164133,
+        "scene_margin": 0.05536448955535889,
+        "nearby": false,
+        "evidence": [
+          0.0007023853249847889,
+          -0.0012899553403258324,
+          -0.223100483417511
+        ]
+      },
+      {
+        "image": "6855337825_bc676cf812_o_edit_6.jpg",
+        "fixed_gap": 0.0,
+        "scene_margin": 0.048922717571258545,
+        "nearby": true,
+        "evidence": [
+          0.0036328034475445747,
+          0.0012338010128587484,
+          0.04814314842224121
+        ]
+      },
+      {
+        "image": "6855337825_bc676cf812_o_edit_4.jpg",
+        "fixed_gap": 1.0003520544083573,
+        "scene_margin": 0.05364573001861572,
+        "nearby": false,
+        "evidence": [
+          0.06230083853006363,
+          0.08807091414928436,
+          0.18985211849212646
+        ]
+      },
+      {
+        "image": "3467338552_58dc427cd4_o_edit_9.jpg",
+        "fixed_gap": 3.0097006521546534,
+        "scene_margin": 0.022101402282714844,
+        "nearby": false,
+        "evidence": [
+          0.11742542684078217,
+          -0.0019748741760849953,
+          0.14365625381469727
+        ]
+      },
+      {
+        "image": "5041421238_2f6222a7c5_o.jpg",
+        "fixed_gap": 2.603203010950713,
+        "scene_margin": 0.014561951160430908,
+        "nearby": false,
+        "evidence": [
+          0.02355603501200676,
+          0.05339481681585312,
+          0.019210755825042725
+        ]
+      },
+      {
+        "image": "6433689_90a600eeae_o.jpg",
+        "fixed_gap": 2.8480122072299325,
+        "scene_margin": 0.004505336284637451,
+        "nearby": false,
+        "evidence": [
+          0.055646806955337524,
+          0.05623703449964523,
+          0.0469396710395813
+        ]
+      },
+      {
+        "image": "3467338552_58dc427cd4_o_edit_1.jpg",
+        "fixed_gap": 2.621914939479994,
+        "scene_margin": 0.03357124328613281,
+        "nearby": false,
+        "evidence": [
+          0.11784322559833527,
+          -0.0023850882425904274,
+          0.06978893280029297
+        ]
+      },
+      {
+        "image": "5041421238_2f6222a7c5_o_edit_5.jpg",
+        "fixed_gap": 2.6026228411139147,
+        "scene_margin": 0.030811429023742676,
+        "nearby": false,
+        "evidence": [
+          0.0184389166533947,
+          0.05681264027953148,
+          0.004694998264312744
+        ]
+      },
+      {
+        "image": "6433689_90a600eeae_o_edit_7.jpg",
+        "fixed_gap": 3.297582884931885,
+        "scene_margin": 0.011408448219299316,
+        "nearby": false,
+        "evidence": [
+          0.05559251457452774,
+          0.056488458067178726,
+          0.04707217216491699
+        ]
+      },
+      {
+        "image": "3467338552_58dc427cd4_o_edit_3.jpg",
+        "fixed_gap": 2.6157814195231177,
+        "scene_margin": 0.02760469913482666,
+        "nearby": false,
+        "evidence": [
+          0.11771096289157867,
+          -0.0022166604176163673,
+          0.14422225952148438
+        ]
+      }
+    ],
+    "picks": {
+      "original": 1,
+      "fixed": 1,
+      "conditional": 1,
+      "without_preservation": 1,
+      "without_pool_gate": 1
+    },
+    "target": "6855337825_bc676cf812_o_edit_4.jpg",
+    "outcomes": {
+      "original": "other_or_unlabelled",
+      "fixed": "other_or_unlabelled",
+      "conditional": "other_or_unlabelled",
+      "without_preservation": "other_or_unlabelled",
+      "without_pool_gate": "other_or_unlabelled"
+    }
+  },
+  {
+    "qid": 889,
+    "instruction": "Interchange the dog that is positioned on top of the other dog with a tiger",
+    "reference": "8560038139_1d69eb4571_o.jpg",
+    "side": "top",
+    "old": "a photo of dog",
+    "new": "a photo of tiger",
+    "records": [
+      {
+        "image": "8560038139_1d69eb4571_o_edit_5.jpg",
+        "fixed_gap": 3.35514938251849,
+        "scene_margin": 0.016495227813720703,
+        "nearby": false,
+        "evidence": [
+          0.030305253341794014,
+          -0.02120346948504448,
+          -0.13587027788162231
+        ]
+      },
+      {
+        "image": "8560038139_1d69eb4571_o_edit_4.jpg",
+        "fixed_gap": 0.6423610055307263,
+        "scene_margin": 0.04089057445526123,
+        "nearby": true,
+        "evidence": [
+          -0.012370351701974869,
+          -0.006727081257849932,
+          0.008420109748840332
+        ]
+      },
+      {
+        "image": "8560038139_1d69eb4571_o_edit_6.jpg",
+        "fixed_gap": 0.0,
+        "scene_margin": 0.026301920413970947,
+        "nearby": true,
+        "evidence": [
+          -0.012370351701974869,
+          -0.006727081257849932,
+          0.008420109748840332
+        ]
+      },
+      {
+        "image": "5618074541_57dbcece74_o_edit_4.jpg",
+        "fixed_gap": 3.2301308516485143,
+        "scene_margin": 0.028616726398468018,
+        "nearby": false,
+        "evidence": [
+          0.06971237063407898,
+          -0.007465242408216,
+          -0.06486660242080688
+        ]
+      },
+      {
+        "image": "8560038139_1d69eb4571_o_edit_7.jpg",
+        "fixed_gap": 3.7413179379842996,
+        "scene_margin": 0.0035167932510375977,
+        "nearby": false,
+        "evidence": [
+          -0.0063665988855063915,
+          -0.0033449912443757057,
+          -0.001531064510345459
+        ]
+      },
+      {
+        "image": "83986167_aa2a65a73f_o_edit_5.jpg",
+        "fixed_gap": 3.525132110060679,
+        "scene_margin": 0.0076462626457214355,
+        "nearby": false,
+        "evidence": [
+          0.050642311573028564,
+          -0.006565154995769262,
+          0.04090529680252075
+        ]
+      },
+      {
+        "image": "8560038139_1d69eb4571_o_edit_2.jpg",
+        "fixed_gap": 5.367364826385076,
+        "scene_margin": -0.01635456085205078,
+        "nearby": false,
+        "evidence": [
+          0.030305253341794014,
+          -0.02120346948504448,
+          -0.12339913845062256
+        ]
+      },
+      {
+        "image": "8645814897_7cc0e4445c_o.jpg",
+        "fixed_gap": 5.018496853106852,
+        "scene_margin": -0.01322638988494873,
+        "nearby": false,
+        "evidence": [
+          0.06111042946577072,
+          -0.024767819792032242,
+          -0.0009431838989257812
+        ]
+      },
+      {
+        "image": "83986167_aa2a65a73f_o_edit_6.jpg",
+        "fixed_gap": 3.6691500771379832,
+        "scene_margin": 0.021297931671142578,
+        "nearby": false,
+        "evidence": [
+          0.04581722244620323,
+          0.005040694028139114,
+          -0.01678699254989624
+        ]
+      },
+      {
+        "image": "8645814897_7cc0e4445c_o_edit_5.jpg",
+        "fixed_gap": 4.5219095874411055,
+        "scene_margin": 0.012173771858215332,
+        "nearby": false,
+        "evidence": [
+          0.05636076629161835,
+          -0.026310764253139496,
+          -0.06758707761764526
+        ]
+      }
+    ],
+    "picks": {
+      "original": 2,
+      "fixed": 2,
+      "conditional": 2,
+      "without_preservation": 2,
+      "without_pool_gate": 2
+    },
+    "target": "8560038139_1d69eb4571_o_edit_4.jpg",
+    "outcomes": {
+      "original": "other_or_unlabelled",
+      "fixed": "other_or_unlabelled",
+      "conditional": "other_or_unlabelled",
+      "without_preservation": "other_or_unlabelled",
+      "without_pool_gate": "other_or_unlabelled"
+    }
+  },
+  {
+    "qid": 946,
+    "instruction": "Adjust a right dog to a cat",
+    "reference": "2066042092_26a78de4e9_o.jpg",
+    "side": "right",
+    "old": "a photo of dog",
+    "new": "a photo of cat",
+    "records": [
+      {
+        "image": "2066042092_26a78de4e9_o_edit_6.jpg",
+        "fixed_gap": 3.275552762759718,
+        "scene_margin": 0.024872958660125732,
+        "nearby": false,
+        "evidence": [
+          0.0002565931645222008,
+          -0.00021539654699154198,
+          -0.11240565776824951
+        ]
+      },
+      {
+        "image": "2066042092_26a78de4e9_o_edit_5.jpg",
+        "fixed_gap": 0.0,
+        "scene_margin": 0.05813932418823242,
+        "nearby": true,
+        "evidence": [
+          0.0011030349414795637,
+          -0.0005804377142339945,
+          0.00020372867584228516
+        ]
+      },
+      {
+        "image": "2066042092_26a78de4e9_o_edit_4.jpg",
+        "fixed_gap": 2.1681514862147098,
+        "scene_margin": 0.04845505952835083,
+        "nearby": false,
+        "evidence": [
+          0.06192362308502197,
+          0.016436640173196793,
+          -0.0039825439453125
+        ]
+      },
+      {
+        "image": "2066042092_26a78de4e9_o_edit_7.jpg",
+        "fixed_gap": 5.120516763048229,
+        "scene_margin": -0.027773261070251465,
+        "nearby": false,
+        "evidence": [
+          0.0002565931645222008,
+          -0.00021539654699154198,
+          -0.05588638782501221
+        ]
+      },
+      {
+        "image": "2066042092_26a78de4e9_o_edit_1.jpg",
+        "fixed_gap": 3.7416639390673043,
+        "scene_margin": -0.00837087631225586,
+        "nearby": false,
+        "evidence": [
+          0.08244279026985168,
+          -0.04758825898170471,
+          0.05601125955581665
+        ]
+      },
+      {
+        "image": "5589209883_d4e85eb8c2_o_edit_6.jpg",
+        "fixed_gap": 4.582713505470151,
+        "scene_margin": 0.06584089994430542,
+        "nearby": false,
+        "evidence": [
+          0.038891181349754333,
+          -0.03826884552836418,
+          -0.005664944648742676
+        ]
+      },
+      {
+        "image": "2066042092_26a78de4e9_o_edit_2.jpg",
+        "fixed_gap": 2.8321797462276623,
+        "scene_margin": -0.020092010498046875,
+        "nearby": false,
+        "evidence": [
+          0.0005905419820919633,
+          -0.0002837258216459304,
+          0.00017499923706054688
+        ]
+      },
+      {
+        "image": "3798167191_6939c5d733_o_edit_4.jpg",
+        "fixed_gap": 4.746407387891829,
+        "scene_margin": 0.07317930459976196,
+        "nearby": false,
+        "evidence": [
+          0.051878660917282104,
+          -0.017335107550024986,
+          -0.04444688558578491
+        ]
+      },
+      {
+        "image": "3798167191_6939c5d733_o_edit_5.jpg",
+        "fixed_gap": 5.154293352836086,
+        "scene_margin": 0.08186417818069458,
+        "nearby": false,
+        "evidence": [
+          0.05495275929570198,
+          -0.02026512660086155,
+          -0.04567819833755493
+        ]
+      },
+      {
+        "image": "8256785296_40a54efcae_o_edit_1.jpg",
+        "fixed_gap": 4.099375630911966,
+        "scene_margin": 0.008629024028778076,
+        "nearby": false,
+        "evidence": [
+          0.06500372290611267,
+          -0.025878965854644775,
+          0.04574096202850342
+        ]
+      }
+    ],
+    "picks": {
+      "original": 1,
+      "fixed": 1,
+      "conditional": 1,
+      "without_preservation": 1,
+      "without_pool_gate": 1
+    },
+    "target": "2066042092_26a78de4e9_o_edit_5.jpg",
+    "outcomes": {
+      "original": "correct",
+      "fixed": "correct",
+      "conditional": "correct",
+      "without_preservation": "correct",
+      "without_pool_gate": "correct"
+    }
+  },
+  {
+    "qid": 978,
+    "instruction": "Modify the bird at the top into a banana",
+    "reference": "2770851915_3e7c76fa2d_o.jpg",
+    "side": "top",
+    "old": "a photo of bird",
+    "new": "a photo of banana",
+    "records": [
+      {
+        "image": "2770851915_3e7c76fa2d_o_edit_5.jpg",
+        "fixed_gap": 2.1662955296572832,
+        "scene_margin": 0.1159290075302124,
+        "nearby": false,
+        "evidence": [
+          0.03863787278532982,
+          0.06534477323293686,
+          0.10632365942001343
+        ]
+      },
+      {
+        "image": "4187972921_f95a0fb57c_o.jpg",
+        "fixed_gap": 0.0,
+        "scene_margin": 0.4124349355697632,
+        "nearby": true,
+        "evidence": [
+          0.08636215329170227,
+          0.07587657868862152,
+          0.004225313663482666
+        ]
+      },
+      {
+        "image": "2770851915_3e7c76fa2d_o_edit_4.jpg",
+        "fixed_gap": 1.0240219646294533,
+        "scene_margin": 0.05449044704437256,
+        "nearby": false,
+        "evidence": [
+          -0.001142248511314392,
+          0.0006828804034739733,
+          -0.004964113235473633
+        ]
+      },
+      {
+        "image": "4187972921_f95a0fb57c_o_edit_7.jpg",
+        "fixed_gap": 0.80214302562552,
+        "scene_margin": 0.3664833903312683,
+        "nearby": true,
+        "evidence": [
+          0.0709887146949768,
+          0.07933194935321808,
+          -0.002294600009918213
+        ]
+      },
+      {
+        "image": "4187972921_f95a0fb57c_o_edit_2.jpg",
+        "fixed_gap": 0.25712763751622525,
+        "scene_margin": 0.32246631383895874,
+        "nearby": true,
+        "evidence": [
+          0.057467278093099594,
+          0.010001355782151222,
+          -0.05469369888305664
+        ]
+      },
+      {
+        "image": "4187972921_f95a0fb57c_o_edit_6.jpg",
+        "fixed_gap": 0.9899285357433638,
+        "scene_margin": 0.35188359022140503,
+        "nearby": true,
+        "evidence": [
+          0.06889176368713379,
+          0.08159082382917404,
+          -0.029924213886260986
+        ]
+      },
+      {
+        "image": "4187972921_f95a0fb57c_o_edit_5.jpg",
+        "fixed_gap": 1.6610795432152872,
+        "scene_margin": 0.3099883198738098,
+        "nearby": false,
+        "evidence": [
+          0.06527727842330933,
+          0.029825638979673386,
+          -0.06652534008026123
+        ]
+      },
+      {
+        "image": "4187972921_f95a0fb57c_o_edit_1.jpg",
+        "fixed_gap": 1.3140330680116858,
+        "scene_margin": 0.29841405153274536,
+        "nearby": false,
+        "evidence": [
+          0.07097531855106354,
+          0.0791781097650528,
+          -0.026886940002441406
+        ]
+      },
+      {
+        "image": "2770851915_3e7c76fa2d_o_edit_6.jpg",
+        "fixed_gap": 4.2604247717803485,
+        "scene_margin": 0.02263420820236206,
+        "nearby": false,
+        "evidence": [
+          -0.0014819760108366609,
+          -0.0003974286955781281,
+          -0.24667632579803467
+        ]
+      },
+      {
+        "image": "4187972921_f95a0fb57c_o_edit_4.jpg",
+        "fixed_gap": 1.2978694236363228,
+        "scene_margin": 0.28243064880371094,
+        "nearby": false,
+        "evidence": [
+          0.06877580285072327,
+          0.08138815313577652,
+          -0.029076993465423584
+        ]
+      }
+    ],
+    "picks": {
+      "original": 1,
+      "fixed": 1,
+      "conditional": 1,
+      "without_preservation": 1,
+      "without_pool_gate": 1
+    },
+    "target": "2770851915_3e7c76fa2d_o_edit_4.jpg",
+    "outcomes": {
+      "original": "other_or_unlabelled",
+      "fixed": "other_or_unlabelled",
+      "conditional": "other_or_unlabelled",
+      "without_preservation": "other_or_unlabelled",
+      "without_pool_gate": "other_or_unlabelled"
+    }
+  },
+  {
+    "qid": 1027,
+    "instruction": "Swap the bottom rat for a cat",
+    "reference": "4726438383_4f31817fbc_o.jpg",
+    "side": "bottom",
+    "old": "a photo of rat",
+    "new": "a photo of cat",
+    "records": [
+      {
+        "image": "4726438383_4f31817fbc_o_edit_4.jpg",
+        "fixed_gap": 2.3624935221913574,
+        "scene_margin": 0.06096392869949341,
+        "nearby": false,
+        "evidence": [
+          0.00015753929619677365,
+          0.0005999042186886072,
+          -0.21409296989440918
+        ]
+      },
+      {
+        "image": "4726438383_4f31817fbc_o_edit_5.jpg",
+        "fixed_gap": 0.0,
+        "scene_margin": 0.13713693618774414,
+        "nearby": true,
+        "evidence": [
+          0.06752999871969223,
+          0.03489084169268608,
+          0.22078365087509155
+        ]
+      },
+      {
+        "image": "4726438383_4f31817fbc_o_edit_6.jpg",
+        "fixed_gap": 0.5511798670393029,
+        "scene_margin": 0.08907878398895264,
+        "nearby": true,
+        "evidence": [
+          -0.0007008605170994997,
+          0.002774160820990801,
+          3.635883331298828e-05
+        ]
+      },
+      {
+        "image": "2673384057_bf9e0535be_o_edit_5.jpg",
+        "fixed_gap": 2.182344895449249,
+        "scene_margin": 0.0757284164428711,
+        "nearby": false,
+        "evidence": [
+          0.028332240879535675,
+          0.0934402197599411,
+          0.018281936645507812
+        ]
+      },
+      {
+        "image": "2673384057_bf9e0535be_o_edit_4.jpg",
+        "fixed_gap": 3.1764351509896867,
+        "scene_margin": 0.03754627704620361,
+        "nearby": false,
+        "evidence": [
+          0.015653397887945175,
+          0.018045932054519653,
+          0.009533464908599854
+        ]
+      },
+      {
+        "image": "2673384057_bf9e0535be_o_edit_6.jpg",
+        "fixed_gap": 2.2886111982862984,
+        "scene_margin": 0.07740825414657593,
+        "nearby": false,
+        "evidence": [
+          0.0005244854837656021,
+          0.08884678781032562,
+          -0.029771804809570312
+        ]
+      },
+      {
+        "image": "4726438383_4f31817fbc_o_edit_7.jpg",
+        "fixed_gap": 3.17916210967103,
+        "scene_margin": -0.023705124855041504,
+        "nearby": false,
+        "evidence": [
+          0.019970513880252838,
+          0.004757054150104523,
+          0.035900115966796875
+        ]
+      },
+      {
+        "image": "4726438383_4f31817fbc_o_edit_2.jpg",
+        "fixed_gap": 2.282905727924489,
+        "scene_margin": 0.03274548053741455,
+        "nearby": false,
+        "evidence": [
+          0.044392310082912445,
+          0.01817353069782257,
+          0.1553824543952942
+        ]
+      },
+      {
+        "image": "4726438383_4f31817fbc_o_edit_1.jpg",
+        "fixed_gap": 4.457090978867176,
+        "scene_margin": 0.006818056106567383,
+        "nearby": false,
+        "evidence": [
+          -0.0007499430212192237,
+          0.002808856312185526,
+          -0.28000175952911377
+        ]
+      },
+      {
+        "image": "2501055111_cb40330426_o_edit_2.jpg",
+        "fixed_gap": 3.492062340527165,
+        "scene_margin": -0.028033137321472168,
+        "nearby": false,
+        "evidence": [
+          -0.009470362216234207,
+          -0.006183478981256485,
+          0.05621105432510376
+        ]
+      }
+    ],
+    "picks": {
+      "original": 1,
+      "fixed": 1,
+      "conditional": 1,
+      "without_preservation": 1,
+      "without_pool_gate": 1
+    },
+    "target": "4726438383_4f31817fbc_o_edit_5.jpg",
+    "outcomes": {
+      "original": "correct",
+      "fixed": "correct",
+      "conditional": "correct",
+      "without_preservation": "correct",
+      "without_pool_gate": "correct"
+    }
+  },
+  {
+    "qid": 1115,
+    "instruction": "Displace the deer in the bottom part with a wolf",
+    "reference": "3032065490_1050f64c2c_o.jpg",
+    "side": "bottom",
+    "old": "a photo of deer",
+    "new": "a photo of wolf",
+    "records": [
+      {
+        "image": "3032065490_1050f64c2c_o_edit_5.jpg",
+        "fixed_gap": 0.0,
+        "scene_margin": 0.1248481273651123,
+        "nearby": true,
+        "evidence": [
+          0.054637353867292404,
+          0.025295302271842957,
+          0.016223609447479248
+        ]
+      },
+      {
+        "image": "3032065490_1050f64c2c_o_edit_4.jpg",
+        "fixed_gap": 3.1791900262535835,
+        "scene_margin": 0.05299019813537598,
+        "nearby": false,
+        "evidence": [
+          0.0014521416742354631,
+          -0.00066609145142138,
+          -0.0002459883689880371
+        ]
+      },
+      {
+        "image": "3032065490_1050f64c2c_o_edit_6.jpg",
+        "fixed_gap": 3.559570620571924,
+        "scene_margin": 0.03952401876449585,
+        "nearby": false,
+        "evidence": [
+          -0.0007636416121385992,
+          -0.002222762443125248,
+          -0.0034849047660827637
+        ]
+      },
+      {
+        "image": "11032746844_f8c0bf9e31_o_edit_5.jpg",
+        "fixed_gap": 4.128447691601545,
+        "scene_margin": 0.09421968460083008,
+        "nearby": false,
+        "evidence": [
+          0.047329988330602646,
+          -0.00375294778496027,
+          -0.04308474063873291
+        ]
+      },
+      {
+        "image": "11032746844_f8c0bf9e31_o_edit_6.jpg",
+        "fixed_gap": 3.6114606747000106,
+        "scene_margin": 0.08333438634872437,
+        "nearby": false,
+        "evidence": [
+          0.05308816581964493,
+          0.04300999268889427,
+          0.09223800897598267
+        ]
+      },
+      {
+        "image": "4518792265_88814d3a5f_o_edit_5.jpg",
+        "fixed_gap": 5.320055496670996,
+        "scene_margin": 0.07015091180801392,
+        "nearby": false,
+        "evidence": [
+          0.029634542763233185,
+          0.02916676364839077,
+          -0.06372350454330444
+        ]
+      },
+      {
+        "image": "2249374425_002c2bc338_o_edit_5.jpg",
+        "fixed_gap": 4.455485735530197,
+        "scene_margin": 0.029501497745513916,
+        "nearby": false,
+        "evidence": [
+          0.060118407011032104,
+          -0.00015330128371715546,
+          0.013038873672485352
+        ]
+      },
+      {
+        "image": "3032065490_1050f64c2c_o_edit_2.jpg",
+        "fixed_gap": 5.450698274156306,
+        "scene_margin": -0.013739407062530518,
+        "nearby": false,
+        "evidence": [
+          0.05605049431324005,
+          -0.012808587402105331,
+          -0.026924967765808105
+        ]
+      },
+      {
+        "image": "11032746844_f8c0bf9e31_o_edit_1.jpg",
+        "fixed_gap": 5.516989988867868,
+        "scene_margin": 0.02474313974380493,
+        "nearby": false,
+        "evidence": [
+          0.04574337229132652,
+          -0.0026103826239705086,
+          0.053081393241882324
+        ]
+      },
+      {
+        "image": "4518792265_88814d3a5f_o_edit_6.jpg",
+        "fixed_gap": 4.975026646572474,
+        "scene_margin": 0.08498841524124146,
+        "nearby": false,
+        "evidence": [
+          0.05743980407714844,
+          0.010197379626333714,
+          0.08659303188323975
+        ]
+      }
+    ],
+    "picks": {
+      "original": 0,
+      "fixed": 0,
+      "conditional": 0,
+      "without_preservation": 0,
+      "without_pool_gate": 0
+    },
+    "target": "3032065490_1050f64c2c_o_edit_5.jpg",
+    "outcomes": {
+      "original": "correct",
+      "fixed": "correct",
+      "conditional": "correct",
+      "without_preservation": "correct",
+      "without_pool_gate": "correct"
+    }
+  },
+  {
+    "qid": 1121,
+    "instruction": "Make the bottom vehicle into a parachute",
+    "reference": "8456422100_c7743aa45a_o.jpg",
+    "side": "bottom",
+    "old": "a photo of vehicle",
+    "new": "a photo of parachute",
+    "records": [
+      {
+        "image": "8456422100_c7743aa45a_o_edit_4.jpg",
+        "fixed_gap": 2.811440106202647,
+        "scene_margin": 0.06934285163879395,
+        "nearby": false,
+        "evidence": [
+          0.001295659109018743,
+          0.0001524528197478503,
+          -0.21761447191238403
+        ]
+      },
+      {
+        "image": "8456422100_c7743aa45a_o_edit_6.jpg",
+        "fixed_gap": 1.7422411298435123,
+        "scene_margin": 0.0577082633972168,
+        "nearby": false,
+        "evidence": [
+          0.0006724805571138859,
+          -0.00021355546778067946,
+          9.417533874511719e-05
+        ]
+      },
+      {
+        "image": "8456422100_c7743aa45a_o_edit_5.jpg",
+        "fixed_gap": 0.0,
+        "scene_margin": 0.16405737400054932,
+        "nearby": true,
+        "evidence": [
+          0.038978151977062225,
+          0.03539491817355156,
+          0.2919723391532898
+        ]
+      },
+      {
+        "image": "8456422100_c7743aa45a_o_edit_1.jpg",
+        "fixed_gap": 3.905299559338749,
+        "scene_margin": -0.011375248432159424,
+        "nearby": false,
+        "evidence": [
+          0.0007147066062316298,
+          -0.00030909632914699614,
+          -0.21165519952774048
+        ]
+      },
+      {
+        "image": "8456422100_c7743aa45a_o_edit_2.jpg",
+        "fixed_gap": 1.657860251854945,
+        "scene_margin": 0.006883203983306885,
+        "nearby": false,
+        "evidence": [
+          -0.0045741223730146885,
+          0.006326913833618164,
+          0.23176568746566772
+        ]
+      },
+      {
+        "image": "5812323552_2bde208119_o_edit_1.jpg",
+        "fixed_gap": 3.053316852852348,
+        "scene_margin": -0.07670807838439941,
+        "nearby": false,
+        "evidence": [
+          -0.007604291662573814,
+          0.005860397592186928,
+          -0.01971292495727539
+        ]
+      },
+      {
+        "image": "8456422100_c7743aa45a_o_edit_7.jpg",
+        "fixed_gap": 3.517041084810101,
+        "scene_margin": -0.020127594470977783,
+        "nearby": false,
+        "evidence": [
+          0.0006724805571138859,
+          -0.00021355546778067946,
+          9.417533874511719e-05
+        ]
+      },
+      {
+        "image": "409089506_e2df96c948_o_edit_5.jpg",
+        "fixed_gap": 2.6007033582577366,
+        "scene_margin": -0.0029376745223999023,
+        "nearby": false,
+        "evidence": [
+          0.0015209084376692772,
+          0.032528676092624664,
+          0.15330517292022705
+        ]
+      },
+      {
+        "image": "5812323552_2bde208119_o_edit_6.jpg",
+        "fixed_gap": 3.5094096567260156,
+        "scene_margin": -0.04734921455383301,
+        "nearby": false,
+        "evidence": [
+          -0.013388233259320259,
+          0.011755717918276787,
+          -0.041423916816711426
+        ]
+      },
+      {
+        "image": "5416814311_4bba0a0c30_o_edit_4.jpg",
+        "fixed_gap": 3.2210319499521303,
+        "scene_margin": 0.0015270113945007324,
+        "nearby": false,
+        "evidence": [
+          -0.022769663482904434,
+          -0.014873089268803596,
+          0.05781000852584839
+        ]
+      }
+    ],
+    "picks": {
+      "original": 2,
+      "fixed": 2,
+      "conditional": 2,
+      "without_preservation": 2,
+      "without_pool_gate": 2
+    },
+    "target": "8456422100_c7743aa45a_o_edit_5.jpg",
+    "outcomes": {
+      "original": "correct",
+      "fixed": "correct",
+      "conditional": "correct",
+      "without_preservation": "correct",
+      "without_pool_gate": "correct"
+    }
+  },
+  {
+    "qid": 1371,
+    "instruction": "Make a bottom fish into a knife",
+    "reference": "558030590_17b5ecf0e8_o.jpg",
+    "side": "bottom",
+    "old": "a photo of fish",
+    "new": "a photo of knife",
+    "records": [
+      {
+        "image": "558030590_17b5ecf0e8_o_edit_6.jpg",
+        "fixed_gap": 3.179213199494617,
+        "scene_margin": 0.029704928398132324,
+        "nearby": false,
+        "evidence": [
+          0.0007132886676117778,
+          -0.000311655574478209,
+          -1.7821788787841797e-05
+        ]
+      },
+      {
+        "image": "558030590_17b5ecf0e8_o_edit_4.jpg",
+        "fixed_gap": 1.7981031564553849,
+        "scene_margin": 0.04846256971359253,
+        "nearby": false,
+        "evidence": [
+          0.011639611795544624,
+          -0.006534619256854057,
+          -0.29154735803604126
+        ]
+      },
+      {
+        "image": "558030590_17b5ecf0e8_o_edit_5.jpg",
+        "fixed_gap": 0.0,
+        "scene_margin": 0.146232008934021,
+        "nearby": true,
+        "evidence": [
+          0.07196153700351715,
+          0.07390357553958893,
+          0.3446105718612671
+        ]
+      },
+      {
+        "image": "3884311555_ce6f37b3fa_o_edit_3.jpg",
+        "fixed_gap": 3.125936654770656,
+        "scene_margin": -0.01820218563079834,
+        "nearby": false,
+        "evidence": [
+          0.04413481801748276,
+          0.04862450808286667,
+          0.027403712272644043
+        ]
+      },
+      {
+        "image": "3884311555_ce6f37b3fa_o_edit_4.jpg",
+        "fixed_gap": 2.5018804521910525,
+        "scene_margin": -0.03787475824356079,
+        "nearby": false,
+        "evidence": [
+          0.06834001839160919,
+          0.04349224641919136,
+          0.121631920337677
+        ]
+      },
+      {
+        "image": "3884311555_ce6f37b3fa_o_edit_5.jpg",
+        "fixed_gap": 2.4813209941782546,
+        "scene_margin": -0.051534831523895264,
+        "nearby": false,
+        "evidence": [
+          0.07204067707061768,
+          -0.031024079769849777,
+          0.10447466373443604
+        ]
+      },
+      {
+        "image": "7944267410_c4cace3860_o_edit_1.jpg",
+        "fixed_gap": 1.8626848480116969,
+        "scene_margin": 0.12474775314331055,
+        "nearby": false,
+        "evidence": [
+          0.07842729240655899,
+          0.09517831355333328,
+          0.023863494396209717
+        ]
+      },
+      {
+        "image": "558030590_17b5ecf0e8_o_edit_2.jpg",
+        "fixed_gap": 2.193169839747542,
+        "scene_margin": 0.007756948471069336,
+        "nearby": false,
+        "evidence": [
+          0.019599702209234238,
+          0.030883576720952988,
+          0.20266735553741455
+        ]
+      },
+      {
+        "image": "3884311555_ce6f37b3fa_o_edit_6.jpg",
+        "fixed_gap": 3.0622563277709958,
+        "scene_margin": -0.05291938781738281,
+        "nearby": false,
+        "evidence": [
+          0.07248303294181824,
+          -0.031736455857753754,
+          0.09754335880279541
+        ]
+      },
+      {
+        "image": "6855337825_bc676cf812_o_edit_5.jpg",
+        "fixed_gap": 2.110497644406666,
+        "scene_margin": 0.08139121532440186,
+        "nearby": false,
+        "evidence": [
+          0.08834950625896454,
+          -0.016219697892665863,
+          0.0515284538269043
+        ]
+      }
+    ],
+    "picks": {
+      "original": 2,
+      "fixed": 2,
+      "conditional": 2,
+      "without_preservation": 2,
+      "without_pool_gate": 2
+    },
+    "target": "558030590_17b5ecf0e8_o_edit_5.jpg",
+    "outcomes": {
+      "original": "correct",
+      "fixed": "correct",
+      "conditional": "correct",
+      "without_preservation": "correct",
+      "without_pool_gate": "correct"
+    }
+  },
+  {
+    "qid": 1477,
+    "instruction": "Modify the bird at the bottom into a banana",
+    "reference": "2770851915_3e7c76fa2d_o.jpg",
+    "side": "bottom",
+    "old": "a photo of bird",
+    "new": "a photo of banana",
+    "records": [
+      {
+        "image": "2770851915_3e7c76fa2d_o_edit_5.jpg",
+        "fixed_gap": 0.8929339267452114,
+        "scene_margin": 0.1316952109336853,
+        "nearby": true,
+        "evidence": [
+          0.009252422489225864,
+          0.004686793312430382,
+          -0.10632365942001343
+        ]
+      },
+      {
+        "image": "2770851915_3e7c76fa2d_o_edit_4.jpg",
+        "fixed_gap": 3.055509209583683,
+        "scene_margin": 0.07037842273712158,
+        "nearby": false,
+        "evidence": [
+          0.001963281072676182,
+          -0.001815699739381671,
+          0.004964113235473633
+        ]
+      },
+      {
+        "image": "4187972921_f95a0fb57c_o.jpg",
+        "fixed_gap": 0.43139624448822156,
+        "scene_margin": 0.32246631383895874,
+        "nearby": true,
+        "evidence": [
+          0.07380621135234833,
+          0.0932016521692276,
+          -0.004225313663482666
+        ]
+      },
+      {
+        "image": "4187972921_f95a0fb57c_o_edit_7.jpg",
+        "fixed_gap": 1.555046998750603,
+        "scene_margin": 0.33631354570388794,
+        "nearby": false,
+        "evidence": [
+          0.06716439872980118,
+          0.0921708270907402,
+          0.002294600009918213
+        ]
+      },
+      {
+        "image": "4187972921_f95a0fb57c_o_edit_2.jpg",
+        "fixed_gap": 0.0,
+        "scene_margin": 0.4333649277687073,
+        "nearby": true,
+        "evidence": [
+          0.05096924304962158,
+          0.03750649094581604,
+          0.05469369888305664
+        ]
+      },
+      {
+        "image": "4187972921_f95a0fb57c_o_edit_6.jpg",
+        "fixed_gap": 1.6127489685792467,
+        "scene_margin": 0.3080899119377136,
+        "nearby": false,
+        "evidence": [
+          0.07107661664485931,
+          0.09172943979501724,
+          0.029924213886260986
+        ]
+      },
+      {
+        "image": "4187972921_f95a0fb57c_o_edit_5.jpg",
+        "fixed_gap": 1.7563789552926001,
+        "scene_margin": 0.38487231731414795,
+        "nearby": false,
+        "evidence": [
+          0.06689339131116867,
+          0.019020788371562958,
+          0.06652534008026123
+        ]
+      },
+      {
+        "image": "2770851915_3e7c76fa2d_o_edit_6.jpg",
+        "fixed_gap": 0.2799727720221745,
+        "scene_margin": 0.04089963436126709,
+        "nearby": true,
+        "evidence": [
+          0.043332990258932114,
+          0.09497728943824768,
+          0.24667632579803467
+        ]
+      },
+      {
+        "image": "4187972921_f95a0fb57c_o_edit_1.jpg",
+        "fixed_gap": 1.3623102553576762,
+        "scene_margin": 0.38647031784057617,
+        "nearby": false,
+        "evidence": [
+          0.0701117143034935,
+          0.09261496365070343,
+          0.026886940002441406
+        ]
+      },
+      {
+        "image": "4187972921_f95a0fb57c_o_edit_4.jpg",
+        "fixed_gap": 1.330711912704997,
+        "scene_margin": 0.31178855895996094,
+        "nearby": false,
+        "evidence": [
+          0.07142145931720734,
+          0.09192214161157608,
+          0.029076993465423584
+        ]
+      }
+    ],
+    "picks": {
+      "original": 4,
+      "fixed": 4,
+      "conditional": 4,
+      "without_preservation": 4,
+      "without_pool_gate": 4
+    },
+    "target": "2770851915_3e7c76fa2d_o_edit_5.jpg",
+    "outcomes": {
+      "original": "other_or_unlabelled",
+      "fixed": "other_or_unlabelled",
+      "conditional": "other_or_unlabelled",
+      "without_preservation": "other_or_unlabelled",
+      "without_pool_gate": "other_or_unlabelled"
+    }
+  },
+  {
+    "qid": 1521,
+    "instruction": "Reassign a left panda scuplture to a human scuplture",
+    "reference": "3558172108_7642b70c9d_o.jpg",
+    "side": "left",
+    "old": "a photo of panda scuplture",
+    "new": "a photo of human scuplture",
+    "records": [
+      {
+        "image": "3558172108_7642b70c9d_o_edit_4.jpg",
+        "fixed_gap": 0.0,
+        "scene_margin": 0.13977521657943726,
+        "nearby": true,
+        "evidence": [
+          0.0931425392627716,
+          0.007274038158357143,
+          0.24653732776641846
+        ]
+      },
+      {
+        "image": "3558172108_7642b70c9d_o_edit_7.jpg",
+        "fixed_gap": 4.8597075601251785,
+        "scene_margin": 0.004667401313781738,
+        "nearby": false,
+        "evidence": [
+          0.02686041221022606,
+          0.020680615678429604,
+          0.10112226009368896
+        ]
+      },
+      {
+        "image": "3558172108_7642b70c9d_o_edit_6.jpg",
+        "fixed_gap": 0.31529168333822444,
+        "scene_margin": 0.029608488082885742,
+        "nearby": true,
+        "evidence": [
+          0.026021108031272888,
+          0.027899354696273804,
+          0.05725187063217163
+        ]
+      },
+      {
+        "image": "3558172108_7642b70c9d_o_edit_5.jpg",
+        "fixed_gap": 2.8938997045109787,
+        "scene_margin": 0.0901227593421936,
+        "nearby": false,
+        "evidence": [
+          0.0013288205955177546,
+          0.0002003494300879538,
+          -0.2852286696434021
+        ]
+      },
+      {
+        "image": "3558172108_7642b70c9d_o_edit_1.jpg",
+        "fixed_gap": 2.7117527917530104,
+        "scene_margin": 0.03604000806808472,
+        "nearby": false,
+        "evidence": [
+          0.09311363846063614,
+          0.009446341544389725,
+          0.2720039486885071
+        ]
+      },
+      {
+        "image": "3558172108_7642b70c9d_o_edit_2.jpg",
+        "fixed_gap": 4.551332195998224,
+        "scene_margin": 0.008428812026977539,
+        "nearby": false,
+        "evidence": [
+          0.001278436160646379,
+          -0.0008651175303384662,
+          -0.19426721334457397
+        ]
+      },
+      {
+        "image": "4967513438_8e460f6633_o_edit_4.jpg",
+        "fixed_gap": 3.71442881521918,
+        "scene_margin": -0.02138984203338623,
+        "nearby": false,
+        "evidence": [
+          0.02445855736732483,
+          -0.024224167689681053,
+          -0.00927513837814331
+        ]
+      },
+      {
+        "image": "4967513438_8e460f6633_o_edit_7.jpg",
+        "fixed_gap": 3.645600805811927,
+        "scene_margin": -0.07220256328582764,
+        "nearby": false,
+        "evidence": [
+          0.04944538325071335,
+          -0.055496424436569214,
+          0.12777966260910034
+        ]
+      },
+      {
+        "image": "3068396770_db722331a5_o_edit_6.jpg",
+        "fixed_gap": 2.7715185149657295,
+        "scene_margin": -0.013404250144958496,
+        "nearby": false,
+        "evidence": [
+          0.14812976121902466,
+          -0.026949064806103706,
+          0.057517826557159424
+        ]
+      },
+      {
+        "image": "3068396770_db722331a5_o.jpg",
+        "fixed_gap": 3.5717136503528946,
+        "scene_margin": -0.05669146776199341,
+        "nearby": false,
+        "evidence": [
+          0.1410212218761444,
+          -0.021988974884152412,
+          -0.011624574661254883
+        ]
+      }
+    ],
+    "picks": {
+      "original": 0,
+      "fixed": 0,
+      "conditional": 0,
+      "without_preservation": 0,
+      "without_pool_gate": 0
+    },
+    "target": "3558172108_7642b70c9d_o_edit_4.jpg",
+    "outcomes": {
+      "original": "correct",
+      "fixed": "correct",
+      "conditional": "correct",
+      "without_preservation": "correct",
+      "without_pool_gate": "correct"
+    }
+  },
+  {
+    "qid": 1600,
+    "instruction": "Substitute a left dog with a cat",
+    "reference": "2066042092_26a78de4e9_o.jpg",
+    "side": "left",
+    "old": "a photo of dog",
+    "new": "a photo of cat",
+    "records": [
+      {
+        "image": "2066042092_26a78de4e9_o_edit_6.jpg",
+        "fixed_gap": 0.0,
+        "scene_margin": 0.07382965087890625,
+        "nearby": true,
+        "evidence": [
+          0.02976171486079693,
+          0.0338592529296875,
+          0.11240565776824951
+        ]
+      },
+      {
+        "image": "2066042092_26a78de4e9_o_edit_5.jpg",
+        "fixed_gap": 3.2496293128020257,
+        "scene_margin": 0.024872958660125732,
+        "nearby": false,
+        "evidence": [
+          0.001030768034979701,
+          -0.0010685480665415525,
+          -0.00020372867584228516
+        ]
+      },
+      {
+        "image": "2066042092_26a78de4e9_o_edit_4.jpg",
+        "fixed_gap": 1.9940691294058412,
+        "scene_margin": 0.029445350170135498,
+        "nearby": false,
+        "evidence": [
+          0.05831136554479599,
+          0.03752188757061958,
+          0.0039825439453125
+        ]
+      },
+      {
+        "image": "2066042092_26a78de4e9_o_edit_7.jpg",
+        "fixed_gap": 4.317382900409655,
+        "scene_margin": 0.022155404090881348,
+        "nearby": false,
+        "evidence": [
+          0.01568303257226944,
+          -0.017816748470067978,
+          0.05588638782501221
+        ]
+      },
+      {
+        "image": "2066042092_26a78de4e9_o_edit_1.jpg",
+        "fixed_gap": 5.082418266617459,
+        "scene_margin": -0.04691767692565918,
+        "nearby": false,
+        "evidence": [
+          0.06330875307321548,
+          -0.02378414198756218,
+          -0.05601125955581665
+        ]
+      },
+      {
+        "image": "5589209883_d4e85eb8c2_o_edit_6.jpg",
+        "fixed_gap": 4.894031568027492,
+        "scene_margin": 0.04672825336456299,
+        "nearby": false,
+        "evidence": [
+          0.052206896245479584,
+          0.014184430241584778,
+          0.005664944648742676
+        ]
+      },
+      {
+        "image": "2066042092_26a78de4e9_o_edit_2.jpg",
+        "fixed_gap": 6.063618041054303,
+        "scene_margin": -0.03985738754272461,
+        "nearby": false,
+        "evidence": [
+          0.001030768034979701,
+          -0.0010685480665415525,
+          -0.00017499923706054688
+        ]
+      },
+      {
+        "image": "3798167191_6939c5d733_o_edit_4.jpg",
+        "fixed_gap": 6.0002372270444075,
+        "scene_margin": 0.0697668194770813,
+        "nearby": false,
+        "evidence": [
+          0.051792483776807785,
+          -0.019697802141308784,
+          0.04444688558578491
+        ]
+      },
+      {
+        "image": "3798167191_6939c5d733_o_edit_5.jpg",
+        "fixed_gap": 6.038016049387302,
+        "scene_margin": 0.07441401481628418,
+        "nearby": false,
+        "evidence": [
+          0.07319469749927521,
+          0.02099132351577282,
+          0.04567819833755493
+        ]
+      },
+      {
+        "image": "6860873069_7b217768e2_o_edit_7.jpg",
+        "fixed_gap": 6.730763756035072,
+        "scene_margin": -0.005137979984283447,
+        "nearby": false,
+        "evidence": [
+          0.029098471626639366,
+          -0.0207635760307312,
+          0.01966172456741333
+        ]
+      }
+    ],
+    "picks": {
+      "original": 0,
+      "fixed": 0,
+      "conditional": 0,
+      "without_preservation": 0,
+      "without_pool_gate": 0
+    },
+    "target": "2066042092_26a78de4e9_o_edit_4.jpg",
+    "outcomes": {
+      "original": "other_or_unlabelled",
+      "fixed": "other_or_unlabelled",
+      "conditional": "other_or_unlabelled",
+      "without_preservation": "other_or_unlabelled",
+      "without_pool_gate": "other_or_unlabelled"
+    }
+  },
+  {
+    "qid": 1710,
+    "instruction": "Alternate the right giraffe with a monkey",
+    "reference": "3564158884_899c5676e2_o.jpg",
+    "side": "right",
+    "old": "a photo of giraffe",
+    "new": "a photo of monkey",
+    "records": [
+      {
+        "image": "3564158884_899c5676e2_o_edit_6.jpg",
+        "fixed_gap": 0.18877897608647043,
+        "scene_margin": -0.022828280925750732,
+        "nearby": false,
+        "evidence": [
+          0.020811013877391815,
+          -0.001132117584347725,
+          -0.045588552951812744
+        ]
+      },
+      {
+        "image": "3564158884_899c5676e2_o_edit_5.jpg",
+        "fixed_gap": 0.0,
+        "scene_margin": 0.12148219347000122,
+        "nearby": true,
+        "evidence": [
+          0.11273320019245148,
+          0.04678478091955185,
+          0.1818421483039856
+        ]
+      },
+      {
+        "image": "3564158884_899c5676e2_o_edit_4.jpg",
+        "fixed_gap": 1.6989292877568358,
+        "scene_margin": 0.07419562339782715,
+        "nearby": false,
+        "evidence": [
+          0.00011140534479636699,
+          0.00017162311996798962,
+          -0.15182030200958252
+        ]
+      },
+      {
+        "image": "8645814897_7cc0e4445c_o_edit_5.jpg",
+        "fixed_gap": 6.257546600216897,
+        "scene_margin": -0.021833181381225586,
+        "nearby": false,
+        "evidence": [
+          0.03733958303928375,
+          -0.03234141692519188,
+          -0.11338478326797485
+        ]
+      },
+      {
+        "image": "3564158884_899c5676e2_o_edit_7.jpg",
+        "fixed_gap": 6.30628620452419,
+        "scene_margin": -0.0003388524055480957,
+        "nearby": false,
+        "evidence": [
+          9.934142872225493e-05,
+          0.00012729575973935425,
+          -0.0035926103591918945
+        ]
+      },
+      {
+        "image": "8645814897_7cc0e4445c_o_edit_4.jpg",
+        "fixed_gap": 5.306400701512862,
+        "scene_margin": 0.0389552116394043,
+        "nearby": false,
+        "evidence": [
+          0.014720369130373001,
+          -0.020749084651470184,
+          -0.14558851718902588
+        ]
+      },
+      {
+        "image": "3564158884_899c5676e2_o_edit_2.jpg",
+        "fixed_gap": 2.7779134505876106,
+        "scene_margin": 0.014129221439361572,
+        "nearby": false,
+        "evidence": [
+          0.0440828874707222,
+          0.011706425808370113,
+          0.1686309576034546
+        ]
+      },
+      {
+        "image": "20007288014_fc2f975bfa_o_edit_4.jpg",
+        "fixed_gap": 5.179858273540372,
+        "scene_margin": -0.0333024263381958,
+        "nearby": false,
+        "evidence": [
+          0.047436609864234924,
+          -0.016643662005662918,
+          -0.036915600299835205
+        ]
+      },
+      {
+        "image": "4628372252_50b398a39e_o_edit_5.jpg",
+        "fixed_gap": 5.731393743931045,
+        "scene_margin": -0.02773880958557129,
+        "nearby": false,
+        "evidence": [
+          0.07851006090641022,
+          -0.05181978642940521,
+          0.06945216655731201
+        ]
+      },
+      {
+        "image": "4628372252_50b398a39e_o_edit_6.jpg",
+        "fixed_gap": 5.570706400081248,
+        "scene_margin": -0.044613420963287354,
+        "nearby": false,
+        "evidence": [
+          0.06109742075204849,
+          -0.037769757211208344,
+          0.04664647579193115
+        ]
+      }
+    ],
+    "picks": {
+      "original": 0,
+      "fixed": 1,
+      "conditional": 1,
+      "without_preservation": 1,
+      "without_pool_gate": 1
+    },
+    "target": "3564158884_899c5676e2_o_edit_5.jpg",
+    "outcomes": {
+      "original": "other_or_unlabelled",
+      "fixed": "correct",
+      "conditional": "correct",
+      "without_preservation": "correct",
+      "without_pool_gate": "correct"
+    }
+  },
+  {
+    "qid": 1877,
+    "instruction": "Interchange a right panda scuplture with a human scuplture",
+    "reference": "3558172108_7642b70c9d_o.jpg",
+    "side": "right",
+    "old": "a photo of panda scuplture",
+    "new": "a photo of human scuplture",
+    "records": [
+      {
+        "image": "3558172108_7642b70c9d_o_edit_4.jpg",
+        "fixed_gap": 2.0489869500489233,
+        "scene_margin": 0.0901227593421936,
+        "nearby": false,
+        "evidence": [
+          0.0007531623123213649,
+          -0.0012165219523012638,
+          -0.24653732776641846
+        ]
+      },
+      {
+        "image": "3558172108_7642b70c9d_o_edit_6.jpg",
+        "fixed_gap": 0.08213490079070018,
+        "scene_margin": 0.03248894214630127,
+        "nearby": true,
+        "evidence": [
+          0.0012391814962029457,
+          -0.001697468920610845,
+          -0.05725187063217163
+        ]
+      },
+      {
+        "image": "3558172108_7642b70c9d_o_edit_7.jpg",
+        "fixed_gap": 5.421878841574975,
+        "scene_margin": 0.011613786220550537,
+        "nearby": false,
+        "evidence": [
+          0.0027229436673223972,
+          0.003345375880599022,
+          -0.10112226009368896
+        ]
+      },
+      {
+        "image": "3558172108_7642b70c9d_o_edit_5.jpg",
+        "fixed_gap": 0.0,
+        "scene_margin": 0.15695083141326904,
+        "nearby": true,
+        "evidence": [
+          0.10917937755584717,
+          0.035758353769779205,
+          0.2852286696434021
+        ]
+      },
+      {
+        "image": "3558172108_7642b70c9d_o_edit_2.jpg",
+        "fixed_gap": 1.949348099079482,
+        "scene_margin": 0.032244741916656494,
+        "nearby": false,
+        "evidence": [
+          0.08018605411052704,
+          0.039853934198617935,
+          0.19426721334457397
+        ]
+      },
+      {
+        "image": "3558172108_7642b70c9d_o_edit_1.jpg",
+        "fixed_gap": 4.2222116293143355,
+        "scene_margin": 0.02281332015991211,
+        "nearby": false,
+        "evidence": [
+          0.0012391814962029457,
+          -0.001697468920610845,
+          -0.2720039486885071
+        ]
+      },
+      {
+        "image": "4967513438_8e460f6633_o_edit_4.jpg",
+        "fixed_gap": 3.920549980470392,
+        "scene_margin": -0.031606853008270264,
+        "nearby": false,
+        "evidence": [
+          0.12550030648708344,
+          -0.027548976242542267,
+          0.00927513837814331
+        ]
+      },
+      {
+        "image": "4967513438_8e460f6633_o_edit_5.jpg",
+        "fixed_gap": 4.633950693447913,
+        "scene_margin": -0.028037190437316895,
+        "nearby": false,
+        "evidence": [
+          0.03961953893303871,
+          -0.02434271201491356,
+          -0.11250782012939453
+        ]
+      },
+      {
+        "image": "3068396770_db722331a5_o_edit_4.jpg",
+        "fixed_gap": 2.950859442854685,
+        "scene_margin": -0.04512685537338257,
+        "nearby": false,
+        "evidence": [
+          0.1198938637971878,
+          0.021700894460082054,
+          -0.0039193034172058105
+        ]
+      },
+      {
+        "image": "3068396770_db722331a5_o.jpg",
+        "fixed_gap": 3.9057372816069864,
+        "scene_margin": -0.0630645751953125,
+        "nearby": false,
+        "evidence": [
+          0.12233687937259674,
+          0.019727613776922226,
+          0.011624574661254883
+        ]
+      }
+    ],
+    "picks": {
+      "original": 1,
+      "fixed": 3,
+      "conditional": 3,
+      "without_preservation": 3,
+      "without_pool_gate": 3
+    },
+    "target": "3558172108_7642b70c9d_o_edit_5.jpg",
+    "outcomes": {
+      "original": "other_or_unlabelled",
+      "fixed": "correct",
+      "conditional": "correct",
+      "without_preservation": "correct",
+      "without_pool_gate": "correct"
+    }
+  }
+]

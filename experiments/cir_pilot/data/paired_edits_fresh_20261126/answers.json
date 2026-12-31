@@ -1,0 +1,2162 @@
+{
+  "n001": {
+    "scene": "sneaker",
+    "ref_state": 0,
+    "mask": 1,
+    "target": "087c6cb98905e254a201.png",
+    "candidate_states": [
+      1,
+      3,
+      2
+    ],
+    "axis_names": [
+      "鞋面颜色",
+      "鞋带颜色"
+    ]
+  },
+  "n002": {
+    "scene": "sneaker",
+    "ref_state": 0,
+    "mask": 2,
+    "target": "b64d105f0ac59a6c34eb.png",
+    "candidate_states": [
+      1,
+      3,
+      2
+    ],
+    "axis_names": [
+      "鞋面颜色",
+      "鞋带颜色"
+    ]
+  },
+  "n003": {
+    "scene": "sneaker",
+    "ref_state": 0,
+    "mask": 3,
+    "target": "03d4c0e406fa8caf199e.png",
+    "candidate_states": [
+      1,
+      3,
+      2
+    ],
+    "axis_names": [
+      "鞋面颜色",
+      "鞋带颜色"
+    ]
+  },
+  "n004": {
+    "scene": "sneaker",
+    "ref_state": 1,
+    "mask": 1,
+    "target": "0711c3356843fc4b4b88.png",
+    "candidate_states": [
+      2,
+      3,
+      0
+    ],
+    "axis_names": [
+      "鞋面颜色",
+      "鞋带颜色"
+    ]
+  },
+  "n005": {
+    "scene": "sneaker",
+    "ref_state": 1,
+    "mask": 2,
+    "target": "03d4c0e406fa8caf199e.png",
+    "candidate_states": [
+      2,
+      3,
+      0
+    ],
+    "axis_names": [
+      "鞋面颜色",
+      "鞋带颜色"
+    ]
+  },
+  "n006": {
+    "scene": "sneaker",
+    "ref_state": 1,
+    "mask": 3,
+    "target": "b64d105f0ac59a6c34eb.png",
+    "candidate_states": [
+      2,
+      3,
+      0
+    ],
+    "axis_names": [
+      "鞋面颜色",
+      "鞋带颜色"
+    ]
+  },
+  "n007": {
+    "scene": "sneaker",
+    "ref_state": 2,
+    "mask": 1,
+    "target": "03d4c0e406fa8caf199e.png",
+    "candidate_states": [
+      0,
+      3,
+      1
+    ],
+    "axis_names": [
+      "鞋面颜色",
+      "鞋带颜色"
+    ]
+  },
+  "n008": {
+    "scene": "sneaker",
+    "ref_state": 2,
+    "mask": 2,
+    "target": "0711c3356843fc4b4b88.png",
+    "candidate_states": [
+      0,
+      3,
+      1
+    ],
+    "axis_names": [
+      "鞋面颜色",
+      "鞋带颜色"
+    ]
+  },
+  "n009": {
+    "scene": "sneaker",
+    "ref_state": 2,
+    "mask": 3,
+    "target": "087c6cb98905e254a201.png",
+    "candidate_states": [
+      0,
+      3,
+      1
+    ],
+    "axis_names": [
+      "鞋面颜色",
+      "鞋带颜色"
+    ]
+  },
+  "n010": {
+    "scene": "sneaker",
+    "ref_state": 3,
+    "mask": 1,
+    "target": "b64d105f0ac59a6c34eb.png",
+    "candidate_states": [
+      1,
+      0,
+      2
+    ],
+    "axis_names": [
+      "鞋面颜色",
+      "鞋带颜色"
+    ]
+  },
+  "n011": {
+    "scene": "sneaker",
+    "ref_state": 3,
+    "mask": 2,
+    "target": "087c6cb98905e254a201.png",
+    "candidate_states": [
+      1,
+      0,
+      2
+    ],
+    "axis_names": [
+      "鞋面颜色",
+      "鞋带颜色"
+    ]
+  },
+  "n012": {
+    "scene": "sneaker",
+    "ref_state": 3,
+    "mask": 3,
+    "target": "0711c3356843fc4b4b88.png",
+    "candidate_states": [
+      1,
+      0,
+      2
+    ],
+    "axis_names": [
+      "鞋面颜色",
+      "鞋带颜色"
+    ]
+  },
+  "n013": {
+    "scene": "pancake",
+    "ref_state": 0,
+    "mask": 1,
+    "target": "cd4ec0542067770a7065.png",
+    "candidate_states": [
+      1,
+      2,
+      3
+    ],
+    "axis_names": [
+      "浆果种类",
+      "黄油有无"
+    ]
+  },
+  "n014": {
+    "scene": "pancake",
+    "ref_state": 0,
+    "mask": 2,
+    "target": "727d15bf685571f21625.png",
+    "candidate_states": [
+      1,
+      2,
+      3
+    ],
+    "axis_names": [
+      "浆果种类",
+      "黄油有无"
+    ]
+  },
+  "n015": {
+    "scene": "pancake",
+    "ref_state": 0,
+    "mask": 3,
+    "target": "c7b79ae6273d4e113d51.png",
+    "candidate_states": [
+      1,
+      2,
+      3
+    ],
+    "axis_names": [
+      "浆果种类",
+      "黄油有无"
+    ]
+  },
+  "n016": {
+    "scene": "pancake",
+    "ref_state": 1,
+    "mask": 1,
+    "target": "f8a4183ab98442427059.png",
+    "candidate_states": [
+      3,
+      2,
+      0
+    ],
+    "axis_names": [
+      "浆果种类",
+      "黄油有无"
+    ]
+  },
+  "n017": {
+    "scene": "pancake",
+    "ref_state": 1,
+    "mask": 2,
+    "target": "c7b79ae6273d4e113d51.png",
+    "candidate_states": [
+      3,
+      2,
+      0
+    ],
+    "axis_names": [
+      "浆果种类",
+      "黄油有无"
+    ]
+  },
+  "n018": {
+    "scene": "pancake",
+    "ref_state": 1,
+    "mask": 3,
+    "target": "727d15bf685571f21625.png",
+    "candidate_states": [
+      3,
+      2,
+      0
+    ],
+    "axis_names": [
+      "浆果种类",
+      "黄油有无"
+    ]
+  },
+  "n019": {
+    "scene": "pancake",
+    "ref_state": 2,
+    "mask": 1,
+    "target": "c7b79ae6273d4e113d51.png",
+    "candidate_states": [
+      3,
+      0,
+      1
+    ],
+    "axis_names": [
+      "浆果种类",
+      "黄油有无"
+    ]
+  },
+  "n020": {
+    "scene": "pancake",
+    "ref_state": 2,
+    "mask": 2,
+    "target": "f8a4183ab98442427059.png",
+    "candidate_states": [
+      3,
+      0,
+      1
+    ],
+    "axis_names": [
+      "浆果种类",
+      "黄油有无"
+    ]
+  },
+  "n021": {
+    "scene": "pancake",
+    "ref_state": 2,
+    "mask": 3,
+    "target": "cd4ec0542067770a7065.png",
+    "candidate_states": [
+      3,
+      0,
+      1
+    ],
+    "axis_names": [
+      "浆果种类",
+      "黄油有无"
+    ]
+  },
+  "n022": {
+    "scene": "pancake",
+    "ref_state": 3,
+    "mask": 1,
+    "target": "727d15bf685571f21625.png",
+    "candidate_states": [
+      1,
+      0,
+      2
+    ],
+    "axis_names": [
+      "浆果种类",
+      "黄油有无"
+    ]
+  },
+  "n023": {
+    "scene": "pancake",
+    "ref_state": 3,
+    "mask": 2,
+    "target": "cd4ec0542067770a7065.png",
+    "candidate_states": [
+      1,
+      0,
+      2
+    ],
+    "axis_names": [
+      "浆果种类",
+      "黄油有无"
+    ]
+  },
+  "n024": {
+    "scene": "pancake",
+    "ref_state": 3,
+    "mask": 3,
+    "target": "f8a4183ab98442427059.png",
+    "candidate_states": [
+      1,
+      0,
+      2
+    ],
+    "axis_names": [
+      "浆果种类",
+      "黄油有无"
+    ]
+  },
+  "n025": {
+    "scene": "mailbox",
+    "ref_state": 0,
+    "mask": 1,
+    "target": "c7d2df994b661ba0b868.png",
+    "candidate_states": [
+      1,
+      2,
+      3
+    ],
+    "axis_names": [
+      "箱门状态",
+      "侧旗位置"
+    ]
+  },
+  "n026": {
+    "scene": "mailbox",
+    "ref_state": 0,
+    "mask": 2,
+    "target": "4560cdf6259ebde89638.png",
+    "candidate_states": [
+      1,
+      2,
+      3
+    ],
+    "axis_names": [
+      "箱门状态",
+      "侧旗位置"
+    ]
+  },
+  "n027": {
+    "scene": "mailbox",
+    "ref_state": 0,
+    "mask": 3,
+    "target": "0b7a676228d9899f0266.png",
+    "candidate_states": [
+      1,
+      2,
+      3
+    ],
+    "axis_names": [
+      "箱门状态",
+      "侧旗位置"
+    ]
+  },
+  "n028": {
+    "scene": "mailbox",
+    "ref_state": 1,
+    "mask": 1,
+    "target": "a4d22d2fbde859778b07.png",
+    "candidate_states": [
+      0,
+      3,
+      2
+    ],
+    "axis_names": [
+      "箱门状态",
+      "侧旗位置"
+    ]
+  },
+  "n029": {
+    "scene": "mailbox",
+    "ref_state": 1,
+    "mask": 2,
+    "target": "0b7a676228d9899f0266.png",
+    "candidate_states": [
+      0,
+      3,
+      2
+    ],
+    "axis_names": [
+      "箱门状态",
+      "侧旗位置"
+    ]
+  },
+  "n030": {
+    "scene": "mailbox",
+    "ref_state": 1,
+    "mask": 3,
+    "target": "4560cdf6259ebde89638.png",
+    "candidate_states": [
+      0,
+      3,
+      2
+    ],
+    "axis_names": [
+      "箱门状态",
+      "侧旗位置"
+    ]
+  },
+  "n031": {
+    "scene": "mailbox",
+    "ref_state": 2,
+    "mask": 1,
+    "target": "0b7a676228d9899f0266.png",
+    "candidate_states": [
+      3,
+      0,
+      1
+    ],
+    "axis_names": [
+      "箱门状态",
+      "侧旗位置"
+    ]
+  },
+  "n032": {
+    "scene": "mailbox",
+    "ref_state": 2,
+    "mask": 2,
+    "target": "a4d22d2fbde859778b07.png",
+    "candidate_states": [
+      3,
+      0,
+      1
+    ],
+    "axis_names": [
+      "箱门状态",
+      "侧旗位置"
+    ]
+  },
+  "n033": {
+    "scene": "mailbox",
+    "ref_state": 2,
+    "mask": 3,
+    "target": "c7d2df994b661ba0b868.png",
+    "candidate_states": [
+      3,
+      0,
+      1
+    ],
+    "axis_names": [
+      "箱门状态",
+      "侧旗位置"
+    ]
+  },
+  "n034": {
+    "scene": "mailbox",
+    "ref_state": 3,
+    "mask": 1,
+    "target": "4560cdf6259ebde89638.png",
+    "candidate_states": [
+      2,
+      0,
+      1
+    ],
+    "axis_names": [
+      "箱门状态",
+      "侧旗位置"
+    ]
+  },
+  "n035": {
+    "scene": "mailbox",
+    "ref_state": 3,
+    "mask": 2,
+    "target": "c7d2df994b661ba0b868.png",
+    "candidate_states": [
+      2,
+      0,
+      1
+    ],
+    "axis_names": [
+      "箱门状态",
+      "侧旗位置"
+    ]
+  },
+  "n036": {
+    "scene": "mailbox",
+    "ref_state": 3,
+    "mask": 3,
+    "target": "a4d22d2fbde859778b07.png",
+    "candidate_states": [
+      2,
+      0,
+      1
+    ],
+    "axis_names": [
+      "箱门状态",
+      "侧旗位置"
+    ]
+  },
+  "n037": {
+    "scene": "lighthouse",
+    "ref_state": 0,
+    "mask": 1,
+    "target": "fb5a93044d7801d142be.png",
+    "candidate_states": [
+      2,
+      1,
+      3
+    ],
+    "axis_names": [
+      "塔身条纹颜色",
+      "天气"
+    ]
+  },
+  "n038": {
+    "scene": "lighthouse",
+    "ref_state": 0,
+    "mask": 2,
+    "target": "1936ea4cbe63c5c51aaf.png",
+    "candidate_states": [
+      2,
+      1,
+      3
+    ],
+    "axis_names": [
+      "塔身条纹颜色",
+      "天气"
+    ]
+  },
+  "n039": {
+    "scene": "lighthouse",
+    "ref_state": 0,
+    "mask": 3,
+    "target": "4971d1fc13ef225c8f3f.png",
+    "candidate_states": [
+      2,
+      1,
+      3
+    ],
+    "axis_names": [
+      "塔身条纹颜色",
+      "天气"
+    ]
+  },
+  "n040": {
+    "scene": "lighthouse",
+    "ref_state": 1,
+    "mask": 1,
+    "target": "8368747747c108fa79f4.png",
+    "candidate_states": [
+      2,
+      0,
+      3
+    ],
+    "axis_names": [
+      "塔身条纹颜色",
+      "天气"
+    ]
+  },
+  "n041": {
+    "scene": "lighthouse",
+    "ref_state": 1,
+    "mask": 2,
+    "target": "4971d1fc13ef225c8f3f.png",
+    "candidate_states": [
+      2,
+      0,
+      3
+    ],
+    "axis_names": [
+      "塔身条纹颜色",
+      "天气"
+    ]
+  },
+  "n042": {
+    "scene": "lighthouse",
+    "ref_state": 1,
+    "mask": 3,
+    "target": "1936ea4cbe63c5c51aaf.png",
+    "candidate_states": [
+      2,
+      0,
+      3
+    ],
+    "axis_names": [
+      "塔身条纹颜色",
+      "天气"
+    ]
+  },
+  "n043": {
+    "scene": "lighthouse",
+    "ref_state": 2,
+    "mask": 1,
+    "target": "4971d1fc13ef225c8f3f.png",
+    "candidate_states": [
+      0,
+      3,
+      1
+    ],
+    "axis_names": [
+      "塔身条纹颜色",
+      "天气"
+    ]
+  },
+  "n044": {
+    "scene": "lighthouse",
+    "ref_state": 2,
+    "mask": 2,
+    "target": "8368747747c108fa79f4.png",
+    "candidate_states": [
+      0,
+      3,
+      1
+    ],
+    "axis_names": [
+      "塔身条纹颜色",
+      "天气"
+    ]
+  },
+  "n045": {
+    "scene": "lighthouse",
+    "ref_state": 2,
+    "mask": 3,
+    "target": "fb5a93044d7801d142be.png",
+    "candidate_states": [
+      0,
+      3,
+      1
+    ],
+    "axis_names": [
+      "塔身条纹颜色",
+      "天气"
+    ]
+  },
+  "n046": {
+    "scene": "lighthouse",
+    "ref_state": 3,
+    "mask": 1,
+    "target": "1936ea4cbe63c5c51aaf.png",
+    "candidate_states": [
+      0,
+      2,
+      1
+    ],
+    "axis_names": [
+      "塔身条纹颜色",
+      "天气"
+    ]
+  },
+  "n047": {
+    "scene": "lighthouse",
+    "ref_state": 3,
+    "mask": 2,
+    "target": "fb5a93044d7801d142be.png",
+    "candidate_states": [
+      0,
+      2,
+      1
+    ],
+    "axis_names": [
+      "塔身条纹颜色",
+      "天气"
+    ]
+  },
+  "n048": {
+    "scene": "lighthouse",
+    "ref_state": 3,
+    "mask": 3,
+    "target": "8368747747c108fa79f4.png",
+    "candidate_states": [
+      0,
+      2,
+      1
+    ],
+    "axis_names": [
+      "塔身条纹颜色",
+      "天气"
+    ]
+  },
+  "n049": {
+    "scene": "sushi",
+    "ref_state": 0,
+    "mask": 1,
+    "target": "9e5ad09a66a82994842e.png",
+    "candidate_states": [
+      3,
+      1,
+      2
+    ],
+    "axis_names": [
+      "寿司数量",
+      "餐盘颜色"
+    ]
+  },
+  "n050": {
+    "scene": "sushi",
+    "ref_state": 0,
+    "mask": 2,
+    "target": "c31555908006c9094b96.png",
+    "candidate_states": [
+      3,
+      1,
+      2
+    ],
+    "axis_names": [
+      "寿司数量",
+      "餐盘颜色"
+    ]
+  },
+  "n051": {
+    "scene": "sushi",
+    "ref_state": 0,
+    "mask": 3,
+    "target": "de54aad805e0481a9db6.png",
+    "candidate_states": [
+      3,
+      1,
+      2
+    ],
+    "axis_names": [
+      "寿司数量",
+      "餐盘颜色"
+    ]
+  },
+  "n052": {
+    "scene": "sushi",
+    "ref_state": 1,
+    "mask": 1,
+    "target": "d46a17b80c676eec6b9f.png",
+    "candidate_states": [
+      0,
+      3,
+      2
+    ],
+    "axis_names": [
+      "寿司数量",
+      "餐盘颜色"
+    ]
+  },
+  "n053": {
+    "scene": "sushi",
+    "ref_state": 1,
+    "mask": 2,
+    "target": "de54aad805e0481a9db6.png",
+    "candidate_states": [
+      0,
+      3,
+      2
+    ],
+    "axis_names": [
+      "寿司数量",
+      "餐盘颜色"
+    ]
+  },
+  "n054": {
+    "scene": "sushi",
+    "ref_state": 1,
+    "mask": 3,
+    "target": "c31555908006c9094b96.png",
+    "candidate_states": [
+      0,
+      3,
+      2
+    ],
+    "axis_names": [
+      "寿司数量",
+      "餐盘颜色"
+    ]
+  },
+  "n055": {
+    "scene": "sushi",
+    "ref_state": 2,
+    "mask": 1,
+    "target": "de54aad805e0481a9db6.png",
+    "candidate_states": [
+      1,
+      3,
+      0
+    ],
+    "axis_names": [
+      "寿司数量",
+      "餐盘颜色"
+    ]
+  },
+  "n056": {
+    "scene": "sushi",
+    "ref_state": 2,
+    "mask": 2,
+    "target": "d46a17b80c676eec6b9f.png",
+    "candidate_states": [
+      1,
+      3,
+      0
+    ],
+    "axis_names": [
+      "寿司数量",
+      "餐盘颜色"
+    ]
+  },
+  "n057": {
+    "scene": "sushi",
+    "ref_state": 2,
+    "mask": 3,
+    "target": "9e5ad09a66a82994842e.png",
+    "candidate_states": [
+      1,
+      3,
+      0
+    ],
+    "axis_names": [
+      "寿司数量",
+      "餐盘颜色"
+    ]
+  },
+  "n058": {
+    "scene": "sushi",
+    "ref_state": 3,
+    "mask": 1,
+    "target": "c31555908006c9094b96.png",
+    "candidate_states": [
+      0,
+      2,
+      1
+    ],
+    "axis_names": [
+      "寿司数量",
+      "餐盘颜色"
+    ]
+  },
+  "n059": {
+    "scene": "sushi",
+    "ref_state": 3,
+    "mask": 2,
+    "target": "9e5ad09a66a82994842e.png",
+    "candidate_states": [
+      0,
+      2,
+      1
+    ],
+    "axis_names": [
+      "寿司数量",
+      "餐盘颜色"
+    ]
+  },
+  "n060": {
+    "scene": "sushi",
+    "ref_state": 3,
+    "mask": 3,
+    "target": "d46a17b80c676eec6b9f.png",
+    "candidate_states": [
+      0,
+      2,
+      1
+    ],
+    "axis_names": [
+      "寿司数量",
+      "餐盘颜色"
+    ]
+  },
+  "n061": {
+    "scene": "pitcher",
+    "ref_state": 0,
+    "mask": 1,
+    "target": "6bcf5a82356fda53e5c7.png",
+    "candidate_states": [
+      2,
+      3,
+      1
+    ],
+    "axis_names": [
+      "容器种类",
+      "柠檬左右位置"
+    ]
+  },
+  "n062": {
+    "scene": "pitcher",
+    "ref_state": 0,
+    "mask": 2,
+    "target": "8d115274ff443cdfa2f1.png",
+    "candidate_states": [
+      2,
+      3,
+      1
+    ],
+    "axis_names": [
+      "容器种类",
+      "柠檬左右位置"
+    ]
+  },
+  "n063": {
+    "scene": "pitcher",
+    "ref_state": 0,
+    "mask": 3,
+    "target": "5787f3e61835717b6314.png",
+    "candidate_states": [
+      2,
+      3,
+      1
+    ],
+    "axis_names": [
+      "容器种类",
+      "柠檬左右位置"
+    ]
+  },
+  "n064": {
+    "scene": "pitcher",
+    "ref_state": 1,
+    "mask": 1,
+    "target": "3e882ca632ac1e49c749.png",
+    "candidate_states": [
+      2,
+      3,
+      0
+    ],
+    "axis_names": [
+      "容器种类",
+      "柠檬左右位置"
+    ]
+  },
+  "n065": {
+    "scene": "pitcher",
+    "ref_state": 1,
+    "mask": 2,
+    "target": "5787f3e61835717b6314.png",
+    "candidate_states": [
+      2,
+      3,
+      0
+    ],
+    "axis_names": [
+      "容器种类",
+      "柠檬左右位置"
+    ]
+  },
+  "n066": {
+    "scene": "pitcher",
+    "ref_state": 1,
+    "mask": 3,
+    "target": "8d115274ff443cdfa2f1.png",
+    "candidate_states": [
+      2,
+      3,
+      0
+    ],
+    "axis_names": [
+      "容器种类",
+      "柠檬左右位置"
+    ]
+  },
+  "n067": {
+    "scene": "pitcher",
+    "ref_state": 2,
+    "mask": 1,
+    "target": "5787f3e61835717b6314.png",
+    "candidate_states": [
+      0,
+      1,
+      3
+    ],
+    "axis_names": [
+      "容器种类",
+      "柠檬左右位置"
+    ]
+  },
+  "n068": {
+    "scene": "pitcher",
+    "ref_state": 2,
+    "mask": 2,
+    "target": "3e882ca632ac1e49c749.png",
+    "candidate_states": [
+      0,
+      1,
+      3
+    ],
+    "axis_names": [
+      "容器种类",
+      "柠檬左右位置"
+    ]
+  },
+  "n069": {
+    "scene": "pitcher",
+    "ref_state": 2,
+    "mask": 3,
+    "target": "6bcf5a82356fda53e5c7.png",
+    "candidate_states": [
+      0,
+      1,
+      3
+    ],
+    "axis_names": [
+      "容器种类",
+      "柠檬左右位置"
+    ]
+  },
+  "n070": {
+    "scene": "pitcher",
+    "ref_state": 3,
+    "mask": 1,
+    "target": "8d115274ff443cdfa2f1.png",
+    "candidate_states": [
+      0,
+      2,
+      1
+    ],
+    "axis_names": [
+      "容器种类",
+      "柠檬左右位置"
+    ]
+  },
+  "n071": {
+    "scene": "pitcher",
+    "ref_state": 3,
+    "mask": 2,
+    "target": "6bcf5a82356fda53e5c7.png",
+    "candidate_states": [
+      0,
+      2,
+      1
+    ],
+    "axis_names": [
+      "容器种类",
+      "柠檬左右位置"
+    ]
+  },
+  "n072": {
+    "scene": "pitcher",
+    "ref_state": 3,
+    "mask": 3,
+    "target": "3e882ca632ac1e49c749.png",
+    "candidate_states": [
+      0,
+      2,
+      1
+    ],
+    "axis_names": [
+      "容器种类",
+      "柠檬左右位置"
+    ]
+  },
+  "n073": {
+    "scene": "washer",
+    "ref_state": 0,
+    "mask": 1,
+    "target": "b155495faf4e837a1c33.png",
+    "candidate_states": [
+      1,
+      3,
+      2
+    ],
+    "axis_names": [
+      "滚筒门状态",
+      "毛巾颜色"
+    ]
+  },
+  "n074": {
+    "scene": "washer",
+    "ref_state": 0,
+    "mask": 2,
+    "target": "b110ad028937480880b9.png",
+    "candidate_states": [
+      1,
+      3,
+      2
+    ],
+    "axis_names": [
+      "滚筒门状态",
+      "毛巾颜色"
+    ]
+  },
+  "n075": {
+    "scene": "washer",
+    "ref_state": 0,
+    "mask": 3,
+    "target": "ee74646d95d1743cdb16.png",
+    "candidate_states": [
+      1,
+      3,
+      2
+    ],
+    "axis_names": [
+      "滚筒门状态",
+      "毛巾颜色"
+    ]
+  },
+  "n076": {
+    "scene": "washer",
+    "ref_state": 1,
+    "mask": 1,
+    "target": "3a8afa3f14771bb82f01.png",
+    "candidate_states": [
+      3,
+      0,
+      2
+    ],
+    "axis_names": [
+      "滚筒门状态",
+      "毛巾颜色"
+    ]
+  },
+  "n077": {
+    "scene": "washer",
+    "ref_state": 1,
+    "mask": 2,
+    "target": "ee74646d95d1743cdb16.png",
+    "candidate_states": [
+      3,
+      0,
+      2
+    ],
+    "axis_names": [
+      "滚筒门状态",
+      "毛巾颜色"
+    ]
+  },
+  "n078": {
+    "scene": "washer",
+    "ref_state": 1,
+    "mask": 3,
+    "target": "b110ad028937480880b9.png",
+    "candidate_states": [
+      3,
+      0,
+      2
+    ],
+    "axis_names": [
+      "滚筒门状态",
+      "毛巾颜色"
+    ]
+  },
+  "n079": {
+    "scene": "washer",
+    "ref_state": 2,
+    "mask": 1,
+    "target": "ee74646d95d1743cdb16.png",
+    "candidate_states": [
+      3,
+      0,
+      1
+    ],
+    "axis_names": [
+      "滚筒门状态",
+      "毛巾颜色"
+    ]
+  },
+  "n080": {
+    "scene": "washer",
+    "ref_state": 2,
+    "mask": 2,
+    "target": "3a8afa3f14771bb82f01.png",
+    "candidate_states": [
+      3,
+      0,
+      1
+    ],
+    "axis_names": [
+      "滚筒门状态",
+      "毛巾颜色"
+    ]
+  },
+  "n081": {
+    "scene": "washer",
+    "ref_state": 2,
+    "mask": 3,
+    "target": "b155495faf4e837a1c33.png",
+    "candidate_states": [
+      3,
+      0,
+      1
+    ],
+    "axis_names": [
+      "滚筒门状态",
+      "毛巾颜色"
+    ]
+  },
+  "n082": {
+    "scene": "washer",
+    "ref_state": 3,
+    "mask": 1,
+    "target": "b110ad028937480880b9.png",
+    "candidate_states": [
+      2,
+      0,
+      1
+    ],
+    "axis_names": [
+      "滚筒门状态",
+      "毛巾颜色"
+    ]
+  },
+  "n083": {
+    "scene": "washer",
+    "ref_state": 3,
+    "mask": 2,
+    "target": "b155495faf4e837a1c33.png",
+    "candidate_states": [
+      2,
+      0,
+      1
+    ],
+    "axis_names": [
+      "滚筒门状态",
+      "毛巾颜色"
+    ]
+  },
+  "n084": {
+    "scene": "washer",
+    "ref_state": 3,
+    "mask": 3,
+    "target": "3a8afa3f14771bb82f01.png",
+    "candidate_states": [
+      2,
+      0,
+      1
+    ],
+    "axis_names": [
+      "滚筒门状态",
+      "毛巾颜色"
+    ]
+  },
+  "n085": {
+    "scene": "easel",
+    "ref_state": 0,
+    "mask": 1,
+    "target": "2d948fa64a26f815f88f.png",
+    "candidate_states": [
+      2,
+      1,
+      3
+    ],
+    "axis_names": [
+      "图形形状",
+      "图形颜色"
+    ]
+  },
+  "n086": {
+    "scene": "easel",
+    "ref_state": 0,
+    "mask": 2,
+    "target": "0001aebf864c30e5148c.png",
+    "candidate_states": [
+      2,
+      1,
+      3
+    ],
+    "axis_names": [
+      "图形形状",
+      "图形颜色"
+    ]
+  },
+  "n087": {
+    "scene": "easel",
+    "ref_state": 0,
+    "mask": 3,
+    "target": "7d2bdc7d99660d6c2cc7.png",
+    "candidate_states": [
+      2,
+      1,
+      3
+    ],
+    "axis_names": [
+      "图形形状",
+      "图形颜色"
+    ]
+  },
+  "n088": {
+    "scene": "easel",
+    "ref_state": 1,
+    "mask": 1,
+    "target": "7a85a43ddad802abbc43.png",
+    "candidate_states": [
+      2,
+      0,
+      3
+    ],
+    "axis_names": [
+      "图形形状",
+      "图形颜色"
+    ]
+  },
+  "n089": {
+    "scene": "easel",
+    "ref_state": 1,
+    "mask": 2,
+    "target": "7d2bdc7d99660d6c2cc7.png",
+    "candidate_states": [
+      2,
+      0,
+      3
+    ],
+    "axis_names": [
+      "图形形状",
+      "图形颜色"
+    ]
+  },
+  "n090": {
+    "scene": "easel",
+    "ref_state": 1,
+    "mask": 3,
+    "target": "0001aebf864c30e5148c.png",
+    "candidate_states": [
+      2,
+      0,
+      3
+    ],
+    "axis_names": [
+      "图形形状",
+      "图形颜色"
+    ]
+  },
+  "n091": {
+    "scene": "easel",
+    "ref_state": 2,
+    "mask": 1,
+    "target": "7d2bdc7d99660d6c2cc7.png",
+    "candidate_states": [
+      1,
+      0,
+      3
+    ],
+    "axis_names": [
+      "图形形状",
+      "图形颜色"
+    ]
+  },
+  "n092": {
+    "scene": "easel",
+    "ref_state": 2,
+    "mask": 2,
+    "target": "7a85a43ddad802abbc43.png",
+    "candidate_states": [
+      1,
+      0,
+      3
+    ],
+    "axis_names": [
+      "图形形状",
+      "图形颜色"
+    ]
+  },
+  "n093": {
+    "scene": "easel",
+    "ref_state": 2,
+    "mask": 3,
+    "target": "2d948fa64a26f815f88f.png",
+    "candidate_states": [
+      1,
+      0,
+      3
+    ],
+    "axis_names": [
+      "图形形状",
+      "图形颜色"
+    ]
+  },
+  "n094": {
+    "scene": "easel",
+    "ref_state": 3,
+    "mask": 1,
+    "target": "0001aebf864c30e5148c.png",
+    "candidate_states": [
+      0,
+      2,
+      1
+    ],
+    "axis_names": [
+      "图形形状",
+      "图形颜色"
+    ]
+  },
+  "n095": {
+    "scene": "easel",
+    "ref_state": 3,
+    "mask": 2,
+    "target": "2d948fa64a26f815f88f.png",
+    "candidate_states": [
+      0,
+      2,
+      1
+    ],
+    "axis_names": [
+      "图形形状",
+      "图形颜色"
+    ]
+  },
+  "n096": {
+    "scene": "easel",
+    "ref_state": 3,
+    "mask": 3,
+    "target": "7a85a43ddad802abbc43.png",
+    "candidate_states": [
+      0,
+      2,
+      1
+    ],
+    "axis_names": [
+      "图形形状",
+      "图形颜色"
+    ]
+  },
+  "n097": {
+    "scene": "chess",
+    "ref_state": 0,
+    "mask": 1,
+    "target": "f48247c929ef2f843f55.png",
+    "candidate_states": [
+      1,
+      2,
+      3
+    ],
+    "axis_names": [
+      "白色棋子类型",
+      "黑卒有无"
+    ]
+  },
+  "n098": {
+    "scene": "chess",
+    "ref_state": 0,
+    "mask": 2,
+    "target": "7450503cf4fe91fcf582.png",
+    "candidate_states": [
+      1,
+      2,
+      3
+    ],
+    "axis_names": [
+      "白色棋子类型",
+      "黑卒有无"
+    ]
+  },
+  "n099": {
+    "scene": "chess",
+    "ref_state": 0,
+    "mask": 3,
+    "target": "2ebdd66b35a21f800940.png",
+    "candidate_states": [
+      1,
+      2,
+      3
+    ],
+    "axis_names": [
+      "白色棋子类型",
+      "黑卒有无"
+    ]
+  },
+  "n100": {
+    "scene": "chess",
+    "ref_state": 1,
+    "mask": 1,
+    "target": "63966deac61ac0a9ac77.png",
+    "candidate_states": [
+      3,
+      2,
+      0
+    ],
+    "axis_names": [
+      "白色棋子类型",
+      "黑卒有无"
+    ]
+  },
+  "n101": {
+    "scene": "chess",
+    "ref_state": 1,
+    "mask": 2,
+    "target": "2ebdd66b35a21f800940.png",
+    "candidate_states": [
+      3,
+      2,
+      0
+    ],
+    "axis_names": [
+      "白色棋子类型",
+      "黑卒有无"
+    ]
+  },
+  "n102": {
+    "scene": "chess",
+    "ref_state": 1,
+    "mask": 3,
+    "target": "7450503cf4fe91fcf582.png",
+    "candidate_states": [
+      3,
+      2,
+      0
+    ],
+    "axis_names": [
+      "白色棋子类型",
+      "黑卒有无"
+    ]
+  },
+  "n103": {
+    "scene": "chess",
+    "ref_state": 2,
+    "mask": 1,
+    "target": "2ebdd66b35a21f800940.png",
+    "candidate_states": [
+      0,
+      1,
+      3
+    ],
+    "axis_names": [
+      "白色棋子类型",
+      "黑卒有无"
+    ]
+  },
+  "n104": {
+    "scene": "chess",
+    "ref_state": 2,
+    "mask": 2,
+    "target": "63966deac61ac0a9ac77.png",
+    "candidate_states": [
+      0,
+      1,
+      3
+    ],
+    "axis_names": [
+      "白色棋子类型",
+      "黑卒有无"
+    ]
+  },
+  "n105": {
+    "scene": "chess",
+    "ref_state": 2,
+    "mask": 3,
+    "target": "f48247c929ef2f843f55.png",
+    "candidate_states": [
+      0,
+      1,
+      3
+    ],
+    "axis_names": [
+      "白色棋子类型",
+      "黑卒有无"
+    ]
+  },
+  "n106": {
+    "scene": "chess",
+    "ref_state": 3,
+    "mask": 1,
+    "target": "7450503cf4fe91fcf582.png",
+    "candidate_states": [
+      0,
+      1,
+      2
+    ],
+    "axis_names": [
+      "白色棋子类型",
+      "黑卒有无"
+    ]
+  },
+  "n107": {
+    "scene": "chess",
+    "ref_state": 3,
+    "mask": 2,
+    "target": "f48247c929ef2f843f55.png",
+    "candidate_states": [
+      0,
+      1,
+      2
+    ],
+    "axis_names": [
+      "白色棋子类型",
+      "黑卒有无"
+    ]
+  },
+  "n108": {
+    "scene": "chess",
+    "ref_state": 3,
+    "mask": 3,
+    "target": "63966deac61ac0a9ac77.png",
+    "candidate_states": [
+      0,
+      1,
+      2
+    ],
+    "axis_names": [
+      "白色棋子类型",
+      "黑卒有无"
+    ]
+  },
+  "n109": {
+    "scene": "tent",
+    "ref_state": 0,
+    "mask": 1,
+    "target": "c73ae6cbd15843464e98.png",
+    "candidate_states": [
+      3,
+      1,
+      2
+    ],
+    "axis_names": [
+      "帐篷门状态",
+      "昼夜"
+    ]
+  },
+  "n110": {
+    "scene": "tent",
+    "ref_state": 0,
+    "mask": 2,
+    "target": "019e017bfcfddf2f7d0c.png",
+    "candidate_states": [
+      3,
+      1,
+      2
+    ],
+    "axis_names": [
+      "帐篷门状态",
+      "昼夜"
+    ]
+  },
+  "n111": {
+    "scene": "tent",
+    "ref_state": 0,
+    "mask": 3,
+    "target": "0fe79e42d5a682c57163.png",
+    "candidate_states": [
+      3,
+      1,
+      2
+    ],
+    "axis_names": [
+      "帐篷门状态",
+      "昼夜"
+    ]
+  },
+  "n112": {
+    "scene": "tent",
+    "ref_state": 1,
+    "mask": 1,
+    "target": "9ff66c846a9bef9f28bc.png",
+    "candidate_states": [
+      0,
+      3,
+      2
+    ],
+    "axis_names": [
+      "帐篷门状态",
+      "昼夜"
+    ]
+  },
+  "n113": {
+    "scene": "tent",
+    "ref_state": 1,
+    "mask": 2,
+    "target": "0fe79e42d5a682c57163.png",
+    "candidate_states": [
+      0,
+      3,
+      2
+    ],
+    "axis_names": [
+      "帐篷门状态",
+      "昼夜"
+    ]
+  },
+  "n114": {
+    "scene": "tent",
+    "ref_state": 1,
+    "mask": 3,
+    "target": "019e017bfcfddf2f7d0c.png",
+    "candidate_states": [
+      0,
+      3,
+      2
+    ],
+    "axis_names": [
+      "帐篷门状态",
+      "昼夜"
+    ]
+  },
+  "n115": {
+    "scene": "tent",
+    "ref_state": 2,
+    "mask": 1,
+    "target": "0fe79e42d5a682c57163.png",
+    "candidate_states": [
+      3,
+      0,
+      1
+    ],
+    "axis_names": [
+      "帐篷门状态",
+      "昼夜"
+    ]
+  },
+  "n116": {
+    "scene": "tent",
+    "ref_state": 2,
+    "mask": 2,
+    "target": "9ff66c846a9bef9f28bc.png",
+    "candidate_states": [
+      3,
+      0,
+      1
+    ],
+    "axis_names": [
+      "帐篷门状态",
+      "昼夜"
+    ]
+  },
+  "n117": {
+    "scene": "tent",
+    "ref_state": 2,
+    "mask": 3,
+    "target": "c73ae6cbd15843464e98.png",
+    "candidate_states": [
+      3,
+      0,
+      1
+    ],
+    "axis_names": [
+      "帐篷门状态",
+      "昼夜"
+    ]
+  },
+  "n118": {
+    "scene": "tent",
+    "ref_state": 3,
+    "mask": 1,
+    "target": "019e017bfcfddf2f7d0c.png",
+    "candidate_states": [
+      0,
+      2,
+      1
+    ],
+    "axis_names": [
+      "帐篷门状态",
+      "昼夜"
+    ]
+  },
+  "n119": {
+    "scene": "tent",
+    "ref_state": 3,
+    "mask": 2,
+    "target": "c73ae6cbd15843464e98.png",
+    "candidate_states": [
+      0,
+      2,
+      1
+    ],
+    "axis_names": [
+      "帐篷门状态",
+      "昼夜"
+    ]
+  },
+  "n120": {
+    "scene": "tent",
+    "ref_state": 3,
+    "mask": 3,
+    "target": "9ff66c846a9bef9f28bc.png",
+    "candidate_states": [
+      0,
+      2,
+      1
+    ],
+    "axis_names": [
+      "帐篷门状态",
+      "昼夜"
+    ]
+  },
+  "n121": {
+    "scene": "train",
+    "ref_state": 0,
+    "mask": 1,
+    "target": "0b12870f002261efad72.png",
+    "candidate_states": [
+      2,
+      1,
+      3
+    ],
+    "axis_names": [
+      "车头朝向",
+      "桥梁材料"
+    ]
+  },
+  "n122": {
+    "scene": "train",
+    "ref_state": 0,
+    "mask": 2,
+    "target": "804c2bf6e166a8a8dfe3.png",
+    "candidate_states": [
+      2,
+      1,
+      3
+    ],
+    "axis_names": [
+      "车头朝向",
+      "桥梁材料"
+    ]
+  },
+  "n123": {
+    "scene": "train",
+    "ref_state": 0,
+    "mask": 3,
+    "target": "f29258ea6cc17eb2441b.png",
+    "candidate_states": [
+      2,
+      1,
+      3
+    ],
+    "axis_names": [
+      "车头朝向",
+      "桥梁材料"
+    ]
+  },
+  "n124": {
+    "scene": "train",
+    "ref_state": 1,
+    "mask": 1,
+    "target": "fdf60066b41d1e940a61.png",
+    "candidate_states": [
+      3,
+      2,
+      0
+    ],
+    "axis_names": [
+      "车头朝向",
+      "桥梁材料"
+    ]
+  },
+  "n125": {
+    "scene": "train",
+    "ref_state": 1,
+    "mask": 2,
+    "target": "f29258ea6cc17eb2441b.png",
+    "candidate_states": [
+      3,
+      2,
+      0
+    ],
+    "axis_names": [
+      "车头朝向",
+      "桥梁材料"
+    ]
+  },
+  "n126": {
+    "scene": "train",
+    "ref_state": 1,
+    "mask": 3,
+    "target": "804c2bf6e166a8a8dfe3.png",
+    "candidate_states": [
+      3,
+      2,
+      0
+    ],
+    "axis_names": [
+      "车头朝向",
+      "桥梁材料"
+    ]
+  },
+  "n127": {
+    "scene": "train",
+    "ref_state": 2,
+    "mask": 1,
+    "target": "f29258ea6cc17eb2441b.png",
+    "candidate_states": [
+      1,
+      3,
+      0
+    ],
+    "axis_names": [
+      "车头朝向",
+      "桥梁材料"
+    ]
+  },
+  "n128": {
+    "scene": "train",
+    "ref_state": 2,
+    "mask": 2,
+    "target": "fdf60066b41d1e940a61.png",
+    "candidate_states": [
+      1,
+      3,
+      0
+    ],
+    "axis_names": [
+      "车头朝向",
+      "桥梁材料"
+    ]
+  },
+  "n129": {
+    "scene": "train",
+    "ref_state": 2,
+    "mask": 3,
+    "target": "0b12870f002261efad72.png",
+    "candidate_states": [
+      1,
+      3,
+      0
+    ],
+    "axis_names": [
+      "车头朝向",
+      "桥梁材料"
+    ]
+  },
+  "n130": {
+    "scene": "train",
+    "ref_state": 3,
+    "mask": 1,
+    "target": "804c2bf6e166a8a8dfe3.png",
+    "candidate_states": [
+      0,
+      2,
+      1
+    ],
+    "axis_names": [
+      "车头朝向",
+      "桥梁材料"
+    ]
+  },
+  "n131": {
+    "scene": "train",
+    "ref_state": 3,
+    "mask": 2,
+    "target": "0b12870f002261efad72.png",
+    "candidate_states": [
+      0,
+      2,
+      1
+    ],
+    "axis_names": [
+      "车头朝向",
+      "桥梁材料"
+    ]
+  },
+  "n132": {
+    "scene": "train",
+    "ref_state": 3,
+    "mask": 3,
+    "target": "fdf60066b41d1e940a61.png",
+    "candidate_states": [
+      0,
+      2,
+      1
+    ],
+    "axis_names": [
+      "车头朝向",
+      "桥梁材料"
+    ]
+  },
+  "n133": {
+    "scene": "soap",
+    "ref_state": 0,
+    "mask": 1,
+    "target": "ea5f03cad8b657c723cb.png",
+    "candidate_states": [
+      3,
+      2,
+      1
+    ],
+    "axis_names": [
+      "香皂轮廓",
+      "毛巾形态"
+    ]
+  },
+  "n134": {
+    "scene": "soap",
+    "ref_state": 0,
+    "mask": 2,
+    "target": "30eb57f5d5ad99bc05cc.png",
+    "candidate_states": [
+      3,
+      2,
+      1
+    ],
+    "axis_names": [
+      "香皂轮廓",
+      "毛巾形态"
+    ]
+  },
+  "n135": {
+    "scene": "soap",
+    "ref_state": 0,
+    "mask": 3,
+    "target": "d2fbe0c17d2acd1e31ae.png",
+    "candidate_states": [
+      3,
+      2,
+      1
+    ],
+    "axis_names": [
+      "香皂轮廓",
+      "毛巾形态"
+    ]
+  },
+  "n136": {
+    "scene": "soap",
+    "ref_state": 1,
+    "mask": 1,
+    "target": "da5708c54226502ebf21.png",
+    "candidate_states": [
+      3,
+      2,
+      0
+    ],
+    "axis_names": [
+      "香皂轮廓",
+      "毛巾形态"
+    ]
+  },
+  "n137": {
+    "scene": "soap",
+    "ref_state": 1,
+    "mask": 2,
+    "target": "d2fbe0c17d2acd1e31ae.png",
+    "candidate_states": [
+      3,
+      2,
+      0
+    ],
+    "axis_names": [
+      "香皂轮廓",
+      "毛巾形态"
+    ]
+  },
+  "n138": {
+    "scene": "soap",
+    "ref_state": 1,
+    "mask": 3,
+    "target": "30eb57f5d5ad99bc05cc.png",
+    "candidate_states": [
+      3,
+      2,
+      0
+    ],
+    "axis_names": [
+      "香皂轮廓",
+      "毛巾形态"
+    ]
+  },
+  "n139": {
+    "scene": "soap",
+    "ref_state": 2,
+    "mask": 1,
+    "target": "d2fbe0c17d2acd1e31ae.png",
+    "candidate_states": [
+      0,
+      3,
+      1
+    ],
+    "axis_names": [
+      "香皂轮廓",
+      "毛巾形态"
+    ]
+  },
+  "n140": {
+    "scene": "soap",
+    "ref_state": 2,
+    "mask": 2,
+    "target": "da5708c54226502ebf21.png",
+    "candidate_states": [
+      0,
+      3,
+      1
+    ],
+    "axis_names": [
+      "香皂轮廓",
+      "毛巾形态"
+    ]
+  },
+  "n141": {
+    "scene": "soap",
+    "ref_state": 2,
+    "mask": 3,
+    "target": "ea5f03cad8b657c723cb.png",
+    "candidate_states": [
+      0,
+      3,
+      1
+    ],
+    "axis_names": [
+      "香皂轮廓",
+      "毛巾形态"
+    ]
+  },
+  "n142": {
+    "scene": "soap",
+    "ref_state": 3,
+    "mask": 1,
+    "target": "30eb57f5d5ad99bc05cc.png",
+    "candidate_states": [
+      0,
+      1,
+      2
+    ],
+    "axis_names": [
+      "香皂轮廓",
+      "毛巾形态"
+    ]
+  },
+  "n143": {
+    "scene": "soap",
+    "ref_state": 3,
+    "mask": 2,
+    "target": "ea5f03cad8b657c723cb.png",
+    "candidate_states": [
+      0,
+      1,
+      2
+    ],
+    "axis_names": [
+      "香皂轮廓",
+      "毛巾形态"
+    ]
+  },
+  "n144": {
+    "scene": "soap",
+    "ref_state": 3,
+    "mask": 3,
+    "target": "da5708c54226502ebf21.png",
+    "candidate_states": [
+      0,
+      1,
+      2
+    ],
+    "axis_names": [
+      "香皂轮廓",
+      "毛巾形态"
+    ]
+  }
+}

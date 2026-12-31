@@ -1,0 +1,892 @@
+{
+  "icir": {
+    "url": "https://huggingface.co/api/datasets/billpsomas/icir?blobs=true",
+    "gated": false,
+    "private": false,
+    "sha": "e880775838579aa7ecedda1ba80a5b49ee5136af",
+    "card": {
+      "license": "cc-by-nc-sa-4.0",
+      "task_categories": [
+        "image-text-to-image"
+      ],
+      "language": [
+        "en"
+      ],
+      "pretty_name": "icir",
+      "size_categories": [
+        "100K<n<1M"
+      ]
+    },
+    "total_bytes": 66463169204,
+    "files": [
+      {
+        "name": ".gitattributes",
+        "size": 2528,
+        "lfs": false
+      },
+      {
+        "name": "LICENSE",
+        "size": 20849,
+        "lfs": false
+      },
+      {
+        "name": "README.md",
+        "size": 3254,
+        "lfs": false
+      },
+      {
+        "name": "VERSION.txt",
+        "size": 225,
+        "lfs": false
+      },
+      {
+        "name": "annotations/database_files.csv",
+        "size": 68469332,
+        "lfs": true
+      },
+      {
+        "name": "annotations/query_files.csv",
+        "size": 192376,
+        "lfs": false
+      },
+      {
+        "name": "webdataset/database/database-000000.tar",
+        "size": 914790400,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000001.tar",
+        "size": 825415680,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000002.tar",
+        "size": 704307200,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000003.tar",
+        "size": 640491520,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000004.tar",
+        "size": 916715520,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000005.tar",
+        "size": 1106677760,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000006.tar",
+        "size": 913223680,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000007.tar",
+        "size": 732968960,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000008.tar",
+        "size": 818472960,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000009.tar",
+        "size": 756776960,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000010.tar",
+        "size": 909793280,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000011.tar",
+        "size": 815585280,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000012.tar",
+        "size": 1110128640,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000013.tar",
+        "size": 738775040,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000014.tar",
+        "size": 679751680,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000015.tar",
+        "size": 746731520,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000016.tar",
+        "size": 783370240,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000017.tar",
+        "size": 898334720,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000018.tar",
+        "size": 962887680,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000019.tar",
+        "size": 764538880,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000020.tar",
+        "size": 885350400,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000021.tar",
+        "size": 812154880,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000022.tar",
+        "size": 1041633280,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000023.tar",
+        "size": 798965760,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000024.tar",
+        "size": 684195840,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000025.tar",
+        "size": 842383360,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000026.tar",
+        "size": 908625920,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000027.tar",
+        "size": 828928000,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000028.tar",
+        "size": 970997760,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000029.tar",
+        "size": 1067407360,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000030.tar",
+        "size": 861890560,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000031.tar",
+        "size": 989153280,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000032.tar",
+        "size": 962908160,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000033.tar",
+        "size": 849008640,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000034.tar",
+        "size": 723230720,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000035.tar",
+        "size": 1005086720,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000036.tar",
+        "size": 785582080,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000037.tar",
+        "size": 740864000,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000038.tar",
+        "size": 946554880,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000039.tar",
+        "size": 910499840,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000040.tar",
+        "size": 1056358400,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000041.tar",
+        "size": 1080135680,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000042.tar",
+        "size": 974315520,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000043.tar",
+        "size": 844369920,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000044.tar",
+        "size": 586690560,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000045.tar",
+        "size": 854804480,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000046.tar",
+        "size": 892170240,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000047.tar",
+        "size": 701788160,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000048.tar",
+        "size": 696453120,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000049.tar",
+        "size": 761907200,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000050.tar",
+        "size": 742553600,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000051.tar",
+        "size": 996096000,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000052.tar",
+        "size": 810782720,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000053.tar",
+        "size": 730726400,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000054.tar",
+        "size": 847022080,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000055.tar",
+        "size": 774840320,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000056.tar",
+        "size": 1107599360,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000057.tar",
+        "size": 868464640,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000058.tar",
+        "size": 972093440,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000059.tar",
+        "size": 830883840,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000060.tar",
+        "size": 783431680,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000061.tar",
+        "size": 716134400,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000062.tar",
+        "size": 642918400,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000063.tar",
+        "size": 925931520,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000064.tar",
+        "size": 1055324160,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000065.tar",
+        "size": 896870400,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000066.tar",
+        "size": 901109760,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000067.tar",
+        "size": 952412160,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000068.tar",
+        "size": 1105694720,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000069.tar",
+        "size": 1106544640,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000070.tar",
+        "size": 713441280,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000071.tar",
+        "size": 627968000,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000072.tar",
+        "size": 798689280,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000073.tar",
+        "size": 1107619840,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000074.tar",
+        "size": 568965120,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/database/database-000075.tar",
+        "size": 522782720,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/query/query-000000.tar",
+        "size": 1082419200,
+        "lfs": true
+      },
+      {
+        "name": "webdataset/query/query-000001.tar",
+        "size": 401008640,
+        "lfs": true
+      }
+    ]
+  },
+  "fisd": {
+    "url": "https://huggingface.co/api/datasets/code-kunkun/FISD?blobs=true",
+    "gated": false,
+    "private": false,
+    "sha": "71bc5c6407f5f4cf5100520b369dd2e6d2675f37",
+    "card": null,
+    "total_bytes": 5615796177,
+    "files": [
+      {
+        "name": ".gitattributes",
+        "size": 2504,
+        "lfs": false
+      },
+      {
+        "name": "annotations/addition_triplets_200.json",
+        "size": 52448,
+        "lfs": false
+      },
+      {
+        "name": "annotations/background_triplets_200.json",
+        "size": 65650,
+        "lfs": false
+      },
+      {
+        "name": "annotations/cardinality_triplets_200.json",
+        "size": 68331,
+        "lfs": false
+      },
+      {
+        "name": "annotations/change_triplets_200.json",
+        "size": 57539,
+        "lfs": false
+      },
+      {
+        "name": "annotations/complex_triplets_200.json",
+        "size": 98988,
+        "lfs": false
+      },
+      {
+        "name": "annotations/negation_triplets_200.json",
+        "size": 53729,
+        "lfs": false
+      },
+      {
+        "name": "images/addition.tar.gz",
+        "size": 919647163,
+        "lfs": true
+      },
+      {
+        "name": "images/background.tar.gz",
+        "size": 958311710,
+        "lfs": true
+      },
+      {
+        "name": "images/cardinality.tar.gz",
+        "size": 922998708,
+        "lfs": true
+      },
+      {
+        "name": "images/change.tar.gz",
+        "size": 912652623,
+        "lfs": true
+      },
+      {
+        "name": "images/complex.tar.gz",
+        "size": 964131830,
+        "lfs": true
+      },
+      {
+        "name": "images/negation.tar.gz",
+        "size": 937654954,
+        "lfs": true
+      }
+    ]
+  },
+  "edir": {
+    "url": "https://huggingface.co/api/datasets/EDIR-BENCH/EDIR?blobs=true",
+    "gated": false,
+    "private": false,
+    "sha": "72581ea0922cd01ccceb39fd3a69616170ca0125",
+    "card": {
+      "license": "mit",
+      "task_categories": [
+        "image-text-to-image",
+        "text-retrieval"
+      ],
+      "language": [
+        "en"
+      ],
+      "tags": [
+        "retrieval"
+      ],
+      "size_categories": [
+        "1K<n<10K"
+      ]
+    },
+    "total_bytes": 33666308883,
+    "files": [
+      {
+        "name": ".gitattributes",
+        "size": 2504,
+        "lfs": false
+      },
+      {
+        "name": "README.md",
+        "size": 5836,
+        "lfs": false
+      },
+      {
+        "name": "corpus.jsonl",
+        "size": 2377535,
+        "lfs": false
+      },
+      {
+        "name": "imgs_mc.tar.partaa",
+        "size": 5368709120,
+        "lfs": true
+      },
+      {
+        "name": "imgs_mc.tar.partab",
+        "size": 5368709120,
+        "lfs": true
+      },
+      {
+        "name": "imgs_mc.tar.partac",
+        "size": 5368709120,
+        "lfs": true
+      },
+      {
+        "name": "imgs_mc.tar.partad",
+        "size": 5368709120,
+        "lfs": true
+      },
+      {
+        "name": "imgs_mc.tar.partae",
+        "size": 5368709120,
+        "lfs": true
+      },
+      {
+        "name": "imgs_mc.tar.partaf",
+        "size": 5368709120,
+        "lfs": true
+      },
+      {
+        "name": "imgs_mc.tar.partag",
+        "size": 1449891840,
+        "lfs": true
+      },
+      {
+        "name": "instances.jsonl",
+        "size": 857487,
+        "lfs": false
+      },
+      {
+        "name": "queries.jsonl",
+        "size": 918961,
+        "lfs": false
+      }
+    ]
+  },
+  "circus_tree": {
+    "url": "https://api.github.com/repos/EdinburghNLP/CIRCUS/git/trees/master?recursive=1",
+    "sha": "65dd92fa2f44f1818e4d0f2d44add342f9ce644c",
+    "files": [
+      {
+        "name": "croissant/circo.json",
+        "size": 29837
+      },
+      {
+        "name": "croissant/exports/circo_shortcut_free.csv",
+        "size": 13921
+      },
+      {
+        "name": "croissant/exports/circo_validated.csv",
+        "size": 21916
+      },
+      {
+        "name": "data_prep/circo_to_mbeir.py",
+        "size": 10012
+      },
+      {
+        "name": "final_dataset/query_indices/circo_validated_solved_query_indices.json",
+        "size": 569
+      },
+      {
+        "name": "final_dataset/query_indices/circo_validated_unsolved_query_indices.json",
+        "size": 251
+      },
+      {
+        "name": "final_dataset/query_jsonl/circo/validated_solved/circo_test_validated_solved.jsonl",
+        "size": 12549
+      },
+      {
+        "name": "final_dataset/query_jsonl/circo/validated_solved/circo_test_validated_solved.manifest.json",
+        "size": 393
+      },
+      {
+        "name": "final_dataset/query_jsonl/circo/validated_solved/circo_test_validated_solved.trace.jsonl",
+        "size": 46943
+      },
+      {
+        "name": "final_dataset/query_jsonl/circo/validated_unsolved/circo_test_validated_unsolved.jsonl",
+        "size": 904
+      },
+      {
+        "name": "final_dataset/query_jsonl/circo/validated_unsolved/circo_test_validated_unsolved.manifest.json",
+        "size": 386
+      },
+      {
+        "name": "final_dataset/query_jsonl/circo/validated_unsolved/circo_test_validated_unsolved.trace.jsonl",
+        "size": 3538
+      },
+      {
+        "name": "retrieval/generate_retrieval_data_circo.py",
+        "size": 25901
+      },
+      {
+        "name": "retrieval/run_generate_retrieval_data_circo.sh",
+        "size": 8397
+      },
+      {
+        "name": "retrieval/run_generate_retrieval_data_circo_gemini.sh",
+        "size": 7334
+      },
+      {
+        "name": "retrieval/run_generate_retrieval_data_circo_voyage.sh",
+        "size": 7232
+      },
+      {
+        "name": "shortcut_audit/retrieval_data_circo_task7_aggregated_best_rank_mm_any.json",
+        "size": 11083825
+      },
+      {
+        "name": "shortcut_free_subsets/circo/composition_required/mbeir_circo_task7_test_multimodal.jsonl",
+        "size": 17121
+      },
+      {
+        "name": "shortcut_free_subsets/circo/composition_required/mbeir_circo_task7_test_multimodal.manifest.json",
+        "size": 2933
+      },
+      {
+        "name": "shortcut_free_subsets/circo/composition_required/mbeir_circo_task7_test_multimodal.trace.csv",
+        "size": 15876
+      },
+      {
+        "name": "shortcut_free_subsets/circo/composition_required/mbeir_circo_task7_test_multimodal.trace.jsonl",
+        "size": 38886
+      },
+      {
+        "name": "shortcut_free_subsets/circo/shortcut_free/mbeir_circo_task7_test_multimodal.jsonl",
+        "size": 18013
+      },
+      {
+        "name": "shortcut_free_subsets/circo/shortcut_free/mbeir_circo_task7_test_multimodal.manifest.json",
+        "size": 2930
+      },
+      {
+        "name": "shortcut_free_subsets/circo/shortcut_free/mbeir_circo_task7_test_multimodal.trace.csv",
+        "size": 16304
+      },
+      {
+        "name": "shortcut_free_subsets/circo/shortcut_free/mbeir_circo_task7_test_multimodal.trace.jsonl",
+        "size": 40637
+      },
+      {
+        "name": "shortcut_free_subsets/circo/shortcut_solvable/mbeir_circo_task7_test_multimodal.jsonl",
+        "size": 55112
+      },
+      {
+        "name": "shortcut_free_subsets/circo/shortcut_solvable/mbeir_circo_task7_test_multimodal.manifest.json",
+        "size": 2922
+      },
+      {
+        "name": "shortcut_free_subsets/circo/shortcut_solvable/mbeir_circo_task7_test_multimodal.trace.csv",
+        "size": 44363
+      },
+      {
+        "name": "shortcut_free_subsets/circo/shortcut_solvable/mbeir_circo_task7_test_multimodal.trace.jsonl",
+        "size": 116318
+      },
+      {
+        "name": "shortcut_free_subsets/circo/unresolved/mbeir_circo_task7_test_multimodal.jsonl",
+        "size": 892
+      },
+      {
+        "name": "shortcut_free_subsets/circo/unresolved/mbeir_circo_task7_test_multimodal.manifest.json",
+        "size": 2892
+      },
+      {
+        "name": "shortcut_free_subsets/circo/unresolved/mbeir_circo_task7_test_multimodal.trace.csv",
+        "size": 1147
+      },
+      {
+        "name": "shortcut_free_subsets/circo/unresolved/mbeir_circo_task7_test_multimodal.trace.jsonl",
+        "size": 2113
+      },
+      {
+        "name": "subset_evaluation/eval_subset_circo.py",
+        "size": 36328
+      }
+    ]
+  },
+  "pinpoint_tree": {
+    "url": "https://api.github.com/repos/pinterest/pinpoint-dataset/git/trees/main?recursive=1",
+    "sha": "059d6e4ae191d3f0775cbe2e9cf77baa0e714126",
+    "files": [
+      {
+        "name": "CODE_LICENSE.TXT",
+        "size": 11357
+      },
+      {
+        "name": "DATA_LICENSE.TXT",
+        "size": 18657
+      },
+      {
+        "name": "README.md",
+        "size": 12805
+      },
+      {
+        "name": "build_faiss_index.py",
+        "size": 7915
+      },
+      {
+        "name": "evaluate.py",
+        "size": 9590
+      },
+      {
+        "name": "image.png",
+        "size": 2670222
+      },
+      {
+        "name": "image_attribution.json",
+        "size": 17751148
+      },
+      {
+        "name": "index_signatures.txt",
+        "size": 3616799
+      },
+      {
+        "name": "metrics.csv",
+        "size": 2655
+      },
+      {
+        "name": "pinpoint_licensed.parquet",
+        "size": 2072753
+      },
+      {
+        "name": "requirements-eval.txt",
+        "size": 149
+      },
+      {
+        "name": "requirements.txt",
+        "size": 725
+      },
+      {
+        "name": "rerank.py",
+        "size": 15055
+      },
+      {
+        "name": "run_retrieval.py",
+        "size": 9971
+      },
+      {
+        "name": "setup.sh",
+        "size": 6459
+      },
+      {
+        "name": "standardized_results/bge_vl_clip_large_retrieval_results_licensed.json",
+        "size": 13986816
+      },
+      {
+        "name": "standardized_results/bge_vl_mllm_s1_retrieval_results_licensed.json",
+        "size": 13987320
+      },
+      {
+        "name": "standardized_results/bge_vl_mllm_s1_retrieval_results_licensed_reranked.json",
+        "size": 13987320
+      },
+      {
+        "name": "standardized_results/bge_vl_mllm_s2_retrieval_results_licensed.json",
+        "size": 13987320
+      },
+      {
+        "name": "standardized_results/gpt5_text_postmerge_standardized.json",
+        "size": 16855358
+      },
+      {
+        "name": "standardized_results/gpt5_text_premerge_reranked_standardized.json",
+        "size": 14360011
+      },
+      {
+        "name": "standardized_results/gpt5_text_premerge_standardized.json",
+        "size": 16855358
+      },
+      {
+        "name": "standardized_results/metaclip2_retrieval_results_combined.json",
+        "size": 13987320
+      },
+      {
+        "name": "standardized_results/metaclip2_retrieval_results_image_only.json",
+        "size": 13987320
+      },
+      {
+        "name": "standardized_results/metaclip2_retrieval_results_text_only.json",
+        "size": 13987320
+      },
+      {
+        "name": "standardized_results/metaclip2_slerp_retrieval_results_licensed.json",
+        "size": 13987320
+      },
+      {
+        "name": "utils/__init__.py",
+        "size": 58
+      },
+      {
+        "name": "utils/data_utils.py",
+        "size": 1023
+      },
+      {
+        "name": "utils/dataset.py",
+        "size": 1560
+      },
+      {
+        "name": "utils/embeddings.py",
+        "size": 4075
+      },
+      {
+        "name": "utils/faiss_utils.py",
+        "size": 2240
+      },
+      {
+        "name": "utils/image_loader.py",
+        "size": 2388
+      },
+      {
+        "name": "utils/metrics.py",
+        "size": 1893
+      },
+      {
+        "name": "utils/model_loader.py",
+        "size": 1391
+      },
+      {
+        "name": "visualize_results.py",
+        "size": 17896
+      }
+    ]
+  }
+}

@@ -1,0 +1,4790 @@
+[
+    {
+        "reference_image": "8256785296_40a54efcae_o.jpg",
+        "target_image": "8256785296_40a54efcae_o_edit_1.jpg",
+        "relative_caption": "Remove a dog that is ahead of the other dog",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "5278697924_7565672823_o.jpg",
+        "target_image": "5278697924_7565672823_o_edit_2.jpg",
+        "relative_caption": "Delete the right device",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "1795867315_f1b4f239f8_o.jpg",
+        "target_image": "1795867315_f1b4f239f8_o_edit_1.jpg",
+        "relative_caption": "Remove a fruit with orange color",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "5830439873_b1fb00506f_o.jpg",
+        "target_image": "5830439873_b1fb00506f_o_edit_1.jpg",
+        "relative_caption": "Delete a bear that is in standing position with two legs",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3068396770_db722331a5_o.jpg",
+        "target_image": "3068396770_db722331a5_o_edit_2.jpg",
+        "relative_caption": "Eliminate the stationary figure that appears to be passively observing, compared to the other one showing dynamic motion.",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2249374425_002c2bc338_o.jpg",
+        "target_image": "2249374425_002c2bc338_o_edit_1.jpg",
+        "relative_caption": "Remove a bigger deer",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4471217462_08a17391f1_o.jpg",
+        "target_image": "4471217462_08a17391f1_o_edit_2.jpg",
+        "relative_caption": "Erase a soft, disposable paper product used for hygiene purposes, such as wiping or cleaning.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2213960208_73558aab70_o.jpg",
+        "target_image": "2213960208_73558aab70_o_edit_1.jpg",
+        "relative_caption": "Extract a pillow",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "7222841158_f12d8e39e9_o.jpg",
+        "target_image": "7222841158_f12d8e39e9_o_edit_1.jpg",
+        "relative_caption": "Omit a four-wheeled vehicle typically pulled by horses, featuring a covered or open design, used historically for transporting people or goods.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2667276253_e762b7db41_o.jpg",
+        "target_image": "2667276253_e762b7db41_o_edit_1.jpg",
+        "relative_caption": "Detach a blue one",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "18652081070_9e8bab784a_o.jpg",
+        "target_image": "18652081070_9e8bab784a_o_edit_2.jpg",
+        "relative_caption": "Eliminate the black one",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "14710925530_0c6ce1a85b_o.jpg",
+        "target_image": "14710925530_0c6ce1a85b_o_edit_2.jpg",
+        "relative_caption": "Discard the object that is flying lower than the other",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3068396770_db722331a5_o.jpg",
+        "target_image": "3068396770_db722331a5_o_edit_1.jpg",
+        "relative_caption": "Remove the dynamic figure that appears to be attempting to take off, with its wings extended",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2316397574_a9af9c4270_o.jpg",
+        "target_image": "2316397574_a9af9c4270_o_edit_1.jpg",
+        "relative_caption": "Detach the top object from two",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2316397574_a9af9c4270_o.jpg",
+        "target_image": "2316397574_a9af9c4270_o_edit_2.jpg",
+        "relative_caption": "Remove the bottom object from two",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "15202858944_9d55d0e453_o.jpg",
+        "target_image": "15202858944_9d55d0e453_o_edit_2.jpg",
+        "relative_caption": "Extract the right crab",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "6860873069_7b217768e2_o.jpg",
+        "target_image": "6860873069_7b217768e2_o_edit_1.jpg",
+        "relative_caption": "Get rid of the dog that is actively running or trotting forward with a red ball in its mouth",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "7857041256_2efd778cd2_o.jpg",
+        "target_image": "7857041256_2efd778cd2_o_edit_2.jpg",
+        "relative_caption": "Extract the dog that is lying on the ground with its eyes closed",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4674549826_7f88c417d6_o.jpg",
+        "target_image": "4674549826_7f88c417d6_o_edit_1.jpg",
+        "relative_caption": "Remove the person that is ahead of the other one",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4683981294_f1622a9344_o.jpg",
+        "target_image": "4683981294_f1622a9344_o_edit_1.jpg",
+        "relative_caption": "Detach the penguin that is moving in a different direction from the others.",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "6940046964_72ee4b90bb_o.jpg",
+        "target_image": "6940046964_72ee4b90bb_o_edit_2.jpg",
+        "relative_caption": "Detach the silver coin",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "6433689_90a600eeae_o.jpg",
+        "target_image": "6433689_90a600eeae_o_edit_2.jpg",
+        "relative_caption": "Withdraw the right object from the image",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "15899542340_c148f6651d_o.jpg",
+        "target_image": "15899542340_c148f6651d_o_edit_2.jpg",
+        "relative_caption": "Withdraw the bottom kiwi from two",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "6243603118_f07a628653_o.jpg",
+        "target_image": "6243603118_f07a628653_o_edit_1.jpg",
+        "relative_caption": "Remove the flat input device with keys used for typing.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2805921670_3464e9a8bb_o.jpg",
+        "target_image": "2805921670_3464e9a8bb_o_edit_2.jpg",
+        "relative_caption": "Detach the white one",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4952903497_dc4b187592_o.jpg",
+        "target_image": "4952903497_dc4b187592_o_edit_1.jpg",
+        "relative_caption": "Erase the cheetah which is yawning, with its mouth wide open.",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "6136526742_36a7ddae6a_o.jpg",
+        "target_image": "6136526742_36a7ddae6a_o_edit_1.jpg",
+        "relative_caption": "Withdraw the silver one",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "14166011059_7deb267c19_o.jpg",
+        "target_image": "14166011059_7deb267c19_o_edit_1.jpg",
+        "relative_caption": "Remove the flower.",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3241320709_82c37830ea_o.jpg",
+        "target_image": "3241320709_82c37830ea_o_edit_2.jpg",
+        "relative_caption": "Omit the right piece",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4972066783_bf8ce9fd4e_o.jpg",
+        "target_image": "4972066783_bf8ce9fd4e_o_edit_2.jpg",
+        "relative_caption": "Erase the vegetable at the bottom",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "9269341148_c7483fc994_o.jpg",
+        "target_image": "9269341148_c7483fc994_o_edit_2.jpg",
+        "relative_caption": "Extract the bird that is flying",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "15195632275_d900d32a1d_o.jpg",
+        "target_image": "15195632275_d900d32a1d_o_edit_2.jpg",
+        "relative_caption": "Remove the black keyboard",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "21049166654_04425e8a22_o.jpg",
+        "target_image": "21049166654_04425e8a22_o_edit_2.jpg",
+        "relative_caption": "Remove the outlet",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "15000015148_f7644c08ca_o.jpg",
+        "target_image": "15000015148_f7644c08ca_o_edit_2.jpg",
+        "relative_caption": "Omit the green bottle",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "5497433341_8320f65620_o.jpg",
+        "target_image": "5497433341_8320f65620_o_edit_1.jpg",
+        "relative_caption": "Clear a piece of absorbent fabric used for drying or wiping the body, hands, or objects, often made of cotton or microfiber.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "1664364190_60a299adaa_o.jpg",
+        "target_image": "1664364190_60a299adaa_o_edit_2.jpg",
+        "relative_caption": "Remove the plant pot",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "14642699249_92b992d0d3_o.jpg",
+        "target_image": "14642699249_92b992d0d3_o_edit_5.jpg",
+        "relative_caption": "Adjust the controller to a map",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "1795867315_f1b4f239f8_o.jpg",
+        "target_image": "1795867315_f1b4f239f8_o_edit_8.jpg",
+        "relative_caption": "Remove other fruits except an orange one",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "5812323552_2bde208119_o.jpg",
+        "target_image": "5812323552_2bde208119_o_edit_2.jpg",
+        "relative_caption": "Remove a helipcopter that flies at a lower altitude compared to the other one",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2462285958_f2e4222296_o.jpg",
+        "target_image": "2462285958_f2e4222296_o_edit_1.jpg",
+        "relative_caption": "Withdraw a fire hydrant",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4628372252_50b398a39e_o.jpg",
+        "target_image": "4628372252_50b398a39e_o_edit_1.jpg",
+        "relative_caption": "Detach the larger animal",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4603160734_1884d7b132_o.jpg",
+        "target_image": "4603160734_1884d7b132_o_edit_2.jpg",
+        "relative_caption": "Omit the girl who is in a supportive or reactive role, staying ready to assist or respond",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3474202060_725151d366_o.jpg",
+        "target_image": "3474202060_725151d366_o_edit_5.jpg",
+        "relative_caption": "Substitute the bottom object with a stop sign",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3474202060_725151d366_o.jpg",
+        "target_image": "3474202060_725151d366_o_edit_2.jpg",
+        "relative_caption": "Clear the bottom object",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3759878885_cc224b1dbe_o.jpg",
+        "target_image": "3759878885_cc224b1dbe_o_edit_1.jpg",
+        "relative_caption": "Delete the person that is on the horse",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2102457195_0f0093a4f7_o.jpg",
+        "target_image": "2102457195_0f0093a4f7_o_edit_2.jpg",
+        "relative_caption": "Remove a fedora",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "240454322_806b793391_o.jpg",
+        "target_image": "240454322_806b793391_o_edit_2.jpg",
+        "relative_caption": "Withdraw the smaller animal",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "5604175375_1745e96f25_o.jpg",
+        "target_image": "5604175375_1745e96f25_o_edit_1.jpg",
+        "relative_caption": "Erase the animal at the top",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2662803237_1f82dacbec_o.jpg",
+        "target_image": "2662803237_1f82dacbec_o_edit_1.jpg",
+        "relative_caption": "Discard the dish which contains larger piece of pie",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "5037953551_3dc5a9b244_o.jpg",
+        "target_image": "5037953551_3dc5a9b244_o_edit_1.jpg",
+        "relative_caption": "Delete the cyclist that is ahead of the other one",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "419350391_14a347fb7b_o.jpg",
+        "target_image": "419350391_14a347fb7b_o_edit_2.jpg",
+        "relative_caption": "Remove a bird that is flying higher above the water",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2385164071_3985cb5069_o.jpg",
+        "target_image": "2385164071_3985cb5069_o_edit_2.jpg",
+        "relative_caption": "Exclude the vehicle that is located directly beneath the helicopter",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4726438383_4f31817fbc_o.jpg",
+        "target_image": "4726438383_4f31817fbc_o_edit_2.jpg",
+        "relative_caption": "Erase the bottom rat from the two",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4471217462_08a17391f1_o.jpg",
+        "target_image": "4471217462_08a17391f1_o_edit_2.jpg",
+        "relative_caption": "Withdraw a tissue",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "6110284999_bdf7887b72_o.jpg",
+        "target_image": "6110284999_bdf7887b72_o_edit_2.jpg",
+        "relative_caption": "Detach the kitten that is lying down on its side and its head raised",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "7139960799_a70a84d7df_o.jpg",
+        "target_image": "7139960799_a70a84d7df_o_edit_1.jpg",
+        "relative_caption": "Delete the aircraft at the top",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "6855337825_bc676cf812_o.jpg",
+        "target_image": "6855337825_bc676cf812_o_edit_2.jpg",
+        "relative_caption": "Extract the bottom knife from two",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "8574607718_4950f0d0d4_o.jpg",
+        "target_image": "8574607718_4950f0d0d4_o_edit_2.jpg",
+        "relative_caption": "Get rid of the right object",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3221956035_6668d5848f_o.jpg",
+        "target_image": "3221956035_6668d5848f_o_edit_2.jpg",
+        "relative_caption": "Extract a tv",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2920027764_1cdced3057_o.jpg",
+        "target_image": "2920027764_1cdced3057_o_edit_2.jpg",
+        "relative_caption": "Get rid of a piece of fabric with specific colors, patterns, or symbols, used as a representation of a country, often displayed on poles or walls.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "17333933346_9ab5e323c6_o.jpg",
+        "target_image": "17333933346_9ab5e323c6_o_edit_2.jpg",
+        "relative_caption": "Withdraw the smaller one",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3112739384_e026bc5d04_o.jpg",
+        "target_image": "3112739384_e026bc5d04_o_edit_1.jpg",
+        "relative_caption": "Get rid of the top object",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "5429182029_848fd0de89_o.jpg",
+        "target_image": "5429182029_848fd0de89_o_edit_1.jpg",
+        "relative_caption": "Withdraw the larger object",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2673384057_bf9e0535be_o.jpg",
+        "target_image": "2673384057_bf9e0535be_o_edit_2.jpg",
+        "relative_caption": "Get rid of the cat that is standing and observing the surroundings",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "8320708182_e2e5586a90_o.jpg",
+        "target_image": "8320708182_e2e5586a90_o_edit_2.jpg",
+        "relative_caption": "Remove the right donut",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "5208130749_6dd62e75d9_o.jpg",
+        "target_image": "5208130749_6dd62e75d9_o_edit_2.jpg",
+        "relative_caption": "Remove the bird that is flying lower",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "14166011059_7deb267c19_o.jpg",
+        "target_image": "14166011059_7deb267c19_o_edit_1.jpg",
+        "relative_caption": "Remove the celebratory arrangement placed on the podium, typically used for aesthetic purposes or as a gesture of appreciation.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "21049166654_04425e8a22_o.jpg",
+        "target_image": "21049166654_04425e8a22_o_edit_3.jpg",
+        "relative_caption": "Remove the compartment designed for storing items, which slides in and out of a larger structure.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4603160734_1884d7b132_o.jpg",
+        "target_image": "4603160734_1884d7b132_o_edit_1.jpg",
+        "relative_caption": "Omit the girl who is trying to kick the ball",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "21049166654_04425e8a22_o.jpg",
+        "target_image": "21049166654_04425e8a22_o_edit_1.jpg",
+        "relative_caption": "Remove the switch",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "7731291642_414e0eaa78_o.jpg",
+        "target_image": "7731291642_414e0eaa78_o_edit_1.jpg",
+        "relative_caption": "Clear a telephone booth",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "11409661743_0a7a3d5059_o.jpg",
+        "target_image": "11409661743_0a7a3d5059_o_edit_1.jpg",
+        "relative_caption": "Remove the bigger device",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4683981294_f1622a9344_o.jpg",
+        "target_image": "4683981294_f1622a9344_o_edit_3.jpg",
+        "relative_caption": "Exclude the two penguins that are moving in a same direction.",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "15936527456_87cc597046_o.jpg",
+        "target_image": "15936527456_87cc597046_o_edit_2.jpg",
+        "relative_caption": "Extract the shorter glass",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "14334550316_197759688d_o.jpg",
+        "target_image": "14334550316_197759688d_o_edit_2.jpg",
+        "relative_caption": "Clear the shorter object",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4807499812_60aa381900_o.jpg",
+        "target_image": "4807499812_60aa381900_o_edit_1.jpg",
+        "relative_caption": "Get rid of the top object",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3884311555_ce6f37b3fa_o.jpg",
+        "target_image": "3884311555_ce6f37b3fa_o_edit_2.jpg",
+        "relative_caption": "Delete the smaller fish",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "14396604522_d4e24271d3_o.jpg",
+        "target_image": "14396604522_d4e24271d3_o_edit_2.jpg",
+        "relative_caption": "Delete a dough",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "47761992_5cb5707d02_o.jpg",
+        "target_image": "47761992_5cb5707d02_o_edit_3.jpg",
+        "relative_caption": "Omit all animals",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "15775095916_0e7830e3f0_o.jpg",
+        "target_image": "15775095916_0e7830e3f0_o_edit_2.jpg",
+        "relative_caption": "Clear the people and aircraft located at the bottom",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4571117484_d90c26c944_o.jpg",
+        "target_image": "4571117484_d90c26c944_o_edit_1.jpg",
+        "relative_caption": "Remove the portable shelter made of fabric, typically used for outdoor camping",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "6302186_f84314c963_o.jpg",
+        "target_image": "6302186_f84314c963_o_edit_1.jpg",
+        "relative_caption": "Remove the animal at the top part of the image out of the two animals",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "11951154875_1ceeb9c75c_o.jpg",
+        "target_image": "11951154875_1ceeb9c75c_o_edit_2.jpg",
+        "relative_caption": "Discard the smaller bag",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "5589209883_d4e85eb8c2_o.jpg",
+        "target_image": "5589209883_d4e85eb8c2_o_edit_3.jpg",
+        "relative_caption": "Discard an animal that is beneath the brown dog",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "13444929493_0196f98727_o.jpg",
+        "target_image": "13444929493_0196f98727_o_edit_2.jpg",
+        "relative_caption": "Remove the cable and plug used to supply power to the device for recharging its battery.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "5653242957_ee17f662a2_o.jpg",
+        "target_image": "5653242957_ee17f662a2_o_edit_2.jpg",
+        "relative_caption": "Erase the animal that is passively receiving the gesture from the other animal",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "7731291642_414e0eaa78_o.jpg",
+        "target_image": "7731291642_414e0eaa78_o_edit_2.jpg",
+        "relative_caption": "Remove a small structure used for living and staying.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2501055111_cb40330426_o.jpg",
+        "target_image": "2501055111_cb40330426_o_edit_3.jpg",
+        "relative_caption": "Eliminate the black one",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3346626262_4d5b636821_o.jpg",
+        "target_image": "3346626262_4d5b636821_o_edit_1.jpg",
+        "relative_caption": "Discard the fruit that is positioned on top of other one",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3196011358_3ef288dab5_o.jpg",
+        "target_image": "3196011358_3ef288dab5_o_edit_1.jpg",
+        "relative_caption": "Remove the headphone",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "16552827968_0e61f7200e_o.jpg",
+        "target_image": "16552827968_0e61f7200e_o_edit_2.jpg",
+        "relative_caption": "Remove the wall-mounted electrical control used to turn lights or devices on and off.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "8645814897_7cc0e4445c_o.jpg",
+        "target_image": "8645814897_7cc0e4445c_o_edit_2.jpg",
+        "relative_caption": "Withdraw the dog that is behind the other dog",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2695113919_ce982fa46b_o.jpg",
+        "target_image": "2695113919_ce982fa46b_o_edit_2.jpg",
+        "relative_caption": "Withdraw the smaller animal",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4857389063_5ea27080bd_o.jpg",
+        "target_image": "4857389063_5ea27080bd_o_edit_1.jpg",
+        "relative_caption": "Delete a red dice",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2747973415_ea92f80354_o.jpg",
+        "target_image": "2747973415_ea92f80354_o_edit_2.jpg",
+        "relative_caption": "Remove the person who is standing near a horse",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "13921288292_c9f6573e43_o.jpg",
+        "target_image": "13921288292_c9f6573e43_o_edit_2.jpg",
+        "relative_caption": "Get rid of the right object",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2805921670_3464e9a8bb_o.jpg",
+        "target_image": "2805921670_3464e9a8bb_o_edit_1.jpg",
+        "relative_caption": "Erase the red one",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "14818113246_1098f13ced_o.jpg",
+        "target_image": "14818113246_1098f13ced_o_edit_2.jpg",
+        "relative_caption": "Remove the pen",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "5830439873_b1fb00506f_o.jpg",
+        "target_image": "5830439873_b1fb00506f_o_edit_2.jpg",
+        "relative_caption": "Withdraw a bear that is walking with four legs",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "15982003555_778e5124b6_o.jpg",
+        "target_image": "15982003555_778e5124b6_o_edit_2.jpg",
+        "relative_caption": "Erase the red one",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "6536488473_846f85fa6d_o.jpg",
+        "target_image": "6536488473_846f85fa6d_o_edit_1.jpg",
+        "relative_caption": "Omit the player that catch the ball",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "240454322_806b793391_o.jpg",
+        "target_image": "240454322_806b793391_o_edit_1.jpg",
+        "relative_caption": "Detach the larger animal",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4674549826_7f88c417d6_o.jpg",
+        "target_image": "4674549826_7f88c417d6_o_edit_2.jpg",
+        "relative_caption": "Extract the person that is slower than the other one",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "8190908088_2aaaacd44d_o.jpg",
+        "target_image": "8190908088_2aaaacd44d_o_edit_2.jpg",
+        "relative_caption": "Clear the shorter object",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "558030590_17b5ecf0e8_o.jpg",
+        "target_image": "558030590_17b5ecf0e8_o_edit_1.jpg",
+        "relative_caption": "Detach a fish on top",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "5826983005_00ec3fae13_o.jpg",
+        "target_image": "5826983005_00ec3fae13_o_edit_1.jpg",
+        "relative_caption": "Clear a bird that its wing spread and is perched on the back of the other bird",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "14642699249_92b992d0d3_o.jpg",
+        "target_image": "14642699249_92b992d0d3_o_edit_1.jpg",
+        "relative_caption": "Remove the drone.",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "6605860645_7c73624545_o.jpg",
+        "target_image": "6605860645_7c73624545_o_edit_1.jpg",
+        "relative_caption": "Withdraw a dolphin that appears to be on its back, exposing its belly and mouth above the surface of the water.",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3798167191_6939c5d733_o.jpg",
+        "target_image": "3798167191_6939c5d733_o_edit_2.jpg",
+        "relative_caption": "Withdraw the smaller animal",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3558172108_7642b70c9d_o.jpg",
+        "target_image": "3558172108_7642b70c9d_o_edit_1.jpg",
+        "relative_caption": "Discard a left scuplture",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3634015608_bf2e276710_o.jpg",
+        "target_image": "3634015608_bf2e276710_o_edit_1.jpg",
+        "relative_caption": "Remove the left fruit",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "7704588078_3d98fbed67_o.jpg",
+        "target_image": "7704588078_3d98fbed67_o_edit_1.jpg",
+        "relative_caption": "Remove the left fruit",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3848828176_dc7df2d079_o.jpg",
+        "target_image": "3848828176_dc7df2d079_o_edit_1.jpg",
+        "relative_caption": "Detach the animal whose head tilted toward the sky",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4847537321_bc8a9b0115_o.jpg",
+        "target_image": "4847537321_bc8a9b0115_o_edit_2.jpg",
+        "relative_caption": "Extract the dog that is being chased",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "7441147580_09b1d27ba5_o.jpg",
+        "target_image": "7441147580_09b1d27ba5_o_edit_2.jpg",
+        "relative_caption": "Withdraw the smaller one",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "215155186_5c4ce4fbfc_o.jpg",
+        "target_image": "215155186_5c4ce4fbfc_o_edit_2.jpg",
+        "relative_caption": "Remove the right animal",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "496538366_5a956a068f_o.jpg",
+        "target_image": "496538366_5a956a068f_o_edit_2.jpg",
+        "relative_caption": "Remove a bigger cow",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3953466378_3706c60ab0_o.jpg",
+        "target_image": "3953466378_3706c60ab0_o_edit_2.jpg",
+        "relative_caption": "Withdraw a bottom bread from the image, leaving the top one",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "8163424934_c31190ca1a_o.jpg",
+        "target_image": "8163424934_c31190ca1a_o_edit_2.jpg",
+        "relative_caption": "Eliminate grapes",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "15522648989_fcc32a688d_o.jpg",
+        "target_image": "15522648989_fcc32a688d_o_edit_2.jpg",
+        "relative_caption": "Detach the white one",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "14396604522_d4e24271d3_o.jpg",
+        "target_image": "14396604522_d4e24271d3_o_edit_1.jpg",
+        "relative_caption": "Delete a cylindrical kitchen tool designed to flatten and shape substances by rolling it out on a flat surface.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4042032869_ed5a00beac_o.jpg",
+        "target_image": "4042032869_ed5a00beac_o_edit_2.jpg",
+        "relative_caption": "Clear the brown chicken",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "18652081070_9e8bab784a_o.jpg",
+        "target_image": "18652081070_9e8bab784a_o_edit_1.jpg",
+        "relative_caption": "Erase the red one",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4257593897_398c8205f3_o.jpg",
+        "target_image": "4257593897_398c8205f3_o_edit_1.jpg",
+        "relative_caption": "Detach the object at the top",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2515435519_2510b1463e_o.jpg",
+        "target_image": "2515435519_2510b1463e_o_edit_2.jpg",
+        "relative_caption": "Delete a plane that is positioned back from the other one",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "472556021_67c8fa50d8_o.jpg",
+        "target_image": "472556021_67c8fa50d8_o_edit_2.jpg",
+        "relative_caption": "Eliminate a duck that is located farther back",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4171168627_2f42818736_o.jpg",
+        "target_image": "4171168627_2f42818736_o_edit_2.jpg",
+        "relative_caption": "Discard the right friut",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "16525555508_5cd6738a3d_o.jpg",
+        "target_image": "16525555508_5cd6738a3d_o_edit_2.jpg",
+        "relative_caption": "Erase the red one",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4187972921_f95a0fb57c_o.jpg",
+        "target_image": "4187972921_f95a0fb57c_o_edit_2.jpg",
+        "relative_caption": "Get rid of the right object",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "9845074334_90826fb4e2_o.jpg",
+        "target_image": "9845074334_90826fb4e2_o_edit_2.jpg",
+        "relative_caption": "Withdraw the smaller one",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "1345616825_a83b752232_o.jpg",
+        "target_image": "1345616825_a83b752232_o_edit_1.jpg",
+        "relative_caption": "Remove the small shelter designed as a resting place for a pet.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "7018963371_269427c74b_o.jpg",
+        "target_image": "7018963371_269427c74b_o_edit_2.jpg",
+        "relative_caption": "Omit a coffee maker",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "15084513950_373bf5dbfd_o.jpg",
+        "target_image": "15084513950_373bf5dbfd_o_edit_6.jpg",
+        "relative_caption": "Add a shoe",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4625020712_93d93dcab6_o.jpg",
+        "target_image": "4625020712_93d93dcab6_o_edit_2.jpg",
+        "relative_caption": "Get rid of the right object",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3032065490_1050f64c2c_o.jpg",
+        "target_image": "3032065490_1050f64c2c_o_edit_2.jpg",
+        "relative_caption": "Remove the deer in the bottom part of the image",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "472556021_67c8fa50d8_o.jpg",
+        "target_image": "472556021_67c8fa50d8_o_edit_1.jpg",
+        "relative_caption": "Get rid of a duck that is closer to the camera, giving the impression that it is ahead of the other duck",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "8560038139_1d69eb4571_o.jpg",
+        "target_image": "8560038139_1d69eb4571_o_edit_1.jpg",
+        "relative_caption": "Clear the dog that is positioned on top of the other dog",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "1770352767_4c7559409c_o.jpg",
+        "target_image": "1770352767_4c7559409c_o_edit_2.jpg",
+        "relative_caption": "Detach the brown cat",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "185002970_9b8ee37891_o.jpg",
+        "target_image": "185002970_9b8ee37891_o_edit_1.jpg",
+        "relative_caption": "Get rid of the top object",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "6302186_f84314c963_o.jpg",
+        "target_image": "6302186_f84314c963_o_edit_2.jpg",
+        "relative_caption": "Remove the animal at the bottom part of the image out of the two animals",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "1795867315_f1b4f239f8_o.jpg",
+        "target_image": "1795867315_f1b4f239f8_o_edit_9.jpg",
+        "relative_caption": "Get rid of other fruits except a green one",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "17257084598_5746730698_o.jpg",
+        "target_image": "17257084598_5746730698_o_edit_1.jpg",
+        "relative_caption": "Omit the object carried by the person, used for holding personal items, held in the hand.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "15506006589_4d1cabbcf6_o.jpg",
+        "target_image": "15506006589_4d1cabbcf6_o_edit_1.jpg",
+        "relative_caption": "Discard the brown cow",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "5497433341_8320f65620_o.jpg",
+        "target_image": "5497433341_8320f65620_o_edit_1.jpg",
+        "relative_caption": "Erase towels",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2920027764_1cdced3057_o.jpg",
+        "target_image": "2920027764_1cdced3057_o_edit_1.jpg",
+        "relative_caption": "Exclude a necktie",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "14166011059_7deb267c19_o.jpg",
+        "target_image": "14166011059_7deb267c19_o_edit_2.jpg",
+        "relative_caption": "Remove the microphone",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "9269341148_c7483fc994_o.jpg",
+        "target_image": "9269341148_c7483fc994_o_edit_1.jpg",
+        "relative_caption": "Erase the bird that is on top of the structure",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "15084513950_373bf5dbfd_o.jpg",
+        "target_image": "15084513950_373bf5dbfd_o_edit_1.jpg",
+        "relative_caption": "Detach a timer",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3346626262_4d5b636821_o.jpg",
+        "target_image": "3346626262_4d5b636821_o_edit_2.jpg",
+        "relative_caption": "Erase the fruit that is positioned below the other one",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "318026910_159a1e30f0_o.jpg",
+        "target_image": "318026910_159a1e30f0_o_edit_2.jpg",
+        "relative_caption": "Withdraw the animal that is positioned further back from the camera",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "14212780326_7d0fe56618_o.jpg",
+        "target_image": "14212780326_7d0fe56618_o_edit_1.jpg",
+        "relative_caption": "Detach the larger animal",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "5812323552_2bde208119_o.jpg",
+        "target_image": "5812323552_2bde208119_o_edit_1.jpg",
+        "relative_caption": "Withdraw a helipcopter that flies higher in the sky compared to the other helicopter ",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "16107026269_c339a55760_o.jpg",
+        "target_image": "16107026269_c339a55760_o_edit_2.jpg",
+        "relative_caption": "Clear the shorter object",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "11951154875_1ceeb9c75c_o.jpg",
+        "target_image": "11951154875_1ceeb9c75c_o_edit_1.jpg",
+        "relative_caption": "Detach the larger bag",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "13921288292_c9f6573e43_o.jpg",
+        "target_image": "13921288292_c9f6573e43_o_edit_1.jpg",
+        "relative_caption": "Discard the left object",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "5497433341_8320f65620_o.jpg",
+        "target_image": "5497433341_8320f65620_o_edit_2.jpg",
+        "relative_caption": "Delete a washing machine",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "6243603118_f07a628653_o.jpg",
+        "target_image": "6243603118_f07a628653_o_edit_3.jpg",
+        "relative_caption": "Remove the objects with a backrest and legs, commonly used for sitting",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "7857041256_2efd778cd2_o.jpg",
+        "target_image": "7857041256_2efd778cd2_o_edit_1.jpg",
+        "relative_caption": "Extract the dog that is standing with its mouth open",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2673384057_bf9e0535be_o.jpg",
+        "target_image": "2673384057_bf9e0535be_o_edit_1.jpg",
+        "relative_caption": "Omit the cat that is seated on a surface with alert posture",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "12162135165_b630795f71_o.jpg",
+        "target_image": "12162135165_b630795f71_o_edit_1.jpg",
+        "relative_caption": "Clear a pink one",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "8716133488_9238ed098a_o.jpg",
+        "target_image": "8716133488_9238ed098a_o_edit_1.jpg",
+        "relative_caption": "Remove the flower pot",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "17344237212_53e0d25da6_o.jpg",
+        "target_image": "17344237212_53e0d25da6_o_edit_2.jpg",
+        "relative_caption": "Detach the white one",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "11255493144_6ea8167f67_o.jpg",
+        "target_image": "11255493144_6ea8167f67_o_edit_2.jpg",
+        "relative_caption": "Omit a lying puppy that is in a playful and relaxed state",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "12103945813_b6024f4edd_o.jpg",
+        "target_image": "12103945813_b6024f4edd_o_edit_1.jpg",
+        "relative_caption": "Clear the cushion that is closer to the teddy bear",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "8568929410_7743461956_o.jpg",
+        "target_image": "8568929410_7743461956_o_edit_2.jpg",
+        "relative_caption": "Delete the object at the bottom",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2212754283_eb1eaf6106_o.jpg",
+        "target_image": "2212754283_eb1eaf6106_o_edit_2.jpg",
+        "relative_caption": "Extract the shorter glass",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "15796819179_18daa4aa5a_o.jpg",
+        "target_image": "15796819179_18daa4aa5a_o_edit_1.jpg",
+        "relative_caption": "Eliminate the left bread",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "1825416129_7974fbccb1_o.jpg",
+        "target_image": "1825416129_7974fbccb1_o_edit_1.jpg",
+        "relative_caption": "Delete the portable device with a keyboard, screen, and touchpad, used for various tasks such as browsing, working, or entertainment",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "9643319089_17ecf98d65_o.jpg",
+        "target_image": "9643319089_17ecf98d65_o_edit_2.jpg",
+        "relative_caption": "Extract the bottom egg from two",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "20999566789_c19917e1e5_o.jpg",
+        "target_image": "20999566789_c19917e1e5_o_edit_2.jpg",
+        "relative_caption": "Remove the tool typically used for driving nails or applying force to objects.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4967513438_8e460f6633_o.jpg",
+        "target_image": "4967513438_8e460f6633_o_edit_2.jpg",
+        "relative_caption": "Withdraw the smaller animal",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "7290159354_817154c411_o.jpg",
+        "target_image": "7290159354_817154c411_o_edit_1.jpg",
+        "relative_caption": "Delete the yellow fruit",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "6860873069_7b217768e2_o.jpg",
+        "target_image": "6860873069_7b217768e2_o_edit_2.jpg",
+        "relative_caption": "Clear the dog that that is following or chasing the other one.",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "15601670526_fe0049c84d_o.jpg",
+        "target_image": "15601670526_fe0049c84d_o_edit_2.jpg",
+        "relative_caption": "Clear a dog that is looking downward with a subdued and timid expression",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4111539786_aa6640c72c_o.jpg",
+        "target_image": "4111539786_aa6640c72c_o_edit_1.jpg",
+        "relative_caption": "Discard the left bird",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "8163424934_c31190ca1a_o.jpg",
+        "target_image": "8163424934_c31190ca1a_o_edit_2.jpg",
+        "relative_caption": "Delete small, round fruits that grow in clusters on vines, commonly eaten fresh, dried as raisins, or used to produce beverages like juice and liquid.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4530783457_c61d6daf27_o.jpg",
+        "target_image": "4530783457_c61d6daf27_o_edit_2.jpg",
+        "relative_caption": "Remove the person outside the carrier",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "15076407225_e68aaf7bf2_o.jpg",
+        "target_image": "15076407225_e68aaf7bf2_o_edit_1.jpg",
+        "relative_caption": "Omit the ship that is ahead of the other one",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "9129045473_30f06dd6ca_o.jpg",
+        "target_image": "9129045473_30f06dd6ca_o_edit_1.jpg",
+        "relative_caption": "Discard the lion that is shown in a calm and composed state, facing sideways.",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "7944267410_c4cace3860_o.jpg",
+        "target_image": "7944267410_c4cace3860_o_edit_2.jpg",
+        "relative_caption": "Omit the shorter one",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "20999566789_c19917e1e5_o.jpg",
+        "target_image": "20999566789_c19917e1e5_o_edit_1.jpg",
+        "relative_caption": "Remove the ladder",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "409089506_e2df96c948_o.jpg",
+        "target_image": "409089506_e2df96c948_o_edit_1.jpg",
+        "relative_caption": "Omit the one that is ahead of the other helicopter",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "18582844199_b8e18ce0df_o.jpg",
+        "target_image": "18582844199_b8e18ce0df_o_edit_2.jpg",
+        "relative_caption": "Remove the right animal",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "16382354384_a77683d5e8_o.jpg",
+        "target_image": "16382354384_a77683d5e8_o_edit_2.jpg",
+        "relative_caption": "Withdraw the shorter bird",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4449148787_813a4f5ecc_o.jpg",
+        "target_image": "4449148787_813a4f5ecc_o_edit_1.jpg",
+        "relative_caption": "Detach the object at the top",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3175380_d0a684dfa1_o.jpg",
+        "target_image": "3175380_d0a684dfa1_o_edit_3.jpg",
+        "relative_caption": "Remove both bench and pond",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3175380_d0a684dfa1_o.jpg",
+        "target_image": "3175380_d0a684dfa1_o_edit_1.jpg",
+        "relative_caption": "Eliminate the pond",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "18774225708_3937d9d417_o.jpg",
+        "target_image": "18774225708_3937d9d417_o_edit_2.jpg",
+        "relative_caption": "Clear a handheld device for communication, internet access, and various applications, featuring a touch-sensitive screen.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4973040389_b710202428_o.jpg",
+        "target_image": "4973040389_b710202428_o_edit_1.jpg",
+        "relative_caption": "Eliminate the left animal",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "16803136792_752d10882c_o.jpg",
+        "target_image": "16803136792_752d10882c_o_edit_2.jpg",
+        "relative_caption": "Erase the bright orange vegetables",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "9477983568_1599483306_o.jpg",
+        "target_image": "9477983568_1599483306_o_edit_2.jpg",
+        "relative_caption": "Get rid of the fish that is farther away from the camera",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2326777711_5ae80e2eb4_o.jpg",
+        "target_image": "2326777711_5ae80e2eb4_o_edit_1.jpg",
+        "relative_caption": "Delete a faster ship that is ahead of other ship",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "5194417482_b1f87c04f4_o.jpg",
+        "target_image": "5194417482_b1f87c04f4_o_edit_1.jpg",
+        "relative_caption": "Extract the rider that is actively riding on the ground, focusing on forward momentum along the track.",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "47761992_5cb5707d02_o.jpg",
+        "target_image": "47761992_5cb5707d02_o_edit_2.jpg",
+        "relative_caption": "Withdraw the meerkat at the bottom",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "342753247_57b7844655_o.jpg",
+        "target_image": "342753247_57b7844655_o_edit_1.jpg",
+        "relative_caption": "Remove the clock that is typically used for an alarm and placed on bedside tables.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4985782155_9f7cec0e40_o.jpg",
+        "target_image": "4985782155_9f7cec0e40_o_edit_1.jpg",
+        "relative_caption": "Remove the aircraft with rotating blades, typically used for vertical takeoff and landing.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "9282885068_00ec40588c_o.jpg",
+        "target_image": "9282885068_00ec40588c_o_edit_1.jpg",
+        "relative_caption": "Erase the cat that is seated",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2471138966_0611b8f078_o.jpg",
+        "target_image": "2471138966_0611b8f078_o_edit_2.jpg",
+        "relative_caption": "Erase a right coffee cup",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "5070013914_3ab4b05dd4_o.jpg",
+        "target_image": "5070013914_3ab4b05dd4_o_edit_1.jpg",
+        "relative_caption": "Delete the dice at the top",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "139994906_b5ea95adab_o.jpg",
+        "target_image": "139994906_b5ea95adab_o_edit_2.jpg",
+        "relative_caption": "Remove the right animal",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4171168627_2f42818736_o.jpg",
+        "target_image": "4171168627_2f42818736_o_edit_1.jpg",
+        "relative_caption": "Eliminate the left friut",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "478698978_4dfd889dee_o.jpg",
+        "target_image": "478698978_4dfd889dee_o_edit_2.jpg",
+        "relative_caption": "Omit the green one",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "5497433341_8320f65620_o.jpg",
+        "target_image": "5497433341_8320f65620_o_edit_2.jpg",
+        "relative_caption": "Eliminate a household appliance designed to clean clothes and textiles by agitating them in water with detergent",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "602661399_e744115741_o.jpg",
+        "target_image": "602661399_e744115741_o_edit_1.jpg",
+        "relative_caption": "Remove a bigger one",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "6110284999_bdf7887b72_o.jpg",
+        "target_image": "6110284999_bdf7887b72_o_edit_1.jpg",
+        "relative_caption": "Erase the kitten that is standing and looking to the side",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "7898476144_19608abcca_o.jpg",
+        "target_image": "7898476144_19608abcca_o_edit_1.jpg",
+        "relative_caption": "Discard the larger one",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "6244642668_4eaab69b4e_o.jpg",
+        "target_image": "6244642668_4eaab69b4e_o_edit_1.jpg",
+        "relative_caption": "Erase a left deer sculpture",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "558030590_17b5ecf0e8_o.jpg",
+        "target_image": "558030590_17b5ecf0e8_o_edit_2.jpg",
+        "relative_caption": "Extract a fish on bottom",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "16552827968_0e61f7200e_o.jpg",
+        "target_image": "16552827968_0e61f7200e_o_edit_1.jpg",
+        "relative_caption": "Remove the framed glass opening that allows light and air to enter the room.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2920027764_1cdced3057_o.jpg",
+        "target_image": "2920027764_1cdced3057_o_edit_2.jpg",
+        "relative_caption": "Eliminate a us flag.",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "496538366_5a956a068f_o.jpg",
+        "target_image": "496538366_5a956a068f_o_edit_1.jpg",
+        "relative_caption": "Remove a smaller cow",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "14642699249_92b992d0d3_o.jpg",
+        "target_image": "14642699249_92b992d0d3_o_edit_1.jpg",
+        "relative_caption": "Remove the aerial device with multiple propellers, designed for remote-controlled flight and capturing aerial footage.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3241595365_ef1bc1ace9_o.jpg",
+        "target_image": "3241595365_ef1bc1ace9_o_edit_1.jpg",
+        "relative_caption": "Discard the left object",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2399231874_78481a8e05_o.jpg",
+        "target_image": "2399231874_78481a8e05_o_edit_2.jpg",
+        "relative_caption": "Eliminate a drawer",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3241595365_ef1bc1ace9_o.jpg",
+        "target_image": "3241595365_ef1bc1ace9_o_edit_2.jpg",
+        "relative_caption": "Get rid of the right object",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "1345616825_a83b752232_o.jpg",
+        "target_image": "1345616825_a83b752232_o_edit_3.jpg",
+        "relative_caption": "Remove the dog bowl.",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "15506006589_4d1cabbcf6_o.jpg",
+        "target_image": "15506006589_4d1cabbcf6_o_edit_2.jpg",
+        "relative_caption": "Detach the black cow",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "5416814311_4bba0a0c30_o.jpg",
+        "target_image": "5416814311_4bba0a0c30_o_edit_2.jpg",
+        "relative_caption": "Withdraw the transport aircraft",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4571117484_d90c26c944_o.jpg",
+        "target_image": "4571117484_d90c26c944_o_edit_2.jpg",
+        "relative_caption": "Remove the two-wheeled vehicle",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2399231874_78481a8e05_o.jpg",
+        "target_image": "2399231874_78481a8e05_o_edit_2.jpg",
+        "relative_caption": "Eliminate a box-shaped storage compartment that slides in and out of a piece of furniture like a desk or cabinet.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "7802369038_b4ff260572_o.jpg",
+        "target_image": "7802369038_b4ff260572_o_edit_2.jpg",
+        "relative_caption": "Remove the animal that appears more passive with its mouth closed",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "5070013914_3ab4b05dd4_o.jpg",
+        "target_image": "5070013914_3ab4b05dd4_o_edit_2.jpg",
+        "relative_caption": "Get rid of the dice at the bottom",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "880066738_75f182b276_o.jpg",
+        "target_image": "880066738_75f182b276_o_edit_2.jpg",
+        "relative_caption": "Delete the bottom one",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "342753247_57b7844655_o.jpg",
+        "target_image": "342753247_57b7844655_o_edit_2.jpg",
+        "relative_caption": "Remove the wristwatch",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "5527903591_dbb0129244_o.jpg",
+        "target_image": "5527903591_dbb0129244_o_edit_2.jpg",
+        "relative_caption": "Withdraw the smaller animal",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "185002970_9b8ee37891_o.jpg",
+        "target_image": "185002970_9b8ee37891_o_edit_2.jpg",
+        "relative_caption": "Clear the bottom object",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "16552827968_0e61f7200e_o.jpg",
+        "target_image": "16552827968_0e61f7200e_o_edit_3.jpg",
+        "relative_caption": "Remove the table.",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "1429766138_c12e7c8e93_o.jpg",
+        "target_image": "1429766138_c12e7c8e93_o_edit_2.jpg",
+        "relative_caption": "Clear a piano",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "9397436983_0d681f1518_o.jpg",
+        "target_image": "9397436983_0d681f1518_o_edit_1.jpg",
+        "relative_caption": "Detach the larger bag",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2662803237_1f82dacbec_o.jpg",
+        "target_image": "2662803237_1f82dacbec_o_edit_2.jpg",
+        "relative_caption": "Erase the dish which contains smaller piece of pie",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "6330335146_f6f4b6ddec_o.jpg",
+        "target_image": "6330335146_f6f4b6ddec_o_edit_2.jpg",
+        "relative_caption": "Discard the player and ball that is focused on maintaining possession and advancing",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "7837203538_9d597e2bd1_o.jpg",
+        "target_image": "7837203538_9d597e2bd1_o_edit_1.jpg",
+        "relative_caption": "Delete the can where a yellow bird is depicted",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "11255493144_6ea8167f67_o.jpg",
+        "target_image": "11255493144_6ea8167f67_o_edit_1.jpg",
+        "relative_caption": "Exclude a standing dog that is in an upright and alert position",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3884311555_ce6f37b3fa_o.jpg",
+        "target_image": "3884311555_ce6f37b3fa_o_edit_1.jpg",
+        "relative_caption": "Discard the bigger fish",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "17281921982_c811578eab_o.jpg",
+        "target_image": "17281921982_c811578eab_o_edit_1.jpg",
+        "relative_caption": "Get rid of the yellow bird",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "5618074541_57dbcece74_o.jpg",
+        "target_image": "5618074541_57dbcece74_o_edit_2.jpg",
+        "relative_caption": "Clear the bear sculpture that is seated in front of the other bear",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "6395167611_1c33d5418f_o.jpg",
+        "target_image": "6395167611_1c33d5418f_o_edit_2.jpg",
+        "relative_caption": "Clear the bottom object",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3661161979_da62e83d75_o.jpg",
+        "target_image": "3661161979_da62e83d75_o_edit_2.jpg",
+        "relative_caption": "Withdraw the smaller ship",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "301456293_ffc99ac489_o.jpg",
+        "target_image": "301456293_ffc99ac489_o_edit_1.jpg",
+        "relative_caption": "Erase the animal at the top",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "6243603118_f07a628653_o.jpg",
+        "target_image": "6243603118_f07a628653_o_edit_3.jpg",
+        "relative_caption": "Remove the chairs",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "16537056771_5d93878696_o.jpg",
+        "target_image": "16537056771_5d93878696_o_edit_1.jpg",
+        "relative_caption": "Withdraw the airplane that is closer to the camera",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3175380_d0a684dfa1_o.jpg",
+        "target_image": "3175380_d0a684dfa1_o_edit_1.jpg",
+        "relative_caption": "Omit the enclosed water feature that is surrounded by a ring of stones and serves as a focal point in the center of the brick-paved area.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "6821613087_af6f14453e_o.jpg",
+        "target_image": "6821613087_af6f14453e_o_edit_2.jpg",
+        "relative_caption": "Eliminate a bird that has its back to the camera and is standing still, facing away from the other bird.",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "16201335060_473511d8bd_o.jpg",
+        "target_image": "16201335060_473511d8bd_o_edit_1.jpg",
+        "relative_caption": "Erase the top one",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4952903497_dc4b187592_o.jpg",
+        "target_image": "4952903497_dc4b187592_o_edit_2.jpg",
+        "relative_caption": "Exclude the cheetah with its mouth closed and head slightly turned.",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "20999566789_c19917e1e5_o.jpg",
+        "target_image": "20999566789_c19917e1e5_o_edit_2.jpg",
+        "relative_caption": "Remove the hammer",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "21447569378_e5993b6018_o.jpg",
+        "target_image": "21447569378_e5993b6018_o_edit_2.jpg",
+        "relative_caption": "Remove a right one",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4847537321_bc8a9b0115_o.jpg",
+        "target_image": "4847537321_bc8a9b0115_o_edit_1.jpg",
+        "relative_caption": "Remove the dog that is in a chasing position",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "21049166654_04425e8a22_o.jpg",
+        "target_image": "21049166654_04425e8a22_o_edit_3.jpg",
+        "relative_caption": "Remove the drawer",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "13444929493_0196f98727_o.jpg",
+        "target_image": "13444929493_0196f98727_o_edit_1.jpg",
+        "relative_caption": "Remove the handheld device with a touchscreen used for communication and apps.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "8560038139_1d69eb4571_o.jpg",
+        "target_image": "8560038139_1d69eb4571_o_edit_2.jpg",
+        "relative_caption": "Extract the dog that is positioned beneath other dog",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3350144292_acb1c75ea0_o.jpg",
+        "target_image": "3350144292_acb1c75ea0_o_edit_1.jpg",
+        "relative_caption": "Withdraw the closer one",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4032405238_0ebb5ce486_o.jpg",
+        "target_image": "4032405238_0ebb5ce486_o_edit_1.jpg",
+        "relative_caption": "Discard the person that is on top of the ladder",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "9643319089_17ecf98d65_o.jpg",
+        "target_image": "9643319089_17ecf98d65_o_edit_1.jpg",
+        "relative_caption": "Detach the top egg from two",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "15000015148_f7644c08ca_o.jpg",
+        "target_image": "15000015148_f7644c08ca_o_edit_1.jpg",
+        "relative_caption": "Erase the blue bottle",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "5826983005_00ec3fae13_o.jpg",
+        "target_image": "5826983005_00ec3fae13_o_edit_2.jpg",
+        "relative_caption": "Withdraw a bird that is standing on the ground with its wings tucked",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "9477983568_1599483306_o.jpg",
+        "target_image": "9477983568_1599483306_o_edit_1.jpg",
+        "relative_caption": "Extract the fish that is closer to the camera",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "129832125_044a720855_o.jpg",
+        "target_image": "129832125_044a720855_o_edit_2.jpg",
+        "relative_caption": "Withdraw a bird that is bent over, with its head lowered toward the water, possibly feeding",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4983563791_e98ac58222_o.jpg",
+        "target_image": "4983563791_e98ac58222_o_edit_2.jpg",
+        "relative_caption": "Withdraw the smaller one",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3327552902_be45b31796_o.jpg",
+        "target_image": "3327552902_be45b31796_o_edit_2.jpg",
+        "relative_caption": "Detach the bottom animal",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2003903390_cf276f7fe7_o.jpg",
+        "target_image": "2003903390_cf276f7fe7_o_edit_1.jpg",
+        "relative_caption": "Eliminate a swan that is closer to the wall",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4985782155_9f7cec0e40_o.jpg",
+        "target_image": "4985782155_9f7cec0e40_o_edit_2.jpg",
+        "relative_caption": "Remove the watercraft designed for traveling on water",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "8113981728_48f9cf284b_o.jpg",
+        "target_image": "8113981728_48f9cf284b_o_edit_2.jpg",
+        "relative_caption": "Eliminate a music keyboard",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2526396252_bce29802c7_o.jpg",
+        "target_image": "2526396252_bce29802c7_o_edit_1.jpg",
+        "relative_caption": "Clear the bigger bird",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "19139336490_031961167b_o.jpg",
+        "target_image": "19139336490_031961167b_o_edit_2.jpg",
+        "relative_caption": "Get rid of the right object",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3369802942_173d66c4ff_o.jpg",
+        "target_image": "3369802942_173d66c4ff_o_edit_2.jpg",
+        "relative_caption": "Clear the animal at the bottom",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4032405238_0ebb5ce486_o.jpg",
+        "target_image": "4032405238_0ebb5ce486_o_edit_2.jpg",
+        "relative_caption": "Clear the person that stands on the ground, stabilizing the ladder",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "17257084598_5746730698_o.jpg",
+        "target_image": "17257084598_5746730698_o_edit_2.jpg",
+        "relative_caption": "Without something that is commonly known as a beloved companion animal to humans.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2770851915_3e7c76fa2d_o.jpg",
+        "target_image": "2770851915_3e7c76fa2d_o_edit_1.jpg",
+        "relative_caption": "Exclude the bird at the top",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "20440427275_4329d2bf42_o.jpg",
+        "target_image": "20440427275_4329d2bf42_o_edit_2.jpg",
+        "relative_caption": "Get rid of the black ice cream",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "154893862_73a44c7c0e_o.jpg",
+        "target_image": "154893862_73a44c7c0e_o_edit_2.jpg",
+        "relative_caption": "Withdraw a plane at the bottom part of the image",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2501055111_cb40330426_o.jpg",
+        "target_image": "2501055111_cb40330426_o_edit_2.jpg",
+        "relative_caption": "Detach the white one",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "14166011059_7deb267c19_o.jpg",
+        "target_image": "14166011059_7deb267c19_o_edit_2.jpg",
+        "relative_caption": "Exclude the audio device used to amplify the speaker's voice during the presentation.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "8730346172_fbe5cdbd1b_o.jpg",
+        "target_image": "8730346172_fbe5cdbd1b_o_edit_2.jpg",
+        "relative_caption": "Withdraw the smaller animal",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3558172108_7642b70c9d_o.jpg",
+        "target_image": "3558172108_7642b70c9d_o_edit_2.jpg",
+        "relative_caption": "Detach a right scuplture",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "15076407225_e68aaf7bf2_o.jpg",
+        "target_image": "15076407225_e68aaf7bf2_o_edit_2.jpg",
+        "relative_caption": "Clear the ship that is behind the other one",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "1803123947_ba6b3bb875_o.jpg",
+        "target_image": "1803123947_ba6b3bb875_o_edit_2.jpg",
+        "relative_caption": "Extract a smaller one",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "1018881953_a1ea1a97fb_o.jpg",
+        "target_image": "1018881953_a1ea1a97fb_o_edit_2.jpg",
+        "relative_caption": "Omit the person that is standing on the concrete bench and holding a skateboard vertically in his hands.",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "7018963371_269427c74b_o.jpg",
+        "target_image": "7018963371_269427c74b_o_edit_2.jpg",
+        "relative_caption": "Exclude a compact, metallic device with a handle and spout, designed to heat and prepare a coffee using pressure and heat.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "19139336490_031961167b_o.jpg",
+        "target_image": "19139336490_031961167b_o_edit_1.jpg",
+        "relative_caption": "Discard the left object",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "6386028829_1aa651598e_o.jpg",
+        "target_image": "6386028829_1aa651598e_o_edit_2.jpg",
+        "relative_caption": "Clear the dolphin at the bottom part of the image",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4471217462_08a17391f1_o.jpg",
+        "target_image": "4471217462_08a17391f1_o_edit_1.jpg",
+        "relative_caption": "Detach a toilet.",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "15140241655_eb7c0a42ca_o.jpg",
+        "target_image": "15140241655_eb7c0a42ca_o_edit_1.jpg",
+        "relative_caption": "Exclude the gray helmet",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "7956369104_bcf31a77d5_o.jpg",
+        "target_image": "7956369104_bcf31a77d5_o_edit_1.jpg",
+        "relative_caption": "Detach the larger bear",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "13917318906_9c51002d7a_o.jpg",
+        "target_image": "13917318906_9c51002d7a_o_edit_1.jpg",
+        "relative_caption": "Discard the left object",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2204499955_cc1454e720_o.jpg",
+        "target_image": "2204499955_cc1454e720_o_edit_1.jpg",
+        "relative_caption": "Clear a ball that is close to the hall",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "16552827968_0e61f7200e_o.jpg",
+        "target_image": "16552827968_0e61f7200e_o_edit_3.jpg",
+        "relative_caption": "Remove the flat, elevated surface used for placing items or working, supported by legs.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2003903390_cf276f7fe7_o.jpg",
+        "target_image": "2003903390_cf276f7fe7_o_edit_2.jpg",
+        "relative_caption": "Clear a swan that is positioned further from the wall and behind the other swan",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4947490718_ffcb286033_o.jpg",
+        "target_image": "4947490718_ffcb286033_o_edit_2.jpg",
+        "relative_caption": "Remove a black cow",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4449148787_813a4f5ecc_o.jpg",
+        "target_image": "4449148787_813a4f5ecc_o_edit_2.jpg",
+        "relative_caption": "Delete the object at the bottom",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "9845074334_90826fb4e2_o.jpg",
+        "target_image": "9845074334_90826fb4e2_o_edit_1.jpg",
+        "relative_caption": "Discard the larger one",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "14710925530_0c6ce1a85b_o.jpg",
+        "target_image": "14710925530_0c6ce1a85b_o_edit_1.jpg",
+        "relative_caption": "Remove the object that is flying higher than the other",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3231048955_c5c15cfc74_o.jpg",
+        "target_image": "3231048955_c5c15cfc74_o_edit_1.jpg",
+        "relative_caption": "Discard the left bird",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2814860138_d89eb89e76_o.jpg",
+        "target_image": "2814860138_d89eb89e76_o_edit_1.jpg",
+        "relative_caption": "Eliminate the black one",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "5549931784_b506a253dc_o.jpg",
+        "target_image": "5549931784_b506a253dc_o_edit_1.jpg",
+        "relative_caption": "Get rid of the top object",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "14663777252_59877a645a_o.jpg",
+        "target_image": "14663777252_59877a645a_o_edit_1.jpg",
+        "relative_caption": "Extract a bird that is actively flapping its wings while making contact with the water",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "8456422100_c7743aa45a_o.jpg",
+        "target_image": "8456422100_c7743aa45a_o_edit_1.jpg",
+        "relative_caption": "Erase the top vehicle",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "6136526742_36a7ddae6a_o.jpg",
+        "target_image": "6136526742_36a7ddae6a_o_edit_2.jpg",
+        "relative_caption": "Erase the red one",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4885713688_57fa12c8f9_o.jpg",
+        "target_image": "4885713688_57fa12c8f9_o_edit_2.jpg",
+        "relative_caption": "Remove the entity pulling the skier from the front",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2629076964_a6dbcf67dd_o.jpg",
+        "target_image": "2629076964_a6dbcf67dd_o_edit_1.jpg",
+        "relative_caption": "Detach an animal that is lying down on the grass",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "6244642668_4eaab69b4e_o.jpg",
+        "target_image": "6244642668_4eaab69b4e_o_edit_2.jpg",
+        "relative_caption": "Omit a right deer sculpture",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2399231874_78481a8e05_o.jpg",
+        "target_image": "2399231874_78481a8e05_o_edit_1.jpg",
+        "relative_caption": "Extract a crib",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "5467738824_eba62bed6d_o.jpg",
+        "target_image": "5467738824_eba62bed6d_o_edit_1.jpg",
+        "relative_caption": "Exclude the penguin that is in front of the other penguin",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3800981842_20de82d3c4_o.jpg",
+        "target_image": "3800981842_20de82d3c4_o_edit_2.jpg",
+        "relative_caption": "Eliminate a paragliding",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2199050997_70181841df_o.jpg",
+        "target_image": "2199050997_70181841df_o_edit_1.jpg",
+        "relative_caption": "Remove the animal at the top from the two",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4714887021_9f3da53271_o.jpg",
+        "target_image": "4714887021_9f3da53271_o_edit_1.jpg",
+        "relative_caption": "Eliminate the white chicken",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2920027764_1cdced3057_o.jpg",
+        "target_image": "2920027764_1cdced3057_o_edit_1.jpg",
+        "relative_caption": "Discard a long piece of fabric worn around the neck, tied in a knot, and often used as part of formal or professional attire.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3467338552_58dc427cd4_o.jpg",
+        "target_image": "3467338552_58dc427cd4_o_edit_1.jpg",
+        "relative_caption": "Remove a fork",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3221646257_35822a6e82_o.jpg",
+        "target_image": "3221646257_35822a6e82_o_edit_1.jpg",
+        "relative_caption": "Remove a metallic vessel with a tall, slender spout and an ornate handle, designed for pouring liquids",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "1429766138_c12e7c8e93_o.jpg",
+        "target_image": "1429766138_c12e7c8e93_o_edit_1.jpg",
+        "relative_caption": "Omit a sheet music",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "1795867315_f1b4f239f8_o.jpg",
+        "target_image": "1795867315_f1b4f239f8_o_edit_2.jpg",
+        "relative_caption": "Discard a fruit with green color",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2249374425_002c2bc338_o.jpg",
+        "target_image": "2249374425_002c2bc338_o_edit_2.jpg",
+        "relative_caption": "Clear a smaller deer",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "383965780_db4815011c_o.jpg",
+        "target_image": "383965780_db4815011c_o_edit_1.jpg",
+        "relative_caption": "Without the table that has an item placed on it from the two tables",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "521907607_acea1d92ca_o.jpg",
+        "target_image": "521907607_acea1d92ca_o_edit_2.jpg",
+        "relative_caption": "Remove a right one",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "6605860645_7c73624545_o.jpg",
+        "target_image": "6605860645_7c73624545_o_edit_2.jpg",
+        "relative_caption": "Discard a dolphin that swims more traditionally just under the surface.",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "8250986478_9504271bd9_o.jpg",
+        "target_image": "8250986478_9504271bd9_o_edit_1.jpg",
+        "relative_caption": "Exclude the baby dressed in gray clothing",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "17333933346_9ab5e323c6_o.jpg",
+        "target_image": "17333933346_9ab5e323c6_o_edit_1.jpg",
+        "relative_caption": "Discard the larger one",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "6330335146_f6f4b6ddec_o.jpg",
+        "target_image": "6330335146_f6f4b6ddec_o_edit_1.jpg",
+        "relative_caption": "Get rid of the player that is in a defensive action, attempting a sliding tackle",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "529733791_236179fdc9_o.jpg",
+        "target_image": "529733791_236179fdc9_o_edit_1.jpg",
+        "relative_caption": "Erase the black box",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "1018881953_a1ea1a97fb_o.jpg",
+        "target_image": "1018881953_a1ea1a97fb_o_edit_1.jpg",
+        "relative_caption": "Eliminate the person and his skateboard mid-air above the bench, performing a trick",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2526396252_bce29802c7_o.jpg",
+        "target_image": "2526396252_bce29802c7_o_edit_2.jpg",
+        "relative_caption": "Withdraw the smaller bird",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3196011358_3ef288dab5_o.jpg",
+        "target_image": "3196011358_3ef288dab5_o_edit_1.jpg",
+        "relative_caption": "Remove the audio device worn over the ears, used for listening to sound privately.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "16552827968_0e61f7200e_o.jpg",
+        "target_image": "16552827968_0e61f7200e_o_edit_1.jpg",
+        "relative_caption": "Remove the window",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4105506924_9ae4758416_o.jpg",
+        "target_image": "4105506924_9ae4758416_o_edit_2.jpg",
+        "relative_caption": "Exclude the person attempting to get the ball but in a disadvantaged position.",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2240020153_40f4e08d06_o.jpg",
+        "target_image": "2240020153_40f4e08d06_o_edit_1.jpg",
+        "relative_caption": "Erase the pumpkin that has a more agressive and dynamic design",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "5549931784_b506a253dc_o.jpg",
+        "target_image": "5549931784_b506a253dc_o_edit_2.jpg",
+        "relative_caption": "Clear the bottom object",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "11285673_cb5e242171_o.jpg",
+        "target_image": "11285673_cb5e242171_o_edit_1.jpg",
+        "relative_caption": "Eliminate a left cup from the image",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "8603866360_981c48201b_o.jpg",
+        "target_image": "8603866360_981c48201b_o_edit_1.jpg",
+        "relative_caption": "Detach the food at the top",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "6243603118_f07a628653_o.jpg",
+        "target_image": "6243603118_f07a628653_o_edit_2.jpg",
+        "relative_caption": "Remove the handheld device used for controlling the cursor on the screen.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "5017871533_d0730e19f2_o.jpg",
+        "target_image": "5017871533_d0730e19f2_o_edit_2.jpg",
+        "relative_caption": "Discard the weapon at the bottom",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4628372252_50b398a39e_o.jpg",
+        "target_image": "4628372252_50b398a39e_o_edit_2.jpg",
+        "relative_caption": "Withdraw the smaller animal",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "15195632275_d900d32a1d_o.jpg",
+        "target_image": "15195632275_d900d32a1d_o_edit_1.jpg",
+        "relative_caption": "Detach the white keyboard",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "14818113246_1098f13ced_o.jpg",
+        "target_image": "14818113246_1098f13ced_o_edit_1.jpg",
+        "relative_caption": "Remove the rectangular device with a numeric keypad and screen for calculations.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2462285958_f2e4222296_o.jpg",
+        "target_image": "2462285958_f2e4222296_o_edit_2.jpg",
+        "relative_caption": "Remove a type of plant adapted to arid environments, characterized by thick, fleshy stems that store water and spines instead of leaves for protection and reducing water loss",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "5037953551_3dc5a9b244_o.jpg",
+        "target_image": "5037953551_3dc5a9b244_o_edit_2.jpg",
+        "relative_caption": "Get rid of the cyclist that is located behind the other one",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "16382354384_a77683d5e8_o.jpg",
+        "target_image": "16382354384_a77683d5e8_o_edit_1.jpg",
+        "relative_caption": "Clear the taller bird",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "8256785296_40a54efcae_o.jpg",
+        "target_image": "8256785296_40a54efcae_o_edit_2.jpg",
+        "relative_caption": "Clear a dog that is behind the other dog",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "15084513950_373bf5dbfd_o.jpg",
+        "target_image": "15084513950_373bf5dbfd_o_edit_1.jpg",
+        "relative_caption": "Exclude a device for measuring and tracking time intervals",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4885713688_57fa12c8f9_o.jpg",
+        "target_image": "4885713688_57fa12c8f9_o_edit_1.jpg",
+        "relative_caption": "Remove the person holding onto the tow rope, gliding across the water surface while balancing on a board or skis.",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3221956035_6668d5848f_o.jpg",
+        "target_image": "3221956035_6668d5848f_o_edit_1.jpg",
+        "relative_caption": "Clear a reflective surface, typically made of glass with a metallic backing, used to see one's reflection or to enhance the appearance of a space",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2093474520_aaa7041e0a_o.jpg",
+        "target_image": "2093474520_aaa7041e0a_o_edit_1.jpg",
+        "relative_caption": "Extract the person in the car",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2471138966_0611b8f078_o.jpg",
+        "target_image": "2471138966_0611b8f078_o_edit_1.jpg",
+        "relative_caption": "Detach a left coffee cup",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "20007288014_fc2f975bfa_o.jpg",
+        "target_image": "20007288014_fc2f975bfa_o_edit_2.jpg",
+        "relative_caption": "Remove the right animal",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "342019265_7b916a35d1_o.jpg",
+        "target_image": "342019265_7b916a35d1_o_edit_2.jpg",
+        "relative_caption": "Withdraw the smaller bird",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "15140241655_eb7c0a42ca_o.jpg",
+        "target_image": "15140241655_eb7c0a42ca_o_edit_2.jpg",
+        "relative_caption": "Extract the yellow helmet",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "17344237212_53e0d25da6_o.jpg",
+        "target_image": "17344237212_53e0d25da6_o_edit_1.jpg",
+        "relative_caption": "Eliminate the black one",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3800981842_20de82d3c4_o.jpg",
+        "target_image": "3800981842_20de82d3c4_o_edit_2.jpg",
+        "relative_caption": "Exclude a lightweight, curved fabric canopy attached to a person with a harness, used for gliding or descending through the air, relying on wind and gravity.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "9282885068_00ec40588c_o.jpg",
+        "target_image": "9282885068_00ec40588c_o_edit_2.jpg",
+        "relative_caption": "Clear the cat is standing upright",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2770851915_3e7c76fa2d_o.jpg",
+        "target_image": "2770851915_3e7c76fa2d_o_edit_2.jpg",
+        "relative_caption": "Withdraw the bird at the bottom",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "529733791_236179fdc9_o.jpg",
+        "target_image": "529733791_236179fdc9_o_edit_3.jpg",
+        "relative_caption": "Withdraw the blue one",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4011544282_fd643cf07f_o.jpg",
+        "target_image": "4011544282_fd643cf07f_o_edit_1.jpg",
+        "relative_caption": "Discard the left object",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "15851911125_a35b3009d1_o.jpg",
+        "target_image": "15851911125_a35b3009d1_o_edit_1.jpg",
+        "relative_caption": "Omit the green one",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2326777711_5ae80e2eb4_o.jpg",
+        "target_image": "2326777711_5ae80e2eb4_o_edit_2.jpg",
+        "relative_caption": "Get rid of a slower ship that is slightly behind the other ship",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "602661399_e744115741_o.jpg",
+        "target_image": "602661399_e744115741_o_edit_2.jpg",
+        "relative_caption": "Remove a smaller one",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "478698978_4dfd889dee_o.jpg",
+        "target_image": "478698978_4dfd889dee_o_edit_1.jpg",
+        "relative_caption": "Erase the red one",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "16201335060_473511d8bd_o.jpg",
+        "target_image": "16201335060_473511d8bd_o_edit_2.jpg",
+        "relative_caption": "Delete the bottom one",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "8463757093_ca8337f715_o.jpg",
+        "target_image": "8463757093_ca8337f715_o_edit_1.jpg",
+        "relative_caption": "Erase the red one",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "17257084598_5746730698_o.jpg",
+        "target_image": "17257084598_5746730698_o_edit_1.jpg",
+        "relative_caption": "Omit a bag",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2574577105_a7558f9905_o.jpg",
+        "target_image": "2574577105_a7558f9905_o_edit_2.jpg",
+        "relative_caption": "Clear the smaller bison",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "8173482551_e0dfbd7899_o.jpg",
+        "target_image": "8173482551_e0dfbd7899_o_edit_2.jpg",
+        "relative_caption": "Remove a gun",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "14396604522_d4e24271d3_o.jpg",
+        "target_image": "14396604522_d4e24271d3_o_edit_2.jpg",
+        "relative_caption": "Remove a soft, pliable mixture of flour, water, and sometimes other ingredients, used as the base for baking bread, pastries, or other baked goods",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "83986167_aa2a65a73f_o.jpg",
+        "target_image": "83986167_aa2a65a73f_o_edit_1.jpg",
+        "relative_caption": "Get rid of a brown dog",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2213960208_73558aab70_o.jpg",
+        "target_image": "2213960208_73558aab70_o_edit_1.jpg",
+        "relative_caption": "Withdraw the soft, cushion-like object used to support the head while sleeping ",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "8716133488_9238ed098a_o.jpg",
+        "target_image": "8716133488_9238ed098a_o_edit_2.jpg",
+        "relative_caption": "Remove the device used for voice communication, with a handset and a numeric keypad.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4807499812_60aa381900_o.jpg",
+        "target_image": "4807499812_60aa381900_o_edit_2.jpg",
+        "relative_caption": "Clear the bottom object",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "16929899801_ffc01fb2c8_o.jpg",
+        "target_image": "16929899801_ffc01fb2c8_o_edit_2.jpg",
+        "relative_caption": "Extract the dog that is looking at the other dog with its mouth open",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2385164071_3985cb5069_o.jpg",
+        "target_image": "2385164071_3985cb5069_o_edit_1.jpg",
+        "relative_caption": "Exclude the object that hovers in the air above the water",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "7956369104_bcf31a77d5_o.jpg",
+        "target_image": "7956369104_bcf31a77d5_o_edit_2.jpg",
+        "relative_caption": "Clear the smaller bear",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3175380_d0a684dfa1_o.jpg",
+        "target_image": "3175380_d0a684dfa1_o_edit_2.jpg",
+        "relative_caption": "Remove the seating structure made of wooden slats positioned alongside the path, often used for resting or relaxation.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "1345616825_a83b752232_o.jpg",
+        "target_image": "1345616825_a83b752232_o_edit_1.jpg",
+        "relative_caption": "Remove the pet house",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2574577105_a7558f9905_o.jpg",
+        "target_image": "2574577105_a7558f9905_o_edit_1.jpg",
+        "relative_caption": "Get rid of the larger bison",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "5416814311_4bba0a0c30_o.jpg",
+        "target_image": "5416814311_4bba0a0c30_o_edit_1.jpg",
+        "relative_caption": "Erase the airplane that is equipped with missile under the wings, indicating that it could be used for tactical or combat purposes",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "107705750_4447689a3a_o.jpg",
+        "target_image": "107705750_4447689a3a_o_edit_1.jpg",
+        "relative_caption": "Remove the stringed musical instrument with a hollow body and a neck.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4489441347_e3619bc850_o.jpg",
+        "target_image": "4489441347_e3619bc850_o_edit_1.jpg",
+        "relative_caption": "Eliminate the red object",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "7704588078_3d98fbed67_o.jpg",
+        "target_image": "7704588078_3d98fbed67_o_edit_2.jpg",
+        "relative_caption": "Clear the right fruit",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "5589209883_d4e85eb8c2_o.jpg",
+        "target_image": "5589209883_d4e85eb8c2_o_edit_1.jpg",
+        "relative_caption": "Delete an animal that is positioned on top of the pony",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2212754283_eb1eaf6106_o.jpg",
+        "target_image": "2212754283_eb1eaf6106_o_edit_1.jpg",
+        "relative_caption": "Omit the taller glass",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "8113981728_48f9cf284b_o.jpg",
+        "target_image": "8113981728_48f9cf284b_o_edit_1.jpg",
+        "relative_caption": "Eliminate a microphone",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3221956035_6668d5848f_o.jpg",
+        "target_image": "3221956035_6668d5848f_o_edit_2.jpg",
+        "relative_caption": "Remove a device with a screen that displays moving images and sound, commonly used for entertainment, news, and information.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "15084513950_373bf5dbfd_o.jpg",
+        "target_image": "15084513950_373bf5dbfd_o_edit_2.jpg",
+        "relative_caption": "Exclude a teapot",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4683981294_f1622a9344_o.jpg",
+        "target_image": "4683981294_f1622a9344_o_edit_2.jpg",
+        "relative_caption": "Detach one of the two penguins that are moving in the same direction.",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "20007288014_fc2f975bfa_o.jpg",
+        "target_image": "20007288014_fc2f975bfa_o_edit_1.jpg",
+        "relative_caption": "Eliminate the left animal",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "14642699249_92b992d0d3_o.jpg",
+        "target_image": "14642699249_92b992d0d3_o_edit_2.jpg",
+        "relative_caption": "Remove  the controller",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "14212780326_7d0fe56618_o.jpg",
+        "target_image": "14212780326_7d0fe56618_o_edit_2.jpg",
+        "relative_caption": "Withdraw the smaller animal",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "16689620466_88781c1e41_o.jpg",
+        "target_image": "16689620466_88781c1e41_o_edit_3.jpg",
+        "relative_caption": "Detach the green fruit",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "5194417482_b1f87c04f4_o.jpg",
+        "target_image": "5194417482_b1f87c04f4_o_edit_2.jpg",
+        "relative_caption": "Detach the rider that is in the air, executing a jump or leap off the track",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "8250986478_9504271bd9_o.jpg",
+        "target_image": "8250986478_9504271bd9_o_edit_2.jpg",
+        "relative_caption": "Detach the baby dressed in green clothing",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "15899542340_c148f6651d_o.jpg",
+        "target_image": "15899542340_c148f6651d_o_edit_1.jpg",
+        "relative_caption": "Omit the top kiwi from two",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "12497314793_60de88be8b_o.jpg",
+        "target_image": "12497314793_60de88be8b_o_edit_1.jpg",
+        "relative_caption": "Detach a silver one",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "107705750_4447689a3a_o.jpg",
+        "target_image": "107705750_4447689a3a_o_edit_2.jpg",
+        "relative_caption": "Remove the cup.",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "526142652_ac9f162226_o.jpg",
+        "target_image": "526142652_ac9f162226_o_edit_1.jpg",
+        "relative_caption": "Get rid of the animal close to the viewer",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3369802942_173d66c4ff_o.jpg",
+        "target_image": "3369802942_173d66c4ff_o_edit_1.jpg",
+        "relative_caption": "Erase the animal at the top",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "7018963371_269427c74b_o.jpg",
+        "target_image": "7018963371_269427c74b_o_edit_1.jpg",
+        "relative_caption": "Detach a packaging box",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "5618074541_57dbcece74_o.jpg",
+        "target_image": "5618074541_57dbcece74_o_edit_1.jpg",
+        "relative_caption": "Eliminate the bear sculpture that is in a standing position, with all four legs on the ground, facing the other bear",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3661161979_da62e83d75_o.jpg",
+        "target_image": "3661161979_da62e83d75_o_edit_1.jpg",
+        "relative_caption": "Discard the larger ship",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3957332524_b6c5460f5b_o.jpg",
+        "target_image": "3957332524_b6c5460f5b_o_edit_2.jpg",
+        "relative_caption": "Discard the right friut",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "8006948020_cb5d41e426_o.jpg",
+        "target_image": "8006948020_cb5d41e426_o_edit_2.jpg",
+        "relative_caption": "Withdraw the aircraft at the bottom",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3798167191_6939c5d733_o.jpg",
+        "target_image": "3798167191_6939c5d733_o_edit_1.jpg",
+        "relative_caption": "Detach the larger animal",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "16537056771_5d93878696_o.jpg",
+        "target_image": "16537056771_5d93878696_o_edit_2.jpg",
+        "relative_caption": "Clear the airplane that is farther away from the camera",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "5433834620_0517efc08c_o.jpg",
+        "target_image": "5433834620_0517efc08c_o_edit_2.jpg",
+        "relative_caption": "Withdraw the smaller ship",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "16578464617_df1ac5e167_o.jpg",
+        "target_image": "16578464617_df1ac5e167_o_edit_1.jpg",
+        "relative_caption": "Remove a something that is positioned on top of the red car.",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4944747240_34a7715704_o.jpg",
+        "target_image": "4944747240_34a7715704_o_edit_2.jpg",
+        "relative_caption": "Exclude a bear that walks in the ground",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2066042092_26a78de4e9_o.jpg",
+        "target_image": "2066042092_26a78de4e9_o_edit_2.jpg",
+        "relative_caption": "Extract a right dog",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "9397436983_0d681f1518_o.jpg",
+        "target_image": "9397436983_0d681f1518_o_edit_2.jpg",
+        "relative_caption": "Discard the smaller bag",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "1825416129_7974fbccb1_o.jpg",
+        "target_image": "1825416129_7974fbccb1_o_edit_1.jpg",
+        "relative_caption": "Eliminate a laptop",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "8716133488_9238ed098a_o.jpg",
+        "target_image": "8716133488_9238ed098a_o_edit_1.jpg",
+        "relative_caption": "Remove the object for decorating or giving as a gift:",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "7731291642_414e0eaa78_o.jpg",
+        "target_image": "7731291642_414e0eaa78_o_edit_2.jpg",
+        "relative_caption": "Get rid of a small cabin",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "14334550316_197759688d_o.jpg",
+        "target_image": "14334550316_197759688d_o_edit_1.jpg",
+        "relative_caption": "Get rid of the taller object",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "5416814311_4bba0a0c30_o.jpg",
+        "target_image": "5416814311_4bba0a0c30_o_edit_2.jpg",
+        "relative_caption": "Detach the airplane that is designed for long-range missions and likely supports roles like transport or refueling",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "526345171_abc4b7f11f_o.jpg",
+        "target_image": "526345171_abc4b7f11f_o_edit_1.jpg",
+        "relative_caption": "Discard the larger one",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4518792265_88814d3a5f_o.jpg",
+        "target_image": "4518792265_88814d3a5f_o_edit_2.jpg",
+        "relative_caption": "Exclude the animal that is  standing still, looking directly at the camera",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2204499955_cc1454e720_o.jpg",
+        "target_image": "2204499955_cc1454e720_o_edit_2.jpg",
+        "relative_caption": "Withdraw a ball that is near to the camera",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3221646257_35822a6e82_o.jpg",
+        "target_image": "3221646257_35822a6e82_o_edit_1.jpg",
+        "relative_caption": "Delete a metallic teapot",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "8173482551_e0dfbd7899_o.jpg",
+        "target_image": "8173482551_e0dfbd7899_o_edit_2.jpg",
+        "relative_caption": "Clear a ranged weapon designed to fire projectiles, typically bullets, using explosive force or compressed gas, often used for defense, hunting, or combat",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "7290159354_817154c411_o.jpg",
+        "target_image": "7290159354_817154c411_o_edit_2.jpg",
+        "relative_caption": "Extract the orange red fruit",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3848828176_dc7df2d079_o.jpg",
+        "target_image": "3848828176_dc7df2d079_o_edit_2.jpg",
+        "relative_caption": "Erase the animal whose head is turned to the side",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4985782155_9f7cec0e40_o.jpg",
+        "target_image": "4985782155_9f7cec0e40_o_edit_1.jpg",
+        "relative_caption": "Remove a helicopter",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "5433834620_0517efc08c_o.jpg",
+        "target_image": "5433834620_0517efc08c_o_edit_1.jpg",
+        "relative_caption": "Eliminate the bigger ship",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3759878885_cc224b1dbe_o.jpg",
+        "target_image": "3759878885_cc224b1dbe_o_edit_2.jpg",
+        "relative_caption": "Remove the person that is in front of the horse",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "21049166654_04425e8a22_o.jpg",
+        "target_image": "21049166654_04425e8a22_o_edit_2.jpg",
+        "relative_caption": "Remove the unit used to connect electronic devices to a power source.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "6855337825_bc676cf812_o.jpg",
+        "target_image": "6855337825_bc676cf812_o_edit_1.jpg",
+        "relative_caption": "Remove the top knife from two",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "1825416129_7974fbccb1_o.jpg",
+        "target_image": "1825416129_7974fbccb1_o_edit_2.jpg",
+        "relative_caption": "Delete bags",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2629076964_a6dbcf67dd_o.jpg",
+        "target_image": "2629076964_a6dbcf67dd_o_edit_2.jpg",
+        "relative_caption": "Get rid of an animal that is standing upright",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "8207783285_dc93f9f4f5_o.jpg",
+        "target_image": "8207783285_dc93f9f4f5_o_edit_1.jpg",
+        "relative_caption": "Discard the larger one",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "409089506_e2df96c948_o.jpg",
+        "target_image": "409089506_e2df96c948_o_edit_2.jpg",
+        "relative_caption": "Get rid of the one that is slight behind the other helicopter",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "6386028829_1aa651598e_o.jpg",
+        "target_image": "6386028829_1aa651598e_o_edit_1.jpg",
+        "relative_caption": "Exclude the dolphin at the top part of the image",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "5041421238_2f6222a7c5_o.jpg",
+        "target_image": "5041421238_2f6222a7c5_o_edit_1.jpg",
+        "relative_caption": "Get rid of the top object",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3350144292_acb1c75ea0_o.jpg",
+        "target_image": "3350144292_acb1c75ea0_o_edit_2.jpg",
+        "relative_caption": "Omit the farther one",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3467338552_58dc427cd4_o.jpg",
+        "target_image": "3467338552_58dc427cd4_o_edit_2.jpg",
+        "relative_caption": "Eliminate a utensil with a sharp blade and a handle, used for cutting or slicing food.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "14396604522_d4e24271d3_o.jpg",
+        "target_image": "14396604522_d4e24271d3_o_edit_1.jpg",
+        "relative_caption": "Extract a rolling pin",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "6336015146_7a334e983f_o.jpg",
+        "target_image": "6336015146_7a334e983f_o_edit_1.jpg",
+        "relative_caption": "Omit the animal that is ahead of the other one",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "5467738824_eba62bed6d_o.jpg",
+        "target_image": "5467738824_eba62bed6d_o_edit_2.jpg",
+        "relative_caption": "Eliminate the penguin that is located behind the other penguin",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2667276253_e762b7db41_o.jpg",
+        "target_image": "2667276253_e762b7db41_o_edit_2.jpg",
+        "relative_caption": "Clear a red one",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "12103945813_b6024f4edd_o.jpg",
+        "target_image": "12103945813_b6024f4edd_o_edit_2.jpg",
+        "relative_caption": "Delete the cushion that is farther away from the teddy bear",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "8645814897_7cc0e4445c_o.jpg",
+        "target_image": "8645814897_7cc0e4445c_o_edit_1.jpg",
+        "relative_caption": "Exclude the dog that is in front of the other dog",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4726438383_4f31817fbc_o.jpg",
+        "target_image": "4726438383_4f31817fbc_o_edit_1.jpg",
+        "relative_caption": "Remove the top rat from the two",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2066042092_26a78de4e9_o.jpg",
+        "target_image": "2066042092_26a78de4e9_o_edit_1.jpg",
+        "relative_caption": "Exclude a left dog",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "15013294535_674943d7f0_o.jpg",
+        "target_image": "15013294535_674943d7f0_o_edit_1.jpg",
+        "relative_caption": "Withdraw a seated fox facing sideways, leaning slightly forward",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3564158884_899c5676e2_o.jpg",
+        "target_image": "3564158884_899c5676e2_o_edit_2.jpg",
+        "relative_caption": "Withdraw the right giraffe",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "383965780_db4815011c_o.jpg",
+        "target_image": "383965780_db4815011c_o_edit_2.jpg",
+        "relative_caption": "Without the table that has no items placed on it from the two tables",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "14818113246_1098f13ced_o.jpg",
+        "target_image": "14818113246_1098f13ced_o_edit_1.jpg",
+        "relative_caption": "Remove the calculator",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "6395167611_1c33d5418f_o.jpg",
+        "target_image": "6395167611_1c33d5418f_o_edit_1.jpg",
+        "relative_caption": "Detach the object at the top",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "14738708728_00f1ccf1c3_o.jpg",
+        "target_image": "14738708728_00f1ccf1c3_o_edit_2.jpg",
+        "relative_caption": "Get rid of the right object",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4233793154_e6301601ba_o.jpg",
+        "target_image": "4233793154_e6301601ba_o_edit_1.jpg",
+        "relative_caption": "Omit the left clock",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "13444929493_0196f98727_o.jpg",
+        "target_image": "13444929493_0196f98727_o_edit_2.jpg",
+        "relative_caption": "Remove the  charger",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "747195586_45a6663fba_o.jpg",
+        "target_image": "747195586_45a6663fba_o_edit_1.jpg",
+        "relative_caption": "Remove a left one",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "5527903591_dbb0129244_o.jpg",
+        "target_image": "5527903591_dbb0129244_o_edit_1.jpg",
+        "relative_caption": "Detach the larger animal",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "5041421238_2f6222a7c5_o.jpg",
+        "target_image": "5041421238_2f6222a7c5_o_edit_2.jpg",
+        "relative_caption": "Clear the bottom object",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "12730847043_1b2e220c9f_o.jpg",
+        "target_image": "12730847043_1b2e220c9f_o_edit_1.jpg",
+        "relative_caption": "Erase the red one",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "126255670_87345b7e66_o.jpg",
+        "target_image": "126255670_87345b7e66_o_edit_2.jpg",
+        "relative_caption": "Eliminate the green animal",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "8207783285_dc93f9f4f5_o.jpg",
+        "target_image": "8207783285_dc93f9f4f5_o_edit_2.jpg",
+        "relative_caption": "Withdraw the smaller one",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2213960208_73558aab70_o.jpg",
+        "target_image": "2213960208_73558aab70_o_edit_2.jpg",
+        "relative_caption": "Detach a landline telephone",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "16929899801_ffc01fb2c8_o.jpg",
+        "target_image": "16929899801_ffc01fb2c8_o_edit_1.jpg",
+        "relative_caption": "Get rid of the dog that is digging in the sand",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "15965411132_5fd04c8e70_o.jpg",
+        "target_image": "15965411132_5fd04c8e70_o_edit_2.jpg",
+        "relative_caption": "Delete the skier that is located behind the other skier",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "7222841158_f12d8e39e9_o.jpg",
+        "target_image": "7222841158_f12d8e39e9_o_edit_1.jpg",
+        "relative_caption": "Extract a carriage",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "7222841158_f12d8e39e9_o.jpg",
+        "target_image": "7222841158_f12d8e39e9_o_edit_2.jpg",
+        "relative_caption": "Remove a us flag",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "8320708182_e2e5586a90_o.jpg",
+        "target_image": "8320708182_e2e5586a90_o_edit_1.jpg",
+        "relative_caption": "Discard the left donut",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "11671154134_dc6583db07_o.jpg",
+        "target_image": "11671154134_dc6583db07_o_edit_1.jpg",
+        "relative_caption": "Get rid of the top object",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "16578464617_df1ac5e167_o.jpg",
+        "target_image": "16578464617_df1ac5e167_o_edit_2.jpg",
+        "relative_caption": "Remove the object located beneath the monkey, which serves as its platform ",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "301456293_ffc99ac489_o.jpg",
+        "target_image": "301456293_ffc99ac489_o_edit_2.jpg",
+        "relative_caption": "Clear the animal at the bottom",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "419350391_14a347fb7b_o.jpg",
+        "target_image": "419350391_14a347fb7b_o_edit_1.jpg",
+        "relative_caption": "Remove a bird that is flying lower, closer to the surface of the water",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "6081009992_40c7cfd7e2_o.jpg",
+        "target_image": "6081009992_40c7cfd7e2_o_edit_1.jpg",
+        "relative_caption": "Eliminate the bigger bison",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3635119875_a4a248a797_o.jpg",
+        "target_image": "3635119875_a4a248a797_o_edit_2.jpg",
+        "relative_caption": "Detach the right box",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "1429766138_c12e7c8e93_o.jpg",
+        "target_image": "1429766138_c12e7c8e93_o_edit_1.jpg",
+        "relative_caption": "Withdraw a printed or written representation of musical notes and instructions used for guiding performances would be absent.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "12730847043_1b2e220c9f_o.jpg",
+        "target_image": "12730847043_1b2e220c9f_o_edit_2.jpg",
+        "relative_caption": "Clear the orange one",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3467338552_58dc427cd4_o.jpg",
+        "target_image": "3467338552_58dc427cd4_o_edit_3.jpg",
+        "relative_caption": "Extract utensils with a handle and a round or oval bowl-shaped end, used for scooping or stirring liquids or soft foods.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "7139960799_a70a84d7df_o.jpg",
+        "target_image": "7139960799_a70a84d7df_o_edit_2.jpg",
+        "relative_caption": "Omit the bottom aircraft",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "15000015148_f7644c08ca_o.jpg",
+        "target_image": "15000015148_f7644c08ca_o_edit_3.jpg",
+        "relative_caption": "Remove the red bottle",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "173598947_13c299d255_o.jpg",
+        "target_image": "173598947_13c299d255_o_edit_1.jpg",
+        "relative_caption": "Get rid of the top object",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "21447569378_e5993b6018_o.jpg",
+        "target_image": "21447569378_e5993b6018_o_edit_1.jpg",
+        "relative_caption": "Remove a left one",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3467338552_58dc427cd4_o.jpg",
+        "target_image": "3467338552_58dc427cd4_o_edit_2.jpg",
+        "relative_caption": "Discard a knife.",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "7731291642_414e0eaa78_o.jpg",
+        "target_image": "7731291642_414e0eaa78_o_edit_1.jpg",
+        "relative_caption": "Omit a small structure designed to make phone calls, often equipped with a coin-operated or public telephone device.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "5208130749_6dd62e75d9_o.jpg",
+        "target_image": "5208130749_6dd62e75d9_o_edit_1.jpg",
+        "relative_caption": "Withdraw the bird that is on the hanging bag, positioned higher up",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3189590354_d93e3f4d24_o.jpg",
+        "target_image": "3189590354_d93e3f4d24_o_edit_2.jpg",
+        "relative_caption": "Detach the animal staring the camera with wide open eyes and closed mouth",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3800981842_20de82d3c4_o.jpg",
+        "target_image": "3800981842_20de82d3c4_o_edit_1.jpg",
+        "relative_caption": "Withdraw a large, colorful, inflatable structure filled with hot air, attached to a basket that carries passengers, designed for floating and traveling through the air.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "11285673_cb5e242171_o.jpg",
+        "target_image": "11285673_cb5e242171_o_edit_2.jpg",
+        "relative_caption": "Without a right cup from the image",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "1377753898_b6b5a8f9d3_o.jpg",
+        "target_image": "1377753898_b6b5a8f9d3_o_edit_1.jpg",
+        "relative_caption": "Omit the one who is chased by other animal",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "107705750_4447689a3a_o.jpg",
+        "target_image": "107705750_4447689a3a_o_edit_2.jpg",
+        "relative_caption": "Remove the container used for holding and drinking liquids.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "16689620466_88781c1e41_o.jpg",
+        "target_image": "16689620466_88781c1e41_o_edit_2.jpg",
+        "relative_caption": "Get rid of the brown fruit",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "12497314793_60de88be8b_o.jpg",
+        "target_image": "12497314793_60de88be8b_o_edit_2.jpg",
+        "relative_caption": "Extract a black one",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "747195586_45a6663fba_o.jpg",
+        "target_image": "747195586_45a6663fba_o_edit_2.jpg",
+        "relative_caption": "Withdraw a right one",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "342753247_57b7844655_o.jpg",
+        "target_image": "342753247_57b7844655_o_edit_1.jpg",
+        "relative_caption": "Remove the alarm clock",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "5017871533_d0730e19f2_o.jpg",
+        "target_image": "5017871533_d0730e19f2_o_edit_1.jpg",
+        "relative_caption": "Delete the weapon at the top",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "21382763650_5f545bf75a_o.jpg",
+        "target_image": "21382763650_5f545bf75a_o_edit_2.jpg",
+        "relative_caption": "Remove a pencake at the bottom",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4973040389_b710202428_o.jpg",
+        "target_image": "4973040389_b710202428_o_edit_2.jpg",
+        "relative_caption": "Remove the right animal",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "14642699249_92b992d0d3_o.jpg",
+        "target_image": "14642699249_92b992d0d3_o_edit_5.jpg",
+        "relative_caption": "Interchange the handheld device used to operate and guide the drone during flight with a map",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4105506924_9ae4758416_o.jpg",
+        "target_image": "4105506924_9ae4758416_o_edit_1.jpg",
+        "relative_caption": "Get rid of the person who tries to hit the ball with a head",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "8173482551_e0dfbd7899_o.jpg",
+        "target_image": "8173482551_e0dfbd7899_o_edit_1.jpg",
+        "relative_caption": "Erase a handheld tool or weapon with a sharp blade, used for cutting, slicing, or stabbing, commonly made of metal and paired with a handle.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2021233703_4a56a5d7ef_o.jpg",
+        "target_image": "2021233703_4a56a5d7ef_o_edit_2.jpg",
+        "relative_caption": "Exclude a taller object",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "16552827968_0e61f7200e_o.jpg",
+        "target_image": "16552827968_0e61f7200e_o_edit_2.jpg",
+        "relative_caption": "Remove the switch.",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "1664364190_60a299adaa_o.jpg",
+        "target_image": "1664364190_60a299adaa_o_edit_1.jpg",
+        "relative_caption": "Remove the neckless",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "318026910_159a1e30f0_o.jpg",
+        "target_image": "318026910_159a1e30f0_o_edit_1.jpg",
+        "relative_caption": "Remove the animal that is positioned closer to the camera",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3196011358_3ef288dab5_o.jpg",
+        "target_image": "3196011358_3ef288dab5_o_edit_2.jpg",
+        "relative_caption": "Remove the smartphone.",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "8163424934_c31190ca1a_o.jpg",
+        "target_image": "8163424934_c31190ca1a_o_edit_1.jpg",
+        "relative_caption": "Erase a beverage made by fermenting the juice of grapes",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "15202858944_9d55d0e453_o.jpg",
+        "target_image": "15202858944_9d55d0e453_o_edit_1.jpg",
+        "relative_caption": "Discard the left crab",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2199050997_70181841df_o.jpg",
+        "target_image": "2199050997_70181841df_o_edit_2.jpg",
+        "relative_caption": "Remove the animal at the bottom from the two",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "1345616825_a83b752232_o.jpg",
+        "target_image": "1345616825_a83b752232_o_edit_3.jpg",
+        "relative_caption": "Remove the container used to hold food or water for a pet.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2462285958_f2e4222296_o.jpg",
+        "target_image": "2462285958_f2e4222296_o_edit_1.jpg",
+        "relative_caption": "Withdraw a cylindrical structure connected to a water supply system, equipped with valves and outlets, used by firefighters to access water quickly in case of a fire emergency",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "14818113246_1098f13ced_o.jpg",
+        "target_image": "14818113246_1098f13ced_o_edit_2.jpg",
+        "relative_caption": "Remove the ink-based writing tools.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3953466378_3706c60ab0_o.jpg",
+        "target_image": "3953466378_3706c60ab0_o_edit_1.jpg",
+        "relative_caption": "Omit a top bread from the image, leaving the bottom one",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "8163424934_c31190ca1a_o.jpg",
+        "target_image": "8163424934_c31190ca1a_o_edit_1.jpg",
+        "relative_caption": "Remove a wine",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "9353514794_54203677f4_o.jpg",
+        "target_image": "9353514794_54203677f4_o_edit_2.jpg",
+        "relative_caption": "Remove a wolf that is standing upright",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3241320709_82c37830ea_o.jpg",
+        "target_image": "3241320709_82c37830ea_o_edit_1.jpg",
+        "relative_caption": "Exclude the left piece",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4489441347_e3619bc850_o.jpg",
+        "target_image": "4489441347_e3619bc850_o_edit_2.jpg",
+        "relative_caption": "Detach the blue object",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "11671154134_dc6583db07_o.jpg",
+        "target_image": "11671154134_dc6583db07_o_edit_2.jpg",
+        "relative_caption": "Clear the bottom object",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "7441147580_09b1d27ba5_o.jpg",
+        "target_image": "7441147580_09b1d27ba5_o_edit_1.jpg",
+        "relative_caption": "Discard the larger one",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4983563791_e98ac58222_o.jpg",
+        "target_image": "4983563791_e98ac58222_o_edit_1.jpg",
+        "relative_caption": "Clear the bigger animal",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "880066738_75f182b276_o.jpg",
+        "target_image": "880066738_75f182b276_o_edit_1.jpg",
+        "relative_caption": "Erase the top one",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3196011358_3ef288dab5_o.jpg",
+        "target_image": "3196011358_3ef288dab5_o_edit_2.jpg",
+        "relative_caption": "Remove the handheld device with a touchscreen, used for communication, media, and apps.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "1435886653_b9e31561db_o.jpg",
+        "target_image": "1435886653_b9e31561db_o_edit_2.jpg",
+        "relative_caption": "Remove the right animal",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "1435886653_b9e31561db_o.jpg",
+        "target_image": "1435886653_b9e31561db_o_edit_1.jpg",
+        "relative_caption": "Eliminate the left animal",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3564158884_899c5676e2_o.jpg",
+        "target_image": "3564158884_899c5676e2_o_edit_1.jpg",
+        "relative_caption": "Discard the left giraffe",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4947490718_ffcb286033_o.jpg",
+        "target_image": "4947490718_ffcb286033_o_edit_1.jpg",
+        "relative_caption": "Remove a brown cow",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "18774225708_3937d9d417_o.jpg",
+        "target_image": "18774225708_3937d9d417_o_edit_2.jpg",
+        "relative_caption": "Exclude a smartphone",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2462285958_f2e4222296_o.jpg",
+        "target_image": "2462285958_f2e4222296_o_edit_2.jpg",
+        "relative_caption": "Delete a cactus",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "303152843_1f9ea8f87e_o.jpg",
+        "target_image": "303152843_1f9ea8f87e_o_edit_1.jpg",
+        "relative_caption": "Eliminate the left animal",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "8300262512_82d8dbb8b1_o.jpg",
+        "target_image": "8300262512_82d8dbb8b1_o_edit_2.jpg",
+        "relative_caption": "Withdraw the smaller one",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2021233703_4a56a5d7ef_o.jpg",
+        "target_image": "2021233703_4a56a5d7ef_o_edit_1.jpg",
+        "relative_caption": "Discard a shorter object",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "1803123947_ba6b3bb875_o.jpg",
+        "target_image": "1803123947_ba6b3bb875_o_edit_1.jpg",
+        "relative_caption": "Discard a bigger one",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "215155186_5c4ce4fbfc_o.jpg",
+        "target_image": "215155186_5c4ce4fbfc_o_edit_1.jpg",
+        "relative_caption": "Eliminate the left animal",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3112739384_e026bc5d04_o.jpg",
+        "target_image": "3112739384_e026bc5d04_o_edit_2.jpg",
+        "relative_caption": "Clear the bottom object",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "14642699249_92b992d0d3_o.jpg",
+        "target_image": "14642699249_92b992d0d3_o_edit_2.jpg",
+        "relative_caption": "Remove  the handheld device used to operate and guide the drone during flight.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "8568929410_7743461956_o.jpg",
+        "target_image": "8568929410_7743461956_o_edit_1.jpg",
+        "relative_caption": "Detach the object at the top",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "13377224523_8c2b3ba80d_o.jpg",
+        "target_image": "13377224523_8c2b3ba80d_o_edit_2.jpg",
+        "relative_caption": "Omit a swan that is calmly floating on the water with its neck extended upward and its head raised",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4257593897_398c8205f3_o.jpg",
+        "target_image": "4257593897_398c8205f3_o_edit_2.jpg",
+        "relative_caption": "Delete the object at the bottom",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "83986167_aa2a65a73f_o.jpg",
+        "target_image": "83986167_aa2a65a73f_o_edit_2.jpg",
+        "relative_caption": "Erase a white dog",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2501055111_cb40330426_o.jpg",
+        "target_image": "2501055111_cb40330426_o_edit_1.jpg",
+        "relative_caption": "Clear the brown one",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "7944267410_c4cace3860_o.jpg",
+        "target_image": "7944267410_c4cace3860_o_edit_1.jpg",
+        "relative_caption": "Clear the taller knife",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3189590354_d93e3f4d24_o.jpg",
+        "target_image": "3189590354_d93e3f4d24_o_edit_1.jpg",
+        "relative_caption": "Withdraw the animal whose eyes are closed, and its tongue is visible.",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "139994906_b5ea95adab_o.jpg",
+        "target_image": "139994906_b5ea95adab_o_edit_1.jpg",
+        "relative_caption": "Eliminate the left animal",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2240020153_40f4e08d06_o.jpg",
+        "target_image": "2240020153_40f4e08d06_o_edit_2.jpg",
+        "relative_caption": "Omit the pumpkin that has a more simpler and calmer design",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "12162135165_b630795f71_o.jpg",
+        "target_image": "12162135165_b630795f71_o_edit_2.jpg",
+        "relative_caption": "Discard a white one",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "5429182029_848fd0de89_o.jpg",
+        "target_image": "5429182029_848fd0de89_o_edit_2.jpg",
+        "relative_caption": "Delete the smaller object",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "173598947_13c299d255_o.jpg",
+        "target_image": "173598947_13c299d255_o_edit_5.jpg",
+        "relative_caption": "Modify the bottom object into a construction",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3633202099_ec23d3db0d_o.jpg",
+        "target_image": "3633202099_ec23d3db0d_o_edit_1.jpg",
+        "relative_caption": "Delete the dog that is lying down on the grass in a relaxed posture",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "6940046964_72ee4b90bb_o.jpg",
+        "target_image": "6940046964_72ee4b90bb_o_edit_1.jpg",
+        "relative_caption": "Omit the gold coin",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "8190908088_2aaaacd44d_o.jpg",
+        "target_image": "8190908088_2aaaacd44d_o_edit_1.jpg",
+        "relative_caption": "Delete the longer object",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3633202099_ec23d3db0d_o.jpg",
+        "target_image": "3633202099_ec23d3db0d_o_edit_2.jpg",
+        "relative_caption": "Delete the dog that is sitting upright",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3474202060_725151d366_o.jpg",
+        "target_image": "3474202060_725151d366_o_edit_4.jpg",
+        "relative_caption": "Swap the top object for a stop sign",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3120458646_0585b01f3d_o.jpg",
+        "target_image": "3120458646_0585b01f3d_o_edit_2.jpg",
+        "relative_caption": "Withdraw the right bread",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "6081009992_40c7cfd7e2_o.jpg",
+        "target_image": "6081009992_40c7cfd7e2_o_edit_2.jpg",
+        "relative_caption": "Withdraw the smaller one",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3120458646_0585b01f3d_o.jpg",
+        "target_image": "3120458646_0585b01f3d_o_edit_1.jpg",
+        "relative_caption": "Eliminate the left bread",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "15982003555_778e5124b6_o.jpg",
+        "target_image": "15982003555_778e5124b6_o_edit_1.jpg",
+        "relative_caption": "Clear the orange one",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "7018963371_269427c74b_o.jpg",
+        "target_image": "7018963371_269427c74b_o_edit_1.jpg",
+        "relative_caption": "Remove a rectangular container with printed text and images, used to describe and display the contents it holds, often for marketing or informational purposes.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "8173482551_e0dfbd7899_o.jpg",
+        "target_image": "8173482551_e0dfbd7899_o_edit_1.jpg",
+        "relative_caption": "Eliminate a knife",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "521907607_acea1d92ca_o.jpg",
+        "target_image": "521907607_acea1d92ca_o_edit_1.jpg",
+        "relative_caption": "Remove a left one",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4944747240_34a7715704_o.jpg",
+        "target_image": "4944747240_34a7715704_o_edit_1.jpg",
+        "relative_caption": "Detach a bear that is walking on a rock ledge",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "342753247_57b7844655_o.jpg",
+        "target_image": "342753247_57b7844655_o_edit_2.jpg",
+        "relative_caption": "Remove the clock that is designed to be worn on the wrist.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "342019265_7b916a35d1_o.jpg",
+        "target_image": "342019265_7b916a35d1_o_edit_1.jpg",
+        "relative_caption": "Clear the bigger bird",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "15796819179_18daa4aa5a_o.jpg",
+        "target_image": "15796819179_18daa4aa5a_o_edit_2.jpg",
+        "relative_caption": "Discard the right one",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "21382763650_5f545bf75a_o.jpg",
+        "target_image": "21382763650_5f545bf75a_o_edit_1.jpg",
+        "relative_caption": "Remove a pencake at the top",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "15775095916_0e7830e3f0_o.jpg",
+        "target_image": "15775095916_0e7830e3f0_o_edit_1.jpg",
+        "relative_caption": "Detach the people and aircraft located at the top",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3327552902_be45b31796_o.jpg",
+        "target_image": "3327552902_be45b31796_o_edit_1.jpg",
+        "relative_caption": "Erase the top animal",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2911211501_8491a7c217_o.jpg",
+        "target_image": "2911211501_8491a7c217_o_edit_2.jpg",
+        "relative_caption": "Discard the right one",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "18774225708_3937d9d417_o.jpg",
+        "target_image": "18774225708_3937d9d417_o_edit_1.jpg",
+        "relative_caption": "Clear a mouse",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2695113919_ce982fa46b_o.jpg",
+        "target_image": "2695113919_ce982fa46b_o_edit_1.jpg",
+        "relative_caption": "Detach the larger animal",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "1825416129_7974fbccb1_o.jpg",
+        "target_image": "1825416129_7974fbccb1_o_edit_2.jpg",
+        "relative_caption": "Discard containers made of fabric, leather, or other materials, designed for carrying personal belongings or items",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3800981842_20de82d3c4_o.jpg",
+        "target_image": "3800981842_20de82d3c4_o_edit_1.jpg",
+        "relative_caption": "Exclude a hot air ballon",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "7222841158_f12d8e39e9_o.jpg",
+        "target_image": "7222841158_f12d8e39e9_o_edit_2.jpg",
+        "relative_caption": "Get rid of a rectangular piece of fabric with specific colors and patterns representing a country, often displayed on a pole to symbolize national identity.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4972066783_bf8ce9fd4e_o.jpg",
+        "target_image": "4972066783_bf8ce9fd4e_o_edit_1.jpg",
+        "relative_caption": "Detach the vegetable at the top",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "12215774463_6db4d55c25_o.jpg",
+        "target_image": "12215774463_6db4d55c25_o_edit_2.jpg",
+        "relative_caption": "Discard the bag that is located behind the other bag",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2747973415_ea92f80354_o.jpg",
+        "target_image": "2747973415_ea92f80354_o_edit_1.jpg",
+        "relative_caption": "Withdraw the person who rides a horse",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4011544282_fd643cf07f_o.jpg",
+        "target_image": "4011544282_fd643cf07f_o_edit_2.jpg",
+        "relative_caption": "Get rid of the right object",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3467338552_58dc427cd4_o.jpg",
+        "target_image": "3467338552_58dc427cd4_o_edit_1.jpg",
+        "relative_caption": "Eliminate a utensil with a handle and several prongs, used for spearing, holding, or lifting food.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4187972921_f95a0fb57c_o.jpg",
+        "target_image": "4187972921_f95a0fb57c_o_edit_1.jpg",
+        "relative_caption": "Discard the left object",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "107705750_4447689a3a_o.jpg",
+        "target_image": "107705750_4447689a3a_o_edit_1.jpg",
+        "relative_caption": "Remove the guitar.",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4967513438_8e460f6633_o.jpg",
+        "target_image": "4967513438_8e460f6633_o_edit_1.jpg",
+        "relative_caption": "Detach the larger animal",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "8255448455_4e4689dd56_o.jpg",
+        "target_image": "8255448455_4e4689dd56_o_edit_2.jpg",
+        "relative_caption": "Withdraw the smaller cup",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "14663777252_59877a645a_o.jpg",
+        "target_image": "14663777252_59877a645a_o_edit_2.jpg",
+        "relative_caption": "Delete a bird that is calmly floating on the water, showing no active movement",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "1795867315_f1b4f239f8_o.jpg",
+        "target_image": "1795867315_f1b4f239f8_o_edit_7.jpg",
+        "relative_caption": "Erase other fruits except a red one",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "1664364190_60a299adaa_o.jpg",
+        "target_image": "1664364190_60a299adaa_o_edit_1.jpg",
+        "relative_caption": "Remove the accessory around the dog's neck that enhances its appearance.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "8383103999_20c92e684b_o.jpg",
+        "target_image": "8383103999_20c92e684b_o_edit_2.jpg",
+        "relative_caption": "Eliminate the black one",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2911211501_8491a7c217_o.jpg",
+        "target_image": "2911211501_8491a7c217_o_edit_1.jpg",
+        "relative_caption": "Extract the left one",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "1429766138_c12e7c8e93_o.jpg",
+        "target_image": "1429766138_c12e7c8e93_o_edit_2.jpg",
+        "relative_caption": "Discard a large musical instrument with a keyboard, strings, and hammers, where pressing the keys causes the hammers to strike the strings, producing sound.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "154893862_73a44c7c0e_o.jpg",
+        "target_image": "154893862_73a44c7c0e_o_edit_1.jpg",
+        "relative_caption": "Clear a plane at the top part of the image",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "11032746844_f8c0bf9e31_o.jpg",
+        "target_image": "11032746844_f8c0bf9e31_o_edit_2.jpg",
+        "relative_caption": "Eliminate an animal that is positioned further away and slightly out of focus",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "303152843_1f9ea8f87e_o.jpg",
+        "target_image": "303152843_1f9ea8f87e_o_edit_2.jpg",
+        "relative_caption": "Remove the right animal",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4714887021_9f3da53271_o.jpg",
+        "target_image": "4714887021_9f3da53271_o_edit_3.jpg",
+        "relative_caption": "Extract two chickens that have same color",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "21049166654_04425e8a22_o.jpg",
+        "target_image": "21049166654_04425e8a22_o_edit_1.jpg",
+        "relative_caption": "Remove the component that allows control over electrical appliances by toggling up or down.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3221646257_35822a6e82_o.jpg",
+        "target_image": "3221646257_35822a6e82_o_edit_2.jpg",
+        "relative_caption": "Delete a metallic bowl",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "14738708728_00f1ccf1c3_o.jpg",
+        "target_image": "14738708728_00f1ccf1c3_o_edit_1.jpg",
+        "relative_caption": "Discard the left object",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "126255670_87345b7e66_o.jpg",
+        "target_image": "126255670_87345b7e66_o_edit_1.jpg",
+        "relative_caption": "Exclude the light brown animal",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "129832125_044a720855_o.jpg",
+        "target_image": "129832125_044a720855_o_edit_1.jpg",
+        "relative_caption": "Discard a bird that is standing upright",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "6832468225_4f00449d26_o.jpg",
+        "target_image": "6832468225_4f00449d26_o_edit_1.jpg",
+        "relative_caption": "Without a blue one",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "18582844199_b8e18ce0df_o.jpg",
+        "target_image": "18582844199_b8e18ce0df_o_edit_1.jpg",
+        "relative_caption": "Eliminate the left animal",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "8113981728_48f9cf284b_o.jpg",
+        "target_image": "8113981728_48f9cf284b_o_edit_1.jpg",
+        "relative_caption": "Remove a handheld device designed to capture sound and convert it into an electrical signal for amplification or recording purposes.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "1345616825_a83b752232_o.jpg",
+        "target_image": "1345616825_a83b752232_o_edit_2.jpg",
+        "relative_caption": "Remove the object shaped like a treat, typically associated with dogs.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4530783457_c61d6daf27_o.jpg",
+        "target_image": "4530783457_c61d6daf27_o_edit_1.jpg",
+        "relative_caption": "Erase the person inside the white carrier",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "16578464617_df1ac5e167_o.jpg",
+        "target_image": "16578464617_df1ac5e167_o_edit_3.jpg",
+        "relative_caption": "Remove a red car and a monkey",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "8716133488_9238ed098a_o.jpg",
+        "target_image": "8716133488_9238ed098a_o_edit_2.jpg",
+        "relative_caption": "Remove the telephone",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "8006948020_cb5d41e426_o.jpg",
+        "target_image": "8006948020_cb5d41e426_o_edit_1.jpg",
+        "relative_caption": "Delete the aircraft at the top",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "8730346172_fbe5cdbd1b_o.jpg",
+        "target_image": "8730346172_fbe5cdbd1b_o_edit_1.jpg",
+        "relative_caption": "Detach the larger animal",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "15601670526_fe0049c84d_o.jpg",
+        "target_image": "15601670526_fe0049c84d_o_edit_1.jpg",
+        "relative_caption": "Discard a dog that is showing aggression with wide eyes and an open mouth",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "18774225708_3937d9d417_o.jpg",
+        "target_image": "18774225708_3937d9d417_o_edit_1.jpg",
+        "relative_caption": "Eliminate the handheld input device with a glowing scroll mechanism, designed for controlling on-screen actions",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4518792265_88814d3a5f_o.jpg",
+        "target_image": "4518792265_88814d3a5f_o_edit_1.jpg",
+        "relative_caption": "Erase the animal that is actively sniffing or searching for something near the rocks. ",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "11409661743_0a7a3d5059_o.jpg",
+        "target_image": "11409661743_0a7a3d5059_o_edit_2.jpg",
+        "relative_caption": "Remove the smaller device",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "17281921982_c811578eab_o.jpg",
+        "target_image": "17281921982_c811578eab_o_edit_2.jpg",
+        "relative_caption": "Extract the pink and gray bird",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "5731813537_7a3f8f88d8_o.jpg",
+        "target_image": "5731813537_7a3f8f88d8_o_edit_1.jpg",
+        "relative_caption": "Eliminate the skateboarder that is positioned ahead",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4111539786_aa6640c72c_o.jpg",
+        "target_image": "4111539786_aa6640c72c_o_edit_2.jpg",
+        "relative_caption": "Remove the right bird",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4233793154_e6301601ba_o.jpg",
+        "target_image": "4233793154_e6301601ba_o_edit_2.jpg",
+        "relative_caption": "Get rid of the right clock",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "6433689_90a600eeae_o.jpg",
+        "target_image": "6433689_90a600eeae_o_edit_1.jpg",
+        "relative_caption": "Clear the left object from the image",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "15084513950_373bf5dbfd_o.jpg",
+        "target_image": "15084513950_373bf5dbfd_o_edit_2.jpg",
+        "relative_caption": "Delete a container designed for steeping and pouring hot beverages",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3231048955_c5c15cfc74_o.jpg",
+        "target_image": "3231048955_c5c15cfc74_o_edit_2.jpg",
+        "relative_caption": "Remove the right bird",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "47761992_5cb5707d02_o.jpg",
+        "target_image": "47761992_5cb5707d02_o_edit_1.jpg",
+        "relative_caption": "Clear the meerkat at the top",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "6832468225_4f00449d26_o.jpg",
+        "target_image": "6832468225_4f00449d26_o_edit_2.jpg",
+        "relative_caption": "Clear a red one",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4714887021_9f3da53271_o.jpg",
+        "target_image": "4714887021_9f3da53271_o_edit_2.jpg",
+        "relative_caption": "Remove one of the two brown chickens",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "1377753898_b6b5a8f9d3_o.jpg",
+        "target_image": "1377753898_b6b5a8f9d3_o_edit_2.jpg",
+        "relative_caption": "Remove the one who is actively chasing",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "13444929493_0196f98727_o.jpg",
+        "target_image": "13444929493_0196f98727_o_edit_1.jpg",
+        "relative_caption": "Remove the smartphone.",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3634015608_bf2e276710_o.jpg",
+        "target_image": "3634015608_bf2e276710_o_edit_2.jpg",
+        "relative_caption": "Clear the right fruit",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "8383103999_20c92e684b_o.jpg",
+        "target_image": "8383103999_20c92e684b_o_edit_1.jpg",
+        "relative_caption": "Detach the white one",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4857389063_5ea27080bd_o.jpg",
+        "target_image": "4857389063_5ea27080bd_o_edit_2.jpg",
+        "relative_caption": "Get rid of an orange dice",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3221956035_6668d5848f_o.jpg",
+        "target_image": "3221956035_6668d5848f_o_edit_1.jpg",
+        "relative_caption": "Erase a mirror",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "5416814311_4bba0a0c30_o.jpg",
+        "target_image": "5416814311_4bba0a0c30_o_edit_1.jpg",
+        "relative_caption": "Discard the fighter jet",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "529733791_236179fdc9_o.jpg",
+        "target_image": "529733791_236179fdc9_o_edit_2.jpg",
+        "relative_caption": "Get rid of the green box",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2515435519_2510b1463e_o.jpg",
+        "target_image": "2515435519_2510b1463e_o_edit_1.jpg",
+        "relative_caption": "Delete a plane that is ahead of the other one",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "6821613087_af6f14453e_o.jpg",
+        "target_image": "6821613087_af6f14453e_o_edit_1.jpg",
+        "relative_caption": "Clear a bird that is more active, with its mouth open wide",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "6536488473_846f85fa6d_o.jpg",
+        "target_image": "6536488473_846f85fa6d_o_edit_2.jpg",
+        "relative_caption": "Erase the player that is is in an aggressive defensive role, actively trying to stop",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2102457195_0f0093a4f7_o.jpg",
+        "target_image": "2102457195_0f0093a4f7_o_edit_1.jpg",
+        "relative_caption": "Extract a scarf",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2814860138_d89eb89e76_o.jpg",
+        "target_image": "2814860138_d89eb89e76_o_edit_2.jpg",
+        "relative_caption": "Detach the white one",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3221646257_35822a6e82_o.jpg",
+        "target_image": "3221646257_35822a6e82_o_edit_2.jpg",
+        "relative_caption": "Exclude a shallow, round container made of metal, typically used for holding liquids or as a decorative or functional dish",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2102457195_0f0093a4f7_o.jpg",
+        "target_image": "2102457195_0f0093a4f7_o_edit_2.jpg",
+        "relative_caption": "Withdraw the soft-brimmed hat with an indented crown",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "5278697924_7565672823_o.jpg",
+        "target_image": "5278697924_7565672823_o_edit_1.jpg",
+        "relative_caption": "Remove the left device",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "15851911125_a35b3009d1_o.jpg",
+        "target_image": "15851911125_a35b3009d1_o_edit_2.jpg",
+        "relative_caption": "Clear the orange one",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "6372707471_23fe613331_o.jpg",
+        "target_image": "6372707471_23fe613331_o_edit_1.jpg",
+        "relative_caption": "Delete the person who tries to hit the ball",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "5653242957_ee17f662a2_o.jpg",
+        "target_image": "5653242957_ee17f662a2_o_edit_1.jpg",
+        "relative_caption": "Exclude the animal that is leaning its head toward the left lamb, as if nuzzling or gently nudging it.",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "16803136792_752d10882c_o.jpg",
+        "target_image": "16803136792_752d10882c_o_edit_1.jpg",
+        "relative_caption": "Get rid of the white vegetables",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "13377224523_8c2b3ba80d_o.jpg",
+        "target_image": "13377224523_8c2b3ba80d_o_edit_1.jpg",
+        "relative_caption": "Delete a swan that has the curved neck which appears to be interacting with the water",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "12215774463_6db4d55c25_o.jpg",
+        "target_image": "12215774463_6db4d55c25_o_edit_1.jpg",
+        "relative_caption": "Discard the bag that is in front of the other bag",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "1345616825_a83b752232_o.jpg",
+        "target_image": "1345616825_a83b752232_o_edit_2.jpg",
+        "relative_caption": "Remove the dog bone.",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2093474520_aaa7041e0a_o.jpg",
+        "target_image": "2093474520_aaa7041e0a_o_edit_2.jpg",
+        "relative_caption": "Omit the person outside the car",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "16107026269_c339a55760_o.jpg",
+        "target_image": "16107026269_c339a55760_o_edit_1.jpg",
+        "relative_caption": "Delete the longer object",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "8255448455_4e4689dd56_o.jpg",
+        "target_image": "8255448455_4e4689dd56_o_edit_1.jpg",
+        "relative_caption": "Extract the larger cup",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2102457195_0f0093a4f7_o.jpg",
+        "target_image": "2102457195_0f0093a4f7_o_edit_1.jpg",
+        "relative_caption": "Exclude the long piece of fabric worn around the neck for warmth or fashion  ",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "5604175375_1745e96f25_o.jpg",
+        "target_image": "5604175375_1745e96f25_o_edit_2.jpg",
+        "relative_caption": "Clear the animal at the bottom",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "17257084598_5746730698_o.jpg",
+        "target_image": "17257084598_5746730698_o_edit_2.jpg",
+        "relative_caption": "Without a dog",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4754217517_c6822bdf5d_o.jpg",
+        "target_image": "4754217517_c6822bdf5d_o_edit_2.jpg",
+        "relative_caption": "Detach the right camera",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3957332524_b6c5460f5b_o.jpg",
+        "target_image": "3957332524_b6c5460f5b_o_edit_1.jpg",
+        "relative_caption": "Eliminate the left friut",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "8300262512_82d8dbb8b1_o.jpg",
+        "target_image": "8300262512_82d8dbb8b1_o_edit_1.jpg",
+        "relative_caption": "Discard the larger one",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "8463757093_ca8337f715_o.jpg",
+        "target_image": "8463757093_ca8337f715_o_edit_2.jpg",
+        "relative_caption": "Erase the yellow one",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "11032746844_f8c0bf9e31_o.jpg",
+        "target_image": "11032746844_f8c0bf9e31_o_edit_1.jpg",
+        "relative_caption": "Clear an animal that is positioned closer to the viewer and is more prominently in focus",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "15013294535_674943d7f0_o.jpg",
+        "target_image": "15013294535_674943d7f0_o_edit_2.jpg",
+        "relative_caption": "Exclude a seated fox facing forward, with its head turned to the side.",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3175380_d0a684dfa1_o.jpg",
+        "target_image": "3175380_d0a684dfa1_o_edit_2.jpg",
+        "relative_caption": "Remove the chair",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "5589209883_d4e85eb8c2_o.jpg",
+        "target_image": "5589209883_d4e85eb8c2_o_edit_2.jpg",
+        "relative_caption": "Clear an animal that is positioned on top of the table",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3474202060_725151d366_o.jpg",
+        "target_image": "3474202060_725151d366_o_edit_1.jpg",
+        "relative_caption": "Get rid of the top object",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2213960208_73558aab70_o.jpg",
+        "target_image": "2213960208_73558aab70_o_edit_2.jpg",
+        "relative_caption": "Detach the stationary device used for making and receiving phone calls, typically connected to a fixed line",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "13917318906_9c51002d7a_o.jpg",
+        "target_image": "13917318906_9c51002d7a_o_edit_2.jpg",
+        "relative_caption": "Get rid of the right object",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "2399231874_78481a8e05_o.jpg",
+        "target_image": "2399231874_78481a8e05_o_edit_1.jpg",
+        "relative_caption": "Extract a small enclosed sleeping place for a baby, with high sides to keep the baby safe",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "20440427275_4329d2bf42_o.jpg",
+        "target_image": "20440427275_4329d2bf42_o_edit_1.jpg",
+        "relative_caption": "Detach the white ice cream",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "17257084598_5746730698_o.jpg",
+        "target_image": "17257084598_5746730698_o_edit_3.jpg",
+        "relative_caption": "Remove a bag and a dog",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4857389063_5ea27080bd_o.jpg",
+        "target_image": "4857389063_5ea27080bd_o_edit_3.jpg",
+        "relative_caption": "Withdraw a green dice",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "15965411132_5fd04c8e70_o.jpg",
+        "target_image": "15965411132_5fd04c8e70_o_edit_1.jpg",
+        "relative_caption": "Clear the skier that is ahead of the other skier",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "6243603118_f07a628653_o.jpg",
+        "target_image": "6243603118_f07a628653_o_edit_2.jpg",
+        "relative_caption": "Remove the mouse.",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "15936527456_87cc597046_o.jpg",
+        "target_image": "15936527456_87cc597046_o_edit_1.jpg",
+        "relative_caption": "Omit the taller glass",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "8574607718_4950f0d0d4_o.jpg",
+        "target_image": "8574607718_4950f0d0d4_o_edit_1.jpg",
+        "relative_caption": "Discard the left object",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4042032869_ed5a00beac_o.jpg",
+        "target_image": "4042032869_ed5a00beac_o_edit_1.jpg",
+        "relative_caption": "Extract the black chicken",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "173598947_13c299d255_o.jpg",
+        "target_image": "173598947_13c299d255_o_edit_2.jpg",
+        "relative_caption": "Clear the bottom object",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "6336015146_7a334e983f_o.jpg",
+        "target_image": "6336015146_7a334e983f_o_edit_2.jpg",
+        "relative_caption": "remove the animal that is located behind",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "6372707471_23fe613331_o.jpg",
+        "target_image": "6372707471_23fe613331_o_edit_2.jpg",
+        "relative_caption": "Withdraw the person who is in a defensive stance",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4471217462_08a17391f1_o.jpg",
+        "target_image": "4471217462_08a17391f1_o_edit_1.jpg",
+        "relative_caption": "Remove a plumbing fixture designed for the disposal of human waste, typically featuring a bowl connected to a water system for flushing.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "1770352767_4c7559409c_o.jpg",
+        "target_image": "1770352767_4c7559409c_o_edit_1.jpg",
+        "relative_caption": "Delete the black cat",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "1664364190_60a299adaa_o.jpg",
+        "target_image": "1664364190_60a299adaa_o_edit_2.jpg",
+        "relative_caption": "Remove the decorative greenery that adds a peaceful ambiance to the room.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "16689620466_88781c1e41_o.jpg",
+        "target_image": "16689620466_88781c1e41_o_edit_1.jpg",
+        "relative_caption": "Eliminate the red fruit",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "8456422100_c7743aa45a_o.jpg",
+        "target_image": "8456422100_c7743aa45a_o_edit_2.jpg",
+        "relative_caption": "Get rid of the bottom vehicle",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "7898476144_19608abcca_o.jpg",
+        "target_image": "7898476144_19608abcca_o_edit_2.jpg",
+        "relative_caption": "Withdraw the smaller one",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "526345171_abc4b7f11f_o.jpg",
+        "target_image": "526345171_abc4b7f11f_o_edit_2.jpg",
+        "relative_caption": "Withdraw the smaller one",
+        "composition_type": "size",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3032065490_1050f64c2c_o.jpg",
+        "target_image": "3032065490_1050f64c2c_o_edit_1.jpg",
+        "relative_caption": "Withdraw the deer in the top part of the image",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "9129045473_30f06dd6ca_o.jpg",
+        "target_image": "9129045473_30f06dd6ca_o_edit_2.jpg",
+        "relative_caption": "Erase the lion that is roaring with its mouth wide open, baring its teeth.",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4754217517_c6822bdf5d_o.jpg",
+        "target_image": "4754217517_c6822bdf5d_o_edit_1.jpg",
+        "relative_caption": "Eliminate the left camera",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "1795867315_f1b4f239f8_o.jpg",
+        "target_image": "1795867315_f1b4f239f8_o_edit_3.jpg",
+        "relative_caption": "Eliminate a fruit with red color",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "16525555508_5cd6738a3d_o.jpg",
+        "target_image": "16525555508_5cd6738a3d_o_edit_1.jpg",
+        "relative_caption": "Withdraw the blue one",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "5731813537_7a3f8f88d8_o.jpg",
+        "target_image": "5731813537_7a3f8f88d8_o_edit_2.jpg",
+        "relative_caption": "Omit the skateboarder that is positioned behind, maintaining a following distance",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "6243603118_f07a628653_o.jpg",
+        "target_image": "6243603118_f07a628653_o_edit_1.jpg",
+        "relative_caption": "Remove the keyboard.",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4985782155_9f7cec0e40_o.jpg",
+        "target_image": "4985782155_9f7cec0e40_o_edit_2.jpg",
+        "relative_caption": "Remove the ship",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "7837203538_9d597e2bd1_o.jpg",
+        "target_image": "7837203538_9d597e2bd1_o_edit_2.jpg",
+        "relative_caption": "Delete the can where a red bird is depicted",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "4625020712_93d93dcab6_o.jpg",
+        "target_image": "4625020712_93d93dcab6_o_edit_1.jpg",
+        "relative_caption": "Discard the left object",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "526142652_ac9f162226_o.jpg",
+        "target_image": "526142652_ac9f162226_o_edit_2.jpg",
+        "relative_caption": "Remove the animal behind the fence",
+        "composition_type": "spatial_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "20999566789_c19917e1e5_o.jpg",
+        "target_image": "20999566789_c19917e1e5_o_edit_1.jpg",
+        "relative_caption": "Remove the structure with steps that is used for reaching elevated areas.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "8113981728_48f9cf284b_o.jpg",
+        "target_image": "8113981728_48f9cf284b_o_edit_2.jpg",
+        "relative_caption": "Clear a compact musical instrument with keys arranged in a piano-like layout, featuring built-in electronic sounds and controls for creating and playing various musical tones and rhythms.",
+        "composition_type": "object_reasoning",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3635119875_a4a248a797_o.jpg",
+        "target_image": "3635119875_a4a248a797_o_edit_1.jpg",
+        "relative_caption": "Delete the left box",
+        "composition_type": "left_right",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "7802369038_b4ff260572_o.jpg",
+        "target_image": "7802369038_b4ff260572_o_edit_1.jpg",
+        "relative_caption": "Detach the animal whose mouth is open",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "9353514794_54203677f4_o.jpg",
+        "target_image": "9353514794_54203677f4_o_edit_1.jpg",
+        "relative_caption": "Discard a wolf that is sitted",
+        "composition_type": "action",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "15522648989_fcc32a688d_o.jpg",
+        "target_image": "15522648989_fcc32a688d_o_edit_1.jpg",
+        "relative_caption": "Eliminate the black one",
+        "composition_type": "color",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "8603866360_981c48201b_o.jpg",
+        "target_image": "8603866360_981c48201b_o_edit_2.jpg",
+        "relative_caption": "Erase the food at the bottom",
+        "composition_type": "top_bottom",
+        "condition_type": "remove"
+    },
+    {
+        "reference_image": "3467338552_58dc427cd4_o.jpg",
+        "target_image": "3467338552_58dc427cd4_o_edit_3.jpg",
+        "relative_caption": "Extract spoons",
+        "composition_type": "naive_object",
+        "condition_type": "remove"
+    }
+]

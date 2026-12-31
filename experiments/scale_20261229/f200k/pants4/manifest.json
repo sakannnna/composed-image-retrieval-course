@@ -1,0 +1,50 @@
+{
+ "config": {
+  "name": "pants4",
+  "category": "pants",
+  "shards": [
+   4
+  ],
+  "gallery": null,
+  "exclude": []
+ },
+ "sources": [
+  {
+   "url": "https://huggingface.co/datasets/Marqo/fashion200k/resolve/b9d0e6c9c14337620e442c93f40f7906942fe893/data/data-00004-of-00009.parquet",
+   "sha256": "1587d14f31864d1294192a9cae83de47cab6d0fa3ab8d215da9eecff78e6c9fc"
+  }
+ ],
+ "filtering": {
+  "views": 22403,
+  "excluded_id_or_title": 8905,
+  "repeat_id_or_title": 8791,
+  "duplicate_file": 30,
+  "duplicate_near": 10
+ },
+ "eligible": 4667,
+ "gallery": 4667,
+ "n": 876,
+ "pairs": 438,
+ "kinds": {
+  "color": 742,
+  "cut": 70,
+  "fabric": 58,
+  "print": 6
+ },
+ "pair_support": {
+  "0": 88,
+  "1": 186,
+  "2": 164
+ },
+ "pair_conflict": 105,
+ "pairs_old_frame": 109,
+ "pairs_same_subtype": 274,
+ "files": {
+  "ids": "c1051a9b8bd885e6c490da37fd7d24fd5ab4f7e9f487d6fba3dcaa3b15788a66",
+  "products": "246b21b2de154a3a59248ca9364763c1c58beb7a7df2a880bbc409b9955b1a8b",
+  "queries": "60e07c951e21acedeeae82166894bb9817949d460c38cfb31810833d0299dc92",
+  "labels": "968c2762150c5cd9e63057baeba61ed1101e2ea3abe2fa9e1558696e0931e86b",
+  "quality": "960cf33cd58968339fb924b331bff5950e912edad9b3700a8b3c3a51a7dd5b2e",
+  "dups": "ea2f3c9a6cf838b5f695674449ed740a1ec435ab9aee7525b038bd596e3bb3aa"
+ }
+}

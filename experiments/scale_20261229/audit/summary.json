@@ -1,0 +1,805 @@
+{
+ "galleries": {
+  "old": {
+   "role": "train+dev",
+   "gallery": 5241,
+   "files": 5222,
+   "rgb": 5222,
+   "n": 1851,
+   "products": 2750,
+   "pairs": 1830,
+   "pairs_by_rgb": 1824,
+   "identical_image_questions": 6
+  },
+  "pants": {
+   "role": "eval",
+   "gallery": 3072,
+   "files": 3072,
+   "rgb": 3072,
+   "n": 394,
+   "products": 394,
+   "pairs": 197,
+   "pairs_by_rgb": 197,
+   "identical_image_questions": 0
+  },
+  "dress": {
+   "role": "train",
+   "gallery": 3703,
+   "files": 3703,
+   "rgb": 3703,
+   "n": 1958,
+   "products": 2569,
+   "pairs": 1920,
+   "pairs_by_rgb": 1920,
+   "identical_image_questions": 0
+  },
+  "shirt": {
+   "role": "eval",
+   "gallery": 5998,
+   "files": 5998,
+   "rgb": 5998,
+   "n": 1817,
+   "products": 2797,
+   "pairs": 1800,
+   "pairs_by_rgb": 1800,
+   "identical_image_questions": 0
+  },
+  "top1": {
+   "role": "train",
+   "gallery": 4887,
+   "files": 4887,
+   "rgb": 4887,
+   "n": 1663,
+   "products": 2446,
+   "pairs": 1638,
+   "pairs_by_rgb": 1638,
+   "identical_image_questions": 0
+  },
+  "top2": {
+   "role": "train",
+   "gallery": 4887,
+   "files": 4887,
+   "rgb": 4887,
+   "n": 1655,
+   "products": 2446,
+   "pairs": 1638,
+   "pairs_by_rgb": 1638,
+   "identical_image_questions": 0
+  },
+  "top3": {
+   "role": "train",
+   "gallery": 4886,
+   "files": 4886,
+   "rgb": 4886,
+   "n": 1656,
+   "products": 2444,
+   "pairs": 1635,
+   "pairs_by_rgb": 1635,
+   "identical_image_questions": 0
+  },
+  "auto": {
+   "role": "train",
+   "gallery": 4159,
+   "files": 4159,
+   "rgb": 4159,
+   "n": 680,
+   "products": 680,
+   "pairs": 340,
+   "pairs_by_rgb": 340,
+   "identical_image_questions": 0
+  },
+  "skirts": {
+   "role": "eval",
+   "gallery": 4096,
+   "files": 4096,
+   "rgb": 4096,
+   "n": 580,
+   "products": 580,
+   "pairs": 290,
+   "pairs_by_rgb": 290,
+   "identical_image_questions": 0
+  }
+ },
+ "original_split": {
+  "train": {
+   "all": {
+    "n": 1497,
+    "products": 2225,
+    "rgb": 2218,
+    "pairs": 1483,
+    "unique_ref_text": 1495,
+    "duplicate_input_groups": [
+     [
+      107,
+      406
+     ],
+     [
+      882,
+      1365
+     ]
+    ],
+    "identical_images": [
+     452,
+     1330
+    ]
+   },
+   "effective": {
+    "n": 678,
+    "products": 1151,
+    "rgb": 1148,
+    "pairs": 674,
+    "unique_ref_text": 677,
+    "duplicate_input_groups": [
+     [
+      107,
+      406
+     ]
+    ],
+    "identical_images": [
+     452,
+     1330
+    ]
+   }
+  },
+  "dev": {
+   "all": {
+    "n": 354,
+    "products": 525,
+    "rgb": 519,
+    "pairs": 347,
+    "unique_ref_text": 353,
+    "duplicate_input_groups": [
+     [
+      473,
+      1606
+     ]
+    ],
+    "identical_images": [
+     459,
+     473,
+     717,
+     1606
+    ]
+   },
+   "effective": {
+    "n": 157,
+    "products": 262,
+    "rgb": 257,
+    "pairs": 156,
+    "unique_ref_text": 156,
+    "duplicate_input_groups": [
+     [
+      473,
+      1606
+     ]
+    ],
+    "identical_images": [
+     459,
+     473,
+     717,
+     1606
+    ]
+   }
+  },
+  "endpoint_id_intersection": 0,
+  "endpoint_file_intersection": 0,
+  "endpoint_rgb_intersection": 0,
+  "unordered_pair_intersection": 0,
+  "effective_train_negative_ids_in_all_dev_endpoints": 372,
+  "effective_dev_negative_ids_in_all_train_endpoints": 829,
+  "endpoint_near_pairs": [
+   [
+    "B001QLCLD6",
+    "B001QLCC62"
+   ],
+   [
+    "B0061QILTE",
+    "B0074QH1GO"
+   ],
+   [
+    "B0061QIMZM",
+    "B0074QH1GO"
+   ],
+   [
+    "B004JHNKR0",
+    "B00CBSGXTQ"
+   ],
+   [
+    "B009FV9I08",
+    "B00CVE03BE"
+   ]
+  ]
+ },
+ "cross_gallery": [
+  {
+   "first": "old",
+   "second": "pants",
+   "role_1": "train+dev",
+   "role_2": "eval",
+   "ids": 0,
+   "files": 0,
+   "rgb": 0,
+   "titles": "",
+   "endpoint_ids": 0,
+   "unordered_pairs": 0,
+   "rgb_pairs": 0,
+   "near_pairs": 0,
+   "other_phash_candidates": 0
+  },
+  {
+   "first": "old",
+   "second": "dress",
+   "role_1": "train+dev",
+   "role_2": "train",
+   "ids": 0,
+   "files": 0,
+   "rgb": 0,
+   "titles": "",
+   "endpoint_ids": 0,
+   "unordered_pairs": 0,
+   "rgb_pairs": 0,
+   "near_pairs": 0,
+   "other_phash_candidates": 17
+  },
+  {
+   "first": "old",
+   "second": "shirt",
+   "role_1": "train+dev",
+   "role_2": "eval",
+   "ids": 0,
+   "files": 0,
+   "rgb": 0,
+   "titles": "",
+   "endpoint_ids": 0,
+   "unordered_pairs": 0,
+   "rgb_pairs": 0,
+   "near_pairs": 0,
+   "other_phash_candidates": 635
+  },
+  {
+   "first": "old",
+   "second": "top1",
+   "role_1": "train+dev",
+   "role_2": "train",
+   "ids": 0,
+   "files": 0,
+   "rgb": 0,
+   "titles": "",
+   "endpoint_ids": 0,
+   "unordered_pairs": 0,
+   "rgb_pairs": 0,
+   "near_pairs": 0,
+   "other_phash_candidates": 1144
+  },
+  {
+   "first": "old",
+   "second": "top2",
+   "role_1": "train+dev",
+   "role_2": "train",
+   "ids": 0,
+   "files": 0,
+   "rgb": 0,
+   "titles": "",
+   "endpoint_ids": 0,
+   "unordered_pairs": 0,
+   "rgb_pairs": 0,
+   "near_pairs": 0,
+   "other_phash_candidates": 1169
+  },
+  {
+   "first": "old",
+   "second": "top3",
+   "role_1": "train+dev",
+   "role_2": "train",
+   "ids": 0,
+   "files": 0,
+   "rgb": 0,
+   "titles": "",
+   "endpoint_ids": 0,
+   "unordered_pairs": 0,
+   "rgb_pairs": 0,
+   "near_pairs": 0,
+   "other_phash_candidates": 1196
+  },
+  {
+   "first": "old",
+   "second": "auto",
+   "role_1": "train+dev",
+   "role_2": "train",
+   "ids": 0,
+   "files": 0,
+   "rgb": 0,
+   "titles": "",
+   "endpoint_ids": 0,
+   "unordered_pairs": 0,
+   "rgb_pairs": 0,
+   "near_pairs": 0,
+   "other_phash_candidates": 0
+  },
+  {
+   "first": "old",
+   "second": "skirts",
+   "role_1": "train+dev",
+   "role_2": "eval",
+   "ids": 0,
+   "files": 0,
+   "rgb": 0,
+   "titles": "",
+   "endpoint_ids": 0,
+   "unordered_pairs": 0,
+   "rgb_pairs": 0,
+   "near_pairs": 0,
+   "other_phash_candidates": 0
+  },
+  {
+   "first": "pants",
+   "second": "dress",
+   "role_1": "eval",
+   "role_2": "train",
+   "ids": 0,
+   "files": 0,
+   "rgb": 0,
+   "titles": "",
+   "endpoint_ids": 0,
+   "unordered_pairs": 0,
+   "rgb_pairs": 0,
+   "near_pairs": 0,
+   "other_phash_candidates": 0
+  },
+  {
+   "first": "pants",
+   "second": "shirt",
+   "role_1": "eval",
+   "role_2": "eval",
+   "ids": 0,
+   "files": 0,
+   "rgb": 0,
+   "titles": "",
+   "endpoint_ids": 0,
+   "unordered_pairs": 0,
+   "rgb_pairs": 0,
+   "near_pairs": 0,
+   "other_phash_candidates": 0
+  },
+  {
+   "first": "pants",
+   "second": "top1",
+   "role_1": "eval",
+   "role_2": "train",
+   "ids": 0,
+   "files": 0,
+   "rgb": 0,
+   "titles": "",
+   "endpoint_ids": 0,
+   "unordered_pairs": 0,
+   "rgb_pairs": 0,
+   "near_pairs": 0,
+   "other_phash_candidates": 0
+  },
+  {
+   "first": "pants",
+   "second": "top2",
+   "role_1": "eval",
+   "role_2": "train",
+   "ids": 0,
+   "files": 0,
+   "rgb": 0,
+   "titles": "",
+   "endpoint_ids": 0,
+   "unordered_pairs": 0,
+   "rgb_pairs": 0,
+   "near_pairs": 0,
+   "other_phash_candidates": 1
+  },
+  {
+   "first": "pants",
+   "second": "top3",
+   "role_1": "eval",
+   "role_2": "train",
+   "ids": 0,
+   "files": 0,
+   "rgb": 0,
+   "titles": "",
+   "endpoint_ids": 0,
+   "unordered_pairs": 0,
+   "rgb_pairs": 0,
+   "near_pairs": 0,
+   "other_phash_candidates": 0
+  },
+  {
+   "first": "pants",
+   "second": "auto",
+   "role_1": "eval",
+   "role_2": "train",
+   "ids": 0,
+   "files": 0,
+   "rgb": 0,
+   "titles": 0,
+   "endpoint_ids": 0,
+   "unordered_pairs": 0,
+   "rgb_pairs": 0,
+   "near_pairs": 0,
+   "other_phash_candidates": 0
+  },
+  {
+   "first": "pants",
+   "second": "skirts",
+   "role_1": "eval",
+   "role_2": "eval",
+   "ids": 0,
+   "files": 0,
+   "rgb": 0,
+   "titles": 0,
+   "endpoint_ids": 0,
+   "unordered_pairs": 0,
+   "rgb_pairs": 0,
+   "near_pairs": 0,
+   "other_phash_candidates": 2
+  },
+  {
+   "first": "dress",
+   "second": "shirt",
+   "role_1": "train",
+   "role_2": "eval",
+   "ids": 0,
+   "files": 0,
+   "rgb": 0,
+   "titles": "",
+   "endpoint_ids": 0,
+   "unordered_pairs": 0,
+   "rgb_pairs": 0,
+   "near_pairs": 0,
+   "other_phash_candidates": 8
+  },
+  {
+   "first": "dress",
+   "second": "top1",
+   "role_1": "train",
+   "role_2": "train",
+   "ids": 0,
+   "files": 0,
+   "rgb": 0,
+   "titles": "",
+   "endpoint_ids": 0,
+   "unordered_pairs": 0,
+   "rgb_pairs": 0,
+   "near_pairs": 0,
+   "other_phash_candidates": 17
+  },
+  {
+   "first": "dress",
+   "second": "top2",
+   "role_1": "train",
+   "role_2": "train",
+   "ids": 0,
+   "files": 0,
+   "rgb": 0,
+   "titles": "",
+   "endpoint_ids": 0,
+   "unordered_pairs": 0,
+   "rgb_pairs": 0,
+   "near_pairs": 0,
+   "other_phash_candidates": 13
+  },
+  {
+   "first": "dress",
+   "second": "top3",
+   "role_1": "train",
+   "role_2": "train",
+   "ids": 0,
+   "files": 0,
+   "rgb": 0,
+   "titles": "",
+   "endpoint_ids": 0,
+   "unordered_pairs": 0,
+   "rgb_pairs": 0,
+   "near_pairs": 0,
+   "other_phash_candidates": 22
+  },
+  {
+   "first": "dress",
+   "second": "auto",
+   "role_1": "train",
+   "role_2": "train",
+   "ids": 0,
+   "files": 0,
+   "rgb": 0,
+   "titles": "",
+   "endpoint_ids": 0,
+   "unordered_pairs": 0,
+   "rgb_pairs": 0,
+   "near_pairs": 0,
+   "other_phash_candidates": 0
+  },
+  {
+   "first": "dress",
+   "second": "skirts",
+   "role_1": "train",
+   "role_2": "eval",
+   "ids": 0,
+   "files": 0,
+   "rgb": 0,
+   "titles": "",
+   "endpoint_ids": 0,
+   "unordered_pairs": 0,
+   "rgb_pairs": 0,
+   "near_pairs": 0,
+   "other_phash_candidates": 0
+  },
+  {
+   "first": "shirt",
+   "second": "top1",
+   "role_1": "eval",
+   "role_2": "train",
+   "ids": 0,
+   "files": 0,
+   "rgb": 0,
+   "titles": "",
+   "endpoint_ids": 0,
+   "unordered_pairs": 0,
+   "rgb_pairs": 0,
+   "near_pairs": 0,
+   "other_phash_candidates": 384
+  },
+  {
+   "first": "shirt",
+   "second": "top2",
+   "role_1": "eval",
+   "role_2": "train",
+   "ids": 0,
+   "files": 0,
+   "rgb": 0,
+   "titles": "",
+   "endpoint_ids": 0,
+   "unordered_pairs": 0,
+   "rgb_pairs": 0,
+   "near_pairs": 0,
+   "other_phash_candidates": 555
+  },
+  {
+   "first": "shirt",
+   "second": "top3",
+   "role_1": "eval",
+   "role_2": "train",
+   "ids": 0,
+   "files": 0,
+   "rgb": 0,
+   "titles": "",
+   "endpoint_ids": 0,
+   "unordered_pairs": 0,
+   "rgb_pairs": 0,
+   "near_pairs": 0,
+   "other_phash_candidates": 407
+  },
+  {
+   "first": "shirt",
+   "second": "auto",
+   "role_1": "eval",
+   "role_2": "train",
+   "ids": 0,
+   "files": 0,
+   "rgb": 0,
+   "titles": "",
+   "endpoint_ids": 0,
+   "unordered_pairs": 0,
+   "rgb_pairs": 0,
+   "near_pairs": 0,
+   "other_phash_candidates": 0
+  },
+  {
+   "first": "shirt",
+   "second": "skirts",
+   "role_1": "eval",
+   "role_2": "eval",
+   "ids": 0,
+   "files": 0,
+   "rgb": 0,
+   "titles": "",
+   "endpoint_ids": 0,
+   "unordered_pairs": 0,
+   "rgb_pairs": 0,
+   "near_pairs": 0,
+   "other_phash_candidates": 4
+  },
+  {
+   "first": "top1",
+   "second": "top2",
+   "role_1": "train",
+   "role_2": "train",
+   "ids": 0,
+   "files": 0,
+   "rgb": 0,
+   "titles": "",
+   "endpoint_ids": 0,
+   "unordered_pairs": 0,
+   "rgb_pairs": 0,
+   "near_pairs": 0,
+   "other_phash_candidates": 1058
+  },
+  {
+   "first": "top1",
+   "second": "top3",
+   "role_1": "train",
+   "role_2": "train",
+   "ids": 0,
+   "files": 0,
+   "rgb": 0,
+   "titles": "",
+   "endpoint_ids": 0,
+   "unordered_pairs": 0,
+   "rgb_pairs": 0,
+   "near_pairs": 0,
+   "other_phash_candidates": 1064
+  },
+  {
+   "first": "top1",
+   "second": "auto",
+   "role_1": "train",
+   "role_2": "train",
+   "ids": 0,
+   "files": 0,
+   "rgb": 0,
+   "titles": "",
+   "endpoint_ids": 0,
+   "unordered_pairs": 0,
+   "rgb_pairs": 0,
+   "near_pairs": 0,
+   "other_phash_candidates": 0
+  },
+  {
+   "first": "top1",
+   "second": "skirts",
+   "role_1": "train",
+   "role_2": "eval",
+   "ids": 0,
+   "files": 0,
+   "rgb": 0,
+   "titles": "",
+   "endpoint_ids": 0,
+   "unordered_pairs": 0,
+   "rgb_pairs": 0,
+   "near_pairs": 0,
+   "other_phash_candidates": 1
+  },
+  {
+   "first": "top2",
+   "second": "top3",
+   "role_1": "train",
+   "role_2": "train",
+   "ids": 0,
+   "files": 0,
+   "rgb": 0,
+   "titles": "",
+   "endpoint_ids": 0,
+   "unordered_pairs": 0,
+   "rgb_pairs": 0,
+   "near_pairs": 0,
+   "other_phash_candidates": 1013
+  },
+  {
+   "first": "top2",
+   "second": "auto",
+   "role_1": "train",
+   "role_2": "train",
+   "ids": 0,
+   "files": 0,
+   "rgb": 0,
+   "titles": "",
+   "endpoint_ids": 0,
+   "unordered_pairs": 0,
+   "rgb_pairs": 0,
+   "near_pairs": 0,
+   "other_phash_candidates": 0
+  },
+  {
+   "first": "top2",
+   "second": "skirts",
+   "role_1": "train",
+   "role_2": "eval",
+   "ids": 0,
+   "files": 0,
+   "rgb": 0,
+   "titles": "",
+   "endpoint_ids": 0,
+   "unordered_pairs": 0,
+   "rgb_pairs": 0,
+   "near_pairs": 0,
+   "other_phash_candidates": 0
+  },
+  {
+   "first": "top3",
+   "second": "auto",
+   "role_1": "train",
+   "role_2": "train",
+   "ids": 0,
+   "files": 0,
+   "rgb": 0,
+   "titles": "",
+   "endpoint_ids": 0,
+   "unordered_pairs": 0,
+   "rgb_pairs": 0,
+   "near_pairs": 0,
+   "other_phash_candidates": 0
+  },
+  {
+   "first": "top3",
+   "second": "skirts",
+   "role_1": "train",
+   "role_2": "eval",
+   "ids": 0,
+   "files": 0,
+   "rgb": 0,
+   "titles": "",
+   "endpoint_ids": 0,
+   "unordered_pairs": 0,
+   "rgb_pairs": 0,
+   "near_pairs": 0,
+   "other_phash_candidates": 0
+  },
+  {
+   "first": "auto",
+   "second": "skirts",
+   "role_1": "train",
+   "role_2": "eval",
+   "ids": 0,
+   "files": 0,
+   "rgb": 0,
+   "titles": 0,
+   "endpoint_ids": 0,
+   "unordered_pairs": 0,
+   "rgb_pairs": 0,
+   "near_pairs": 0,
+   "other_phash_candidates": 3
+  }
+ ],
+ "within_gallery_image_pairs": {
+  "old": {
+   "check": 792,
+   "near": 38,
+   "file": 35
+  },
+  "pants": {
+   "check": 319,
+   "near": 16
+  },
+  "dress": {
+   "check": 998
+  },
+  "shirt": {
+   "check": 2313,
+   "near": 3
+  },
+  "top1": {
+   "check": 618
+  },
+  "top2": {
+   "check": 523
+  },
+  "top3": {
+   "check": 530
+  },
+  "auto": {
+   "check": 127,
+   "near": 7
+  },
+  "skirts": {
+   "check": 101,
+   "near": 2
+  }
+ },
+ "cross_flags": [],
+ "between_train_gallery_near": [],
+ "shirt_template_sensitivity": {
+  "source_ids": {
+   "auto": 0,
+   "dress": 7,
+   "old": 341,
+   "top1": 248,
+   "top2": 307,
+   "top3": 282
+  },
+  "union": 630,
+  "impacted_queries": 309,
+  "remaining": 1508
+ }
+}

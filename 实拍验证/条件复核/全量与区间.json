@@ -1,0 +1,32 @@
+{
+  "dev": {
+    "original": 150,
+    "fixed": 152,
+    "conditional": 153,
+    "directional_interval": {
+      "difference_percentage_points": 5.263157894736842,
+      "paired_cluster_bootstrap_95_percentile_interval": [
+        0.0,
+        15.789473684210526
+      ],
+      "clusters": 10,
+      "replicates": 10000,
+      "warning": "Few independent annotation components; interval unstable"
+    }
+  },
+  "holdout": {
+    "original": 876,
+    "fixed": 888,
+    "conditional": 891,
+    "directional_interval": {
+      "difference_percentage_points": 2.9702970297029703,
+      "paired_cluster_bootstrap_95_percentile_interval": [
+        -1.9801980198019802,
+        8.080808080808081
+      ],
+      "clusters": 55,
+      "replicates": 10000,
+      "warning": null
+    }
+  }
+}

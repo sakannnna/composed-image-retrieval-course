@@ -1,0 +1,60 @@
+{
+  "scope": "SoFT-inspired development probe, not exact paper reproduction or held-out evidence",
+  "query_ids": [
+    928,
+    1279,
+    1387,
+    225,
+    1040,
+    1308,
+    382,
+    367,
+    1599,
+    31,
+    1412,
+    869,
+    1158,
+    1207,
+    1386,
+    1844,
+    1555,
+    772,
+    1461,
+    1478,
+    1293,
+    1284,
+    1036,
+    749,
+    1377
+  ],
+  "n_queries": 25,
+  "top_k": 10,
+  "candidate_source": "saved LinCIR topK, fixed across all methods; tail unchanged",
+  "source_conditions": ".\\experiments\\cir_pilot\\results\\方案试跑_20261118\\vlm\\constraints_latest.json",
+  "conditions_sha256": "c363f0a0bf54d5c6d3ee28e71a613d5d9811f05bd86309a5cded3725d3a7df7f",
+  "manifest_sha256": "b25ee81acbf3108a027ed16f78be6556fc98165d709d0f8a65f3e3acb76739d2",
+  "clip_model": "openai/clip-vit-large-patch14",
+  "device": "cpu",
+  "gallery_cache_key": "a08a1120b3686698",
+  "scoring": "mean(required cosine) - 0.5 * mean(forbidden cosine)",
+  "fusion": "alpha * candidate-internal normalized average-rank signal + (1-alpha) * LinCIR normalized rank",
+  "alphas": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "ties": "original LinCIR order",
+  "invalid": "fallback to original LinCIR order",
+  "n_unique_texts": 96,
+  "truncated_texts": [],
+  "invalid_description_queries": [
+    749
+  ],
+  "invalid_constraint_queries": [
+    749
+  ],
+  "text_encoding_seconds": 4.266759199992521,
+  "wall_seconds": 4.355116399994586,
+  "vlm_condition_generation_time_not_included": true,
+  "warning": "Weights are explored on these development queries; no generalization claim."
+}

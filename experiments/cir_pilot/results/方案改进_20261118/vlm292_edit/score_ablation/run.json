@@ -1,0 +1,3887 @@
+{
+  "scope": "post-hoc development score ablation, not independent validation or a new algorithm",
+  "query_ids": [
+    928,
+    1279,
+    1387,
+    225,
+    1040,
+    1308,
+    382,
+    367,
+    1599,
+    31,
+    1412,
+    869,
+    1158,
+    1207,
+    1386,
+    1844,
+    1555,
+    772,
+    1461,
+    1478,
+    1293,
+    1284,
+    1036,
+    749,
+    1377,
+    1249,
+    477,
+    1437,
+    1789,
+    981,
+    1830,
+    1012,
+    338,
+    1525,
+    173,
+    1600,
+    1502,
+    1463,
+    183,
+    815,
+    1252,
+    545,
+    836,
+    1303,
+    1065,
+    562,
+    1756,
+    738,
+    1833,
+    408,
+    128,
+    149,
+    1157,
+    1495,
+    1508,
+    1218,
+    1634,
+    598,
+    1615,
+    946,
+    1222,
+    1081,
+    879,
+    657,
+    912,
+    617,
+    249,
+    99,
+    1287,
+    1130,
+    144,
+    198,
+    399,
+    162,
+    1764,
+    907,
+    1039,
+    1877,
+    312,
+    436,
+    343,
+    1771,
+    1699,
+    1289,
+    1707,
+    1355,
+    964,
+    130,
+    1779,
+    908,
+    1721,
+    1509,
+    1500,
+    1021,
+    1572,
+    347,
+    706,
+    670,
+    510,
+    1383,
+    6,
+    13,
+    21,
+    23,
+    26,
+    28,
+    32,
+    45,
+    48,
+    49,
+    51,
+    57,
+    58,
+    60,
+    80,
+    83,
+    88,
+    91,
+    93,
+    95,
+    101,
+    105,
+    114,
+    159,
+    175,
+    190,
+    195,
+    199,
+    203,
+    204,
+    213,
+    233,
+    237,
+    255,
+    259,
+    306,
+    321,
+    323,
+    329,
+    339,
+    348,
+    357,
+    371,
+    381,
+    391,
+    405,
+    411,
+    418,
+    424,
+    435,
+    438,
+    444,
+    446,
+    452,
+    484,
+    492,
+    493,
+    503,
+    506,
+    518,
+    523,
+    531,
+    536,
+    544,
+    553,
+    554,
+    559,
+    563,
+    566,
+    578,
+    590,
+    606,
+    613,
+    620,
+    628,
+    661,
+    664,
+    672,
+    682,
+    693,
+    698,
+    715,
+    719,
+    731,
+    737,
+    748,
+    760,
+    762,
+    775,
+    781,
+    792,
+    793,
+    797,
+    803,
+    804,
+    813,
+    824,
+    830,
+    831,
+    837,
+    841,
+    854,
+    877,
+    883,
+    885,
+    889,
+    891,
+    937,
+    942,
+    955,
+    962,
+    963,
+    978,
+    991,
+    993,
+    1004,
+    1019,
+    1027,
+    1034,
+    1070,
+    1084,
+    1096,
+    1098,
+    1104,
+    1105,
+    1114,
+    1115,
+    1121,
+    1135,
+    1174,
+    1194,
+    1195,
+    1199,
+    1269,
+    1275,
+    1285,
+    1295,
+    1349,
+    1350,
+    1371,
+    1388,
+    1397,
+    1404,
+    1416,
+    1418,
+    1421,
+    1427,
+    1434,
+    1453,
+    1462,
+    1476,
+    1477,
+    1521,
+    1530,
+    1550,
+    1552,
+    1559,
+    1560,
+    1576,
+    1584,
+    1604,
+    1636,
+    1641,
+    1642,
+    1668,
+    1675,
+    1685,
+    1687,
+    1710,
+    1712,
+    1724,
+    1731,
+    1736,
+    1755,
+    1757,
+    1775,
+    1790,
+    1794,
+    1796,
+    1798,
+    1802,
+    1823,
+    1835,
+    1846,
+    1847,
+    1854,
+    1859,
+    1884,
+    1886,
+    1893,
+    1897,
+    1902
+  ],
+  "top_k": 10,
+  "new_model_calls": 0,
+  "source_config_hash": "ec4ecb59128a66c1",
+  "source_mode": "direct-edit",
+  "baseline_source": ".\\experiments\\cir_pilot\\results\\development\\lincir_rankings.json",
+  "formula": "prior_weight * original_rank_normalized + (1-prior_weight) * conditional_Yes_probability",
+  "prior_weights": [
+    0,
+    0.2,
+    0.5
+  ],
+  "ties": "original candidate rank",
+  "source_replay_0p2_matches": true,
+  "score_range_median": 0.4970351383090019,
+  "range_below_one_prior_step_queries": 0,
+  "changed_winners_at_prior0p2": [
+    {
+      "query_id": 1279,
+      "semantic_winner": "6372707471_23fe613331_o_edit_2.jpg",
+      "fused_winner": "6372707471_23fe613331_o_edit_6.jpg",
+      "semantic_gap": 0.020886898040771484,
+      "weighted_semantic_gap": 0.016709518432617188,
+      "rank_prior_advantage_of_fused_winner": 0.022222222222222223,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 225,
+      "semantic_winner": "7956369104_bcf31a77d5_o_edit_7.jpg",
+      "fused_winner": "7956369104_bcf31a77d5_o_edit_6.jpg",
+      "semantic_gap": 0.053766071796417236,
+      "weighted_semantic_gap": 0.04301285743713379,
+      "rank_prior_advantage_of_fused_winner": 0.044444444444444446,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 1040,
+      "semantic_winner": "2066042092_26a78de4e9_o.jpg",
+      "fused_winner": "2066042092_26a78de4e9_o_edit_1.jpg",
+      "semantic_gap": 0.025273501873016357,
+      "weighted_semantic_gap": 0.020218801498413087,
+      "rank_prior_advantage_of_fused_winner": 0.044444444444444446,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 1599,
+      "semantic_winner": "7441147580_09b1d27ba5_o_edit_6.jpg",
+      "fused_winner": "7441147580_09b1d27ba5_o_edit_5.jpg",
+      "semantic_gap": 0.0223848819732666,
+      "weighted_semantic_gap": 0.01790790557861328,
+      "rank_prior_advantage_of_fused_winner": 0.044444444444444446,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 772,
+      "semantic_winner": "4674549826_7f88c417d6_o_edit_5.jpg",
+      "fused_winner": "4674549826_7f88c417d6_o_edit_6.jpg",
+      "semantic_gap": 0.07970371842384338,
+      "weighted_semantic_gap": 0.0637629747390747,
+      "rank_prior_advantage_of_fused_winner": 0.06666666666666668,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 1293,
+      "semantic_winner": "1018881953_a1ea1a97fb_o_edit_6.jpg",
+      "fused_winner": "1018881953_a1ea1a97fb_o_edit_5.jpg",
+      "semantic_gap": 0.03914386034011841,
+      "weighted_semantic_gap": 0.03131508827209473,
+      "rank_prior_advantage_of_fused_winner": 0.06666666666666668,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": true
+    },
+    {
+      "query_id": 1284,
+      "semantic_winner": "5497433341_8320f65620_o_edit_5.jpg",
+      "fused_winner": "5497433341_8320f65620_o_edit_6.jpg",
+      "semantic_gap": 0.06145721673965454,
+      "weighted_semantic_gap": 0.049165773391723636,
+      "rank_prior_advantage_of_fused_winner": 0.08888888888888889,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 1036,
+      "semantic_winner": "4471217462_08a17391f1_o_edit_6.jpg",
+      "fused_winner": "4471217462_08a17391f1_o_edit_5.jpg",
+      "semantic_gap": 0.014339923858642578,
+      "weighted_semantic_gap": 0.011471939086914063,
+      "rank_prior_advantage_of_fused_winner": 0.06666666666666668,
+      "semantic_winner_is_target": true,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 1377,
+      "semantic_winner": "4857389063_5ea27080bd_o_edit_8.jpg",
+      "fused_winner": "4857389063_5ea27080bd_o_edit_3.jpg",
+      "semantic_gap": 0.02245485782623291,
+      "weighted_semantic_gap": 0.017963886260986328,
+      "rank_prior_advantage_of_fused_winner": 0.06666666666666668,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 1249,
+      "semantic_winner": "14166011059_7deb267c19_o_edit_7.jpg",
+      "fused_winner": "14166011059_7deb267c19_o_edit_6.jpg",
+      "semantic_gap": 0.08651590347290039,
+      "weighted_semantic_gap": 0.06921272277832032,
+      "rank_prior_advantage_of_fused_winner": 0.08888888888888889,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 981,
+      "semantic_winner": "9477983568_1599483306_o_edit_6.jpg",
+      "fused_winner": "9477983568_1599483306_o_edit_4.jpg",
+      "semantic_gap": 0.026273667812347412,
+      "weighted_semantic_gap": 0.02101893424987793,
+      "rank_prior_advantage_of_fused_winner": 0.044444444444444446,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": true
+    },
+    {
+      "query_id": 1012,
+      "semantic_winner": "3112739384_e026bc5d04_o_edit_5.jpg",
+      "fused_winner": "3112739384_e026bc5d04_o.jpg",
+      "semantic_gap": 0.019387662410736084,
+      "weighted_semantic_gap": 0.015510129928588868,
+      "rank_prior_advantage_of_fused_winner": 0.1111111111111111,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 815,
+      "semantic_winner": "4857389063_5ea27080bd_o_edit_2.jpg",
+      "fused_winner": "4857389063_5ea27080bd_o_edit_8.jpg",
+      "semantic_gap": 0.020886898040771484,
+      "weighted_semantic_gap": 0.016709518432617188,
+      "rank_prior_advantage_of_fused_winner": 0.08888888888888889,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 545,
+      "semantic_winner": "3350144292_acb1c75ea0_o_edit_5.jpg",
+      "fused_winner": "3350144292_acb1c75ea0_o_edit_6.jpg",
+      "semantic_gap": 0.027000725269317627,
+      "weighted_semantic_gap": 0.021600580215454104,
+      "rank_prior_advantage_of_fused_winner": 0.022222222222222223,
+      "semantic_winner_is_target": true,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 562,
+      "semantic_winner": "318026910_159a1e30f0_o_edit_7.jpg",
+      "fused_winner": "318026910_159a1e30f0_o_edit_2.jpg",
+      "semantic_gap": 0.013761281967163086,
+      "weighted_semantic_gap": 0.01100902557373047,
+      "rank_prior_advantage_of_fused_winner": 0.022222222222222223,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 1833,
+      "semantic_winner": "6433689_90a600eeae_o_edit_3.jpg",
+      "fused_winner": "5497433341_8320f65620_o_edit_6.jpg",
+      "semantic_gap": 0.1258820965886116,
+      "weighted_semantic_gap": 0.10070567727088929,
+      "rank_prior_advantage_of_fused_winner": 0.17777777777777778,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 408,
+      "semantic_winner": "419350391_14a347fb7b_o_edit_2.jpg",
+      "fused_winner": "2770851915_3e7c76fa2d_o_edit_2.jpg",
+      "semantic_gap": 0.05868828296661377,
+      "weighted_semantic_gap": 0.04695062637329102,
+      "rank_prior_advantage_of_fused_winner": 0.06666666666666668,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 128,
+      "semantic_winner": "4471217462_08a17391f1_o_edit_6.jpg",
+      "fused_winner": "4471217462_08a17391f1_o_edit_4.jpg",
+      "semantic_gap": 0.028024137020111084,
+      "weighted_semantic_gap": 0.02241930961608887,
+      "rank_prior_advantage_of_fused_winner": 0.08888888888888889,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 149,
+      "semantic_winner": "2326777711_5ae80e2eb4_o_edit_1.jpg",
+      "fused_winner": "3661161979_da62e83d75_o.jpg",
+      "semantic_gap": 0.18752437829971313,
+      "weighted_semantic_gap": 0.1500195026397705,
+      "rank_prior_advantage_of_fused_winner": 0.15555555555555556,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 1495,
+      "semantic_winner": "9845074334_90826fb4e2_o_edit_5.jpg",
+      "fused_winner": "9845074334_90826fb4e2_o_edit_6.jpg",
+      "semantic_gap": 0.026273667812347412,
+      "weighted_semantic_gap": 0.02101893424987793,
+      "rank_prior_advantage_of_fused_winner": 0.022222222222222223,
+      "semantic_winner_is_target": true,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 1508,
+      "semantic_winner": "2066042092_26a78de4e9_o_edit_1.jpg",
+      "fused_winner": "2066042092_26a78de4e9_o_edit_7.jpg",
+      "semantic_gap": 0.02146846055984497,
+      "weighted_semantic_gap": 0.017174768447875976,
+      "rank_prior_advantage_of_fused_winner": 0.08888888888888889,
+      "semantic_winner_is_target": true,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 946,
+      "semantic_winner": "2066042092_26a78de4e9_o_edit_5.jpg",
+      "fused_winner": "2066042092_26a78de4e9_o_edit_6.jpg",
+      "semantic_gap": 0.014143407344818115,
+      "weighted_semantic_gap": 0.011314725875854493,
+      "rank_prior_advantage_of_fused_winner": 0.022222222222222223,
+      "semantic_winner_is_target": true,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 657,
+      "semantic_winner": "2066042092_26a78de4e9_o_edit_1.jpg",
+      "fused_winner": "2066042092_26a78de4e9_o_edit_7.jpg",
+      "semantic_gap": 0.017909109592437744,
+      "weighted_semantic_gap": 0.014327287673950195,
+      "rank_prior_advantage_of_fused_winner": 0.044444444444444446,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 912,
+      "semantic_winner": "529733791_236179fdc9_o_edit_3.jpg",
+      "fused_winner": "529733791_236179fdc9_o_edit_8.jpg",
+      "semantic_gap": 0.04624128341674805,
+      "weighted_semantic_gap": 0.03699302673339844,
+      "rank_prior_advantage_of_fused_winner": 0.13333333333333336,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 617,
+      "semantic_winner": "15140241655_eb7c0a42ca_o_edit_2.jpg",
+      "fused_winner": "15140241655_eb7c0a42ca_o_edit_7.jpg",
+      "semantic_gap": 0.09240174293518066,
+      "weighted_semantic_gap": 0.07392139434814453,
+      "rank_prior_advantage_of_fused_winner": 0.1111111111111111,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": true
+    },
+    {
+      "query_id": 249,
+      "semantic_winner": "4674549826_7f88c417d6_o_edit_5.jpg",
+      "fused_winner": "4674549826_7f88c417d6_o_edit_7.jpg",
+      "semantic_gap": 0.04912996292114258,
+      "weighted_semantic_gap": 0.03930397033691407,
+      "rank_prior_advantage_of_fused_winner": 0.06666666666666668,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 907,
+      "semantic_winner": "6855337825_bc676cf812_o_edit_2.jpg",
+      "fused_winner": "6855337825_bc676cf812_o_edit_6.jpg",
+      "semantic_gap": 0.02385348081588745,
+      "weighted_semantic_gap": 0.01908278465270996,
+      "rank_prior_advantage_of_fused_winner": 0.022222222222222223,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 1039,
+      "semantic_winner": "3327552902_be45b31796_o_edit_1.jpg",
+      "fused_winner": "3327552902_be45b31796_o_edit_4.jpg",
+      "semantic_gap": 0.021591544151306152,
+      "weighted_semantic_gap": 0.01727323532104492,
+      "rank_prior_advantage_of_fused_winner": 0.1111111111111111,
+      "semantic_winner_is_target": true,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 312,
+      "semantic_winner": "3564158884_899c5676e2_o_edit_6.jpg",
+      "fused_winner": "3564158884_899c5676e2_o_edit_7.jpg",
+      "semantic_gap": 0.007460057735443115,
+      "weighted_semantic_gap": 0.005968046188354493,
+      "rank_prior_advantage_of_fused_winner": 0.17777777777777778,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 436,
+      "semantic_winner": "521907607_acea1d92ca_o_edit_2.jpg",
+      "fused_winner": "5278697924_7565672823_o_edit_3.jpg",
+      "semantic_gap": 0.09338590502738953,
+      "weighted_semantic_gap": 0.07470872402191163,
+      "rank_prior_advantage_of_fused_winner": 0.2,
+      "semantic_winner_is_target": true,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 1699,
+      "semantic_winner": "6372707471_23fe613331_o_edit_5.jpg",
+      "fused_winner": "6372707471_23fe613331_o_edit_2.jpg",
+      "semantic_gap": 0.017909109592437744,
+      "weighted_semantic_gap": 0.014327287673950195,
+      "rank_prior_advantage_of_fused_winner": 0.1111111111111111,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": true
+    },
+    {
+      "query_id": 130,
+      "semantic_winner": "20440427275_4329d2bf42_o_edit_7.jpg",
+      "fused_winner": "20440427275_4329d2bf42_o_edit_6.jpg",
+      "semantic_gap": 0.017909109592437744,
+      "weighted_semantic_gap": 0.014327287673950195,
+      "rank_prior_advantage_of_fused_winner": 0.06666666666666668,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 1721,
+      "semantic_winner": "6110284999_bdf7887b72_o_edit_2.jpg",
+      "fused_winner": "1770352767_4c7559409c_o_edit_1.jpg",
+      "semantic_gap": 0.04912996292114258,
+      "weighted_semantic_gap": 0.03930397033691407,
+      "rank_prior_advantage_of_fused_winner": 0.15555555555555556,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 1509,
+      "semantic_winner": "2667276253_e762b7db41_o_edit_5.jpg",
+      "fused_winner": "2667276253_e762b7db41_o_edit_4.jpg",
+      "semantic_gap": 0.008311450481414795,
+      "weighted_semantic_gap": 0.0066491603851318365,
+      "rank_prior_advantage_of_fused_winner": 0.044444444444444446,
+      "semantic_winner_is_target": true,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 1572,
+      "semantic_winner": "3474202060_725151d366_o_edit_6.jpg",
+      "fused_winner": "3474202060_725151d366_o_edit_4.jpg",
+      "semantic_gap": 0.04792362451553345,
+      "weighted_semantic_gap": 0.03833889961242676,
+      "rank_prior_advantage_of_fused_winner": 0.044444444444444446,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": true
+    },
+    {
+      "query_id": 706,
+      "semantic_winner": "14166011059_7deb267c19_o_edit_3.jpg",
+      "fused_winner": "14166011059_7deb267c19_o_edit_6.jpg",
+      "semantic_gap": 0.03729677200317383,
+      "weighted_semantic_gap": 0.029837417602539065,
+      "rank_prior_advantage_of_fused_winner": 0.13333333333333336,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 670,
+      "semantic_winner": "3633202099_ec23d3db0d_o_edit_1.jpg",
+      "fused_winner": "3633202099_ec23d3db0d_o_edit_2.jpg",
+      "semantic_gap": 0.02385348081588745,
+      "weighted_semantic_gap": 0.01908278465270996,
+      "rank_prior_advantage_of_fused_winner": 0.044444444444444446,
+      "semantic_winner_is_target": true,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 510,
+      "semantic_winner": "14166011059_7deb267c19_o_edit_3.jpg",
+      "fused_winner": "14166011059_7deb267c19_o_edit_6.jpg",
+      "semantic_gap": 0.03437840938568115,
+      "weighted_semantic_gap": 0.027502727508544923,
+      "rank_prior_advantage_of_fused_winner": 0.13333333333333336,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 45,
+      "semantic_winner": "4726438383_4f31817fbc_o_edit_1.jpg",
+      "fused_winner": "4726438383_4f31817fbc_o_edit_7.jpg",
+      "semantic_gap": 0.010250449180603027,
+      "weighted_semantic_gap": 0.008200359344482423,
+      "rank_prior_advantage_of_fused_winner": 0.2,
+      "semantic_winner_is_target": true,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 88,
+      "semantic_winner": "7956369104_bcf31a77d5_o_edit_2.jpg",
+      "fused_winner": "7956369104_bcf31a77d5_o_edit_7.jpg",
+      "semantic_gap": 0.019387662410736084,
+      "weighted_semantic_gap": 0.015510129928588868,
+      "rank_prior_advantage_of_fused_winner": 0.022222222222222223,
+      "semantic_winner_is_target": true,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 95,
+      "semantic_winner": "14818113246_1098f13ced_o_edit_3.jpg",
+      "fused_winner": "5278697924_7565672823_o_edit_3.jpg",
+      "semantic_gap": 0.09266656637191772,
+      "weighted_semantic_gap": 0.07413325309753419,
+      "rank_prior_advantage_of_fused_winner": 0.1111111111111111,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 101,
+      "semantic_winner": "9477983568_1599483306_o_edit_7.jpg",
+      "fused_winner": "9477983568_1599483306_o_edit_1.jpg",
+      "semantic_gap": 0.017998933792114258,
+      "weighted_semantic_gap": 0.014399147033691407,
+      "rank_prior_advantage_of_fused_winner": 0.044444444444444446,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": true
+    },
+    {
+      "query_id": 114,
+      "semantic_winner": "14166011059_7deb267c19_o_edit_6.jpg",
+      "fused_winner": "14166011059_7deb267c19_o_edit_5.jpg",
+      "semantic_gap": 0.004991114139556885,
+      "weighted_semantic_gap": 0.003992891311645508,
+      "rank_prior_advantage_of_fused_winner": 0.022222222222222223,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 195,
+      "semantic_winner": "4807499812_60aa381900_o_edit_1.jpg",
+      "fused_winner": "4807499812_60aa381900_o_edit_2.jpg",
+      "semantic_gap": 0.017909109592437744,
+      "weighted_semantic_gap": 0.014327287673950195,
+      "rank_prior_advantage_of_fused_winner": 0.022222222222222223,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": true
+    },
+    {
+      "query_id": 199,
+      "semantic_winner": "4674549826_7f88c417d6_o_edit_1.jpg",
+      "fused_winner": "4674549826_7f88c417d6_o_edit_2.jpg",
+      "semantic_gap": 0.04027456045150757,
+      "weighted_semantic_gap": 0.032219648361206055,
+      "rank_prior_advantage_of_fused_winner": 0.08888888888888889,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": true
+    },
+    {
+      "query_id": 237,
+      "semantic_winner": "4857389063_5ea27080bd_o_edit_2.jpg",
+      "fused_winner": "4857389063_5ea27080bd_o_edit_9.jpg",
+      "semantic_gap": 0.03914386034011841,
+      "weighted_semantic_gap": 0.03131508827209473,
+      "rank_prior_advantage_of_fused_winner": 0.06666666666666668,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 255,
+      "semantic_winner": "2805921670_3464e9a8bb_o_edit_2.jpg",
+      "fused_winner": "2805921670_3464e9a8bb_o_edit_6.jpg",
+      "semantic_gap": 0.10859918594360352,
+      "weighted_semantic_gap": 0.08687934875488282,
+      "rank_prior_advantage_of_fused_winner": 0.08888888888888889,
+      "semantic_winner_is_target": true,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 329,
+      "semantic_winner": "5467738824_eba62bed6d_o_edit_2.jpg",
+      "fused_winner": "5467738824_eba62bed6d_o_edit_7.jpg",
+      "semantic_gap": 0.13499969244003296,
+      "weighted_semantic_gap": 0.10799975395202638,
+      "rank_prior_advantage_of_fused_winner": 0.17777777777777778,
+      "semantic_winner_is_target": true,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 391,
+      "semantic_winner": "8256785296_40a54efcae_o_edit_1.jpg",
+      "fused_winner": "8256785296_40a54efcae_o_edit_7.jpg",
+      "semantic_gap": 0.025273501873016357,
+      "weighted_semantic_gap": 0.020218801498413087,
+      "rank_prior_advantage_of_fused_winner": 0.022222222222222223,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 438,
+      "semantic_winner": "16107026269_c339a55760_o_edit_7.jpg",
+      "fused_winner": "16107026269_c339a55760_o_edit_1.jpg",
+      "semantic_gap": 0.03437840938568115,
+      "weighted_semantic_gap": 0.027502727508544923,
+      "rank_prior_advantage_of_fused_winner": 0.06666666666666668,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": true
+    },
+    {
+      "query_id": 484,
+      "semantic_winner": "3112739384_e026bc5d04_o_edit_6.jpg",
+      "fused_winner": "3112739384_e026bc5d04_o_edit_2.jpg",
+      "semantic_gap": 0.04334479570388794,
+      "weighted_semantic_gap": 0.03467583656311035,
+      "rank_prior_advantage_of_fused_winner": 0.044444444444444446,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": true
+    },
+    {
+      "query_id": 492,
+      "semantic_winner": "14212780326_7d0fe56618_o_edit_4.jpg",
+      "fused_winner": "14212780326_7d0fe56618_o_edit_5.jpg",
+      "semantic_gap": 0.021591544151306152,
+      "weighted_semantic_gap": 0.01727323532104492,
+      "rank_prior_advantage_of_fused_winner": 0.022222222222222223,
+      "semantic_winner_is_target": true,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 503,
+      "semantic_winner": "6855337825_bc676cf812_o_edit_6.jpg",
+      "fused_winner": "6855337825_bc676cf812_o_edit_2.jpg",
+      "semantic_gap": 0.016469299793243408,
+      "weighted_semantic_gap": 0.013175439834594727,
+      "rank_prior_advantage_of_fused_winner": 0.044444444444444446,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": true
+    },
+    {
+      "query_id": 518,
+      "semantic_winner": "8560038139_1d69eb4571_o_edit_1.jpg",
+      "fused_winner": "8560038139_1d69eb4571_o_edit_7.jpg",
+      "semantic_gap": 0.11178940534591675,
+      "weighted_semantic_gap": 0.0894315242767334,
+      "rank_prior_advantage_of_fused_winner": 0.2,
+      "semantic_winner_is_target": true,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 523,
+      "semantic_winner": "2667276253_e762b7db41_o_edit_6.jpg",
+      "fused_winner": "2667276253_e762b7db41_o_edit_7.jpg",
+      "semantic_gap": 0.019387662410736084,
+      "weighted_semantic_gap": 0.015510129928588868,
+      "rank_prior_advantage_of_fused_winner": 0.06666666666666668,
+      "semantic_winner_is_target": true,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 536,
+      "semantic_winner": "7441147580_09b1d27ba5_o_edit_7.jpg",
+      "fused_winner": "7441147580_09b1d27ba5_o_edit_6.jpg",
+      "semantic_gap": 0.041356563568115234,
+      "weighted_semantic_gap": 0.03308525085449219,
+      "rank_prior_advantage_of_fused_winner": 0.06666666666666668,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 553,
+      "semantic_winner": "15140241655_eb7c0a42ca_o_edit_4.jpg",
+      "fused_winner": "15140241655_eb7c0a42ca_o_edit_1.jpg",
+      "semantic_gap": 0.013761281967163086,
+      "weighted_semantic_gap": 0.01100902557373047,
+      "rank_prior_advantage_of_fused_winner": 0.044444444444444446,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": true
+    },
+    {
+      "query_id": 664,
+      "semantic_winner": "2667276253_e762b7db41_o_edit_2.jpg",
+      "fused_winner": "2667276253_e762b7db41_o_edit_7.jpg",
+      "semantic_gap": 0.09512263536453247,
+      "weighted_semantic_gap": 0.07609810829162598,
+      "rank_prior_advantage_of_fused_winner": 0.08888888888888889,
+      "semantic_winner_is_target": true,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 731,
+      "semantic_winner": "15140241655_eb7c0a42ca_o_edit_2.jpg",
+      "fused_winner": "15140241655_eb7c0a42ca_o_edit_6.jpg",
+      "semantic_gap": 0.03410392999649048,
+      "weighted_semantic_gap": 0.027283143997192384,
+      "rank_prior_advantage_of_fused_winner": 0.044444444444444446,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 781,
+      "semantic_winner": "6372707471_23fe613331_o_edit_4.jpg",
+      "fused_winner": "6372707471_23fe613331_o_edit_7.jpg",
+      "semantic_gap": 0.0223848819732666,
+      "weighted_semantic_gap": 0.01790790557861328,
+      "rank_prior_advantage_of_fused_winner": 0.15555555555555556,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 793,
+      "semantic_winner": "4807499812_60aa381900_o_edit_4.jpg",
+      "fused_winner": "4807499812_60aa381900_o_edit_6.jpg",
+      "semantic_gap": 0.05782586336135864,
+      "weighted_semantic_gap": 0.04626069068908692,
+      "rank_prior_advantage_of_fused_winner": 0.08888888888888889,
+      "semantic_winner_is_target": true,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 797,
+      "semantic_winner": "4171168627_2f42818736_o_edit_3.jpg",
+      "fused_winner": "185002970_9b8ee37891_o_edit_2.jpg",
+      "semantic_gap": 0.13245566189289093,
+      "weighted_semantic_gap": 0.10596452951431275,
+      "rank_prior_advantage_of_fused_winner": 0.17777777777777778,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 813,
+      "semantic_winner": "2326777711_5ae80e2eb4_o_edit_6.jpg",
+      "fused_winner": "2326777711_5ae80e2eb4_o_edit_5.jpg",
+      "semantic_gap": 0.029792726039886475,
+      "weighted_semantic_gap": 0.02383418083190918,
+      "rank_prior_advantage_of_fused_winner": 0.06666666666666668,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": true
+    },
+    {
+      "query_id": 837,
+      "semantic_winner": "12215774463_6db4d55c25_o_edit_4.jpg",
+      "fused_winner": "529733791_236179fdc9_o_edit_9.jpg",
+      "semantic_gap": 0.24609047174453735,
+      "weighted_semantic_gap": 0.1968723773956299,
+      "rank_prior_advantage_of_fused_winner": 0.2,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 854,
+      "semantic_winner": "2326777711_5ae80e2eb4_o_edit_6.jpg",
+      "fused_winner": "2326777711_5ae80e2eb4_o_edit_5.jpg",
+      "semantic_gap": 0.029792755842208862,
+      "weighted_semantic_gap": 0.023834204673767092,
+      "rank_prior_advantage_of_fused_winner": 0.06666666666666668,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 885,
+      "semantic_winner": "8456422100_c7743aa45a_o_edit_7.jpg",
+      "fused_winner": "8456422100_c7743aa45a_o_edit_1.jpg",
+      "semantic_gap": 0.0223848819732666,
+      "weighted_semantic_gap": 0.01790790557861328,
+      "rank_prior_advantage_of_fused_winner": 0.2,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": true
+    },
+    {
+      "query_id": 889,
+      "semantic_winner": "8560038139_1d69eb4571_o_edit_6.jpg",
+      "fused_winner": "8560038139_1d69eb4571_o_edit_4.jpg",
+      "semantic_gap": 0.025273501873016357,
+      "weighted_semantic_gap": 0.020218801498413087,
+      "rank_prior_advantage_of_fused_winner": 0.022222222222222223,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": true
+    },
+    {
+      "query_id": 942,
+      "semantic_winner": "3032065490_1050f64c2c_o_edit_1.jpg",
+      "fused_winner": "3032065490_1050f64c2c_o_edit_7.jpg",
+      "semantic_gap": 0.03377044200897217,
+      "weighted_semantic_gap": 0.027016353607177735,
+      "rank_prior_advantage_of_fused_winner": 0.13333333333333336,
+      "semantic_winner_is_target": true,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 963,
+      "semantic_winner": "2770851915_3e7c76fa2d_o_edit_1.jpg",
+      "fused_winner": "2770851915_3e7c76fa2d_o_edit_2.jpg",
+      "semantic_gap": 0.006334900856018066,
+      "weighted_semantic_gap": 0.0050679206848144535,
+      "rank_prior_advantage_of_fused_winner": 0.08888888888888889,
+      "semantic_winner_is_target": true,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 991,
+      "semantic_winner": "3474202060_725151d366_o_edit_2.jpg",
+      "fused_winner": "3474202060_725151d366_o_edit_1.jpg",
+      "semantic_gap": 0.011341094970703125,
+      "weighted_semantic_gap": 0.0090728759765625,
+      "rank_prior_advantage_of_fused_winner": 0.022222222222222223,
+      "semantic_winner_is_target": true,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 1004,
+      "semantic_winner": "3350144292_acb1c75ea0_o_edit_5.jpg",
+      "fused_winner": "3350144292_acb1c75ea0_o_edit_6.jpg",
+      "semantic_gap": 0.007460057735443115,
+      "weighted_semantic_gap": 0.005968046188354493,
+      "rank_prior_advantage_of_fused_winner": 0.022222222222222223,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 1070,
+      "semantic_winner": "4807499812_60aa381900_o_edit_4.jpg",
+      "fused_winner": "4807499812_60aa381900_o_edit_6.jpg",
+      "semantic_gap": 0.013761281967163086,
+      "weighted_semantic_gap": 0.01100902557373047,
+      "rank_prior_advantage_of_fused_winner": 0.1111111111111111,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 1105,
+      "semantic_winner": "1018881953_a1ea1a97fb_o_edit_2.jpg",
+      "fused_winner": "1018881953_a1ea1a97fb_o_edit_1.jpg",
+      "semantic_gap": 0.05328726768493652,
+      "weighted_semantic_gap": 0.042629814147949224,
+      "rank_prior_advantage_of_fused_winner": 0.06666666666666668,
+      "semantic_winner_is_target": true,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 1195,
+      "semantic_winner": "14166011059_7deb267c19_o_edit_7.jpg",
+      "fused_winner": "14166011059_7deb267c19_o_edit_6.jpg",
+      "semantic_gap": 0.031100809574127197,
+      "weighted_semantic_gap": 0.024880647659301758,
+      "rank_prior_advantage_of_fused_winner": 0.08888888888888889,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 1275,
+      "semantic_winner": "6110284999_bdf7887b72_o_edit_7.jpg",
+      "fused_winner": "6110284999_bdf7887b72_o_edit_1.jpg",
+      "semantic_gap": 0.029792755842208862,
+      "weighted_semantic_gap": 0.023834204673767092,
+      "rank_prior_advantage_of_fused_winner": 0.17777777777777778,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": true
+    },
+    {
+      "query_id": 1350,
+      "semantic_winner": "5467738824_eba62bed6d_o_edit_2.jpg",
+      "fused_winner": "5467738824_eba62bed6d_o_edit_1.jpg",
+      "semantic_gap": 0.01577150821685791,
+      "weighted_semantic_gap": 0.012617206573486328,
+      "rank_prior_advantage_of_fused_winner": 0.022222222222222223,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": true
+    },
+    {
+      "query_id": 1421,
+      "semantic_winner": "14166011059_7deb267c19_o.jpg",
+      "fused_winner": "14166011059_7deb267c19_o_edit_1.jpg",
+      "semantic_gap": 0.0037736892700195312,
+      "weighted_semantic_gap": 0.0030189514160156253,
+      "rank_prior_advantage_of_fused_winner": 0.044444444444444446,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": true
+    },
+    {
+      "query_id": 1477,
+      "semantic_winner": "4187972921_f95a0fb57c_o_edit_2.jpg",
+      "fused_winner": "4187972921_f95a0fb57c_o.jpg",
+      "semantic_gap": 0.030490100383758545,
+      "weighted_semantic_gap": 0.024392080307006837,
+      "rank_prior_advantage_of_fused_winner": 0.044444444444444446,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 1550,
+      "semantic_winner": "15140241655_eb7c0a42ca_o_edit_2.jpg",
+      "fused_winner": "15140241655_eb7c0a42ca_o_edit_5.jpg",
+      "semantic_gap": 0.011341094970703125,
+      "weighted_semantic_gap": 0.0090728759765625,
+      "rank_prior_advantage_of_fused_winner": 0.1111111111111111,
+      "semantic_winner_is_target": true,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 1559,
+      "semantic_winner": "8256785296_40a54efcae_o_edit_6.jpg",
+      "fused_winner": "8256785296_40a54efcae_o_edit_5.jpg",
+      "semantic_gap": 0.00797116756439209,
+      "weighted_semantic_gap": 0.006376934051513673,
+      "rank_prior_advantage_of_fused_winner": 0.022222222222222223,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": true
+    },
+    {
+      "query_id": 1560,
+      "semantic_winner": "173598947_13c299d255_o_edit_6.jpg",
+      "fused_winner": "173598947_13c299d255_o_edit_1.jpg",
+      "semantic_gap": 0.0908765196800232,
+      "weighted_semantic_gap": 0.07270121574401855,
+      "rank_prior_advantage_of_fused_winner": 0.1111111111111111,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 1584,
+      "semantic_winner": "13917318906_9c51002d7a_o_edit_6.jpg",
+      "fused_winner": "13917318906_9c51002d7a_o_edit_5.jpg",
+      "semantic_gap": 0.01577150821685791,
+      "weighted_semantic_gap": 0.012617206573486328,
+      "rank_prior_advantage_of_fused_winner": 0.022222222222222223,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": true
+    },
+    {
+      "query_id": 1604,
+      "semantic_winner": "6081009992_40c7cfd7e2_o_edit_5.jpg",
+      "fused_winner": "6081009992_40c7cfd7e2_o_edit_4.jpg",
+      "semantic_gap": 0.017909109592437744,
+      "weighted_semantic_gap": 0.014327287673950195,
+      "rank_prior_advantage_of_fused_winner": 0.022222222222222223,
+      "semantic_winner_is_target": true,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 1641,
+      "semantic_winner": "14212780326_7d0fe56618_o_edit_4.jpg",
+      "fused_winner": "14212780326_7d0fe56618_o_edit_5.jpg",
+      "semantic_gap": 0.01949131488800049,
+      "weighted_semantic_gap": 0.01559305191040039,
+      "rank_prior_advantage_of_fused_winner": 0.022222222222222223,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": true
+    },
+    {
+      "query_id": 1675,
+      "semantic_winner": "3558172108_7642b70c9d_o_edit_6.jpg",
+      "fused_winner": "3558172108_7642b70c9d_o_edit_4.jpg",
+      "semantic_gap": 0.019387662410736084,
+      "weighted_semantic_gap": 0.015510129928588868,
+      "rank_prior_advantage_of_fused_winner": 0.06666666666666668,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 1685,
+      "semantic_winner": "16107026269_c339a55760_o_edit_6.jpg",
+      "fused_winner": "16107026269_c339a55760_o_edit_1.jpg",
+      "semantic_gap": 0.09240174293518066,
+      "weighted_semantic_gap": 0.07392139434814453,
+      "rank_prior_advantage_of_fused_winner": 0.1111111111111111,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 1687,
+      "semantic_winner": "3112739384_e026bc5d04_o_edit_1.jpg",
+      "fused_winner": "3112739384_e026bc5d04_o_edit_7.jpg",
+      "semantic_gap": 0.04654592275619507,
+      "weighted_semantic_gap": 0.03723673820495606,
+      "rank_prior_advantage_of_fused_winner": 0.06666666666666668,
+      "semantic_winner_is_target": true,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 1712,
+      "semantic_winner": "4471217462_08a17391f1_o_edit_7.jpg",
+      "fused_winner": "4471217462_08a17391f1_o_edit_1.jpg",
+      "semantic_gap": 0.011341094970703125,
+      "weighted_semantic_gap": 0.0090728759765625,
+      "rank_prior_advantage_of_fused_winner": 0.022222222222222223,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": true
+    },
+    {
+      "query_id": 1724,
+      "semantic_winner": "1018881953_a1ea1a97fb_o_edit_1.jpg",
+      "fused_winner": "1018881953_a1ea1a97fb_o_edit_7.jpg",
+      "semantic_gap": 0.030832409858703613,
+      "weighted_semantic_gap": 0.024665927886962893,
+      "rank_prior_advantage_of_fused_winner": 0.06666666666666668,
+      "semantic_winner_is_target": true,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 1775,
+      "semantic_winner": "5527903591_dbb0129244_o_edit_2.jpg",
+      "fused_winner": "5527903591_dbb0129244_o_edit_1.jpg",
+      "semantic_gap": 0.03729677200317383,
+      "weighted_semantic_gap": 0.029837417602539065,
+      "rank_prior_advantage_of_fused_winner": 0.1111111111111111,
+      "semantic_winner_is_target": true,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 1854,
+      "semantic_winner": "7441147580_09b1d27ba5_o_edit_7.jpg",
+      "fused_winner": "7441147580_09b1d27ba5_o_edit_1.jpg",
+      "semantic_gap": 0.020886898040771484,
+      "weighted_semantic_gap": 0.016709518432617188,
+      "rank_prior_advantage_of_fused_winner": 0.06666666666666668,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 1884,
+      "semantic_winner": "558030590_17b5ecf0e8_o_edit_7.jpg",
+      "fused_winner": "558030590_17b5ecf0e8_o_edit_2.jpg",
+      "semantic_gap": 0.02501237392425537,
+      "weighted_semantic_gap": 0.020009899139404298,
+      "rank_prior_advantage_of_fused_winner": 0.1111111111111111,
+      "semantic_winner_is_target": false,
+      "fused_winner_is_target": true
+    },
+    {
+      "query_id": 1893,
+      "semantic_winner": "4807499812_60aa381900_o_edit_1.jpg",
+      "fused_winner": "4807499812_60aa381900_o_edit_2.jpg",
+      "semantic_gap": 0.02385348081588745,
+      "weighted_semantic_gap": 0.01908278465270996,
+      "rank_prior_advantage_of_fused_winner": 0.022222222222222223,
+      "semantic_winner_is_target": true,
+      "fused_winner_is_target": false
+    },
+    {
+      "query_id": 1902,
+      "semantic_winner": "2326777711_5ae80e2eb4_o_edit_1.jpg",
+      "fused_winner": "15775095916_0e7830e3f0_o_edit_3.jpg",
+      "semantic_gap": 0.08651208877563477,
+      "weighted_semantic_gap": 0.06920967102050782,
+      "rank_prior_advantage_of_fused_winner": 0.08888888888888889,
+      "semantic_winner_is_target": true,
+      "fused_winner_is_target": false
+    }
+  ],
+  "semantic_target_lost_by_prior0p2": 29,
+  "semantic_miss_rescued_by_prior0p2": 23,
+  "score_diagnostics": [
+    {
+      "query_id": 928,
+      "minimum_yes_probability": 0.562176525592804,
+      "maximum_yes_probability": 0.8354835510253906,
+      "range": 0.27330702543258667,
+      "weighted_range_at_prior0p2": 0.21864562034606935,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1279,
+      "minimum_yes_probability": 0.29421496391296387,
+      "maximum_yes_probability": 0.7981867790222168,
+      "range": 0.5039718151092529,
+      "weighted_range_at_prior0p2": 0.40317745208740235,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1387,
+      "minimum_yes_probability": 0.042087726294994354,
+      "maximum_yes_probability": 0.531209409236908,
+      "range": 0.4891216829419136,
+      "weighted_range_at_prior0p2": 0.3912973463535309,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 225,
+      "minimum_yes_probability": 0.4073334336280823,
+      "maximum_yes_probability": 0.851952850818634,
+      "range": 0.44461941719055176,
+      "weighted_range_at_prior0p2": 0.35569553375244145,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1040,
+      "minimum_yes_probability": 0.13296423852443695,
+      "maximum_yes_probability": 0.7310585379600525,
+      "range": 0.5980942994356155,
+      "weighted_range_at_prior0p2": 0.4784754395484925,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1308,
+      "minimum_yes_probability": 0.531209409236908,
+      "maximum_yes_probability": 0.9046505093574524,
+      "range": 0.37344110012054443,
+      "weighted_range_at_prior0p2": 0.2987528800964356,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 382,
+      "minimum_yes_probability": 0.4687906503677368,
+      "maximum_yes_probability": 0.8807970285415649,
+      "range": 0.4120063781738281,
+      "weighted_range_at_prior0p2": 0.3296051025390625,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 367,
+      "minimum_yes_probability": 0.042087726294994354,
+      "maximum_yes_probability": 0.7057850360870361,
+      "range": 0.6636973097920418,
+      "weighted_range_at_prior0p2": 0.5309578478336334,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1599,
+      "minimum_yes_probability": 0.06754669547080994,
+      "maximum_yes_probability": 0.7772998809814453,
+      "range": 0.7097531855106354,
+      "weighted_range_at_prior0p2": 0.5678025484085083,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 31,
+      "minimum_yes_probability": 0.562176525592804,
+      "maximum_yes_probability": 0.9241418242454529,
+      "range": 0.3619652986526489,
+      "weighted_range_at_prior0p2": 0.28957223892211914,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1412,
+      "minimum_yes_probability": 0.24508501589298248,
+      "maximum_yes_probability": 0.851952850818634,
+      "range": 0.6068678349256516,
+      "weighted_range_at_prior0p2": 0.48549426794052125,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 869,
+      "minimum_yes_probability": 0.29421496391296387,
+      "maximum_yes_probability": 0.8354835510253906,
+      "range": 0.5412685871124268,
+      "weighted_range_at_prior0p2": 0.4330148696899414,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1158,
+      "minimum_yes_probability": 0.6513549089431763,
+      "maximum_yes_probability": 0.977022647857666,
+      "range": 0.32566773891448975,
+      "weighted_range_at_prior0p2": 0.2605341911315918,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1207,
+      "minimum_yes_probability": 0.22270014882087708,
+      "maximum_yes_probability": 0.8807970285415649,
+      "range": 0.6580968797206879,
+      "weighted_range_at_prior0p2": 0.5264775037765503,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1386,
+      "minimum_yes_probability": 0.6513549089431763,
+      "maximum_yes_probability": 0.8354835510253906,
+      "range": 0.18412864208221436,
+      "weighted_range_at_prior0p2": 0.1473029136657715,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1844,
+      "minimum_yes_probability": 0.562176525592804,
+      "maximum_yes_probability": 0.957912266254425,
+      "range": 0.3957357406616211,
+      "weighted_range_at_prior0p2": 0.3165885925292969,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1555,
+      "minimum_yes_probability": 0.0534033328294754,
+      "maximum_yes_probability": 0.622459352016449,
+      "range": 0.5690560191869736,
+      "weighted_range_at_prior0p2": 0.4552448153495789,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 772,
+      "minimum_yes_probability": 0.06754669547080994,
+      "maximum_yes_probability": 0.3486451506614685,
+      "range": 0.28109845519065857,
+      "weighted_range_at_prior0p2": 0.22487876415252686,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1461,
+      "minimum_yes_probability": 0.622459352016449,
+      "maximum_yes_probability": 0.9324532747268677,
+      "range": 0.3099939227104187,
+      "weighted_range_at_prior0p2": 0.24799513816833496,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1478,
+      "minimum_yes_probability": 0.07585817575454712,
+      "maximum_yes_probability": 0.957912266254425,
+      "range": 0.8820540904998779,
+      "weighted_range_at_prior0p2": 0.7056432723999024,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1293,
+      "minimum_yes_probability": 0.3775406777858734,
+      "maximum_yes_probability": 0.9324532747268677,
+      "range": 0.5549125969409943,
+      "weighted_range_at_prior0p2": 0.44393007755279545,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1284,
+      "minimum_yes_probability": 0.22270014882087708,
+      "maximum_yes_probability": 0.5926666259765625,
+      "range": 0.3699664771556854,
+      "weighted_range_at_prior0p2": 0.29597318172454834,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1036,
+      "minimum_yes_probability": 0.042087726294994354,
+      "maximum_yes_probability": 0.9669140577316284,
+      "range": 0.9248263314366341,
+      "weighted_range_at_prior0p2": 0.7398610651493073,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 749,
+      "minimum_yes_probability": 0.22270014882087708,
+      "maximum_yes_probability": 0.8933094143867493,
+      "range": 0.6706092655658722,
+      "weighted_range_at_prior0p2": 0.5364874124526978,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1377,
+      "minimum_yes_probability": 0.7772998809814453,
+      "maximum_yes_probability": 0.9465966820716858,
+      "range": 0.16929680109024048,
+      "weighted_range_at_prior0p2": 0.1354374408721924,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1249,
+      "minimum_yes_probability": 0.3775406777858734,
+      "maximum_yes_probability": 0.8175744414329529,
+      "range": 0.44003376364707947,
+      "weighted_range_at_prior0p2": 0.3520270109176636,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 477,
+      "minimum_yes_probability": 0.16451644897460938,
+      "maximum_yes_probability": 0.8670357465744019,
+      "range": 0.7025192975997925,
+      "weighted_range_at_prior0p2": 0.562015438079834,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1437,
+      "minimum_yes_probability": 0.531209409236908,
+      "maximum_yes_probability": 0.8175744414329529,
+      "range": 0.2863650321960449,
+      "weighted_range_at_prior0p2": 0.22909202575683596,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1789,
+      "minimum_yes_probability": 0.22270014882087708,
+      "maximum_yes_probability": 0.9914224743843079,
+      "range": 0.7687223255634308,
+      "weighted_range_at_prior0p2": 0.6149778604507447,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 981,
+      "minimum_yes_probability": 0.13296423852443695,
+      "maximum_yes_probability": 0.8933094143867493,
+      "range": 0.7603451758623123,
+      "weighted_range_at_prior0p2": 0.6082761406898499,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1830,
+      "minimum_yes_probability": 0.6513549089431763,
+      "maximum_yes_probability": 0.9626730680465698,
+      "range": 0.31131815910339355,
+      "weighted_range_at_prior0p2": 0.24905452728271485,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1012,
+      "minimum_yes_probability": 0.13296423852443695,
+      "maximum_yes_probability": 0.8175744414329529,
+      "range": 0.6846102029085159,
+      "weighted_range_at_prior0p2": 0.5476881623268127,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 338,
+      "minimum_yes_probability": 0.2689414322376251,
+      "maximum_yes_probability": 0.9046505093574524,
+      "range": 0.6357090771198273,
+      "weighted_range_at_prior0p2": 0.5085672616958619,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1525,
+      "minimum_yes_probability": 0.5,
+      "maximum_yes_probability": 0.8933094143867493,
+      "range": 0.39330941438674927,
+      "weighted_range_at_prior0p2": 0.31464753150939945,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 173,
+      "minimum_yes_probability": 0.0534033328294754,
+      "maximum_yes_probability": 0.9933071732521057,
+      "range": 0.9399038404226303,
+      "weighted_range_at_prior0p2": 0.7519230723381043,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1600,
+      "minimum_yes_probability": 0.3208213150501251,
+      "maximum_yes_probability": 0.970687747001648,
+      "range": 0.6498664319515228,
+      "weighted_range_at_prior0p2": 0.5198931455612182,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1502,
+      "minimum_yes_probability": 0.5926666259765625,
+      "maximum_yes_probability": 0.8933094143867493,
+      "range": 0.30064278841018677,
+      "weighted_range_at_prior0p2": 0.24051423072814943,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1463,
+      "minimum_yes_probability": 0.020332353189587593,
+      "maximum_yes_probability": 0.8807970285415649,
+      "range": 0.8604646753519773,
+      "weighted_range_at_prior0p2": 0.6883717402815819,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 183,
+      "minimum_yes_probability": 0.18242551386356354,
+      "maximum_yes_probability": 0.7057850360870361,
+      "range": 0.5233595222234726,
+      "weighted_range_at_prior0p2": 0.4186876177787781,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 815,
+      "minimum_yes_probability": 0.531209409236908,
+      "maximum_yes_probability": 0.7981867790222168,
+      "range": 0.26697736978530884,
+      "weighted_range_at_prior0p2": 0.21358189582824708,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1252,
+      "minimum_yes_probability": 0.43782350420951843,
+      "maximum_yes_probability": 0.8670357465744019,
+      "range": 0.4292122423648834,
+      "weighted_range_at_prior0p2": 0.34336979389190675,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 545,
+      "minimum_yes_probability": 0.06008664518594742,
+      "maximum_yes_probability": 0.9669140577316284,
+      "range": 0.906827412545681,
+      "weighted_range_at_prior0p2": 0.7254619300365448,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 836,
+      "minimum_yes_probability": 0.5,
+      "maximum_yes_probability": 0.9046505093574524,
+      "range": 0.4046505093574524,
+      "weighted_range_at_prior0p2": 0.3237204074859619,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1303,
+      "minimum_yes_probability": 0.2018132209777832,
+      "maximum_yes_probability": 0.8670357465744019,
+      "range": 0.6652225255966187,
+      "weighted_range_at_prior0p2": 0.5321780204772949,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1065,
+      "minimum_yes_probability": 0.16451644897460938,
+      "maximum_yes_probability": 0.8175744414329529,
+      "range": 0.6530579924583435,
+      "weighted_range_at_prior0p2": 0.5224463939666748,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 562,
+      "minimum_yes_probability": 0.5,
+      "maximum_yes_probability": 0.8807970285415649,
+      "range": 0.38079702854156494,
+      "weighted_range_at_prior0p2": 0.30463762283325196,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1756,
+      "minimum_yes_probability": 0.08509904146194458,
+      "maximum_yes_probability": 0.7310585379600525,
+      "range": 0.6459594964981079,
+      "weighted_range_at_prior0p2": 0.5167675971984863,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 738,
+      "minimum_yes_probability": 0.16451644897460938,
+      "maximum_yes_probability": 0.9149009585380554,
+      "range": 0.750384509563446,
+      "weighted_range_at_prior0p2": 0.6003076076507569,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1833,
+      "minimum_yes_probability": 0.06008664518594742,
+      "maximum_yes_probability": 0.24508501589298248,
+      "range": 0.18499837070703506,
+      "weighted_range_at_prior0p2": 0.14799869656562806,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 408,
+      "minimum_yes_probability": 0.06754669547080994,
+      "maximum_yes_probability": 0.6513549089431763,
+      "range": 0.5838082134723663,
+      "weighted_range_at_prior0p2": 0.4670465707778931,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 128,
+      "minimum_yes_probability": 0.13296423852443695,
+      "maximum_yes_probability": 0.9859364032745361,
+      "range": 0.8529721647500992,
+      "weighted_range_at_prior0p2": 0.6823777318000794,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 149,
+      "minimum_yes_probability": 0.562176525592804,
+      "maximum_yes_probability": 0.8933094143867493,
+      "range": 0.3311328887939453,
+      "weighted_range_at_prior0p2": 0.26490631103515627,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1157,
+      "minimum_yes_probability": 0.43782350420951843,
+      "maximum_yes_probability": 0.970687747001648,
+      "range": 0.5328642427921295,
+      "weighted_range_at_prior0p2": 0.42629139423370366,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1495,
+      "minimum_yes_probability": 0.18242551386356354,
+      "maximum_yes_probability": 0.8933094143867493,
+      "range": 0.7108839005231857,
+      "weighted_range_at_prior0p2": 0.5687071204185487,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1508,
+      "minimum_yes_probability": 0.7772998809814453,
+      "maximum_yes_probability": 0.9740425944328308,
+      "range": 0.1967427134513855,
+      "weighted_range_at_prior0p2": 0.1573941707611084,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1218,
+      "minimum_yes_probability": 0.037326883524656296,
+      "maximum_yes_probability": 0.9890130758285522,
+      "range": 0.951686192303896,
+      "weighted_range_at_prior0p2": 0.7613489538431168,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1634,
+      "minimum_yes_probability": 0.2018132209777832,
+      "maximum_yes_probability": 0.7310585379600525,
+      "range": 0.5292453169822693,
+      "weighted_range_at_prior0p2": 0.42339625358581545,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 598,
+      "minimum_yes_probability": 0.562176525592804,
+      "maximum_yes_probability": 0.9241418242454529,
+      "range": 0.3619652986526489,
+      "weighted_range_at_prior0p2": 0.28957223892211914,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1615,
+      "minimum_yes_probability": 0.13296423852443695,
+      "maximum_yes_probability": 0.7772998809814453,
+      "range": 0.6443356424570084,
+      "weighted_range_at_prior0p2": 0.5154685139656067,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 946,
+      "minimum_yes_probability": 0.43782350420951843,
+      "maximum_yes_probability": 0.9465966820716858,
+      "range": 0.5087731778621674,
+      "weighted_range_at_prior0p2": 0.4070185422897339,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1222,
+      "minimum_yes_probability": 0.5926666259765625,
+      "maximum_yes_probability": 0.8807970285415649,
+      "range": 0.28813040256500244,
+      "weighted_range_at_prior0p2": 0.23050432205200197,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1081,
+      "minimum_yes_probability": 0.4073334336280823,
+      "maximum_yes_probability": 0.9796676635742188,
+      "range": 0.5723342299461365,
+      "weighted_range_at_prior0p2": 0.4578673839569092,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 879,
+      "minimum_yes_probability": 0.03308597952127457,
+      "maximum_yes_probability": 0.622459352016449,
+      "range": 0.5893733724951744,
+      "weighted_range_at_prior0p2": 0.4714986979961395,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 657,
+      "minimum_yes_probability": 0.5,
+      "maximum_yes_probability": 0.8354835510253906,
+      "range": 0.3354835510253906,
+      "weighted_range_at_prior0p2": 0.2683868408203125,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 912,
+      "minimum_yes_probability": 0.11920291930437088,
+      "maximum_yes_probability": 0.2689414322376251,
+      "range": 0.14973851293325424,
+      "weighted_range_at_prior0p2": 0.1197908103466034,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 617,
+      "minimum_yes_probability": 0.3486451506614685,
+      "maximum_yes_probability": 0.7981867790222168,
+      "range": 0.4495416283607483,
+      "weighted_range_at_prior0p2": 0.35963330268859867,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 249,
+      "minimum_yes_probability": 0.531209409236908,
+      "maximum_yes_probability": 0.7549149990081787,
+      "range": 0.22370558977127075,
+      "weighted_range_at_prior0p2": 0.1789644718170166,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 99,
+      "minimum_yes_probability": 0.06754669547080994,
+      "maximum_yes_probability": 0.8933094143867493,
+      "range": 0.8257627189159393,
+      "weighted_range_at_prior0p2": 0.6606101751327516,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1287,
+      "minimum_yes_probability": 0.2018132209777832,
+      "maximum_yes_probability": 0.9465966820716858,
+      "range": 0.7447834610939026,
+      "weighted_range_at_prior0p2": 0.5958267688751221,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1130,
+      "minimum_yes_probability": 0.5,
+      "maximum_yes_probability": 0.7549149990081787,
+      "range": 0.2549149990081787,
+      "weighted_range_at_prior0p2": 0.20393199920654298,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 144,
+      "minimum_yes_probability": 0.08509904146194458,
+      "maximum_yes_probability": 0.9525741338729858,
+      "range": 0.8674750924110413,
+      "weighted_range_at_prior0p2": 0.6939800739288331,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 198,
+      "minimum_yes_probability": 0.2018132209777832,
+      "maximum_yes_probability": 0.4073334336280823,
+      "range": 0.20552021265029907,
+      "weighted_range_at_prior0p2": 0.16441617012023926,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 399,
+      "minimum_yes_probability": 0.2689414322376251,
+      "maximum_yes_probability": 0.9626730680465698,
+      "range": 0.6937316358089447,
+      "weighted_range_at_prior0p2": 0.5549853086471558,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 162,
+      "minimum_yes_probability": 0.08509904146194458,
+      "maximum_yes_probability": 0.8354835510253906,
+      "range": 0.750384509563446,
+      "weighted_range_at_prior0p2": 0.6003076076507569,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1764,
+      "minimum_yes_probability": 0.18242551386356354,
+      "maximum_yes_probability": 0.8933094143867493,
+      "range": 0.7108839005231857,
+      "weighted_range_at_prior0p2": 0.5687071204185487,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 907,
+      "minimum_yes_probability": 0.622459352016449,
+      "maximum_yes_probability": 0.9046505093574524,
+      "range": 0.2821911573410034,
+      "weighted_range_at_prior0p2": 0.22575292587280274,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1039,
+      "minimum_yes_probability": 0.09534946084022522,
+      "maximum_yes_probability": 0.9149009585380554,
+      "range": 0.8195514976978302,
+      "weighted_range_at_prior0p2": 0.6556411981582642,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1877,
+      "minimum_yes_probability": 0.13296423852443695,
+      "maximum_yes_probability": 0.8807970285415649,
+      "range": 0.747832790017128,
+      "weighted_range_at_prior0p2": 0.5982662320137024,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 312,
+      "minimum_yes_probability": 0.6791787147521973,
+      "maximum_yes_probability": 0.9399133324623108,
+      "range": 0.2607346177101135,
+      "weighted_range_at_prior0p2": 0.20858769416809084,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 436,
+      "minimum_yes_probability": 0.13296423852443695,
+      "maximum_yes_probability": 0.531209409236908,
+      "range": 0.398245170712471,
+      "weighted_range_at_prior0p2": 0.3185961365699768,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 343,
+      "minimum_yes_probability": 0.14804719388484955,
+      "maximum_yes_probability": 0.9324532747268677,
+      "range": 0.7844060808420181,
+      "weighted_range_at_prior0p2": 0.6275248646736146,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1771,
+      "minimum_yes_probability": 0.531209409236908,
+      "maximum_yes_probability": 0.9324532747268677,
+      "range": 0.4012438654899597,
+      "weighted_range_at_prior0p2": 0.3209950923919678,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1699,
+      "minimum_yes_probability": 0.2689414322376251,
+      "maximum_yes_probability": 0.8354835510253906,
+      "range": 0.5665421187877655,
+      "weighted_range_at_prior0p2": 0.45323369503021244,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1289,
+      "minimum_yes_probability": 0.3486451506614685,
+      "maximum_yes_probability": 0.9525741338729858,
+      "range": 0.6039289832115173,
+      "weighted_range_at_prior0p2": 0.4831431865692139,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1707,
+      "minimum_yes_probability": 0.13296423852443695,
+      "maximum_yes_probability": 0.6791787147521973,
+      "range": 0.5462144762277603,
+      "weighted_range_at_prior0p2": 0.4369715809822083,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1355,
+      "minimum_yes_probability": 0.16451644897460938,
+      "maximum_yes_probability": 0.851952850818634,
+      "range": 0.6874364018440247,
+      "weighted_range_at_prior0p2": 0.5499491214752198,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 964,
+      "minimum_yes_probability": 0.16451644897460938,
+      "maximum_yes_probability": 0.8175744414329529,
+      "range": 0.6530579924583435,
+      "weighted_range_at_prior0p2": 0.5224463939666748,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 130,
+      "minimum_yes_probability": 0.3486451506614685,
+      "maximum_yes_probability": 0.8354835510253906,
+      "range": 0.4868384003639221,
+      "weighted_range_at_prior0p2": 0.3894707202911377,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1779,
+      "minimum_yes_probability": 0.01243165135383606,
+      "maximum_yes_probability": 0.7981867790222168,
+      "range": 0.7857551276683807,
+      "weighted_range_at_prior0p2": 0.6286041021347046,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 908,
+      "minimum_yes_probability": 0.037326883524656296,
+      "maximum_yes_probability": 0.29421496391296387,
+      "range": 0.25688808038830757,
+      "weighted_range_at_prior0p2": 0.20551046431064607,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1721,
+      "minimum_yes_probability": 0.4073334336280823,
+      "maximum_yes_probability": 0.7549149990081787,
+      "range": 0.34758156538009644,
+      "weighted_range_at_prior0p2": 0.27806525230407714,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1509,
+      "minimum_yes_probability": 0.3775406777858734,
+      "maximum_yes_probability": 0.9324532747268677,
+      "range": 0.5549125969409943,
+      "weighted_range_at_prior0p2": 0.44393007755279545,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1500,
+      "minimum_yes_probability": 0.562176525592804,
+      "maximum_yes_probability": 0.8354835510253906,
+      "range": 0.27330702543258667,
+      "weighted_range_at_prior0p2": 0.21864562034606935,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1021,
+      "minimum_yes_probability": 0.10669060051441193,
+      "maximum_yes_probability": 0.9399133324623108,
+      "range": 0.8332227319478989,
+      "weighted_range_at_prior0p2": 0.6665781855583192,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1572,
+      "minimum_yes_probability": 0.22270014882087708,
+      "maximum_yes_probability": 0.9525741338729858,
+      "range": 0.7298739850521088,
+      "weighted_range_at_prior0p2": 0.5838991880416871,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 347,
+      "minimum_yes_probability": 0.3775406777858734,
+      "maximum_yes_probability": 0.7981867790222168,
+      "range": 0.4206461012363434,
+      "weighted_range_at_prior0p2": 0.33651688098907473,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 706,
+      "minimum_yes_probability": 0.622459352016449,
+      "maximum_yes_probability": 0.8354835510253906,
+      "range": 0.21302419900894165,
+      "weighted_range_at_prior0p2": 0.17041935920715334,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 670,
+      "minimum_yes_probability": 0.4687906503677368,
+      "maximum_yes_probability": 0.9046505093574524,
+      "range": 0.4358598589897156,
+      "weighted_range_at_prior0p2": 0.34868788719177246,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 510,
+      "minimum_yes_probability": 0.7310585379600525,
+      "maximum_yes_probability": 0.851952850818634,
+      "range": 0.12089431285858154,
+      "weighted_range_at_prior0p2": 0.09671545028686523,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1383,
+      "minimum_yes_probability": 0.3775406777858734,
+      "maximum_yes_probability": 0.851952850818634,
+      "range": 0.4744121730327606,
+      "weighted_range_at_prior0p2": 0.3795297384262085,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 6,
+      "minimum_yes_probability": 0.14804719388484955,
+      "maximum_yes_probability": 0.9933071732521057,
+      "range": 0.8452599793672562,
+      "weighted_range_at_prior0p2": 0.676207983493805,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 13,
+      "minimum_yes_probability": 0.43782350420951843,
+      "maximum_yes_probability": 0.7772998809814453,
+      "range": 0.3394763767719269,
+      "weighted_range_at_prior0p2": 0.2715811014175415,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 21,
+      "minimum_yes_probability": 0.04742587357759476,
+      "maximum_yes_probability": 0.8354835510253906,
+      "range": 0.7880576774477959,
+      "weighted_range_at_prior0p2": 0.6304461419582368,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 23,
+      "minimum_yes_probability": 0.01590639166533947,
+      "maximum_yes_probability": 0.9740425944328308,
+      "range": 0.9581362027674913,
+      "weighted_range_at_prior0p2": 0.7665089622139931,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 26,
+      "minimum_yes_probability": 0.4687906503677368,
+      "maximum_yes_probability": 0.9465966820716858,
+      "range": 0.477806031703949,
+      "weighted_range_at_prior0p2": 0.3822448253631592,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 28,
+      "minimum_yes_probability": 0.0534033328294754,
+      "maximum_yes_probability": 0.8354835510253906,
+      "range": 0.7820802181959152,
+      "weighted_range_at_prior0p2": 0.6256641745567322,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 32,
+      "minimum_yes_probability": 0.10669060051441193,
+      "maximum_yes_probability": 0.622459352016449,
+      "range": 0.515768751502037,
+      "weighted_range_at_prior0p2": 0.41261500120162964,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 45,
+      "minimum_yes_probability": 0.7549149990081787,
+      "maximum_yes_probability": 0.9149009585380554,
+      "range": 0.1599859595298767,
+      "weighted_range_at_prior0p2": 0.12798876762390138,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 48,
+      "minimum_yes_probability": 0.3208213150501251,
+      "maximum_yes_probability": 0.7310585379600525,
+      "range": 0.41023722290992737,
+      "weighted_range_at_prior0p2": 0.32818977832794194,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 49,
+      "minimum_yes_probability": 0.5926666259765625,
+      "maximum_yes_probability": 0.8807970285415649,
+      "range": 0.28813040256500244,
+      "weighted_range_at_prior0p2": 0.23050432205200197,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 51,
+      "minimum_yes_probability": 0.11920291930437088,
+      "maximum_yes_probability": 0.9324532747268677,
+      "range": 0.8132503554224968,
+      "weighted_range_at_prior0p2": 0.6506002843379974,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 57,
+      "minimum_yes_probability": 0.562176525592804,
+      "maximum_yes_probability": 0.9241418242454529,
+      "range": 0.3619652986526489,
+      "weighted_range_at_prior0p2": 0.28957223892211914,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 58,
+      "minimum_yes_probability": 0.16451644897460938,
+      "maximum_yes_probability": 0.9465966820716858,
+      "range": 0.7820802330970764,
+      "weighted_range_at_prior0p2": 0.6256641864776612,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 60,
+      "minimum_yes_probability": 0.14804719388484955,
+      "maximum_yes_probability": 0.7772998809814453,
+      "range": 0.6292526870965958,
+      "weighted_range_at_prior0p2": 0.5034021496772766,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 80,
+      "minimum_yes_probability": 0.10669060051441193,
+      "maximum_yes_probability": 0.851952850818634,
+      "range": 0.7452622503042221,
+      "weighted_range_at_prior0p2": 0.5962098002433777,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 83,
+      "minimum_yes_probability": 0.18242551386356354,
+      "maximum_yes_probability": 0.531209409236908,
+      "range": 0.3487838953733444,
+      "weighted_range_at_prior0p2": 0.27902711629867555,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 88,
+      "minimum_yes_probability": 0.3775406777858734,
+      "maximum_yes_probability": 0.8175744414329529,
+      "range": 0.44003376364707947,
+      "weighted_range_at_prior0p2": 0.3520270109176636,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 91,
+      "minimum_yes_probability": 0.07585817575454712,
+      "maximum_yes_probability": 0.4687906503677368,
+      "range": 0.3929324746131897,
+      "weighted_range_at_prior0p2": 0.3143459796905518,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 93,
+      "minimum_yes_probability": 0.014063626527786255,
+      "maximum_yes_probability": 0.7310585379600525,
+      "range": 0.7169949114322662,
+      "weighted_range_at_prior0p2": 0.573595929145813,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 95,
+      "minimum_yes_probability": 0.14804719388484955,
+      "maximum_yes_probability": 0.5,
+      "range": 0.35195280611515045,
+      "weighted_range_at_prior0p2": 0.2815622448921204,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 101,
+      "minimum_yes_probability": 0.531209409236908,
+      "maximum_yes_probability": 0.957912266254425,
+      "range": 0.4267028570175171,
+      "weighted_range_at_prior0p2": 0.3413622856140137,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 105,
+      "minimum_yes_probability": 0.4073334336280823,
+      "maximum_yes_probability": 0.851952850818634,
+      "range": 0.44461941719055176,
+      "weighted_range_at_prior0p2": 0.35569553375244145,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 114,
+      "minimum_yes_probability": 0.4073334336280823,
+      "maximum_yes_probability": 0.9820137619972229,
+      "range": 0.5746803283691406,
+      "weighted_range_at_prior0p2": 0.45974426269531254,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 159,
+      "minimum_yes_probability": 0.3775406777858734,
+      "maximum_yes_probability": 0.957912266254425,
+      "range": 0.5803715884685516,
+      "weighted_range_at_prior0p2": 0.46429727077484134,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 175,
+      "minimum_yes_probability": 0.020332353189587593,
+      "maximum_yes_probability": 0.8175744414329529,
+      "range": 0.7972420882433653,
+      "weighted_range_at_prior0p2": 0.6377936705946923,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 190,
+      "minimum_yes_probability": 0.0534033328294754,
+      "maximum_yes_probability": 0.622459352016449,
+      "range": 0.5690560191869736,
+      "weighted_range_at_prior0p2": 0.4552448153495789,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 195,
+      "minimum_yes_probability": 0.29421496391296387,
+      "maximum_yes_probability": 0.8354835510253906,
+      "range": 0.5412685871124268,
+      "weighted_range_at_prior0p2": 0.4330148696899414,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 199,
+      "minimum_yes_probability": 0.5926666259765625,
+      "maximum_yes_probability": 0.8175744414329529,
+      "range": 0.22490781545639038,
+      "weighted_range_at_prior0p2": 0.1799262523651123,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 203,
+      "minimum_yes_probability": 0.622459352016449,
+      "maximum_yes_probability": 0.9740425944328308,
+      "range": 0.35158324241638184,
+      "weighted_range_at_prior0p2": 0.2812665939331055,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 204,
+      "minimum_yes_probability": 0.18242551386356354,
+      "maximum_yes_probability": 0.9399133324623108,
+      "range": 0.7574878185987473,
+      "weighted_range_at_prior0p2": 0.6059902548789978,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 213,
+      "minimum_yes_probability": 0.06754669547080994,
+      "maximum_yes_probability": 0.7057850360870361,
+      "range": 0.6382383406162262,
+      "weighted_range_at_prior0p2": 0.510590672492981,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 233,
+      "minimum_yes_probability": 0.18242551386356354,
+      "maximum_yes_probability": 0.957912266254425,
+      "range": 0.7754867523908615,
+      "weighted_range_at_prior0p2": 0.6203894019126892,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 237,
+      "minimum_yes_probability": 0.8354835510253906,
+      "maximum_yes_probability": 0.9324532747268677,
+      "range": 0.09696972370147705,
+      "weighted_range_at_prior0p2": 0.07757577896118165,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 255,
+      "minimum_yes_probability": 0.43782350420951843,
+      "maximum_yes_probability": 0.7310585379600525,
+      "range": 0.29323503375053406,
+      "weighted_range_at_prior0p2": 0.23458802700042725,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 259,
+      "minimum_yes_probability": 0.531209409236908,
+      "maximum_yes_probability": 0.8670357465744019,
+      "range": 0.3358263373374939,
+      "weighted_range_at_prior0p2": 0.2686610698699951,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 306,
+      "minimum_yes_probability": 0.3208213150501251,
+      "maximum_yes_probability": 0.9859364032745361,
+      "range": 0.665115088224411,
+      "weighted_range_at_prior0p2": 0.5320920705795288,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 321,
+      "minimum_yes_probability": 0.2689414322376251,
+      "maximum_yes_probability": 0.7772998809814453,
+      "range": 0.5083584487438202,
+      "weighted_range_at_prior0p2": 0.4066867589950562,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 323,
+      "minimum_yes_probability": 0.3208213150501251,
+      "maximum_yes_probability": 0.851952850818634,
+      "range": 0.5311315357685089,
+      "weighted_range_at_prior0p2": 0.4249052286148072,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 329,
+      "minimum_yes_probability": 0.5926666259765625,
+      "maximum_yes_probability": 0.9525741338729858,
+      "range": 0.35990750789642334,
+      "weighted_range_at_prior0p2": 0.28792600631713866,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 339,
+      "minimum_yes_probability": 0.07585817575454712,
+      "maximum_yes_probability": 0.8807970285415649,
+      "range": 0.8049388527870178,
+      "weighted_range_at_prior0p2": 0.6439510822296143,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 348,
+      "minimum_yes_probability": 0.5926666259765625,
+      "maximum_yes_probability": 0.8670357465744019,
+      "range": 0.27436912059783936,
+      "weighted_range_at_prior0p2": 0.21949529647827148,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 357,
+      "minimum_yes_probability": 0.531209409236908,
+      "maximum_yes_probability": 0.8670357465744019,
+      "range": 0.3358263373374939,
+      "weighted_range_at_prior0p2": 0.2686610698699951,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 371,
+      "minimum_yes_probability": 0.22270014882087708,
+      "maximum_yes_probability": 0.7981867790222168,
+      "range": 0.5754866302013397,
+      "weighted_range_at_prior0p2": 0.4603893041610718,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 381,
+      "minimum_yes_probability": 0.3775406777858734,
+      "maximum_yes_probability": 0.851952850818634,
+      "range": 0.4744121730327606,
+      "weighted_range_at_prior0p2": 0.3795297384262085,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 391,
+      "minimum_yes_probability": 0.43782350420951843,
+      "maximum_yes_probability": 0.7310585379600525,
+      "range": 0.29323503375053406,
+      "weighted_range_at_prior0p2": 0.23458802700042725,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 405,
+      "minimum_yes_probability": 0.531209409236908,
+      "maximum_yes_probability": 0.8670357465744019,
+      "range": 0.3358263373374939,
+      "weighted_range_at_prior0p2": 0.2686610698699951,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 411,
+      "minimum_yes_probability": 0.02595735713839531,
+      "maximum_yes_probability": 0.4687906503677368,
+      "range": 0.4428332932293415,
+      "weighted_range_at_prior0p2": 0.35426663458347324,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 418,
+      "minimum_yes_probability": 0.4073334336280823,
+      "maximum_yes_probability": 0.7981867790222168,
+      "range": 0.3908533453941345,
+      "weighted_range_at_prior0p2": 0.31268267631530766,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 424,
+      "minimum_yes_probability": 0.3486451506614685,
+      "maximum_yes_probability": 0.6791787147521973,
+      "range": 0.33053356409072876,
+      "weighted_range_at_prior0p2": 0.26442685127258303,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 435,
+      "minimum_yes_probability": 0.4073334336280823,
+      "maximum_yes_probability": 0.8670357465744019,
+      "range": 0.4597023129463196,
+      "weighted_range_at_prior0p2": 0.36776185035705566,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 438,
+      "minimum_yes_probability": 0.5926666259765625,
+      "maximum_yes_probability": 0.851952850818634,
+      "range": 0.25928622484207153,
+      "weighted_range_at_prior0p2": 0.20742897987365724,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 444,
+      "minimum_yes_probability": 0.07585817575454712,
+      "maximum_yes_probability": 0.7057850360870361,
+      "range": 0.629926860332489,
+      "weighted_range_at_prior0p2": 0.5039414882659913,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 446,
+      "minimum_yes_probability": 0.3775406777858734,
+      "maximum_yes_probability": 0.7772998809814453,
+      "range": 0.3997592031955719,
+      "weighted_range_at_prior0p2": 0.31980736255645753,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 452,
+      "minimum_yes_probability": 0.4073334336280823,
+      "maximum_yes_probability": 0.8175744414329529,
+      "range": 0.4102410078048706,
+      "weighted_range_at_prior0p2": 0.3281928062438965,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 484,
+      "minimum_yes_probability": 0.4687906503677368,
+      "maximum_yes_probability": 0.9241418242454529,
+      "range": 0.45535117387771606,
+      "weighted_range_at_prior0p2": 0.36428093910217285,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 492,
+      "minimum_yes_probability": 0.2018132209777832,
+      "maximum_yes_probability": 0.9149009585380554,
+      "range": 0.7130877375602722,
+      "weighted_range_at_prior0p2": 0.5704701900482178,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 493,
+      "minimum_yes_probability": 0.14804719388484955,
+      "maximum_yes_probability": 0.9324532747268677,
+      "range": 0.7844060808420181,
+      "weighted_range_at_prior0p2": 0.6275248646736146,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 503,
+      "minimum_yes_probability": 0.531209409236908,
+      "maximum_yes_probability": 0.851952850818634,
+      "range": 0.3207434415817261,
+      "weighted_range_at_prior0p2": 0.2565947532653809,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 506,
+      "minimum_yes_probability": 0.5926666259765625,
+      "maximum_yes_probability": 0.9241418242454529,
+      "range": 0.3314751982688904,
+      "weighted_range_at_prior0p2": 0.2651801586151123,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 518,
+      "minimum_yes_probability": 0.5,
+      "maximum_yes_probability": 0.8175744414329529,
+      "range": 0.3175744414329529,
+      "weighted_range_at_prior0p2": 0.2540595531463623,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 523,
+      "minimum_yes_probability": 0.622459352016449,
+      "maximum_yes_probability": 0.8175744414329529,
+      "range": 0.1951150894165039,
+      "weighted_range_at_prior0p2": 0.15609207153320315,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 531,
+      "minimum_yes_probability": 0.3208213150501251,
+      "maximum_yes_probability": 0.8807970285415649,
+      "range": 0.5599757134914398,
+      "weighted_range_at_prior0p2": 0.4479805707931519,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 536,
+      "minimum_yes_probability": 0.4687906503677368,
+      "maximum_yes_probability": 0.8933094143867493,
+      "range": 0.42451876401901245,
+      "weighted_range_at_prior0p2": 0.33961501121521,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 544,
+      "minimum_yes_probability": 0.29421496391296387,
+      "maximum_yes_probability": 0.977022647857666,
+      "range": 0.6828076839447021,
+      "weighted_range_at_prior0p2": 0.5462461471557617,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 553,
+      "minimum_yes_probability": 0.0534033328294754,
+      "maximum_yes_probability": 0.8807970285415649,
+      "range": 0.8273936957120895,
+      "weighted_range_at_prior0p2": 0.6619149565696717,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 554,
+      "minimum_yes_probability": 0.18242551386356354,
+      "maximum_yes_probability": 0.7057850360870361,
+      "range": 0.5233595222234726,
+      "weighted_range_at_prior0p2": 0.4186876177787781,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 559,
+      "minimum_yes_probability": 0.07585817575454712,
+      "maximum_yes_probability": 0.8354835510253906,
+      "range": 0.7596253752708435,
+      "weighted_range_at_prior0p2": 0.6077003002166749,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 563,
+      "minimum_yes_probability": 0.08509904146194458,
+      "maximum_yes_probability": 0.8670357465744019,
+      "range": 0.7819367051124573,
+      "weighted_range_at_prior0p2": 0.6255493640899659,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 566,
+      "minimum_yes_probability": 0.16451644897460938,
+      "maximum_yes_probability": 0.7772998809814453,
+      "range": 0.6127834320068359,
+      "weighted_range_at_prior0p2": 0.49022674560546875,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 578,
+      "minimum_yes_probability": 0.7310585379600525,
+      "maximum_yes_probability": 0.9324532747268677,
+      "range": 0.20139473676681519,
+      "weighted_range_at_prior0p2": 0.16111578941345217,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 590,
+      "minimum_yes_probability": 0.4687906503677368,
+      "maximum_yes_probability": 0.9399133324623108,
+      "range": 0.471122682094574,
+      "weighted_range_at_prior0p2": 0.3768981456756592,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 606,
+      "minimum_yes_probability": 0.5926666259765625,
+      "maximum_yes_probability": 0.8807970285415649,
+      "range": 0.28813040256500244,
+      "weighted_range_at_prior0p2": 0.23050432205200197,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 613,
+      "minimum_yes_probability": 0.29421496391296387,
+      "maximum_yes_probability": 0.9149009585380554,
+      "range": 0.6206859946250916,
+      "weighted_range_at_prior0p2": 0.49654879570007326,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 620,
+      "minimum_yes_probability": 0.3208213150501251,
+      "maximum_yes_probability": 0.8175744414329529,
+      "range": 0.49675312638282776,
+      "weighted_range_at_prior0p2": 0.39740250110626224,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 628,
+      "minimum_yes_probability": 0.6513549089431763,
+      "maximum_yes_probability": 0.8670357465744019,
+      "range": 0.21568083763122559,
+      "weighted_range_at_prior0p2": 0.17254467010498048,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 661,
+      "minimum_yes_probability": 0.06008664518594742,
+      "maximum_yes_probability": 0.5926666259765625,
+      "range": 0.5325799807906151,
+      "weighted_range_at_prior0p2": 0.42606398463249207,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 664,
+      "minimum_yes_probability": 0.4073334336280823,
+      "maximum_yes_probability": 0.8933094143867493,
+      "range": 0.485975980758667,
+      "weighted_range_at_prior0p2": 0.3887807846069336,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 672,
+      "minimum_yes_probability": 0.4687906503677368,
+      "maximum_yes_probability": 0.8807970285415649,
+      "range": 0.4120063781738281,
+      "weighted_range_at_prior0p2": 0.3296051025390625,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 682,
+      "minimum_yes_probability": 0.0534033328294754,
+      "maximum_yes_probability": 0.7981867790222168,
+      "range": 0.7447834461927414,
+      "weighted_range_at_prior0p2": 0.5958267569541932,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 693,
+      "minimum_yes_probability": 0.43782350420951843,
+      "maximum_yes_probability": 0.9149009585380554,
+      "range": 0.477077454328537,
+      "weighted_range_at_prior0p2": 0.3816619634628296,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 698,
+      "minimum_yes_probability": 0.24508501589298248,
+      "maximum_yes_probability": 0.9669140577316284,
+      "range": 0.7218290418386459,
+      "weighted_range_at_prior0p2": 0.5774632334709168,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 715,
+      "minimum_yes_probability": 0.2018132209777832,
+      "maximum_yes_probability": 0.7981867790222168,
+      "range": 0.5963735580444336,
+      "weighted_range_at_prior0p2": 0.4770988464355469,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 719,
+      "minimum_yes_probability": 0.14804719388484955,
+      "maximum_yes_probability": 0.9399133324623108,
+      "range": 0.7918661385774612,
+      "weighted_range_at_prior0p2": 0.633492910861969,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 731,
+      "minimum_yes_probability": 0.6791787147521973,
+      "maximum_yes_probability": 0.9149009585380554,
+      "range": 0.23572224378585815,
+      "weighted_range_at_prior0p2": 0.18857779502868655,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 737,
+      "minimum_yes_probability": 0.08509904146194458,
+      "maximum_yes_probability": 0.851952850818634,
+      "range": 0.7668538093566895,
+      "weighted_range_at_prior0p2": 0.6134830474853517,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 748,
+      "minimum_yes_probability": 0.10669060051441193,
+      "maximum_yes_probability": 0.8933094143867493,
+      "range": 0.7866188138723373,
+      "weighted_range_at_prior0p2": 0.6292950510978699,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 760,
+      "minimum_yes_probability": 0.5,
+      "maximum_yes_probability": 0.7057850360870361,
+      "range": 0.20578503608703613,
+      "weighted_range_at_prior0p2": 0.1646280288696289,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 762,
+      "minimum_yes_probability": 0.18242551386356354,
+      "maximum_yes_probability": 0.851952850818634,
+      "range": 0.6695273369550705,
+      "weighted_range_at_prior0p2": 0.5356218695640564,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 775,
+      "minimum_yes_probability": 0.24508501589298248,
+      "maximum_yes_probability": 0.8933094143867493,
+      "range": 0.6482243984937668,
+      "weighted_range_at_prior0p2": 0.5185795187950134,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 781,
+      "minimum_yes_probability": 0.3486451506614685,
+      "maximum_yes_probability": 0.7772998809814453,
+      "range": 0.4286547303199768,
+      "weighted_range_at_prior0p2": 0.34292378425598147,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 792,
+      "minimum_yes_probability": 0.5,
+      "maximum_yes_probability": 0.9399133324623108,
+      "range": 0.4399133324623108,
+      "weighted_range_at_prior0p2": 0.3519306659698487,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 793,
+      "minimum_yes_probability": 0.2018132209777832,
+      "maximum_yes_probability": 0.8933094143867493,
+      "range": 0.6914961934089661,
+      "weighted_range_at_prior0p2": 0.5531969547271729,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 797,
+      "minimum_yes_probability": 0.13296423852443695,
+      "maximum_yes_probability": 0.3775406777858734,
+      "range": 0.24457643926143646,
+      "weighted_range_at_prior0p2": 0.1956611514091492,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 803,
+      "minimum_yes_probability": 0.29421496391296387,
+      "maximum_yes_probability": 0.9626730680465698,
+      "range": 0.668458104133606,
+      "weighted_range_at_prior0p2": 0.5347664833068848,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 804,
+      "minimum_yes_probability": 0.562176525592804,
+      "maximum_yes_probability": 0.8933094143867493,
+      "range": 0.3311328887939453,
+      "weighted_range_at_prior0p2": 0.26490631103515627,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 813,
+      "minimum_yes_probability": 0.18242551386356354,
+      "maximum_yes_probability": 0.622459352016449,
+      "range": 0.44003383815288544,
+      "weighted_range_at_prior0p2": 0.35202707052230836,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 824,
+      "minimum_yes_probability": 0.5,
+      "maximum_yes_probability": 0.8807970285415649,
+      "range": 0.38079702854156494,
+      "weighted_range_at_prior0p2": 0.30463762283325196,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 830,
+      "minimum_yes_probability": 0.0534033328294754,
+      "maximum_yes_probability": 0.9324532747268677,
+      "range": 0.8790499418973923,
+      "weighted_range_at_prior0p2": 0.7032399535179139,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 831,
+      "minimum_yes_probability": 0.2689414322376251,
+      "maximum_yes_probability": 0.7057850360870361,
+      "range": 0.436843603849411,
+      "weighted_range_at_prior0p2": 0.34947488307952884,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 837,
+      "minimum_yes_probability": 0.13296423852443695,
+      "maximum_yes_probability": 0.7772998809814453,
+      "range": 0.6443356424570084,
+      "weighted_range_at_prior0p2": 0.5154685139656067,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 841,
+      "minimum_yes_probability": 0.562176525592804,
+      "maximum_yes_probability": 0.8175744414329529,
+      "range": 0.2553979158401489,
+      "weighted_range_at_prior0p2": 0.20431833267211916,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 854,
+      "minimum_yes_probability": 0.11920291930437088,
+      "maximum_yes_probability": 0.4073334336280823,
+      "range": 0.2881305143237114,
+      "weighted_range_at_prior0p2": 0.23050441145896913,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 877,
+      "minimum_yes_probability": 0.0534033328294754,
+      "maximum_yes_probability": 0.7310585379600525,
+      "range": 0.6776552051305771,
+      "weighted_range_at_prior0p2": 0.5421241641044617,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 883,
+      "minimum_yes_probability": 0.2689414322376251,
+      "maximum_yes_probability": 0.6791787147521973,
+      "range": 0.41023728251457214,
+      "weighted_range_at_prior0p2": 0.32818982601165775,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 885,
+      "minimum_yes_probability": 0.09534946084022522,
+      "maximum_yes_probability": 0.7772998809814453,
+      "range": 0.6819504201412201,
+      "weighted_range_at_prior0p2": 0.545560336112976,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 889,
+      "minimum_yes_probability": 0.07585817575454712,
+      "maximum_yes_probability": 0.7310585379600525,
+      "range": 0.6552003622055054,
+      "weighted_range_at_prior0p2": 0.5241602897644043,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 891,
+      "minimum_yes_probability": 0.13296423852443695,
+      "maximum_yes_probability": 0.562176525592804,
+      "range": 0.429212287068367,
+      "weighted_range_at_prior0p2": 0.34336982965469365,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 937,
+      "minimum_yes_probability": 0.11920291930437088,
+      "maximum_yes_probability": 0.6791787147521973,
+      "range": 0.5599757954478264,
+      "weighted_range_at_prior0p2": 0.44798063635826113,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 942,
+      "minimum_yes_probability": 0.4687906503677368,
+      "maximum_yes_probability": 0.957912266254425,
+      "range": 0.48912161588668823,
+      "weighted_range_at_prior0p2": 0.3912972927093506,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 955,
+      "minimum_yes_probability": 0.43782350420951843,
+      "maximum_yes_probability": 0.8807970285415649,
+      "range": 0.4429735243320465,
+      "weighted_range_at_prior0p2": 0.3543788194656372,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 962,
+      "minimum_yes_probability": 0.3775406777858734,
+      "maximum_yes_probability": 0.9525741338729858,
+      "range": 0.5750334560871124,
+      "weighted_range_at_prior0p2": 0.46002676486968996,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 963,
+      "minimum_yes_probability": 0.6791787147521973,
+      "maximum_yes_probability": 0.977022647857666,
+      "range": 0.29784393310546875,
+      "weighted_range_at_prior0p2": 0.238275146484375,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 978,
+      "minimum_yes_probability": 0.3208213150501251,
+      "maximum_yes_probability": 0.5926666259765625,
+      "range": 0.2718453109264374,
+      "weighted_range_at_prior0p2": 0.2174762487411499,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 991,
+      "minimum_yes_probability": 0.5,
+      "maximum_yes_probability": 0.9046505093574524,
+      "range": 0.4046505093574524,
+      "weighted_range_at_prior0p2": 0.3237204074859619,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 993,
+      "minimum_yes_probability": 0.2689414322376251,
+      "maximum_yes_probability": 0.7981867790222168,
+      "range": 0.5292453467845917,
+      "weighted_range_at_prior0p2": 0.4233962774276734,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1004,
+      "minimum_yes_probability": 0.06754669547080994,
+      "maximum_yes_probability": 0.9399133324623108,
+      "range": 0.8723666369915009,
+      "weighted_range_at_prior0p2": 0.6978933095932007,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1019,
+      "minimum_yes_probability": 0.562176525592804,
+      "maximum_yes_probability": 0.9149009585380554,
+      "range": 0.35272443294525146,
+      "weighted_range_at_prior0p2": 0.2821795463562012,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1027,
+      "minimum_yes_probability": 0.3486451506614685,
+      "maximum_yes_probability": 0.851952850818634,
+      "range": 0.5033077001571655,
+      "weighted_range_at_prior0p2": 0.40264616012573246,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1034,
+      "minimum_yes_probability": 0.11920291930437088,
+      "maximum_yes_probability": 0.9796676635742188,
+      "range": 0.8604647442698479,
+      "weighted_range_at_prior0p2": 0.6883717954158783,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1070,
+      "minimum_yes_probability": 0.18242551386356354,
+      "maximum_yes_probability": 0.8807970285415649,
+      "range": 0.6983715146780014,
+      "weighted_range_at_prior0p2": 0.5586972117424012,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1084,
+      "minimum_yes_probability": 0.18242551386356354,
+      "maximum_yes_probability": 0.8175744414329529,
+      "range": 0.6351489275693893,
+      "weighted_range_at_prior0p2": 0.5081191420555115,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1096,
+      "minimum_yes_probability": 0.0534033328294754,
+      "maximum_yes_probability": 0.9241418242454529,
+      "range": 0.8707384914159775,
+      "weighted_range_at_prior0p2": 0.696590793132782,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1098,
+      "minimum_yes_probability": 0.22270014882087708,
+      "maximum_yes_probability": 0.8933094143867493,
+      "range": 0.6706092655658722,
+      "weighted_range_at_prior0p2": 0.5364874124526978,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1104,
+      "minimum_yes_probability": 0.622459352016449,
+      "maximum_yes_probability": 0.9241418242454529,
+      "range": 0.3016824722290039,
+      "weighted_range_at_prior0p2": 0.24134597778320313,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1105,
+      "minimum_yes_probability": 0.7057850360870361,
+      "maximum_yes_probability": 0.9465966820716858,
+      "range": 0.24081164598464966,
+      "weighted_range_at_prior0p2": 0.19264931678771974,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1114,
+      "minimum_yes_probability": 0.5,
+      "maximum_yes_probability": 0.8670357465744019,
+      "range": 0.36703574657440186,
+      "weighted_range_at_prior0p2": 0.2936285972595215,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1115,
+      "minimum_yes_probability": 0.01798621006309986,
+      "maximum_yes_probability": 0.622459352016449,
+      "range": 0.6044731419533491,
+      "weighted_range_at_prior0p2": 0.48357851356267934,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1121,
+      "minimum_yes_probability": 0.29421496391296387,
+      "maximum_yes_probability": 0.7772998809814453,
+      "range": 0.48308491706848145,
+      "weighted_range_at_prior0p2": 0.38646793365478516,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1135,
+      "minimum_yes_probability": 0.11920291930437088,
+      "maximum_yes_probability": 0.7772998809814453,
+      "range": 0.6580969616770744,
+      "weighted_range_at_prior0p2": 0.5264775693416596,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1174,
+      "minimum_yes_probability": 0.04742587357759476,
+      "maximum_yes_probability": 0.9902915358543396,
+      "range": 0.9428656622767448,
+      "weighted_range_at_prior0p2": 0.7542925298213959,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1194,
+      "minimum_yes_probability": 0.6513549089431763,
+      "maximum_yes_probability": 0.851952850818634,
+      "range": 0.20059794187545776,
+      "weighted_range_at_prior0p2": 0.1604783535003662,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1195,
+      "minimum_yes_probability": 0.22270014882087708,
+      "maximum_yes_probability": 0.9890130758285522,
+      "range": 0.7663129270076752,
+      "weighted_range_at_prior0p2": 0.6130503416061401,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1199,
+      "minimum_yes_probability": 0.04742587357759476,
+      "maximum_yes_probability": 0.6791787147521973,
+      "range": 0.6317528411746025,
+      "weighted_range_at_prior0p2": 0.505402272939682,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1269,
+      "minimum_yes_probability": 0.5,
+      "maximum_yes_probability": 0.9241418242454529,
+      "range": 0.4241418242454529,
+      "weighted_range_at_prior0p2": 0.3393134593963623,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1275,
+      "minimum_yes_probability": 0.01243165135383606,
+      "maximum_yes_probability": 0.4073334336280823,
+      "range": 0.3949017822742462,
+      "weighted_range_at_prior0p2": 0.315921425819397,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1285,
+      "minimum_yes_probability": 0.11920291930437088,
+      "maximum_yes_probability": 0.5,
+      "range": 0.3807970806956291,
+      "weighted_range_at_prior0p2": 0.3046376645565033,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1295,
+      "minimum_yes_probability": 0.6791787147521973,
+      "maximum_yes_probability": 0.9149009585380554,
+      "range": 0.23572224378585815,
+      "weighted_range_at_prior0p2": 0.18857779502868655,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1349,
+      "minimum_yes_probability": 0.3775406777858734,
+      "maximum_yes_probability": 0.9465966820716858,
+      "range": 0.5690560042858124,
+      "weighted_range_at_prior0p2": 0.4552448034286499,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1350,
+      "minimum_yes_probability": 0.5926666259765625,
+      "maximum_yes_probability": 0.9399133324623108,
+      "range": 0.3472467064857483,
+      "weighted_range_at_prior0p2": 0.27779736518859866,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1371,
+      "minimum_yes_probability": 0.06008664518594742,
+      "maximum_yes_probability": 0.29421496391296387,
+      "range": 0.23412831872701645,
+      "weighted_range_at_prior0p2": 0.18730265498161316,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1388,
+      "minimum_yes_probability": 0.3486451506614685,
+      "maximum_yes_probability": 0.9465966820716858,
+      "range": 0.5979515314102173,
+      "weighted_range_at_prior0p2": 0.47836122512817386,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1397,
+      "minimum_yes_probability": 0.531209409236908,
+      "maximum_yes_probability": 0.957912266254425,
+      "range": 0.4267028570175171,
+      "weighted_range_at_prior0p2": 0.3413622856140137,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1404,
+      "minimum_yes_probability": 0.24508501589298248,
+      "maximum_yes_probability": 0.9046505093574524,
+      "range": 0.6595654934644699,
+      "weighted_range_at_prior0p2": 0.527652394771576,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1416,
+      "minimum_yes_probability": 0.13296423852443695,
+      "maximum_yes_probability": 0.8670357465744019,
+      "range": 0.7340715080499649,
+      "weighted_range_at_prior0p2": 0.5872572064399719,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1418,
+      "minimum_yes_probability": 0.14804719388484955,
+      "maximum_yes_probability": 0.43782350420951843,
+      "range": 0.2897763103246689,
+      "weighted_range_at_prior0p2": 0.23182104825973512,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1421,
+      "minimum_yes_probability": 0.7310585379600525,
+      "maximum_yes_probability": 0.970687747001648,
+      "range": 0.23962920904159546,
+      "weighted_range_at_prior0p2": 0.19170336723327638,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1427,
+      "minimum_yes_probability": 0.2018132209777832,
+      "maximum_yes_probability": 0.622459352016449,
+      "range": 0.42064613103866577,
+      "weighted_range_at_prior0p2": 0.33651690483093266,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1434,
+      "minimum_yes_probability": 0.18242551386356354,
+      "maximum_yes_probability": 0.6791787147521973,
+      "range": 0.49675320088863373,
+      "weighted_range_at_prior0p2": 0.397402560710907,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1453,
+      "minimum_yes_probability": 0.3486451506614685,
+      "maximum_yes_probability": 0.8175744414329529,
+      "range": 0.4689292907714844,
+      "weighted_range_at_prior0p2": 0.3751434326171875,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1462,
+      "minimum_yes_probability": 0.07585817575454712,
+      "maximum_yes_probability": 0.7549149990081787,
+      "range": 0.6790568232536316,
+      "weighted_range_at_prior0p2": 0.5432454586029053,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1476,
+      "minimum_yes_probability": 0.5926666259765625,
+      "maximum_yes_probability": 0.9241418242454529,
+      "range": 0.3314751982688904,
+      "weighted_range_at_prior0p2": 0.2651801586151123,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1477,
+      "minimum_yes_probability": 0.3486451506614685,
+      "maximum_yes_probability": 0.5926666259765625,
+      "range": 0.244021475315094,
+      "weighted_range_at_prior0p2": 0.1952171802520752,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1521,
+      "minimum_yes_probability": 0.07585817575454712,
+      "maximum_yes_probability": 0.622459352016449,
+      "range": 0.5466011762619019,
+      "weighted_range_at_prior0p2": 0.43728094100952153,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1530,
+      "minimum_yes_probability": 0.14804719388484955,
+      "maximum_yes_probability": 0.9914224743843079,
+      "range": 0.8433752804994583,
+      "weighted_range_at_prior0p2": 0.6747002243995667,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1550,
+      "minimum_yes_probability": 0.5926666259765625,
+      "maximum_yes_probability": 0.9046505093574524,
+      "range": 0.3119838833808899,
+      "weighted_range_at_prior0p2": 0.24958710670471193,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1552,
+      "minimum_yes_probability": 0.531209409236908,
+      "maximum_yes_probability": 0.9046505093574524,
+      "range": 0.37344110012054443,
+      "weighted_range_at_prior0p2": 0.2987528800964356,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1559,
+      "minimum_yes_probability": 0.09534946084022522,
+      "maximum_yes_probability": 0.9820137619972229,
+      "range": 0.8866643011569977,
+      "weighted_range_at_prior0p2": 0.7093314409255982,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1560,
+      "minimum_yes_probability": 0.4687906503677368,
+      "maximum_yes_probability": 0.957912266254425,
+      "range": 0.48912161588668823,
+      "weighted_range_at_prior0p2": 0.3912972927093506,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1576,
+      "minimum_yes_probability": 0.18242551386356354,
+      "maximum_yes_probability": 0.9740425944328308,
+      "range": 0.7916170805692673,
+      "weighted_range_at_prior0p2": 0.6332936644554139,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1584,
+      "minimum_yes_probability": 0.16451644897460938,
+      "maximum_yes_probability": 0.9399133324623108,
+      "range": 0.7753968834877014,
+      "weighted_range_at_prior0p2": 0.6203175067901612,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1604,
+      "minimum_yes_probability": 0.16451644897460938,
+      "maximum_yes_probability": 0.8354835510253906,
+      "range": 0.6709671020507812,
+      "weighted_range_at_prior0p2": 0.536773681640625,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1636,
+      "minimum_yes_probability": 0.14804719388484955,
+      "maximum_yes_probability": 0.851952850818634,
+      "range": 0.7039056569337845,
+      "weighted_range_at_prior0p2": 0.5631245255470276,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1641,
+      "minimum_yes_probability": 0.3208213150501251,
+      "maximum_yes_probability": 0.9241418242454529,
+      "range": 0.6033205091953278,
+      "weighted_range_at_prior0p2": 0.48265640735626225,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1642,
+      "minimum_yes_probability": 0.08509904146194458,
+      "maximum_yes_probability": 0.8670357465744019,
+      "range": 0.7819367051124573,
+      "weighted_range_at_prior0p2": 0.6255493640899659,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1668,
+      "minimum_yes_probability": 0.0534033328294754,
+      "maximum_yes_probability": 0.29421496391296387,
+      "range": 0.24081163108348846,
+      "weighted_range_at_prior0p2": 0.19264930486679077,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1675,
+      "minimum_yes_probability": 0.2018132209777832,
+      "maximum_yes_probability": 0.8175744414329529,
+      "range": 0.6157612204551697,
+      "weighted_range_at_prior0p2": 0.49260897636413575,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1685,
+      "minimum_yes_probability": 0.4687906503677368,
+      "maximum_yes_probability": 0.7981867790222168,
+      "range": 0.32939612865448,
+      "weighted_range_at_prior0p2": 0.263516902923584,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1687,
+      "minimum_yes_probability": 0.622459352016449,
+      "maximum_yes_probability": 0.970687747001648,
+      "range": 0.348228394985199,
+      "weighted_range_at_prior0p2": 0.2785827159881592,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1710,
+      "minimum_yes_probability": 0.16451644897460938,
+      "maximum_yes_probability": 0.9820137619972229,
+      "range": 0.8174973130226135,
+      "weighted_range_at_prior0p2": 0.6539978504180909,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1712,
+      "minimum_yes_probability": 0.08509904146194458,
+      "maximum_yes_probability": 0.9046505093574524,
+      "range": 0.8195514678955078,
+      "weighted_range_at_prior0p2": 0.6556411743164063,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1724,
+      "minimum_yes_probability": 0.4687906503677368,
+      "maximum_yes_probability": 0.9241418242454529,
+      "range": 0.45535117387771606,
+      "weighted_range_at_prior0p2": 0.36428093910217285,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1731,
+      "minimum_yes_probability": 0.22270014882087708,
+      "maximum_yes_probability": 0.8175744414329529,
+      "range": 0.5948742926120758,
+      "weighted_range_at_prior0p2": 0.4758994340896607,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1736,
+      "minimum_yes_probability": 0.4073334336280823,
+      "maximum_yes_probability": 0.9046505093574524,
+      "range": 0.4973170757293701,
+      "weighted_range_at_prior0p2": 0.39785366058349614,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1755,
+      "minimum_yes_probability": 0.4073334336280823,
+      "maximum_yes_probability": 0.8933094143867493,
+      "range": 0.485975980758667,
+      "weighted_range_at_prior0p2": 0.3887807846069336,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1757,
+      "minimum_yes_probability": 0.3208213150501251,
+      "maximum_yes_probability": 0.9046505093574524,
+      "range": 0.5838291943073273,
+      "weighted_range_at_prior0p2": 0.46706335544586186,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1775,
+      "minimum_yes_probability": 0.4687906503677368,
+      "maximum_yes_probability": 0.8354835510253906,
+      "range": 0.3666929006576538,
+      "weighted_range_at_prior0p2": 0.29335432052612304,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1790,
+      "minimum_yes_probability": 0.6791787147521973,
+      "maximum_yes_probability": 0.9399133324623108,
+      "range": 0.2607346177101135,
+      "weighted_range_at_prior0p2": 0.20858769416809084,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1794,
+      "minimum_yes_probability": 0.22270014882087708,
+      "maximum_yes_probability": 0.8807970285415649,
+      "range": 0.6580968797206879,
+      "weighted_range_at_prior0p2": 0.5264775037765503,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1796,
+      "minimum_yes_probability": 0.3208213150501251,
+      "maximum_yes_probability": 0.7981867790222168,
+      "range": 0.4773654639720917,
+      "weighted_range_at_prior0p2": 0.3818923711776734,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1798,
+      "minimum_yes_probability": 0.2018132209777832,
+      "maximum_yes_probability": 0.7549149990081787,
+      "range": 0.5531017780303955,
+      "weighted_range_at_prior0p2": 0.44248142242431643,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1802,
+      "minimum_yes_probability": 0.3486451506614685,
+      "maximum_yes_probability": 0.7772998809814453,
+      "range": 0.4286547303199768,
+      "weighted_range_at_prior0p2": 0.34292378425598147,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1823,
+      "minimum_yes_probability": 0.29421496391296387,
+      "maximum_yes_probability": 0.9399133324623108,
+      "range": 0.6456983685493469,
+      "weighted_range_at_prior0p2": 0.5165586948394776,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1835,
+      "minimum_yes_probability": 0.06008664518594742,
+      "maximum_yes_probability": 0.562176525592804,
+      "range": 0.5020898804068565,
+      "weighted_range_at_prior0p2": 0.4016719043254853,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1846,
+      "minimum_yes_probability": 0.6513549089431763,
+      "maximum_yes_probability": 0.9324532747268677,
+      "range": 0.2810983657836914,
+      "weighted_range_at_prior0p2": 0.22487869262695315,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1847,
+      "minimum_yes_probability": 0.3775406777858734,
+      "maximum_yes_probability": 0.7549149990081787,
+      "range": 0.3773743212223053,
+      "weighted_range_at_prior0p2": 0.30189945697784426,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1854,
+      "minimum_yes_probability": 0.3775406777858734,
+      "maximum_yes_probability": 0.7981867790222168,
+      "range": 0.4206461012363434,
+      "weighted_range_at_prior0p2": 0.33651688098907473,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1859,
+      "minimum_yes_probability": 0.08509904146194458,
+      "maximum_yes_probability": 0.9669140577316284,
+      "range": 0.8818150162696838,
+      "weighted_range_at_prior0p2": 0.7054520130157471,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1884,
+      "minimum_yes_probability": 0.6791787147521973,
+      "maximum_yes_probability": 0.9399133324623108,
+      "range": 0.2607346177101135,
+      "weighted_range_at_prior0p2": 0.20858769416809084,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1886,
+      "minimum_yes_probability": 0.29421496391296387,
+      "maximum_yes_probability": 0.8807970285415649,
+      "range": 0.5865820646286011,
+      "weighted_range_at_prior0p2": 0.46926565170288087,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1893,
+      "minimum_yes_probability": 0.562176525592804,
+      "maximum_yes_probability": 0.9046505093574524,
+      "range": 0.34247398376464844,
+      "weighted_range_at_prior0p2": 0.27397918701171875,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1897,
+      "minimum_yes_probability": 0.08509904146194458,
+      "maximum_yes_probability": 0.9914224743843079,
+      "range": 0.9063234329223633,
+      "weighted_range_at_prior0p2": 0.7250587463378907,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    },
+    {
+      "query_id": 1902,
+      "minimum_yes_probability": 0.4073334336280823,
+      "maximum_yes_probability": 0.6791787147521973,
+      "range": 0.271845281124115,
+      "weighted_range_at_prior0p2": 0.217476224899292,
+      "one_rank_prior_step_at_prior0p2": 0.022222222222222223,
+      "entire_model_range_below_one_rank_prior_step": false
+    }
+  ],
+  "interpretation": "Yes/No conditional preference is not calibrated confidence. Fusion weights assume compatible scales; a small within-query semantic range may be overwhelmed by the linear rank prior. This diagnosis was performed after seeing development results."
+}

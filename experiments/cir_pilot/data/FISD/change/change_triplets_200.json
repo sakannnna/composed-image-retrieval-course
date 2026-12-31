@@ -1,0 +1,1202 @@
+[
+  {
+    "reference_image": "images/change/3/image1_842772.png",
+    "target_image": "images/change/3/image2_842772.png",
+    "instruction": "Change the bunches of parsley to bunches of cilantro.",
+    "hard_negative_image": "images/change/3/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/4/image2_368192.png",
+    "target_image": "images/change/4/image1_368192.png",
+    "instruction": "Change the color of the jay from red to blue.",
+    "hard_negative_image": "images/change/4/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/6/image1_41141.png",
+    "target_image": "images/change/6/image3_41141.png",
+    "instruction": "Remove the cake entirely and replace it with a series of large, flat rocks arranged in a stair-like formation, still outdoors, with the human figures now sitting on the rocks.",
+    "hard_negative_image": "images/change/6/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/13/image2_709918.png",
+    "target_image": "images/change/13/image1_709918.png",
+    "instruction": "Replace the vintage car with an army tank.",
+    "hard_negative_image": "images/change/13/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/22/image1_56572.png",
+    "target_image": "images/change/22/image2_56572.png",
+    "instruction": "Change the color of the limousine from white to black.",
+    "hard_negative_image": "images/change/22/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/23/image1_402987.png",
+    "target_image": "images/change/23/image2_402987.png",
+    "instruction": "Change the color of the models dress from pink to blue.",
+    "hard_negative_image": "images/change/23/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/25/image1_71841.png",
+    "target_image": "images/change/25/image3_71841.png",
+    "instruction": "Change the scene to a grassy field.",
+    "hard_negative_image": "images/change/25/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/27/image2_14830.png",
+    "target_image": "images/change/27/image1_14830.png",
+    "instruction": "Change the color of the beverage to pink.",
+    "hard_negative_image": "images/change/27/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/30/image1_562529.png",
+    "target_image": "images/change/30/image2_562529.png",
+    "instruction": "Change the color of the stove from white to red.",
+    "hard_negative_image": "images/change/30/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/31/image1_514743.png",
+    "target_image": "images/change/31/image3_514743.png",
+    "instruction": "Change the outdoor parking spot to an indoor garage.",
+    "hard_negative_image": "images/change/31/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/33/image2_550206.png",
+    "target_image": "images/change/33/image1_550206.png",
+    "instruction": "Remove the butterfly from the image and replace it with a centipede.",
+    "hard_negative_image": "images/change/33/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/39/image1_303830.png",
+    "target_image": "images/change/39/image2_303830.png",
+    "instruction": "Change the womans clothing to a black shirt.",
+    "hard_negative_image": "images/change/39/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/43/image1_442944.png",
+    "target_image": "images/change/43/image3_442944.png",
+    "instruction": "Edit the image to change the metallic face into a skull made of transparent material, while maintaining the human skeleton face shape.",
+    "hard_negative_image": "images/change/43/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/45/image1_737741.png",
+    "target_image": "images/change/45/image2_737741.png",
+    "instruction": "Change the guys clothes to casual attire.",
+    "hard_negative_image": "images/change/45/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/46/image1_592451.png",
+    "target_image": "images/change/46/image2_592451.png",
+    "instruction": "Replace the roast chicken with a vegetable stir-fry.",
+    "hard_negative_image": "images/change/46/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/48/image1_92159.png",
+    "target_image": "images/change/48/image2_92159.png",
+    "instruction": "Change the color of the robes from purple and red to blue and green.",
+    "hard_negative_image": "images/change/48/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/66/image1_856831.png",
+    "target_image": "images/change/66/image2_856831.png",
+    "instruction": "Replace the bowling ball with a soccer ball.",
+    "hard_negative_image": "images/change/66/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/73/image2_495299.png",
+    "target_image": "images/change/73/image1_495299.png",
+    "instruction": "Change the setting from dessert to grass and bushes environment.",
+    "hard_negative_image": "images/change/73/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/77/image1_30804.png",
+    "target_image": "images/change/77/image2_30804.png",
+    "instruction": "Change the color of the moth from white to black.",
+    "hard_negative_image": "images/change/77/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/78/image2_901420.png",
+    "target_image": "images/change/78/image3_901420.png",
+    "instruction": "Change the grassy lawn to a sandy beach.",
+    "hard_negative_image": "images/change/78/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/95/image3_39086.png",
+    "target_image": "images/change/95/image1_39086.png",
+    "instruction": "Edit the image to change the mans cowboy hat into a hard hat.",
+    "hard_negative_image": "images/change/95/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/98/image1_480141.png",
+    "target_image": "images/change/98/image2_480141.png",
+    "instruction": "Change a girl into a boy.",
+    "hard_negative_image": "images/change/98/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/103/image1_64981.png",
+    "target_image": "images/change/103/image3_64981.png",
+    "instruction": "Change the tool room background to a park setting.",
+    "hard_negative_image": "images/change/103/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/109/image1_232179.png",
+    "target_image": "images/change/109/image3_232179.png",
+    "instruction": "Change the type of couch from a tan one to a white wicker couch.",
+    "hard_negative_image": "images/change/109/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/118/image1_77672.png",
+    "target_image": "images/change/118/image3_77672.png",
+    "instruction": "Change the boat to a wooden structure.",
+    "hard_negative_image": "images/change/118/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/126/image1_151392.png",
+    "target_image": "images/change/126/image2_151392.png",
+    "instruction": "Remove the oysters from the plates and replace them with a selection of colorful fruits.",
+    "hard_negative_image": "images/change/126/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/127/image1_572009.png",
+    "target_image": "images/change/127/image3_572009.png",
+    "instruction": "Change the color of the leaf that the caterpillars are crawling on to pink and green.",
+    "hard_negative_image": "images/change/127/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/129/image1_68781.png",
+    "target_image": "images/change/129/image2_68781.png",
+    "instruction": "Change the colors of the seahorse to blue.",
+    "hard_negative_image": "images/change/129/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/136/image2_420928.png",
+    "target_image": "images/change/136/image3_420928.png",
+    "instruction": "Change the street setting to a park environment.",
+    "hard_negative_image": "images/change/136/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/139/image2_932995.png",
+    "target_image": "images/change/139/image3_932995.png",
+    "instruction": "Edit the image to replace the rack of clothes with a matching set of shelves containing cloth bins, maintaining a consistent theme.",
+    "hard_negative_image": "images/change/139/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/142/image1_407339.png",
+    "target_image": "images/change/142/image3_407339.png",
+    "instruction": "Change the color of the womans dress from tan to blue.",
+    "hard_negative_image": "images/change/142/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/150/image1_102627.png",
+    "target_image": "images/change/150/image2_102627.png",
+    "instruction": "Change the black cat to a white cat.",
+    "hard_negative_image": "images/change/150/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/155/image1_411877.png",
+    "target_image": "images/change/155/image3_411877.png",
+    "instruction": "Remove some of the existing blue flowers and replace them with green icing leaves to create a more balanced and natural look.",
+    "hard_negative_image": "images/change/155/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/159/image1_230919.png",
+    "target_image": "images/change/159/image3_230919.png",
+    "instruction": "Change the gender of the performers on the ice to create an image of a woman and woman performing a routine.",
+    "hard_negative_image": "images/change/159/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/160/image1_998844.png",
+    "target_image": "images/change/160/image3_998844.png",
+    "instruction": "Edit the image to change the mans surroundings from a walkway to a beach.",
+    "hard_negative_image": "images/change/160/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/166/image1_743076.png",
+    "target_image": "images/change/166/image2_743076.png",
+    "instruction": "Change the color of the jeep from green to red.",
+    "hard_negative_image": "images/change/166/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/173/image1_929067.png",
+    "target_image": "images/change/173/image2_929067.png",
+    "instruction": "Change the color of the lizard from red to green.",
+    "hard_negative_image": "images/change/173/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/193/image1_613369.png",
+    "target_image": "images/change/193/image2_613369.png",
+    "instruction": "Edit the image to change the color of the bowls from copper to silver.",
+    "hard_negative_image": "images/change/193/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/209/image1_472280.png",
+    "target_image": "images/change/209/image3_472280.png",
+    "instruction": "Edit the image to change the mans outfit to a doctors coat and stethoscope, with medical equipment in the background.",
+    "hard_negative_image": "images/change/209/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/215/image1_10607.png",
+    "target_image": "images/change/215/image2_10607.png",
+    "instruction": "Change the man and womans attire from wedding attire to casual clothes.",
+    "hard_negative_image": "images/change/215/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/216/image1_870235.png",
+    "target_image": "images/change/216/image2_870235.png",
+    "instruction": "Edit the image to change the color of the mans fedora and suit to red.",
+    "hard_negative_image": "images/change/216/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/220/image1_872996.png",
+    "target_image": "images/change/220/image3_872996.png",
+    "instruction": "Change the pattern of the womans shirt from solid to striped.",
+    "hard_negative_image": "images/change/220/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/223/image1_560346.png",
+    "target_image": "images/change/223/image3_560346.png",
+    "instruction": "Change the color and style of the brides outfit to match the grooms traditional attire.",
+    "hard_negative_image": "images/change/223/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/231/image1_761455.png",
+    "target_image": "images/change/231/image3_761455.png",
+    "instruction": "Change the girl to a toddler.",
+    "hard_negative_image": "images/change/231/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/244/image1_455685.png",
+    "target_image": "images/change/244/image2_455685.png",
+    "instruction": "Edit the image to change the sand turtle into a sand sculpture of a different animal, such as a sand crab.",
+    "hard_negative_image": "images/change/244/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/265/image1_728598.png",
+    "target_image": "images/change/265/image2_728598.png",
+    "instruction": "Remove the helmet and replace the bike shirt and shorts with regular clothing.",
+    "hard_negative_image": "images/change/265/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/271/image1_782782.png",
+    "target_image": "images/change/271/image2_782782.png",
+    "instruction": "Change the girls footwear from sneakers to sandals.",
+    "hard_negative_image": "images/change/271/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/273/image1_458114.png",
+    "target_image": "images/change/273/image2_458114.png",
+    "instruction": "Change the dog's color from black to brown, and adjust the room's color to better match the dog's color.",
+    "hard_negative_image": "images/change/273/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/290/image2_429016.png",
+    "target_image": "images/change/290/image1_429016.png",
+    "instruction": "Change the setting of the image from snowy landscape to rock.",
+    "hard_negative_image": "images/change/290/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/291/image1_288842.png",
+    "target_image": "images/change/291/image2_288842.png",
+    "instruction": "Change the basketball to a soccer ball.",
+    "hard_negative_image": "images/change/291/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/299/image2_405664.png",
+    "target_image": "images/change/299/image3_405664.png",
+    "instruction": "Change the blow up water float into a small rowboat.",
+    "hard_negative_image": "images/change/299/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/301/image2_909655.png",
+    "target_image": "images/change/301/image3_909655.png",
+    "instruction": "Edit the image to change the floor from wooden to a polished marble.",
+    "hard_negative_image": "images/change/301/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/307/image1_570304.png",
+    "target_image": "images/change/307/image2_570304.png",
+    "instruction": "Change the white flowers to red roses.",
+    "hard_negative_image": "images/change/307/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/333/image1_104570.png",
+    "target_image": "images/change/333/image3_104570.png",
+    "instruction": "Replace the watermelon juice with pineapple juice.",
+    "hard_negative_image": "images/change/333/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/334/image2_634453.png",
+    "target_image": "images/change/334/image1_634453.png",
+    "instruction": "Change the lion into a tiger.",
+    "hard_negative_image": "images/change/334/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/335/image1_650838.png",
+    "target_image": "images/change/335/image3_650838.png",
+    "instruction": "Change the color of mans jacket to orange.",
+    "hard_negative_image": "images/change/335/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/339/image1_919499.png",
+    "target_image": "images/change/339/image3_919499.png",
+    "instruction": "Change the color of the flowers surrounding the SUV to red.",
+    "hard_negative_image": "images/change/339/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/342/image1_288640.png",
+    "target_image": "images/change/342/image2_288640.png",
+    "instruction": "Change the woman to a man.",
+    "hard_negative_image": "images/change/342/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/346/image1_76000.png",
+    "target_image": "images/change/346/image2_76000.png",
+    "instruction": "Replace the second sheep with a goat.",
+    "hard_negative_image": "images/change/346/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/354/image1_70093.png",
+    "target_image": "images/change/354/image2_70093.png",
+    "instruction": "Change the color of the parrot to blue.",
+    "hard_negative_image": "images/change/354/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/359/image1_336579.png",
+    "target_image": "images/change/359/image2_336579.png",
+    "instruction": "Change the color of the ladybug from black and red to yellow and black.",
+    "hard_negative_image": "images/change/359/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/361/image1_955313.png",
+    "target_image": "images/change/361/image2_955313.png",
+    "instruction": "Change the color of the balloons from purple and pink to blue and green.",
+    "hard_negative_image": "images/change/361/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/366/image1_127622.png",
+    "target_image": "images/change/366/image3_127622.png",
+    "instruction": "Edit the image to change the color of the ceiling to blue.",
+    "hard_negative_image": "images/change/366/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/373/image1_762913.png",
+    "target_image": "images/change/373/image3_762913.png",
+    "instruction": "Change the surface of the street to a dirt trail.",
+    "hard_negative_image": "images/change/373/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/380/image1_816909.png",
+    "target_image": "images/change/380/image2_816909.png",
+    "instruction": "Edit the image to replace the flower candies with different candies that complement the chocolate theme, such as chocolate chips.",
+    "hard_negative_image": "images/change/380/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/390/image1_509321.png",
+    "target_image": "images/change/390/image2_509321.png",
+    "instruction": "Change the image to show a large white rabbit instead of a small brown hamster.",
+    "hard_negative_image": "images/change/390/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/396/image2_859575.png",
+    "target_image": "images/change/396/image3_859575.png",
+    "instruction": "Change the object that the man is riding from a bicycle to a skateboard.",
+    "hard_negative_image": "images/change/396/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/397/image2_392432.png",
+    "target_image": "images/change/397/image1_392432.png",
+    "instruction": "Change the mans relaxation location from a hammock to a jacuzzi.",
+    "hard_negative_image": "images/change/397/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/407/image1_610694.png",
+    "target_image": "images/change/407/image2_610694.png",
+    "instruction": "Change the color of the womans dress from mint to lavender.",
+    "hard_negative_image": "images/change/407/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/419/image1_817404.png",
+    "target_image": "images/change/419/image2_817404.png",
+    "instruction": "Modify the image to replace the dog with a different animal, such as a cat.",
+    "hard_negative_image": "images/change/419/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/424/image2_939669.png",
+    "target_image": "images/change/424/image1_939669.png",
+    "instruction": "Change the object near the koala from a tree to a pole.",
+    "hard_negative_image": "images/change/424/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/425/image1_791484.png",
+    "target_image": "images/change/425/image2_791484.png",
+    "instruction": "Replace the didgeridoo with a saxophone.",
+    "hard_negative_image": "images/change/425/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/428/image2_290842.png",
+    "target_image": "images/change/428/image1_290842.png",
+    "instruction": "Replace the statue of a giraffe with a statue of a hippo.",
+    "hard_negative_image": "images/change/428/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/430/image1_760565.png",
+    "target_image": "images/change/430/image2_760565.png",
+    "instruction": "Change the group of young men into a group of young women.",
+    "hard_negative_image": "images/change/430/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/439/image1_565945.png",
+    "target_image": "images/change/439/image2_565945.png",
+    "instruction": "Change the color of the carriage from white to black.",
+    "hard_negative_image": "images/change/439/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/445/image2_376441.png",
+    "target_image": "images/change/445/image3_376441.png",
+    "instruction": "Change the setting of the image to a racing track.",
+    "hard_negative_image": "images/change/445/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/463/image2_592302.png",
+    "target_image": "images/change/463/image3_592302.png",
+    "instruction": "Change the womans surroundings to a traditional library setting.",
+    "hard_negative_image": "images/change/463/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/465/image2_701529.png",
+    "target_image": "images/change/465/image1_701529.png",
+    "instruction": "Change the eagle to a falcon.",
+    "hard_negative_image": "images/change/465/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/486/image2_298498.png",
+    "target_image": "images/change/486/image3_298498.png",
+    "instruction": "Change the setting of the man from sitting in a rickshaw to sitting on a park bench.",
+    "hard_negative_image": "images/change/486/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/487/image2_700235.png",
+    "target_image": "images/change/487/image3_700235.png",
+    "instruction": "Change the color of the flower in the bottom left corner of the image to red.",
+    "hard_negative_image": "images/change/487/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/490/image2_864311.png",
+    "target_image": "images/change/490/image1_864311.png",
+    "instruction": "Change the location of the printer from table to the floor.",
+    "hard_negative_image": "images/change/490/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/496/image1_185057.png",
+    "target_image": "images/change/496/image2_185057.png",
+    "instruction": "Change the type of flooring to a grass surface.",
+    "hard_negative_image": "images/change/496/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/511/image1_827427.png",
+    "target_image": "images/change/511/image2_827427.png",
+    "instruction": "Change the color of the wall from yellow to blue.",
+    "hard_negative_image": "images/change/511/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/514/image1_626759.png",
+    "target_image": "images/change/514/image2_626759.png",
+    "instruction": "Edit the image to change the costumes color scheme.",
+    "hard_negative_image": "images/change/514/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/527/image1_711716.png",
+    "target_image": "images/change/527/image2_711716.png",
+    "instruction": "Change the artichoke to a purple eggplant.",
+    "hard_negative_image": "images/change/527/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/529/image1_515350.png",
+    "target_image": "images/change/529/image3_515350.png",
+    "instruction": "Change the scene to a tower light house beside a sandy beach.",
+    "hard_negative_image": "images/change/529/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/548/image1_433196.png",
+    "target_image": "images/change/548/image2_433196.png",
+    "instruction": "Change the color of the pot from blue to green.",
+    "hard_negative_image": "images/change/548/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/550/image1_80044.png",
+    "target_image": "images/change/550/image2_80044.png",
+    "instruction": "Change the color of the limousine to black.",
+    "hard_negative_image": "images/change/550/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/556/image1_167602.png",
+    "target_image": "images/change/556/image2_167602.png",
+    "instruction": "Change the color of the house from white to blue.",
+    "hard_negative_image": "images/change/556/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/562/image1_248213.png",
+    "target_image": "images/change/562/image3_248213.png",
+    "instruction": "Change the color of the car from red to green.",
+    "hard_negative_image": "images/change/562/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/566/image2_656695.png",
+    "target_image": "images/change/566/image1_656695.png",
+    "instruction": "Replace the brick wall with a mental wall.",
+    "hard_negative_image": "images/change/566/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/589/image2_272871.png",
+    "target_image": "images/change/589/image3_272871.png",
+    "instruction": "Change the scene to take place in a garden with the man and woman sitting on a bench, while softly illuminated by twinkling string lights strung between trees.",
+    "hard_negative_image": "images/change/589/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/591/image1_388846.png",
+    "target_image": "images/change/591/image3_388846.png",
+    "instruction": "Change the color of the tree leaves to red.",
+    "hard_negative_image": "images/change/591/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/613/image1_321521.png",
+    "target_image": "images/change/613/image3_321521.png",
+    "instruction": "Change the material of the bag from leather to denim.",
+    "hard_negative_image": "images/change/613/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/615/image1_112715.png",
+    "target_image": "images/change/615/image2_112715.png",
+    "instruction": "Change the womans hair color to blonde.",
+    "hard_negative_image": "images/change/615/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/619/image1_52891.png",
+    "target_image": "images/change/619/image2_52891.png",
+    "instruction": "Change the color of the meat from red to green.",
+    "hard_negative_image": "images/change/619/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/620/image1_904377.png",
+    "target_image": "images/change/620/image3_904377.png",
+    "instruction": "Change the color of the SUV to red and replace the building with a park.",
+    "hard_negative_image": "images/change/620/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/651/image2_247920.png",
+    "target_image": "images/change/651/image1_247920.png",
+    "instruction": "Modify the image so that the bee is now sitting on a purple flower instead of a red one.",
+    "hard_negative_image": "images/change/651/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/680/image1_582422.png",
+    "target_image": "images/change/680/image2_582422.png",
+    "instruction": "Change the drink from coffee to juice.",
+    "hard_negative_image": "images/change/680/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/688/image2_911385.png",
+    "target_image": "images/change/688/image1_911385.png",
+    "instruction": "Change the bird into a reptile.",
+    "hard_negative_image": "images/change/688/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/725/image1_544803.png",
+    "target_image": "images/change/725/image2_544803.png",
+    "instruction": "Change the color of the lilies from pink to blue.",
+    "hard_negative_image": "images/change/725/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/727/image1_198598.png",
+    "target_image": "images/change/727/image2_198598.png",
+    "instruction": "Change the models outfit to a red dress and swap high heels with comfortable sneakers.",
+    "hard_negative_image": "images/change/727/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/734/image3_805423.png",
+    "target_image": "images/change/734/image2_805423.png",
+    "instruction": "Change the color of the tree leaves to green.",
+    "hard_negative_image": "images/change/734/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/737/image1_321004.png",
+    "target_image": "images/change/737/image2_321004.png",
+    "instruction": "Change the mans pose to be leaning against the car with his hands still in his pockets.",
+    "hard_negative_image": "images/change/737/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/743/image1_210042.png",
+    "target_image": "images/change/743/image2_210042.png",
+    "instruction": "Change the corner of the room to a professional music studio setting.",
+    "hard_negative_image": "images/change/743/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/744/image1_799906.png",
+    "target_image": "images/change/744/image2_799906.png",
+    "instruction": "Change the color of the jellyfish to pink.",
+    "hard_negative_image": "images/change/744/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/756/image1_396831.png",
+    "target_image": "images/change/756/image3_396831.png",
+    "instruction": "Change the ice cream serving container to a waffle bowl.",
+    "hard_negative_image": "images/change/756/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/777/image1_355617.png",
+    "target_image": "images/change/777/image2_355617.png",
+    "instruction": "Change the color of the dress from white and black to red.",
+    "hard_negative_image": "images/change/777/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/789/image1_817798.png",
+    "target_image": "images/change/789/image2_817798.png",
+    "instruction": "Edit the image so that the jukebox is replaced with a vintage radio.",
+    "hard_negative_image": "images/change/789/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/793/image1_651749.png",
+    "target_image": "images/change/793/image2_651749.png",
+    "instruction": "Change the boat to a kayak.",
+    "hard_negative_image": "images/change/793/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/843/image1_954098.png",
+    "target_image": "images/change/843/image2_954098.png",
+    "instruction": "Change the animal from a mule to a horse.",
+    "hard_negative_image": "images/change/843/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/854/image1_164613.png",
+    "target_image": "images/change/854/image2_164613.png",
+    "instruction": "Change the color of the dragonfly to purple.",
+    "hard_negative_image": "images/change/854/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/886/image1_807914.png",
+    "target_image": "images/change/886/image2_807914.png",
+    "instruction": "Change the large jeep style limousine into a classic red convertible sports car.",
+    "hard_negative_image": "images/change/886/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/893/image1_665085.png",
+    "target_image": "images/change/893/image3_665085.png",
+    "instruction": "Modify the image to change the floor tiles from tile to hardwood.",
+    "hard_negative_image": "images/change/893/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/896/image1_378131.png",
+    "target_image": "images/change/896/image2_378131.png",
+    "instruction": "Edit the image to replace the metal lamp with a vintage table lamp.",
+    "hard_negative_image": "images/change/896/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/900/image3_103120.png",
+    "target_image": "images/change/900/image2_103120.png",
+    "instruction": "Change the moths habitat from a flower to a fern leaf.",
+    "hard_negative_image": "images/change/900/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/911/image1_543209.png",
+    "target_image": "images/change/911/image2_543209.png",
+    "instruction": "Change the color of the candles to match the cake.",
+    "hard_negative_image": "images/change/911/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/937/image1_816942.png",
+    "target_image": "images/change/937/image3_816942.png",
+    "instruction": "Modify the image to show soccer players wearing casual clothes, rather than uniforms.",
+    "hard_negative_image": "images/change/937/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/943/image2_130823.png",
+    "target_image": "images/change/943/image1_130823.png",
+    "instruction": "Change the image to show a leopard instead of a lion.",
+    "hard_negative_image": "images/change/943/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/950/image1_159578.png",
+    "target_image": "images/change/950/image3_159578.png",
+    "instruction": "Edit the image to change the setting of the piano from a close-up view of the keys to a piano in a concert hall with stage lighting.",
+    "hard_negative_image": "images/change/950/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/953/image1_486018.png",
+    "target_image": "images/change/953/image2_486018.png",
+    "instruction": "Remove the raw meat and replace it with a variety of colorful fruits and vegetables.",
+    "hard_negative_image": "images/change/953/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/989/image1_397343.png",
+    "target_image": "images/change/989/image3_397343.png",
+    "instruction": "Replace the grapefruit with a sliced watermelon on the plate.",
+    "hard_negative_image": "images/change/989/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1004/image1_30384.png",
+    "target_image": "images/change/1004/image3_30384.png",
+    "instruction": "Remove the hats from the men and have them reaching up to catch the frisbee instead of just standing.",
+    "hard_negative_image": "images/change/1004/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1006/image1_874942.png",
+    "target_image": "images/change/1006/image2_874942.png",
+    "instruction": "Edit the image to change the boys knit cap to a beret.",
+    "hard_negative_image": "images/change/1006/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1011/image1_969391.png",
+    "target_image": "images/change/1011/image3_969391.png",
+    "instruction": "Change the plain white background for a more interesting setting, such as a rustic wooden table.",
+    "hard_negative_image": "images/change/1011/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1016/image1_51281.png",
+    "target_image": "images/change/1016/image2_51281.png",
+    "instruction": "Change the flying eagle into a soaring hawk.",
+    "hard_negative_image": "images/change/1016/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1024/image1_188879.png",
+    "target_image": "images/change/1024/image3_188879.png",
+    "instruction": "Change the animal from a sea otter in a marine environment to a fox in a forest.",
+    "hard_negative_image": "images/change/1024/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1040/image1_176036.png",
+    "target_image": "images/change/1040/image2_176036.png",
+    "instruction": "Edit the image to change the color of the boys sports uniform.",
+    "hard_negative_image": "images/change/1040/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1078/image1_122325.png",
+    "target_image": "images/change/1078/image3_122325.png",
+    "instruction": "Edit the image to highlight a different type of impressive tableware, such as a glass or metal bowl, instead of chinaware.",
+    "hard_negative_image": "images/change/1078/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1103/image1_658008.png",
+    "target_image": "images/change/1103/image3_658008.png",
+    "instruction": "Modify the image to show a stack of croissants instead of pancakes.",
+    "hard_negative_image": "images/change/1103/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1125/image1_782600.png",
+    "target_image": "images/change/1125/image3_782600.png",
+    "instruction": "Edit the image to replace the Leffe beer with a soft drink, such as Coca-Cola.",
+    "hard_negative_image": "images/change/1125/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1126/image1_177866.png",
+    "target_image": "images/change/1126/image2_177866.png",
+    "instruction": "Change the setting of the image to a modern, upscale hotel room.",
+    "hard_negative_image": "images/change/1126/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1154/image1_526377.png",
+    "target_image": "images/change/1154/image2_526377.png",
+    "instruction": "Change the scene to a group of young women playing musical instruments in a modern music studio.",
+    "hard_negative_image": "images/change/1154/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1155/image2_891570.png",
+    "target_image": "images/change/1155/image1_891570.png",
+    "instruction": "Edit the image to replace the red cherries with blueberries.",
+    "hard_negative_image": "images/change/1155/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1167/image1_600155.png",
+    "target_image": "images/change/1167/image2_600155.png",
+    "instruction": "Edit the image to change the hat the man is wearing to a New York Yankees hat.",
+    "hard_negative_image": "images/change/1167/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1170/image1_792588.png",
+    "target_image": "images/change/1170/image3_792588.png",
+    "instruction": "Edit the image to change the helmet held by the bronze person to a sword.",
+    "hard_negative_image": "images/change/1170/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1174/image2_314596.png",
+    "target_image": "images/change/1174/image3_314596.png",
+    "instruction": "Replace the bottle in the mans hand with a cup of coffee.",
+    "hard_negative_image": "images/change/1174/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1178/image1_906635.png",
+    "target_image": "images/change/1178/image2_906635.png",
+    "instruction": "Show a smaller group of women, without helmets, rollerblading in a park instead of skating.",
+    "hard_negative_image": "images/change/1178/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1193/image2_795758.png",
+    "target_image": "images/change/1193/image3_795758.png",
+    "instruction": "Edit the image to change the setting of the car from a building on display to a scenic outdoor environment.",
+    "hard_negative_image": "images/change/1193/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1210/image1_945645.png",
+    "target_image": "images/change/1210/image2_945645.png",
+    "instruction": "Change the color of the helicopter from gray to blue.",
+    "hard_negative_image": "images/change/1210/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1212/image1_795048.png",
+    "target_image": "images/change/1212/image2_795048.png",
+    "instruction": "Change the yellow tram to a single-decker green bus.",
+    "hard_negative_image": "images/change/1212/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1237/image1_479957.png",
+    "target_image": "images/change/1237/image3_479957.png",
+    "instruction": "Remove the vehicles from the scene and replace them with large boulders.",
+    "hard_negative_image": "images/change/1237/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1244/image1_483010.png",
+    "target_image": "images/change/1244/image2_483010.png",
+    "instruction": "Edit the image to show the motorcycle riding on a scenic mountain road instead of a regular road.",
+    "hard_negative_image": "images/change/1244/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1258/image1_762047.png",
+    "target_image": "images/change/1258/image2_762047.png",
+    "instruction": "Change the colors of the tents from red and white to blue and yellow.",
+    "hard_negative_image": "images/change/1258/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1259/image1_875025.png",
+    "target_image": "images/change/1259/image2_875025.png",
+    "instruction": "Change the color of the car that is currently gray to blue.",
+    "hard_negative_image": "images/change/1259/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1291/image1_168619.png",
+    "target_image": "images/change/1291/image3_168619.png",
+    "instruction": "Change the location of the cat to a cozy armchair inside a house.",
+    "hard_negative_image": "images/change/1291/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1301/image1_949197.png",
+    "target_image": "images/change/1301/image2_949197.png",
+    "instruction": "Change the mans outfit to a red shirt and blue jeans.",
+    "hard_negative_image": "images/change/1301/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1308/image1_535649.png",
+    "target_image": "images/change/1308/image3_535649.png",
+    "instruction": "Edit the image to replace the seafood with a selection of different types of pastries.",
+    "hard_negative_image": "images/change/1308/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1321/image2_835464.png",
+    "target_image": "images/change/1321/image1_835464.png",
+    "instruction": "Change the image from color to black and white.",
+    "hard_negative_image": "images/change/1321/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1334/image1_427405.png",
+    "target_image": "images/change/1334/image2_427405.png",
+    "instruction": "Change the monkey into a large, colorful parrot.",
+    "hard_negative_image": "images/change/1334/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1340/image1_556853.png",
+    "target_image": "images/change/1340/image3_556853.png",
+    "instruction": "Modify the image to change the spiders surroundings to a colorful, blooming meadow.",
+    "hard_negative_image": "images/change/1340/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1342/image1_751620.png",
+    "target_image": "images/change/1342/image2_751620.png",
+    "instruction": "Change the white vehicle to a red fire truck.",
+    "hard_negative_image": "images/change/1342/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1343/image2_217138.png",
+    "target_image": "images/change/1343/image1_217138.png",
+    "instruction": "Replace the garnishes with pumpkins instead of cherries.",
+    "hard_negative_image": "images/change/1343/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1345/image1_339291.png",
+    "target_image": "images/change/1345/image2_339291.png",
+    "instruction": "Change the wooden bench to a picnic table.",
+    "hard_negative_image": "images/change/1345/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1349/image1_37166.png",
+    "target_image": "images/change/1349/image2_37166.png",
+    "instruction": "Change the woman in the image to a man.",
+    "hard_negative_image": "images/change/1349/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1354/image1_222775.png",
+    "target_image": "images/change/1354/image2_222775.png",
+    "instruction": "Change the scene to a more scenic location, such as a beach at sunset.",
+    "hard_negative_image": "images/change/1354/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1364/image1_313504.png",
+    "target_image": "images/change/1364/image2_313504.png",
+    "instruction": "Edit the image to change the mans clothing to a traditional dress from a different culture, such as a Japanese kimono.",
+    "hard_negative_image": "images/change/1364/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1365/image1_643980.png",
+    "target_image": "images/change/1365/image2_643980.png",
+    "instruction": "Change the black tiled floor to white marble tiles.",
+    "hard_negative_image": "images/change/1365/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1371/image1_55353.png",
+    "target_image": "images/change/1371/image2_55353.png",
+    "instruction": "Change the color of the grapes from green to purple.",
+    "hard_negative_image": "images/change/1371/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1372/image1_555261.png",
+    "target_image": "images/change/1372/image2_555261.png",
+    "instruction": "Edit the image so that the bottle of milk is replaced with a bottle of orange juice.",
+    "hard_negative_image": "images/change/1372/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1376/image1_280260.png",
+    "target_image": "images/change/1376/image2_280260.png",
+    "instruction": "Change the image so that the leopard is lying down in a savannah instead of standing in a forest.",
+    "hard_negative_image": "images/change/1376/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1379/image1_642741.png",
+    "target_image": "images/change/1379/image2_642741.png",
+    "instruction": "Change womans sunglasses color to blue and shirt color to grey.",
+    "hard_negative_image": "images/change/1379/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1382/image1_965407.png",
+    "target_image": "images/change/1382/image2_965407.png",
+    "instruction": "Change the color of the car from maroon to blue.",
+    "hard_negative_image": "images/change/1382/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1383/image1_641804.png",
+    "target_image": "images/change/1383/image3_641804.png",
+    "instruction": "Make the womans jacket green and change the background behind her to a scene of a lush forest.",
+    "hard_negative_image": "images/change/1383/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1398/image1_122538.png",
+    "target_image": "images/change/1398/image3_122538.png",
+    "instruction": "Edit the image to add a moss-covered tree trunk instead of the rock.",
+    "hard_negative_image": "images/change/1398/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1401/image2_524447.png",
+    "target_image": "images/change/1401/image3_524447.png",
+    "instruction": "Change the color of the persons shoes to black.",
+    "hard_negative_image": "images/change/1401/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1440/image4_585782.png",
+    "target_image": "images/change/1440/image1_585782.png",
+    "instruction": "Replace the civilian car with a military jeep.",
+    "hard_negative_image": "images/change/1440/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1443/image1_404048.png",
+    "target_image": "images/change/1443/image2_404048.png",
+    "instruction": "Change the skateboarder from male to female.",
+    "hard_negative_image": "images/change/1443/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1454/image1_599051.png",
+    "target_image": "images/change/1454/image2_599051.png",
+    "instruction": "Change the red panda to giant panda.",
+    "hard_negative_image": "images/change/1454/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1474/image1_231027.png",
+    "target_image": "images/change/1474/image2_231027.png",
+    "instruction": "Replace the steak in the sandwich with chicken.",
+    "hard_negative_image": "images/change/1474/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1485/image1_275243.png",
+    "target_image": "images/change/1485/image2_275243.png",
+    "instruction": "Change the womans shirt color to blue.",
+    "hard_negative_image": "images/change/1485/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1493/image1_269866.png",
+    "target_image": "images/change/1493/image2_269866.png",
+    "instruction": "Change the guys hair color to blonde.",
+    "hard_negative_image": "images/change/1493/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1531/image2_692259.png",
+    "target_image": "images/change/1531/image3_692259.png",
+    "instruction": "Change the parking lot to a park.",
+    "hard_negative_image": "images/change/1531/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1537/image1_525944.png",
+    "target_image": "images/change/1537/image2_525944.png",
+    "instruction": "Change the ethnicity of the women to Asian.",
+    "hard_negative_image": "images/change/1537/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1547/image1_667574.png",
+    "target_image": "images/change/1547/image3_667574.png",
+    "instruction": "Change the scene from a stadium to an open countryside.",
+    "hard_negative_image": "images/change/1547/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1559/image1_723575.png",
+    "target_image": "images/change/1559/image3_723575.png",
+    "instruction": "Edit the image to show a cup on a table with juice in it instead of milk.",
+    "hard_negative_image": "images/change/1559/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1586/image1_694537.png",
+    "target_image": "images/change/1586/image2_694537.png",
+    "instruction": "Edit the image to replace all the red straws with yellow ones to make them more harmonious with the color of the lemons.",
+    "hard_negative_image": "images/change/1586/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1590/image2_71571.png",
+    "target_image": "images/change/1590/image1_71571.png",
+    "instruction": "Edit the image to change the shape of the toilet from elongated to round.",
+    "hard_negative_image": "images/change/1590/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1598/image1_532536.png",
+    "target_image": "images/change/1598/image2_532536.png",
+    "instruction": "Edit the image to replace the bread on top of the casserole with croutons.",
+    "hard_negative_image": "images/change/1598/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1654/image1_217169.png",
+    "target_image": "images/change/1654/image2_217169.png",
+    "instruction": "Change the cow into a different animal, such as a deer.",
+    "hard_negative_image": "images/change/1654/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1717/image1_800607.png",
+    "target_image": "images/change/1717/image2_800607.png",
+    "instruction": "Edit the image to show a bathrobe hanging over the raised sink in the bathroom instead of a towel.",
+    "hard_negative_image": "images/change/1717/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1750/image3_591611.png",
+    "target_image": "images/change/1750/image1_591611.png",
+    "instruction": "Replace the Ham sausage topping on the pizza with fruit.",
+    "hard_negative_image": "images/change/1750/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1767/image1_663929.png",
+    "target_image": "images/change/1767/image2_663929.png",
+    "instruction": "Edit the image to change the sculpture of a lion sitting down to a sculpture of a tiger sitting down.",
+    "hard_negative_image": "images/change/1767/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1774/image1_588286.png",
+    "target_image": "images/change/1774/image2_588286.png",
+    "instruction": "Change the womans top color to red.",
+    "hard_negative_image": "images/change/1774/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1789/image2_904876.png",
+    "target_image": "images/change/1789/image1_904876.png",
+    "instruction": "Change the image so that the cheetah is now lying near a fence.",
+    "hard_negative_image": "images/change/1789/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1804/image1_566756.png",
+    "target_image": "images/change/1804/image3_566756.png",
+    "instruction": "Change the decoration in the room to include a clock instead of a picture.",
+    "hard_negative_image": "images/change/1804/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1806/image1_149649.png",
+    "target_image": "images/change/1806/image3_149649.png",
+    "instruction": "Edit the image to change the gender of the character from male to female.",
+    "hard_negative_image": "images/change/1806/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1808/image1_509534.png",
+    "target_image": "images/change/1808/image2_509534.png",
+    "instruction": "Change the young boy to a young girl.",
+    "hard_negative_image": "images/change/1808/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1813/image2_216930.png",
+    "target_image": "images/change/1813/image1_216930.png",
+    "instruction": "Replace the avocado in the salad with cheese.",
+    "hard_negative_image": "images/change/1813/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1830/image1_421592.png",
+    "target_image": "images/change/1830/image2_421592.png",
+    "instruction": "Change the color of the girls hair to silver and the skirt to green.",
+    "hard_negative_image": "images/change/1830/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1840/image1_613064.png",
+    "target_image": "images/change/1840/image2_613064.png",
+    "instruction": "Change the color of the sherbet from red to blue.",
+    "hard_negative_image": "images/change/1840/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1854/image1_845129.png",
+    "target_image": "images/change/1854/image3_845129.png",
+    "instruction": "Change the girls clothes into christmas outfits.",
+    "hard_negative_image": "images/change/1854/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1861/image1_667555.png",
+    "target_image": "images/change/1861/image2_667555.png",
+    "instruction": "Edit the image to show a firework instead of a missile.",
+    "hard_negative_image": "images/change/1861/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1862/image1_820146.png",
+    "target_image": "images/change/1862/image2_820146.png",
+    "instruction": "Modify the image so that the girl is now standing on a sandy beach instead of grass.",
+    "hard_negative_image": "images/change/1862/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1865/image2_181531.png",
+    "target_image": "images/change/1865/image1_181531.png",
+    "instruction": "Replace the plush cat with a stuffed panda.",
+    "hard_negative_image": "images/change/1865/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1868/image1_60061.png",
+    "target_image": "images/change/1868/image2_60061.png",
+    "instruction": "Change the mood of the boy to be more serious.",
+    "hard_negative_image": "images/change/1868/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1878/image1_382353.png",
+    "target_image": "images/change/1878/image2_382353.png",
+    "instruction": "Modify the image to change the color of the tractor to light green.",
+    "hard_negative_image": "images/change/1878/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1899/image2_346087.png",
+    "target_image": "images/change/1899/image1_346087.png",
+    "instruction": "Replace the orange juice with a different type of juice, such as lemon juice.",
+    "hard_negative_image": "images/change/1899/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1910/image2_342254.png",
+    "target_image": "images/change/1910/image1_342254.png",
+    "instruction": "Change the object that the woman is using to take a picture.",
+    "hard_negative_image": "images/change/1910/hard_negative_final.png"
+  },
+  {
+    "reference_image": "images/change/1927/image1_593389.png",
+    "target_image": "images/change/1927/image2_593389.png",
+    "instruction": "Change the color of the cake to blue and the flowers to yellow.",
+    "hard_negative_image": "images/change/1927/hard_negative_final.png"
+  }
+]

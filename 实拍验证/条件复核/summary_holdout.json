@@ -1,0 +1,64 @@
+{
+  "holdout": {
+    "n": 101,
+    "paired_scenes": 46,
+    "methods": {
+      "original": {
+        "correct": 72,
+        "changed": 3,
+        "gained": 0,
+        "lost": 3,
+        "other_or_unlabelled": 28,
+        "opposite": 1,
+        "paired_both": 22
+      },
+      "fixed": {
+        "correct": 75,
+        "changed": 0,
+        "gained": 0,
+        "lost": 0,
+        "other_or_unlabelled": 25,
+        "opposite": 1,
+        "paired_both": 24
+      },
+      "conditional": {
+        "correct": 78,
+        "changed": 7,
+        "gained": 5,
+        "lost": 2,
+        "other_or_unlabelled": 22,
+        "opposite": 1,
+        "paired_both": 26
+      },
+      "without_preservation": {
+        "correct": 77,
+        "changed": 6,
+        "gained": 4,
+        "lost": 2,
+        "other_or_unlabelled": 23,
+        "opposite": 1,
+        "paired_both": 26
+      },
+      "without_pool_gate": {
+        "correct": 71,
+        "changed": 21,
+        "gained": 7,
+        "lost": 11,
+        "other_or_unlabelled": 28,
+        "opposite": 2,
+        "paired_both": 23
+      }
+    },
+    "diagnostics": {
+      "baseline_miss_target_in_pool": 25,
+      "gold_close_score": 19,
+      "gold_close_appearance": 24,
+      "gold_nearby": 18,
+      "gold_loses_old": 21,
+      "gold_gains_new": 18,
+      "gold_preserves_other": 21,
+      "gold_all_three": 14,
+      "gold_within_gates_and_passes": 11
+    }
+  }
+}

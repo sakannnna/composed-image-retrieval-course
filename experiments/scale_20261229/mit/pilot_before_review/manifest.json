@@ -1,0 +1,135 @@
+{
+ "sha256": "ebd1b4bce5fcd9918f12d78ab7f1160dd3cccb61d9887301958d5bca96b03d4b",
+ "invalid": [],
+ "near": [
+  [
+   [
+    "mit2",
+    "ms_3067d52e8e031cc9fa20"
+   ],
+   [
+    "mit4",
+    "ms_0b79f790752adf3a53c1"
+   ],
+   "near",
+   0,
+   0,
+   0.942
+  ]
+ ],
+ "source_files": 53753,
+ "noun_holdout": [
+  "apple",
+  "basement",
+  "basket",
+  "bay",
+  "bed",
+  "boulder",
+  "bowl",
+  "branch",
+  "brass",
+  "bread",
+  "bridge",
+  "bubble",
+  "bucket",
+  "chains",
+  "chair",
+  "coast",
+  "coat",
+  "concrete",
+  "cotton",
+  "creek",
+  "dirt",
+  "dog",
+  "dust",
+  "fan",
+  "flame",
+  "flower",
+  "forest",
+  "fruit",
+  "furniture",
+  "gemstone",
+  "ground",
+  "hat",
+  "house",
+  "jewelry",
+  "jungle",
+  "key",
+  "keyboard",
+  "knife",
+  "lake",
+  "library",
+  "lightbulb",
+  "lightning",
+  "mat",
+  "palm",
+  "pants",
+  "plant",
+  "ring",
+  "rock",
+  "roots",
+  "sand",
+  "sandwich",
+  "shower",
+  "snow",
+  "steel",
+  "steps",
+  "stream",
+  "tea",
+  "tomato",
+  "tower",
+  "tree",
+  "vegetable"
+ ],
+ "source_classes": 1962,
+ "pools": {
+  "mit1": {
+   "gallery": 1467,
+   "queries": 1372,
+   "pairs": 686,
+   "nouns": 184,
+   "states": 113,
+   "transitions": 980
+  },
+  "mit2": {
+   "gallery": 1428,
+   "queries": 1308,
+   "pairs": 654,
+   "nouns": 180,
+   "states": 111,
+   "transitions": 998
+  },
+  "mit3": {
+   "gallery": 1400,
+   "queries": 1254,
+   "pairs": 627,
+   "nouns": 180,
+   "states": 111,
+   "transitions": 982
+  },
+  "mit4": {
+   "gallery": 1329,
+   "queries": 1172,
+   "pairs": 586,
+   "nouns": 169,
+   "states": 112,
+   "transitions": 936
+  },
+  "mit5": {
+   "gallery": 1305,
+   "queries": 1124,
+   "pairs": 562,
+   "nouns": 169,
+   "states": 112,
+   "transitions": 916
+  },
+  "mitval": {
+   "gallery": 495,
+   "queries": 468,
+   "pairs": 234,
+   "nouns": 61,
+   "states": 106,
+   "transitions": 408
+  }
+ }
+}

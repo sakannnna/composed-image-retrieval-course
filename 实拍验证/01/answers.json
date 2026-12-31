@@ -1,0 +1,36 @@
+{
+  "scene": "R01",
+  "layout": "上下分开",
+  "photos": [
+    {
+      "photo": 1,
+      "original": "d86acb827249560dae9d11e4c9ed48b2.jpg",
+      "sha256": "fc420cf737864f7274008ce8a59372dfb3a05fff6aa162f33938d942d0207aa3",
+      "orientation": 8
+    },
+    {
+      "photo": 2,
+      "original": "de612d05db005b64da53dc0404fb5b2e.jpg",
+      "sha256": "92adb7f61244c71b0139ad1350ed721259301e2e7ef9891ff7850eb6451051b1",
+      "orientation": 8
+    },
+    {
+      "photo": 3,
+      "original": "87a928d94f4fc4bc272649300de3aa69.jpg",
+      "sha256": "fc8e12de527b1f4b9405790ade565267f870fa7d4c1deb5cb540fae3a249b119",
+      "orientation": 8
+    },
+    {
+      "photo": 4,
+      "original": "37113250293068ddd9a86600ae0d7c9d.jpg",
+      "sha256": "cf6dc3aeb9638f128f2f009061eab549295ca9519cf11c7422bb5ea28809189a",
+      "orientation": 8
+    }
+  ],
+  "reference": "d86acb827249560dae9d11e4c9ed48b2.png",
+  "addition": "de612d05db005b64da53dc0404fb5b2e.png",
+  "correct": {
+    "R01-top": "37113250293068ddd9a86600ae0d7c9d.png",
+    "R01-bottom": "87a928d94f4fc4bc272649300de3aa69.png"
+  }
+}

@@ -1,0 +1,1442 @@
+[
+  {
+    "qid": "q001",
+    "reference": "e7c3a844b35144817f68.png",
+    "instruction": "Make the teapot yellow. Keep everything else the same.",
+    "candidates": [
+      "edd331ac21b13df43a82.png",
+      "8b6ab9e678b1b6746fb6.png",
+      "f9df63f7ac4991e42e5d.png"
+    ]
+  },
+  {
+    "qid": "q002",
+    "reference": "e7c3a844b35144817f68.png",
+    "instruction": "Give the teapot black polka dots. Keep everything else the same.",
+    "candidates": [
+      "edd331ac21b13df43a82.png",
+      "f9df63f7ac4991e42e5d.png",
+      "8b6ab9e678b1b6746fb6.png"
+    ]
+  },
+  {
+    "qid": "q003",
+    "reference": "e7c3a844b35144817f68.png",
+    "instruction": "Make the teapot yellow. Give the teapot black polka dots. Keep everything else the same.",
+    "candidates": [
+      "edd331ac21b13df43a82.png",
+      "8b6ab9e678b1b6746fb6.png",
+      "f9df63f7ac4991e42e5d.png"
+    ]
+  },
+  {
+    "qid": "q004",
+    "reference": "f9df63f7ac4991e42e5d.png",
+    "instruction": "Make the teapot blue. Keep everything else the same.",
+    "candidates": [
+      "edd331ac21b13df43a82.png",
+      "8b6ab9e678b1b6746fb6.png",
+      "e7c3a844b35144817f68.png"
+    ]
+  },
+  {
+    "qid": "q005",
+    "reference": "f9df63f7ac4991e42e5d.png",
+    "instruction": "Give the teapot black polka dots. Keep everything else the same.",
+    "candidates": [
+      "edd331ac21b13df43a82.png",
+      "8b6ab9e678b1b6746fb6.png",
+      "e7c3a844b35144817f68.png"
+    ]
+  },
+  {
+    "qid": "q006",
+    "reference": "f9df63f7ac4991e42e5d.png",
+    "instruction": "Give the teapot black polka dots. Make the teapot blue. Keep everything else the same.",
+    "candidates": [
+      "e7c3a844b35144817f68.png",
+      "8b6ab9e678b1b6746fb6.png",
+      "edd331ac21b13df43a82.png"
+    ]
+  },
+  {
+    "qid": "q007",
+    "reference": "8b6ab9e678b1b6746fb6.png",
+    "instruction": "Make the teapot yellow. Keep everything else the same.",
+    "candidates": [
+      "edd331ac21b13df43a82.png",
+      "f9df63f7ac4991e42e5d.png",
+      "e7c3a844b35144817f68.png"
+    ]
+  },
+  {
+    "qid": "q008",
+    "reference": "8b6ab9e678b1b6746fb6.png",
+    "instruction": "Make the teapot plain. Keep everything else the same.",
+    "candidates": [
+      "f9df63f7ac4991e42e5d.png",
+      "e7c3a844b35144817f68.png",
+      "edd331ac21b13df43a82.png"
+    ]
+  },
+  {
+    "qid": "q009",
+    "reference": "8b6ab9e678b1b6746fb6.png",
+    "instruction": "Make the teapot yellow. Make the teapot plain. Keep everything else the same.",
+    "candidates": [
+      "edd331ac21b13df43a82.png",
+      "f9df63f7ac4991e42e5d.png",
+      "e7c3a844b35144817f68.png"
+    ]
+  },
+  {
+    "qid": "q010",
+    "reference": "edd331ac21b13df43a82.png",
+    "instruction": "Make the teapot blue. Keep everything else the same.",
+    "candidates": [
+      "f9df63f7ac4991e42e5d.png",
+      "e7c3a844b35144817f68.png",
+      "8b6ab9e678b1b6746fb6.png"
+    ]
+  },
+  {
+    "qid": "q011",
+    "reference": "edd331ac21b13df43a82.png",
+    "instruction": "Make the teapot plain. Keep everything else the same.",
+    "candidates": [
+      "f9df63f7ac4991e42e5d.png",
+      "e7c3a844b35144817f68.png",
+      "8b6ab9e678b1b6746fb6.png"
+    ]
+  },
+  {
+    "qid": "q012",
+    "reference": "edd331ac21b13df43a82.png",
+    "instruction": "Make the teapot plain. Make the teapot blue. Keep everything else the same.",
+    "candidates": [
+      "8b6ab9e678b1b6746fb6.png",
+      "f9df63f7ac4991e42e5d.png",
+      "e7c3a844b35144817f68.png"
+    ]
+  },
+  {
+    "qid": "q013",
+    "reference": "0c3a12c08c11e1d9e825.png",
+    "instruction": "Make the scarf green. Keep everything else the same.",
+    "candidates": [
+      "d0e2dfe0ec87ad471c0c.png",
+      "6e6dc4465bdde9dc95ed.png",
+      "393da148d37339b7dc15.png"
+    ]
+  },
+  {
+    "qid": "q014",
+    "reference": "0c3a12c08c11e1d9e825.png",
+    "instruction": "Give the scarf broad white stripes. Keep everything else the same.",
+    "candidates": [
+      "6e6dc4465bdde9dc95ed.png",
+      "393da148d37339b7dc15.png",
+      "d0e2dfe0ec87ad471c0c.png"
+    ]
+  },
+  {
+    "qid": "q015",
+    "reference": "0c3a12c08c11e1d9e825.png",
+    "instruction": "Make the scarf green. Give the scarf broad white stripes. Keep everything else the same.",
+    "candidates": [
+      "d0e2dfe0ec87ad471c0c.png",
+      "6e6dc4465bdde9dc95ed.png",
+      "393da148d37339b7dc15.png"
+    ]
+  },
+  {
+    "qid": "q016",
+    "reference": "d0e2dfe0ec87ad471c0c.png",
+    "instruction": "Make the scarf violet. Keep everything else the same.",
+    "candidates": [
+      "0c3a12c08c11e1d9e825.png",
+      "393da148d37339b7dc15.png",
+      "6e6dc4465bdde9dc95ed.png"
+    ]
+  },
+  {
+    "qid": "q017",
+    "reference": "d0e2dfe0ec87ad471c0c.png",
+    "instruction": "Give the scarf broad white stripes. Keep everything else the same.",
+    "candidates": [
+      "6e6dc4465bdde9dc95ed.png",
+      "393da148d37339b7dc15.png",
+      "0c3a12c08c11e1d9e825.png"
+    ]
+  },
+  {
+    "qid": "q018",
+    "reference": "d0e2dfe0ec87ad471c0c.png",
+    "instruction": "Give the scarf broad white stripes. Make the scarf violet. Keep everything else the same.",
+    "candidates": [
+      "0c3a12c08c11e1d9e825.png",
+      "393da148d37339b7dc15.png",
+      "6e6dc4465bdde9dc95ed.png"
+    ]
+  },
+  {
+    "qid": "q019",
+    "reference": "393da148d37339b7dc15.png",
+    "instruction": "Make the scarf green. Keep everything else the same.",
+    "candidates": [
+      "0c3a12c08c11e1d9e825.png",
+      "6e6dc4465bdde9dc95ed.png",
+      "d0e2dfe0ec87ad471c0c.png"
+    ]
+  },
+  {
+    "qid": "q020",
+    "reference": "393da148d37339b7dc15.png",
+    "instruction": "Make the scarf plain. Keep everything else the same.",
+    "candidates": [
+      "6e6dc4465bdde9dc95ed.png",
+      "d0e2dfe0ec87ad471c0c.png",
+      "0c3a12c08c11e1d9e825.png"
+    ]
+  },
+  {
+    "qid": "q021",
+    "reference": "393da148d37339b7dc15.png",
+    "instruction": "Make the scarf green. Make the scarf plain. Keep everything else the same.",
+    "candidates": [
+      "d0e2dfe0ec87ad471c0c.png",
+      "6e6dc4465bdde9dc95ed.png",
+      "0c3a12c08c11e1d9e825.png"
+    ]
+  },
+  {
+    "qid": "q022",
+    "reference": "6e6dc4465bdde9dc95ed.png",
+    "instruction": "Make the scarf violet. Keep everything else the same.",
+    "candidates": [
+      "0c3a12c08c11e1d9e825.png",
+      "393da148d37339b7dc15.png",
+      "d0e2dfe0ec87ad471c0c.png"
+    ]
+  },
+  {
+    "qid": "q023",
+    "reference": "6e6dc4465bdde9dc95ed.png",
+    "instruction": "Make the scarf plain. Keep everything else the same.",
+    "candidates": [
+      "393da148d37339b7dc15.png",
+      "d0e2dfe0ec87ad471c0c.png",
+      "0c3a12c08c11e1d9e825.png"
+    ]
+  },
+  {
+    "qid": "q024",
+    "reference": "6e6dc4465bdde9dc95ed.png",
+    "instruction": "Make the scarf plain. Make the scarf violet. Keep everything else the same.",
+    "candidates": [
+      "d0e2dfe0ec87ad471c0c.png",
+      "393da148d37339b7dc15.png",
+      "0c3a12c08c11e1d9e825.png"
+    ]
+  },
+  {
+    "qid": "q025",
+    "reference": "ae76dc6d3a1dfa3b7012.png",
+    "instruction": "Have exactly three apples in the bowl. Keep everything else the same.",
+    "candidates": [
+      "7b444595a15e2918db63.png",
+      "4800a8a825bf7a1fbb9c.png",
+      "2e72cdd53e50303c7bfe.png"
+    ]
+  },
+  {
+    "qid": "q026",
+    "reference": "ae76dc6d3a1dfa3b7012.png",
+    "instruction": "Add a spoon beside the bowl. Keep everything else the same.",
+    "candidates": [
+      "2e72cdd53e50303c7bfe.png",
+      "4800a8a825bf7a1fbb9c.png",
+      "7b444595a15e2918db63.png"
+    ]
+  },
+  {
+    "qid": "q027",
+    "reference": "ae76dc6d3a1dfa3b7012.png",
+    "instruction": "Have exactly three apples in the bowl. Add a spoon beside the bowl. Keep everything else the same.",
+    "candidates": [
+      "4800a8a825bf7a1fbb9c.png",
+      "2e72cdd53e50303c7bfe.png",
+      "7b444595a15e2918db63.png"
+    ]
+  },
+  {
+    "qid": "q028",
+    "reference": "7b444595a15e2918db63.png",
+    "instruction": "Leave exactly one apple in the bowl. Keep everything else the same.",
+    "candidates": [
+      "2e72cdd53e50303c7bfe.png",
+      "ae76dc6d3a1dfa3b7012.png",
+      "4800a8a825bf7a1fbb9c.png"
+    ]
+  },
+  {
+    "qid": "q029",
+    "reference": "7b444595a15e2918db63.png",
+    "instruction": "Add a spoon beside the bowl. Keep everything else the same.",
+    "candidates": [
+      "ae76dc6d3a1dfa3b7012.png",
+      "2e72cdd53e50303c7bfe.png",
+      "4800a8a825bf7a1fbb9c.png"
+    ]
+  },
+  {
+    "qid": "q030",
+    "reference": "7b444595a15e2918db63.png",
+    "instruction": "Add a spoon beside the bowl. Leave exactly one apple in the bowl. Keep everything else the same.",
+    "candidates": [
+      "ae76dc6d3a1dfa3b7012.png",
+      "2e72cdd53e50303c7bfe.png",
+      "4800a8a825bf7a1fbb9c.png"
+    ]
+  },
+  {
+    "qid": "q031",
+    "reference": "2e72cdd53e50303c7bfe.png",
+    "instruction": "Have exactly three apples in the bowl. Keep everything else the same.",
+    "candidates": [
+      "4800a8a825bf7a1fbb9c.png",
+      "7b444595a15e2918db63.png",
+      "ae76dc6d3a1dfa3b7012.png"
+    ]
+  },
+  {
+    "qid": "q032",
+    "reference": "2e72cdd53e50303c7bfe.png",
+    "instruction": "Remove the spoon beside the bowl. Keep everything else the same.",
+    "candidates": [
+      "ae76dc6d3a1dfa3b7012.png",
+      "7b444595a15e2918db63.png",
+      "4800a8a825bf7a1fbb9c.png"
+    ]
+  },
+  {
+    "qid": "q033",
+    "reference": "2e72cdd53e50303c7bfe.png",
+    "instruction": "Have exactly three apples in the bowl. Remove the spoon beside the bowl. Keep everything else the same.",
+    "candidates": [
+      "7b444595a15e2918db63.png",
+      "4800a8a825bf7a1fbb9c.png",
+      "ae76dc6d3a1dfa3b7012.png"
+    ]
+  },
+  {
+    "qid": "q034",
+    "reference": "4800a8a825bf7a1fbb9c.png",
+    "instruction": "Leave exactly one apple in the bowl. Keep everything else the same.",
+    "candidates": [
+      "7b444595a15e2918db63.png",
+      "2e72cdd53e50303c7bfe.png",
+      "ae76dc6d3a1dfa3b7012.png"
+    ]
+  },
+  {
+    "qid": "q035",
+    "reference": "4800a8a825bf7a1fbb9c.png",
+    "instruction": "Remove the spoon beside the bowl. Keep everything else the same.",
+    "candidates": [
+      "2e72cdd53e50303c7bfe.png",
+      "ae76dc6d3a1dfa3b7012.png",
+      "7b444595a15e2918db63.png"
+    ]
+  },
+  {
+    "qid": "q036",
+    "reference": "4800a8a825bf7a1fbb9c.png",
+    "instruction": "Remove the spoon beside the bowl. Leave exactly one apple in the bowl. Keep everything else the same.",
+    "candidates": [
+      "ae76dc6d3a1dfa3b7012.png",
+      "2e72cdd53e50303c7bfe.png",
+      "7b444595a15e2918db63.png"
+    ]
+  },
+  {
+    "qid": "q037",
+    "reference": "9c8268ce49f53f778d40.png",
+    "instruction": "Have exactly three tulip flowers in the pot. Keep everything else the same.",
+    "candidates": [
+      "f16c39b44b07a3eb7d9c.png",
+      "455a757e88c909a9ebf6.png",
+      "4aed1baf30fb9c6ef605.png"
+    ]
+  },
+  {
+    "qid": "q038",
+    "reference": "9c8268ce49f53f778d40.png",
+    "instruction": "Add a hand trowel beside the pot. Keep everything else the same.",
+    "candidates": [
+      "455a757e88c909a9ebf6.png",
+      "f16c39b44b07a3eb7d9c.png",
+      "4aed1baf30fb9c6ef605.png"
+    ]
+  },
+  {
+    "qid": "q039",
+    "reference": "9c8268ce49f53f778d40.png",
+    "instruction": "Have exactly three tulip flowers in the pot. Add a hand trowel beside the pot. Keep everything else the same.",
+    "candidates": [
+      "4aed1baf30fb9c6ef605.png",
+      "455a757e88c909a9ebf6.png",
+      "f16c39b44b07a3eb7d9c.png"
+    ]
+  },
+  {
+    "qid": "q040",
+    "reference": "f16c39b44b07a3eb7d9c.png",
+    "instruction": "Leave exactly one tulip flower in the pot. Keep everything else the same.",
+    "candidates": [
+      "9c8268ce49f53f778d40.png",
+      "455a757e88c909a9ebf6.png",
+      "4aed1baf30fb9c6ef605.png"
+    ]
+  },
+  {
+    "qid": "q041",
+    "reference": "f16c39b44b07a3eb7d9c.png",
+    "instruction": "Add a hand trowel beside the pot. Keep everything else the same.",
+    "candidates": [
+      "9c8268ce49f53f778d40.png",
+      "455a757e88c909a9ebf6.png",
+      "4aed1baf30fb9c6ef605.png"
+    ]
+  },
+  {
+    "qid": "q042",
+    "reference": "f16c39b44b07a3eb7d9c.png",
+    "instruction": "Add a hand trowel beside the pot. Leave exactly one tulip flower in the pot. Keep everything else the same.",
+    "candidates": [
+      "4aed1baf30fb9c6ef605.png",
+      "9c8268ce49f53f778d40.png",
+      "455a757e88c909a9ebf6.png"
+    ]
+  },
+  {
+    "qid": "q043",
+    "reference": "4aed1baf30fb9c6ef605.png",
+    "instruction": "Have exactly three tulip flowers in the pot. Keep everything else the same.",
+    "candidates": [
+      "f16c39b44b07a3eb7d9c.png",
+      "455a757e88c909a9ebf6.png",
+      "9c8268ce49f53f778d40.png"
+    ]
+  },
+  {
+    "qid": "q044",
+    "reference": "4aed1baf30fb9c6ef605.png",
+    "instruction": "Remove the hand trowel beside the pot. Keep everything else the same.",
+    "candidates": [
+      "f16c39b44b07a3eb7d9c.png",
+      "9c8268ce49f53f778d40.png",
+      "455a757e88c909a9ebf6.png"
+    ]
+  },
+  {
+    "qid": "q045",
+    "reference": "4aed1baf30fb9c6ef605.png",
+    "instruction": "Have exactly three tulip flowers in the pot. Remove the hand trowel beside the pot. Keep everything else the same.",
+    "candidates": [
+      "f16c39b44b07a3eb7d9c.png",
+      "9c8268ce49f53f778d40.png",
+      "455a757e88c909a9ebf6.png"
+    ]
+  },
+  {
+    "qid": "q046",
+    "reference": "455a757e88c909a9ebf6.png",
+    "instruction": "Leave exactly one tulip flower in the pot. Keep everything else the same.",
+    "candidates": [
+      "9c8268ce49f53f778d40.png",
+      "4aed1baf30fb9c6ef605.png",
+      "f16c39b44b07a3eb7d9c.png"
+    ]
+  },
+  {
+    "qid": "q047",
+    "reference": "455a757e88c909a9ebf6.png",
+    "instruction": "Remove the hand trowel beside the pot. Keep everything else the same.",
+    "candidates": [
+      "9c8268ce49f53f778d40.png",
+      "f16c39b44b07a3eb7d9c.png",
+      "4aed1baf30fb9c6ef605.png"
+    ]
+  },
+  {
+    "qid": "q048",
+    "reference": "455a757e88c909a9ebf6.png",
+    "instruction": "Remove the hand trowel beside the pot. Leave exactly one tulip flower in the pot. Keep everything else the same.",
+    "candidates": [
+      "f16c39b44b07a3eb7d9c.png",
+      "4aed1baf30fb9c6ef605.png",
+      "9c8268ce49f53f778d40.png"
+    ]
+  },
+  {
+    "qid": "q049",
+    "reference": "f2f0aab139787191cd3f.png",
+    "instruction": "Replace the small object with a red eraser. Keep everything else the same.",
+    "candidates": [
+      "0e332472431852040930.png",
+      "c2384a2030d9a9c03014.png",
+      "582c8232cab1cd77d2ff.png"
+    ]
+  },
+  {
+    "qid": "q050",
+    "reference": "f2f0aab139787191cd3f.png",
+    "instruction": "Place the small object to the right of the notebook. Keep everything else the same.",
+    "candidates": [
+      "582c8232cab1cd77d2ff.png",
+      "0e332472431852040930.png",
+      "c2384a2030d9a9c03014.png"
+    ]
+  },
+  {
+    "qid": "q051",
+    "reference": "f2f0aab139787191cd3f.png",
+    "instruction": "Replace the small object with a red eraser. Place the small object to the right of the notebook. Keep everything else the same.",
+    "candidates": [
+      "0e332472431852040930.png",
+      "582c8232cab1cd77d2ff.png",
+      "c2384a2030d9a9c03014.png"
+    ]
+  },
+  {
+    "qid": "q052",
+    "reference": "c2384a2030d9a9c03014.png",
+    "instruction": "Replace the small object with a brass key. Keep everything else the same.",
+    "candidates": [
+      "582c8232cab1cd77d2ff.png",
+      "f2f0aab139787191cd3f.png",
+      "0e332472431852040930.png"
+    ]
+  },
+  {
+    "qid": "q053",
+    "reference": "c2384a2030d9a9c03014.png",
+    "instruction": "Place the small object to the right of the notebook. Keep everything else the same.",
+    "candidates": [
+      "582c8232cab1cd77d2ff.png",
+      "f2f0aab139787191cd3f.png",
+      "0e332472431852040930.png"
+    ]
+  },
+  {
+    "qid": "q054",
+    "reference": "c2384a2030d9a9c03014.png",
+    "instruction": "Place the small object to the right of the notebook. Replace the small object with a brass key. Keep everything else the same.",
+    "candidates": [
+      "582c8232cab1cd77d2ff.png",
+      "0e332472431852040930.png",
+      "f2f0aab139787191cd3f.png"
+    ]
+  },
+  {
+    "qid": "q055",
+    "reference": "582c8232cab1cd77d2ff.png",
+    "instruction": "Replace the small object with a red eraser. Keep everything else the same.",
+    "candidates": [
+      "f2f0aab139787191cd3f.png",
+      "c2384a2030d9a9c03014.png",
+      "0e332472431852040930.png"
+    ]
+  },
+  {
+    "qid": "q056",
+    "reference": "582c8232cab1cd77d2ff.png",
+    "instruction": "Place the small object to the left of the notebook. Keep everything else the same.",
+    "candidates": [
+      "0e332472431852040930.png",
+      "f2f0aab139787191cd3f.png",
+      "c2384a2030d9a9c03014.png"
+    ]
+  },
+  {
+    "qid": "q057",
+    "reference": "582c8232cab1cd77d2ff.png",
+    "instruction": "Replace the small object with a red eraser. Place the small object to the left of the notebook. Keep everything else the same.",
+    "candidates": [
+      "c2384a2030d9a9c03014.png",
+      "0e332472431852040930.png",
+      "f2f0aab139787191cd3f.png"
+    ]
+  },
+  {
+    "qid": "q058",
+    "reference": "0e332472431852040930.png",
+    "instruction": "Replace the small object with a brass key. Keep everything else the same.",
+    "candidates": [
+      "f2f0aab139787191cd3f.png",
+      "c2384a2030d9a9c03014.png",
+      "582c8232cab1cd77d2ff.png"
+    ]
+  },
+  {
+    "qid": "q059",
+    "reference": "0e332472431852040930.png",
+    "instruction": "Place the small object to the left of the notebook. Keep everything else the same.",
+    "candidates": [
+      "582c8232cab1cd77d2ff.png",
+      "c2384a2030d9a9c03014.png",
+      "f2f0aab139787191cd3f.png"
+    ]
+  },
+  {
+    "qid": "q060",
+    "reference": "0e332472431852040930.png",
+    "instruction": "Place the small object to the left of the notebook. Replace the small object with a brass key. Keep everything else the same.",
+    "candidates": [
+      "f2f0aab139787191cd3f.png",
+      "c2384a2030d9a9c03014.png",
+      "582c8232cab1cd77d2ff.png"
+    ]
+  },
+  {
+    "qid": "q061",
+    "reference": "582b8ca9cd152529361c.png",
+    "instruction": "Replace the object beside the bench with an orange traffic cone. Keep everything else the same.",
+    "candidates": [
+      "b9ac20091e3a16175b00.png",
+      "de3637fc80e3b9f02147.png",
+      "a98e18cbff9f85577e99.png"
+    ]
+  },
+  {
+    "qid": "q062",
+    "reference": "582b8ca9cd152529361c.png",
+    "instruction": "Place the object to the right of the bench. Keep everything else the same.",
+    "candidates": [
+      "a98e18cbff9f85577e99.png",
+      "b9ac20091e3a16175b00.png",
+      "de3637fc80e3b9f02147.png"
+    ]
+  },
+  {
+    "qid": "q063",
+    "reference": "582b8ca9cd152529361c.png",
+    "instruction": "Replace the object beside the bench with an orange traffic cone. Place the object to the right of the bench. Keep everything else the same.",
+    "candidates": [
+      "de3637fc80e3b9f02147.png",
+      "a98e18cbff9f85577e99.png",
+      "b9ac20091e3a16175b00.png"
+    ]
+  },
+  {
+    "qid": "q064",
+    "reference": "b9ac20091e3a16175b00.png",
+    "instruction": "Replace the object beside the bench with a soccer ball. Keep everything else the same.",
+    "candidates": [
+      "582b8ca9cd152529361c.png",
+      "a98e18cbff9f85577e99.png",
+      "de3637fc80e3b9f02147.png"
+    ]
+  },
+  {
+    "qid": "q065",
+    "reference": "b9ac20091e3a16175b00.png",
+    "instruction": "Place the object to the right of the bench. Keep everything else the same.",
+    "candidates": [
+      "de3637fc80e3b9f02147.png",
+      "582b8ca9cd152529361c.png",
+      "a98e18cbff9f85577e99.png"
+    ]
+  },
+  {
+    "qid": "q066",
+    "reference": "b9ac20091e3a16175b00.png",
+    "instruction": "Place the object to the right of the bench. Replace the object beside the bench with a soccer ball. Keep everything else the same.",
+    "candidates": [
+      "a98e18cbff9f85577e99.png",
+      "de3637fc80e3b9f02147.png",
+      "582b8ca9cd152529361c.png"
+    ]
+  },
+  {
+    "qid": "q067",
+    "reference": "de3637fc80e3b9f02147.png",
+    "instruction": "Replace the object beside the bench with an orange traffic cone. Keep everything else the same.",
+    "candidates": [
+      "582b8ca9cd152529361c.png",
+      "b9ac20091e3a16175b00.png",
+      "a98e18cbff9f85577e99.png"
+    ]
+  },
+  {
+    "qid": "q068",
+    "reference": "de3637fc80e3b9f02147.png",
+    "instruction": "Place the object to the left of the bench. Keep everything else the same.",
+    "candidates": [
+      "582b8ca9cd152529361c.png",
+      "b9ac20091e3a16175b00.png",
+      "a98e18cbff9f85577e99.png"
+    ]
+  },
+  {
+    "qid": "q069",
+    "reference": "de3637fc80e3b9f02147.png",
+    "instruction": "Replace the object beside the bench with an orange traffic cone. Place the object to the left of the bench. Keep everything else the same.",
+    "candidates": [
+      "582b8ca9cd152529361c.png",
+      "b9ac20091e3a16175b00.png",
+      "a98e18cbff9f85577e99.png"
+    ]
+  },
+  {
+    "qid": "q070",
+    "reference": "a98e18cbff9f85577e99.png",
+    "instruction": "Replace the object beside the bench with a soccer ball. Keep everything else the same.",
+    "candidates": [
+      "582b8ca9cd152529361c.png",
+      "de3637fc80e3b9f02147.png",
+      "b9ac20091e3a16175b00.png"
+    ]
+  },
+  {
+    "qid": "q071",
+    "reference": "a98e18cbff9f85577e99.png",
+    "instruction": "Place the object to the left of the bench. Keep everything else the same.",
+    "candidates": [
+      "582b8ca9cd152529361c.png",
+      "de3637fc80e3b9f02147.png",
+      "b9ac20091e3a16175b00.png"
+    ]
+  },
+  {
+    "qid": "q072",
+    "reference": "a98e18cbff9f85577e99.png",
+    "instruction": "Place the object to the left of the bench. Replace the object beside the bench with a soccer ball. Keep everything else the same.",
+    "candidates": [
+      "de3637fc80e3b9f02147.png",
+      "582b8ca9cd152529361c.png",
+      "b9ac20091e3a16175b00.png"
+    ]
+  },
+  {
+    "qid": "q073",
+    "reference": "c1783d0e87881b3ba928.png",
+    "instruction": "Use a blue upholstered armchair. Keep everything else the same.",
+    "candidates": [
+      "17c78cfa94e5a91cd6b7.png",
+      "d830195fcb4ea34085e1.png",
+      "9f58a10e82fea66806ca.png"
+    ]
+  },
+  {
+    "qid": "q074",
+    "reference": "c1783d0e87881b3ba928.png",
+    "instruction": "Change the wall to pale wood planks. Keep everything else the same.",
+    "candidates": [
+      "d830195fcb4ea34085e1.png",
+      "17c78cfa94e5a91cd6b7.png",
+      "9f58a10e82fea66806ca.png"
+    ]
+  },
+  {
+    "qid": "q075",
+    "reference": "c1783d0e87881b3ba928.png",
+    "instruction": "Use a blue upholstered armchair. Change the wall to pale wood planks. Keep everything else the same.",
+    "candidates": [
+      "17c78cfa94e5a91cd6b7.png",
+      "d830195fcb4ea34085e1.png",
+      "9f58a10e82fea66806ca.png"
+    ]
+  },
+  {
+    "qid": "q076",
+    "reference": "d830195fcb4ea34085e1.png",
+    "instruction": "Use a black metal folding chair. Keep everything else the same.",
+    "candidates": [
+      "9f58a10e82fea66806ca.png",
+      "17c78cfa94e5a91cd6b7.png",
+      "c1783d0e87881b3ba928.png"
+    ]
+  },
+  {
+    "qid": "q077",
+    "reference": "d830195fcb4ea34085e1.png",
+    "instruction": "Change the wall to pale wood planks. Keep everything else the same.",
+    "candidates": [
+      "17c78cfa94e5a91cd6b7.png",
+      "c1783d0e87881b3ba928.png",
+      "9f58a10e82fea66806ca.png"
+    ]
+  },
+  {
+    "qid": "q078",
+    "reference": "d830195fcb4ea34085e1.png",
+    "instruction": "Change the wall to pale wood planks. Use a black metal folding chair. Keep everything else the same.",
+    "candidates": [
+      "c1783d0e87881b3ba928.png",
+      "9f58a10e82fea66806ca.png",
+      "17c78cfa94e5a91cd6b7.png"
+    ]
+  },
+  {
+    "qid": "q079",
+    "reference": "17c78cfa94e5a91cd6b7.png",
+    "instruction": "Use a blue upholstered armchair. Keep everything else the same.",
+    "candidates": [
+      "d830195fcb4ea34085e1.png",
+      "c1783d0e87881b3ba928.png",
+      "9f58a10e82fea66806ca.png"
+    ]
+  },
+  {
+    "qid": "q080",
+    "reference": "17c78cfa94e5a91cd6b7.png",
+    "instruction": "Change the wall to red brick. Keep everything else the same.",
+    "candidates": [
+      "9f58a10e82fea66806ca.png",
+      "c1783d0e87881b3ba928.png",
+      "d830195fcb4ea34085e1.png"
+    ]
+  },
+  {
+    "qid": "q081",
+    "reference": "17c78cfa94e5a91cd6b7.png",
+    "instruction": "Use a blue upholstered armchair. Change the wall to red brick. Keep everything else the same.",
+    "candidates": [
+      "c1783d0e87881b3ba928.png",
+      "d830195fcb4ea34085e1.png",
+      "9f58a10e82fea66806ca.png"
+    ]
+  },
+  {
+    "qid": "q082",
+    "reference": "9f58a10e82fea66806ca.png",
+    "instruction": "Use a black metal folding chair. Keep everything else the same.",
+    "candidates": [
+      "c1783d0e87881b3ba928.png",
+      "d830195fcb4ea34085e1.png",
+      "17c78cfa94e5a91cd6b7.png"
+    ]
+  },
+  {
+    "qid": "q083",
+    "reference": "9f58a10e82fea66806ca.png",
+    "instruction": "Change the wall to red brick. Keep everything else the same.",
+    "candidates": [
+      "17c78cfa94e5a91cd6b7.png",
+      "c1783d0e87881b3ba928.png",
+      "d830195fcb4ea34085e1.png"
+    ]
+  },
+  {
+    "qid": "q084",
+    "reference": "9f58a10e82fea66806ca.png",
+    "instruction": "Change the wall to red brick. Use a black metal folding chair. Keep everything else the same.",
+    "candidates": [
+      "d830195fcb4ea34085e1.png",
+      "17c78cfa94e5a91cd6b7.png",
+      "c1783d0e87881b3ba928.png"
+    ]
+  },
+  {
+    "qid": "q085",
+    "reference": "bf0534d07a14695c7d15.png",
+    "instruction": "Use a red cone lampshade. Keep everything else the same.",
+    "candidates": [
+      "4f861c2d5d2008fd6f71.png",
+      "532e6ea4357933c60647.png",
+      "1e2e05ae20194735ad6d.png"
+    ]
+  },
+  {
+    "qid": "q086",
+    "reference": "bf0534d07a14695c7d15.png",
+    "instruction": "Change the wall to blue floral wallpaper. Keep everything else the same.",
+    "candidates": [
+      "532e6ea4357933c60647.png",
+      "4f861c2d5d2008fd6f71.png",
+      "1e2e05ae20194735ad6d.png"
+    ]
+  },
+  {
+    "qid": "q087",
+    "reference": "bf0534d07a14695c7d15.png",
+    "instruction": "Use a red cone lampshade. Change the wall to blue floral wallpaper. Keep everything else the same.",
+    "candidates": [
+      "4f861c2d5d2008fd6f71.png",
+      "1e2e05ae20194735ad6d.png",
+      "532e6ea4357933c60647.png"
+    ]
+  },
+  {
+    "qid": "q088",
+    "reference": "4f861c2d5d2008fd6f71.png",
+    "instruction": "Use a white drum lampshade. Keep everything else the same.",
+    "candidates": [
+      "1e2e05ae20194735ad6d.png",
+      "bf0534d07a14695c7d15.png",
+      "532e6ea4357933c60647.png"
+    ]
+  },
+  {
+    "qid": "q089",
+    "reference": "4f861c2d5d2008fd6f71.png",
+    "instruction": "Change the wall to blue floral wallpaper. Keep everything else the same.",
+    "candidates": [
+      "bf0534d07a14695c7d15.png",
+      "532e6ea4357933c60647.png",
+      "1e2e05ae20194735ad6d.png"
+    ]
+  },
+  {
+    "qid": "q090",
+    "reference": "4f861c2d5d2008fd6f71.png",
+    "instruction": "Change the wall to blue floral wallpaper. Use a white drum lampshade. Keep everything else the same.",
+    "candidates": [
+      "bf0534d07a14695c7d15.png",
+      "1e2e05ae20194735ad6d.png",
+      "532e6ea4357933c60647.png"
+    ]
+  },
+  {
+    "qid": "q091",
+    "reference": "1e2e05ae20194735ad6d.png",
+    "instruction": "Use a red cone lampshade. Keep everything else the same.",
+    "candidates": [
+      "bf0534d07a14695c7d15.png",
+      "532e6ea4357933c60647.png",
+      "4f861c2d5d2008fd6f71.png"
+    ]
+  },
+  {
+    "qid": "q092",
+    "reference": "1e2e05ae20194735ad6d.png",
+    "instruction": "Change the wall to gray exposed stone. Keep everything else the same.",
+    "candidates": [
+      "4f861c2d5d2008fd6f71.png",
+      "bf0534d07a14695c7d15.png",
+      "532e6ea4357933c60647.png"
+    ]
+  },
+  {
+    "qid": "q093",
+    "reference": "1e2e05ae20194735ad6d.png",
+    "instruction": "Use a red cone lampshade. Change the wall to gray exposed stone. Keep everything else the same.",
+    "candidates": [
+      "532e6ea4357933c60647.png",
+      "bf0534d07a14695c7d15.png",
+      "4f861c2d5d2008fd6f71.png"
+    ]
+  },
+  {
+    "qid": "q094",
+    "reference": "532e6ea4357933c60647.png",
+    "instruction": "Use a white drum lampshade. Keep everything else the same.",
+    "candidates": [
+      "bf0534d07a14695c7d15.png",
+      "1e2e05ae20194735ad6d.png",
+      "4f861c2d5d2008fd6f71.png"
+    ]
+  },
+  {
+    "qid": "q095",
+    "reference": "532e6ea4357933c60647.png",
+    "instruction": "Change the wall to gray exposed stone. Keep everything else the same.",
+    "candidates": [
+      "4f861c2d5d2008fd6f71.png",
+      "1e2e05ae20194735ad6d.png",
+      "bf0534d07a14695c7d15.png"
+    ]
+  },
+  {
+    "qid": "q096",
+    "reference": "532e6ea4357933c60647.png",
+    "instruction": "Change the wall to gray exposed stone. Use a white drum lampshade. Keep everything else the same.",
+    "candidates": [
+      "4f861c2d5d2008fd6f71.png",
+      "bf0534d07a14695c7d15.png",
+      "1e2e05ae20194735ad6d.png"
+    ]
+  },
+  {
+    "qid": "q097",
+    "reference": "1d29a2c6ee47487c0448.png",
+    "instruction": "Make the suitcase orange. Keep everything else the same.",
+    "candidates": [
+      "8a6a612d75ba56419ea9.png",
+      "f46b57b5f53c9b556728.png",
+      "8259b858773381920e72.png"
+    ]
+  },
+  {
+    "qid": "q098",
+    "reference": "1d29a2c6ee47487c0448.png",
+    "instruction": "Open the suitcase. Keep everything else the same.",
+    "candidates": [
+      "8a6a612d75ba56419ea9.png",
+      "8259b858773381920e72.png",
+      "f46b57b5f53c9b556728.png"
+    ]
+  },
+  {
+    "qid": "q099",
+    "reference": "1d29a2c6ee47487c0448.png",
+    "instruction": "Make the suitcase orange. Open the suitcase. Keep everything else the same.",
+    "candidates": [
+      "8259b858773381920e72.png",
+      "f46b57b5f53c9b556728.png",
+      "8a6a612d75ba56419ea9.png"
+    ]
+  },
+  {
+    "qid": "q100",
+    "reference": "8a6a612d75ba56419ea9.png",
+    "instruction": "Make the suitcase green. Keep everything else the same.",
+    "candidates": [
+      "f46b57b5f53c9b556728.png",
+      "1d29a2c6ee47487c0448.png",
+      "8259b858773381920e72.png"
+    ]
+  },
+  {
+    "qid": "q101",
+    "reference": "8a6a612d75ba56419ea9.png",
+    "instruction": "Open the suitcase. Keep everything else the same.",
+    "candidates": [
+      "f46b57b5f53c9b556728.png",
+      "8259b858773381920e72.png",
+      "1d29a2c6ee47487c0448.png"
+    ]
+  },
+  {
+    "qid": "q102",
+    "reference": "8a6a612d75ba56419ea9.png",
+    "instruction": "Open the suitcase. Make the suitcase green. Keep everything else the same.",
+    "candidates": [
+      "1d29a2c6ee47487c0448.png",
+      "f46b57b5f53c9b556728.png",
+      "8259b858773381920e72.png"
+    ]
+  },
+  {
+    "qid": "q103",
+    "reference": "f46b57b5f53c9b556728.png",
+    "instruction": "Make the suitcase orange. Keep everything else the same.",
+    "candidates": [
+      "1d29a2c6ee47487c0448.png",
+      "8259b858773381920e72.png",
+      "8a6a612d75ba56419ea9.png"
+    ]
+  },
+  {
+    "qid": "q104",
+    "reference": "f46b57b5f53c9b556728.png",
+    "instruction": "Close the suitcase. Keep everything else the same.",
+    "candidates": [
+      "8259b858773381920e72.png",
+      "1d29a2c6ee47487c0448.png",
+      "8a6a612d75ba56419ea9.png"
+    ]
+  },
+  {
+    "qid": "q105",
+    "reference": "f46b57b5f53c9b556728.png",
+    "instruction": "Make the suitcase orange. Close the suitcase. Keep everything else the same.",
+    "candidates": [
+      "8a6a612d75ba56419ea9.png",
+      "1d29a2c6ee47487c0448.png",
+      "8259b858773381920e72.png"
+    ]
+  },
+  {
+    "qid": "q106",
+    "reference": "8259b858773381920e72.png",
+    "instruction": "Make the suitcase green. Keep everything else the same.",
+    "candidates": [
+      "1d29a2c6ee47487c0448.png",
+      "f46b57b5f53c9b556728.png",
+      "8a6a612d75ba56419ea9.png"
+    ]
+  },
+  {
+    "qid": "q107",
+    "reference": "8259b858773381920e72.png",
+    "instruction": "Close the suitcase. Keep everything else the same.",
+    "candidates": [
+      "8a6a612d75ba56419ea9.png",
+      "1d29a2c6ee47487c0448.png",
+      "f46b57b5f53c9b556728.png"
+    ]
+  },
+  {
+    "qid": "q108",
+    "reference": "8259b858773381920e72.png",
+    "instruction": "Close the suitcase. Make the suitcase green. Keep everything else the same.",
+    "candidates": [
+      "1d29a2c6ee47487c0448.png",
+      "f46b57b5f53c9b556728.png",
+      "8a6a612d75ba56419ea9.png"
+    ]
+  },
+  {
+    "qid": "q109",
+    "reference": "32dec61d323456d14d43.png",
+    "instruction": "Make the umbrella red. Keep everything else the same.",
+    "candidates": [
+      "33f3280361c6dc29aff5.png",
+      "04f6166f8d49f02ef5d1.png",
+      "f6404ce97dad589b6ffc.png"
+    ]
+  },
+  {
+    "qid": "q110",
+    "reference": "32dec61d323456d14d43.png",
+    "instruction": "Open the umbrella. Keep everything else the same.",
+    "candidates": [
+      "04f6166f8d49f02ef5d1.png",
+      "f6404ce97dad589b6ffc.png",
+      "33f3280361c6dc29aff5.png"
+    ]
+  },
+  {
+    "qid": "q111",
+    "reference": "32dec61d323456d14d43.png",
+    "instruction": "Make the umbrella red. Open the umbrella. Keep everything else the same.",
+    "candidates": [
+      "f6404ce97dad589b6ffc.png",
+      "33f3280361c6dc29aff5.png",
+      "04f6166f8d49f02ef5d1.png"
+    ]
+  },
+  {
+    "qid": "q112",
+    "reference": "f6404ce97dad589b6ffc.png",
+    "instruction": "Make the umbrella yellow. Keep everything else the same.",
+    "candidates": [
+      "33f3280361c6dc29aff5.png",
+      "32dec61d323456d14d43.png",
+      "04f6166f8d49f02ef5d1.png"
+    ]
+  },
+  {
+    "qid": "q113",
+    "reference": "f6404ce97dad589b6ffc.png",
+    "instruction": "Open the umbrella. Keep everything else the same.",
+    "candidates": [
+      "04f6166f8d49f02ef5d1.png",
+      "33f3280361c6dc29aff5.png",
+      "32dec61d323456d14d43.png"
+    ]
+  },
+  {
+    "qid": "q114",
+    "reference": "f6404ce97dad589b6ffc.png",
+    "instruction": "Open the umbrella. Make the umbrella yellow. Keep everything else the same.",
+    "candidates": [
+      "32dec61d323456d14d43.png",
+      "33f3280361c6dc29aff5.png",
+      "04f6166f8d49f02ef5d1.png"
+    ]
+  },
+  {
+    "qid": "q115",
+    "reference": "33f3280361c6dc29aff5.png",
+    "instruction": "Make the umbrella red. Keep everything else the same.",
+    "candidates": [
+      "04f6166f8d49f02ef5d1.png",
+      "f6404ce97dad589b6ffc.png",
+      "32dec61d323456d14d43.png"
+    ]
+  },
+  {
+    "qid": "q116",
+    "reference": "33f3280361c6dc29aff5.png",
+    "instruction": "Fold up the umbrella. Keep everything else the same.",
+    "candidates": [
+      "f6404ce97dad589b6ffc.png",
+      "04f6166f8d49f02ef5d1.png",
+      "32dec61d323456d14d43.png"
+    ]
+  },
+  {
+    "qid": "q117",
+    "reference": "33f3280361c6dc29aff5.png",
+    "instruction": "Make the umbrella red. Fold up the umbrella. Keep everything else the same.",
+    "candidates": [
+      "f6404ce97dad589b6ffc.png",
+      "04f6166f8d49f02ef5d1.png",
+      "32dec61d323456d14d43.png"
+    ]
+  },
+  {
+    "qid": "q118",
+    "reference": "04f6166f8d49f02ef5d1.png",
+    "instruction": "Make the umbrella yellow. Keep everything else the same.",
+    "candidates": [
+      "33f3280361c6dc29aff5.png",
+      "32dec61d323456d14d43.png",
+      "f6404ce97dad589b6ffc.png"
+    ]
+  },
+  {
+    "qid": "q119",
+    "reference": "04f6166f8d49f02ef5d1.png",
+    "instruction": "Fold up the umbrella. Keep everything else the same.",
+    "candidates": [
+      "f6404ce97dad589b6ffc.png",
+      "33f3280361c6dc29aff5.png",
+      "32dec61d323456d14d43.png"
+    ]
+  },
+  {
+    "qid": "q120",
+    "reference": "04f6166f8d49f02ef5d1.png",
+    "instruction": "Fold up the umbrella. Make the umbrella yellow. Keep everything else the same.",
+    "candidates": [
+      "33f3280361c6dc29aff5.png",
+      "f6404ce97dad589b6ffc.png",
+      "32dec61d323456d14d43.png"
+    ]
+  },
+  {
+    "qid": "q121",
+    "reference": "f6bec1ee4ff1c61d6718.png",
+    "instruction": "Turn the bicycle to face right. Keep everything else the same.",
+    "candidates": [
+      "ad3c05d3207be96bde13.png",
+      "7ccca9679e2ef7504e54.png",
+      "e31527b8e1700dabb8ff.png"
+    ]
+  },
+  {
+    "qid": "q122",
+    "reference": "f6bec1ee4ff1c61d6718.png",
+    "instruction": "Show the scene at dusk. Keep everything else the same.",
+    "candidates": [
+      "e31527b8e1700dabb8ff.png",
+      "ad3c05d3207be96bde13.png",
+      "7ccca9679e2ef7504e54.png"
+    ]
+  },
+  {
+    "qid": "q123",
+    "reference": "f6bec1ee4ff1c61d6718.png",
+    "instruction": "Turn the bicycle to face right. Show the scene at dusk. Keep everything else the same.",
+    "candidates": [
+      "ad3c05d3207be96bde13.png",
+      "7ccca9679e2ef7504e54.png",
+      "e31527b8e1700dabb8ff.png"
+    ]
+  },
+  {
+    "qid": "q124",
+    "reference": "ad3c05d3207be96bde13.png",
+    "instruction": "Turn the bicycle to face left. Keep everything else the same.",
+    "candidates": [
+      "f6bec1ee4ff1c61d6718.png",
+      "7ccca9679e2ef7504e54.png",
+      "e31527b8e1700dabb8ff.png"
+    ]
+  },
+  {
+    "qid": "q125",
+    "reference": "ad3c05d3207be96bde13.png",
+    "instruction": "Show the scene at dusk. Keep everything else the same.",
+    "candidates": [
+      "e31527b8e1700dabb8ff.png",
+      "f6bec1ee4ff1c61d6718.png",
+      "7ccca9679e2ef7504e54.png"
+    ]
+  },
+  {
+    "qid": "q126",
+    "reference": "ad3c05d3207be96bde13.png",
+    "instruction": "Show the scene at dusk. Turn the bicycle to face left. Keep everything else the same.",
+    "candidates": [
+      "7ccca9679e2ef7504e54.png",
+      "e31527b8e1700dabb8ff.png",
+      "f6bec1ee4ff1c61d6718.png"
+    ]
+  },
+  {
+    "qid": "q127",
+    "reference": "e31527b8e1700dabb8ff.png",
+    "instruction": "Turn the bicycle to face right. Keep everything else the same.",
+    "candidates": [
+      "f6bec1ee4ff1c61d6718.png",
+      "ad3c05d3207be96bde13.png",
+      "7ccca9679e2ef7504e54.png"
+    ]
+  },
+  {
+    "qid": "q128",
+    "reference": "e31527b8e1700dabb8ff.png",
+    "instruction": "Show the scene in bright midday light. Keep everything else the same.",
+    "candidates": [
+      "f6bec1ee4ff1c61d6718.png",
+      "ad3c05d3207be96bde13.png",
+      "7ccca9679e2ef7504e54.png"
+    ]
+  },
+  {
+    "qid": "q129",
+    "reference": "e31527b8e1700dabb8ff.png",
+    "instruction": "Turn the bicycle to face right. Show the scene in bright midday light. Keep everything else the same.",
+    "candidates": [
+      "7ccca9679e2ef7504e54.png",
+      "f6bec1ee4ff1c61d6718.png",
+      "ad3c05d3207be96bde13.png"
+    ]
+  },
+  {
+    "qid": "q130",
+    "reference": "7ccca9679e2ef7504e54.png",
+    "instruction": "Turn the bicycle to face left. Keep everything else the same.",
+    "candidates": [
+      "ad3c05d3207be96bde13.png",
+      "f6bec1ee4ff1c61d6718.png",
+      "e31527b8e1700dabb8ff.png"
+    ]
+  },
+  {
+    "qid": "q131",
+    "reference": "7ccca9679e2ef7504e54.png",
+    "instruction": "Show the scene in bright midday light. Keep everything else the same.",
+    "candidates": [
+      "ad3c05d3207be96bde13.png",
+      "f6bec1ee4ff1c61d6718.png",
+      "e31527b8e1700dabb8ff.png"
+    ]
+  },
+  {
+    "qid": "q132",
+    "reference": "7ccca9679e2ef7504e54.png",
+    "instruction": "Show the scene in bright midday light. Turn the bicycle to face left. Keep everything else the same.",
+    "candidates": [
+      "e31527b8e1700dabb8ff.png",
+      "ad3c05d3207be96bde13.png",
+      "f6bec1ee4ff1c61d6718.png"
+    ]
+  },
+  {
+    "qid": "q133",
+    "reference": "96c38cb8ed144ab21a5b.png",
+    "instruction": "Turn the bow of the boat to the right. Keep everything else the same.",
+    "candidates": [
+      "8cb72be81026147f6057.png",
+      "8e9a0bc67d89284d5088.png",
+      "c3dcc4ebaf7df2c232c7.png"
+    ]
+  },
+  {
+    "qid": "q134",
+    "reference": "96c38cb8ed144ab21a5b.png",
+    "instruction": "Show the scene at sunset. Keep everything else the same.",
+    "candidates": [
+      "8cb72be81026147f6057.png",
+      "c3dcc4ebaf7df2c232c7.png",
+      "8e9a0bc67d89284d5088.png"
+    ]
+  },
+  {
+    "qid": "q135",
+    "reference": "96c38cb8ed144ab21a5b.png",
+    "instruction": "Turn the bow of the boat to the right. Show the scene at sunset. Keep everything else the same.",
+    "candidates": [
+      "c3dcc4ebaf7df2c232c7.png",
+      "8e9a0bc67d89284d5088.png",
+      "8cb72be81026147f6057.png"
+    ]
+  },
+  {
+    "qid": "q136",
+    "reference": "8e9a0bc67d89284d5088.png",
+    "instruction": "Turn the bow of the boat to the left. Keep everything else the same.",
+    "candidates": [
+      "96c38cb8ed144ab21a5b.png",
+      "8cb72be81026147f6057.png",
+      "c3dcc4ebaf7df2c232c7.png"
+    ]
+  },
+  {
+    "qid": "q137",
+    "reference": "8e9a0bc67d89284d5088.png",
+    "instruction": "Show the scene at sunset. Keep everything else the same.",
+    "candidates": [
+      "c3dcc4ebaf7df2c232c7.png",
+      "8cb72be81026147f6057.png",
+      "96c38cb8ed144ab21a5b.png"
+    ]
+  },
+  {
+    "qid": "q138",
+    "reference": "8e9a0bc67d89284d5088.png",
+    "instruction": "Show the scene at sunset. Turn the bow of the boat to the left. Keep everything else the same.",
+    "candidates": [
+      "c3dcc4ebaf7df2c232c7.png",
+      "8cb72be81026147f6057.png",
+      "96c38cb8ed144ab21a5b.png"
+    ]
+  },
+  {
+    "qid": "q139",
+    "reference": "8cb72be81026147f6057.png",
+    "instruction": "Turn the bow of the boat to the right. Keep everything else the same.",
+    "candidates": [
+      "96c38cb8ed144ab21a5b.png",
+      "c3dcc4ebaf7df2c232c7.png",
+      "8e9a0bc67d89284d5088.png"
+    ]
+  },
+  {
+    "qid": "q140",
+    "reference": "8cb72be81026147f6057.png",
+    "instruction": "Show the scene in bright midday light. Keep everything else the same.",
+    "candidates": [
+      "8e9a0bc67d89284d5088.png",
+      "c3dcc4ebaf7df2c232c7.png",
+      "96c38cb8ed144ab21a5b.png"
+    ]
+  },
+  {
+    "qid": "q141",
+    "reference": "8cb72be81026147f6057.png",
+    "instruction": "Turn the bow of the boat to the right. Show the scene in bright midday light. Keep everything else the same.",
+    "candidates": [
+      "c3dcc4ebaf7df2c232c7.png",
+      "8e9a0bc67d89284d5088.png",
+      "96c38cb8ed144ab21a5b.png"
+    ]
+  },
+  {
+    "qid": "q142",
+    "reference": "c3dcc4ebaf7df2c232c7.png",
+    "instruction": "Turn the bow of the boat to the left. Keep everything else the same.",
+    "candidates": [
+      "8cb72be81026147f6057.png",
+      "8e9a0bc67d89284d5088.png",
+      "96c38cb8ed144ab21a5b.png"
+    ]
+  },
+  {
+    "qid": "q143",
+    "reference": "c3dcc4ebaf7df2c232c7.png",
+    "instruction": "Show the scene in bright midday light. Keep everything else the same.",
+    "candidates": [
+      "8e9a0bc67d89284d5088.png",
+      "96c38cb8ed144ab21a5b.png",
+      "8cb72be81026147f6057.png"
+    ]
+  },
+  {
+    "qid": "q144",
+    "reference": "c3dcc4ebaf7df2c232c7.png",
+    "instruction": "Show the scene in bright midday light. Turn the bow of the boat to the left. Keep everything else the same.",
+    "candidates": [
+      "8e9a0bc67d89284d5088.png",
+      "96c38cb8ed144ab21a5b.png",
+      "8cb72be81026147f6057.png"
+    ]
+  }
+]

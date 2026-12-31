@@ -1,0 +1,33 @@
+{
+ "source": "dress",
+ "gallery": 3703,
+ "queries": 1958,
+ "used_products": 2569,
+ "unique_references": 1305,
+ "unique_targets": 1958,
+ "unordered_pairs": 1920,
+ "components_with_queries": 652,
+ "max_component": 22,
+ "kind": {
+  "sleeve+color": 527,
+  "color+graphic": 326,
+  "sleeve+color+graphic": 268,
+  "sleeve": 113,
+  "color": 527,
+  "graphic": 60,
+  "sleeve+graphic": 65,
+  "other": 72
+ },
+ "guard": {
+  "2": 531,
+  "0": 981,
+  "None": 268,
+  "1": 178
+ },
+ "mode": {
+  "inferred": 1686,
+  "none": 268,
+  "explicit": 4
+ },
+ "parser_sha256": "f95f75043e3cabbbdd729b5f6eda1a68dfa44cdcca83aa0e5ac4046bddb3ffb4"
+}

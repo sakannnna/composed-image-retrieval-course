@@ -1,0 +1,51 @@
+{
+  "query": {
+    "reference_img_id": 271520,
+    "target_img_id": 355099,
+    "relative_caption": "shows two people and has a more colorful background",
+    "shared_concept": "a girl with a traditional Chinese umbrella",
+    "gt_img_ids": [
+      355099,
+      528417,
+      534704
+    ],
+    "id": 0,
+    "semantic_aspects": [
+      "cardinality",
+      "statement_with_conjunction",
+      "comparative_statement",
+      "spatial_relations_background"
+    ]
+  },
+  "images": [
+    {
+      "id": 534704,
+      "file": "000000534704.jpg",
+      "url": "http://images.cocodataset.org/unlabeled2017/000000534704.jpg",
+      "bytes": 284053,
+      "verified_image": true
+    },
+    {
+      "id": 271520,
+      "file": "000000271520.jpg",
+      "url": "http://images.cocodataset.org/unlabeled2017/000000271520.jpg",
+      "bytes": 143306,
+      "verified_image": true
+    },
+    {
+      "id": 355099,
+      "file": "000000355099.jpg",
+      "url": "http://images.cocodataset.org/unlabeled2017/000000355099.jpg",
+      "bytes": 293778,
+      "verified_image": true
+    },
+    {
+      "id": 528417,
+      "file": "000000528417.jpg",
+      "url": "http://images.cocodataset.org/unlabeled2017/000000528417.jpg",
+      "bytes": 128216,
+      "verified_image": true
+    }
+  ],
+  "gallery_image_count": 123403
+}

@@ -1,0 +1,10272 @@
+{
+ "source": "toptee_train",
+ "input_products": 16121,
+ "input_queries": 6027,
+ "retained_products": 14660,
+ "retained_queries": 4974,
+ "dropped_by_reason": {
+  "missing.missing": 379,
+  "old_toptee.similar": 300,
+  "shirt.id": 419,
+  "shirt.similar": 48,
+  "toptee_train.similar": 164,
+  "toptee_train.file": 121,
+  "old_toptee.pixel": 7,
+  "previous.audit_near": 15,
+  "toptee_train.audit_near": 6,
+  "dress.file": 1,
+  "dress.similar": 1
+ },
+ "query_reasons": {
+  "excluded endpoint": 1016,
+  "repeated toptee.val instruction": 22,
+  "ambiguous reference and instruction": 6,
+  "invalid": 9
+ },
+ "dropped": {
+  "B00AKFXZKM": [
+   "missing",
+   null
+  ],
+  "B009HMMBYA": [
+   "missing",
+   null
+  ],
+  "B00DJM9V6K": [
+   "missing",
+   null
+  ],
+  "B00CTITZ5M": [
+   "missing",
+   null
+  ],
+  "B00ATLPURS": [
+   "missing",
+   null
+  ],
+  "B00B8C9NZM": [
+   "missing",
+   null
+  ],
+  "B00CJG8JHY": [
+   "missing",
+   null
+  ],
+  "B00CXKNGME": [
+   "missing",
+   null
+  ],
+  "B003ZUXY6E": [
+   "missing",
+   null
+  ],
+  "B00DXN6ET2": [
+   "missing",
+   null
+  ],
+  "B00E98Y424": [
+   "missing",
+   null
+  ],
+  "B00EYNEVHW": [
+   "missing",
+   null
+  ],
+  "B00D8WN4P0": [
+   "missing",
+   null
+  ],
+  "B005N4IIEI": [
+   "missing",
+   null
+  ],
+  "B006VB255K": [
+   "missing",
+   null
+  ],
+  "B00DMWE356": [
+   "missing",
+   null
+  ],
+  "B00ELC3VJU": [
+   "missing",
+   null
+  ],
+  "B00FEC9WRQ": [
+   "missing",
+   null
+  ],
+  "B00DWKC6FW": [
+   "missing",
+   null
+  ],
+  "B00FB97WN8": [
+   "missing",
+   null
+  ],
+  "B00D777UWO": [
+   "missing",
+   null
+  ],
+  "B00332FYA8": [
+   "missing",
+   null
+  ],
+  "B00CB8JDMA": [
+   "missing",
+   null
+  ],
+  "B00D420ZME": [
+   "missing",
+   null
+  ],
+  "B000RJ25T8": [
+   "missing",
+   null
+  ],
+  "B00C3CVKG6": [
+   "missing",
+   null
+  ],
+  "B00CWGF2RQ": [
+   "missing",
+   null
+  ],
+  "B00F9YZ3FO": [
+   "missing",
+   null
+  ],
+  "B00FB7PIHW": [
+   "missing",
+   null
+  ],
+  "B00DEO2HQO": [
+   "missing",
+   null
+  ],
+  "B00CB01452": [
+   "missing",
+   null
+  ],
+  "B00E9CELI2": [
+   "missing",
+   null
+  ],
+  "B00D1HMONK": [
+   "missing",
+   null
+  ],
+  "B00DSK4W76": [
+   "missing",
+   null
+  ],
+  "B00C7JQ2YA": [
+   "missing",
+   null
+  ],
+  "B00CEHM7NA": [
+   "missing",
+   null
+  ],
+  "B00F38YF0K": [
+   "missing",
+   null
+  ],
+  "B00CTRWXV6": [
+   "missing",
+   null
+  ],
+  "B00C3Y3Z3U": [
+   "missing",
+   null
+  ],
+  "B00B7A0VH4": [
+   "missing",
+   null
+  ],
+  "B00EAIWV14": [
+   "missing",
+   null
+  ],
+  "B00E1CXMF8": [
+   "missing",
+   null
+  ],
+  "B000WOR5JS": [
+   "missing",
+   null
+  ],
+  "B00D8BQXOA": [
+   "missing",
+   null
+  ],
+  "B0045Y0RNC": [
+   "missing",
+   null
+  ],
+  "B008E6IA4U": [
+   "missing",
+   null
+  ],
+  "B00BVUJCKM": [
+   "missing",
+   null
+  ],
+  "B00DSK4YDS": [
+   "missing",
+   null
+  ],
+  "B00CSK96FU": [
+   "missing",
+   null
+  ],
+  "B00CSK7S8W": [
+   "missing",
+   null
+  ],
+  "B00CAAP800": [
+   "missing",
+   null
+  ],
+  "B00C40T2YE": [
+   "missing",
+   null
+  ],
+  "B00DRB4REO": [
+   "missing",
+   null
+  ],
+  "B00CPKGLP6": [
+   "missing",
+   null
+  ],
+  "B00DVI2KAQ": [
+   "missing",
+   null
+  ],
+  "B00CEHNB6C": [
+   "missing",
+   null
+  ],
+  "B00BI1ALOK": [
+   "missing",
+   null
+  ],
+  "B00AO3T6B2": [
+   "missing",
+   null
+  ],
+  "B00CMO2XZW": [
+   "missing",
+   null
+  ],
+  "B00BHZVWHM": [
+   "missing",
+   null
+  ],
+  "B00D6PPSIU": [
+   "missing",
+   null
+  ],
+  "B00D8WLBPU": [
+   "missing",
+   null
+  ],
+  "B00FEC9P8M": [
+   "missing",
+   null
+  ],
+  "B003725RQK": [
+   "missing",
+   null
+  ],
+  "B00CEHKPKM": [
+   "missing",
+   null
+  ],
+  "B00DVLW3L4": [
+   "missing",
+   null
+  ],
+  "B00EKTNITC": [
+   "missing",
+   null
+  ],
+  "B00CRVKD7K": [
+   "missing",
+   null
+  ],
+  "B00BZPCN04": [
+   "missing",
+   null
+  ],
+  "B00C9WFI9K": [
+   "missing",
+   null
+  ],
+  "B00DEWVXM0": [
+   "missing",
+   null
+  ],
+  "B009OICI8G": [
+   "missing",
+   null
+  ],
+  "B00CBU6LFA": [
+   "missing",
+   null
+  ],
+  "B00A7716OU": [
+   "missing",
+   null
+  ],
+  "B00DDJK4HO": [
+   "missing",
+   null
+  ],
+  "B00D41ZVX8": [
+   "missing",
+   null
+  ],
+  "B00D2N5HHS": [
+   "missing",
+   null
+  ],
+  "B00D2N78B6": [
+   "missing",
+   null
+  ],
+  "B00D40DX20": [
+   "missing",
+   null
+  ],
+  "B00CBI0UWW": [
+   "missing",
+   null
+  ],
+  "B00BQKMA6U": [
+   "missing",
+   null
+  ],
+  "B00D8V0PYO": [
+   "missing",
+   null
+  ],
+  "B00EAR9HNA": [
+   "missing",
+   null
+  ],
+  "B00EKTNCNE": [
+   "missing",
+   null
+  ],
+  "B00CS0SSBI": [
+   "missing",
+   null
+  ],
+  "B00E8K6BZG": [
+   "missing",
+   null
+  ],
+  "B00CJGD3MA": [
+   "missing",
+   null
+  ],
+  "B00D8TAQ3Q": [
+   "missing",
+   null
+  ],
+  "B00CXKNE6C": [
+   "missing",
+   null
+  ],
+  "B00E5B30F2": [
+   "missing",
+   null
+  ],
+  "B00DF09LXO": [
+   "missing",
+   null
+  ],
+  "B00EYZ2R9Y": [
+   "missing",
+   null
+  ],
+  "B00G26B6TK": [
+   "missing",
+   null
+  ],
+  "B00DURBPFO": [
+   "missing",
+   null
+  ],
+  "B00FB4WDA0": [
+   "missing",
+   null
+  ],
+  "B00D8UPQDA": [
+   "missing",
+   null
+  ],
+  "B00CI1DWFE": [
+   "missing",
+   null
+  ],
+  "B00D9K0M3I": [
+   "missing",
+   null
+  ],
+  "B00D6CUE8W": [
+   "missing",
+   null
+  ],
+  "B00DNQWLE6": [
+   "missing",
+   null
+  ],
+  "B00EIF9TVY": [
+   "missing",
+   null
+  ],
+  "B005AVZM7K": [
+   "missing",
+   null
+  ],
+  "B00DOX4BSW": [
+   "missing",
+   null
+  ],
+  "B00D8TARSU": [
+   "missing",
+   null
+  ],
+  "B00DEWVQC2": [
+   "missing",
+   null
+  ],
+  "B00DURBH0C": [
+   "missing",
+   null
+  ],
+  "B00DS5NIN0": [
+   "missing",
+   null
+  ],
+  "B00A3QECTG": [
+   "missing",
+   null
+  ],
+  "B00D9ONMGS": [
+   "missing",
+   null
+  ],
+  "B00DS5NUM4": [
+   "missing",
+   null
+  ],
+  "B00FEDZYSG": [
+   "missing",
+   null
+  ],
+  "B00CSK792M": [
+   "missing",
+   null
+  ],
+  "B00D1S9M3E": [
+   "missing",
+   null
+  ],
+  "B00DYONMZ4": [
+   "missing",
+   null
+  ],
+  "B00DAOU850": [
+   "missing",
+   null
+  ],
+  "B00D0475WE": [
+   "missing",
+   null
+  ],
+  "B00E3MJTR6": [
+   "missing",
+   null
+  ],
+  "B00EALTW36": [
+   "missing",
+   null
+  ],
+  "B00F0OSFAS": [
+   "missing",
+   null
+  ],
+  "B00DIZU054": [
+   "missing",
+   null
+  ],
+  "B00CFGBMKO": [
+   "missing",
+   null
+  ],
+  "B00DNRB4JI": [
+   "missing",
+   null
+  ],
+  "B00DW7MGFK": [
+   "missing",
+   null
+  ],
+  "B00D41ZC14": [
+   "missing",
+   null
+  ],
+  "B000IXXRA4": [
+   "missing",
+   null
+  ],
+  "B00F5N2KT6": [
+   "missing",
+   null
+  ],
+  "B00DY81FLS": [
+   "missing",
+   null
+  ],
+  "B0092ZK5OK": [
+   "missing",
+   null
+  ],
+  "B00D7NY4UO": [
+   "missing",
+   null
+  ],
+  "B00DYONXF8": [
+   "missing",
+   null
+  ],
+  "B00CEHLQEQ": [
+   "missing",
+   null
+  ],
+  "B00EUBKLFO": [
+   "missing",
+   null
+  ],
+  "B00AHFKMKG": [
+   "missing",
+   null
+  ],
+  "B00AFYJPDO": [
+   "missing",
+   null
+  ],
+  "B00DGKYLBK": [
+   "missing",
+   null
+  ],
+  "B00DAP10RE": [
+   "missing",
+   null
+  ],
+  "B00C40UB44": [
+   "missing",
+   null
+  ],
+  "B00CYFZOVY": [
+   "missing",
+   null
+  ],
+  "B00G8V2KUS": [
+   "missing",
+   null
+  ],
+  "B00B7PDHMA": [
+   "missing",
+   null
+  ],
+  "B00CWZSXDC": [
+   "missing",
+   null
+  ],
+  "B00D1HK1C6": [
+   "missing",
+   null
+  ],
+  "B0089DMLV6": [
+   "missing",
+   null
+  ],
+  "B00DIZV5EE": [
+   "missing",
+   null
+  ],
+  "B00E19RSN8": [
+   "missing",
+   null
+  ],
+  "B00FB3B5SW": [
+   "missing",
+   null
+  ],
+  "B008OPIJLU": [
+   "missing",
+   null
+  ],
+  "B009SGW492": [
+   "missing",
+   null
+  ],
+  "B00C5NTPCY": [
+   "missing",
+   null
+  ],
+  "B00B8PNMCY": [
+   "missing",
+   null
+  ],
+  "B00BQZ2YD4": [
+   "missing",
+   null
+  ],
+  "B00E4P8G7Q": [
+   "missing",
+   null
+  ],
+  "B00E8F68ZO": [
+   "missing",
+   null
+  ],
+  "B00CIPPTEW": [
+   "missing",
+   null
+  ],
+  "B00DS0YTJW": [
+   "missing",
+   null
+  ],
+  "B00C4PY3ZC": [
+   "missing",
+   null
+  ],
+  "B00BBL1MAE": [
+   "missing",
+   null
+  ],
+  "B00CEHD7KW": [
+   "missing",
+   null
+  ],
+  "B00C9WF3G8": [
+   "missing",
+   null
+  ],
+  "B00ESAI3HA": [
+   "missing",
+   null
+  ],
+  "B00D40E5AO": [
+   "missing",
+   null
+  ],
+  "B00CEHFGC4": [
+   "missing",
+   null
+  ],
+  "B00387EAMG": [
+   "missing",
+   null
+  ],
+  "B00AO3U1HA": [
+   "missing",
+   null
+  ],
+  "B00DSK4TT2": [
+   "missing",
+   null
+  ],
+  "B00CPKKXQE": [
+   "missing",
+   null
+  ],
+  "B00CTJAC6W": [
+   "missing",
+   null
+  ],
+  "B00D1H0CXE": [
+   "missing",
+   null
+  ],
+  "B00E8JY4N8": [
+   "missing",
+   null
+  ],
+  "B00CXLBKV2": [
+   "missing",
+   null
+  ],
+  "B00CGZC6AE": [
+   "missing",
+   null
+  ],
+  "B00FWNUQ6S": [
+   "missing",
+   null
+  ],
+  "B00CTFABCQ": [
+   "missing",
+   null
+  ],
+  "B003D078S6": [
+   "missing",
+   null
+  ],
+  "B00DEWVJ88": [
+   "missing",
+   null
+  ],
+  "B007TFM5K2": [
+   "missing",
+   null
+  ],
+  "B00CA9JLY0": [
+   "missing",
+   null
+  ],
+  "B009WJYSRQ": [
+   "missing",
+   null
+  ],
+  "B00E4P8G12": [
+   "missing",
+   null
+  ],
+  "B00E9B6U3W": [
+   "missing",
+   null
+  ],
+  "B00CPKM3KS": [
+   "missing",
+   null
+  ],
+  "B00DEF4L1C": [
+   "missing",
+   null
+  ],
+  "B00CTKZN4C": [
+   "missing",
+   null
+  ],
+  "B00DEWVBPE": [
+   "missing",
+   null
+  ],
+  "B00CDBNALA": [
+   "missing",
+   null
+  ],
+  "B00E19SMH4": [
+   "missing",
+   null
+  ],
+  "B008OW0ZDI": [
+   "missing",
+   null
+  ],
+  "B00C2IMSEO": [
+   "missing",
+   null
+  ],
+  "B00E6N685I": [
+   "missing",
+   null
+  ],
+  "B00A3QM7DO": [
+   "missing",
+   null
+  ],
+  "B00AJCZRHK": [
+   "missing",
+   null
+  ],
+  "B00DZLX4Z4": [
+   "missing",
+   null
+  ],
+  "B00D4LVKHY": [
+   "missing",
+   null
+  ],
+  "B00DZ3OGPY": [
+   "missing",
+   null
+  ],
+  "B00DN2ECDS": [
+   "missing",
+   null
+  ],
+  "B00E1EM3QA": [
+   "missing",
+   null
+  ],
+  "B00CTFAF2W": [
+   "missing",
+   null
+  ],
+  "B00CTFA0RC": [
+   "missing",
+   null
+  ],
+  "B00CTXNW0Q": [
+   "missing",
+   null
+  ],
+  "B00CQKVFHE": [
+   "missing",
+   null
+  ],
+  "B00D8V16II": [
+   "missing",
+   null
+  ],
+  "B00D8RVXT4": [
+   "missing",
+   null
+  ],
+  "B009Q82JHY": [
+   "missing",
+   null
+  ],
+  "B00D4KS122": [
+   "missing",
+   null
+  ],
+  "B00EZ76O0O": [
+   "missing",
+   null
+  ],
+  "B00DRZVLEY": [
+   "missing",
+   null
+  ],
+  "B00E4M1BEO": [
+   "missing",
+   null
+  ],
+  "B00C83MYM4": [
+   "missing",
+   null
+  ],
+  "B00ETSMBSI": [
+   "missing",
+   null
+  ],
+  "B00CIPI228": [
+   "missing",
+   null
+  ],
+  "B00DEWVNO8": [
+   "missing",
+   null
+  ],
+  "B00CPKGWTQ": [
+   "missing",
+   null
+  ],
+  "B00DYXZ2S0": [
+   "missing",
+   null
+  ],
+  "B00C85KE4C": [
+   "missing",
+   null
+  ],
+  "B0071G8UV2": [
+   "missing",
+   null
+  ],
+  "B00BPRDYQ4": [
+   "missing",
+   null
+  ],
+  "B00C40S358": [
+   "missing",
+   null
+  ],
+  "B00F6PTZAK": [
+   "missing",
+   null
+  ],
+  "B00D8TAJ4W": [
+   "missing",
+   null
+  ],
+  "B00CIE7AG8": [
+   "missing",
+   null
+  ],
+  "B00D9NDPE8": [
+   "missing",
+   null
+  ],
+  "B00CJGBJVW": [
+   "missing",
+   null
+  ],
+  "B00A7N0ZCI": [
+   "missing",
+   null
+  ],
+  "B00B6E9NZ2": [
+   "missing",
+   null
+  ],
+  "B00EZX1Q6U": [
+   "missing",
+   null
+  ],
+  "B00E0IQ40S": [
+   "missing",
+   null
+  ],
+  "B00EQ3L18C": [
+   "missing",
+   null
+  ],
+  "B00AV4VQHG": [
+   "missing",
+   null
+  ],
+  "B00C9WDZIG": [
+   "missing",
+   null
+  ],
+  "B00CQKVIGW": [
+   "missing",
+   null
+  ],
+  "B00DURBV1C": [
+   "missing",
+   null
+  ],
+  "B00BZPCE76": [
+   "missing",
+   null
+  ],
+  "B00AS5JHN8": [
+   "missing",
+   null
+  ],
+  "B00AE12RR4": [
+   "missing",
+   null
+  ],
+  "B00DEWVBMW": [
+   "missing",
+   null
+  ],
+  "B00EYNH39K": [
+   "missing",
+   null
+  ],
+  "B00C9WFLLU": [
+   "missing",
+   null
+  ],
+  "B000JJX7C0": [
+   "missing",
+   null
+  ],
+  "B00BZPCT5S": [
+   "missing",
+   null
+  ],
+  "B00CEHM69K": [
+   "missing",
+   null
+  ],
+  "B00DEZOOQO": [
+   "missing",
+   null
+  ],
+  "B00FFZTYD4": [
+   "missing",
+   null
+  ],
+  "B00DRC5ANA": [
+   "missing",
+   null
+  ],
+  "B00EAIWTPC": [
+   "missing",
+   null
+  ],
+  "B00D43AUVY": [
+   "missing",
+   null
+  ],
+  "B00DF0CLY0": [
+   "missing",
+   null
+  ],
+  "B00DECYL10": [
+   "missing",
+   null
+  ],
+  "B00DHDYJ22": [
+   "missing",
+   null
+  ],
+  "B00FF4S75Q": [
+   "missing",
+   null
+  ],
+  "B0083LO4NC": [
+   "missing",
+   null
+  ],
+  "B00EB6PWYI": [
+   "missing",
+   null
+  ],
+  "B00G4C2VYG": [
+   "missing",
+   null
+  ],
+  "B00CB8K824": [
+   "missing",
+   null
+  ],
+  "B00BHZX2FC": [
+   "missing",
+   null
+  ],
+  "B00A8EDZSW": [
+   "missing",
+   null
+  ],
+  "B00CIPHFI0": [
+   "missing",
+   null
+  ],
+  "B009Z1UWDU": [
+   "missing",
+   null
+  ],
+  "B00CQ23CRS": [
+   "missing",
+   null
+  ],
+  "B00EUTGLEG": [
+   "missing",
+   null
+  ],
+  "B00CPKJZOU": [
+   "missing",
+   null
+  ],
+  "B00DMWQB6A": [
+   "missing",
+   null
+  ],
+  "B001HZPPKC": [
+   "missing",
+   null
+  ],
+  "B00D1TCXTS": [
+   "missing",
+   null
+  ],
+  "B00D047J70": [
+   "missing",
+   null
+  ],
+  "B00DY3XFDO": [
+   "missing",
+   null
+  ],
+  "B00ATLQPKY": [
+   "missing",
+   null
+  ],
+  "B00CFE0Y5K": [
+   "missing",
+   null
+  ],
+  "B00B5ADOK2": [
+   "missing",
+   null
+  ],
+  "B00CWX473E": [
+   "missing",
+   null
+  ],
+  "B00A7N7HCO": [
+   "missing",
+   null
+  ],
+  "B005AVZGC6": [
+   "missing",
+   null
+  ],
+  "B00C9WFNF4": [
+   "missing",
+   null
+  ],
+  "B00AR9200C": [
+   "missing",
+   null
+  ],
+  "B00BPOSDCC": [
+   "missing",
+   null
+  ],
+  "B009H3SURG": [
+   "missing",
+   null
+  ],
+  "B00E4P7GRW": [
+   "missing",
+   null
+  ],
+  "B00DRB60XA": [
+   "missing",
+   null
+  ],
+  "B00DURBYFK": [
+   "missing",
+   null
+  ],
+  "B00CEHEVBQ": [
+   "missing",
+   null
+  ],
+  "B00E3QZGJC": [
+   "missing",
+   null
+  ],
+  "B00CEHJNZK": [
+   "missing",
+   null
+  ],
+  "B00D8WNM0W": [
+   "missing",
+   null
+  ],
+  "B00EOMF8AM": [
+   "missing",
+   null
+  ],
+  "B00A7N1K4K": [
+   "missing",
+   null
+  ],
+  "B00EB6PV80": [
+   "missing",
+   null
+  ],
+  "B00FWJQ28I": [
+   "missing",
+   null
+  ],
+  "B00DG00F06": [
+   "missing",
+   null
+  ],
+  "B00EZ72FZC": [
+   "missing",
+   null
+  ],
+  "B00F0K4IFI": [
+   "missing",
+   null
+  ],
+  "B00E0H0E0A": [
+   "missing",
+   null
+  ],
+  "B00E4OK5ZS": [
+   "missing",
+   null
+  ],
+  "B00E19ROVO": [
+   "missing",
+   null
+  ],
+  "B00D1HKD7Y": [
+   "missing",
+   null
+  ],
+  "B00CSKAMOY": [
+   "missing",
+   null
+  ],
+  "B00CAOIBMS": [
+   "missing",
+   null
+  ],
+  "B00DF09GWK": [
+   "missing",
+   null
+  ],
+  "B00ATLRD3M": [
+   "missing",
+   null
+  ],
+  "B00BGVQS44": [
+   "missing",
+   null
+  ],
+  "B00D7AU6SG": [
+   "missing",
+   null
+  ],
+  "B00A3QMDYC": [
+   "missing",
+   null
+  ],
+  "B0091N5F6Q": [
+   "missing",
+   null
+  ],
+  "B0010DN89G": [
+   "missing",
+   null
+  ],
+  "B00CM22R7S": [
+   "missing",
+   null
+  ],
+  "B00BHZUVT2": [
+   "missing",
+   null
+  ],
+  "B00CQ23XEU": [
+   "missing",
+   null
+  ],
+  "B00DX5YJI8": [
+   "missing",
+   null
+  ],
+  "B00CBNCSIQ": [
+   "missing",
+   null
+  ],
+  "B00D6CTVGI": [
+   "missing",
+   null
+  ],
+  "B00DDJJPFQ": [
+   "missing",
+   null
+  ],
+  "B00EAR8O3E": [
+   "missing",
+   null
+  ],
+  "B00EKH4GEU": [
+   "missing",
+   null
+  ],
+  "B00BGVU1SS": [
+   "missing",
+   null
+  ],
+  "B00FFXDDJM": [
+   "missing",
+   null
+  ],
+  "B00B8EUG5G": [
+   "missing",
+   null
+  ],
+  "B00DS0YIAW": [
+   "missing",
+   null
+  ],
+  "B000HC10D2": [
+   "missing",
+   null
+  ],
+  "B00BV3WY7M": [
+   "missing",
+   null
+  ],
+  "B00CTXNK9O": [
+   "missing",
+   null
+  ],
+  "B008TRW0FY": [
+   "missing",
+   null
+  ],
+  "B00EW7OORC": [
+   "missing",
+   null
+  ],
+  "B00D41ZDGS": [
+   "missing",
+   null
+  ],
+  "B003D0DD58": [
+   "missing",
+   null
+  ],
+  "B003BQ1N3I": [
+   "missing",
+   null
+  ],
+  "B00CM22QMY": [
+   "missing",
+   null
+  ],
+  "B00CHUFGB4": [
+   "missing",
+   null
+  ],
+  "B00FGL47TI": [
+   "missing",
+   null
+  ],
+  "B00ATLQGXK": [
+   "missing",
+   null
+  ],
+  "B00FF4RH34": [
+   "missing",
+   null
+  ],
+  "B00ANKDSBK": [
+   "missing",
+   null
+  ],
+  "B00D1HJDJS": [
+   "missing",
+   null
+  ],
+  "B00CSK85J8": [
+   "missing",
+   null
+  ],
+  "B00BC6BXWK": [
+   "missing",
+   null
+  ],
+  "B000HJXKDS": [
+   "missing",
+   null
+  ],
+  "B00BPBOL8K": [
+   "missing",
+   null
+  ],
+  "B00ATMBBN4": [
+   "missing",
+   null
+  ],
+  "B00BFDTCBY": [
+   "missing",
+   null
+  ],
+  "B00D41WZAU": [
+   "missing",
+   null
+  ],
+  "B00D8TAOPG": [
+   "missing",
+   null
+  ],
+  "B00ATL8TRQ": [
+   "missing",
+   null
+  ],
+  "B008ZB19AG": [
+   "missing",
+   null
+  ],
+  "B00B2PYR0Q": [
+   "missing",
+   null
+  ],
+  "B00CEHLGSM": [
+   "missing",
+   null
+  ],
+  "B00CBAITWI": [
+   "missing",
+   null
+  ],
+  "B00DEXCQS4": [
+   "missing",
+   null
+  ],
+  "B00CJGDMKI": [
+   "missing",
+   null
+  ],
+  "B00AG3516Y": [
+   "missing",
+   null
+  ],
+  "B00DBXMJ7A": [
+   "missing",
+   null
+  ],
+  "B00CIPIDMW": [
+   "missing",
+   null
+  ],
+  "B00C3OCWG6": [
+   "missing",
+   null
+  ],
+  "B00ALRWD5C": [
+   "missing",
+   null
+  ],
+  "B00EALTOKC": [
+   "missing",
+   null
+  ],
+  "B00E6Q98VG": [
+   "missing",
+   null
+  ],
+  "B00DEWVLGS": [
+   "missing",
+   null
+  ],
+  "B00CJGDEQU": [
+   "missing",
+   null
+  ],
+  "B006K2ALM4": [
+   "missing",
+   null
+  ],
+  "B00FLNLHN0": [
+   "missing",
+   null
+  ],
+  "B00E913QSO": [
+   "missing",
+   null
+  ],
+  "B008LWS8NA": [
+   "missing",
+   null
+  ],
+  "B00CI1E12C": [
+   "missing",
+   null
+  ],
+  "B00EZ71P8U": [
+   "missing",
+   null
+  ],
+  "B00C7XFH10": [
+   "missing",
+   null
+  ],
+  "B00C7VJ6GO": [
+   "missing",
+   null
+  ],
+  "B00EZ76HVU": [
+   "missing",
+   null
+  ],
+  "B00CQKVFFG": [
+   "missing",
+   null
+  ],
+  "B00DF0MOZ6": [
+   "missing",
+   null
+  ],
+  "B00BJF9CRW": [
+   "missing",
+   null
+  ],
+  "B00BOT25V8": [
+   "missing",
+   null
+  ],
+  "B00DEZQ30O": [
+   "missing",
+   null
+  ],
+  "B00CEHMC1C": [
+   "missing",
+   null
+  ],
+  "B00D9J7VBK": [
+   "missing",
+   null
+  ],
+  "B00B8EU8FY": [
+   "missing",
+   null
+  ],
+  "B00DS3YUC0": [
+   "missing",
+   null
+  ],
+  "B00C9WFDMM": [
+   "missing",
+   null
+  ],
+  "B00DI6SGR2": [
+   "missing",
+   null
+  ],
+  "B00ER291SO": [
+   "missing",
+   null
+  ],
+  "B00DWBUP40": [
+   "missing",
+   null
+  ],
+  "B009Q2EL4Y": [
+   "missing",
+   null
+  ],
+  "B00DW5BF8Q": [
+   "missing",
+   null
+  ],
+  "B00DY3BY7I": [
+   "missing",
+   null
+  ],
+  "B00DQBS0AW": [
+   "similar",
+   [
+    "old_toptee",
+    "B00CORRYVK"
+   ]
+  ],
+  "B004IA16JW": [
+   "similar",
+   [
+    "old_toptee",
+    "B004WODN2M"
+   ]
+  ],
+  "B00E1LAMEI": [
+   "similar",
+   [
+    "old_toptee",
+    "B00AIIQJ5E"
+   ]
+  ],
+  "B00891NBN0": [
+   "id",
+   [
+    "shirt",
+    "B00891NBN0"
+   ]
+  ],
+  "B00B11Z9TE": [
+   "similar",
+   [
+    "old_toptee",
+    "B00C30MK80"
+   ]
+  ],
+  "B008MC25JM": [
+   "id",
+   [
+    "shirt",
+    "B008MC25JM"
+   ]
+  ],
+  "B0060ODA3O": [
+   "id",
+   [
+    "shirt",
+    "B0060ODA3O"
+   ]
+  ],
+  "B008CFZWEE": [
+   "id",
+   [
+    "shirt",
+    "B008CFZWEE"
+   ]
+  ],
+  "B001761XAM": [
+   "id",
+   [
+    "shirt",
+    "B001761XAM"
+   ]
+  ],
+  "B003QONL30": [
+   "similar",
+   [
+    "old_toptee",
+    "B003QONL9Y"
+   ]
+  ],
+  "B000JTCQQ8": [
+   "similar",
+   [
+    "shirt",
+    "B000F71EC6"
+   ]
+  ],
+  "B00BWUWG5O": [
+   "similar",
+   [
+    "old_toptee",
+    "B00BGHR3XI"
+   ]
+  ],
+  "B00C4YVAWW": [
+   "similar",
+   [
+    "old_toptee",
+    "B00AN9Y388"
+   ]
+  ],
+  "B0051VBW7S": [
+   "id",
+   [
+    "shirt",
+    "B0051VBW7S"
+   ]
+  ],
+  "B004KF9LM4": [
+   "id",
+   [
+    "shirt",
+    "B004KF9LM4"
+   ]
+  ],
+  "B005JZE23C": [
+   "similar",
+   [
+    "old_toptee",
+    "B0059631QK"
+   ]
+  ],
+  "B0035V78XS": [
+   "similar",
+   [
+    "old_toptee",
+    "B0035VAACY"
+   ]
+  ],
+  "B0079Q9Y9Q": [
+   "id",
+   [
+    "shirt",
+    "B0079Q9Y9Q"
+   ]
+  ],
+  "B002LOGFO8": [
+   "similar",
+   [
+    "old_toptee",
+    "B00CBSGXTQ"
+   ]
+  ],
+  "B009ONZTVY": [
+   "similar",
+   [
+    "old_toptee",
+    "B009YIOMJE"
+   ]
+  ],
+  "B0072701PS": [
+   "id",
+   [
+    "shirt",
+    "B0072701PS"
+   ]
+  ],
+  "B008OVL6Z0": [
+   "similar",
+   [
+    "old_toptee",
+    "B008OVL5WE"
+   ]
+  ],
+  "B004FSF1ZM": [
+   "similar",
+   [
+    "shirt",
+    "B004A97HSA"
+   ]
+  ],
+  "B004L6XRF4": [
+   "similar",
+   [
+    "toptee_train",
+    "B003GY3FCW"
+   ]
+  ],
+  "B00FGDC8UQ": [
+   "id",
+   [
+    "shirt",
+    "B00FGDC8UQ"
+   ]
+  ],
+  "B002Z2SFZ8": [
+   "id",
+   [
+    "shirt",
+    "B002Z2SFZ8"
+   ]
+  ],
+  "B004JJVF48": [
+   "id",
+   [
+    "shirt",
+    "B004JJVF48"
+   ]
+  ],
+  "B004L6ZSVU": [
+   "id",
+   [
+    "shirt",
+    "B004L6ZSVU"
+   ]
+  ],
+  "B0077UO9PS": [
+   "id",
+   [
+    "shirt",
+    "B0077UO9PS"
+   ]
+  ],
+  "B00BHBAD58": [
+   "file",
+   [
+    "toptee_train",
+    "B00BHBACM2"
+   ]
+  ],
+  "B0025V86V2": [
+   "pixel",
+   [
+    "old_toptee",
+    "B0026CABT0"
+   ]
+  ],
+  "B008ACIGX8": [
+   "similar",
+   [
+    "old_toptee",
+    "B00DLYL2ZO"
+   ]
+  ],
+  "B004NE9W4E": [
+   "similar",
+   [
+    "old_toptee",
+    "B0046H85X2"
+   ]
+  ],
+  "B00A7L75N2": [
+   "similar",
+   [
+    "old_toptee",
+    "B00BUE7DHS"
+   ]
+  ],
+  "B00E5HRLRE": [
+   "id",
+   [
+    "shirt",
+    "B00E5HRLRE"
+   ]
+  ],
+  "B0038N83ZK": [
+   "id",
+   [
+    "shirt",
+    "B0038N83ZK"
+   ]
+  ],
+  "B003B4E7D8": [
+   "id",
+   [
+    "shirt",
+    "B003B4E7D8"
+   ]
+  ],
+  "B000QHEPJE": [
+   "similar",
+   [
+    "old_toptee",
+    "B000QHGDSU"
+   ]
+  ],
+  "B00AL1QEH6": [
+   "similar",
+   [
+    "old_toptee",
+    "B00AL1QEGM"
+   ]
+  ],
+  "B00B4GFZSG": [
+   "similar",
+   [
+    "old_toptee",
+    "B009IT35FQ"
+   ]
+  ],
+  "B003BWYEQ0": [
+   "id",
+   [
+    "shirt",
+    "B003BWYEQ0"
+   ]
+  ],
+  "B008BONEV4": [
+   "similar",
+   [
+    "old_toptee",
+    "B00DLYL2ZO"
+   ]
+  ],
+  "B003HEYFBG": [
+   "id",
+   [
+    "shirt",
+    "B003HEYFBG"
+   ]
+  ],
+  "B004XMVOPQ": [
+   "id",
+   [
+    "shirt",
+    "B004XMVOPQ"
+   ]
+  ],
+  "B0087XVSYO": [
+   "similar",
+   [
+    "old_toptee",
+    "B00DLYL2ZO"
+   ]
+  ],
+  "B002KDYT70": [
+   "id",
+   [
+    "shirt",
+    "B002KDYT70"
+   ]
+  ],
+  "B00GXF7CCK": [
+   "id",
+   [
+    "shirt",
+    "B00GXF7CCK"
+   ]
+  ],
+  "B001IMJDUW": [
+   "similar",
+   [
+    "old_toptee",
+    "B005LHN86K"
+   ]
+  ],
+  "B007X4BPGY": [
+   "similar",
+   [
+    "old_toptee",
+    "B007X4BP50"
+   ]
+  ],
+  "B002ZFGVMY": [
+   "id",
+   [
+    "shirt",
+    "B002ZFGVMY"
+   ]
+  ],
+  "B008H3XWAW": [
+   "id",
+   [
+    "shirt",
+    "B008H3XWAW"
+   ]
+  ],
+  "B00C6ANJ4G": [
+   "similar",
+   [
+    "toptee_train",
+    "B00B4FYYAM"
+   ]
+  ],
+  "B005Q09LSG": [
+   "id",
+   [
+    "shirt",
+    "B005Q09LSG"
+   ]
+  ],
+  "B00CE5YX4S": [
+   "similar",
+   [
+    "old_toptee",
+    "B00CE5Z5OA"
+   ]
+  ],
+  "B000WB6WTU": [
+   "id",
+   [
+    "shirt",
+    "B000WB6WTU"
+   ]
+  ],
+  "B009ZGPY3I": [
+   "similar",
+   [
+    "shirt",
+    "B00773L4K8"
+   ]
+  ],
+  "B001QLCCGC": [
+   "similar",
+   [
+    "old_toptee",
+    "B001QLCLD6"
+   ]
+  ],
+  "B002OL4AHW": [
+   "id",
+   [
+    "shirt",
+    "B002OL4AHW"
+   ]
+  ],
+  "B004HX87VA": [
+   "id",
+   [
+    "shirt",
+    "B004HX87VA"
+   ]
+  ],
+  "B004KV0604": [
+   "id",
+   [
+    "shirt",
+    "B004KV0604"
+   ]
+  ],
+  "B00AZPPDF2": [
+   "similar",
+   [
+    "old_toptee",
+    "B00BPWBYNE"
+   ]
+  ],
+  "B00B0F8R4A": [
+   "id",
+   [
+    "shirt",
+    "B00B0F8R4A"
+   ]
+  ],
+  "B003UKCZBE": [
+   "id",
+   [
+    "shirt",
+    "B003UKCZBE"
+   ]
+  ],
+  "B004NE6DQY": [
+   "similar",
+   [
+    "old_toptee",
+    "B004NEB94U"
+   ]
+  ],
+  "B00AL1QEU8": [
+   "file",
+   [
+    "toptee_train",
+    "B00AL1QEH6"
+   ]
+  ],
+  "B000S942Z2": [
+   "id",
+   [
+    "shirt",
+    "B000S942Z2"
+   ]
+  ],
+  "B0083KGFLC": [
+   "id",
+   [
+    "shirt",
+    "B0083KGFLC"
+   ]
+  ],
+  "B004PP120I": [
+   "id",
+   [
+    "shirt",
+    "B004PP120I"
+   ]
+  ],
+  "B003VW92V2": [
+   "id",
+   [
+    "shirt",
+    "B003VW92V2"
+   ]
+  ],
+  "B0015N6ZRS": [
+   "id",
+   [
+    "shirt",
+    "B0015N6ZRS"
+   ]
+  ],
+  "B00BUQB7T6": [
+   "similar",
+   [
+    "toptee_train",
+    "B00DQBS0AW"
+   ]
+  ],
+  "B001CP1LLY": [
+   "id",
+   [
+    "shirt",
+    "B001CP1LLY"
+   ]
+  ],
+  "B0046ICFPU": [
+   "id",
+   [
+    "shirt",
+    "B0046ICFPU"
+   ]
+  ],
+  "B007J7J4B8": [
+   "similar",
+   [
+    "old_toptee",
+    "B007J7J3P0"
+   ]
+  ],
+  "B003LR3ES4": [
+   "id",
+   [
+    "shirt",
+    "B003LR3ES4"
+   ]
+  ],
+  "B007TCU0OS": [
+   "similar",
+   [
+    "old_toptee",
+    "B007RRY28K"
+   ]
+  ],
+  "B009ZGNJ6W": [
+   "id",
+   [
+    "shirt",
+    "B009ZGNJ6W"
+   ]
+  ],
+  "B005OK1YZQ": [
+   "id",
+   [
+    "shirt",
+    "B005OK1YZQ"
+   ]
+  ],
+  "B00A7243QS": [
+   "similar",
+   [
+    "toptee_train",
+    "B009D96T2C"
+   ]
+  ],
+  "B001BZ6J62": [
+   "id",
+   [
+    "shirt",
+    "B001BZ6J62"
+   ]
+  ],
+  "B00B7V3JKO": [
+   "similar",
+   [
+    "old_toptee",
+    "B0066VFV7O"
+   ]
+  ],
+  "B009K4ZPJ8": [
+   "similar",
+   [
+    "old_toptee",
+    "B009I8LA5E"
+   ]
+  ],
+  "B007SQEAKA": [
+   "similar",
+   [
+    "old_toptee",
+    "B008IHCNVQ"
+   ]
+  ],
+  "B00AB1TCFM": [
+   "similar",
+   [
+    "toptee_train",
+    "B00A7L75N2"
+   ]
+  ],
+  "B0026C8B2E": [
+   "pixel",
+   [
+    "old_toptee",
+    "B00268FYU0"
+   ]
+  ],
+  "B00DRL85EW": [
+   "id",
+   [
+    "shirt",
+    "B00DRL85EW"
+   ]
+  ],
+  "B0084E7DFO": [
+   "pixel",
+   [
+    "old_toptee",
+    "B0084E7B10"
+   ]
+  ],
+  "B004HZFI9C": [
+   "id",
+   [
+    "shirt",
+    "B004HZFI9C"
+   ]
+  ],
+  "B009ZGPIIE": [
+   "similar",
+   [
+    "shirt",
+    "B0077SXLPO"
+   ]
+  ],
+  "B00E6790AY": [
+   "similar",
+   [
+    "old_toptee",
+    "B00FDSSOHK"
+   ]
+  ],
+  "B000QHEOW2": [
+   "audit_near",
+   [
+    "previous",
+    null
+   ]
+  ],
+  "B00E4AE148": [
+   "id",
+   [
+    "shirt",
+    "B00E4AE148"
+   ]
+  ],
+  "B00EK7UYX2": [
+   "similar",
+   [
+    "old_toptee",
+    "B00AIISIYY"
+   ]
+  ],
+  "B00BD2EYVU": [
+   "similar",
+   [
+    "old_toptee",
+    "B00CIB44RY"
+   ]
+  ],
+  "B00EJMLWES": [
+   "similar",
+   [
+    "old_toptee",
+    "B00B8WZEXC"
+   ]
+  ],
+  "B0064SJ6EI": [
+   "id",
+   [
+    "shirt",
+    "B0064SJ6EI"
+   ]
+  ],
+  "B00EJNYZ8M": [
+   "id",
+   [
+    "shirt",
+    "B00EJNYZ8M"
+   ]
+  ],
+  "B0050OVVCM": [
+   "id",
+   [
+    "shirt",
+    "B0050OVVCM"
+   ]
+  ],
+  "B00B1GLQAK": [
+   "similar",
+   [
+    "old_toptee",
+    "B00B1GLPWE"
+   ]
+  ],
+  "B007ZTXT0W": [
+   "id",
+   [
+    "shirt",
+    "B007ZTXT0W"
+   ]
+  ],
+  "B002PUR8E4": [
+   "similar",
+   [
+    "shirt",
+    "B002PV3A7C"
+   ]
+  ],
+  "B00BGBUR00": [
+   "id",
+   [
+    "shirt",
+    "B00BGBUR00"
+   ]
+  ],
+  "B00C9I0FFG": [
+   "similar",
+   [
+    "old_toptee",
+    "B00CHRYHJO"
+   ]
+  ],
+  "B000CB02Q4": [
+   "similar",
+   [
+    "shirt",
+    "B006MHI516"
+   ]
+  ],
+  "B00754F84W": [
+   "similar",
+   [
+    "old_toptee",
+    "B00754F5B8"
+   ]
+  ],
+  "B000KD42BK": [
+   "id",
+   [
+    "shirt",
+    "B000KD42BK"
+   ]
+  ],
+  "B0066EOWX0": [
+   "audit_near",
+   [
+    "previous",
+    null
+   ]
+  ],
+  "B00AL1F5YO": [
+   "similar",
+   [
+    "shirt",
+    "B008XI7NZ6"
+   ]
+  ],
+  "B00DUBO74G": [
+   "similar",
+   [
+    "old_toptee",
+    "B007W30D32"
+   ]
+  ],
+  "B004R2HNUM": [
+   "pixel",
+   [
+    "old_toptee",
+    "B004U5T7IC"
+   ]
+  ],
+  "B002673R1Y": [
+   "similar",
+   [
+    "old_toptee",
+    "B00BXL4BRI"
+   ]
+  ],
+  "B007OOMF1C": [
+   "similar",
+   [
+    "old_toptee",
+    "B007312Q06"
+   ]
+  ],
+  "B004L6ZRB6": [
+   "id",
+   [
+    "shirt",
+    "B004L6ZRB6"
+   ]
+  ],
+  "B008EDRKOE": [
+   "similar",
+   [
+    "old_toptee",
+    "B00DLYL2ZO"
+   ]
+  ],
+  "B00563YWUA": [
+   "id",
+   [
+    "shirt",
+    "B00563YWUA"
+   ]
+  ],
+  "B0046IHUPA": [
+   "id",
+   [
+    "shirt",
+    "B0046IHUPA"
+   ]
+  ],
+  "B008ACDRIC": [
+   "id",
+   [
+    "shirt",
+    "B008ACDRIC"
+   ]
+  ],
+  "B002M3EVD0": [
+   "similar",
+   [
+    "shirt",
+    "B002M36XV8"
+   ]
+  ],
+  "B004J1HBD0": [
+   "similar",
+   [
+    "shirt",
+    "B0048PPOX6"
+   ]
+  ],
+  "B008D567PG": [
+   "id",
+   [
+    "shirt",
+    "B008D567PG"
+   ]
+  ],
+  "B00AP8D74I": [
+   "similar",
+   [
+    "old_toptee",
+    "B00AHOI3EY"
+   ]
+  ],
+  "B00CJSTVJC": [
+   "id",
+   [
+    "shirt",
+    "B00CJSTVJC"
+   ]
+  ],
+  "B002P5A0WG": [
+   "similar",
+   [
+    "shirt",
+    "B002P7569Q"
+   ]
+  ],
+  "B001AYANYI": [
+   "id",
+   [
+    "shirt",
+    "B001AYANYI"
+   ]
+  ],
+  "B002WXYU54": [
+   "similar",
+   [
+    "old_toptee",
+    "B002WXYRVG"
+   ]
+  ],
+  "B004UTATIU": [
+   "id",
+   [
+    "shirt",
+    "B004UTATIU"
+   ]
+  ],
+  "B003SK9GCC": [
+   "id",
+   [
+    "shirt",
+    "B003SK9GCC"
+   ]
+  ],
+  "B004BENHMY": [
+   "similar",
+   [
+    "shirt",
+    "B001TSZPM0"
+   ]
+  ],
+  "B003OA04WM": [
+   "similar",
+   [
+    "old_toptee",
+    "B003OA26PA"
+   ]
+  ],
+  "B00CLCDS9A": [
+   "similar",
+   [
+    "old_toptee",
+    "B00B2R4SIU"
+   ]
+  ],
+  "B00ENIC5PI": [
+   "similar",
+   [
+    "old_toptee",
+    "B009IT35FQ"
+   ]
+  ],
+  "B0060K7MEG": [
+   "id",
+   [
+    "shirt",
+    "B0060K7MEG"
+   ]
+  ],
+  "B002CM8TSE": [
+   "similar",
+   [
+    "shirt",
+    "B00B0ROBUW"
+   ]
+  ],
+  "B00EIKF6HK": [
+   "similar",
+   [
+    "old_toptee",
+    "B00B8A4BQA"
+   ]
+  ],
+  "B004NEB9VS": [
+   "similar",
+   [
+    "old_toptee",
+    "B0060DMFIG"
+   ]
+  ],
+  "B0089SXGAQ": [
+   "id",
+   [
+    "shirt",
+    "B0089SXGAQ"
+   ]
+  ],
+  "B001TEVQAO": [
+   "id",
+   [
+    "shirt",
+    "B001TEVQAO"
+   ]
+  ],
+  "B000P3IFRM": [
+   "id",
+   [
+    "shirt",
+    "B000P3IFRM"
+   ]
+  ],
+  "B00ECB4K68": [
+   "similar",
+   [
+    "old_toptee",
+    "B00CIB6S96"
+   ]
+  ],
+  "B00C3MHKVA": [
+   "id",
+   [
+    "shirt",
+    "B00C3MHKVA"
+   ]
+  ],
+  "B007984YLM": [
+   "id",
+   [
+    "shirt",
+    "B007984YLM"
+   ]
+  ],
+  "B001TEOWXW": [
+   "id",
+   [
+    "shirt",
+    "B001TEOWXW"
+   ]
+  ],
+  "B005GLESNI": [
+   "similar",
+   [
+    "old_toptee",
+    "B005GLHN8K"
+   ]
+  ],
+  "B009YJ8O60": [
+   "id",
+   [
+    "shirt",
+    "B009YJ8O60"
+   ]
+  ],
+  "B00EW0UFUY": [
+   "id",
+   [
+    "shirt",
+    "B00EW0UFUY"
+   ]
+  ],
+  "B0085BTBH4": [
+   "id",
+   [
+    "shirt",
+    "B0085BTBH4"
+   ]
+  ],
+  "B00AL1QETY": [
+   "file",
+   [
+    "toptee_train",
+    "B00AL1QEH6"
+   ]
+  ],
+  "B00DRKJ7WW": [
+   "similar",
+   [
+    "shirt",
+    "B00DRKJ8TY"
+   ]
+  ],
+  "B001PJHT9K": [
+   "similar",
+   [
+    "old_toptee",
+    "B001PJB6YO"
+   ]
+  ],
+  "B007VFMYIS": [
+   "similar",
+   [
+    "old_toptee",
+    "B005KMVBW4"
+   ]
+  ],
+  "B004BEUU6A": [
+   "similar",
+   [
+    "shirt",
+    "B001TSZPM0"
+   ]
+  ],
+  "B001QYGGTS": [
+   "similar",
+   [
+    "old_toptee",
+    "B000VOM5JY"
+   ]
+  ],
+  "B006CR8R4Q": [
+   "id",
+   [
+    "shirt",
+    "B006CR8R4Q"
+   ]
+  ],
+  "B0076D7SL8": [
+   "id",
+   [
+    "shirt",
+    "B0076D7SL8"
+   ]
+  ],
+  "B0013PPA8S": [
+   "id",
+   [
+    "shirt",
+    "B0013PPA8S"
+   ]
+  ],
+  "B008527G0M": [
+   "id",
+   [
+    "shirt",
+    "B008527G0M"
+   ]
+  ],
+  "B0060DLX5W": [
+   "similar",
+   [
+    "old_toptee",
+    "B005KMVBW4"
+   ]
+  ],
+  "B008UZHL0Y": [
+   "similar",
+   [
+    "old_toptee",
+    "B0061QIMZM"
+   ]
+  ],
+  "B000J0M6BC": [
+   "id",
+   [
+    "shirt",
+    "B000J0M6BC"
+   ]
+  ],
+  "B005QQNOKQ": [
+   "audit_near",
+   [
+    "previous",
+    null
+   ]
+  ],
+  "B000RI9NTO": [
+   "similar",
+   [
+    "old_toptee",
+    "B000RJ3Q78"
+   ]
+  ],
+  "B000VT8W7S": [
+   "id",
+   [
+    "shirt",
+    "B000VT8W7S"
+   ]
+  ],
+  "B00DZ3A8BA": [
+   "similar",
+   [
+    "old_toptee",
+    "B00DEPW47K"
+   ]
+  ],
+  "B00BLQH30W": [
+   "id",
+   [
+    "shirt",
+    "B00BLQH30W"
+   ]
+  ],
+  "B004BAT30S": [
+   "audit_near",
+   [
+    "previous",
+    null
+   ]
+  ],
+  "B00164GQDY": [
+   "id",
+   [
+    "shirt",
+    "B00164GQDY"
+   ]
+  ],
+  "B004NE9AQ4": [
+   "similar",
+   [
+    "toptee_train",
+    "B004NE6DQY"
+   ]
+  ],
+  "B002Y2BX4O": [
+   "id",
+   [
+    "shirt",
+    "B002Y2BX4O"
+   ]
+  ],
+  "B001PJ5DQQ": [
+   "id",
+   [
+    "shirt",
+    "B001PJ5DQQ"
+   ]
+  ],
+  "B00C2B83FY": [
+   "similar",
+   [
+    "toptee_train",
+    "B00BGFK29M"
+   ]
+  ],
+  "B00BINKQQQ": [
+   "id",
+   [
+    "shirt",
+    "B00BINKQQQ"
+   ]
+  ],
+  "B00AK9IX5U": [
+   "similar",
+   [
+    "toptee_train",
+    "B009UST8VK"
+   ]
+  ],
+  "B002ZZDSI4": [
+   "id",
+   [
+    "shirt",
+    "B002ZZDSI4"
+   ]
+  ],
+  "B002ZULOLC": [
+   "similar",
+   [
+    "shirt",
+    "B00345ZG52"
+   ]
+  ],
+  "B00CA2GVD6": [
+   "similar",
+   [
+    "old_toptee",
+    "B00E4OQWQY"
+   ]
+  ],
+  "B00CBS2J44": [
+   "similar",
+   [
+    "old_toptee",
+    "B00CBSGXTQ"
+   ]
+  ],
+  "B00CBRY71I": [
+   "similar",
+   [
+    "old_toptee",
+    "B001QLCLD6"
+   ]
+  ],
+  "B009RV4US6": [
+   "id",
+   [
+    "shirt",
+    "B009RV4US6"
+   ]
+  ],
+  "B004USN8WA": [
+   "similar",
+   [
+    "old_toptee",
+    "B00BXL4BRI"
+   ]
+  ],
+  "B004BHVIDQ": [
+   "id",
+   [
+    "shirt",
+    "B004BHVIDQ"
+   ]
+  ],
+  "B001F8IK0S": [
+   "id",
+   [
+    "shirt",
+    "B001F8IK0S"
+   ]
+  ],
+  "B00BLALRDC": [
+   "similar",
+   [
+    "old_toptee",
+    "B004WG7UZQ"
+   ]
+  ],
+  "B009QUC7EC": [
+   "similar",
+   [
+    "old_toptee",
+    "B009BXV4FM"
+   ]
+  ],
+  "B002XR4SOW": [
+   "similar",
+   [
+    "toptee_train",
+    "B009J0LB0A"
+   ]
+  ],
+  "B009ZGNERG": [
+   "id",
+   [
+    "shirt",
+    "B009ZGNERG"
+   ]
+  ],
+  "B0088OX7ZA": [
+   "id",
+   [
+    "shirt",
+    "B0088OX7ZA"
+   ]
+  ],
+  "B00BHASDX8": [
+   "similar",
+   [
+    "old_toptee",
+    "B00BHASECS"
+   ]
+  ],
+  "B004E77QOS": [
+   "id",
+   [
+    "shirt",
+    "B004E77QOS"
+   ]
+  ],
+  "B000YVGT46": [
+   "similar",
+   [
+    "old_toptee",
+    "B000YVMK30"
+   ]
+  ],
+  "B007J7J6NO": [
+   "file",
+   [
+    "toptee_train",
+    "B007J7J4B8"
+   ]
+  ],
+  "B004OXOJNI": [
+   "similar",
+   [
+    "old_toptee",
+    "B00B7BKI62"
+   ]
+  ],
+  "B00AO4NJFA": [
+   "similar",
+   [
+    "old_toptee",
+    "B00AO4N8OM"
+   ]
+  ],
+  "B002Z8VH7K": [
+   "id",
+   [
+    "shirt",
+    "B002Z8VH7K"
+   ]
+  ],
+  "B000VX05IS": [
+   "id",
+   [
+    "shirt",
+    "B000VX05IS"
+   ]
+  ],
+  "B0028AGGPS": [
+   "id",
+   [
+    "shirt",
+    "B0028AGGPS"
+   ]
+  ],
+  "B007OXSCBK": [
+   "similar",
+   [
+    "old_toptee",
+    "B007RGHP1W"
+   ]
+  ],
+  "B00AM7R2U2": [
+   "similar",
+   [
+    "shirt",
+    "B00AOG4QN2"
+   ]
+  ],
+  "B0077D4IHY": [
+   "id",
+   [
+    "shirt",
+    "B0077D4IHY"
+   ]
+  ],
+  "B005MGDZ04": [
+   "id",
+   [
+    "shirt",
+    "B005MGDZ04"
+   ]
+  ],
+  "B008YGCJXS": [
+   "file",
+   [
+    "toptee_train",
+    "B008YGEOOA"
+   ]
+  ],
+  "B009LLOCXA": [
+   "similar",
+   [
+    "old_toptee",
+    "B009LLNOUM"
+   ]
+  ],
+  "B005MKZFEE": [
+   "id",
+   [
+    "shirt",
+    "B005MKZFEE"
+   ]
+  ],
+  "B00DPOJCL6": [
+   "id",
+   [
+    "shirt",
+    "B00DPOJCL6"
+   ]
+  ],
+  "B004VG3YAM": [
+   "id",
+   [
+    "shirt",
+    "B004VG3YAM"
+   ]
+  ],
+  "B003QOTB4I": [
+   "similar",
+   [
+    "old_toptee",
+    "B003QORIMA"
+   ]
+  ],
+  "B000QHEOR2": [
+   "id",
+   [
+    "shirt",
+    "B000QHEOR2"
+   ]
+  ],
+  "B007XD5T9Y": [
+   "similar",
+   [
+    "old_toptee",
+    "B009PMJH2G"
+   ]
+  ],
+  "B00E40FTTE": [
+   "similar",
+   [
+    "toptee_train",
+    "B00DZUD7CU"
+   ]
+  ],
+  "B001T6UGLC": [
+   "file",
+   [
+    "toptee_train",
+    "B00BSE0I3G"
+   ]
+  ],
+  "B00DQWTBN6": [
+   "similar",
+   [
+    "old_toptee",
+    "B004WG7UZQ"
+   ]
+  ],
+  "B009YJDECE": [
+   "file",
+   [
+    "toptee_train",
+    "B009OOAHVU"
+   ]
+  ],
+  "B004NE4898": [
+   "similar",
+   [
+    "toptee_train",
+    "B007VFI45A"
+   ]
+  ],
+  "B005M45U5E": [
+   "audit_near",
+   [
+    "previous",
+    null
+   ]
+  ],
+  "B0067F9J1I": [
+   "id",
+   [
+    "shirt",
+    "B0067F9J1I"
+   ]
+  ],
+  "B00CBS6X46": [
+   "similar",
+   [
+    "old_toptee",
+    "B001QLCLD6"
+   ]
+  ],
+  "B005NFSOCS": [
+   "similar",
+   [
+    "toptee_train",
+    "B0055FLEVE"
+   ]
+  ],
+  "B003JVH5ZK": [
+   "id",
+   [
+    "shirt",
+    "B003JVH5ZK"
+   ]
+  ],
+  "B009ZYW4K6": [
+   "id",
+   [
+    "shirt",
+    "B009ZYW4K6"
+   ]
+  ],
+  "B003Z38JNE": [
+   "similar",
+   [
+    "shirt",
+    "B00A6XSJQI"
+   ]
+  ],
+  "B009K4Y99K": [
+   "similar",
+   [
+    "old_toptee",
+    "B009I8LA5E"
+   ]
+  ],
+  "B00A7YCRK0": [
+   "similar",
+   [
+    "toptee_train",
+    "B00CJHLSWQ"
+   ]
+  ],
+  "B00AB2Q0UQ": [
+   "similar",
+   [
+    "toptee_train",
+    "B00A7L75N2"
+   ]
+  ],
+  "B00BTH6Q6U": [
+   "id",
+   [
+    "shirt",
+    "B00BTH6Q6U"
+   ]
+  ],
+  "B00G70RGBS": [
+   "similar",
+   [
+    "old_toptee",
+    "B00G70SUTA"
+   ]
+  ],
+  "B0089JSFLK": [
+   "similar",
+   [
+    "old_toptee",
+    "B00DLYL2ZO"
+   ]
+  ],
+  "B003SI7PX6": [
+   "similar",
+   [
+    "old_toptee",
+    "B0061QIMZM"
+   ]
+  ],
+  "B0027EPNJA": [
+   "similar",
+   [
+    "toptee_train",
+    "B004BAZSZC"
+   ]
+  ],
+  "B004TJFZMG": [
+   "audit_near",
+   [
+    "previous",
+    null
+   ]
+  ],
+  "B0076Q4MPK": [
+   "similar",
+   [
+    "old_toptee",
+    "B0063L45YC"
+   ]
+  ],
+  "B005KMKM38": [
+   "id",
+   [
+    "shirt",
+    "B005KMKM38"
+   ]
+  ],
+  "B00BYINGXK": [
+   "id",
+   [
+    "shirt",
+    "B00BYINGXK"
+   ]
+  ],
+  "B0009RIYES": [
+   "id",
+   [
+    "shirt",
+    "B0009RIYES"
+   ]
+  ],
+  "B00BLS9L5A": [
+   "similar",
+   [
+    "toptee_train",
+    "B00BWUM9WE"
+   ]
+  ],
+  "B0091EI43Q": [
+   "similar",
+   [
+    "old_toptee",
+    "B0091EI7WO"
+   ]
+  ],
+  "B00AL1QED0": [
+   "file",
+   [
+    "toptee_train",
+    "B00AL1QEH6"
+   ]
+  ],
+  "B009ZGPRMQ": [
+   "id",
+   [
+    "shirt",
+    "B009ZGPRMQ"
+   ]
+  ],
+  "B000UZCE2M": [
+   "id",
+   [
+    "shirt",
+    "B000UZCE2M"
+   ]
+  ],
+  "B0015OCFR6": [
+   "similar",
+   [
+    "old_toptee",
+    "B0015O8JLC"
+   ]
+  ],
+  "B004Y6XML0": [
+   "id",
+   [
+    "shirt",
+    "B004Y6XML0"
+   ]
+  ],
+  "B0075PMBM8": [
+   "id",
+   [
+    "shirt",
+    "B0075PMBM8"
+   ]
+  ],
+  "B0032CO7IO": [
+   "id",
+   [
+    "shirt",
+    "B0032CO7IO"
+   ]
+  ],
+  "B008A102VI": [
+   "file",
+   [
+    "toptee_train",
+    "B00B9L6QK2"
+   ]
+  ],
+  "B0052YXZKG": [
+   "similar",
+   [
+    "shirt",
+    "B0052YY01E"
+   ]
+  ],
+  "B00BXNOPXG": [
+   "similar",
+   [
+    "old_toptee",
+    "B00BXNOO5K"
+   ]
+  ],
+  "B000LMLVOG": [
+   "id",
+   [
+    "shirt",
+    "B000LMLVOG"
+   ]
+  ],
+  "B002OT93GM": [
+   "id",
+   [
+    "shirt",
+    "B002OT93GM"
+   ]
+  ],
+  "B00ELXKL1U": [
+   "id",
+   [
+    "shirt",
+    "B00ELXKL1U"
+   ]
+  ],
+  "B0015D0PWY": [
+   "id",
+   [
+    "shirt",
+    "B0015D0PWY"
+   ]
+  ],
+  "B008NBYREI": [
+   "similar",
+   [
+    "toptee_train",
+    "B008NBBI9U"
+   ]
+  ],
+  "B00DRKJFRE": [
+   "similar",
+   [
+    "toptee_train",
+    "B00DRKKEHY"
+   ]
+  ],
+  "B00AB4GNW4": [
+   "audit_near",
+   [
+    "previous",
+    null
+   ]
+  ],
+  "B000JUVQY0": [
+   "id",
+   [
+    "shirt",
+    "B000JUVQY0"
+   ]
+  ],
+  "B00E5ONLVM": [
+   "id",
+   [
+    "shirt",
+    "B00E5ONLVM"
+   ]
+  ],
+  "B00606BMQ4": [
+   "file",
+   [
+    "toptee_train",
+    "B00606D8L6"
+   ]
+  ],
+  "B001S9X34W": [
+   "id",
+   [
+    "shirt",
+    "B001S9X34W"
+   ]
+  ],
+  "B009GNPNQI": [
+   "similar",
+   [
+    "toptee_train",
+    "B009K4ZPJ8"
+   ]
+  ],
+  "B00CTX521S": [
+   "similar",
+   [
+    "old_toptee",
+    "B001QLCLD6"
+   ]
+  ],
+  "B00A3W5CD0": [
+   "similar",
+   [
+    "shirt",
+    "B00DE4GBUM"
+   ]
+  ],
+  "B0053H4URO": [
+   "similar",
+   [
+    "old_toptee",
+    "B0053GNYA4"
+   ]
+  ],
+  "B005KMKG9S": [
+   "id",
+   [
+    "shirt",
+    "B005KMKG9S"
+   ]
+  ],
+  "B00CZD8CX2": [
+   "similar",
+   [
+    "toptee_train",
+    "B00FGFG8R8"
+   ]
+  ],
+  "B00C3MHU5Q": [
+   "id",
+   [
+    "shirt",
+    "B00C3MHU5Q"
+   ]
+  ],
+  "B00DD1J4S2": [
+   "id",
+   [
+    "shirt",
+    "B00DD1J4S2"
+   ]
+  ],
+  "B00C3OUT0M": [
+   "similar",
+   [
+    "old_toptee",
+    "B00B1XHI1E"
+   ]
+  ],
+  "B00697R0JM": [
+   "id",
+   [
+    "shirt",
+    "B00697R0JM"
+   ]
+  ],
+  "B00C4HFDU4": [
+   "id",
+   [
+    "shirt",
+    "B00C4HFDU4"
+   ]
+  ],
+  "B004KUEDCC": [
+   "similar",
+   [
+    "toptee_train",
+    "B003HEYFBG"
+   ]
+  ],
+  "B002UFT5JA": [
+   "id",
+   [
+    "shirt",
+    "B002UFT5JA"
+   ]
+  ],
+  "B0095WFOW8": [
+   "id",
+   [
+    "shirt",
+    "B0095WFOW8"
+   ]
+  ],
+  "B007OOQDP6": [
+   "similar",
+   [
+    "old_toptee",
+    "B007312Q06"
+   ]
+  ],
+  "B000OJMLJA": [
+   "similar",
+   [
+    "shirt",
+    "B005FH3B6S"
+   ]
+  ],
+  "B009ZYWSPW": [
+   "id",
+   [
+    "shirt",
+    "B009ZYWSPW"
+   ]
+  ],
+  "B0087CHN44": [
+   "file",
+   [
+    "toptee_train",
+    "B0087D7O8I"
+   ]
+  ],
+  "B00DSNQSNY": [
+   "id",
+   [
+    "shirt",
+    "B00DSNQSNY"
+   ]
+  ],
+  "B000LMT0W6": [
+   "similar",
+   [
+    "toptee_train",
+    "B00DRKHR6U"
+   ]
+  ],
+  "B001DWI9MA": [
+   "similar",
+   [
+    "old_toptee",
+    "B0035G7TF0"
+   ]
+  ],
+  "B001C4AJ4K": [
+   "id",
+   [
+    "shirt",
+    "B001C4AJ4K"
+   ]
+  ],
+  "B008SAGOWW": [
+   "id",
+   [
+    "shirt",
+    "B008SAGOWW"
+   ]
+  ],
+  "B00BHASDRE": [
+   "file",
+   [
+    "toptee_train",
+    "B00BHASDX8"
+   ]
+  ],
+  "B009OMEXQW": [
+   "similar",
+   [
+    "old_toptee",
+    "B00A6GX42O"
+   ]
+  ],
+  "B009ZPT41W": [
+   "id",
+   [
+    "shirt",
+    "B009ZPT41W"
+   ]
+  ],
+  "B0052GFQW4": [
+   "id",
+   [
+    "shirt",
+    "B0052GFQW4"
+   ]
+  ],
+  "B007TEXM0U": [
+   "id",
+   [
+    "shirt",
+    "B007TEXM0U"
+   ]
+  ],
+  "B004KUUJHA": [
+   "similar",
+   [
+    "old_toptee",
+    "B004KUUK3S"
+   ]
+  ],
+  "B005URJTK0": [
+   "id",
+   [
+    "shirt",
+    "B005URJTK0"
+   ]
+  ],
+  "B0046R0BDE": [
+   "id",
+   [
+    "shirt",
+    "B0046R0BDE"
+   ]
+  ],
+  "B004L1YYD8": [
+   "id",
+   [
+    "shirt",
+    "B004L1YYD8"
+   ]
+  ],
+  "B004E6O3P4": [
+   "similar",
+   [
+    "old_toptee",
+    "B004E6HOE6"
+   ]
+  ],
+  "B008527GGG": [
+   "file",
+   [
+    "toptee_train",
+    "B008527G0M"
+   ]
+  ],
+  "B00AHXRXF0": [
+   "file",
+   [
+    "toptee_train",
+    "B009SCSUO4"
+   ]
+  ],
+  "B00BMBIRZQ": [
+   "similar",
+   [
+    "old_toptee",
+    "B004PNFNGE"
+   ]
+  ],
+  "B0084E7EE4": [
+   "audit_near",
+   [
+    "toptee_train",
+    "B0084E7534"
+   ]
+  ],
+  "B003GLMIZU": [
+   "similar",
+   [
+    "toptee_train",
+    "B004HZFI9C"
+   ]
+  ],
+  "B007Z2LLK4": [
+   "file",
+   [
+    "toptee_train",
+    "B007Y917Y8"
+   ]
+  ],
+  "B001PJ35CK": [
+   "similar",
+   [
+    "old_toptee",
+    "B001PIUPZ6"
+   ]
+  ],
+  "B001BKB9US": [
+   "similar",
+   [
+    "old_toptee",
+    "B006GRHHBQ"
+   ]
+  ],
+  "B009ESEK2S": [
+   "similar",
+   [
+    "old_toptee",
+    "B009ESE2BW"
+   ]
+  ],
+  "B001TYC0UO": [
+   "similar",
+   [
+    "shirt",
+    "B001W2M4PE"
+   ]
+  ],
+  "B000H84DIA": [
+   "id",
+   [
+    "shirt",
+    "B000H84DIA"
+   ]
+  ],
+  "B00FG152QU": [
+   "similar",
+   [
+    "old_toptee",
+    "B00B2R4SIU"
+   ]
+  ],
+  "B00CF25W1I": [
+   "similar",
+   [
+    "toptee_train",
+    "B00CA2GVD6"
+   ]
+  ],
+  "B00CX0I2OG": [
+   "similar",
+   [
+    "old_toptee",
+    "B00CX0I3X6"
+   ]
+  ],
+  "B004BHYA9U": [
+   "id",
+   [
+    "shirt",
+    "B004BHYA9U"
+   ]
+  ],
+  "B004R2HNCU": [
+   "file",
+   [
+    "toptee_train",
+    "B004R2HNUM"
+   ]
+  ],
+  "B007R0I1UC": [
+   "id",
+   [
+    "shirt",
+    "B007R0I1UC"
+   ]
+  ],
+  "B000V2ZXC2": [
+   "similar",
+   [
+    "toptee_train",
+    "B00BMBIRZQ"
+   ]
+  ],
+  "B001HKGHVS": [
+   "id",
+   [
+    "shirt",
+    "B001HKGHVS"
+   ]
+  ],
+  "B008QQH5AI": [
+   "similar",
+   [
+    "old_toptee",
+    "B008QQH4S6"
+   ]
+  ],
+  "B001UA180U": [
+   "id",
+   [
+    "shirt",
+    "B001UA180U"
+   ]
+  ],
+  "B009BXVXV2": [
+   "similar",
+   [
+    "old_toptee",
+    "B00BUE7DHS"
+   ]
+  ],
+  "B001PJ6ZX6": [
+   "id",
+   [
+    "shirt",
+    "B001PJ6ZX6"
+   ]
+  ],
+  "B00AMSDZ7A": [
+   "similar",
+   [
+    "toptee_train",
+    "B00AZPPDF2"
+   ]
+  ],
+  "B0086F6HIK": [
+   "id",
+   [
+    "shirt",
+    "B0086F6HIK"
+   ]
+  ],
+  "B00CKL584A": [
+   "similar",
+   [
+    "toptee_train",
+    "B00EFENQEE"
+   ]
+  ],
+  "B006KXI8DW": [
+   "file",
+   [
+    "toptee_train",
+    "B006KXI8LO"
+   ]
+  ],
+  "B002LOI1O0": [
+   "similar",
+   [
+    "old_toptee",
+    "B001QLCLD6"
+   ]
+  ],
+  "B005S6YGI8": [
+   "similar",
+   [
+    "shirt",
+    "B005S6YGO2"
+   ]
+  ],
+  "B009GLCMDM": [
+   "id",
+   [
+    "shirt",
+    "B009GLCMDM"
+   ]
+  ],
+  "B00731AVTO": [
+   "similar",
+   [
+    "old_toptee",
+    "B00FVZQOKO"
+   ]
+  ],
+  "B00AB0OCXK": [
+   "similar",
+   [
+    "toptee_train",
+    "B00A7L75N2"
+   ]
+  ],
+  "B009WBCYHK": [
+   "similar",
+   [
+    "toptee_train",
+    "B00FH3O5CY"
+   ]
+  ],
+  "B0002H71LC": [
+   "audit_near",
+   [
+    "previous",
+    null
+   ]
+  ],
+  "B004HZMKN4": [
+   "similar",
+   [
+    "toptee_train",
+    "B00E5HRLRE"
+   ]
+  ],
+  "B000W8UAR8": [
+   "id",
+   [
+    "shirt",
+    "B000W8UAR8"
+   ]
+  ],
+  "B0078UM9FO": [
+   "id",
+   [
+    "shirt",
+    "B0078UM9FO"
+   ]
+  ],
+  "B000XTO4KK": [
+   "id",
+   [
+    "shirt",
+    "B000XTO4KK"
+   ]
+  ],
+  "B00BF2UY5I": [
+   "file",
+   [
+    "toptee_train",
+    "B00B1JUGA8"
+   ]
+  ],
+  "B001T76QOW": [
+   "similar",
+   [
+    "old_toptee",
+    "B0045K712G"
+   ]
+  ],
+  "B002HTUOLC": [
+   "id",
+   [
+    "shirt",
+    "B002HTUOLC"
+   ]
+  ],
+  "B001QL8PW2": [
+   "similar",
+   [
+    "old_toptee",
+    "B001QLCLD6"
+   ]
+  ],
+  "B0001TOU74": [
+   "id",
+   [
+    "shirt",
+    "B0001TOU74"
+   ]
+  ],
+  "B00522PG1Y": [
+   "audit_near",
+   [
+    "previous",
+    null
+   ]
+  ],
+  "B001T7MMZO": [
+   "similar",
+   [
+    "old_toptee",
+    "B008DO6OFK"
+   ]
+  ],
+  "B00EZUWY9Q": [
+   "similar",
+   [
+    "toptee_train",
+    "B009YJE82E"
+   ]
+  ],
+  "B001LAISRA": [
+   "similar",
+   [
+    "shirt",
+    "B000V2PEJ4"
+   ]
+  ],
+  "B006U228V6": [
+   "id",
+   [
+    "shirt",
+    "B006U228V6"
+   ]
+  ],
+  "B00BI3FT7C": [
+   "file",
+   [
+    "toptee_train",
+    "B00BDFGGK4"
+   ]
+  ],
+  "B00BINI7A8": [
+   "id",
+   [
+    "shirt",
+    "B00BINI7A8"
+   ]
+  ],
+  "B006EIRTBA": [
+   "id",
+   [
+    "shirt",
+    "B006EIRTBA"
+   ]
+  ],
+  "B00629PA26": [
+   "file",
+   [
+    "toptee_train",
+    "B00629MAQK"
+   ]
+  ],
+  "B005U5Z76W": [
+   "similar",
+   [
+    "old_toptee",
+    "B0045K712G"
+   ]
+  ],
+  "B00CJHMPRI": [
+   "similar",
+   [
+    "toptee_train",
+    "B00A7Y6DHS"
+   ]
+  ],
+  "B00C7AFSHQ": [
+   "file",
+   [
+    "toptee_train",
+    "B00AL1QEH6"
+   ]
+  ],
+  "B009OLAU2Y": [
+   "similar",
+   [
+    "old_toptee",
+    "B00B8WZEXC"
+   ]
+  ],
+  "B001T76N04": [
+   "id",
+   [
+    "shirt",
+    "B001T76N04"
+   ]
+  ],
+  "B008VA53U8": [
+   "similar",
+   [
+    "old_toptee",
+    "B008VA57I6"
+   ]
+  ],
+  "B00ADPWWSA": [
+   "similar",
+   [
+    "toptee_train",
+    "B00E5HRLRE"
+   ]
+  ],
+  "B001EAQHV6": [
+   "id",
+   [
+    "shirt",
+    "B001EAQHV6"
+   ]
+  ],
+  "B002R9DKXG": [
+   "similar",
+   [
+    "old_toptee",
+    "B001797RB8"
+   ]
+  ],
+  "B00BT0LUFY": [
+   "similar",
+   [
+    "old_toptee",
+    "B00BYHVU98"
+   ]
+  ],
+  "B008TSM9CW": [
+   "id",
+   [
+    "shirt",
+    "B008TSM9CW"
+   ]
+  ],
+  "B006ZKIJI4": [
+   "id",
+   [
+    "shirt",
+    "B006ZKIJI4"
+   ]
+  ],
+  "B008F06YUW": [
+   "id",
+   [
+    "shirt",
+    "B008F06YUW"
+   ]
+  ],
+  "B002AH1PSC": [
+   "id",
+   [
+    "shirt",
+    "B002AH1PSC"
+   ]
+  ],
+  "B009LELPH8": [
+   "similar",
+   [
+    "old_toptee",
+    "B00DLYL2ZO"
+   ]
+  ],
+  "B0046IB5PQ": [
+   "id",
+   [
+    "shirt",
+    "B0046IB5PQ"
+   ]
+  ],
+  "B0083VXVKO": [
+   "pixel",
+   [
+    "old_toptee",
+    "B0083VXWJY"
+   ]
+  ],
+  "B00CTX5WGS": [
+   "similar",
+   [
+    "old_toptee",
+    "B001QLCLD6"
+   ]
+  ],
+  "B003XJGSY2": [
+   "id",
+   [
+    "shirt",
+    "B003XJGSY2"
+   ]
+  ],
+  "B007YVZFE4": [
+   "similar",
+   [
+    "old_toptee",
+    "B007YVZFKS"
+   ]
+  ],
+  "B005IHK9N8": [
+   "id",
+   [
+    "shirt",
+    "B005IHK9N8"
+   ]
+  ],
+  "B004JGF4PC": [
+   "similar",
+   [
+    "old_toptee",
+    "B001QLCLD6"
+   ]
+  ],
+  "B004LTFP06": [
+   "id",
+   [
+    "shirt",
+    "B004LTFP06"
+   ]
+  ],
+  "B0053H3MZU": [
+   "similar",
+   [
+    "old_toptee",
+    "B0053GNYA4"
+   ]
+  ],
+  "B007Y8L4VK": [
+   "id",
+   [
+    "shirt",
+    "B007Y8L4VK"
+   ]
+  ],
+  "B00FBUCWA0": [
+   "similar",
+   [
+    "old_toptee",
+    "B00730PHQW"
+   ]
+  ],
+  "B005H2BYMY": [
+   "id",
+   [
+    "shirt",
+    "B005H2BYMY"
+   ]
+  ],
+  "B00A7Y917C": [
+   "similar",
+   [
+    "toptee_train",
+    "B00C7CSURY"
+   ]
+  ],
+  "B00CKLHXWK": [
+   "file",
+   [
+    "toptee_train",
+    "B007XD5T9Y"
+   ]
+  ],
+  "B005F0JPDI": [
+   "id",
+   [
+    "shirt",
+    "B005F0JPDI"
+   ]
+  ],
+  "B00E678ZPU": [
+   "file",
+   [
+    "toptee_train",
+    "B00E6790AY"
+   ]
+  ],
+  "B007746FUG": [
+   "similar",
+   [
+    "toptee_train",
+    "B009ZGOA10"
+   ]
+  ],
+  "B003E6PFUW": [
+   "similar",
+   [
+    "shirt",
+    "B00CNE6EEW"
+   ]
+  ],
+  "B006C5IY82": [
+   "id",
+   [
+    "shirt",
+    "B006C5IY82"
+   ]
+  ],
+  "B00E9MXLWE": [
+   "similar",
+   [
+    "old_toptee",
+    "B004WG7UZQ"
+   ]
+  ],
+  "B000NBOIZE": [
+   "id",
+   [
+    "shirt",
+    "B000NBOIZE"
+   ]
+  ],
+  "B009OYWFQA": [
+   "file",
+   [
+    "dress",
+    "B00AQKER3U"
+   ]
+  ],
+  "B009JR681K": [
+   "id",
+   [
+    "shirt",
+    "B009JR681K"
+   ]
+  ],
+  "B007OOL5D6": [
+   "similar",
+   [
+    "old_toptee",
+    "B00FVZQOKO"
+   ]
+  ],
+  "B0045KE0C0": [
+   "similar",
+   [
+    "old_toptee",
+    "B0045K712G"
+   ]
+  ],
+  "B004VSEBNY": [
+   "id",
+   [
+    "shirt",
+    "B004VSEBNY"
+   ]
+  ],
+  "B0079B13RM": [
+   "id",
+   [
+    "shirt",
+    "B0079B13RM"
+   ]
+  ],
+  "B000OFIYP4": [
+   "id",
+   [
+    "shirt",
+    "B000OFIYP4"
+   ]
+  ],
+  "B007YVZFRG": [
+   "id",
+   [
+    "shirt",
+    "B007YVZFRG"
+   ]
+  ],
+  "B00BMBOSEA": [
+   "similar",
+   [
+    "old_toptee",
+    "B00E9KDNLK"
+   ]
+  ],
+  "B00BPW880Q": [
+   "similar",
+   [
+    "toptee_train",
+    "B00AZPPDF2"
+   ]
+  ],
+  "B002UFUCII": [
+   "id",
+   [
+    "shirt",
+    "B002UFUCII"
+   ]
+  ],
+  "B007XXCB1S": [
+   "similar",
+   [
+    "old_toptee",
+    "B002V0N9M8"
+   ]
+  ],
+  "B000KRHKNS": [
+   "id",
+   [
+    "shirt",
+    "B000KRHKNS"
+   ]
+  ],
+  "B00DQ94D64": [
+   "similar",
+   [
+    "toptee_train",
+    "B00D4CEZ0M"
+   ]
+  ],
+  "B004XMVNCA": [
+   "similar",
+   [
+    "shirt",
+    "B004JGGAPU"
+   ]
+  ],
+  "B000JRDC6I": [
+   "id",
+   [
+    "shirt",
+    "B000JRDC6I"
+   ]
+  ],
+  "B0089ODSU8": [
+   "id",
+   [
+    "shirt",
+    "B0089ODSU8"
+   ]
+  ],
+  "B0083QEN3I": [
+   "file",
+   [
+    "toptee_train",
+    "B0083QDJVA"
+   ]
+  ],
+  "B003QOR9O2": [
+   "similar",
+   [
+    "old_toptee",
+    "B003VO1L1O"
+   ]
+  ],
+  "B006VE7WK0": [
+   "file",
+   [
+    "toptee_train",
+    "B007M8SLF4"
+   ]
+  ],
+  "B008BDMMIG": [
+   "similar",
+   [
+    "toptee_train",
+    "B009OLBS4S"
+   ]
+  ],
+  "B002DZR9JK": [
+   "id",
+   [
+    "shirt",
+    "B002DZR9JK"
+   ]
+  ],
+  "B006JKYRU4": [
+   "similar",
+   [
+    "old_toptee",
+    "B006G132LQ"
+   ]
+  ],
+  "B00292FLQ0": [
+   "similar",
+   [
+    "old_toptee",
+    "B001797RB8"
+   ]
+  ],
+  "B00ASR52D0": [
+   "file",
+   [
+    "toptee_train",
+    "B00B804AUC"
+   ]
+  ],
+  "B00AJODAOA": [
+   "id",
+   [
+    "shirt",
+    "B00AJODAOA"
+   ]
+  ],
+  "B0095W3E02": [
+   "id",
+   [
+    "shirt",
+    "B0095W3E02"
+   ]
+  ],
+  "B0095VZ8JI": [
+   "id",
+   [
+    "shirt",
+    "B0095VZ8JI"
+   ]
+  ],
+  "B00BNPP9NO": [
+   "similar",
+   [
+    "old_toptee",
+    "B008ILTGT4"
+   ]
+  ],
+  "B0057I3F20": [
+   "id",
+   [
+    "shirt",
+    "B0057I3F20"
+   ]
+  ],
+  "B009ESEDVQ": [
+   "file",
+   [
+    "toptee_train",
+    "B009ESEK2S"
+   ]
+  ],
+  "B007Y5IOWU": [
+   "similar",
+   [
+    "toptee_train",
+    "B008PDNTK2"
+   ]
+  ],
+  "B007970YI0": [
+   "similar",
+   [
+    "shirt",
+    "B009ZYW4K6"
+   ]
+  ],
+  "B00BOVP3NI": [
+   "id",
+   [
+    "shirt",
+    "B00BOVP3NI"
+   ]
+  ],
+  "B007OXS5XK": [
+   "similar",
+   [
+    "toptee_train",
+    "B007OXSCBK"
+   ]
+  ],
+  "B0085PJFJE": [
+   "similar",
+   [
+    "toptee_train",
+    "B009PTKI5Y"
+   ]
+  ],
+  "B0014C09VI": [
+   "id",
+   [
+    "shirt",
+    "B0014C09VI"
+   ]
+  ],
+  "B008JDV4PA": [
+   "similar",
+   [
+    "old_toptee",
+    "B008JDV50Y"
+   ]
+  ],
+  "B007J7J5KI": [
+   "file",
+   [
+    "toptee_train",
+    "B007J7J4B8"
+   ]
+  ],
+  "B005M5LGS8": [
+   "similar",
+   [
+    "old_toptee",
+    "B006JBOMRQ"
+   ]
+  ],
+  "B000F6V40Y": [
+   "similar",
+   [
+    "old_toptee",
+    "B000F6T2LC"
+   ]
+  ],
+  "B005YJAP3O": [
+   "id",
+   [
+    "shirt",
+    "B005YJAP3O"
+   ]
+  ],
+  "B004FGML8Y": [
+   "similar",
+   [
+    "dress",
+    "B004H3WW2A"
+   ]
+  ],
+  "B00BZFQBUM": [
+   "id",
+   [
+    "shirt",
+    "B00BZFQBUM"
+   ]
+  ],
+  "B00DXRW6DQ": [
+   "id",
+   [
+    "shirt",
+    "B00DXRW6DQ"
+   ]
+  ],
+  "B006ZBTAMW": [
+   "similar",
+   [
+    "toptee_train",
+    "B0055E27UW"
+   ]
+  ],
+  "B000UZAHG2": [
+   "similar",
+   [
+    "shirt",
+    "B000VTMXZU"
+   ]
+  ],
+  "B0088RD1FS": [
+   "similar",
+   [
+    "old_toptee",
+    "B005E9GLD2"
+   ]
+  ],
+  "B00CHZL20S": [
+   "audit_near",
+   [
+    "previous",
+    null
+   ]
+  ],
+  "B000V2Y8QE": [
+   "similar",
+   [
+    "old_toptee",
+    "B004WG7UZQ"
+   ]
+  ],
+  "B0051V0C5G": [
+   "similar",
+   [
+    "old_toptee",
+    "B007QXO3QG"
+   ]
+  ],
+  "B00BPNX7MO": [
+   "similar",
+   [
+    "old_toptee",
+    "B009EN0NFQ"
+   ]
+  ],
+  "B00FRDTPMO": [
+   "audit_near",
+   [
+    "toptee_train",
+    "B00DR49142"
+   ]
+  ],
+  "B001MG8S82": [
+   "id",
+   [
+    "shirt",
+    "B001MG8S82"
+   ]
+  ],
+  "B000JVKHLW": [
+   "id",
+   [
+    "shirt",
+    "B000JVKHLW"
+   ]
+  ],
+  "B007FX9LAA": [
+   "id",
+   [
+    "shirt",
+    "B007FX9LAA"
+   ]
+  ],
+  "B001TT4RR8": [
+   "similar",
+   [
+    "shirt",
+    "B001TSZPM0"
+   ]
+  ],
+  "B00A3XSIFS": [
+   "id",
+   [
+    "shirt",
+    "B00A3XSIFS"
+   ]
+  ],
+  "B00337XRJS": [
+   "id",
+   [
+    "shirt",
+    "B00337XRJS"
+   ]
+  ],
+  "B008QQH51W": [
+   "file",
+   [
+    "toptee_train",
+    "B008QQH5AI"
+   ]
+  ],
+  "B004OYGR4G": [
+   "similar",
+   [
+    "toptee_train",
+    "B00542409G"
+   ]
+  ],
+  "B00774HWNA": [
+   "id",
+   [
+    "shirt",
+    "B00774HWNA"
+   ]
+  ],
+  "B004LTR2XY": [
+   "id",
+   [
+    "shirt",
+    "B004LTR2XY"
+   ]
+  ],
+  "B008LV17QQ": [
+   "similar",
+   [
+    "old_toptee",
+    "B008LV17FW"
+   ]
+  ],
+  "B00730RKO4": [
+   "similar",
+   [
+    "old_toptee",
+    "B00FVZQOKO"
+   ]
+  ],
+  "B007Z55T0Y": [
+   "id",
+   [
+    "shirt",
+    "B007Z55T0Y"
+   ]
+  ],
+  "B001J8CVEK": [
+   "similar",
+   [
+    "old_toptee",
+    "B001J8IK8Q"
+   ]
+  ],
+  "B00BXQTGGY": [
+   "id",
+   [
+    "shirt",
+    "B00BXQTGGY"
+   ]
+  ],
+  "B004JGEXMM": [
+   "similar",
+   [
+    "old_toptee",
+    "B001QLCLD6"
+   ]
+  ],
+  "B000NIA7YI": [
+   "id",
+   [
+    "shirt",
+    "B000NIA7YI"
+   ]
+  ],
+  "B00730YIBM": [
+   "similar",
+   [
+    "old_toptee",
+    "B00FVZQOKO"
+   ]
+  ],
+  "B00D4EE460": [
+   "file",
+   [
+    "toptee_train",
+    "B0088RD1FS"
+   ]
+  ],
+  "B000VYQY00": [
+   "similar",
+   [
+    "shirt",
+    "B000VYQY0A"
+   ]
+  ],
+  "B00CGAFTUS": [
+   "similar",
+   [
+    "old_toptee",
+    "B00CD0KQ4A"
+   ]
+  ],
+  "B002UPYORS": [
+   "id",
+   [
+    "shirt",
+    "B002UPYORS"
+   ]
+  ],
+  "B0055UQZ2C": [
+   "similar",
+   [
+    "shirt",
+    "B00DRKJ8TY"
+   ]
+  ],
+  "B0035UJ1IE": [
+   "similar",
+   [
+    "old_toptee",
+    "B0035TEJKU"
+   ]
+  ],
+  "B0013KY1JC": [
+   "similar",
+   [
+    "old_toptee",
+    "B001797RB8"
+   ]
+  ],
+  "B00470CH6O": [
+   "id",
+   [
+    "shirt",
+    "B00470CH6O"
+   ]
+  ],
+  "B00EUSMEU2": [
+   "similar",
+   [
+    "shirt",
+    "B00EUSPSUA"
+   ]
+  ],
+  "B00CBS65IU": [
+   "similar",
+   [
+    "old_toptee",
+    "B001QLCLD6"
+   ]
+  ],
+  "B008MBKQHG": [
+   "similar",
+   [
+    "old_toptee",
+    "B004OMEYES"
+   ]
+  ],
+  "B000MVCNXO": [
+   "id",
+   [
+    "shirt",
+    "B000MVCNXO"
+   ]
+  ],
+  "B00121HO5A": [
+   "similar",
+   [
+    "old_toptee",
+    "B000831PT4"
+   ]
+  ],
+  "B009KRYOWO": [
+   "similar",
+   [
+    "toptee_train",
+    "B009YJE82E"
+   ]
+  ],
+  "B006UKWGCO": [
+   "id",
+   [
+    "shirt",
+    "B006UKWGCO"
+   ]
+  ],
+  "B00269R6D2": [
+   "similar",
+   [
+    "toptee_train",
+    "B004L6XRF4"
+   ]
+  ],
+  "B008CEOSOA": [
+   "similar",
+   [
+    "toptee_train",
+    "B008EJX7GS"
+   ]
+  ],
+  "B00A3ZROKQ": [
+   "similar",
+   [
+    "toptee_train",
+    "B009D96T2C"
+   ]
+  ],
+  "B00AL3RFPE": [
+   "similar",
+   [
+    "toptee_train",
+    "B00CA2GVD6"
+   ]
+  ],
+  "B003MSNCM0": [
+   "id",
+   [
+    "shirt",
+    "B003MSNCM0"
+   ]
+  ],
+  "B00E43REBC": [
+   "similar",
+   [
+    "toptee_train",
+    "B00EIKGY3K"
+   ]
+  ],
+  "B00CSCFEXG": [
+   "similar",
+   [
+    "toptee_train",
+    "B00BWYO22A"
+   ]
+  ],
+  "B0085M2X3W": [
+   "similar",
+   [
+    "toptee_train",
+    "B00AQ15580"
+   ]
+  ],
+  "B00EKMLT18": [
+   "similar",
+   [
+    "old_toptee",
+    "B004WG7UZQ"
+   ]
+  ],
+  "B0013V4QRI": [
+   "id",
+   [
+    "shirt",
+    "B0013V4QRI"
+   ]
+  ],
+  "B00CNH9ZRW": [
+   "similar",
+   [
+    "old_toptee",
+    "B00CNH9ZQS"
+   ]
+  ],
+  "B001PLAIAU": [
+   "id",
+   [
+    "shirt",
+    "B001PLAIAU"
+   ]
+  ],
+  "B0060DNBYI": [
+   "similar",
+   [
+    "old_toptee",
+    "B004NEB94U"
+   ]
+  ],
+  "B00AEAC5MW": [
+   "similar",
+   [
+    "toptee_train",
+    "B008YHMPF4"
+   ]
+  ],
+  "B00HC9OZ6C": [
+   "file",
+   [
+    "toptee_train",
+    "B00889AGMC"
+   ]
+  ],
+  "B009R7526O": [
+   "similar",
+   [
+    "shirt",
+    "B00A6XSJQI"
+   ]
+  ],
+  "B0090UF9QQ": [
+   "similar",
+   [
+    "toptee_train",
+    "B00AFDWTLK"
+   ]
+  ],
+  "B00ADM2QYS": [
+   "similar",
+   [
+    "old_toptee",
+    "B00ADM2P44"
+   ]
+  ],
+  "B00ADM35AM": [
+   "similar",
+   [
+    "old_toptee",
+    "B00ADM33S6"
+   ]
+  ],
+  "B00CD7L1WY": [
+   "id",
+   [
+    "shirt",
+    "B00CD7L1WY"
+   ]
+  ],
+  "B000JTCQ6S": [
+   "similar",
+   [
+    "old_toptee",
+    "B000JTANLS"
+   ]
+  ],
+  "B003C20NJG": [
+   "similar",
+   [
+    "toptee_train",
+    "B00BFXGKM8"
+   ]
+  ],
+  "B001PIWUZ4": [
+   "id",
+   [
+    "shirt",
+    "B001PIWUZ4"
+   ]
+  ],
+  "B005EJ6KCY": [
+   "similar",
+   [
+    "toptee_train",
+    "B005IR2B4S"
+   ]
+  ],
+  "B00725918S": [
+   "similar",
+   [
+    "toptee_train",
+    "B0072QWP3K"
+   ]
+  ],
+  "B001PFBE2C": [
+   "id",
+   [
+    "shirt",
+    "B001PFBE2C"
+   ]
+  ],
+  "B00ADM2C6A": [
+   "similar",
+   [
+    "old_toptee",
+    "B005WS1TUA"
+   ]
+  ],
+  "B002P7569Q": [
+   "id",
+   [
+    "shirt",
+    "B002P7569Q"
+   ]
+  ],
+  "B000HEC746": [
+   "similar",
+   [
+    "shirt",
+    "B000HEC75U"
+   ]
+  ],
+  "B009ZYOM60": [
+   "id",
+   [
+    "shirt",
+    "B009ZYOM60"
+   ]
+  ],
+  "B00AL1QETO": [
+   "file",
+   [
+    "toptee_train",
+    "B00AL1QEH6"
+   ]
+  ],
+  "B00495IUJK": [
+   "similar",
+   [
+    "old_toptee",
+    "B001797RB8"
+   ]
+  ],
+  "B00A1XQRLC": [
+   "similar",
+   [
+    "toptee_train",
+    "B00ADG333M"
+   ]
+  ],
+  "B00BT0JKAQ": [
+   "id",
+   [
+    "shirt",
+    "B00BT0JKAQ"
+   ]
+  ],
+  "B004UIOL3K": [
+   "id",
+   [
+    "shirt",
+    "B004UIOL3K"
+   ]
+  ],
+  "B005W8L982": [
+   "similar",
+   [
+    "old_toptee",
+    "B005W8L8FQ"
+   ]
+  ],
+  "B004OWH814": [
+   "audit_near",
+   [
+    "previous",
+    null
+   ]
+  ],
+  "B002PUSVT0": [
+   "id",
+   [
+    "shirt",
+    "B002PUSVT0"
+   ]
+  ],
+  "B0074AWK4S": [
+   "id",
+   [
+    "shirt",
+    "B0074AWK4S"
+   ]
+  ],
+  "B002U9EJ92": [
+   "similar",
+   [
+    "old_toptee",
+    "B002QDXCJA"
+   ]
+  ],
+  "B006LFOOAU": [
+   "similar",
+   [
+    "old_toptee",
+    "B006LG7GKY"
+   ]
+  ],
+  "B0045EXLDK": [
+   "similar",
+   [
+    "old_toptee",
+    "B008DO6OFK"
+   ]
+  ],
+  "B005IA9VO8": [
+   "id",
+   [
+    "shirt",
+    "B005IA9VO8"
+   ]
+  ],
+  "B00H5B6YWA": [
+   "similar",
+   [
+    "shirt",
+    "B00EDKMZ7Y"
+   ]
+  ],
+  "B00DRNLFJW": [
+   "similar",
+   [
+    "old_toptee",
+    "B00F44KDMW"
+   ]
+  ],
+  "B0089HEKDY": [
+   "id",
+   [
+    "shirt",
+    "B0089HEKDY"
+   ]
+  ],
+  "B009ZTQYQG": [
+   "similar",
+   [
+    "toptee_train",
+    "B00CF08YK6"
+   ]
+  ],
+  "B00B4ESW9M": [
+   "similar",
+   [
+    "old_toptee",
+    "B00CIB6S96"
+   ]
+  ],
+  "B00CM9K0OS": [
+   "id",
+   [
+    "shirt",
+    "B00CM9K0OS"
+   ]
+  ],
+  "B00C2RX5QU": [
+   "id",
+   [
+    "shirt",
+    "B00C2RX5QU"
+   ]
+  ],
+  "B008K7ZNRU": [
+   "id",
+   [
+    "shirt",
+    "B008K7ZNRU"
+   ]
+  ],
+  "B005F6JWW6": [
+   "similar",
+   [
+    "toptee_train",
+    "B00A1XQRLC"
+   ]
+  ],
+  "B0001TOMJA": [
+   "id",
+   [
+    "shirt",
+    "B0001TOMJA"
+   ]
+  ],
+  "B005QGHV7S": [
+   "file",
+   [
+    "toptee_train",
+    "B0069UJBQY"
+   ]
+  ],
+  "B00CHISS8O": [
+   "similar",
+   [
+    "toptee_train",
+    "B009UST8VK"
+   ]
+  ],
+  "B008A0UIWW": [
+   "similar",
+   [
+    "old_toptee",
+    "B008IHCNVQ"
+   ]
+  ],
+  "B0016BZDFY": [
+   "similar",
+   [
+    "old_toptee",
+    "B001797RB8"
+   ]
+  ],
+  "B003CD7NRK": [
+   "file",
+   [
+    "toptee_train",
+    "B003CD96I4"
+   ]
+  ],
+  "B004JGIASA": [
+   "similar",
+   [
+    "old_toptee",
+    "B001QLCLD6"
+   ]
+  ],
+  "B007MPPTMA": [
+   "similar",
+   [
+    "toptee_train",
+    "B007MPKPHO"
+   ]
+  ],
+  "B0046IB5JW": [
+   "id",
+   [
+    "shirt",
+    "B0046IB5JW"
+   ]
+  ],
+  "B00G710HL8": [
+   "similar",
+   [
+    "toptee_train",
+    "B00G70RGBS"
+   ]
+  ],
+  "B0078F2DZA": [
+   "similar",
+   [
+    "old_toptee",
+    "B007GYHTF2"
+   ]
+  ],
+  "B004Q7FU6W": [
+   "id",
+   [
+    "shirt",
+    "B004Q7FU6W"
+   ]
+  ],
+  "B0084N2BK2": [
+   "pixel",
+   [
+    "old_toptee",
+    "B0084N1OV4"
+   ]
+  ],
+  "B007GYZMBA": [
+   "similar",
+   [
+    "toptee_train",
+    "B007GZ9E9K"
+   ]
+  ],
+  "B00AFJK8E4": [
+   "id",
+   [
+    "shirt",
+    "B00AFJK8E4"
+   ]
+  ],
+  "B0048PE8LK": [
+   "id",
+   [
+    "shirt",
+    "B0048PE8LK"
+   ]
+  ],
+  "B0049MOEK2": [
+   "similar",
+   [
+    "toptee_train",
+    "B004A7XL78"
+   ]
+  ],
+  "B00D7F4WMC": [
+   "similar",
+   [
+    "old_toptee",
+    "B00F0TPBS2"
+   ]
+  ],
+  "B007W7HEJ4": [
+   "similar",
+   [
+    "old_toptee",
+    "B008TV79LK"
+   ]
+  ],
+  "B00C7B65CC": [
+   "file",
+   [
+    "toptee_train",
+    "B00AL1QEH6"
+   ]
+  ],
+  "B005UVO18Q": [
+   "similar",
+   [
+    "old_toptee",
+    "B005UVNZXI"
+   ]
+  ],
+  "B00B6KUE86": [
+   "similar",
+   [
+    "toptee_train",
+    "B008XZGXFK"
+   ]
+  ],
+  "B008FDQH5Q": [
+   "similar",
+   [
+    "shirt",
+    "B008HRDOY2"
+   ]
+  ],
+  "B00B1FT9IW": [
+   "id",
+   [
+    "shirt",
+    "B00B1FT9IW"
+   ]
+  ],
+  "B00CDXSP5O": [
+   "similar",
+   [
+    "old_toptee",
+    "B00CDZC2VA"
+   ]
+  ],
+  "B00BNRB4R2": [
+   "id",
+   [
+    "shirt",
+    "B00BNRB4R2"
+   ]
+  ],
+  "B00BY7LUSO": [
+   "id",
+   [
+    "shirt",
+    "B00BY7LUSO"
+   ]
+  ],
+  "B0067ECBDM": [
+   "id",
+   [
+    "shirt",
+    "B0067ECBDM"
+   ]
+  ],
+  "B00CE9JJR0": [
+   "similar",
+   [
+    "old_toptee",
+    "B00BQRRJYQ"
+   ]
+  ],
+  "B00DR4917E": [
+   "file",
+   [
+    "toptee_train",
+    "B00DR49142"
+   ]
+  ],
+  "B001COZVCU": [
+   "id",
+   [
+    "shirt",
+    "B001COZVCU"
+   ]
+  ],
+  "B0045K71QW": [
+   "similar",
+   [
+    "toptee_train",
+    "B005U5Z76W"
+   ]
+  ],
+  "B008Q0VW30": [
+   "id",
+   [
+    "shirt",
+    "B008Q0VW30"
+   ]
+  ],
+  "B00CPRKNNA": [
+   "id",
+   [
+    "shirt",
+    "B00CPRKNNA"
+   ]
+  ],
+  "B003VO2W3K": [
+   "audit_near",
+   [
+    "previous",
+    null
+   ]
+  ],
+  "B00A3F9MS8": [
+   "id",
+   [
+    "shirt",
+    "B00A3F9MS8"
+   ]
+  ],
+  "B000YVKMC6": [
+   "file",
+   [
+    "toptee_train",
+    "B000YVGT46"
+   ]
+  ],
+  "B009PMJMO4": [
+   "file",
+   [
+    "toptee_train",
+    "B007XD5T9Y"
+   ]
+  ],
+  "B0016D7DRI": [
+   "id",
+   [
+    "shirt",
+    "B0016D7DRI"
+   ]
+  ],
+  "B001UKA7O8": [
+   "id",
+   [
+    "shirt",
+    "B001UKA7O8"
+   ]
+  ],
+  "B005GT3Z16": [
+   "similar",
+   [
+    "toptee_train",
+    "B0055FLEVE"
+   ]
+  ],
+  "B009YYYFLI": [
+   "similar",
+   [
+    "old_toptee",
+    "B00EIKS0LE"
+   ]
+  ],
+  "B00DPQPWHM": [
+   "id",
+   [
+    "shirt",
+    "B00DPQPWHM"
+   ]
+  ],
+  "B009I8XDZE": [
+   "similar",
+   [
+    "old_toptee",
+    "B009I8LA5E"
+   ]
+  ],
+  "B0080XP5CM": [
+   "similar",
+   [
+    "old_toptee",
+    "B007J7J3P0"
+   ]
+  ],
+  "B004MC97P6": [
+   "file",
+   [
+    "toptee_train",
+    "B005I66VBS"
+   ]
+  ],
+  "B00EUSPSUA": [
+   "id",
+   [
+    "shirt",
+    "B00EUSPSUA"
+   ]
+  ],
+  "B008HRDOY2": [
+   "id",
+   [
+    "shirt",
+    "B008HRDOY2"
+   ]
+  ],
+  "B00686QH8E": [
+   "id",
+   [
+    "shirt",
+    "B00686QH8E"
+   ]
+  ],
+  "B00EF42IOS": [
+   "similar",
+   [
+    "old_toptee",
+    "B00ENGQM2W"
+   ]
+  ],
+  "B007IW5S8M": [
+   "id",
+   [
+    "shirt",
+    "B007IW5S8M"
+   ]
+  ],
+  "B00FW3T9MK": [
+   "similar",
+   [
+    "old_toptee",
+    "B00DUJU89Q"
+   ]
+  ],
+  "B009ZGP7B2": [
+   "id",
+   [
+    "shirt",
+    "B009ZGP7B2"
+   ]
+  ],
+  "B00AK9I5O4": [
+   "similar",
+   [
+    "toptee_train",
+    "B009UST8VK"
+   ]
+  ],
+  "B001PIQSDY": [
+   "id",
+   [
+    "shirt",
+    "B001PIQSDY"
+   ]
+  ],
+  "B00AW83JLM": [
+   "file",
+   [
+    "toptee_train",
+    "B00AW83K2U"
+   ]
+  ],
+  "B00C2ETIYQ": [
+   "id",
+   [
+    "shirt",
+    "B00C2ETIYQ"
+   ]
+  ],
+  "B0041I3CNO": [
+   "id",
+   [
+    "shirt",
+    "B0041I3CNO"
+   ]
+  ],
+  "B008DSLULE": [
+   "file",
+   [
+    "toptee_train",
+    "B008DSLV5Y"
+   ]
+  ],
+  "B005KT4EGC": [
+   "id",
+   [
+    "shirt",
+    "B005KT4EGC"
+   ]
+  ],
+  "B00FEQ60KY": [
+   "id",
+   [
+    "shirt",
+    "B00FEQ60KY"
+   ]
+  ],
+  "B00CMFMZW2": [
+   "similar",
+   [
+    "toptee_train",
+    "B00CMFH2Z2"
+   ]
+  ],
+  "B00BOZOLHI": [
+   "similar",
+   [
+    "old_toptee",
+    "B004WG7UZQ"
+   ]
+  ],
+  "B00E99TSZG": [
+   "similar",
+   [
+    "toptee_train",
+    "B00FH3O5CY"
+   ]
+  ],
+  "B002ZZ7ZWE": [
+   "file",
+   [
+    "toptee_train",
+    "B002ZZDDF2"
+   ]
+  ],
+  "B000IMYMYU": [
+   "similar",
+   [
+    "old_toptee",
+    "B000IMYMYA"
+   ]
+  ],
+  "B001XWQTJK": [
+   "audit_near",
+   [
+    "previous",
+    null
+   ]
+  ],
+  "B008LV14OG": [
+   "similar",
+   [
+    "old_toptee",
+    "B008LV15H2"
+   ]
+  ],
+  "B000V3A31M": [
+   "id",
+   [
+    "shirt",
+    "B000V3A31M"
+   ]
+  ],
+  "B00CKZ5XIW": [
+   "id",
+   [
+    "shirt",
+    "B00CKZ5XIW"
+   ]
+  ],
+  "B00CD23HAI": [
+   "similar",
+   [
+    "old_toptee",
+    "B00CD23F8W"
+   ]
+  ],
+  "B0060DPJOS": [
+   "similar",
+   [
+    "old_toptee",
+    "B005KMVBW4"
+   ]
+  ],
+  "B00EI4GWNI": [
+   "file",
+   [
+    "toptee_train",
+    "B00EI4GWOC"
+   ]
+  ],
+  "B004KPD8FA": [
+   "id",
+   [
+    "shirt",
+    "B004KPD8FA"
+   ]
+  ],
+  "B003U4T928": [
+   "id",
+   [
+    "shirt",
+    "B003U4T928"
+   ]
+  ],
+  "B002BJCES4": [
+   "similar",
+   [
+    "old_toptee",
+    "B002BJL5XO"
+   ]
+  ],
+  "B00B9DYVZC": [
+   "id",
+   [
+    "shirt",
+    "B00B9DYVZC"
+   ]
+  ],
+  "B0084E7DQS": [
+   "file",
+   [
+    "toptee_train",
+    "B0084E7EE4"
+   ]
+  ],
+  "B009Z3Z71A": [
+   "file",
+   [
+    "toptee_train",
+    "B008TWFHJ0"
+   ]
+  ],
+  "B0083VXXJI": [
+   "audit_near",
+   [
+    "toptee_train",
+    "B0083VXWUS"
+   ]
+  ],
+  "B001KQ3YDS": [
+   "id",
+   [
+    "shirt",
+    "B001KQ3YDS"
+   ]
+  ],
+  "B004G0A73U": [
+   "similar",
+   [
+    "old_toptee",
+    "B004G0A72G"
+   ]
+  ],
+  "B007YVZFYY": [
+   "id",
+   [
+    "shirt",
+    "B007YVZFYY"
+   ]
+  ],
+  "B005HT4N0M": [
+   "id",
+   [
+    "shirt",
+    "B005HT4N0M"
+   ]
+  ],
+  "B0096T97J6": [
+   "id",
+   [
+    "shirt",
+    "B0096T97J6"
+   ]
+  ],
+  "B003IROW6K": [
+   "id",
+   [
+    "shirt",
+    "B003IROW6K"
+   ]
+  ],
+  "B00DTDKFRI": [
+   "file",
+   [
+    "toptee_train",
+    "B00FF3OOCC"
+   ]
+  ],
+  "B009ZYR4HE": [
+   "id",
+   [
+    "shirt",
+    "B009ZYR4HE"
+   ]
+  ],
+  "B008BDD33O": [
+   "similar",
+   [
+    "old_toptee",
+    "B00B8WZEXC"
+   ]
+  ],
+  "B000WK5FXK": [
+   "id",
+   [
+    "shirt",
+    "B000WK5FXK"
+   ]
+  ],
+  "B000REM4EE": [
+   "id",
+   [
+    "shirt",
+    "B000REM4EE"
+   ]
+  ],
+  "B007OOLN0G": [
+   "similar",
+   [
+    "old_toptee",
+    "B00FVZQOKO"
+   ]
+  ],
+  "B000KD60VA": [
+   "id",
+   [
+    "shirt",
+    "B000KD60VA"
+   ]
+  ],
+  "B0062B9DDG": [
+   "similar",
+   [
+    "toptee_train",
+    "B003021UBS"
+   ]
+  ],
+  "B001TSZPM0": [
+   "id",
+   [
+    "shirt",
+    "B001TSZPM0"
+   ]
+  ],
+  "B00B4ZI1K6": [
+   "similar",
+   [
+    "old_toptee",
+    "B00B4ZIMZU"
+   ]
+  ],
+  "B00860XL7A": [
+   "file",
+   [
+    "toptee_train",
+    "B0085U1FNI"
+   ]
+  ],
+  "B00C27HC6E": [
+   "similar",
+   [
+    "toptee_train",
+    "B00C27GQHA"
+   ]
+  ],
+  "B005TF9A6Q": [
+   "similar",
+   [
+    "old_toptee",
+    "B009FR7V9M"
+   ]
+  ],
+  "B003TRKOZW": [
+   "similar",
+   [
+    "old_toptee",
+    "B003MEJ1R4"
+   ]
+  ],
+  "B001G0QZ16": [
+   "id",
+   [
+    "shirt",
+    "B001G0QZ16"
+   ]
+  ],
+  "B008BTAB2E": [
+   "id",
+   [
+    "shirt",
+    "B008BTAB2E"
+   ]
+  ],
+  "B00A5EW4PU": [
+   "similar",
+   [
+    "old_toptee",
+    "B002WXYRVG"
+   ]
+  ],
+  "B006IJTZGC": [
+   "similar",
+   [
+    "old_toptee",
+    "B006DQSSLI"
+   ]
+  ],
+  "B008UYXL90": [
+   "id",
+   [
+    "shirt",
+    "B008UYXL90"
+   ]
+  ],
+  "B00C51HF46": [
+   "id",
+   [
+    "shirt",
+    "B00C51HF46"
+   ]
+  ],
+  "B003DVRWH2": [
+   "id",
+   [
+    "shirt",
+    "B003DVRWH2"
+   ]
+  ],
+  "B00CBSG5F8": [
+   "similar",
+   [
+    "old_toptee",
+    "B001QLCLD6"
+   ]
+  ],
+  "B0089EIT8E": [
+   "id",
+   [
+    "shirt",
+    "B0089EIT8E"
+   ]
+  ],
+  "B000EWIU6A": [
+   "id",
+   [
+    "shirt",
+    "B000EWIU6A"
+   ]
+  ],
+  "B0019VDMWC": [
+   "similar",
+   [
+    "old_toptee",
+    "B001797RB8"
+   ]
+  ],
+  "B001U8K7UO": [
+   "id",
+   [
+    "shirt",
+    "B001U8K7UO"
+   ]
+  ],
+  "B000JI5NY6": [
+   "id",
+   [
+    "shirt",
+    "B000JI5NY6"
+   ]
+  ],
+  "B000V999DY": [
+   "id",
+   [
+    "shirt",
+    "B000V999DY"
+   ]
+  ],
+  "B007W2X68C": [
+   "similar",
+   [
+    "old_toptee",
+    "B007W30D32"
+   ]
+  ],
+  "B00C7AFSIU": [
+   "file",
+   [
+    "toptee_train",
+    "B00AL1QEH6"
+   ]
+  ],
+  "B005RO5WSE": [
+   "similar",
+   [
+    "old_toptee",
+    "B0079EM83M"
+   ]
+  ],
+  "B004I7HKZY": [
+   "similar",
+   [
+    "toptee_train",
+    "B003UVWVZ8"
+   ]
+  ],
+  "B0062SKZYU": [
+   "file",
+   [
+    "toptee_train",
+    "B0062SKZZO"
+   ]
+  ],
+  "B00EZK23LK": [
+   "similar",
+   [
+    "toptee_train",
+    "B008ID8PT4"
+   ]
+  ],
+  "B002F1YSSC": [
+   "similar",
+   [
+    "toptee_train",
+    "B00212WI64"
+   ]
+  ],
+  "B007RG5ERY": [
+   "id",
+   [
+    "shirt",
+    "B007RG5ERY"
+   ]
+  ],
+  "B002T1TCHU": [
+   "similar",
+   [
+    "old_toptee",
+    "B002QDXCJA"
+   ]
+  ],
+  "B008QUZ5P6": [
+   "similar",
+   [
+    "old_toptee",
+    "B008ILTGT4"
+   ]
+  ],
+  "B000QHHX2K": [
+   "id",
+   [
+    "shirt",
+    "B000QHHX2K"
+   ]
+  ],
+  "B002Q0QYZW": [
+   "id",
+   [
+    "shirt",
+    "B002Q0QYZW"
+   ]
+  ],
+  "B009HGXUMS": [
+   "similar",
+   [
+    "toptee_train",
+    "B00CAC66RC"
+   ]
+  ],
+  "B00815U948": [
+   "id",
+   [
+    "shirt",
+    "B00815U948"
+   ]
+  ],
+  "B004VT15CS": [
+   "similar",
+   [
+    "shirt",
+    "B00DE4GBUM"
+   ]
+  ],
+  "B0016KDIHK": [
+   "similar",
+   [
+    "old_toptee",
+    "B001797RB8"
+   ]
+  ],
+  "B000FFUCZI": [
+   "id",
+   [
+    "shirt",
+    "B000FFUCZI"
+   ]
+  ],
+  "B009CHHUSC": [
+   "similar",
+   [
+    "toptee_train",
+    "B009K4ZPJ8"
+   ]
+  ],
+  "B002XA892G": [
+   "similar",
+   [
+    "toptee_train",
+    "B003GLMIZU"
+   ]
+  ],
+  "B005GV6UKM": [
+   "file",
+   [
+    "toptee_train",
+    "B004I74CJ6"
+   ]
+  ],
+  "B005GPKYR8": [
+   "similar",
+   [
+    "old_toptee",
+    "B004I77B4E"
+   ]
+  ],
+  "B007RXW8LW": [
+   "similar",
+   [
+    "toptee_train",
+    "B007XIE5A8"
+   ]
+  ],
+  "B00A6UKL4Y": [
+   "similar",
+   [
+    "toptee_train",
+    "B00C6BOBYC"
+   ]
+  ],
+  "B0069UHHWO": [
+   "similar",
+   [
+    "old_toptee",
+    "B005JTVAPQ"
+   ]
+  ],
+  "B002CIZP3K": [
+   "id",
+   [
+    "shirt",
+    "B002CIZP3K"
+   ]
+  ],
+  "B000KHDKJQ": [
+   "id",
+   [
+    "shirt",
+    "B000KHDKJQ"
+   ]
+  ],
+  "B004UO68ZS": [
+   "similar",
+   [
+    "shirt",
+    "B005FYKZ8I"
+   ]
+  ],
+  "B000FEY0MU": [
+   "similar",
+   [
+    "old_toptee",
+    "B003FOG0EI"
+   ]
+  ],
+  "B001PIPPGU": [
+   "similar",
+   [
+    "old_toptee",
+    "B001PJB6YO"
+   ]
+  ],
+  "B005URKXGO": [
+   "file",
+   [
+    "toptee_train",
+    "B005URJTK0"
+   ]
+  ],
+  "B000T899QO": [
+   "id",
+   [
+    "shirt",
+    "B000T899QO"
+   ]
+  ],
+  "B0089ODZTW": [
+   "similar",
+   [
+    "shirt",
+    "B005MKSBAE"
+   ]
+  ],
+  "B00920OI66": [
+   "similar",
+   [
+    "old_toptee",
+    "B003RW60ES"
+   ]
+  ],
+  "B005TGNVWO": [
+   "similar",
+   [
+    "old_toptee",
+    "B009FR7V9M"
+   ]
+  ],
+  "B0029AIJ2A": [
+   "id",
+   [
+    "shirt",
+    "B0029AIJ2A"
+   ]
+  ],
+  "B008RNI19Y": [
+   "similar",
+   [
+    "old_toptee",
+    "B008RNFZNY"
+   ]
+  ],
+  "B008LV15RM": [
+   "file",
+   [
+    "toptee_train",
+    "B008LV14OG"
+   ]
+  ],
+  "B007QQVE7E": [
+   "id",
+   [
+    "shirt",
+    "B007QQVE7E"
+   ]
+  ],
+  "B005ERXK06": [
+   "id",
+   [
+    "shirt",
+    "B005ERXK06"
+   ]
+  ],
+  "B008435IOI": [
+   "id",
+   [
+    "shirt",
+    "B008435IOI"
+   ]
+  ],
+  "B00B4GFMAW": [
+   "similar",
+   [
+    "toptee_train",
+    "B009YJE82E"
+   ]
+  ],
+  "B008Y2L6SG": [
+   "id",
+   [
+    "shirt",
+    "B008Y2L6SG"
+   ]
+  ],
+  "B00268I880": [
+   "pixel",
+   [
+    "old_toptee",
+    "B0026C3MDM"
+   ]
+  ],
+  "B004NX4JE8": [
+   "similar",
+   [
+    "toptee_train",
+    "B004NW2G62"
+   ]
+  ],
+  "B0042B3438": [
+   "similar",
+   [
+    "old_toptee",
+    "B0017JOPP4"
+   ]
+  ],
+  "B00BCX4MWG": [
+   "id",
+   [
+    "shirt",
+    "B00BCX4MWG"
+   ]
+  ],
+  "B005OCCSCC": [
+   "id",
+   [
+    "shirt",
+    "B005OCCSCC"
+   ]
+  ],
+  "B00GJW5W56": [
+   "similar",
+   [
+    "old_toptee",
+    "B00H2680W0"
+   ]
+  ],
+  "B004UR8L0A": [
+   "file",
+   [
+    "toptee_train",
+    "B004R2HNUM"
+   ]
+  ],
+  "B000ZLY5MS": [
+   "similar",
+   [
+    "old_toptee",
+    "B000X2IRD2"
+   ]
+  ],
+  "B0046OO0AM": [
+   "similar",
+   [
+    "toptee_train",
+    "B005TF49JY"
+   ]
+  ],
+  "B0084E7A48": [
+   "file",
+   [
+    "toptee_train",
+    "B0084E7534"
+   ]
+  ],
+  "B00C7YCQ04": [
+   "id",
+   [
+    "shirt",
+    "B00C7YCQ04"
+   ]
+  ],
+  "B007RU6370": [
+   "id",
+   [
+    "shirt",
+    "B007RU6370"
+   ]
+  ],
+  "B004NE8RWM": [
+   "similar",
+   [
+    "toptee_train",
+    "B0060DO9T4"
+   ]
+  ],
+  "B005S6YGO2": [
+   "id",
+   [
+    "shirt",
+    "B005S6YGO2"
+   ]
+  ],
+  "B004VSE9CM": [
+   "id",
+   [
+    "shirt",
+    "B004VSE9CM"
+   ]
+  ],
+  "B000OGP8TS": [
+   "similar",
+   [
+    "shirt",
+    "B005HYYI2K"
+   ]
+  ],
+  "B006VFL28M": [
+   "file",
+   [
+    "toptee_train",
+    "B006VE9TME"
+   ]
+  ],
+  "B00ADM1UD6": [
+   "file",
+   [
+    "toptee_train",
+    "B00ADM1WVG"
+   ]
+  ],
+  "B00D6W9JMO": [
+   "similar",
+   [
+    "toptee_train",
+    "B00D601L72"
+   ]
+  ],
+  "B004JGK6P0": [
+   "similar",
+   [
+    "old_toptee",
+    "B00CBSGXTQ"
+   ]
+  ],
+  "B000WE81UA": [
+   "similar",
+   [
+    "old_toptee",
+    "B001797RB8"
+   ]
+  ],
+  "B00106YNM4": [
+   "id",
+   [
+    "shirt",
+    "B00106YNM4"
+   ]
+  ],
+  "B008MBKRIE": [
+   "file",
+   [
+    "toptee_train",
+    "B008MBKQHG"
+   ]
+  ],
+  "B0040U6XEI": [
+   "similar",
+   [
+    "shirt",
+    "B003BQRKIK"
+   ]
+  ],
+  "B007315QBC": [
+   "similar",
+   [
+    "old_toptee",
+    "B00FVZQOKO"
+   ]
+  ],
+  "B007311XRI": [
+   "similar",
+   [
+    "old_toptee",
+    "B007312Q06"
+   ]
+  ],
+  "B004JP20B4": [
+   "similar",
+   [
+    "toptee_train",
+    "B003UVWVZ8"
+   ]
+  ],
+  "B001PIU042": [
+   "id",
+   [
+    "shirt",
+    "B001PIU042"
+   ]
+  ],
+  "B00BL5C9FM": [
+   "id",
+   [
+    "shirt",
+    "B00BL5C9FM"
+   ]
+  ],
+  "B004E59ZE4": [
+   "similar",
+   [
+    "toptee_train",
+    "B004EGMEFU"
+   ]
+  ],
+  "B00AY02MNE": [
+   "id",
+   [
+    "shirt",
+    "B00AY02MNE"
+   ]
+  ],
+  "B009IH5M86": [
+   "id",
+   [
+    "shirt",
+    "B009IH5M86"
+   ]
+  ],
+  "B001WSNCB8": [
+   "id",
+   [
+    "shirt",
+    "B001WSNCB8"
+   ]
+  ],
+  "B001BZ2PJM": [
+   "id",
+   [
+    "shirt",
+    "B001BZ2PJM"
+   ]
+  ],
+  "B00A1DHMB6": [
+   "id",
+   [
+    "shirt",
+    "B00A1DHMB6"
+   ]
+  ],
+  "B0046IFV6K": [
+   "id",
+   [
+    "shirt",
+    "B0046IFV6K"
+   ]
+  ],
+  "B005D7NASO": [
+   "similar",
+   [
+    "shirt",
+    "B001AJN89U"
+   ]
+  ],
+  "B00BHBABPU": [
+   "file",
+   [
+    "toptee_train",
+    "B00BHBACM2"
+   ]
+  ],
+  "B0071VYKIO": [
+   "similar",
+   [
+    "old_toptee",
+    "B005R4P71Q"
+   ]
+  ],
+  "B0026357S4": [
+   "file",
+   [
+    "toptee_train",
+    "B0026C8228"
+   ]
+  ],
+  "B006U228L6": [
+   "id",
+   [
+    "shirt",
+    "B006U228L6"
+   ]
+  ],
+  "B009EX1422": [
+   "similar",
+   [
+    "toptee_train",
+    "B009EX0TCS"
+   ]
+  ],
+  "B009S5YA18": [
+   "file",
+   [
+    "toptee_train",
+    "B009S5YA2M"
+   ]
+  ],
+  "B001COZUQ2": [
+   "id",
+   [
+    "shirt",
+    "B001COZUQ2"
+   ]
+  ],
+  "B005OCBLLG": [
+   "id",
+   [
+    "shirt",
+    "B005OCBLLG"
+   ]
+  ],
+  "B001WSIANS": [
+   "id",
+   [
+    "shirt",
+    "B001WSIANS"
+   ]
+  ],
+  "B006IXMLA0": [
+   "id",
+   [
+    "shirt",
+    "B006IXMLA0"
+   ]
+  ],
+  "B004S3CO36": [
+   "file",
+   [
+    "toptee_train",
+    "B0083XHOIW"
+   ]
+  ],
+  "B005DHWXNM": [
+   "similar",
+   [
+    "old_toptee",
+    "B005DHWXF0"
+   ]
+  ],
+  "B003IRS13K": [
+   "id",
+   [
+    "shirt",
+    "B003IRS13K"
+   ]
+  ],
+  "B0083J832W": [
+   "id",
+   [
+    "shirt",
+    "B0083J832W"
+   ]
+  ],
+  "B005X6OG42": [
+   "file",
+   [
+    "toptee_train",
+    "B005X5RAH8"
+   ]
+  ],
+  "B00341S2ZW": [
+   "id",
+   [
+    "shirt",
+    "B00341S2ZW"
+   ]
+  ],
+  "B009IUR8VW": [
+   "similar",
+   [
+    "toptee_train",
+    "B00D8FWM28"
+   ]
+  ],
+  "B008A6MVF8": [
+   "id",
+   [
+    "shirt",
+    "B008A6MVF8"
+   ]
+  ],
+  "B002GKSLYE": [
+   "id",
+   [
+    "shirt",
+    "B002GKSLYE"
+   ]
+  ],
+  "B00B60T7PW": [
+   "similar",
+   [
+    "toptee_train",
+    "B00CA2GVD6"
+   ]
+  ],
+  "B00DRKJ8TY": [
+   "id",
+   [
+    "shirt",
+    "B00DRKJ8TY"
+   ]
+  ],
+  "B005TFCUZY": [
+   "similar",
+   [
+    "old_toptee",
+    "B002LOASP0"
+   ]
+  ],
+  "B00G3NLLME": [
+   "file",
+   [
+    "toptee_train",
+    "B00FN40ZC6"
+   ]
+  ],
+  "B00DCUQA7M": [
+   "id",
+   [
+    "shirt",
+    "B00DCUQA7M"
+   ]
+  ],
+  "B008LV1590": [
+   "file",
+   [
+    "toptee_train",
+    "B008LV14OG"
+   ]
+  ],
+  "B004PIH0HO": [
+   "similar",
+   [
+    "old_toptee",
+    "B00DRLWLLA"
+   ]
+  ],
+  "B002ZUMZAG": [
+   "similar",
+   [
+    "toptee_train",
+    "B002ZULOLC"
+   ]
+  ],
+  "B007OOR6E8": [
+   "similar",
+   [
+    "old_toptee",
+    "B007312Q06"
+   ]
+  ],
+  "B007OON50C": [
+   "similar",
+   [
+    "old_toptee",
+    "B007312Q06"
+   ]
+  ],
+  "B00BHASDME": [
+   "id",
+   [
+    "shirt",
+    "B00BHASDME"
+   ]
+  ],
+  "B00F4AWFBS": [
+   "similar",
+   [
+    "old_toptee",
+    "B00D4AM3S0"
+   ]
+  ],
+  "B007315Z2M": [
+   "similar",
+   [
+    "old_toptee",
+    "B00FVZQOKO"
+   ]
+  ],
+  "B00AUACJBS": [
+   "similar",
+   [
+    "old_toptee",
+    "B009JXOT6A"
+   ]
+  ],
+  "B00CNH9ZRM": [
+   "file",
+   [
+    "toptee_train",
+    "B00CNH9ZRW"
+   ]
+  ],
+  "B00B11ZSHM": [
+   "similar",
+   [
+    "toptee_train",
+    "B00C30V5DQ"
+   ]
+  ],
+  "B0052JSQDC": [
+   "id",
+   [
+    "shirt",
+    "B0052JSQDC"
+   ]
+  ],
+  "B00EIKVAMK": [
+   "similar",
+   [
+    "toptee_train",
+    "B00BMBOSEA"
+   ]
+  ],
+  "B00BT0EQR8": [
+   "id",
+   [
+    "shirt",
+    "B00BT0EQR8"
+   ]
+  ],
+  "B003UXCTG2": [
+   "id",
+   [
+    "shirt",
+    "B003UXCTG2"
+   ]
+  ],
+  "B008RYECDC": [
+   "id",
+   [
+    "shirt",
+    "B008RYECDC"
+   ]
+  ],
+  "B002GUA5P2": [
+   "id",
+   [
+    "shirt",
+    "B002GUA5P2"
+   ]
+  ],
+  "B00F092ZDG": [
+   "similar",
+   [
+    "old_toptee",
+    "B00EKD4LHG"
+   ]
+  ],
+  "B00CBSK55Y": [
+   "similar",
+   [
+    "toptee_train",
+    "B004JGIPKI"
+   ]
+  ],
+  "B008RN9EIQ": [
+   "similar",
+   [
+    "old_toptee",
+    "B008RNFZNY"
+   ]
+  ],
+  "B00B9DV51U": [
+   "similar",
+   [
+    "old_toptee",
+    "B00F44KDMW"
+   ]
+  ],
+  "B002W0W1DK": [
+   "similar",
+   [
+    "old_toptee",
+    "B002M7ZC0M"
+   ]
+  ],
+  "B0055NSFRM": [
+   "id",
+   [
+    "shirt",
+    "B0055NSFRM"
+   ]
+  ],
+  "B00CF425GQ": [
+   "similar",
+   [
+    "toptee_train",
+    "B00CF4C40I"
+   ]
+  ],
+  "B008RNRX52": [
+   "similar",
+   [
+    "old_toptee",
+    "B0060DMFIG"
+   ]
+  ],
+  "B007OOJJ52": [
+   "similar",
+   [
+    "old_toptee",
+    "B00FVZQOKO"
+   ]
+  ],
+  "B001BZANV4": [
+   "id",
+   [
+    "shirt",
+    "B001BZANV4"
+   ]
+  ],
+  "B009LLNXC6": [
+   "file",
+   [
+    "toptee_train",
+    "B009LLOCXA"
+   ]
+  ],
+  "B004JGL3SE": [
+   "similar",
+   [
+    "toptee_train",
+    "B005TF49JY"
+   ]
+  ],
+  "B00AQN6UBY": [
+   "similar",
+   [
+    "toptee_train",
+    "B00C4YWWWO"
+   ]
+  ],
+  "B00FK5F2IU": [
+   "similar",
+   [
+    "toptee_train",
+    "B00EIKGY3K"
+   ]
+  ],
+  "B007OOPH3K": [
+   "similar",
+   [
+    "old_toptee",
+    "B00FVZQOKO"
+   ]
+  ],
+  "B004X9HFXO": [
+   "similar",
+   [
+    "toptee_train",
+    "B00AD1SJRC"
+   ]
+  ],
+  "B0035V78W4": [
+   "file",
+   [
+    "toptee_train",
+    "B0035V78XS"
+   ]
+  ],
+  "B0075SGSYC": [
+   "similar",
+   [
+    "old_toptee",
+    "B0075SGRI4"
+   ]
+  ],
+  "B00CYGSRPI": [
+   "similar",
+   [
+    "old_toptee",
+    "B0050C9BBC"
+   ]
+  ],
+  "B009JG2PE0": [
+   "similar",
+   [
+    "toptee_train",
+    "B009I8XDZE"
+   ]
+  ],
+  "B00CXJN9FY": [
+   "file",
+   [
+    "toptee_train",
+    "B00CXJN9FE"
+   ]
+  ],
+  "B004OWANWA": [
+   "id",
+   [
+    "shirt",
+    "B004OWANWA"
+   ]
+  ],
+  "B00BQL1C86": [
+   "similar",
+   [
+    "toptee_train",
+    "B00EOWQEAK"
+   ]
+  ],
+  "B004DB7JYC": [
+   "id",
+   [
+    "shirt",
+    "B004DB7JYC"
+   ]
+  ],
+  "B000U0PPXC": [
+   "id",
+   [
+    "shirt",
+    "B000U0PPXC"
+   ]
+  ],
+  "B00CEU2T30": [
+   "file",
+   [
+    "toptee_train",
+    "B00CEU2ZIE"
+   ]
+  ],
+  "B00G70U94Y": [
+   "similar",
+   [
+    "toptee_train",
+    "B00G70RGBS"
+   ]
+  ],
+  "B001TT4J3K": [
+   "similar",
+   [
+    "shirt",
+    "B001TSZPM0"
+   ]
+  ],
+  "B008VQBV3U": [
+   "file",
+   [
+    "toptee_train",
+    "B008VQ6M70"
+   ]
+  ],
+  "B0092P22DW": [
+   "similar",
+   [
+    "toptee_train",
+    "B009389UTC"
+   ]
+  ],
+  "B006FCVKI8": [
+   "id",
+   [
+    "shirt",
+    "B006FCVKI8"
+   ]
+  ],
+  "B003DWNDJW": [
+   "file",
+   [
+    "toptee_train",
+    "B003DWL7S6"
+   ]
+  ],
+  "B004NEA69Y": [
+   "similar",
+   [
+    "old_toptee",
+    "B004NEB94U"
+   ]
+  ],
+  "B00A9J9VRA": [
+   "id",
+   [
+    "shirt",
+    "B00A9J9VRA"
+   ]
+  ],
+  "B00B55POB4": [
+   "similar",
+   [
+    "old_toptee",
+    "B00B55PQ1M"
+   ]
+  ],
+  "B0040ZUQ64": [
+   "similar",
+   [
+    "toptee_train",
+    "B00DNCAS7W"
+   ]
+  ],
+  "B004COJPE2": [
+   "similar",
+   [
+    "toptee_train",
+    "B003UVWVZ8"
+   ]
+  ],
+  "B0028QKZ72": [
+   "similar",
+   [
+    "old_toptee",
+    "B003GQY1FK"
+   ]
+  ],
+  "B000VTMXZU": [
+   "id",
+   [
+    "shirt",
+    "B000VTMXZU"
+   ]
+  ],
+  "B00C6ADKH2": [
+   "similar",
+   [
+    "old_toptee",
+    "B00CIB44RY"
+   ]
+  ],
+  "B00AVXY62E": [
+   "id",
+   [
+    "shirt",
+    "B00AVXY62E"
+   ]
+  ],
+  "B0013ET65W": [
+   "id",
+   [
+    "shirt",
+    "B0013ET65W"
+   ]
+  ],
+  "B00CB321KQ": [
+   "id",
+   [
+    "shirt",
+    "B00CB321KQ"
+   ]
+  ],
+  "B007W4VCRW": [
+   "file",
+   [
+    "toptee_train",
+    "B007W2HE7G"
+   ]
+  ],
+  "B008C56QJ4": [
+   "similar",
+   [
+    "old_toptee",
+    "B00DLYL2ZO"
+   ]
+  ],
+  "B00ADM1W0M": [
+   "file",
+   [
+    "toptee_train",
+    "B00ADM1WVG"
+   ]
+  ],
+  "B003E309LU": [
+   "file",
+   [
+    "toptee_train",
+    "B003E33W9G"
+   ]
+  ],
+  "B00355BQO6": [
+   "id",
+   [
+    "shirt",
+    "B00355BQO6"
+   ]
+  ],
+  "B009ZYNH84": [
+   "id",
+   [
+    "shirt",
+    "B009ZYNH84"
+   ]
+  ],
+  "B006UJFF0K": [
+   "id",
+   [
+    "shirt",
+    "B006UJFF0K"
+   ]
+  ],
+  "B00AF3SX3S": [
+   "similar",
+   [
+    "toptee_train",
+    "B00CHZL20S"
+   ]
+  ],
+  "B006GK9PJU": [
+   "similar",
+   [
+    "old_toptee",
+    "B006J4H356"
+   ]
+  ],
+  "B00F8OH2JA": [
+   "similar",
+   [
+    "toptee_train",
+    "B00EWI72IE"
+   ]
+  ],
+  "B007O0WTU8": [
+   "similar",
+   [
+    "toptee_train",
+    "B0074AWK4S"
+   ]
+  ],
+  "B005THKMAM": [
+   "similar",
+   [
+    "toptee_train",
+    "B00CBRY71I"
+   ]
+  ],
+  "B003PNZ1NU": [
+   "similar",
+   [
+    "toptee_train",
+    "B003QAC7XY"
+   ]
+  ],
+  "B000S95DGO": [
+   "file",
+   [
+    "toptee_train",
+    "B000S942Z2"
+   ]
+  ],
+  "B003C1BUXA": [
+   "similar",
+   [
+    "old_toptee",
+    "B003C1IOI4"
+   ]
+  ],
+  "B00BWUD43W": [
+   "id",
+   [
+    "shirt",
+    "B00BWUD43W"
+   ]
+  ],
+  "B0026T5LDY": [
+   "id",
+   [
+    "shirt",
+    "B0026T5LDY"
+   ]
+  ],
+  "B007W6ENEO": [
+   "file",
+   [
+    "toptee_train",
+    "B007LAD57W"
+   ]
+  ],
+  "B00ACL9LA2": [
+   "id",
+   [
+    "shirt",
+    "B00ACL9LA2"
+   ]
+  ],
+  "B002I00AE6": [
+   "id",
+   [
+    "shirt",
+    "B002I00AE6"
+   ]
+  ],
+  "B00ACGWZ64": [
+   "similar",
+   [
+    "shirt",
+    "B000V35QWS"
+   ]
+  ],
+  "B005DA2FLY": [
+   "similar",
+   [
+    "old_toptee",
+    "B005DA4Q2K"
+   ]
+  ],
+  "B001PJ0NT8": [
+   "id",
+   [
+    "shirt",
+    "B001PJ0NT8"
+   ]
+  ],
+  "B00BWUM21C": [
+   "similar",
+   [
+    "old_toptee",
+    "B00BMVOCM8"
+   ]
+  ],
+  "B007RU8A5I": [
+   "id",
+   [
+    "shirt",
+    "B007RU8A5I"
+   ]
+  ],
+  "B0083S18LQ": [
+   "file",
+   [
+    "toptee_train",
+    "B007TGJO7S"
+   ]
+  ],
+  "B005HT05RC": [
+   "similar",
+   [
+    "old_toptee",
+    "B005HTENIO"
+   ]
+  ],
+  "B000EOWTJW": [
+   "id",
+   [
+    "shirt",
+    "B000EOWTJW"
+   ]
+  ],
+  "B006MHUHC6": [
+   "similar",
+   [
+    "old_toptee",
+    "B006MHUHM6"
+   ]
+  ],
+  "B005THL0V2": [
+   "similar",
+   [
+    "old_toptee",
+    "B009FR7V9M"
+   ]
+  ],
+  "B00A8CGXS8": [
+   "similar",
+   [
+    "old_toptee",
+    "B00A7T0LBC"
+   ]
+  ],
+  "B00DOL44JK": [
+   "id",
+   [
+    "shirt",
+    "B00DOL44JK"
+   ]
+  ],
+  "B00BD2XFGK": [
+   "id",
+   [
+    "shirt",
+    "B00BD2XFGK"
+   ]
+  ],
+  "B00C5R5MO0": [
+   "similar",
+   [
+    "old_toptee",
+    "B00EIMSX14"
+   ]
+  ],
+  "B006U228I4": [
+   "file",
+   [
+    "toptee_train",
+    "B006U228V6"
+   ]
+  ],
+  "B00C9RNVYE": [
+   "similar",
+   [
+    "toptee_train",
+    "B00C27GQHA"
+   ]
+  ],
+  "B008JCFMM2": [
+   "file",
+   [
+    "toptee_train",
+    "B008JCFVMI"
+   ]
+  ],
+  "B009L80DJU": [
+   "similar",
+   [
+    "toptee_train",
+    "B00BWTSJNI"
+   ]
+  ],
+  "B008YDEIGW": [
+   "similar",
+   [
+    "old_toptee",
+    "B008YDK852"
+   ]
+  ],
+  "B00FGXW0FY": [
+   "similar",
+   [
+    "toptee_train",
+    "B00EIHRY4G"
+   ]
+  ],
+  "B007WACWV6": [
+   "similar",
+   [
+    "toptee_train",
+    "B007WACX3I"
+   ]
+  ],
+  "B0092U1Q5W": [
+   "id",
+   [
+    "shirt",
+    "B0092U1Q5W"
+   ]
+  ],
+  "B00E4PLCV8": [
+   "id",
+   [
+    "shirt",
+    "B00E4PLCV8"
+   ]
+  ],
+  "B005DFUOEY": [
+   "id",
+   [
+    "shirt",
+    "B005DFUOEY"
+   ]
+  ],
+  "B00CM9K4GW": [
+   "similar",
+   [
+    "toptee_train",
+    "B00BHASFYU"
+   ]
+  ],
+  "B00A1W3NB0": [
+   "id",
+   [
+    "shirt",
+    "B00A1W3NB0"
+   ]
+  ],
+  "B007Y3CJMI": [
+   "file",
+   [
+    "toptee_train",
+    "B007W50XF8"
+   ]
+  ],
+  "B008DAVRQU": [
+   "similar",
+   [
+    "old_toptee",
+    "B00DLYL2ZO"
+   ]
+  ],
+  "B003QP8D14": [
+   "similar",
+   [
+    "toptee_train",
+    "B003QOUXGS"
+   ]
+  ],
+  "B000ID2PZ2": [
+   "id",
+   [
+    "shirt",
+    "B000ID2PZ2"
+   ]
+  ],
+  "B0077DGXK4": [
+   "audit_near",
+   [
+    "toptee_train",
+    "B004BAT30S"
+   ]
+  ],
+  "B001S2HKS4": [
+   "id",
+   [
+    "shirt",
+    "B001S2HKS4"
+   ]
+  ],
+  "B006H6WOR8": [
+   "similar",
+   [
+    "old_toptee",
+    "B006H6WNQ0"
+   ]
+  ],
+  "B00C3LTE06": [
+   "similar",
+   [
+    "toptee_train",
+    "B00BWTSJNI"
+   ]
+  ],
+  "B00C676JSC": [
+   "similar",
+   [
+    "old_toptee",
+    "B00C65T562"
+   ]
+  ],
+  "B000JR9H3U": [
+   "file",
+   [
+    "toptee_train",
+    "B000JR8TK2"
+   ]
+  ],
+  "B007UE17RY": [
+   "id",
+   [
+    "shirt",
+    "B007UE17RY"
+   ]
+  ],
+  "B005COZ6C6": [
+   "similar",
+   [
+    "toptee_train",
+    "B005COZ5FE"
+   ]
+  ],
+  "B00EDM5YFM": [
+   "similar",
+   [
+    "old_toptee",
+    "B00ENGQM2W"
+   ]
+  ],
+  "B004ZSHZ42": [
+   "id",
+   [
+    "shirt",
+    "B004ZSHZ42"
+   ]
+  ],
+  "B000VYQY0A": [
+   "id",
+   [
+    "shirt",
+    "B000VYQY0A"
+   ]
+  ],
+  "B009B62UIY": [
+   "id",
+   [
+    "shirt",
+    "B009B62UIY"
+   ]
+  ],
+  "B002WOSLVM": [
+   "id",
+   [
+    "shirt",
+    "B002WOSLVM"
+   ]
+  ],
+  "B00CKS6AAO": [
+   "similar",
+   [
+    "old_toptee",
+    "B00F44KDMW"
+   ]
+  ],
+  "B003D1VYLW": [
+   "similar",
+   [
+    "toptee_train",
+    "B00BEZNNV8"
+   ]
+  ],
+  "B00A6X0XEO": [
+   "similar",
+   [
+    "toptee_train",
+    "B009V859IU"
+   ]
+  ],
+  "B004E78N7W": [
+   "similar",
+   [
+    "old_toptee",
+    "B004E6HOE6"
+   ]
+  ],
+  "B00DB0QVOK": [
+   "similar",
+   [
+    "toptee_train",
+    "B00D01OPO8"
+   ]
+  ],
+  "B00AFJA89O": [
+   "id",
+   [
+    "shirt",
+    "B00AFJA89O"
+   ]
+  ],
+  "B004NE6K1W": [
+   "similar",
+   [
+    "old_toptee",
+    "B008RNFZNY"
+   ]
+  ],
+  "B009EWJWUY": [
+   "similar",
+   [
+    "old_toptee",
+    "B009EH6UAY"
+   ]
+  ],
+  "B000S8Y834": [
+   "id",
+   [
+    "shirt",
+    "B000S8Y834"
+   ]
+  ],
+  "B00DR4912Y": [
+   "file",
+   [
+    "toptee_train",
+    "B00DR49142"
+   ]
+  ],
+  "B003HLLXIW": [
+   "id",
+   [
+    "shirt",
+    "B003HLLXIW"
+   ]
+  ],
+  "B00G70SWIE": [
+   "similar",
+   [
+    "toptee_train",
+    "B00G70RGBS"
+   ]
+  ],
+  "B008YYB300": [
+   "file",
+   [
+    "toptee_train",
+    "B008YYBSE6"
+   ]
+  ],
+  "B004U42Y2O": [
+   "file",
+   [
+    "toptee_train",
+    "B00CX3EO7W"
+   ]
+  ],
+  "B000EOWT92": [
+   "id",
+   [
+    "shirt",
+    "B000EOWT92"
+   ]
+  ],
+  "B0012YEDJC": [
+   "id",
+   [
+    "shirt",
+    "B0012YEDJC"
+   ]
+  ],
+  "B0061RXQ0M": [
+   "similar",
+   [
+    "shirt",
+    "B0061S0348"
+   ]
+  ],
+  "B00CMVQLL2": [
+   "id",
+   [
+    "shirt",
+    "B00CMVQLL2"
+   ]
+  ],
+  "B007BKDY1O": [
+   "similar",
+   [
+    "old_toptee",
+    "B007BKDWC0"
+   ]
+  ],
+  "B002SQQ7L0": [
+   "id",
+   [
+    "shirt",
+    "B002SQQ7L0"
+   ]
+  ],
+  "B000V2PEJ4": [
+   "id",
+   [
+    "shirt",
+    "B000V2PEJ4"
+   ]
+  ],
+  "B007ZTOU32": [
+   "id",
+   [
+    "shirt",
+    "B007ZTOU32"
+   ]
+  ],
+  "B00BOWX3B6": [
+   "similar",
+   [
+    "old_toptee",
+    "B009IT35FQ"
+   ]
+  ],
+  "B001E6GK8K": [
+   "id",
+   [
+    "shirt",
+    "B001E6GK8K"
+   ]
+  ],
+  "B002IEXJ7M": [
+   "similar",
+   [
+    "shirt",
+    "B005TF42KA"
+   ]
+  ],
+  "B000Y1MWEC": [
+   "id",
+   [
+    "shirt",
+    "B000Y1MWEC"
+   ]
+  ],
+  "B00DYA60LQ": [
+   "id",
+   [
+    "shirt",
+    "B00DYA60LQ"
+   ]
+  ],
+  "B00FH1GODO": [
+   "similar",
+   [
+    "toptee_train",
+    "B009UST8VK"
+   ]
+  ],
+  "B002QH4BLO": [
+   "id",
+   [
+    "shirt",
+    "B002QH4BLO"
+   ]
+  ],
+  "B0001TOS62": [
+   "id",
+   [
+    "shirt",
+    "B0001TOS62"
+   ]
+  ],
+  "B009LQ0L08": [
+   "similar",
+   [
+    "toptee_train",
+    "B004S3CB98"
+   ]
+  ],
+  "B00BM27X46": [
+   "similar",
+   [
+    "old_toptee",
+    "B007WAFZTW"
+   ]
+  ],
+  "B007ZPXKI2": [
+   "file",
+   [
+    "toptee_train",
+    "B007Y3CK2W"
+   ]
+  ],
+  "B00BNTLDK8": [
+   "file",
+   [
+    "toptee_train",
+    "B00BNTLDOO"
+   ]
+  ],
+  "B003CMQITA": [
+   "id",
+   [
+    "shirt",
+    "B003CMQITA"
+   ]
+  ],
+  "B007P5IIL6": [
+   "similar",
+   [
+    "old_toptee",
+    "B007P5IGC2"
+   ]
+  ],
+  "B008HRDWQC": [
+   "similar",
+   [
+    "old_toptee",
+    "B006JBOMRQ"
+   ]
+  ],
+  "B000S2V0YA": [
+   "id",
+   [
+    "shirt",
+    "B000S2V0YA"
+   ]
+  ],
+  "B000KD22G2": [
+   "id",
+   [
+    "shirt",
+    "B000KD22G2"
+   ]
+  ],
+  "B0078F2H8I": [
+   "similar",
+   [
+    "old_toptee",
+    "B007GYHTF2"
+   ]
+  ],
+  "B00DYA9R5M": [
+   "id",
+   [
+    "shirt",
+    "B00DYA9R5M"
+   ]
+  ],
+  "B007CFBMJE": [
+   "similar",
+   [
+    "old_toptee",
+    "B005ZH31YA"
+   ]
+  ],
+  "B00DH8E2F6": [
+   "id",
+   [
+    "shirt",
+    "B00DH8E2F6"
+   ]
+  ],
+  "B004RZ5FBI": [
+   "similar",
+   [
+    "toptee_train",
+    "B004E7Z1GI"
+   ]
+  ],
+  "B001QLCLK4": [
+   "similar",
+   [
+    "old_toptee",
+    "B001QLCLD6"
+   ]
+  ],
+  "B00F3KMWX0": [
+   "id",
+   [
+    "shirt",
+    "B00F3KMWX0"
+   ]
+  ],
+  "B008QQGXVA": [
+   "similar",
+   [
+    "toptee_train",
+    "B00B1GLKUG"
+   ]
+  ],
+  "B00BSJHY2E": [
+   "id",
+   [
+    "shirt",
+    "B00BSJHY2E"
+   ]
+  ],
+  "B00C6EU4I6": [
+   "id",
+   [
+    "shirt",
+    "B00C6EU4I6"
+   ]
+  ],
+  "B00CM9K368": [
+   "file",
+   [
+    "toptee_train",
+    "B00CM9K0OS"
+   ]
+  ],
+  "B00AL1QEV2": [
+   "file",
+   [
+    "toptee_train",
+    "B00AL1QEH6"
+   ]
+  ],
+  "B00AAJ67QW": [
+   "id",
+   [
+    "shirt",
+    "B00AAJ67QW"
+   ]
+  ],
+  "B00ESQL9BG": [
+   "similar",
+   [
+    "old_toptee",
+    "B00B71E0SE"
+   ]
+  ],
+  "B00E9KI4K0": [
+   "id",
+   [
+    "shirt",
+    "B00E9KI4K0"
+   ]
+  ],
+  "B003YLNALS": [
+   "similar",
+   [
+    "old_toptee",
+    "B003RW60ES"
+   ]
+  ],
+  "B003XS78ZG": [
+   "id",
+   [
+    "shirt",
+    "B003XS78ZG"
+   ]
+  ],
+  "B00A3N1OD6": [
+   "similar",
+   [
+    "toptee_train",
+    "B00A6WEYT0"
+   ]
+  ],
+  "B0063L8J4E": [
+   "similar",
+   [
+    "old_toptee",
+    "B0061QIMZM"
+   ]
+  ],
+  "B007TRAE4O": [
+   "id",
+   [
+    "shirt",
+    "B007TRAE4O"
+   ]
+  ],
+  "B0078U8IXG": [
+   "id",
+   [
+    "shirt",
+    "B0078U8IXG"
+   ]
+  ],
+  "B00CDWSFK0": [
+   "similar",
+   [
+    "toptee_train",
+    "B00FN39PFK"
+   ]
+  ],
+  "B00AUFFQEA": [
+   "similar",
+   [
+    "toptee_train",
+    "B00D91LDPI"
+   ]
+  ],
+  "B007Z8W47C": [
+   "id",
+   [
+    "shirt",
+    "B007Z8W47C"
+   ]
+  ],
+  "B001CANRG6": [
+   "similar",
+   [
+    "old_toptee",
+    "B001CALC2W"
+   ]
+  ],
+  "B00ABEGL7Q": [
+   "id",
+   [
+    "shirt",
+    "B00ABEGL7Q"
+   ]
+  ],
+  "B009ZCHYN0": [
+   "similar",
+   [
+    "toptee_train",
+    "B009YJE82E"
+   ]
+  ],
+  "B008LV1ATU": [
+   "file",
+   [
+    "toptee_train",
+    "B008LV1A90"
+   ]
+  ],
+  "B00EUSQSTU": [
+   "similar",
+   [
+    "shirt",
+    "B00EUSPSUA"
+   ]
+  ],
+  "B007XPCONG": [
+   "file",
+   [
+    "toptee_train",
+    "B006VES0CE"
+   ]
+  ],
+  "B00A7L6XYE": [
+   "similar",
+   [
+    "old_toptee",
+    "B00BUE7DHS"
+   ]
+  ],
+  "B009EAQA9M": [
+   "similar",
+   [
+    "toptee_train",
+    "B0087Q624M"
+   ]
+  ],
+  "B000IMYMYK": [
+   "file",
+   [
+    "toptee_train",
+    "B000IMYMYU"
+   ]
+  ],
+  "B000LMWILG": [
+   "similar",
+   [
+    "toptee_train",
+    "B00BMBIRZQ"
+   ]
+  ],
+  "B000EOZ3BS": [
+   "similar",
+   [
+    "toptee_train",
+    "B000EP32ZG"
+   ]
+  ],
+  "B00B35QWEY": [
+   "similar",
+   [
+    "toptee_train",
+    "B00B330F4E"
+   ]
+  ],
+  "B007R4WE6A": [
+   "similar",
+   [
+    "shirt",
+    "B00D7JTJ44"
+   ]
+  ],
+  "B00BES8UJ0": [
+   "id",
+   [
+    "shirt",
+    "B00BES8UJ0"
+   ]
+  ],
+  "B00B2R4WRM": [
+   "similar",
+   [
+    "toptee_train",
+    "B00BD2EYVU"
+   ]
+  ],
+  "B0060DN98Q": [
+   "similar",
+   [
+    "toptee_train",
+    "B0060DO9T4"
+   ]
+  ],
+  "B001S9F7WS": [
+   "id",
+   [
+    "shirt",
+    "B001S9F7WS"
+   ]
+  ],
+  "B0015N1DYI": [
+   "id",
+   [
+    "shirt",
+    "B0015N1DYI"
+   ]
+  ],
+  "B000GRA0YS": [
+   "id",
+   [
+    "shirt",
+    "B000GRA0YS"
+   ]
+  ],
+  "B00AMLCL2C": [
+   "similar",
+   [
+    "toptee_train",
+    "B00CJHM6XQ"
+   ]
+  ],
+  "B0089R0HT0": [
+   "similar",
+   [
+    "old_toptee",
+    "B00DLYL2ZO"
+   ]
+  ],
+  "B00AYYLCT0": [
+   "id",
+   [
+    "shirt",
+    "B00AYYLCT0"
+   ]
+  ],
+  "B00BHASE5A": [
+   "file",
+   [
+    "toptee_train",
+    "B00BHASDX8"
+   ]
+  ],
+  "B005J1NWDM": [
+   "file",
+   [
+    "toptee_train",
+    "B004P7SAXI"
+   ]
+  ],
+  "B009ZYZ30O": [
+   "similar",
+   [
+    "shirt",
+    "B008Y2L6SG"
+   ]
+  ],
+  "B0013A8TZE": [
+   "similar",
+   [
+    "toptee_train",
+    "B000VFBLNE"
+   ]
+  ],
+  "B005XO5K3U": [
+   "id",
+   [
+    "shirt",
+    "B005XO5K3U"
+   ]
+  ],
+  "B005840Y8Q": [
+   "similar",
+   [
+    "old_toptee",
+    "B00C0X5BCM"
+   ]
+  ],
+  "B002UVCFRI": [
+   "id",
+   [
+    "shirt",
+    "B002UVCFRI"
+   ]
+  ],
+  "B004BANZAC": [
+   "similar",
+   [
+    "toptee_train",
+    "B004BAZSZC"
+   ]
+  ],
+  "B00773L1FQ": [
+   "similar",
+   [
+    "toptee_train",
+    "B009ZYWNL6"
+   ]
+  ],
+  "B0001TP9FG": [
+   "id",
+   [
+    "shirt",
+    "B0001TP9FG"
+   ]
+  ],
+  "B007T8HSCY": [
+   "similar",
+   [
+    "old_toptee",
+    "B0045K712G"
+   ]
+  ],
+  "B0067EEG6W": [
+   "similar",
+   [
+    "old_toptee",
+    "B0067EYQJO"
+   ]
+  ],
+  "B004QDCRZS": [
+   "id",
+   [
+    "shirt",
+    "B004QDCRZS"
+   ]
+  ],
+  "B004NE93NO": [
+   "similar",
+   [
+    "old_toptee",
+    "B005KMVBW4"
+   ]
+  ],
+  "B00FW3J9BQ": [
+   "id",
+   [
+    "shirt",
+    "B00FW3J9BQ"
+   ]
+  ],
+  "B00A7L796U": [
+   "similar",
+   [
+    "old_toptee",
+    "B00BUE7DHS"
+   ]
+  ],
+  "B003RZVXA6": [
+   "id",
+   [
+    "shirt",
+    "B003RZVXA6"
+   ]
+  ],
+  "B00E679M5M": [
+   "similar",
+   [
+    "toptee_train",
+    "B00FDSU1QM"
+   ]
+  ],
+  "B00CWJ7L6I": [
+   "similar",
+   [
+    "old_toptee",
+    "B004WG7UZQ"
+   ]
+  ],
+  "B0084OPP72": [
+   "id",
+   [
+    "shirt",
+    "B0084OPP72"
+   ]
+  ],
+  "B007TBFEPE": [
+   "similar",
+   [
+    "toptee_train",
+    "B005M5LGS8"
+   ]
+  ],
+  "B001UTXAUC": [
+   "id",
+   [
+    "shirt",
+    "B001UTXAUC"
+   ]
+  ],
+  "B001BZ6ILS": [
+   "id",
+   [
+    "shirt",
+    "B001BZ6ILS"
+   ]
+  ],
+  "B009FR7V8I": [
+   "similar",
+   [
+    "old_toptee",
+    "B001QLCLD6"
+   ]
+  ],
+  "B00CTPTNKW": [
+   "id",
+   [
+    "shirt",
+    "B00CTPTNKW"
+   ]
+  ],
+  "B0061QIMIO": [
+   "similar",
+   [
+    "old_toptee",
+    "B0061QIMZM"
+   ]
+  ],
+  "B00CRMP2YS": [
+   "id",
+   [
+    "shirt",
+    "B00CRMP2YS"
+   ]
+  ],
+  "B009FV848U": [
+   "similar",
+   [
+    "old_toptee",
+    "B009FV9I08"
+   ]
+  ],
+  "B0076FQND0": [
+   "file",
+   [
+    "toptee_train",
+    "B005RO5VQC"
+   ]
+  ],
+  "B00BZ3IDAK": [
+   "id",
+   [
+    "shirt",
+    "B00BZ3IDAK"
+   ]
+  ],
+  "B005NWFEME": [
+   "similar",
+   [
+    "toptee_train",
+    "B000R0HJ9S"
+   ]
+  ],
+  "B006GBQMT0": [
+   "id",
+   [
+    "shirt",
+    "B006GBQMT0"
+   ]
+  ],
+  "B00AL1QEF8": [
+   "file",
+   [
+    "toptee_train",
+    "B00AL1QEH6"
+   ]
+  ],
+  "B009ZGQ6SU": [
+   "similar",
+   [
+    "old_toptee",
+    "B0071BOHGO"
+   ]
+  ],
+  "B004BACH9M": [
+   "similar",
+   [
+    "toptee_train",
+    "B0027EPNJA"
+   ]
+  ],
+  "B007315T5K": [
+   "similar",
+   [
+    "old_toptee",
+    "B00FVZQOKO"
+   ]
+  ],
+  "B009KNIZM8": [
+   "audit_near",
+   [
+    "previous",
+    null
+   ]
+  ],
+  "B00E3T0B3U": [
+   "id",
+   [
+    "shirt",
+    "B00E3T0B3U"
+   ]
+  ],
+  "B001C4DAEQ": [
+   "similar",
+   [
+    "old_toptee",
+    "B005S6XUUS"
+   ]
+  ],
+  "B00C2YUD4K": [
+   "similar",
+   [
+    "old_toptee",
+    "B00CBNKJZK"
+   ]
+  ],
+  "B009224TX6": [
+   "similar",
+   [
+    "old_toptee",
+    "B003RW60ES"
+   ]
+  ],
+  "B0070W0TRA": [
+   "file",
+   [
+    "toptee_train",
+    "B0070VYID2"
+   ]
+  ],
+  "B006R6SEAY": [
+   "similar",
+   [
+    "old_toptee",
+    "B006T79D6A"
+   ]
+  ],
+  "B007J7J4V8": [
+   "file",
+   [
+    "toptee_train",
+    "B007J7J4B8"
+   ]
+  ],
+  "B00BYUIYB2": [
+   "id",
+   [
+    "shirt",
+    "B00BYUIYB2"
+   ]
+  ],
+  "B007563072": [
+   "similar",
+   [
+    "old_toptee",
+    "B0075623M0"
+   ]
+  ],
+  "B006LWGZGO": [
+   "file",
+   [
+    "toptee_train",
+    "B005R4A1O4"
+   ]
+  ],
+  "B00DPQ8FX0": [
+   "id",
+   [
+    "shirt",
+    "B00DPQ8FX0"
+   ]
+  ],
+  "B000JTEMW4": [
+   "file",
+   [
+    "toptee_train",
+    "B000JTCQ6S"
+   ]
+  ],
+  "B00CWGKTLK": [
+   "id",
+   [
+    "shirt",
+    "B00CWGKTLK"
+   ]
+  ],
+  "B007OOV2KC": [
+   "similar",
+   [
+    "old_toptee",
+    "B00FVZQOKO"
+   ]
+  ],
+  "B0051VMI3K": [
+   "id",
+   [
+    "shirt",
+    "B0051VMI3K"
+   ]
+  ],
+  "B002LOGJR6": [
+   "similar",
+   [
+    "old_toptee",
+    "B001QLCLD6"
+   ]
+  ],
+  "B00ATNEN2E": [
+   "file",
+   [
+    "toptee_train",
+    "B00ATNEMZW"
+   ]
+  ],
+  "B001PIMZ3Q": [
+   "similar",
+   [
+    "old_toptee",
+    "B001PJB6YO"
+   ]
+  ],
+  "B0036YXS3S": [
+   "id",
+   [
+    "shirt",
+    "B0036YXS3S"
+   ]
+  ],
+  "B0013V9Z1A": [
+   "id",
+   [
+    "shirt",
+    "B0013V9Z1A"
+   ]
+  ],
+  "B007Y7NUUO": [
+   "similar",
+   [
+    "toptee_train",
+    "B00821J0UA"
+   ]
+  ],
+  "B003IRDAPO": [
+   "similar",
+   [
+    "toptee_train",
+    "B004BACH9M"
+   ]
+  ],
+  "B0097EFHUI": [
+   "similar",
+   [
+    "toptee_train",
+    "B007OXSCBK"
+   ]
+  ],
+  "B001PJ9S1M": [
+   "similar",
+   [
+    "old_toptee",
+    "B001PIUPZ6"
+   ]
+  ],
+  "B009ESDWCM": [
+   "file",
+   [
+    "toptee_train",
+    "B009ESEK2S"
+   ]
+  ],
+  "B003O9Y4YW": [
+   "file",
+   [
+    "toptee_train",
+    "B003OA04WM"
+   ]
+  ],
+  "B00778BQPQ": [
+   "similar",
+   [
+    "old_toptee",
+    "B00778BPZ2"
+   ]
+  ],
+  "B003IRMJYW": [
+   "id",
+   [
+    "shirt",
+    "B003IRMJYW"
+   ]
+  ],
+  "B004JGECWS": [
+   "similar",
+   [
+    "toptee_train",
+    "B004JHK20S"
+   ]
+  ],
+  "B001E6EI02": [
+   "similar",
+   [
+    "old_toptee",
+    "B005S6Y76O"
+   ]
+  ],
+  "B00730PA1E": [
+   "similar",
+   [
+    "toptee_train",
+    "B00FBUCWA0"
+   ]
+  ],
+  "B002U1Y23I": [
+   "similar",
+   [
+    "toptee_train",
+    "B004F8G22S"
+   ]
+  ],
+  "B00BWTWUQK": [
+   "similar",
+   [
+    "toptee_train",
+    "B00C6ADKH2"
+   ]
+  ],
+  "B009Q7WOW0": [
+   "similar",
+   [
+    "old_toptee",
+    "B002QDXCJA"
+   ]
+  ],
+  "B00B25ZPFM": [
+   "similar",
+   [
+    "toptee_train",
+    "B00D8FWM28"
+   ]
+  ],
+  "B007XFLTDM": [
+   "similar",
+   [
+    "toptee_train",
+    "B00DUBO74G"
+   ]
+  ],
+  "B008JCFS9E": [
+   "similar",
+   [
+    "old_toptee",
+    "B008JCFX3A"
+   ]
+  ],
+  "B002ODAP92": [
+   "similar",
+   [
+    "toptee_train",
+    "B001QLCCGC"
+   ]
+  ],
+  "B007Z8THKY": [
+   "id",
+   [
+    "shirt",
+    "B007Z8THKY"
+   ]
+  ],
+  "B00CBS8A60": [
+   "similar",
+   [
+    "old_toptee",
+    "B001QLCLD6"
+   ]
+  ],
+  "B008DEXCL4": [
+   "similar",
+   [
+    "old_toptee",
+    "B00BPNZ3ZI"
+   ]
+  ],
+  "B00ATNEN1K": [
+   "file",
+   [
+    "toptee_train",
+    "B00ATNEMZW"
+   ]
+  ],
+  "B007WADAW6": [
+   "similar",
+   [
+    "old_toptee",
+    "B009COQWKC"
+   ]
+  ],
+  "B006JFVNLA": [
+   "similar",
+   [
+    "old_toptee",
+    "B006JFW0L2"
+   ]
+  ],
+  "B002MRTH4E": [
+   "similar",
+   [
+    "old_toptee",
+    "B002QDXCJA"
+   ]
+  ],
+  "B008T44DM0": [
+   "similar",
+   [
+    "old_toptee",
+    "B008T44C8U"
+   ]
+  ],
+  "B00A91CXQY": [
+   "similar",
+   [
+    "toptee_train",
+    "B007OXSCBK"
+   ]
+  ],
+  "B0060DNLXO": [
+   "similar",
+   [
+    "old_toptee",
+    "B004NEB94U"
+   ]
+  ],
+  "B00ADM51J0": [
+   "similar",
+   [
+    "toptee_train",
+    "B005MKGAAM"
+   ]
+  ],
+  "B0089CDEBI": [
+   "id",
+   [
+    "shirt",
+    "B0089CDEBI"
+   ]
+  ],
+  "B00AAJ687U": [
+   "id",
+   [
+    "shirt",
+    "B00AAJ687U"
+   ]
+  ],
+  "B002M3GHTQ": [
+   "similar",
+   [
+    "old_toptee",
+    "B002M3914O"
+   ]
+  ],
+  "B00BLZGHU0": [
+   "file",
+   [
+    "toptee_train",
+    "B00BLZGGRY"
+   ]
+  ],
+  "B005YV09RY": [
+   "id",
+   [
+    "shirt",
+    "B005YV09RY"
+   ]
+  ],
+  "B00BMME2BS": [
+   "similar",
+   [
+    "toptee_train",
+    "B00APCYEQY"
+   ]
+  ],
+  "B0067EWIK8": [
+   "id",
+   [
+    "shirt",
+    "B0067EWIK8"
+   ]
+  ],
+  "B001CEVAEI": [
+   "file",
+   [
+    "toptee_train",
+    "B001CF099Y"
+   ]
+  ],
+  "B002PZHDTY": [
+   "similar",
+   [
+    "toptee_train",
+    "B002UJOF1Y"
+   ]
+  ],
+  "B00DXLMRTA": [
+   "id",
+   [
+    "shirt",
+    "B00DXLMRTA"
+   ]
+  ],
+  "B00A42QEE0": [
+   "id",
+   [
+    "shirt",
+    "B00A42QEE0"
+   ]
+  ],
+  "B009ZYPCQO": [
+   "id",
+   [
+    "shirt",
+    "B009ZYPCQO"
+   ]
+  ],
+  "B005LXFXIA": [
+   "id",
+   [
+    "shirt",
+    "B005LXFXIA"
+   ]
+  ],
+  "B00BCX3WRC": [
+   "id",
+   [
+    "shirt",
+    "B00BCX3WRC"
+   ]
+  ],
+  "B00018A8ZI": [
+   "id",
+   [
+    "shirt",
+    "B00018A8ZI"
+   ]
+  ],
+  "B005OZN0LM": [
+   "file",
+   [
+    "toptee_train",
+    "B005PXGRMW"
+   ]
+  ],
+  "B00C7ABC30": [
+   "id",
+   [
+    "shirt",
+    "B00C7ABC30"
+   ]
+  ],
+  "B003UV4YRQ": [
+   "id",
+   [
+    "shirt",
+    "B003UV4YRQ"
+   ]
+  ],
+  "B00BJ9HE2S": [
+   "id",
+   [
+    "shirt",
+    "B00BJ9HE2S"
+   ]
+  ],
+  "B004BTX0GW": [
+   "id",
+   [
+    "shirt",
+    "B004BTX0GW"
+   ]
+  ],
+  "B0083VXYY2": [
+   "audit_near",
+   [
+    "toptee_train",
+    "B0083VXWUS"
+   ]
+  ],
+  "B00A0NDRUC": [
+   "id",
+   [
+    "shirt",
+    "B00A0NDRUC"
+   ]
+  ],
+  "B007PFOPRW": [
+   "audit_near",
+   [
+    "toptee_train",
+    "B007YW190C"
+   ]
+  ],
+  "B00AD5LNTY": [
+   "similar",
+   [
+    "toptee_train",
+    "B007YW190C"
+   ]
+  ],
+  "B00B0AKGGW": [
+   "file",
+   [
+    "toptee_train",
+    "B00B2JHRFE"
+   ]
+  ],
+  "B009MS31OS": [
+   "file",
+   [
+    "toptee_train",
+    "B009MQOUOU"
+   ]
+  ],
+  "B008G51IDY": [
+   "file",
+   [
+    "toptee_train",
+    "B008G51I0W"
+   ]
+  ],
+  "B007VXJXH0": [
+   "file",
+   [
+    "toptee_train",
+    "B007TM41R0"
+   ]
+  ],
+  "B008GTF872": [
+   "similar",
+   [
+    "toptee_train",
+    "B008SAWRKA"
+   ]
+  ],
+  "B00CIBQKKS": [
+   "similar",
+   [
+    "toptee_train",
+    "B00CIVTHT4"
+   ]
+  ],
+  "B00CXJN9EA": [
+   "file",
+   [
+    "toptee_train",
+    "B00CXJN9FE"
+   ]
+  ],
+  "B008595MDI": [
+   "file",
+   [
+    "toptee_train",
+    "B00A78X7GY"
+   ]
+  ],
+  "B007VKX0J0": [
+   "id",
+   [
+    "shirt",
+    "B007VKX0J0"
+   ]
+  ],
+  "B003H3B9ZM": [
+   "id",
+   [
+    "shirt",
+    "B003H3B9ZM"
+   ]
+  ],
+  "B000PZRN8C": [
+   "file",
+   [
+    "toptee_train",
+    "B000PZOFRY"
+   ]
+  ],
+  "B009ETDLO0": [
+   "file",
+   [
+    "toptee_train",
+    "B009ETD5VY"
+   ]
+  ],
+  "B009ZYQMA4": [
+   "similar",
+   [
+    "old_toptee",
+    "B007746GIC"
+   ]
+  ],
+  "B004NEIFUG": [
+   "file",
+   [
+    "toptee_train",
+    "B004NEIFTW"
+   ]
+  ],
+  "B000LN2RW0": [
+   "similar",
+   [
+    "toptee_train",
+    "B00DRKJ7WW"
+   ]
+  ],
+  "B003CH79EI": [
+   "audit_near",
+   [
+    "previous",
+    null
+   ]
+  ],
+  "B00AL1QEIK": [
+   "file",
+   [
+    "toptee_train",
+    "B00AL1QEH6"
+   ]
+  ],
+  "B0054Z9GME": [
+   "file",
+   [
+    "toptee_train",
+    "B002XNR8DO"
+   ]
+  ],
+  "B000LMSW4S": [
+   "similar",
+   [
+    "old_toptee",
+    "B004WG7UZQ"
+   ]
+  ],
+  "B0092TLHHU": [
+   "similar",
+   [
+    "old_toptee",
+    "B00DEOOUGO"
+   ]
+  ],
+  "B00C7UTEEE": [
+   "similar",
+   [
+    "toptee_train",
+    "B00CBNKRGQ"
+   ]
+  ],
+  "B0083VXYMY": [
+   "file",
+   [
+    "toptee_train",
+    "B0083VXYY2"
+   ]
+  ],
+  "B00E6ZQEHI": [
+   "similar",
+   [
+    "old_toptee",
+    "B00E6XQSB2"
+   ]
+  ],
+  "B0052JK9VE": [
+   "similar",
+   [
+    "toptee_train",
+    "B00DRKKEHY"
+   ]
+  ],
+  "B0091W16F6": [
+   "similar",
+   [
+    "old_toptee",
+    "B003RW60ES"
+   ]
+  ],
+  "B003NYUDMA": [
+   "file",
+   [
+    "toptee_train",
+    "B003NYUDOI"
+   ]
+  ],
+  "B00AL1QEY4": [
+   "file",
+   [
+    "toptee_train",
+    "B00AL1QEH6"
+   ]
+  ],
+  "B002ACG7TY": [
+   "id",
+   [
+    "shirt",
+    "B002ACG7TY"
+   ]
+  ],
+  "B0051V053K": [
+   "similar",
+   [
+    "old_toptee",
+    "B0051VMERA"
+   ]
+  ],
+  "B005GLHXO4": [
+   "similar",
+   [
+    "old_toptee",
+    "B005GLHN8K"
+   ]
+  ],
+  "B009COQXRE": [
+   "file",
+   [
+    "toptee_train",
+    "B007WADAW6"
+   ]
+  ],
+  "B0017AJEUO": [
+   "similar",
+   [
+    "old_toptee",
+    "B001797RB8"
+   ]
+  ],
+  "B00D26MXSG": [
+   "similar",
+   [
+    "old_toptee",
+    "B004X9FOP0"
+   ]
+  ]
+ },
+ "excluded_queries": {
+  "18": "excluded endpoint",
+  "28": "excluded endpoint",
+  "34": "excluded endpoint",
+  "35": "repeated toptee.val instruction",
+  "44": "excluded endpoint",
+  "46": "repeated toptee.val instruction",
+  "47": "excluded endpoint",
+  "52": "excluded endpoint",
+  "56": "excluded endpoint",
+  "76": "excluded endpoint",
+  "87": "excluded endpoint",
+  "88": "excluded endpoint",
+  "89": "excluded endpoint",
+  "95": "excluded endpoint",
+  "96": "excluded endpoint",
+  "99": "excluded endpoint",
+  "106": "excluded endpoint",
+  "113": "excluded endpoint",
+  "114": "excluded endpoint",
+  "120": "excluded endpoint",
+  "134": "excluded endpoint",
+  "141": "excluded endpoint",
+  "156": "excluded endpoint",
+  "159": "ambiguous reference and instruction",
+  "169": "excluded endpoint",
+  "173": "excluded endpoint",
+  "179": "excluded endpoint",
+  "192": "excluded endpoint",
+  "211": "excluded endpoint",
+  "219": "excluded endpoint",
+  "221": "excluded endpoint",
+  "230": "excluded endpoint",
+  "231": "excluded endpoint",
+  "241": "excluded endpoint",
+  "245": "excluded endpoint",
+  "258": "excluded endpoint",
+  "261": "excluded endpoint",
+  "271": "excluded endpoint",
+  "272": "excluded endpoint",
+  "285": "excluded endpoint",
+  "288": "excluded endpoint",
+  "290": "excluded endpoint",
+  "307": "excluded endpoint",
+  "309": "excluded endpoint",
+  "312": "excluded endpoint",
+  "316": "excluded endpoint",
+  "322": "excluded endpoint",
+  "332": "excluded endpoint",
+  "335": "excluded endpoint",
+  "336": "excluded endpoint",
+  "338": "excluded endpoint",
+  "340": "excluded endpoint",
+  "341": "excluded endpoint",
+  "345": "excluded endpoint",
+  "348": "excluded endpoint",
+  "356": "excluded endpoint",
+  "365": "excluded endpoint",
+  "367": "excluded endpoint",
+  "369": "excluded endpoint",
+  "378": "excluded endpoint",
+  "385": "excluded endpoint",
+  "390": "excluded endpoint",
+  "391": "excluded endpoint",
+  "394": "excluded endpoint",
+  "398": "excluded endpoint",
+  "400": "excluded endpoint",
+  "407": "excluded endpoint",
+  "411": "excluded endpoint",
+  "412": "excluded endpoint",
+  "415": "excluded endpoint",
+  "419": "excluded endpoint",
+  "433": "repeated toptee.val instruction",
+  "441": "excluded endpoint",
+  "443": "excluded endpoint",
+  "457": "excluded endpoint",
+  "470": "excluded endpoint",
+  "483": "excluded endpoint",
+  "490": "excluded endpoint",
+  "497": "excluded endpoint",
+  "501": "excluded endpoint",
+  "508": "excluded endpoint",
+  "510": "excluded endpoint",
+  "522": "excluded endpoint",
+  "533": "excluded endpoint",
+  "534": "excluded endpoint",
+  "540": "excluded endpoint",
+  "541": "excluded endpoint",
+  "543": "excluded endpoint",
+  "547": "excluded endpoint",
+  "567": "excluded endpoint",
+  "574": "excluded endpoint",
+  "579": "excluded endpoint",
+  "589": "excluded endpoint",
+  "599": "excluded endpoint",
+  "600": "excluded endpoint",
+  "615": "excluded endpoint",
+  "617": "excluded endpoint",
+  "618": "repeated toptee.val instruction",
+  "620": "excluded endpoint",
+  "638": "excluded endpoint",
+  "643": "excluded endpoint",
+  "645": "excluded endpoint",
+  "651": "excluded endpoint",
+  "655": "excluded endpoint",
+  "656": "excluded endpoint",
+  "660": "excluded endpoint",
+  "662": "repeated toptee.val instruction",
+  "664": "excluded endpoint",
+  "671": "excluded endpoint",
+  "673": "excluded endpoint",
+  "682": "excluded endpoint",
+  "684": "excluded endpoint",
+  "685": "excluded endpoint",
+  "691": "excluded endpoint",
+  "692": "excluded endpoint",
+  "696": "excluded endpoint",
+  "698": "excluded endpoint",
+  "716": "excluded endpoint",
+  "717": "excluded endpoint",
+  "726": "repeated toptee.val instruction",
+  "731": "excluded endpoint",
+  "733": "excluded endpoint",
+  "748": "excluded endpoint",
+  "751": "excluded endpoint",
+  "752": "excluded endpoint",
+  "767": "excluded endpoint",
+  "768": "excluded endpoint",
+  "773": "excluded endpoint",
+  "775": "excluded endpoint",
+  "776": "excluded endpoint",
+  "784": "excluded endpoint",
+  "788": "excluded endpoint",
+  "812": "excluded endpoint",
+  "816": "excluded endpoint",
+  "819": "excluded endpoint",
+  "826": "excluded endpoint",
+  "830": "excluded endpoint",
+  "831": "excluded endpoint",
+  "834": "excluded endpoint",
+  "836": "excluded endpoint",
+  "838": "excluded endpoint",
+  "842": "excluded endpoint",
+  "845": "excluded endpoint",
+  "854": "excluded endpoint",
+  "855": "excluded endpoint",
+  "860": "repeated toptee.val instruction",
+  "863": "excluded endpoint",
+  "874": "excluded endpoint",
+  "876": "excluded endpoint",
+  "880": "excluded endpoint",
+  "890": "excluded endpoint",
+  "904": "excluded endpoint",
+  "906": "excluded endpoint",
+  "909": "excluded endpoint",
+  "916": "excluded endpoint",
+  "933": "excluded endpoint",
+  "938": "excluded endpoint",
+  "939": "excluded endpoint",
+  "944": "invalid",
+  "955": "ambiguous reference and instruction",
+  "958": "excluded endpoint",
+  "959": "excluded endpoint",
+  "962": "excluded endpoint",
+  "980": "excluded endpoint",
+  "981": "excluded endpoint",
+  "985": "excluded endpoint",
+  "989": "ambiguous reference and instruction",
+  "990": "excluded endpoint",
+  "996": "excluded endpoint",
+  "1001": "excluded endpoint",
+  "1012": "excluded endpoint",
+  "1013": "excluded endpoint",
+  "1022": "excluded endpoint",
+  "1024": "excluded endpoint",
+  "1025": "excluded endpoint",
+  "1031": "excluded endpoint",
+  "1039": "excluded endpoint",
+  "1048": "excluded endpoint",
+  "1052": "excluded endpoint",
+  "1067": "excluded endpoint",
+  "1069": "excluded endpoint",
+  "1080": "excluded endpoint",
+  "1083": "excluded endpoint",
+  "1087": "excluded endpoint",
+  "1093": "excluded endpoint",
+  "1098": "excluded endpoint",
+  "1123": "excluded endpoint",
+  "1132": "excluded endpoint",
+  "1146": "excluded endpoint",
+  "1154": "excluded endpoint",
+  "1156": "excluded endpoint",
+  "1170": "excluded endpoint",
+  "1173": "excluded endpoint",
+  "1179": "excluded endpoint",
+  "1185": "excluded endpoint",
+  "1190": "excluded endpoint",
+  "1199": "excluded endpoint",
+  "1201": "excluded endpoint",
+  "1202": "excluded endpoint",
+  "1204": "excluded endpoint",
+  "1209": "excluded endpoint",
+  "1214": "excluded endpoint",
+  "1227": "excluded endpoint",
+  "1229": "excluded endpoint",
+  "1241": "excluded endpoint",
+  "1242": "excluded endpoint",
+  "1244": "excluded endpoint",
+  "1245": "excluded endpoint",
+  "1248": "excluded endpoint",
+  "1255": "excluded endpoint",
+  "1263": "excluded endpoint",
+  "1266": "excluded endpoint",
+  "1267": "excluded endpoint",
+  "1270": "excluded endpoint",
+  "1272": "excluded endpoint",
+  "1279": "excluded endpoint",
+  "1286": "excluded endpoint",
+  "1288": "excluded endpoint",
+  "1295": "excluded endpoint",
+  "1298": "excluded endpoint",
+  "1308": "excluded endpoint",
+  "1319": "excluded endpoint",
+  "1320": "excluded endpoint",
+  "1327": "excluded endpoint",
+  "1330": "excluded endpoint",
+  "1337": "excluded endpoint",
+  "1341": "excluded endpoint",
+  "1350": "excluded endpoint",
+  "1354": "excluded endpoint",
+  "1355": "excluded endpoint",
+  "1357": "excluded endpoint",
+  "1358": "excluded endpoint",
+  "1361": "excluded endpoint",
+  "1367": "excluded endpoint",
+  "1370": "excluded endpoint",
+  "1371": "excluded endpoint",
+  "1372": "excluded endpoint",
+  "1373": "excluded endpoint",
+  "1378": "excluded endpoint",
+  "1379": "excluded endpoint",
+  "1384": "excluded endpoint",
+  "1391": "excluded endpoint",
+  "1394": "excluded endpoint",
+  "1400": "excluded endpoint",
+  "1405": "excluded endpoint",
+  "1417": "excluded endpoint",
+  "1421": "excluded endpoint",
+  "1422": "excluded endpoint",
+  "1429": "excluded endpoint",
+  "1437": "excluded endpoint",
+  "1447": "excluded endpoint",
+  "1452": "excluded endpoint",
+  "1462": "excluded endpoint",
+  "1464": "excluded endpoint",
+  "1465": "excluded endpoint",
+  "1466": "excluded endpoint",
+  "1474": "excluded endpoint",
+  "1479": "excluded endpoint",
+  "1480": "excluded endpoint",
+  "1486": "ambiguous reference and instruction",
+  "1489": "excluded endpoint",
+  "1491": "excluded endpoint",
+  "1496": "excluded endpoint",
+  "1509": "excluded endpoint",
+  "1511": "excluded endpoint",
+  "1521": "excluded endpoint",
+  "1534": "excluded endpoint",
+  "1537": "excluded endpoint",
+  "1542": "excluded endpoint",
+  "1547": "excluded endpoint",
+  "1548": "excluded endpoint",
+  "1556": "excluded endpoint",
+  "1559": "excluded endpoint",
+  "1568": "excluded endpoint",
+  "1569": "excluded endpoint",
+  "1572": "invalid",
+  "1575": "excluded endpoint",
+  "1576": "excluded endpoint",
+  "1588": "excluded endpoint",
+  "1592": "excluded endpoint",
+  "1596": "excluded endpoint",
+  "1602": "excluded endpoint",
+  "1606": "excluded endpoint",
+  "1611": "excluded endpoint",
+  "1613": "excluded endpoint",
+  "1619": "excluded endpoint",
+  "1621": "excluded endpoint",
+  "1635": "invalid",
+  "1650": "excluded endpoint",
+  "1652": "excluded endpoint",
+  "1659": "excluded endpoint",
+  "1662": "excluded endpoint",
+  "1672": "excluded endpoint",
+  "1677": "excluded endpoint",
+  "1678": "excluded endpoint",
+  "1680": "excluded endpoint",
+  "1681": "excluded endpoint",
+  "1683": "excluded endpoint",
+  "1690": "excluded endpoint",
+  "1703": "excluded endpoint",
+  "1714": "excluded endpoint",
+  "1717": "excluded endpoint",
+  "1721": "excluded endpoint",
+  "1727": "excluded endpoint",
+  "1736": "excluded endpoint",
+  "1737": "excluded endpoint",
+  "1747": "excluded endpoint",
+  "1748": "excluded endpoint",
+  "1752": "excluded endpoint",
+  "1753": "excluded endpoint",
+  "1756": "excluded endpoint",
+  "1758": "excluded endpoint",
+  "1761": "excluded endpoint",
+  "1762": "excluded endpoint",
+  "1770": "excluded endpoint",
+  "1773": "excluded endpoint",
+  "1781": "excluded endpoint",
+  "1794": "excluded endpoint",
+  "1798": "excluded endpoint",
+  "1799": "excluded endpoint",
+  "1804": "excluded endpoint",
+  "1816": "excluded endpoint",
+  "1818": "excluded endpoint",
+  "1824": "excluded endpoint",
+  "1826": "excluded endpoint",
+  "1834": "excluded endpoint",
+  "1835": "excluded endpoint",
+  "1841": "excluded endpoint",
+  "1850": "excluded endpoint",
+  "1852": "excluded endpoint",
+  "1854": "excluded endpoint",
+  "1859": "excluded endpoint",
+  "1872": "excluded endpoint",
+  "1874": "excluded endpoint",
+  "1879": "excluded endpoint",
+  "1883": "excluded endpoint",
+  "1885": "excluded endpoint",
+  "1895": "excluded endpoint",
+  "1901": "excluded endpoint",
+  "1915": "excluded endpoint",
+  "1916": "excluded endpoint",
+  "1920": "excluded endpoint",
+  "1921": "excluded endpoint",
+  "1931": "excluded endpoint",
+  "1932": "excluded endpoint",
+  "1949": "excluded endpoint",
+  "1957": "excluded endpoint",
+  "1963": "excluded endpoint",
+  "1964": "excluded endpoint",
+  "1965": "excluded endpoint",
+  "1969": "excluded endpoint",
+  "1972": "excluded endpoint",
+  "1993": "excluded endpoint",
+  "1995": "excluded endpoint",
+  "1997": "excluded endpoint",
+  "2002": "excluded endpoint",
+  "2004": "excluded endpoint",
+  "2005": "excluded endpoint",
+  "2015": "excluded endpoint",
+  "2021": "excluded endpoint",
+  "2023": "excluded endpoint",
+  "2026": "excluded endpoint",
+  "2031": "excluded endpoint",
+  "2032": "excluded endpoint",
+  "2042": "excluded endpoint",
+  "2047": "excluded endpoint",
+  "2053": "excluded endpoint",
+  "2055": "excluded endpoint",
+  "2059": "excluded endpoint",
+  "2062": "excluded endpoint",
+  "2066": "excluded endpoint",
+  "2068": "excluded endpoint",
+  "2079": "excluded endpoint",
+  "2084": "excluded endpoint",
+  "2086": "excluded endpoint",
+  "2087": "excluded endpoint",
+  "2091": "excluded endpoint",
+  "2092": "excluded endpoint",
+  "2094": "excluded endpoint",
+  "2099": "excluded endpoint",
+  "2102": "excluded endpoint",
+  "2105": "excluded endpoint",
+  "2106": "excluded endpoint",
+  "2113": "excluded endpoint",
+  "2130": "excluded endpoint",
+  "2132": "excluded endpoint",
+  "2135": "excluded endpoint",
+  "2155": "excluded endpoint",
+  "2157": "repeated toptee.val instruction",
+  "2161": "excluded endpoint",
+  "2164": "excluded endpoint",
+  "2165": "excluded endpoint",
+  "2173": "excluded endpoint",
+  "2174": "excluded endpoint",
+  "2175": "excluded endpoint",
+  "2179": "excluded endpoint",
+  "2184": "excluded endpoint",
+  "2192": "excluded endpoint",
+  "2193": "excluded endpoint",
+  "2200": "excluded endpoint",
+  "2229": "excluded endpoint",
+  "2234": "excluded endpoint",
+  "2249": "excluded endpoint",
+  "2261": "excluded endpoint",
+  "2265": "excluded endpoint",
+  "2269": "excluded endpoint",
+  "2271": "excluded endpoint",
+  "2279": "excluded endpoint",
+  "2290": "excluded endpoint",
+  "2293": "excluded endpoint",
+  "2295": "excluded endpoint",
+  "2308": "excluded endpoint",
+  "2310": "excluded endpoint",
+  "2312": "excluded endpoint",
+  "2321": "excluded endpoint",
+  "2322": "excluded endpoint",
+  "2329": "excluded endpoint",
+  "2339": "excluded endpoint",
+  "2353": "excluded endpoint",
+  "2358": "excluded endpoint",
+  "2361": "excluded endpoint",
+  "2363": "excluded endpoint",
+  "2368": "excluded endpoint",
+  "2374": "excluded endpoint",
+  "2375": "excluded endpoint",
+  "2392": "excluded endpoint",
+  "2393": "excluded endpoint",
+  "2396": "excluded endpoint",
+  "2397": "excluded endpoint",
+  "2402": "excluded endpoint",
+  "2412": "excluded endpoint",
+  "2416": "excluded endpoint",
+  "2421": "excluded endpoint",
+  "2432": "excluded endpoint",
+  "2441": "excluded endpoint",
+  "2442": "excluded endpoint",
+  "2443": "excluded endpoint",
+  "2444": "excluded endpoint",
+  "2446": "excluded endpoint",
+  "2450": "excluded endpoint",
+  "2460": "excluded endpoint",
+  "2463": "excluded endpoint",
+  "2481": "excluded endpoint",
+  "2494": "excluded endpoint",
+  "2500": "excluded endpoint",
+  "2505": "excluded endpoint",
+  "2511": "excluded endpoint",
+  "2516": "excluded endpoint",
+  "2518": "excluded endpoint",
+  "2521": "ambiguous reference and instruction",
+  "2529": "excluded endpoint",
+  "2532": "excluded endpoint",
+  "2533": "excluded endpoint",
+  "2541": "excluded endpoint",
+  "2546": "excluded endpoint",
+  "2548": "excluded endpoint",
+  "2553": "excluded endpoint",
+  "2554": "excluded endpoint",
+  "2555": "excluded endpoint",
+  "2566": "excluded endpoint",
+  "2572": "excluded endpoint",
+  "2577": "excluded endpoint",
+  "2586": "excluded endpoint",
+  "2588": "excluded endpoint",
+  "2589": "excluded endpoint",
+  "2594": "excluded endpoint",
+  "2595": "excluded endpoint",
+  "2598": "excluded endpoint",
+  "2600": "excluded endpoint",
+  "2606": "excluded endpoint",
+  "2621": "excluded endpoint",
+  "2632": "excluded endpoint",
+  "2635": "excluded endpoint",
+  "2636": "excluded endpoint",
+  "2637": "excluded endpoint",
+  "2638": "excluded endpoint",
+  "2639": "excluded endpoint",
+  "2645": "repeated toptee.val instruction",
+  "2659": "excluded endpoint",
+  "2664": "excluded endpoint",
+  "2670": "excluded endpoint",
+  "2671": "excluded endpoint",
+  "2674": "excluded endpoint",
+  "2686": "excluded endpoint",
+  "2692": "excluded endpoint",
+  "2698": "excluded endpoint",
+  "2701": "excluded endpoint",
+  "2705": "excluded endpoint",
+  "2713": "excluded endpoint",
+  "2715": "excluded endpoint",
+  "2719": "excluded endpoint",
+  "2723": "excluded endpoint",
+  "2724": "excluded endpoint",
+  "2730": "excluded endpoint",
+  "2736": "excluded endpoint",
+  "2743": "excluded endpoint",
+  "2744": "excluded endpoint",
+  "2748": "excluded endpoint",
+  "2752": "excluded endpoint",
+  "2755": "excluded endpoint",
+  "2756": "excluded endpoint",
+  "2760": "excluded endpoint",
+  "2776": "excluded endpoint",
+  "2777": "excluded endpoint",
+  "2780": "repeated toptee.val instruction",
+  "2781": "excluded endpoint",
+  "2790": "excluded endpoint",
+  "2803": "excluded endpoint",
+  "2815": "excluded endpoint",
+  "2818": "excluded endpoint",
+  "2820": "excluded endpoint",
+  "2824": "excluded endpoint",
+  "2833": "excluded endpoint",
+  "2838": "excluded endpoint",
+  "2842": "excluded endpoint",
+  "2849": "excluded endpoint",
+  "2852": "excluded endpoint",
+  "2854": "excluded endpoint",
+  "2862": "excluded endpoint",
+  "2864": "excluded endpoint",
+  "2869": "excluded endpoint",
+  "2880": "excluded endpoint",
+  "2894": "excluded endpoint",
+  "2901": "excluded endpoint",
+  "2902": "excluded endpoint",
+  "2903": "excluded endpoint",
+  "2905": "excluded endpoint",
+  "2914": "excluded endpoint",
+  "2920": "excluded endpoint",
+  "2931": "excluded endpoint",
+  "2933": "excluded endpoint",
+  "2938": "excluded endpoint",
+  "2949": "repeated toptee.val instruction",
+  "2951": "excluded endpoint",
+  "2954": "excluded endpoint",
+  "2955": "excluded endpoint",
+  "2956": "excluded endpoint",
+  "2957": "excluded endpoint",
+  "2958": "excluded endpoint",
+  "2963": "excluded endpoint",
+  "2969": "excluded endpoint",
+  "2975": "excluded endpoint",
+  "2984": "excluded endpoint",
+  "2985": "excluded endpoint",
+  "2986": "excluded endpoint",
+  "2991": "excluded endpoint",
+  "2994": "excluded endpoint",
+  "2996": "excluded endpoint",
+  "3000": "excluded endpoint",
+  "3009": "excluded endpoint",
+  "3011": "excluded endpoint",
+  "3014": "excluded endpoint",
+  "3017": "excluded endpoint",
+  "3018": "excluded endpoint",
+  "3029": "excluded endpoint",
+  "3034": "excluded endpoint",
+  "3036": "excluded endpoint",
+  "3038": "excluded endpoint",
+  "3043": "excluded endpoint",
+  "3060": "excluded endpoint",
+  "3090": "excluded endpoint",
+  "3100": "excluded endpoint",
+  "3110": "excluded endpoint",
+  "3113": "excluded endpoint",
+  "3117": "excluded endpoint",
+  "3126": "excluded endpoint",
+  "3131": "excluded endpoint",
+  "3132": "excluded endpoint",
+  "3134": "excluded endpoint",
+  "3141": "excluded endpoint",
+  "3155": "excluded endpoint",
+  "3160": "excluded endpoint",
+  "3162": "excluded endpoint",
+  "3166": "excluded endpoint",
+  "3175": "excluded endpoint",
+  "3187": "excluded endpoint",
+  "3188": "excluded endpoint",
+  "3189": "excluded endpoint",
+  "3203": "excluded endpoint",
+  "3208": "excluded endpoint",
+  "3213": "excluded endpoint",
+  "3214": "excluded endpoint",
+  "3225": "excluded endpoint",
+  "3227": "excluded endpoint",
+  "3237": "excluded endpoint",
+  "3238": "excluded endpoint",
+  "3239": "excluded endpoint",
+  "3247": "excluded endpoint",
+  "3260": "excluded endpoint",
+  "3263": "excluded endpoint",
+  "3271": "excluded endpoint",
+  "3274": "invalid",
+  "3276": "excluded endpoint",
+  "3280": "excluded endpoint",
+  "3281": "excluded endpoint",
+  "3284": "excluded endpoint",
+  "3288": "ambiguous reference and instruction",
+  "3290": "excluded endpoint",
+  "3291": "excluded endpoint",
+  "3292": "excluded endpoint",
+  "3319": "excluded endpoint",
+  "3322": "excluded endpoint",
+  "3330": "excluded endpoint",
+  "3334": "excluded endpoint",
+  "3347": "excluded endpoint",
+  "3350": "excluded endpoint",
+  "3359": "excluded endpoint",
+  "3364": "excluded endpoint",
+  "3365": "excluded endpoint",
+  "3366": "excluded endpoint",
+  "3368": "excluded endpoint",
+  "3395": "excluded endpoint",
+  "3405": "excluded endpoint",
+  "3406": "excluded endpoint",
+  "3410": "excluded endpoint",
+  "3411": "excluded endpoint",
+  "3416": "excluded endpoint",
+  "3423": "excluded endpoint",
+  "3424": "excluded endpoint",
+  "3431": "excluded endpoint",
+  "3432": "excluded endpoint",
+  "3439": "excluded endpoint",
+  "3440": "excluded endpoint",
+  "3443": "excluded endpoint",
+  "3446": "excluded endpoint",
+  "3447": "excluded endpoint",
+  "3452": "excluded endpoint",
+  "3463": "excluded endpoint",
+  "3465": "excluded endpoint",
+  "3467": "excluded endpoint",
+  "3469": "excluded endpoint",
+  "3470": "excluded endpoint",
+  "3476": "excluded endpoint",
+  "3477": "excluded endpoint",
+  "3481": "excluded endpoint",
+  "3488": "excluded endpoint",
+  "3492": "excluded endpoint",
+  "3498": "excluded endpoint",
+  "3512": "excluded endpoint",
+  "3518": "excluded endpoint",
+  "3519": "excluded endpoint",
+  "3529": "repeated toptee.val instruction",
+  "3534": "excluded endpoint",
+  "3535": "excluded endpoint",
+  "3541": "excluded endpoint",
+  "3549": "excluded endpoint",
+  "3552": "excluded endpoint",
+  "3562": "excluded endpoint",
+  "3566": "excluded endpoint",
+  "3579": "excluded endpoint",
+  "3602": "excluded endpoint",
+  "3605": "excluded endpoint",
+  "3611": "excluded endpoint",
+  "3612": "excluded endpoint",
+  "3617": "excluded endpoint",
+  "3632": "excluded endpoint",
+  "3637": "excluded endpoint",
+  "3639": "excluded endpoint",
+  "3642": "excluded endpoint",
+  "3658": "excluded endpoint",
+  "3663": "excluded endpoint",
+  "3678": "excluded endpoint",
+  "3680": "excluded endpoint",
+  "3681": "excluded endpoint",
+  "3684": "excluded endpoint",
+  "3690": "excluded endpoint",
+  "3696": "excluded endpoint",
+  "3707": "excluded endpoint",
+  "3717": "excluded endpoint",
+  "3722": "excluded endpoint",
+  "3727": "excluded endpoint",
+  "3735": "excluded endpoint",
+  "3749": "excluded endpoint",
+  "3758": "excluded endpoint",
+  "3771": "excluded endpoint",
+  "3778": "excluded endpoint",
+  "3801": "excluded endpoint",
+  "3805": "excluded endpoint",
+  "3806": "excluded endpoint",
+  "3828": "excluded endpoint",
+  "3848": "excluded endpoint",
+  "3852": "excluded endpoint",
+  "3854": "excluded endpoint",
+  "3857": "excluded endpoint",
+  "3860": "excluded endpoint",
+  "3876": "excluded endpoint",
+  "3878": "excluded endpoint",
+  "3887": "excluded endpoint",
+  "3889": "excluded endpoint",
+  "3901": "excluded endpoint",
+  "3920": "excluded endpoint",
+  "3921": "excluded endpoint",
+  "3922": "excluded endpoint",
+  "3923": "excluded endpoint",
+  "3925": "excluded endpoint",
+  "3926": "excluded endpoint",
+  "3927": "excluded endpoint",
+  "3931": "excluded endpoint",
+  "3938": "excluded endpoint",
+  "3941": "excluded endpoint",
+  "3945": "excluded endpoint",
+  "3948": "excluded endpoint",
+  "3949": "excluded endpoint",
+  "3950": "excluded endpoint",
+  "3952": "excluded endpoint",
+  "3953": "excluded endpoint",
+  "3955": "excluded endpoint",
+  "3962": "excluded endpoint",
+  "3972": "excluded endpoint",
+  "3980": "excluded endpoint",
+  "3985": "excluded endpoint",
+  "3989": "excluded endpoint",
+  "3992": "excluded endpoint",
+  "3993": "excluded endpoint",
+  "3999": "invalid",
+  "4012": "excluded endpoint",
+  "4013": "excluded endpoint",
+  "4017": "excluded endpoint",
+  "4022": "excluded endpoint",
+  "4029": "excluded endpoint",
+  "4032": "excluded endpoint",
+  "4039": "excluded endpoint",
+  "4049": "excluded endpoint",
+  "4051": "excluded endpoint",
+  "4055": "excluded endpoint",
+  "4057": "excluded endpoint",
+  "4066": "excluded endpoint",
+  "4067": "excluded endpoint",
+  "4069": "excluded endpoint",
+  "4093": "excluded endpoint",
+  "4097": "excluded endpoint",
+  "4100": "excluded endpoint",
+  "4103": "excluded endpoint",
+  "4107": "excluded endpoint",
+  "4109": "excluded endpoint",
+  "4114": "excluded endpoint",
+  "4119": "excluded endpoint",
+  "4124": "excluded endpoint",
+  "4129": "excluded endpoint",
+  "4138": "excluded endpoint",
+  "4141": "excluded endpoint",
+  "4146": "excluded endpoint",
+  "4147": "excluded endpoint",
+  "4152": "excluded endpoint",
+  "4155": "excluded endpoint",
+  "4160": "repeated toptee.val instruction",
+  "4165": "excluded endpoint",
+  "4167": "excluded endpoint",
+  "4173": "excluded endpoint",
+  "4176": "excluded endpoint",
+  "4182": "excluded endpoint",
+  "4187": "excluded endpoint",
+  "4194": "excluded endpoint",
+  "4206": "excluded endpoint",
+  "4217": "excluded endpoint",
+  "4221": "excluded endpoint",
+  "4233": "excluded endpoint",
+  "4248": "excluded endpoint",
+  "4255": "excluded endpoint",
+  "4262": "excluded endpoint",
+  "4268": "excluded endpoint",
+  "4270": "excluded endpoint",
+  "4273": "excluded endpoint",
+  "4286": "excluded endpoint",
+  "4292": "excluded endpoint",
+  "4293": "excluded endpoint",
+  "4298": "excluded endpoint",
+  "4303": "excluded endpoint",
+  "4308": "excluded endpoint",
+  "4310": "excluded endpoint",
+  "4313": "excluded endpoint",
+  "4314": "excluded endpoint",
+  "4316": "excluded endpoint",
+  "4319": "excluded endpoint",
+  "4325": "excluded endpoint",
+  "4327": "excluded endpoint",
+  "4328": "excluded endpoint",
+  "4329": "excluded endpoint",
+  "4335": "excluded endpoint",
+  "4340": "excluded endpoint",
+  "4345": "excluded endpoint",
+  "4357": "excluded endpoint",
+  "4362": "excluded endpoint",
+  "4370": "excluded endpoint",
+  "4380": "excluded endpoint",
+  "4391": "excluded endpoint",
+  "4408": "excluded endpoint",
+  "4409": "excluded endpoint",
+  "4410": "excluded endpoint",
+  "4421": "excluded endpoint",
+  "4425": "excluded endpoint",
+  "4431": "excluded endpoint",
+  "4439": "excluded endpoint",
+  "4447": "excluded endpoint",
+  "4450": "excluded endpoint",
+  "4453": "excluded endpoint",
+  "4456": "excluded endpoint",
+  "4459": "excluded endpoint",
+  "4463": "excluded endpoint",
+  "4464": "excluded endpoint",
+  "4465": "excluded endpoint",
+  "4475": "excluded endpoint",
+  "4477": "excluded endpoint",
+  "4485": "excluded endpoint",
+  "4503": "excluded endpoint",
+  "4513": "excluded endpoint",
+  "4520": "invalid",
+  "4522": "excluded endpoint",
+  "4528": "excluded endpoint",
+  "4537": "excluded endpoint",
+  "4561": "excluded endpoint",
+  "4570": "excluded endpoint",
+  "4589": "excluded endpoint",
+  "4592": "repeated toptee.val instruction",
+  "4596": "excluded endpoint",
+  "4597": "excluded endpoint",
+  "4614": "excluded endpoint",
+  "4616": "excluded endpoint",
+  "4635": "excluded endpoint",
+  "4637": "excluded endpoint",
+  "4640": "excluded endpoint",
+  "4644": "excluded endpoint",
+  "4646": "excluded endpoint",
+  "4654": "excluded endpoint",
+  "4658": "excluded endpoint",
+  "4665": "excluded endpoint",
+  "4666": "excluded endpoint",
+  "4670": "excluded endpoint",
+  "4678": "excluded endpoint",
+  "4687": "excluded endpoint",
+  "4689": "excluded endpoint",
+  "4705": "excluded endpoint",
+  "4710": "excluded endpoint",
+  "4712": "invalid",
+  "4713": "excluded endpoint",
+  "4721": "excluded endpoint",
+  "4722": "excluded endpoint",
+  "4724": "excluded endpoint",
+  "4739": "excluded endpoint",
+  "4745": "excluded endpoint",
+  "4754": "excluded endpoint",
+  "4757": "excluded endpoint",
+  "4767": "excluded endpoint",
+  "4781": "excluded endpoint",
+  "4797": "excluded endpoint",
+  "4801": "excluded endpoint",
+  "4802": "excluded endpoint",
+  "4806": "excluded endpoint",
+  "4808": "excluded endpoint",
+  "4813": "excluded endpoint",
+  "4822": "excluded endpoint",
+  "4823": "excluded endpoint",
+  "4829": "excluded endpoint",
+  "4830": "excluded endpoint",
+  "4837": "excluded endpoint",
+  "4839": "excluded endpoint",
+  "4841": "excluded endpoint",
+  "4850": "excluded endpoint",
+  "4860": "excluded endpoint",
+  "4862": "excluded endpoint",
+  "4877": "excluded endpoint",
+  "4884": "excluded endpoint",
+  "4885": "excluded endpoint",
+  "4889": "excluded endpoint",
+  "4896": "excluded endpoint",
+  "4908": "excluded endpoint",
+  "4922": "repeated toptee.val instruction",
+  "4924": "excluded endpoint",
+  "4930": "excluded endpoint",
+  "4935": "excluded endpoint",
+  "4941": "excluded endpoint",
+  "4945": "excluded endpoint",
+  "4948": "excluded endpoint",
+  "4955": "excluded endpoint",
+  "4956": "excluded endpoint",
+  "4958": "excluded endpoint",
+  "4959": "excluded endpoint",
+  "4967": "excluded endpoint",
+  "4974": "excluded endpoint",
+  "4977": "excluded endpoint",
+  "4982": "excluded endpoint",
+  "4996": "excluded endpoint",
+  "5005": "excluded endpoint",
+  "5009": "excluded endpoint",
+  "5019": "excluded endpoint",
+  "5020": "excluded endpoint",
+  "5022": "excluded endpoint",
+  "5035": "excluded endpoint",
+  "5036": "excluded endpoint",
+  "5046": "repeated toptee.val instruction",
+  "5050": "excluded endpoint",
+  "5053": "excluded endpoint",
+  "5057": "excluded endpoint",
+  "5074": "excluded endpoint",
+  "5075": "excluded endpoint",
+  "5085": "excluded endpoint",
+  "5101": "excluded endpoint",
+  "5107": "excluded endpoint",
+  "5114": "excluded endpoint",
+  "5122": "excluded endpoint",
+  "5138": "excluded endpoint",
+  "5140": "excluded endpoint",
+  "5144": "excluded endpoint",
+  "5145": "excluded endpoint",
+  "5161": "excluded endpoint",
+  "5165": "excluded endpoint",
+  "5173": "excluded endpoint",
+  "5176": "excluded endpoint",
+  "5184": "excluded endpoint",
+  "5196": "excluded endpoint",
+  "5197": "excluded endpoint",
+  "5201": "excluded endpoint",
+  "5206": "excluded endpoint",
+  "5233": "excluded endpoint",
+  "5245": "excluded endpoint",
+  "5249": "excluded endpoint",
+  "5250": "excluded endpoint",
+  "5261": "excluded endpoint",
+  "5265": "excluded endpoint",
+  "5268": "excluded endpoint",
+  "5270": "excluded endpoint",
+  "5271": "excluded endpoint",
+  "5272": "excluded endpoint",
+  "5274": "excluded endpoint",
+  "5275": "excluded endpoint",
+  "5276": "excluded endpoint",
+  "5277": "repeated toptee.val instruction",
+  "5279": "excluded endpoint",
+  "5280": "excluded endpoint",
+  "5284": "excluded endpoint",
+  "5294": "excluded endpoint",
+  "5299": "excluded endpoint",
+  "5304": "excluded endpoint",
+  "5305": "excluded endpoint",
+  "5309": "excluded endpoint",
+  "5313": "excluded endpoint",
+  "5316": "excluded endpoint",
+  "5323": "excluded endpoint",
+  "5330": "excluded endpoint",
+  "5336": "excluded endpoint",
+  "5337": "excluded endpoint",
+  "5342": "excluded endpoint",
+  "5357": "excluded endpoint",
+  "5368": "excluded endpoint",
+  "5373": "excluded endpoint",
+  "5381": "excluded endpoint",
+  "5394": "excluded endpoint",
+  "5402": "excluded endpoint",
+  "5407": "excluded endpoint",
+  "5413": "excluded endpoint",
+  "5417": "excluded endpoint",
+  "5421": "excluded endpoint",
+  "5426": "excluded endpoint",
+  "5430": "excluded endpoint",
+  "5440": "excluded endpoint",
+  "5441": "invalid",
+  "5448": "excluded endpoint",
+  "5457": "repeated toptee.val instruction",
+  "5458": "excluded endpoint",
+  "5460": "excluded endpoint",
+  "5461": "excluded endpoint",
+  "5464": "excluded endpoint",
+  "5474": "excluded endpoint",
+  "5488": "repeated toptee.val instruction",
+  "5494": "excluded endpoint",
+  "5510": "excluded endpoint",
+  "5512": "excluded endpoint",
+  "5513": "excluded endpoint",
+  "5521": "excluded endpoint",
+  "5529": "excluded endpoint",
+  "5547": "excluded endpoint",
+  "5555": "excluded endpoint",
+  "5560": "excluded endpoint",
+  "5561": "excluded endpoint",
+  "5567": "excluded endpoint",
+  "5574": "excluded endpoint",
+  "5580": "excluded endpoint",
+  "5589": "excluded endpoint",
+  "5601": "excluded endpoint",
+  "5603": "excluded endpoint",
+  "5607": "excluded endpoint",
+  "5617": "excluded endpoint",
+  "5619": "excluded endpoint",
+  "5622": "excluded endpoint",
+  "5633": "excluded endpoint",
+  "5634": "excluded endpoint",
+  "5640": "excluded endpoint",
+  "5646": "excluded endpoint",
+  "5648": "excluded endpoint",
+  "5654": "excluded endpoint",
+  "5655": "excluded endpoint",
+  "5659": "excluded endpoint",
+  "5661": "excluded endpoint",
+  "5665": "excluded endpoint",
+  "5675": "invalid",
+  "5681": "excluded endpoint",
+  "5683": "excluded endpoint",
+  "5684": "excluded endpoint",
+  "5698": "excluded endpoint",
+  "5705": "excluded endpoint",
+  "5708": "excluded endpoint",
+  "5709": "excluded endpoint",
+  "5727": "excluded endpoint",
+  "5736": "excluded endpoint",
+  "5737": "excluded endpoint",
+  "5739": "repeated toptee.val instruction",
+  "5744": "excluded endpoint",
+  "5745": "excluded endpoint",
+  "5759": "excluded endpoint",
+  "5766": "excluded endpoint",
+  "5776": "excluded endpoint",
+  "5777": "excluded endpoint",
+  "5787": "excluded endpoint",
+  "5792": "excluded endpoint",
+  "5800": "excluded endpoint",
+  "5804": "excluded endpoint",
+  "5805": "excluded endpoint",
+  "5809": "excluded endpoint",
+  "5820": "excluded endpoint",
+  "5822": "excluded endpoint",
+  "5825": "excluded endpoint",
+  "5837": "excluded endpoint",
+  "5842": "excluded endpoint",
+  "5847": "excluded endpoint",
+  "5852": "excluded endpoint",
+  "5861": "excluded endpoint",
+  "5875": "excluded endpoint",
+  "5878": "excluded endpoint",
+  "5883": "excluded endpoint",
+  "5893": "excluded endpoint",
+  "5909": "excluded endpoint",
+  "5919": "excluded endpoint",
+  "5925": "excluded endpoint",
+  "5927": "excluded endpoint",
+  "5931": "excluded endpoint",
+  "5940": "excluded endpoint",
+  "5945": "repeated toptee.val instruction",
+  "5948": "excluded endpoint",
+  "5958": "excluded endpoint",
+  "5961": "excluded endpoint",
+  "5962": "excluded endpoint",
+  "5966": "excluded endpoint",
+  "5969": "repeated toptee.val instruction",
+  "5980": "excluded endpoint",
+  "5981": "excluded endpoint",
+  "5985": "excluded endpoint",
+  "5988": "excluded endpoint",
+  "5996": "excluded endpoint",
+  "6005": "excluded endpoint",
+  "6012": "excluded endpoint",
+  "6020": "excluded endpoint",
+  "6022": "excluded endpoint",
+  "6025": "excluded endpoint"
+ },
+ "pools": {
+  "top1": {
+   "source": "toptee_train",
+   "gallery": 4887,
+   "queries": 1663,
+   "used_products": 2446,
+   "unique_references": 1202,
+   "unique_targets": 1663,
+   "unordered_pairs": 1638,
+   "components_with_queries": 810,
+   "max_component": 36,
+   "kind": {
+    "sleeve+color+graphic": 241,
+    "sleeve+color": 491,
+    "sleeve+graphic": 62,
+    "color+graphic": 403,
+    "color": 334,
+    "sleeve": 60,
+    "other": 35,
+    "graphic": 37
+   },
+   "guard": {
+    "None": 241,
+    "2": 491,
+    "1": 122,
+    "0": 809
+   },
+   "mode": {
+    "none": 241,
+    "inferred": 1422
+   },
+   "parser_sha256": "f95f75043e3cabbbdd729b5f6eda1a68dfa44cdcca83aa0e5ac4046bddb3ffb4"
+  },
+  "top2": {
+   "source": "toptee_train",
+   "gallery": 4887,
+   "queries": 1655,
+   "used_products": 2446,
+   "unique_references": 1237,
+   "unique_targets": 1655,
+   "unordered_pairs": 1638,
+   "components_with_queries": 811,
+   "max_component": 27,
+   "kind": {
+    "sleeve+color": 470,
+    "color+graphic": 387,
+    "color": 340,
+    "graphic": 40,
+    "sleeve": 79,
+    "sleeve+color+graphic": 246,
+    "other": 31,
+    "sleeve+graphic": 62
+   },
+   "guard": {
+    "2": 471,
+    "0": 797,
+    "1": 141,
+    "None": 246
+   },
+   "mode": {
+    "inferred": 1408,
+    "none": 246,
+    "explicit": 1
+   },
+   "parser_sha256": "f95f75043e3cabbbdd729b5f6eda1a68dfa44cdcca83aa0e5ac4046bddb3ffb4"
+  },
+  "top3": {
+   "source": "toptee_train",
+   "gallery": 4886,
+   "queries": 1656,
+   "used_products": 2444,
+   "unique_references": 1235,
+   "unique_targets": 1656,
+   "unordered_pairs": 1635,
+   "components_with_queries": 810,
+   "max_component": 17,
+   "kind": {
+    "sleeve+color": 488,
+    "color": 313,
+    "color+graphic": 398,
+    "sleeve+color+graphic": 261,
+    "sleeve+graphic": 51,
+    "sleeve": 60,
+    "other": 44,
+    "graphic": 41
+   },
+   "guard": {
+    "2": 488,
+    "0": 796,
+    "None": 261,
+    "1": 111
+   },
+   "mode": {
+    "inferred": 1395,
+    "none": 261
+   },
+   "parser_sha256": "f95f75043e3cabbbdd729b5f6eda1a68dfa44cdcca83aa0e5ac4046bddb3ffb4"
+  }
+ }
+}

@@ -1,0 +1,18 @@
+{
+  "complete": true,
+  "mode": "aligned",
+  "config_hash": "f1901cf39f675e08",
+  "query_count": 292,
+  "records": 2920,
+  "invalid": 0,
+  "new_calls_this_invocation": 2920,
+  "rankings_sha256": "0ef0ab0efe44b3dda09e6eefaa4981da9712802f9422c7d9f2c3211e448c3ff3",
+  "model_forward_seconds_all_records": 464.7014154002245,
+  "peak_allocated_MiB": 4153.40185546875,
+  "paired_runner_wall_seconds_including_both_modes": 1929.7604441000003,
+  "recall_percent": {
+    "R@1": 36.64383561643836,
+    "R@5": 87.67123287671232,
+    "R@10": 90.75342465753425
+  }
+}

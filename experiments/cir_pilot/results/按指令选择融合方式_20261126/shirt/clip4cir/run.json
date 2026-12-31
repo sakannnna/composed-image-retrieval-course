@@ -1,0 +1,16 @@
+{
+  "model": "FashionIQ RN50x4_fullft",
+  "checkpoint_sha256": {
+    "fiq_clip_RN50x4_fullft.pt": "4111ac139cf96ac0cf31b30bf8f55b654247b06f0f5fbee4fe8dcc8c1c7cfd2f",
+    "fiq_comb_RN50x4_fullft.pt": "7c7c0a10fb4c995cb1ded9ad70a58891d50c622263c54131523bfb232b493f8e"
+  },
+  "device": "cuda",
+  "control": "Official element_wise_sum: normalize(image + text); same image gallery.",
+  "scoring_seconds": 141.8738072999986,
+  "queries": 2038,
+  "gallery": 6346,
+  "manifest_sha256": "14972b4072388eaf79c39c76ebeefe69dee3c583f1f8c4f3f4603d0f9bfc8498",
+  "text_sha256": "8a5eeab18a8ecd2b75acfd2e946b7fdba0aeb47446c30f5e07c2847471e87d37",
+  "exclusion": "reference only",
+  "tie_handling": "stable in official gallery order"
+}

@@ -1,0 +1,911 @@
+{
+ "source": "dress",
+ "input_products": 3817,
+ "input_queries": 2017,
+ "retained_products": 3703,
+ "retained_queries": 1958,
+ "dropped_by_reason": {
+  "dress.file": 108,
+  "old_toptee.similar": 3,
+  "dress.similar": 3
+ },
+ "query_reasons": {
+  "excluded endpoint": 59
+ },
+ "dropped": {
+  "B00A8E71LY": [
+   "file",
+   [
+    "dress",
+    "B00AQC6IXA"
+   ]
+  ],
+  "B00ALSQTR4": [
+   "similar",
+   [
+    "old_toptee",
+    "B0085U04GW"
+   ]
+  ],
+  "B00BU4D3AY": [
+   "file",
+   [
+    "dress",
+    "B009MQBGX8"
+   ]
+  ],
+  "B00BEJ34Q8": [
+   "file",
+   [
+    "dress",
+    "B00A16DXWK"
+   ]
+  ],
+  "B00AWMQCZS": [
+   "file",
+   [
+    "dress",
+    "B009NBO0EY"
+   ]
+  ],
+  "B00CAKLNY0": [
+   "file",
+   [
+    "dress",
+    "B00A16DXWK"
+   ]
+  ],
+  "B00ASI7H64": [
+   "file",
+   [
+    "dress",
+    "B009MQBGX8"
+   ]
+  ],
+  "B00BPS1REY": [
+   "similar",
+   [
+    "dress",
+    "B00BW4RJKM"
+   ]
+  ],
+  "B00APYBFPK": [
+   "file",
+   [
+    "dress",
+    "B00AYWXQ9Q"
+   ]
+  ],
+  "B00A2WM7QQ": [
+   "file",
+   [
+    "dress",
+    "B00A2WN3JQ"
+   ]
+  ],
+  "B00CGY6RJ6": [
+   "file",
+   [
+    "dress",
+    "B00CZ6G09C"
+   ]
+  ],
+  "B00ASPC9WE": [
+   "file",
+   [
+    "dress",
+    "B00AOA2B8A"
+   ]
+  ],
+  "B009HK2P2A": [
+   "file",
+   [
+    "dress",
+    "B00AYWXQ9Q"
+   ]
+  ],
+  "B00CIQE758": [
+   "file",
+   [
+    "dress",
+    "B00A16DXWK"
+   ]
+  ],
+  "B0090SH86M": [
+   "file",
+   [
+    "dress",
+    "B00ALSQTR4"
+   ]
+  ],
+  "B00C3CUNT6": [
+   "file",
+   [
+    "dress",
+    "B00BFPGAGM"
+   ]
+  ],
+  "B00CHY5MUA": [
+   "file",
+   [
+    "dress",
+    "B00CFFFJYU"
+   ]
+  ],
+  "B00CBBV3ZC": [
+   "file",
+   [
+    "dress",
+    "B00AY7T83E"
+   ]
+  ],
+  "B00CWZT2SW": [
+   "file",
+   [
+    "dress",
+    "B00ALSQTR4"
+   ]
+  ],
+  "B00ALSQQKY": [
+   "file",
+   [
+    "dress",
+    "B00A16DXWK"
+   ]
+  ],
+  "B009NBNYNC": [
+   "file",
+   [
+    "dress",
+    "B009NBO0EY"
+   ]
+  ],
+  "B00DN2F1YM": [
+   "file",
+   [
+    "dress",
+    "B00CO2NVFS"
+   ]
+  ],
+  "B00AV5J578": [
+   "file",
+   [
+    "dress",
+    "B00DN2EJK4"
+   ]
+  ],
+  "B00B2JHXOE": [
+   "file",
+   [
+    "dress",
+    "B00BZTBYQO"
+   ]
+  ],
+  "B004RKWXU4": [
+   "file",
+   [
+    "dress",
+    "B004H3WW2A"
+   ]
+  ],
+  "B0083QFE0Y": [
+   "file",
+   [
+    "dress",
+    "B0083QFSRS"
+   ]
+  ],
+  "B00DUX3B9G": [
+   "file",
+   [
+    "dress",
+    "B00ATNDIM0"
+   ]
+  ],
+  "B00BNRBG9I": [
+   "file",
+   [
+    "dress",
+    "B00CYA7IQI"
+   ]
+  ],
+  "B00AFS3PTA": [
+   "file",
+   [
+    "dress",
+    "B00CYA7IQI"
+   ]
+  ],
+  "B006ZZ6VUW": [
+   "file",
+   [
+    "dress",
+    "B009DIGA5O"
+   ]
+  ],
+  "B00AQC6O9S": [
+   "file",
+   [
+    "dress",
+    "B00AQC6IXA"
+   ]
+  ],
+  "B00BQX3Z0M": [
+   "file",
+   [
+    "dress",
+    "B00A16DXWK"
+   ]
+  ],
+  "B00ALSDNIM": [
+   "similar",
+   [
+    "old_toptee",
+    "B008BPJBFG"
+   ]
+  ],
+  "B00AR7VQOU": [
+   "file",
+   [
+    "dress",
+    "B00C1YXK78"
+   ]
+  ],
+  "B00BQX461E": [
+   "file",
+   [
+    "dress",
+    "B00A16DXWK"
+   ]
+  ],
+  "B00BG3P712": [
+   "file",
+   [
+    "dress",
+    "B00CYA7IQI"
+   ]
+  ],
+  "B009YKDK9U": [
+   "similar",
+   [
+    "old_toptee",
+    "B000XSCURU"
+   ]
+  ],
+  "B009NDBXTW": [
+   "file",
+   [
+    "dress",
+    "B00A0JG2NA"
+   ]
+  ],
+  "B00CLCYUCO": [
+   "file",
+   [
+    "dress",
+    "B00CBBW5JA"
+   ]
+  ],
+  "B00APYB5LO": [
+   "file",
+   [
+    "dress",
+    "B00AYWXQ9Q"
+   ]
+  ],
+  "B00BU4CS82": [
+   "file",
+   [
+    "dress",
+    "B009MQBGX8"
+   ]
+  ],
+  "B00AKR44XM": [
+   "file",
+   [
+    "dress",
+    "B00A16DXWK"
+   ]
+  ],
+  "B00AIL3OAO": [
+   "file",
+   [
+    "dress",
+    "B00AIL431S"
+   ]
+  ],
+  "B00B2FEFNU": [
+   "similar",
+   [
+    "dress",
+    "B00B1AVTWG"
+   ]
+  ],
+  "B00B2JIFRS": [
+   "file",
+   [
+    "dress",
+    "B00BFPGAGM"
+   ]
+  ],
+  "B00BI3DRHG": [
+   "file",
+   [
+    "dress",
+    "B00BFPGAGM"
+   ]
+  ],
+  "B00ASPCCRQ": [
+   "file",
+   [
+    "dress",
+    "B00AOA2B8A"
+   ]
+  ],
+  "B009LJ8E8Q": [
+   "file",
+   [
+    "dress",
+    "B00AQC6IXA"
+   ]
+  ],
+  "B00B9UFS2A": [
+   "file",
+   [
+    "dress",
+    "B009DIGA5O"
+   ]
+  ],
+  "B00AKB3PCY": [
+   "file",
+   [
+    "dress",
+    "B00CSQ15KS"
+   ]
+  ],
+  "B00B97F3W8": [
+   "file",
+   [
+    "dress",
+    "B00DN2EJK4"
+   ]
+  ],
+  "B00ASIFVDU": [
+   "file",
+   [
+    "dress",
+    "B00BFPGAGM"
+   ]
+  ],
+  "B00BG3P686": [
+   "file",
+   [
+    "dress",
+    "B00CYA7IQI"
+   ]
+  ],
+  "B00B5RCXGQ": [
+   "file",
+   [
+    "dress",
+    "B00ATNDIM0"
+   ]
+  ],
+  "B0097O0ITI": [
+   "file",
+   [
+    "dress",
+    "B00C1YXK78"
+   ]
+  ],
+  "B00BPRK674": [
+   "file",
+   [
+    "dress",
+    "B00AYE3UIG"
+   ]
+  ],
+  "B00BIFKP4W": [
+   "file",
+   [
+    "dress",
+    "B00ALRWSPW"
+   ]
+  ],
+  "B00ALSQOYW": [
+   "file",
+   [
+    "dress",
+    "B00A16DXWK"
+   ]
+  ],
+  "B00BCXVZIK": [
+   "file",
+   [
+    "dress",
+    "B00AXVWIQK"
+   ]
+  ],
+  "B00AO1VVB2": [
+   "file",
+   [
+    "dress",
+    "B00AO1VRF2"
+   ]
+  ],
+  "B00CGTBXK4": [
+   "file",
+   [
+    "dress",
+    "B00CYA7IQI"
+   ]
+  ],
+  "B00DU6GJJC": [
+   "file",
+   [
+    "dress",
+    "B00DU6GMRG"
+   ]
+  ],
+  "B00BB92NA4": [
+   "file",
+   [
+    "dress",
+    "B00A2WN3JQ"
+   ]
+  ],
+  "B00AYXA5D0": [
+   "file",
+   [
+    "dress",
+    "B00A16DXWK"
+   ]
+  ],
+  "B00ATNNICU": [
+   "file",
+   [
+    "dress",
+    "B00ATNNKXW"
+   ]
+  ],
+  "B009T57EWE": [
+   "file",
+   [
+    "dress",
+    "B00AX89IM0"
+   ]
+  ],
+  "B00BDF0SOO": [
+   "file",
+   [
+    "dress",
+    "B00A2WN3JQ"
+   ]
+  ],
+  "B00AOGLTAK": [
+   "file",
+   [
+    "dress",
+    "B00AE49HJC"
+   ]
+  ],
+  "B00CZ6G7SQ": [
+   "file",
+   [
+    "dress",
+    "B00CGY6SW2"
+   ]
+  ],
+  "B009USHPIS": [
+   "file",
+   [
+    "dress",
+    "B00DN2EJK4"
+   ]
+  ],
+  "B009EUAHGY": [
+   "file",
+   [
+    "dress",
+    "B00B8R3RQ8"
+   ]
+  ],
+  "B00DRCJ07C": [
+   "file",
+   [
+    "dress",
+    "B00DN2EJK4"
+   ]
+  ],
+  "B001HK23KM": [
+   "file",
+   [
+    "dress",
+    "B001HK23TS"
+   ]
+  ],
+  "B00BG4M4BM": [
+   "file",
+   [
+    "dress",
+    "B00BFPGAGM"
+   ]
+  ],
+  "B00B8022P2": [
+   "file",
+   [
+    "dress",
+    "B00ALSQTR4"
+   ]
+  ],
+  "B00A8E77A4": [
+   "file",
+   [
+    "dress",
+    "B00AQC6IXA"
+   ]
+  ],
+  "B008S4C5US": [
+   "file",
+   [
+    "dress",
+    "B00AQC6IXA"
+   ]
+  ],
+  "B00AOIUD96": [
+   "file",
+   [
+    "dress",
+    "B00BARLYPM"
+   ]
+  ],
+  "B00AWKKMWE": [
+   "file",
+   [
+    "dress",
+    "B00AWKKHOC"
+   ]
+  ],
+  "B00AKTTQCY": [
+   "file",
+   [
+    "dress",
+    "B00A2WN3JQ"
+   ]
+  ],
+  "B00ABEZREY": [
+   "file",
+   [
+    "dress",
+    "B00AQC6IXA"
+   ]
+  ],
+  "B00A6XM32E": [
+   "file",
+   [
+    "dress",
+    "B00C1YXK78"
+   ]
+  ],
+  "B00BB92KEI": [
+   "file",
+   [
+    "dress",
+    "B00A2WN3JQ"
+   ]
+  ],
+  "B00AV5J5NW": [
+   "file",
+   [
+    "dress",
+    "B00DN2EJK4"
+   ]
+  ],
+  "B00CZ6XXF6": [
+   "file",
+   [
+    "dress",
+    "B00DONTLP0"
+   ]
+  ],
+  "B008B8461W": [
+   "file",
+   [
+    "dress",
+    "B00BTT3R0Q"
+   ]
+  ],
+  "B00CE8ZB2S": [
+   "file",
+   [
+    "dress",
+    "B00CE91WRK"
+   ]
+  ],
+  "B00921LO9E": [
+   "file",
+   [
+    "dress",
+    "B00AQC6IXA"
+   ]
+  ],
+  "B00BD8R89E": [
+   "similar",
+   [
+    "dress",
+    "B007TM3Y28"
+   ]
+  ],
+  "B00AWMQH44": [
+   "file",
+   [
+    "dress",
+    "B009NBO0EY"
+   ]
+  ],
+  "B00BFPGDHI": [
+   "file",
+   [
+    "dress",
+    "B00BFPGAGM"
+   ]
+  ],
+  "B00CBDQCSS": [
+   "file",
+   [
+    "dress",
+    "B00CSQ15KS"
+   ]
+  ],
+  "B009MJQOJG": [
+   "file",
+   [
+    "dress",
+    "B00BUKTZNM"
+   ]
+  ],
+  "B00BQX4A2O": [
+   "file",
+   [
+    "dress",
+    "B00BJEV35C"
+   ]
+  ],
+  "B004H8FEAC": [
+   "file",
+   [
+    "dress",
+    "B004H3WW2A"
+   ]
+  ],
+  "B00BDGE5DI": [
+   "file",
+   [
+    "dress",
+    "B00A16DXWK"
+   ]
+  ],
+  "B00BCDZDZG": [
+   "file",
+   [
+    "dress",
+    "B00CE91WRK"
+   ]
+  ],
+  "B00BCMG8A6": [
+   "file",
+   [
+    "dress",
+    "B00BCFZQFG"
+   ]
+  ],
+  "B00CC61S9W": [
+   "file",
+   [
+    "dress",
+    "B00DN2EJK4"
+   ]
+  ],
+  "B00C75GP3C": [
+   "file",
+   [
+    "dress",
+    "B00C75HO5U"
+   ]
+  ],
+  "B00ANOMAUG": [
+   "file",
+   [
+    "dress",
+    "B00A16DXWK"
+   ]
+  ],
+  "B00A8QV5SW": [
+   "file",
+   [
+    "dress",
+    "B00C1YXK78"
+   ]
+  ],
+  "B004HX0CP4": [
+   "file",
+   [
+    "dress",
+    "B004HX2DYW"
+   ]
+  ],
+  "B00AR9KO32": [
+   "file",
+   [
+    "dress",
+    "B00BB9I81W"
+   ]
+  ],
+  "B00BN6QQJY": [
+   "file",
+   [
+    "dress",
+    "B00AE49HJC"
+   ]
+  ],
+  "B00AO1VEBO": [
+   "file",
+   [
+    "dress",
+    "B00AO1VRF2"
+   ]
+  ],
+  "B00AGYMN0U": [
+   "file",
+   [
+    "dress",
+    "B00CGY6SW2"
+   ]
+  ],
+  "B00EVODFJE": [
+   "file",
+   [
+    "dress",
+    "B00EVODFOE"
+   ]
+  ],
+  "B00AW8TCHC": [
+   "file",
+   [
+    "dress",
+    "B00BARLYPM"
+   ]
+  ],
+  "B00B66B42U": [
+   "file",
+   [
+    "dress",
+    "B009DIGA5O"
+   ]
+  ],
+  "B00CIQD2MW": [
+   "file",
+   [
+    "dress",
+    "B00A16DXWK"
+   ]
+  ],
+  "B00BBUR19Q": [
+   "file",
+   [
+    "dress",
+    "B00AO1VRF2"
+   ]
+  ],
+  "B00CG5QJF2": [
+   "file",
+   [
+    "dress",
+    "B00BG3NQE2"
+   ]
+  ],
+  "B00E0WS00G": [
+   "file",
+   [
+    "dress",
+    "B00C9UBOEA"
+   ]
+  ]
+ },
+ "excluded_queries": {
+  "45": "excluded endpoint",
+  "67": "excluded endpoint",
+  "158": "excluded endpoint",
+  "253": "excluded endpoint",
+  "288": "excluded endpoint",
+  "311": "excluded endpoint",
+  "316": "excluded endpoint",
+  "331": "excluded endpoint",
+  "359": "excluded endpoint",
+  "365": "excluded endpoint",
+  "394": "excluded endpoint",
+  "411": "excluded endpoint",
+  "427": "excluded endpoint",
+  "535": "excluded endpoint",
+  "562": "excluded endpoint",
+  "572": "excluded endpoint",
+  "600": "excluded endpoint",
+  "611": "excluded endpoint",
+  "737": "excluded endpoint",
+  "755": "excluded endpoint",
+  "830": "excluded endpoint",
+  "848": "excluded endpoint",
+  "855": "excluded endpoint",
+  "863": "excluded endpoint",
+  "1018": "excluded endpoint",
+  "1027": "excluded endpoint",
+  "1066": "excluded endpoint",
+  "1077": "excluded endpoint",
+  "1101": "excluded endpoint",
+  "1105": "excluded endpoint",
+  "1135": "excluded endpoint",
+  "1156": "excluded endpoint",
+  "1280": "excluded endpoint",
+  "1287": "excluded endpoint",
+  "1301": "excluded endpoint",
+  "1321": "excluded endpoint",
+  "1340": "excluded endpoint",
+  "1362": "excluded endpoint",
+  "1469": "excluded endpoint",
+  "1488": "excluded endpoint",
+  "1536": "excluded endpoint",
+  "1549": "excluded endpoint",
+  "1561": "excluded endpoint",
+  "1611": "excluded endpoint",
+  "1639": "excluded endpoint",
+  "1649": "excluded endpoint",
+  "1661": "excluded endpoint",
+  "1688": "excluded endpoint",
+  "1735": "excluded endpoint",
+  "1743": "excluded endpoint",
+  "1815": "excluded endpoint",
+  "1834": "excluded endpoint",
+  "1859": "excluded endpoint",
+  "1872": "excluded endpoint",
+  "1879": "excluded endpoint",
+  "1937": "excluded endpoint",
+  "1977": "excluded endpoint",
+  "1980": "excluded endpoint",
+  "1987": "excluded endpoint"
+ },
+ "pools": {
+  "dress": {
+   "source": "dress",
+   "gallery": 3703,
+   "queries": 1958,
+   "used_products": 2569,
+   "unique_references": 1305,
+   "unique_targets": 1958,
+   "unordered_pairs": 1920,
+   "components_with_queries": 652,
+   "max_component": 22,
+   "kind": {
+    "sleeve+color": 527,
+    "color+graphic": 326,
+    "sleeve+color+graphic": 268,
+    "sleeve": 113,
+    "color": 527,
+    "graphic": 60,
+    "sleeve+graphic": 65,
+    "other": 72
+   },
+   "guard": {
+    "2": 531,
+    "0": 981,
+    "None": 268,
+    "1": 178
+   },
+   "mode": {
+    "inferred": 1686,
+    "none": 268,
+    "explicit": 4
+   },
+   "parser_sha256": "f95f75043e3cabbbdd729b5f6eda1a68dfa44cdcca83aa0e5ac4046bddb3ffb4"
+  }
+ }
+}

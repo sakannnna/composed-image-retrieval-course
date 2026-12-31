@@ -1,0 +1,28 @@
+{
+ "images": 2298,
+ "queries": 1913,
+ "cached_text_rows": 292,
+ "cached_unique_texts": 276,
+ "covered_text_rows": 361,
+ "missing_unique_texts": 1487,
+ "checks": [
+  {
+   "subset": "development",
+   "n": 292,
+   "max_score_error": 1.4901161193847656e-07,
+   "max_regret": 0.0
+  },
+  {
+   "subset": "macir_heldout",
+   "n": 1621,
+   "max_score_error": 5.662441253662109e-07,
+   "max_regret": 0.0
+  }
+ ],
+ "sources": {
+  "cache/a08a1120b3686698/features.pt": "9b1f3360c8ce510830f479d821e4f4c000747c57d2459371befbbb4683332645",
+  "results/development/query_features.pt": "40c5123667f038608cf57497b01f002f2b41acf40ac895f460df01efea173392",
+  "results/固定验证_20261118/baselines/macir_heldout/query_features.pt": "0d37381dd705b4845f811d0a2874380efb76a2c357b9fd495e397a863aaae389"
+ },
+ "reused_sha256": "a66961ffdc01aecb5f4fcb70d0b338c0a57678f4298e836533b74297a73bcd28"
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "source": "COCO unlabeled2017, local CIRCO archive. Selected for visible editable subjects from a fixed draw of 54 (Python random seed 2026112501), excluding all labeled CIRCO validation reference and positive IDs and the five previous natural-gallery pairs.",
+  "layout": "Three source photos, one scene per row, two variants per scene. Left and right are training labels A and B. Whole scene is excluded if either variant is ambiguous or has material unrequested changes.",
+  "boards": {
+    "A": [
+      [507105,"mountain bus","shows the same bus on the stone bridge with its body painted bright yellow","shows the same bus on the stone bridge with its body painted dark blue"],
+      [320971,"cow in pasture","replaces the brown cow with a single white sheep in the same field","replaces the brown cow with a single white horse in the same field"],
+      [152589,"wrapped food and a drink","replaces the water bottle beside the food with a red paper cup","replaces the water bottle beside the food with a green paper cup"]
+    ],
+    "B": [
+      [365285,"airplane in the sky","shows the same flying airplane with a yellow fuselage","shows the same flying airplane with a dark green fuselage"],
+      [558727,"sunflowers","replaces the yellow flowers with a bouquet of red tulips","replaces the yellow flowers with a bouquet of white daisies"],
+      [520052,"black cat in a sink","shows a white cat in the sink in place of the black cat","shows an orange tabby cat in the sink in place of the black cat"]
+    ],
+    "C": [
+      [203192,"street hydrant","shows the fire hydrant painted blue on the same lawn","shows the fire hydrant painted yellow on the same lawn"],
+      [370993,"giraffe","shows two giraffes standing together in the grass instead of just one","shows one zebra standing in the grass in place of the giraffe"],
+      [411882,"pizza slice","has sliced mushrooms instead of pepperoni on the pizza slice","has black olive rings instead of pepperoni on the pizza slice"]
+    ],
+    "D": [
+      [244681,"car beside a parking meter","shows a red car with two broad white racing stripes on the hood beside the parking meter","shows a solid red car with no stripes on the hood beside the parking meter"],
+      [379220,"windsurfer","shows a windsurfer with a bright red sail on the same waves","shows a windsurfer with a bright yellow sail on the same waves"],
+      [518739,"living room fireplace","shows a stack of logs burning with bright flames in the fireplace","shows a stack of unlit logs in the fireplace with no flames"]
+    ],
+    "E": [
+      [416698,"clock building","shows the clock building in bright daylight beneath a clear blue sky","shows the clock building at night with the clock face illuminated"],
+      [200279,"black bear","shows the black bear standing on snow instead of the forest floor","shows the black bear standing in shallow water instead of the forest floor"],
+      [199593,"brick wall by a street","adds a yellow bicycle leaning against the brick wall","adds a red motor scooter parked against the brick wall"]
+    ],
+    "F": [
+      [177396,"sliced fruit on a white plate","replaces the green fruit slices on the plate with sliced red strawberries","replaces the green fruit slices on the plate with orange wedges"],
+      [451042,"speckled hen","replaces the speckled hen with a reddish brown rooster beside the same fence","replaces the speckled hen with a white duck beside the same fence"],
+      [216791,"frisbee player","shows the same player in a solid yellow shirt","shows the same player in a shirt with red and white horizontal stripes"]
+    ]
+  }
+}

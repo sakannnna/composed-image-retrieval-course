@@ -1,0 +1,103 @@
+{
+ "catalog_rows": 50025,
+ "directed_queries_checked": 720,
+ "single_solution_count": 720,
+ "unique_product_groups": 360,
+ "query_image_sizes": {
+  "(136, 102)": 720
+ },
+ "by_subset": {
+  "A": {
+   "pairs": 164,
+   "color_id_equal": 0,
+   "same_model": 164,
+   "foreground_rgb_mae_p25_p50_p75": [
+    15.988,
+    28.131,
+    57.702
+   ],
+   "silhouette_iou_p25_p50_p75": [
+    0.768,
+    0.866,
+    0.905
+   ]
+  },
+  "B": {
+   "pairs": 196,
+   "color_id_equal": 196,
+   "same_model": 0,
+   "foreground_rgb_mae_p25_p50_p75": [
+    5.173,
+    11.392,
+    20.909
+   ],
+   "silhouette_iou_p25_p50_p75": [
+    0.62,
+    0.741,
+    0.84
+   ]
+  }
+ },
+ "by_field": {
+  "Material": {
+   "pairs": 164,
+   "color_id_equal": 0,
+   "same_model": 164,
+   "foreground_rgb_mae_p25_p50_p75": [
+    15.988,
+    28.131,
+    57.702
+   ],
+   "silhouette_iou_p25_p50_p75": [
+    0.768,
+    0.866,
+    0.905
+   ]
+  },
+  "ToeStyle": {
+   "pairs": 29,
+   "color_id_equal": 29,
+   "same_model": 0,
+   "foreground_rgb_mae_p25_p50_p75": [
+    5.242,
+    7.87,
+    14.783
+   ],
+   "silhouette_iou_p25_p50_p75": [
+    0.739,
+    0.846,
+    0.885
+   ]
+  },
+  "Closure": {
+   "pairs": 72,
+   "color_id_equal": 72,
+   "same_model": 0,
+   "foreground_rgb_mae_p25_p50_p75": [
+    4.159,
+    10.149,
+    21.695
+   ],
+   "silhouette_iou_p25_p50_p75": [
+    0.584,
+    0.73,
+    0.8
+   ]
+  },
+  "HeelHeight": {
+   "pairs": 95,
+   "color_id_equal": 95,
+   "same_model": 0,
+   "foreground_rgb_mae_p25_p50_p75": [
+    6.502,
+    13.492,
+    21.814
+   ],
+   "silhouette_iou_p25_p50_p75": [
+    0.611,
+    0.737,
+    0.829
+   ]
+  }
+ }
+}

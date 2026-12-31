@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>添加与替换 · 六组试标</title>
+<style>
+:root{color-scheme:light;--paper:#f6f5f0;--ink:#1b332f;--green:#176554;--line:#d9dfd7;--muted:#55675f;--white:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 "Segoe UI","Microsoft YaHei",system-ui,sans-serif}
+main{max-width:1540px;margin:0 auto;padding:40px clamp(15px,4vw,65px) 70px}
+header{border-top:5px solid var(--green);padding:23px 0 20px}
+h1{font-size:clamp(30px,3.1vw,49px);line-height:1.2;letter-spacing:-.045em;margin:5px 0 13px}
+p{margin:7px 0;max-width:90ch}
+nav{display:flex;gap:7px;flex-wrap:wrap;margin:18px 0 0}
+a{color:var(--green);text-decoration:underline;text-underline-offset:3px}
+nav a{background:#e5ece5;border-radius:5px;text-decoration:none;padding:4px 11px;white-space:nowrap}
+nav a:hover,nav a:focus-visible{background:#d0e3d5}
+section{padding:25px 0;border-top:1px solid #bcc9c0;scroll-margin-top:12px}
+h2{display:flex;align-items:baseline;gap:12px;margin:0 0 15px;font-size:clamp(21px,2vw,30px);line-height:1.3}
+h2 em{font-size:16px;letter-spacing:.04em;font-weight:600;font-style:normal;color:var(--green)}
+.samples,.pool,.controlimgs{display:grid;gap:10px}
+.samples{grid-template-columns:repeat(auto-fit,minmax(min(192px,100%),1fr))}
+figure{margin:0;border:1px solid var(--line);border-radius:7px;overflow:hidden;background:var(--white)}
+.ref{box-shadow:inset 0 -3px 0 var(--green)}
+figure img{display:block;width:100%;height:clamp(124px,14vw,207px);object-fit:contain;background:#eaece6}
+figcaption{padding:10px 12px 12px}
+figcaption small{display:block;color:var(--green);font-size:12px}
+figcaption b{display:block;margin:3px 0;font-size:16px;line-height:1.4}
+figcaption p,details p,header p{color:var(--muted)}
+figcaption p{font-size:14px;line-height:1.5;margin:4px 0}
+details{margin:12px 0 0}
+summary{cursor:pointer;color:var(--green);padding:6px 0;font-weight:600}
+summary:hover,summary:focus-visible{color:#103e32}
+.pool{margin-top:8px;grid-template-columns:repeat(auto-fill,minmax(min(175px,100%),1fr))}
+.pool img,.controlimgs img{height:145px}
+.pool figcaption,.controlimgs figcaption{padding:3px 9px;font-size:13px}
+.controlimgs{grid-template-columns:repeat(2,minmax(95px,215px));margin:8px 0}
+#checks>details{background:white;border:1px solid var(--line);border-radius:6px;padding:8px 15px}
+footer{font-size:14px;color:var(--muted);padding-top:18px}
+@media(max-width:550px){main{padding-top:16px}.samples,.pool{grid-template-columns:repeat(2,minmax(0,1fr))}figcaption{padding:7px}.samples figure img{height:124px}}
+</style>
+<main>
+<header>
+<h1>添加与替换，看图核对</h1>
+<p>六个场景，19 条指令。每组第一张是参考图，后面依次是我给每条指令选的答案。展开“全部候选图”，可以检查有无漏选或误选。</p>
+<p><strong>优先看标有「助手补标 · 待核」的五张。</strong>其余 14 条在 MA-CIR 元数据中已有相同参考图、目标图和操作的记录，页面使用了更明确的指令。样例来自开发部分。</p>
+<nav aria-label="跳转到场景"><a href="#S01">狗与猫</a><a href="#S02">骰子与梨</a><a href="#S03">马与胡萝卜</a><a href="#S04">弦乐器与背包</a><a href="#S05">花与台灯</a><a href="#S06">金属球与咖啡杯</a><a href="#checks">12 道官方对照题 ↓</a></nav>
+</header>
+<!--SAMPLES-->
+<section id="checks"><h2>12 道官方对照题</h2><p>另外从开发部分抽取 12 个不同场景，添加和替换各 6 题。答题时看原指令、参考图和乱序的同场景候选，记录首选后才对照官方目标。这里统计的是有限候选中的首选命中。</p><!--CHECKS--></section>
+<footer>图片与原始指令来自 MA-CIR；中文表述、试标与判断依据由本次整理。<a href="https://openaccess.thecvf.com/content/ICCV2025/papers/Byun_MA-CIR_A_Multimodal_Arithmetic_Benchmark_for_Composed_Image_Retrieval_ICCV_2025_paper.pdf">数据集论文</a></footer>
+</main>
+</html>

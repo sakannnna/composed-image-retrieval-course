@@ -1,0 +1,218 @@
+{
+  "dataset": "macir-heldout",
+  "mode": "direct",
+  "config_hash": "c423d02baa3cd5a3",
+  "all_queries_complete": true,
+  "total_queries": 1621,
+  "selection_rule": {
+    "improvement": "target becomes rank1 from old rank2..10; sort by old_target_rank descending, then numeric query_id ascending; first2",
+    "degradation": "target leaves old rank1; sort by new_target_rank descending, then numeric query_id ascending; first2"
+  },
+  "no_image_based_selection": true,
+  "no_direct_edit_results_read": true,
+  "source_files": {
+    "baseline": {
+      "path": ".\\experiments\\cir_pilot\\results\\固定验证_20261118\\baselines\\macir_heldout\\lincir_rankings.json",
+      "sha256": "9d99f950bf226e859fb34e65189ada9aa49d2b8f98456f765a42e178b9060ecd"
+    },
+    "direct_pure": {
+      "path": ".\\experiments\\cir_pilot\\results\\固定验证_20261118\\macir-heldout\\direct\\c423d02baa3cd5a3\\direct_pure_rankings.json",
+      "sha256": "fb973e332f59ae82cc4d9b582f37d39c89456b6c3f5096a257c7989ae07332bf"
+    }
+  },
+  "image_root": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images",
+  "cases": [
+    {
+      "query_id": 208,
+      "reference_image": "6243603118_f07a628653_o.jpg",
+      "relative_caption": "Make the mouse into a clock",
+      "target_image": "6243603118_f07a628653_o_edit_5.jpg",
+      "condition_type": "replace",
+      "composition_type": "naive_object",
+      "old_target_rank": 10,
+      "new_target_rank": 1,
+      "old_top1": "6243603118_f07a628653_o_edit_4.jpg",
+      "new_top1": "6243603118_f07a628653_o_edit_5.jpg",
+      "selection_group": "improvement",
+      "viewed_images": {
+        "reference_image": {
+          "path": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\6243603118_f07a628653_o.jpg",
+          "original_size": [
+            1200,
+            1785
+          ],
+          "sha256": "4852fe78fae6a3d7efbea3af793df93fcd71639a7c20af8b4194c36182fd4295"
+        },
+        "old_top1": {
+          "path": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\6243603118_f07a628653_o_edit_4.jpg",
+          "original_size": [
+            1200,
+            1785
+          ],
+          "sha256": "f5a1d006f0d80f750e73092ad2137c6b5d6aafc95c2ae06ce8913be7d860e518"
+        },
+        "new_top1": {
+          "path": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\6243603118_f07a628653_o_edit_5.jpg",
+          "original_size": [
+            1200,
+            1785
+          ],
+          "sha256": "22a228ad0bac0f0a063063434f4c8f94b55622f5c8b5b626c5e047320ec645e2"
+        },
+        "target_image": {
+          "path": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\6243603118_f07a628653_o_edit_5.jpg",
+          "original_size": [
+            1200,
+            1785
+          ],
+          "sha256": "22a228ad0bac0f0a063063434f4c8f94b55622f5c8b5b626c5e047320ec645e2"
+        }
+      },
+      "comparison_image": ".\\experiments\\cir_pilot\\results\\固定验证_20261118\\macir-heldout\\visual_review\\images\\q208_comparison.png"
+    },
+    {
+      "query_id": 369,
+      "reference_image": "6821613087_af6f14453e_o_edit_3.jpg",
+      "relative_caption": "Attach a bird that has its back to the camera and is standing still.",
+      "target_image": "6821613087_af6f14453e_o_edit_1.jpg",
+      "condition_type": "add",
+      "composition_type": "action",
+      "old_target_rank": 10,
+      "new_target_rank": 1,
+      "old_top1": "5826983005_00ec3fae13_o_edit_3.jpg",
+      "new_top1": "6821613087_af6f14453e_o_edit_1.jpg",
+      "selection_group": "improvement",
+      "viewed_images": {
+        "reference_image": {
+          "path": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\6821613087_af6f14453e_o_edit_3.jpg",
+          "original_size": [
+            913,
+            686
+          ],
+          "sha256": "ce3ae14b3521c4f9be854d0ce22bb8ec2dfbf765639eb5c7b35a05abec5e4ce2"
+        },
+        "old_top1": {
+          "path": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\5826983005_00ec3fae13_o_edit_3.jpg",
+          "original_size": [
+            3264,
+            2176
+          ],
+          "sha256": "fe36d42d50322bcc64d81ba3ba180c68a076b398c4ae0967571dbb704a01d599"
+        },
+        "new_top1": {
+          "path": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\6821613087_af6f14453e_o_edit_1.jpg",
+          "original_size": [
+            913,
+            686
+          ],
+          "sha256": "f22567f56ccd63145fdf39140107bb60d7002921f4ee81b86adf9c42f91e252f"
+        },
+        "target_image": {
+          "path": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\6821613087_af6f14453e_o_edit_1.jpg",
+          "original_size": [
+            913,
+            686
+          ],
+          "sha256": "f22567f56ccd63145fdf39140107bb60d7002921f4ee81b86adf9c42f91e252f"
+        }
+      },
+      "comparison_image": ".\\experiments\\cir_pilot\\results\\固定验证_20261118\\macir-heldout\\visual_review\\images\\q369_comparison.png"
+    },
+    {
+      "query_id": 177,
+      "reference_image": "9282885068_00ec40588c_o.jpg",
+      "relative_caption": "Clear the cat is standing upright",
+      "target_image": "9282885068_00ec40588c_o_edit_2.jpg",
+      "condition_type": "remove",
+      "composition_type": "action",
+      "old_target_rank": 1,
+      "new_target_rank": 9,
+      "old_top1": "9282885068_00ec40588c_o_edit_2.jpg",
+      "new_top1": "9282885068_00ec40588c_o_edit_1.jpg",
+      "selection_group": "degradation",
+      "viewed_images": {
+        "reference_image": {
+          "path": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\9282885068_00ec40588c_o.jpg",
+          "original_size": [
+            3638,
+            2598
+          ],
+          "sha256": "9ec9e995685fe295cd465e521cc264a05ecb68ded5d1b4025de10cc22230ef1a"
+        },
+        "old_top1": {
+          "path": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\9282885068_00ec40588c_o_edit_2.jpg",
+          "original_size": [
+            3638,
+            2598
+          ],
+          "sha256": "20c10a82ab6bb8f960ff166ac1259916a0d409f54fc73b67a0a52a796cf4a876"
+        },
+        "new_top1": {
+          "path": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\9282885068_00ec40588c_o_edit_1.jpg",
+          "original_size": [
+            3638,
+            2598
+          ],
+          "sha256": "a47a89b50a76a2dfe7299d8058b190f7af8adb6bbb5b1131422043efb11a7335"
+        },
+        "target_image": {
+          "path": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\9282885068_00ec40588c_o_edit_2.jpg",
+          "original_size": [
+            3638,
+            2598
+          ],
+          "sha256": "20c10a82ab6bb8f960ff166ac1259916a0d409f54fc73b67a0a52a796cf4a876"
+        }
+      },
+      "comparison_image": ".\\experiments\\cir_pilot\\results\\固定验证_20261118\\macir-heldout\\visual_review\\images\\q177_comparison.png"
+    },
+    {
+      "query_id": 623,
+      "reference_image": "15013294535_674943d7f0_o.jpg",
+      "relative_caption": "Substitute a fox that is leaning toward the other fox and appears to be nuzzling or grooming it with a hyena",
+      "target_image": "15013294535_674943d7f0_o_edit_4.jpg",
+      "condition_type": "replace",
+      "composition_type": "action",
+      "old_target_rank": 1,
+      "new_target_rank": 9,
+      "old_top1": "15013294535_674943d7f0_o_edit_4.jpg",
+      "new_top1": "15013294535_674943d7f0_o_edit_6.jpg",
+      "selection_group": "degradation",
+      "viewed_images": {
+        "reference_image": {
+          "path": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\15013294535_674943d7f0_o.jpg",
+          "original_size": [
+            1920,
+            1200
+          ],
+          "sha256": "4932cdf96cc928b367646af57a628f3b11b154ff2d06107ec39528e014fe51d9"
+        },
+        "old_top1": {
+          "path": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\15013294535_674943d7f0_o_edit_4.jpg",
+          "original_size": [
+            1920,
+            1200
+          ],
+          "sha256": "e3885682ee12b6989894ff47b8105c19598dd976442f4558a505018b3b796f39"
+        },
+        "new_top1": {
+          "path": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\15013294535_674943d7f0_o_edit_6.jpg",
+          "original_size": [
+            1920,
+            1200
+          ],
+          "sha256": "0aeaa334cfe9649874d26067df02df6db3a1ff9de161929d1eddc7d8c921a381"
+        },
+        "target_image": {
+          "path": ".\\experiments\\cir_pilot\\data\\MACIR_dataset\\images\\15013294535_674943d7f0_o_edit_4.jpg",
+          "original_size": [
+            1920,
+            1200
+          ],
+          "sha256": "e3885682ee12b6989894ff47b8105c19598dd976442f4558a505018b3b796f39"
+        }
+      },
+      "comparison_image": ".\\experiments\\cir_pilot\\results\\固定验证_20261118\\macir-heldout\\visual_review\\images\\q623_comparison.png"
+    }
+  ]
+}

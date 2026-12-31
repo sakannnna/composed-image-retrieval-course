@@ -1,0 +1,891 @@
+{
+  "928": {
+    "query_id": 928,
+    "candidate": null,
+    "reference": "3564158884_899c5676e2_o.jpg",
+    "cache_key": "0823e4306292d0b5a0a4479ed1a63c0375d806dd013060459119b8ae761e3a54",
+    "prompt_sha256": "09316bebe971022e8ff421b0f9c07d163da1ad6d8cc1ecfef4ac47cb9a69bacd",
+    "config_hash": "0f281a36ebd78cd9",
+    "status": "ok",
+    "raw": "```json\n{\n  \"target_description\": \"two giraffes in a grassy field with a small tree, but the right giraffe is missing\",\n  \"required\": [\n    \"the image contains two giraffes in a grassy field\",\n    \"the right giraffe is not present\"\n  ],\n  \"forbidden\": [\n    \"the image contains a giraffe on the right side\"\n  ],\n  \"preserve\": [\n    \"the image has a grassy field\",\n    \"the image has a tree\"\n  ]\n}\n```",
+    "parsed": {
+      "required": [
+        "the image contains two giraffes in a grassy field",
+        "the right giraffe is not present"
+      ],
+      "forbidden": [
+        "the image contains a giraffe on the right side"
+      ],
+      "preserve": [
+        "the image has a grassy field",
+        "the image has a tree"
+      ],
+      "target_description": "two giraffes in a grassy field with a small tree, but the right giraffe is missing"
+    },
+    "error": null,
+    "seconds": 4.785609899990959,
+    "input_tokens": 353,
+    "image_grid_thw": [
+      [
+        1,
+        22,
+        34
+      ]
+    ],
+    "peak_allocated_MiB": 4151.6982421875,
+    "peak_reserved_MiB": 4190.0
+  },
+  "1279": {
+    "query_id": 1279,
+    "candidate": null,
+    "reference": "6372707471_23fe613331_o_edit_3.jpg",
+    "cache_key": "8ae44946a5bda9f9f6bda27b9ca35cf282de9599669c83d03a3494d8367c96df",
+    "prompt_sha256": "77da51438d0b41f4bc174197216f5be5c80c0a871ebd5fff696921067ac45628",
+    "config_hash": "0f281a36ebd78cd9",
+    "status": "ok",
+    "raw": "```json\n{\n  \"target_description\": \"A tennis match on a blue court with a person in a defensive stance on the court.\",\n  \"required\": [\n    \"the image contains a tennis court with a net\",\n    \"a person is in a defensive stance\"\n  ],\n  \"forbidden\": [\n    \"a person in a standing position\"\n  ],\n  \"preserve\": [\n    \"a person in a light blue shirt\",\n    \"a person in a dark blue shirt\"\n  ]\n}\n```",
+    "parsed": {
+      "required": [
+        "the image contains a tennis court with a net",
+        "a person is in a defensive stance"
+      ],
+      "forbidden": [
+        "a person in a standing position"
+      ],
+      "preserve": [
+        "a person in a light blue shirt",
+        "a person in a dark blue shirt"
+      ],
+      "target_description": "A tennis match on a blue court with a person in a defensive stance on the court."
+    },
+    "error": null,
+    "seconds": 3.4571011000080034,
+    "input_tokens": 352,
+    "image_grid_thw": [
+      [
+        1,
+        26,
+        28
+      ]
+    ],
+    "peak_allocated_MiB": 4151.41015625,
+    "peak_reserved_MiB": 4190.0
+  },
+  "1387": {
+    "query_id": 1387,
+    "candidate": null,
+    "reference": "5497433341_8320f65620_o.jpg",
+    "cache_key": "45dcbf5927adf23b8f13576364c8cc0757571f62d18aa4bab0454adac79c561a",
+    "prompt_sha256": "279efdf5781518ee8d2724c4c3c093765f57d167770a2e0d2c518137c5f1e257",
+    "config_hash": "0f281a36ebd78cd9",
+    "status": "ok",
+    "raw": "```json\n{\n  \"target_description\": \"a white refrigerator with a washing machine's features, including a control panel and a large glass door, placed in a laundry room\",\n  \"required\": [\n    \"the appliance is a refrigerator\",\n    \"the appliance has a control panel and a large glass door\"\n  ],\n  \"forbidden\": [\n    \"the appliance is a washing machine\"\n  ],\n  \"preserve\": [\n    \"the appliance is in a laundry room\",\n    \"the appliance has a control panel and a large glass door\"\n  ]\n}\n```",
+    "parsed": {
+      "required": [
+        "the appliance is a refrigerator",
+        "the appliance has a control panel and a large glass door"
+      ],
+      "forbidden": [
+        "the appliance is a washing machine"
+      ],
+      "preserve": [
+        "the appliance is in a laundry room",
+        "the appliance has a control panel and a large glass door"
+      ],
+      "target_description": "a white refrigerator with a washing machine's features, including a control panel and a large glass door, placed in a laundry room"
+    },
+    "error": null,
+    "seconds": 3.694978799991077,
+    "input_tokens": 355,
+    "image_grid_thw": [
+      [
+        1,
+        34,
+        22
+      ]
+    ],
+    "peak_allocated_MiB": 4151.96142578125,
+    "peak_reserved_MiB": 4190.0
+  },
+  "225": {
+    "query_id": 225,
+    "candidate": null,
+    "reference": "7956369104_bcf31a77d5_o.jpg",
+    "cache_key": "df35587b93e04d42a847edfb71928f21324c5e847d5a4abc267d8f20a03d6467",
+    "prompt_sha256": "169997b3f41e963b27b0d96e775bc96510572c29de2bfb33105cce6cb54c01dc",
+    "config_hash": "0f281a36ebd78cd9",
+    "status": "ok",
+    "raw": "```json\n{\n  \"target_description\": \"a small brown bear cub standing in a grassy field with a larger bear in the background\",\n  \"required\": [\n    \"the image contains a small brown bear cub in the foreground\",\n    \"the image contains a larger bear in the background\"\n  ],\n  \"forbidden\": [\n    \"the larger bear is present in the image\"\n  ],\n  \"preserve\": [\n    \"the small bear cub is in the foreground\",\n    \"the larger bear is in the background\"\n  ]\n}\n```",
+    "parsed": {
+      "required": [
+        "the image contains a small brown bear cub in the foreground",
+        "the image contains a larger bear in the background"
+      ],
+      "forbidden": [
+        "the larger bear is present in the image"
+      ],
+      "preserve": [
+        "the small bear cub is in the foreground",
+        "the larger bear is in the background"
+      ],
+      "target_description": "a small brown bear cub standing in a grassy field with a larger bear in the background"
+    },
+    "error": null,
+    "seconds": 3.3492138999863528,
+    "input_tokens": 352,
+    "image_grid_thw": [
+      [
+        1,
+        22,
+        34
+      ]
+    ],
+    "peak_allocated_MiB": 4151.201171875,
+    "peak_reserved_MiB": 4190.0
+  },
+  "1040": {
+    "query_id": 1040,
+    "candidate": null,
+    "reference": "2066042092_26a78de4e9_o_edit_3.jpg",
+    "cache_key": "0ec3601fbc77744daff700e53971edce1fabf70bed3550fbca9ad90e304ab454",
+    "prompt_sha256": "c0644b6b9a7dbfd6398e450be26c5a71bbfceea69875241d348e8fc6e1b72199",
+    "config_hash": "0f281a36ebd78cd9",
+    "status": "ok",
+    "raw": "```json\n{\n  \"target_description\": \"a gravel path with a dog in the left side of the image\",\n  \"required\": [\n    \"a dog in the left side of the image\"\n  ],\n  \"forbidden\": [\n    \"a person in the left side of the image\"\n  ],\n  \"preserve\": [\n    \"a gravel path\",\n    \"a grassy field\"\n  ]\n}\n```",
+    "parsed": {
+      "required": [
+        "a dog in the left side of the image"
+      ],
+      "forbidden": [
+        "a person in the left side of the image"
+      ],
+      "preserve": [
+        "a gravel path",
+        "a grassy field"
+      ],
+      "target_description": "a gravel path with a dog in the left side of the image"
+    },
+    "error": null,
+    "seconds": 2.6385530999978073,
+    "input_tokens": 358,
+    "image_grid_thw": [
+      [
+        1,
+        22,
+        34
+      ]
+    ],
+    "peak_allocated_MiB": 4152.72119140625,
+    "peak_reserved_MiB": 4190.0
+  },
+  "1308": {
+    "query_id": 1308,
+    "candidate": null,
+    "reference": "5527903591_dbb0129244_o.jpg",
+    "cache_key": "57d17f5ab4934f66f98777b383713aff125c24991cc8cb50e6a937f9f82cfc03",
+    "prompt_sha256": "498b8ca7407223bb3c0649548720c28698f784355140938fca20405596f1cec6",
+    "config_hash": "0f281a36ebd78cd9",
+    "status": "ok",
+    "raw": "```json\n{\n  \"target_description\": \"a baby elephant and an adult elephant standing together on a rocky ground\",\n  \"required\": [\n    \"the larger animal is an adult elephant\",\n    \"the smaller animal is a baby elephant\"\n  ],\n  \"forbidden\": [\n    \"the larger animal is a bear\"\n  ],\n  \"preserve\": [\n    \"the baby elephant is near water\",\n    \"the adult elephant is standing next to the baby elephant\"\n  ]\n}\n```",
+    "parsed": {
+      "required": [
+        "the larger animal is an adult elephant",
+        "the smaller animal is a baby elephant"
+      ],
+      "forbidden": [
+        "the larger animal is a bear"
+      ],
+      "preserve": [
+        "the baby elephant is near water",
+        "the adult elephant is standing next to the baby elephant"
+      ],
+      "target_description": "a baby elephant and an adult elephant standing together on a rocky ground"
+    },
+    "error": null,
+    "seconds": 3.077022399986163,
+    "input_tokens": 360,
+    "image_grid_thw": [
+      [
+        1,
+        24,
+        32
+      ]
+    ],
+    "peak_allocated_MiB": 4153.33740234375,
+    "peak_reserved_MiB": 4190.0
+  },
+  "382": {
+    "query_id": 382,
+    "candidate": null,
+    "reference": "526345171_abc4b7f11f_o.jpg",
+    "cache_key": "6e7a022de10d93b4b16e85b2ab88258cc481cb87b9d1ea4c7a5ce763d3bb389b",
+    "prompt_sha256": "52a24d0f11ed4f48c66cdab5799240c6c631c049e0311b1383a5c289adf36819",
+    "config_hash": "0f281a36ebd78cd9",
+    "status": "ok",
+    "raw": "```json\n{\n  \"target_description\": \"A koala mother and a smaller koala cub, with the smaller one removed from the image.\",\n  \"required\": [\n    \"the image contains a koala mother and a smaller koala cub\",\n    \"the smaller koala cub is not present in the image\"\n  ],\n  \"forbidden\": [\n    \"the image contains a koala cub\"\n  ],\n  \"preserve\": [\n    \"the image contains a koala mother\",\n    \"the image contains a koala cub\"\n  ]\n}\n```",
+    "parsed": {
+      "required": [
+        "the image contains a koala mother and a smaller koala cub",
+        "the smaller koala cub is not present in the image"
+      ],
+      "forbidden": [
+        "the image contains a koala cub"
+      ],
+      "preserve": [
+        "the image contains a koala mother",
+        "the image contains a koala cub"
+      ],
+      "target_description": "A koala mother and a smaller koala cub, with the smaller one removed from the image."
+    },
+    "error": null,
+    "seconds": 3.48561589999008,
+    "input_tokens": 357,
+    "image_grid_thw": [
+      [
+        1,
+        24,
+        32
+      ]
+    ],
+    "peak_allocated_MiB": 4152.5654296875,
+    "peak_reserved_MiB": 4190.0
+  },
+  "367": {
+    "query_id": 367,
+    "candidate": null,
+    "reference": "5497433341_8320f65620_o.jpg",
+    "cache_key": "856e9b01f4463ba8876d9f57ea95401a8900171b4189a2bd5599fd38986159fb",
+    "prompt_sha256": "67333742f3dba3027ca9b3e321524b62087b2dde30fd9555c7336c32458c1ac2",
+    "config_hash": "0f281a36ebd78cd9",
+    "status": "ok",
+    "raw": "```json\n{\n  \"target_description\": \"a laundry room with a white washing machine, a shelf with cleaning supplies, and a countertop with towels.\",\n  \"required\": [\n    \"the image contains a washing machine\",\n    \"the image has a shelf with cleaning supplies\"\n  ],\n  \"forbidden\": [\n    \"the image contains a refrigerator\"\n  ],\n  \"preserve\": [\n    \"the washing machine is white\",\n    \"the shelf is white\"\n  ]\n}\n```",
+    "parsed": {
+      "required": [
+        "the image contains a washing machine",
+        "the image has a shelf with cleaning supplies"
+      ],
+      "forbidden": [
+        "the image contains a refrigerator"
+      ],
+      "preserve": [
+        "the washing machine is white",
+        "the shelf is white"
+      ],
+      "target_description": "a laundry room with a white washing machine, a shelf with cleaning supplies, and a countertop with towels."
+    },
+    "error": null,
+    "seconds": 3.2039778000034858,
+    "input_tokens": 352,
+    "image_grid_thw": [
+      [
+        1,
+        34,
+        22
+      ]
+    ],
+    "peak_allocated_MiB": 4151.201171875,
+    "peak_reserved_MiB": 4190.0
+  },
+  "1599": {
+    "query_id": 1599,
+    "candidate": null,
+    "reference": "7441147580_09b1d27ba5_o.jpg",
+    "cache_key": "883ae078ea61302ea7b85224eb93339e427499c33d1c0b57094f4a1348912216",
+    "prompt_sha256": "fa6766d0a794af76fe7cdc635f8d91a0879a03edacfe1a90f2447e7d1add1cc5",
+    "config_hash": "0f281a36ebd78cd9",
+    "status": "ok",
+    "raw": "```json\n{\n  \"target_description\": \"an image of two guitars, with the larger one being a trumpet\",\n  \"required\": [\n    \"the larger guitar is a trumpet\",\n    \"the smaller guitar is an acoustic guitar\"\n  ],\n  \"forbidden\": [\n    \"the larger guitar is an acoustic guitar\"\n  ],\n  \"preserve\": [\n    \"the smaller guitar is an acoustic guitar\",\n    \"the two guitars are in a display case\"\n  ]\n}\n```",
+    "parsed": {
+      "required": [
+        "the larger guitar is a trumpet",
+        "the smaller guitar is an acoustic guitar"
+      ],
+      "forbidden": [
+        "the larger guitar is an acoustic guitar"
+      ],
+      "preserve": [
+        "the smaller guitar is an acoustic guitar",
+        "the two guitars are in a display case"
+      ],
+      "target_description": "an image of two guitars, with the larger one being a trumpet"
+    },
+    "error": null,
+    "seconds": 2.975844500004314,
+    "input_tokens": 340,
+    "image_grid_thw": [
+      [
+        1,
+        38,
+        18
+      ]
+    ],
+    "peak_allocated_MiB": 4147.9453125,
+    "peak_reserved_MiB": 4190.0
+  },
+  "31": {
+    "query_id": 31,
+    "candidate": null,
+    "reference": "14166011059_7deb267c19_o.jpg",
+    "cache_key": "59015709d02a598f38d7e321f6904e249e862101c09cd1deb3a1cb0b9b1232bd",
+    "prompt_sha256": "67a851784630f764ef65c0e9b8a99db3b07e998ff9abc21e6735229ffa0de259",
+    "config_hash": "0f281a36ebd78cd9",
+    "status": "ok",
+    "raw": "```json\n{\n  \"target_description\": \"A man in a suit standing at a podium with a microphone, but without any flowers on the podium.\",\n  \"required\": [\n    \"the man is standing at a podium with a microphone\",\n    \"the podium has no flowers on it\"\n  ],\n  \"forbidden\": [\n    \"the flower is present on the podium\"\n  ],\n  \"preserve\": [\n    \"the man is wearing a suit\",\n    \"the podium has a microphone\"\n  ]\n}\n```",
+    "parsed": {
+      "required": [
+        "the man is standing at a podium with a microphone",
+        "the podium has no flowers on it"
+      ],
+      "forbidden": [
+        "the flower is present on the podium"
+      ],
+      "preserve": [
+        "the man is wearing a suit",
+        "the podium has a microphone"
+      ],
+      "target_description": "A man in a suit standing at a podium with a microphone, but without any flowers on the podium."
+    },
+    "error": null,
+    "seconds": 3.275579699984519,
+    "input_tokens": 351,
+    "image_grid_thw": [
+      [
+        1,
+        22,
+        34
+      ]
+    ],
+    "peak_allocated_MiB": 4150.95068359375,
+    "peak_reserved_MiB": 4190.0
+  },
+  "1412": {
+    "query_id": 1412,
+    "candidate": null,
+    "reference": "4857389063_5ea27080bd_o_edit_8.jpg",
+    "cache_key": "58e9ceee67fe92bf88652efb9ca878ebdf348e558934b903dc7a4fd832bcb006",
+    "prompt_sha256": "be0b6e8d2a6ae0aa1700e305e2f448ea8339f9315998713eb77b3be0a9c51d4b",
+    "config_hash": "0f281a36ebd78cd9",
+    "status": "ok",
+    "raw": "```json\n{\n  \"target_description\": \"a black dice with white dots, placed on a textured surface with an orange dice in the background\",\n  \"required\": [\n    \"the image contains a black dice with white dots\",\n    \"the image has an orange dice in the background\"\n  ],\n  \"forbidden\": [\n    \"the image should not have a black dice with white dots\"\n  ],\n  \"preserve\": [\n    \"the dice is on a textured surface\",\n    \"the lighting is consistent with the original image\"\n  ]\n}\n```",
+    "parsed": {
+      "required": [
+        "the image contains a black dice with white dots",
+        "the image has an orange dice in the background"
+      ],
+      "forbidden": [
+        "the image should not have a black dice with white dots"
+      ],
+      "preserve": [
+        "the dice is on a textured surface",
+        "the lighting is consistent with the original image"
+      ],
+      "target_description": "a black dice with white dots, placed on a textured surface with an orange dice in the background"
+    },
+    "error": null,
+    "seconds": 3.6743589999969117,
+    "input_tokens": 358,
+    "image_grid_thw": [
+      [
+        1,
+        24,
+        32
+      ]
+    ],
+    "peak_allocated_MiB": 4152.82275390625,
+    "peak_reserved_MiB": 4190.0
+  },
+  "869": {
+    "query_id": 869,
+    "candidate": null,
+    "reference": "6372707471_23fe613331_o.jpg",
+    "cache_key": "6292777dc96515b6407db0c36cd099b0a6429af2d6815834218d0df8c826dfa8",
+    "prompt_sha256": "b2fb99a75f34f178940e0a355b20ced94e1d49b9928d201c76c14b4631523859",
+    "config_hash": "0f281a36ebd78cd9",
+    "status": "ok",
+    "raw": "```json\n{\n  \"target_description\": \"A tennis player in a blue shirt and white shorts is in a defensive stance on a blue court, while a gorilla is in the background.\",\n  \"required\": [\n    \"the person in a defensive stance is replaced with a gorilla\",\n    \"the gorilla is in the background\"\n  ],\n  \"forbidden\": [\n    \"the original person in a defensive stance is not present\"\n  ],\n  \"preserve\": [\n    \"the person in a defensive stance is present\",\n    \"the gorilla is not in the foreground\"\n  ]\n}\n```",
+    "parsed": {
+      "required": [
+        "the person in a defensive stance is replaced with a gorilla",
+        "the gorilla is in the background"
+      ],
+      "forbidden": [
+        "the original person in a defensive stance is not present"
+      ],
+      "preserve": [
+        "the person in a defensive stance is present",
+        "the gorilla is not in the foreground"
+      ],
+      "target_description": "A tennis player in a blue shirt and white shorts is in a defensive stance on a blue court, while a gorilla is in the background."
+    },
+    "error": null,
+    "seconds": 3.490090200008126,
+    "input_tokens": 356,
+    "image_grid_thw": [
+      [
+        1,
+        26,
+        28
+      ]
+    ],
+    "peak_allocated_MiB": 4152.13525390625,
+    "peak_reserved_MiB": 4190.0
+  },
+  "1158": {
+    "query_id": 1158,
+    "candidate": null,
+    "reference": "521907607_acea1d92ca_o.jpg",
+    "cache_key": "7f2407ee2386bc25777f4dc67df46d7797837f878e93e0b1957b82125d19f863",
+    "prompt_sha256": "d96061f76e17b7403c190cb40e14add77ff2a3ad2f5dea5c0bbb7fe0bd03c73b",
+    "config_hash": "0f281a36ebd78cd9",
+    "status": "ok",
+    "raw": "```json\n{\n  \"target_description\": \"two shiny silver spheres on a light surface\",\n  \"required\": [\n    \"the image contains two spheres\",\n    \"the spheres are on a light surface\"\n  ],\n  \"forbidden\": [\n    \"the right sphere is present\"\n  ],\n  \"preserve\": [\n    \"the spheres are shiny\",\n    \"the spheres are on a light surface\"\n  ]\n}\n```",
+    "parsed": {
+      "required": [
+        "the image contains two spheres",
+        "the spheres are on a light surface"
+      ],
+      "forbidden": [
+        "the right sphere is present"
+      ],
+      "preserve": [
+        "the spheres are shiny",
+        "the spheres are on a light surface"
+      ],
+      "target_description": "two shiny silver spheres on a light surface"
+    },
+    "error": null,
+    "seconds": 2.548906000010902,
+    "input_tokens": 357,
+    "image_grid_thw": [
+      [
+        1,
+        24,
+        32
+      ]
+    ],
+    "peak_allocated_MiB": 4152.5654296875,
+    "peak_reserved_MiB": 4190.0
+  },
+  "1207": {
+    "query_id": 1207,
+    "candidate": null,
+    "reference": "17344237212_53e0d25da6_o_edit_3.jpg",
+    "cache_key": "17f30e519024d28cc10a95ef2abee46b1e93d483b679a875ef945c246aa72e05",
+    "prompt_sha256": "f2a102458bbaf6ee5c0b5fa791554016b6274d9947502546820fd6c0c3467fe6",
+    "config_hash": "0f281a36ebd78cd9",
+    "status": "ok",
+    "raw": "```json\n{\n  \"target_description\": \"a green grassy field with a blue pole in the background and a black bird on the grass\",\n  \"required\": [\n    \"the image contains a black bird on the grass\",\n    \"the image has a blue pole in the background\"\n  ],\n  \"forbidden\": [\n    \"the image has no blue pole in the background\"\n  ],\n  \"preserve\": [\n    \"the grassy field\",\n    \"the blue pole\"\n  ]\n}\n```",
+    "parsed": {
+      "required": [
+        "the image contains a black bird on the grass",
+        "the image has a blue pole in the background"
+      ],
+      "forbidden": [
+        "the image has no blue pole in the background"
+      ],
+      "preserve": [
+        "the grassy field",
+        "the blue pole"
+      ],
+      "target_description": "a green grassy field with a blue pole in the background and a black bird on the grass"
+    },
+    "error": null,
+    "seconds": 3.061580799985677,
+    "input_tokens": 357,
+    "image_grid_thw": [
+      [
+        1,
+        24,
+        32
+      ]
+    ],
+    "peak_allocated_MiB": 4152.56494140625,
+    "peak_reserved_MiB": 4190.0
+  },
+  "1386": {
+    "query_id": 1386,
+    "candidate": null,
+    "reference": "16107026269_c339a55760_o.jpg",
+    "cache_key": "b9ed69b93033191660bf6e4e78e2e27b295bc733fa84a74009742f4605000b4f",
+    "prompt_sha256": "b39b459f8b3d566e4d428e3bf9d465915191d8fb92b8174ae05b532917c834e2",
+    "config_hash": "0f281a36ebd78cd9",
+    "status": "ok",
+    "raw": "```json\n{\n  \"target_description\": \"two wooden shelves with the longer one now positioned as a ladder\",\n  \"required\": [\n    \"the longer object is now a ladder\",\n    \"the shorter object remains as a shelf\"\n  ],\n  \"forbidden\": [\n    \"the longer object is not a ladder\",\n    \"the shorter object is not a shelf\"\n  ],\n  \"preserve\": [\n    \"the two wooden objects are still present\",\n    \"the background and lighting remain unchanged\"\n  ]\n}\n```",
+    "parsed": {
+      "required": [
+        "the longer object is now a ladder",
+        "the shorter object remains as a shelf"
+      ],
+      "forbidden": [
+        "the longer object is not a ladder",
+        "the shorter object is not a shelf"
+      ],
+      "preserve": [
+        "the two wooden objects are still present",
+        "the background and lighting remain unchanged"
+      ],
+      "target_description": "two wooden shelves with the longer one now positioned as a ladder"
+    },
+    "error": null,
+    "seconds": 3.207197699986864,
+    "input_tokens": 356,
+    "image_grid_thw": [
+      [
+        1,
+        22,
+        34
+      ]
+    ],
+    "peak_allocated_MiB": 4152.21337890625,
+    "peak_reserved_MiB": 4190.0
+  },
+  "1844": {
+    "query_id": 1844,
+    "candidate": null,
+    "reference": "3350144292_acb1c75ea0_o.jpg",
+    "cache_key": "e6ded243940848142b59663b3f2d577e47acfa9ff09ff41af64c0d6eee85f472",
+    "prompt_sha256": "005b5df7c81e26f4e8e88e94bd9aad3fa31675570e6836f8cdad17ef69653a53",
+    "config_hash": "0f281a36ebd78cd9",
+    "status": "ok",
+    "raw": "```json\n{\n  \"target_description\": \"A sea lion swimming in an aquarium, with a smaller sea lion in the background.\",\n  \"required\": [\n    \"the sea lion in the foreground is the main subject\",\n    \"the sea lion is swimming in an aquarium\"\n  ],\n  \"forbidden\": [\n    \"the farther sea lion is not visible\"\n  ],\n  \"preserve\": [\n    \"the sea lion is in the water\",\n    \"the sea lion is looking towards the camera\"\n  ]\n}\n```",
+    "parsed": {
+      "required": [
+        "the sea lion in the foreground is the main subject",
+        "the sea lion is swimming in an aquarium"
+      ],
+      "forbidden": [
+        "the farther sea lion is not visible"
+      ],
+      "preserve": [
+        "the sea lion is in the water",
+        "the sea lion is looking towards the camera"
+      ],
+      "target_description": "A sea lion swimming in an aquarium, with a smaller sea lion in the background."
+    },
+    "error": null,
+    "seconds": 3.4853737999801524,
+    "input_tokens": 358,
+    "image_grid_thw": [
+      [
+        1,
+        24,
+        32
+      ]
+    ],
+    "peak_allocated_MiB": 4152.82275390625,
+    "peak_reserved_MiB": 4190.0
+  },
+  "1555": {
+    "query_id": 1555,
+    "candidate": null,
+    "reference": "1018881953_a1ea1a97fb_o_edit_3.jpg",
+    "cache_key": "1c938bd63396f755735eb89aac061ad3d915583222b94c94440450f2e0b8ea34",
+    "prompt_sha256": "b8084ab4ec3da2e447194f7ee8d5f9643aa214024fd323963b7fa642a1f05ba1",
+    "config_hash": "0f281a36ebd78cd9",
+    "status": "ok",
+    "raw": "```json\n{\n  \"target_description\": \"a concrete bench with a person standing on it holding a skateboard vertically\",\n  \"required\": [\n    \"a person standing on the concrete bench\",\n    \"the person is holding a skateboard vertically in his hands\"\n  ],\n  \"forbidden\": [\n    \"a person standing on the concrete bench\",\n    \"the person is holding a skateboard vertically in his hands\"\n  ],\n  \"preserve\": [\n    \"a concrete bench\",\n    \"a person standing on the concrete bench\"\n  ]\n}\n```",
+    "parsed": {
+      "required": [
+        "a person standing on the concrete bench",
+        "the person is holding a skateboard vertically in his hands"
+      ],
+      "forbidden": [
+        "a person standing on the concrete bench",
+        "the person is holding a skateboard vertically in his hands"
+      ],
+      "preserve": [
+        "a concrete bench",
+        "a person standing on the concrete bench"
+      ],
+      "target_description": "a concrete bench with a person standing on it holding a skateboard vertically"
+    },
+    "error": null,
+    "seconds": 3.4761215000180528,
+    "input_tokens": 366,
+    "image_grid_thw": [
+      [
+        1,
+        22,
+        34
+      ]
+    ],
+    "peak_allocated_MiB": 4154.76171875,
+    "peak_reserved_MiB": 4190.0
+  },
+  "772": {
+    "query_id": 772,
+    "candidate": null,
+    "reference": "4674549826_7f88c417d6_o.jpg",
+    "cache_key": "4adf1ce44c63fa3aee06754d151ffd67c64f4e65ea89f7a915eed6630a884f6c",
+    "prompt_sha256": "a622223aa41215b51024906670fe0dfc8ce00ea6e18020434a9faca33f28ba35",
+    "config_hash": "0f281a36ebd78cd9",
+    "status": "ok",
+    "raw": "```json\n{\n  \"target_description\": \"a person riding a bicycle on a track, with the person in front being replaced by a car\",\n  \"required\": [\n    \"the person in front is a cyclist\",\n    \"the person in front is on a bicycle\"\n  ],\n  \"forbidden\": [\n    \"the person in front is a car\"\n  ],\n  \"preserve\": [\n    \"the person in front is on a bicycle\",\n    \"the person in front is wearing a helmet\"\n  ]\n}\n```",
+    "parsed": {
+      "required": [
+        "the person in front is a cyclist",
+        "the person in front is on a bicycle"
+      ],
+      "forbidden": [
+        "the person in front is a car"
+      ],
+      "preserve": [
+        "the person in front is on a bicycle",
+        "the person in front is wearing a helmet"
+      ],
+      "target_description": "a person riding a bicycle on a track, with the person in front being replaced by a car"
+    },
+    "error": null,
+    "seconds": 3.607944800023688,
+    "input_tokens": 361,
+    "image_grid_thw": [
+      [
+        1,
+        22,
+        34
+      ]
+    ],
+    "peak_allocated_MiB": 4153.48486328125,
+    "peak_reserved_MiB": 4190.0
+  },
+  "1461": {
+    "query_id": 1461,
+    "candidate": null,
+    "reference": "2805921670_3464e9a8bb_o.jpg",
+    "cache_key": "ff6de3462af4560ff70b612487cc923d108d7fba4df5a3af1f53a14080e34baa",
+    "prompt_sha256": "20b20504e3bc001a174bb75447af7dd9a850e7bb93ffdc8d6e538f6a4d428f36",
+    "config_hash": "0f281a36ebd78cd9",
+    "status": "ok",
+    "raw": "```json\n{\n  \"target_description\": \"A white thermos with a blue lid and a floral pattern, placed next to a red thermos with a floral pattern.\",\n  \"required\": [\n    \"the white thermos with a blue lid and a floral pattern is present\",\n    \"the red thermos with a floral pattern is not present\"\n  ],\n  \"forbidden\": [\n    \"the red thermos with a floral pattern is present\"\n  ],\n  \"preserve\": [\n    \"the white thermos with a blue lid and a floral pattern is present\",\n    \"the red thermos with a floral pattern is not present\"\n  ]\n}\n```",
+    "parsed": {
+      "required": [
+        "the white thermos with a blue lid and a floral pattern is present",
+        "the red thermos with a floral pattern is not present"
+      ],
+      "forbidden": [
+        "the red thermos with a floral pattern is present"
+      ],
+      "preserve": [
+        "the white thermos with a blue lid and a floral pattern is present",
+        "the red thermos with a floral pattern is not present"
+      ],
+      "target_description": "A white thermos with a blue lid and a floral pattern, placed next to a red thermos with a floral pattern."
+    },
+    "error": null,
+    "seconds": 4.309969199995976,
+    "input_tokens": 353,
+    "image_grid_thw": [
+      [
+        1,
+        34,
+        22
+      ]
+    ],
+    "peak_allocated_MiB": 4151.56201171875,
+    "peak_reserved_MiB": 4190.0
+  },
+  "1478": {
+    "query_id": 1478,
+    "candidate": null,
+    "reference": "107705750_4447689a3a_o.jpg",
+    "cache_key": "0c94695ac8f70cdc5e737759497b46ecffe61bd00ab11bd671844fc55bda3511",
+    "prompt_sha256": "09d2520abfa485185c729ff2410cb5cf13e556526fb50e646e4430c385dd80ec",
+    "config_hash": "0f281a36ebd78cd9",
+    "status": "ok",
+    "raw": "```json\n{\n  \"target_description\": \"a ukulele and a mug of coffee on a carpet\",\n  \"required\": [\n    \"a ukulele\",\n    \"a mug of coffee\"\n  ],\n  \"forbidden\": [\n    \"a portable carry-on used for holding personal items, designed to be worn on the back\"\n  ],\n  \"preserve\": [\n    \"a ukulele\",\n    \"a mug of coffee\"\n  ]\n}\n```",
+    "parsed": {
+      "required": [
+        "a ukulele",
+        "a mug of coffee"
+      ],
+      "forbidden": [
+        "a portable carry-on used for holding personal items, designed to be worn on the back"
+      ],
+      "preserve": [
+        "a ukulele",
+        "a mug of coffee"
+      ],
+      "target_description": "a ukulele and a mug of coffee on a carpet"
+    },
+    "error": null,
+    "seconds": 2.9318124999990687,
+    "input_tokens": 371,
+    "image_grid_thw": [
+      [
+        1,
+        24,
+        32
+      ]
+    ],
+    "peak_allocated_MiB": 4157.0068359375,
+    "peak_reserved_MiB": 4190.0
+  },
+  "1293": {
+    "query_id": 1293,
+    "candidate": null,
+    "reference": "1018881953_a1ea1a97fb_o.jpg",
+    "cache_key": "e14e8dd3b253755b5bb0abc7d4eb7e70428bc74341c828c4d81b1895e17dd516",
+    "prompt_sha256": "3051bf436d421570b3d9b200865649999cdc287690514ff74e966c18528655b1",
+    "config_hash": "0f281a36ebd78cd9",
+    "status": "ok",
+    "raw": "```json\n{\n  \"target_description\": \"A person sitting on a concrete bench holding a skateboard vertically in his hands, while another person is standing on the bench holding a skateboard vertically in his hands.\",\n  \"required\": [\n    \"the person standing on the concrete bench is holding a skateboard vertically in his hands\",\n    \"the person sitting on the concrete bench is holding a skateboard vertically in his hands\"\n  ],\n  \"forbidden\": [\n    \"the person standing on the concrete bench is not holding a skateboard vertically in his hands\",\n    \"the person sitting on the concrete bench is not holding a skateboard vertically in his hands\"\n  ],\n  \"preserve\": [\n    \"the person standing on the concrete bench is holding a skateboard vertically in his hands\",\n    \"the person sitting on the concrete bench is holding a skateboard vertically in his hands\"\n  ]\n}\n```",
+    "parsed": {
+      "required": [
+        "the person standing on the concrete bench is holding a skateboard vertically in his hands",
+        "the person sitting on the concrete bench is holding a skateboard vertically in his hands"
+      ],
+      "forbidden": [
+        "the person standing on the concrete bench is not holding a skateboard vertically in his hands",
+        "the person sitting on the concrete bench is not holding a skateboard vertically in his hands"
+      ],
+      "preserve": [
+        "the person standing on the concrete bench is holding a skateboard vertically in his hands",
+        "the person sitting on the concrete bench is holding a skateboard vertically in his hands"
+      ],
+      "target_description": "A person sitting on a concrete bench holding a skateboard vertically in his hands, while another person is standing on the bench holding a skateboard vertically in his hands."
+    },
+    "error": null,
+    "seconds": 5.2902134000032675,
+    "input_tokens": 372,
+    "image_grid_thw": [
+      [
+        1,
+        22,
+        34
+      ]
+    ],
+    "peak_allocated_MiB": 4167.8388671875,
+    "peak_reserved_MiB": 4250.0
+  },
+  "1284": {
+    "query_id": 1284,
+    "candidate": null,
+    "reference": "5497433341_8320f65620_o.jpg",
+    "cache_key": "42c0acec42f3cb8e1ef316072131faacce4f9a0d08bf16d08bd55aa75249ad8b",
+    "prompt_sha256": "feb3f85b999eb39ad3a0493d9e084afbeeba7cdc38b28ea2ec5dae929dd1e58d",
+    "config_hash": "0f281a36ebd78cd9",
+    "status": "ok",
+    "raw": "```json\n{\n  \"target_description\": \"a clean and organized laundry room with a washing machine and a shelf with cleaning supplies and towels\",\n  \"required\": [\n    \"a washing machine is present\",\n    \"the washing machine is not a household appliance designed to clean clothes and textiles by agitating them in water with detergent\"\n  ],\n  \"forbidden\": [\n    \"a household appliance designed to clean clothes and textiles by agitating them in water with detergent\"\n  ],\n  \"preserve\": [\n    \"a washing machine\",\n    \"a shelf with cleaning supplies and towels\"\n  ]\n}\n```",
+    "parsed": {
+      "required": [
+        "a washing machine is present",
+        "the washing machine is not a household appliance designed to clean clothes and textiles by agitating them in water with detergent"
+      ],
+      "forbidden": [
+        "a household appliance designed to clean clothes and textiles by agitating them in water with detergent"
+      ],
+      "preserve": [
+        "a washing machine",
+        "a shelf with cleaning supplies and towels"
+      ],
+      "target_description": "a clean and organized laundry room with a washing machine and a shelf with cleaning supplies and towels"
+    },
+    "error": null,
+    "seconds": 3.8566087000072002,
+    "input_tokens": 367,
+    "image_grid_thw": [
+      [
+        1,
+        34,
+        22
+      ]
+    ],
+    "peak_allocated_MiB": 4155.01953125,
+    "peak_reserved_MiB": 4250.0
+  },
+  "1036": {
+    "query_id": 1036,
+    "candidate": null,
+    "reference": "4471217462_08a17391f1_o.jpg",
+    "cache_key": "6f6768cbbf0c450ccafbb8956950860a7d75869fdfecdfeeb749aaf07675696e",
+    "prompt_sha256": "8106e5258f052eefa44d174ea84a3cd82fbeb541c630b6601100268df63e131b",
+    "config_hash": "0f281a36ebd78cd9",
+    "status": "ok",
+    "raw": "```json\n{\n  \"target_description\": \"a bathroom with a toilet and a toilet paper holder, but no sink\",\n  \"required\": [\n    \"the image contains a toilet\",\n    \"the image has a toilet paper holder on the wall\"\n  ],\n  \"forbidden\": [\n    \"the image contains a sink\"\n  ],\n  \"preserve\": [\n    \"the toilet is white\",\n    \"the wall is beige\"\n  ]\n}\n```",
+    "parsed": {
+      "required": [
+        "the image contains a toilet",
+        "the image has a toilet paper holder on the wall"
+      ],
+      "forbidden": [
+        "the image contains a sink"
+      ],
+      "preserve": [
+        "the toilet is white",
+        "the wall is beige"
+      ],
+      "target_description": "a bathroom with a toilet and a toilet paper holder, but no sink"
+    },
+    "error": null,
+    "seconds": 2.7885822000098415,
+    "input_tokens": 357,
+    "image_grid_thw": [
+      [
+        1,
+        32,
+        24
+      ]
+    ],
+    "peak_allocated_MiB": 4152.5654296875,
+    "peak_reserved_MiB": 4250.0
+  },
+  "749": {
+    "query_id": 749,
+    "candidate": null,
+    "reference": "107705750_4447689a3a_o.jpg",
+    "cache_key": "012dec29ff39dff4eac416cb0f43b7f6759ed5aa3c87bd6665e61c0b15f7c462",
+    "prompt_sha256": "53f8404beb537e6f5c6bcc4422184d2ef83186055fe4f486bac6dec1a41d599f",
+    "config_hash": "0f281a36ebd78cd9",
+    "status": "invalid",
+    "raw": "```json\n{\n  \"target_description\": \"A ukulele resting on a carpet next to a backpack and a cup of coffee.\",\n  \"required\": [\n    \"the container used for holding and drinking liquids is a backpack\",\n    \"the ukulele is on the carpet\"\n  ],\n  \"forbidden\": [\n    \"the container used for holding and drinking liquids is not a backpack\"\n  ]\n}\n```",
+    "parsed": null,
+    "error": "ValueError: Missing list preserve",
+    "seconds": 2.6104307000059634,
+    "input_tokens": 367,
+    "image_grid_thw": [
+      [
+        1,
+        24,
+        32
+      ]
+    ],
+    "peak_allocated_MiB": 4156.58740234375,
+    "peak_reserved_MiB": 4252.0
+  },
+  "1377": {
+    "query_id": 1377,
+    "candidate": null,
+    "reference": "4857389063_5ea27080bd_o.jpg",
+    "cache_key": "c68ad89108778d1e0f98bd71004b086c4fb57617b6041541f5c742df7497ad25",
+    "prompt_sha256": "95bb4562a26808ad9143e33617e9f8a0bf994486f4ae9dfb497d8d076e20c0d0",
+    "config_hash": "0f281a36ebd78cd9",
+    "status": "ok",
+    "raw": "```json\n{\n  \"target_description\": \"three dice, one red, one green, and one orange, on a textured surface\",\n  \"required\": [\n    \"the image contains a red die, a green die, and an orange die\",\n    \"the orange die is not present in the image\"\n  ],\n  \"forbidden\": [\n    \"the image contains an orange die\"\n  ],\n  \"preserve\": [\n    \"the red die is present\",\n    \"the green die is present\"\n  ]\n}\n```",
+    "parsed": {
+      "required": [
+        "the image contains a red die, a green die, and an orange die",
+        "the orange die is not present in the image"
+      ],
+      "forbidden": [
+        "the image contains an orange die"
+      ],
+      "preserve": [
+        "the red die is present",
+        "the green die is present"
+      ],
+      "target_description": "three dice, one red, one green, and one orange, on a textured surface"
+    },
+    "error": null,
+    "seconds": 3.2140729000093415,
+    "input_tokens": 359,
+    "image_grid_thw": [
+      [
+        1,
+        24,
+        32
+      ]
+    ],
+    "peak_allocated_MiB": 4153.0810546875,
+    "peak_reserved_MiB": 4252.0
+  }
+}

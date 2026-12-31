@@ -1,0 +1,197 @@
+{
+  "observed_local_date": "2026-11-18",
+  "observation_window_local": "约06:43–06:44，Asia/Shanghai；两次GPU采样时间为06:43:11与06:43:54",
+  "dataset": "macir-heldout",
+  "mode": "direct-edit",
+  "config_hash": "ec4ecb59128a66c1",
+  "scope": "Read-only observation during a running inference job, not a controlled performance benchmark; no ranking/label/partial task-score analysis.",
+  "source": {
+    "summary": "macir-heldout/direct-edit_latest_summary.json",
+    "records": "macir-heldout/direct-edit/ec4ecb59128a66c1/records",
+    "query_positions": "1-based order in macir-heldout/probe_manifest.json query_ids",
+    "image_metadata": "Existing local MA-CIR image headers and file sizes only; no image decoding benchmark",
+    "telemetry": "nvidia-smi query and -q, Windows CIM, GetSystemPowerStatus, GlobalMemoryStatusEx, GetProcessInformation, powercfg /getactivescheme"
+  },
+  "summary_snapshot": {
+    "complete_queries": 1100,
+    "expected_queries": 1621,
+    "new_calls_this_invocation": 11000,
+    "new_model_inference_seconds": 2051.162074297521,
+    "wall_seconds_this_invocation": 3618.020817899989
+  },
+  "block_definition": {
+    "calls_per_complete_block": 200,
+    "rounding": "Values below are rounded from the read-only inspection output.",
+    "forward_seconds": "Recorded synchronized model-forward plus Yes/No extraction time.",
+    "file_write_span_seconds": "Last record mtime minus first record mtime in the block; proxy for elapsed block time, excludes time before first record and is not identical to runner wall-time differences.",
+    "input_image_sizes": "Both original reference and candidate image sizes per call, repeated references counted again.",
+    "no_rescore": true
+  },
+  "complete_blocks": [
+    {
+      "query_positions": [
+        981,
+        1000
+      ],
+      "calls": 200,
+      "forward_sum_seconds": 35.64,
+      "forward_median_seconds": 0.177,
+      "forward_p90_seconds": 0.184,
+      "file_write_span_seconds": 55.0,
+      "mean_original_megapixels": 4.08,
+      "max_original_megapixels": 17.92,
+      "mean_file_MB": 1.41,
+      "mean_input_tokens": 600
+    },
+    {
+      "query_positions": [
+        1001,
+        1020
+      ],
+      "calls": 200,
+      "forward_sum_seconds": 35.75,
+      "forward_median_seconds": 0.178,
+      "forward_p90_seconds": 0.183,
+      "file_write_span_seconds": 59.1,
+      "mean_original_megapixels": 5.21,
+      "max_original_megapixels": 24.06,
+      "mean_file_MB": 1.68,
+      "mean_input_tokens": 603
+    },
+    {
+      "query_positions": [
+        1021,
+        1040
+      ],
+      "calls": 200,
+      "forward_sum_seconds": 39.45,
+      "forward_median_seconds": 0.18,
+      "forward_p90_seconds": 0.275,
+      "file_write_span_seconds": 75.7,
+      "mean_original_megapixels": 4.39,
+      "max_original_megapixels": 24.06,
+      "mean_file_MB": 1.37,
+      "mean_input_tokens": 601
+    },
+    {
+      "query_positions": [
+        1041,
+        1060
+      ],
+      "calls": 200,
+      "forward_sum_seconds": 59.91,
+      "forward_median_seconds": 0.29,
+      "forward_p90_seconds": 0.337,
+      "file_write_span_seconds": 158.5,
+      "mean_original_megapixels": 4.86,
+      "max_original_megapixels": 24.06,
+      "mean_file_MB": 1.61,
+      "mean_input_tokens": 598
+    },
+    {
+      "query_positions": [
+        1061,
+        1080
+      ],
+      "calls": 200,
+      "forward_sum_seconds": 59.57,
+      "forward_median_seconds": 0.284,
+      "forward_p90_seconds": 0.334,
+      "file_write_span_seconds": 175.6,
+      "mean_original_megapixels": 5.52,
+      "max_original_megapixels": 24.06,
+      "mean_file_MB": 1.84,
+      "mean_input_tokens": 596
+    },
+    {
+      "query_positions": [
+        1081,
+        1100
+      ],
+      "calls": 200,
+      "forward_sum_seconds": 56.48,
+      "forward_median_seconds": 0.277,
+      "forward_p90_seconds": 0.323,
+      "file_write_span_seconds": 155.8,
+      "mean_original_megapixels": 4.6,
+      "max_original_megapixels": 14.16,
+      "mean_file_MB": 1.8,
+      "mean_input_tokens": 601
+    }
+  ],
+  "power_and_memory_snapshot": {
+    "ACLineStatus": 1,
+    "PowerOnline": true,
+    "battery_percent": 100,
+    "discharging": false,
+    "physical_total_GiB": 31.71,
+    "physical_available_GiB": 10.64,
+    "physical_memory_load_percent": 66,
+    "commit_limit_GiB": 63.43,
+    "commit_available_GiB": 30.59
+  },
+  "gpu_snapshots": {
+    "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "pstate": "P0",
+    "graphics_clock_MHz": 2595,
+    "memory_clock_MHz": 8001,
+    "temperature_C_range": [
+      57,
+      62
+    ],
+    "query_instant_power_W": 37.92,
+    "later_instant_power_W": 18.62,
+    "later_average_power_W": 41.22,
+    "reported_current_limit_W": 80.0,
+    "device_memory_used_MiB": 4417,
+    "instant_utilization_percent_samples": [
+      61,
+      0
+    ],
+    "recent_13_72_seconds_utilization_percent": {
+      "min": 0,
+      "max": 65,
+      "average": 17
+    },
+    "current_clock_event_flags": "SW Power Cap / HW Slowdown / HW Thermal / HW Power Brake / SW Thermal all Not Active at sampled time",
+    "only_compute_pid_reported": 52012
+  },
+  "cpu_and_io_snapshots": {
+    "name": "Intel Core i9-14900HX",
+    "active_power_scheme": "Balanced",
+    "reported_total_processor_frequency_MHz": 1738,
+    "reported_per_processor_frequency_MHz_range": [
+      1466,
+      2200
+    ],
+    "processor_utility_percent": 13,
+    "processor_time_percent": 27,
+    "disk_current_queue": 0,
+    "disk_read_bytes_per_second": 493321,
+    "disk_time_percent": 2,
+    "pages_input_per_second": 188,
+    "page_reads_per_second": 41,
+    "page_faults_per_second_including_soft": 61635,
+    "limitation": "Windows snapshots vary by sample and may report base/effective counters rather than direct core turbo clock; no same-method pre-slowdown clock baseline was recorded."
+  },
+  "target_processes": {
+    "52012": {
+      "priority_class_hex": "0x20",
+      "power_throttle_control_mask": 0,
+      "power_throttle_state_mask": 0
+    },
+    "46744": {
+      "priority_class_hex": "0x20",
+      "power_throttle_control_mask": 0,
+      "power_throttle_state_mask": 0
+    }
+  },
+  "interpretation": [
+    "Both recorded forward time and time outside the forward region increased. Mean model input tokens stayed near600, and original-image megapixels/file sizes overlapped substantially before and after the change; a uniquely larger-image batch is not a sufficient explanation.",
+    "Most of the block wall-time increase is outside the forward region. This includes host image processing, scheduling, I/O and record/periodic-summary work; this inspection does not isolate these components.",
+    "AC was connected, memory had substantial headroom, disk queue was not elevated, and no active GPU thermal/power throttle flag was observed. Current snapshots do not prove there was no earlier intermittent throttling.",
+    "Reported CPU frequencies were relatively modest, but without comparable earlier measurements their causal role cannot be established. Do not attribute cross-prompt wall-time differences solely to prompt length.",
+    "The job was still producing records. No hardware fault or resource exhaustion requiring intervention was identified from these snapshots; leave the frozen run unchanged and finish it."
+  ],
+  "actions": "Observed only. No installation, process termination, priority/power-plan change, affinity change, model/configuration change or score computation. Investigation stopped after saving this note."
+}

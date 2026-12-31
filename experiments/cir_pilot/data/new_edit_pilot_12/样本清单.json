@@ -1,0 +1,474 @@
+{
+  "origin": "Synthetic four-state contact sheets, split into individual photographs. Visual quality checked by the assistant.",
+  "usage": "Exploratory training pool; this pilot is already observed. No phone-photo final test scenes included.",
+  "queries": [
+    {
+      "scene": "S01",
+      "reference_image": "images/S01_ref.jpg",
+      "candidate_images": [
+        "images/S01_add.jpg",
+        "images/S01_replace_a.jpg",
+        "images/S01_replace_b.jpg"
+      ],
+      "target_image": "images/S01_add.jpg",
+      "instruction_zh": "加上钥匙，保留红色马克杯和蓝色书",
+      "instruction_en": "Add a metal key and keep both the mug and the book.",
+      "alternate_en": "Put a metal key in the scene as an additional object."
+    },
+    {
+      "scene": "S01",
+      "reference_image": "images/S01_ref.jpg",
+      "candidate_images": [
+        "images/S01_add.jpg",
+        "images/S01_replace_a.jpg",
+        "images/S01_replace_b.jpg"
+      ],
+      "target_image": "images/S01_replace_a.jpg",
+      "instruction_zh": "把红色马克杯换成钥匙",
+      "instruction_en": "Replace the mug with a metal key.",
+      "alternate_en": "Take away the mug and put a metal key in its place."
+    },
+    {
+      "scene": "S01",
+      "reference_image": "images/S01_ref.jpg",
+      "candidate_images": [
+        "images/S01_add.jpg",
+        "images/S01_replace_a.jpg",
+        "images/S01_replace_b.jpg"
+      ],
+      "target_image": "images/S01_replace_b.jpg",
+      "instruction_zh": "把蓝色书换成钥匙",
+      "instruction_en": "Replace the book with a metal key.",
+      "alternate_en": "Take away the book and put a metal key in its place."
+    },
+    {
+      "scene": "S02",
+      "reference_image": "images/S02_ref.jpg",
+      "candidate_images": [
+        "images/S02_add.jpg",
+        "images/S02_replace_a.jpg",
+        "images/S02_replace_b.jpg"
+      ],
+      "target_image": "images/S02_add.jpg",
+      "instruction_zh": "加上鸡蛋，保留柠檬和勺子",
+      "instruction_en": "Add a brown egg and keep both the lemon and the spoon.",
+      "alternate_en": "Put a brown egg in the scene as an additional object."
+    },
+    {
+      "scene": "S02",
+      "reference_image": "images/S02_ref.jpg",
+      "candidate_images": [
+        "images/S02_add.jpg",
+        "images/S02_replace_a.jpg",
+        "images/S02_replace_b.jpg"
+      ],
+      "target_image": "images/S02_replace_a.jpg",
+      "instruction_zh": "把柠檬换成鸡蛋",
+      "instruction_en": "Replace the lemon with a brown egg.",
+      "alternate_en": "Take away the lemon and put a brown egg in its place."
+    },
+    {
+      "scene": "S02",
+      "reference_image": "images/S02_ref.jpg",
+      "candidate_images": [
+        "images/S02_add.jpg",
+        "images/S02_replace_a.jpg",
+        "images/S02_replace_b.jpg"
+      ],
+      "target_image": "images/S02_replace_b.jpg",
+      "instruction_zh": "把勺子换成鸡蛋",
+      "instruction_en": "Replace the spoon with a brown egg.",
+      "alternate_en": "Take away the spoon and put a brown egg in its place."
+    },
+    {
+      "scene": "S03",
+      "reference_image": "images/S03_ref.jpg",
+      "candidate_images": [
+        "images/S03_add.jpg",
+        "images/S03_replace_a.jpg",
+        "images/S03_replace_b.jpg"
+      ],
+      "target_image": "images/S03_add.jpg",
+      "instruction_zh": "加上松果，保留花盆和石头",
+      "instruction_en": "Add a pine cone and keep both the flowerpot and the pebble.",
+      "alternate_en": "Put a pine cone in the scene as an additional object."
+    },
+    {
+      "scene": "S03",
+      "reference_image": "images/S03_ref.jpg",
+      "candidate_images": [
+        "images/S03_add.jpg",
+        "images/S03_replace_a.jpg",
+        "images/S03_replace_b.jpg"
+      ],
+      "target_image": "images/S03_replace_a.jpg",
+      "instruction_zh": "把花盆换成松果",
+      "instruction_en": "Replace the flowerpot with a pine cone.",
+      "alternate_en": "Take away the flowerpot and put a pine cone in its place."
+    },
+    {
+      "scene": "S03",
+      "reference_image": "images/S03_ref.jpg",
+      "candidate_images": [
+        "images/S03_add.jpg",
+        "images/S03_replace_a.jpg",
+        "images/S03_replace_b.jpg"
+      ],
+      "target_image": "images/S03_replace_b.jpg",
+      "instruction_zh": "把石头换成松果",
+      "instruction_en": "Replace the pebble with a pine cone.",
+      "alternate_en": "Take away the pebble and put a pine cone in its place."
+    },
+    {
+      "scene": "S04",
+      "reference_image": "images/S04_ref.jpg",
+      "candidate_images": [
+        "images/S04_add.jpg",
+        "images/S04_replace_a.jpg",
+        "images/S04_replace_b.jpg"
+      ],
+      "target_image": "images/S04_add.jpg",
+      "instruction_zh": "加上橙子，保留条纹袜和发梳",
+      "instruction_en": "Add an orange and keep both the sock and the hairbrush.",
+      "alternate_en": "Put an orange in the scene as an additional object."
+    },
+    {
+      "scene": "S04",
+      "reference_image": "images/S04_ref.jpg",
+      "candidate_images": [
+        "images/S04_add.jpg",
+        "images/S04_replace_a.jpg",
+        "images/S04_replace_b.jpg"
+      ],
+      "target_image": "images/S04_replace_a.jpg",
+      "instruction_zh": "把条纹袜换成橙子",
+      "instruction_en": "Replace the sock with an orange.",
+      "alternate_en": "Take away the sock and put an orange in its place."
+    },
+    {
+      "scene": "S04",
+      "reference_image": "images/S04_ref.jpg",
+      "candidate_images": [
+        "images/S04_add.jpg",
+        "images/S04_replace_a.jpg",
+        "images/S04_replace_b.jpg"
+      ],
+      "target_image": "images/S04_replace_b.jpg",
+      "instruction_zh": "把发梳换成橙子",
+      "instruction_en": "Replace the hairbrush with an orange.",
+      "alternate_en": "Take away the hairbrush and put an orange in its place."
+    },
+    {
+      "scene": "S05",
+      "reference_image": "images/S05_ref.jpg",
+      "candidate_images": [
+        "images/S05_add.jpg",
+        "images/S05_replace_a.jpg",
+        "images/S05_replace_b.jpg"
+      ],
+      "target_image": "images/S05_add.jpg",
+      "instruction_zh": "加上橡皮，保留卷笔刀和胶带",
+      "instruction_en": "Add a pink eraser and keep both the sharpener and the roll of tape.",
+      "alternate_en": "Put a pink eraser in the scene as an additional object."
+    },
+    {
+      "scene": "S05",
+      "reference_image": "images/S05_ref.jpg",
+      "candidate_images": [
+        "images/S05_add.jpg",
+        "images/S05_replace_a.jpg",
+        "images/S05_replace_b.jpg"
+      ],
+      "target_image": "images/S05_replace_a.jpg",
+      "instruction_zh": "把卷笔刀换成橡皮",
+      "instruction_en": "Replace the sharpener with a pink eraser.",
+      "alternate_en": "Take away the sharpener and put a pink eraser in its place."
+    },
+    {
+      "scene": "S05",
+      "reference_image": "images/S05_ref.jpg",
+      "candidate_images": [
+        "images/S05_add.jpg",
+        "images/S05_replace_a.jpg",
+        "images/S05_replace_b.jpg"
+      ],
+      "target_image": "images/S05_replace_b.jpg",
+      "instruction_zh": "把胶带换成橡皮",
+      "instruction_en": "Replace the roll of tape with a pink eraser.",
+      "alternate_en": "Take away the roll of tape and put a pink eraser in its place."
+    },
+    {
+      "scene": "S06",
+      "reference_image": "images/S06_ref.jpg",
+      "candidate_images": [
+        "images/S06_add.jpg",
+        "images/S06_replace_a.jpg",
+        "images/S06_replace_b.jpg"
+      ],
+      "target_image": "images/S06_add.jpg",
+      "instruction_zh": "加上硬币，保留木制马棋和骰子",
+      "instruction_en": "Add a silver coin and keep both the chess knight and the die.",
+      "alternate_en": "Put a silver coin in the scene as an additional object."
+    },
+    {
+      "scene": "S06",
+      "reference_image": "images/S06_ref.jpg",
+      "candidate_images": [
+        "images/S06_add.jpg",
+        "images/S06_replace_a.jpg",
+        "images/S06_replace_b.jpg"
+      ],
+      "target_image": "images/S06_replace_a.jpg",
+      "instruction_zh": "把木制马棋换成硬币",
+      "instruction_en": "Replace the chess knight with a silver coin.",
+      "alternate_en": "Take away the chess knight and put a silver coin in its place."
+    },
+    {
+      "scene": "S06",
+      "reference_image": "images/S06_ref.jpg",
+      "candidate_images": [
+        "images/S06_add.jpg",
+        "images/S06_replace_a.jpg",
+        "images/S06_replace_b.jpg"
+      ],
+      "target_image": "images/S06_replace_b.jpg",
+      "instruction_zh": "把骰子换成硬币",
+      "instruction_en": "Replace the die with a silver coin.",
+      "alternate_en": "Take away the die and put a silver coin in its place."
+    },
+    {
+      "scene": "S07",
+      "reference_image": "images/S07_ref.jpg",
+      "candidate_images": [
+        "images/S07_add.jpg",
+        "images/S07_replace_a.jpg",
+        "images/S07_replace_b.jpg"
+      ],
+      "target_image": "images/S07_add.jpg",
+      "instruction_zh": "加上橡皮鸭，保留肥皂和毛巾",
+      "instruction_en": "Add a yellow rubber duck and keep both the bar of soap and the towel.",
+      "alternate_en": "Put a yellow rubber duck in the scene as an additional object."
+    },
+    {
+      "scene": "S07",
+      "reference_image": "images/S07_ref.jpg",
+      "candidate_images": [
+        "images/S07_add.jpg",
+        "images/S07_replace_a.jpg",
+        "images/S07_replace_b.jpg"
+      ],
+      "target_image": "images/S07_replace_a.jpg",
+      "instruction_zh": "把肥皂换成橡皮鸭",
+      "instruction_en": "Replace the bar of soap with a yellow rubber duck.",
+      "alternate_en": "Take away the bar of soap and put a yellow rubber duck in its place."
+    },
+    {
+      "scene": "S07",
+      "reference_image": "images/S07_ref.jpg",
+      "candidate_images": [
+        "images/S07_add.jpg",
+        "images/S07_replace_a.jpg",
+        "images/S07_replace_b.jpg"
+      ],
+      "target_image": "images/S07_replace_b.jpg",
+      "instruction_zh": "把毛巾换成橡皮鸭",
+      "instruction_en": "Replace the towel with a yellow rubber duck.",
+      "alternate_en": "Take away the towel and put a yellow rubber duck in its place."
+    },
+    {
+      "scene": "S08",
+      "reference_image": "images/S08_ref.jpg",
+      "candidate_images": [
+        "images/S08_add.jpg",
+        "images/S08_replace_a.jpg",
+        "images/S08_replace_b.jpg"
+      ],
+      "target_image": "images/S08_add.jpg",
+      "instruction_zh": "加上夹子，保留挂锁和卷尺",
+      "instruction_en": "Add an orange spring clamp and keep both the padlock and the tape measure.",
+      "alternate_en": "Put an orange spring clamp in the scene as an additional object."
+    },
+    {
+      "scene": "S08",
+      "reference_image": "images/S08_ref.jpg",
+      "candidate_images": [
+        "images/S08_add.jpg",
+        "images/S08_replace_a.jpg",
+        "images/S08_replace_b.jpg"
+      ],
+      "target_image": "images/S08_replace_a.jpg",
+      "instruction_zh": "把挂锁换成夹子",
+      "instruction_en": "Replace the padlock with an orange spring clamp.",
+      "alternate_en": "Take away the padlock and put an orange spring clamp in its place."
+    },
+    {
+      "scene": "S08",
+      "reference_image": "images/S08_ref.jpg",
+      "candidate_images": [
+        "images/S08_add.jpg",
+        "images/S08_replace_a.jpg",
+        "images/S08_replace_b.jpg"
+      ],
+      "target_image": "images/S08_replace_b.jpg",
+      "instruction_zh": "把卷尺换成夹子",
+      "instruction_en": "Replace the tape measure with an orange spring clamp.",
+      "alternate_en": "Take away the tape measure and put an orange spring clamp in its place."
+    },
+    {
+      "scene": "S09",
+      "reference_image": "images/S09_ref.jpg",
+      "candidate_images": [
+        "images/S09_add.jpg",
+        "images/S09_replace_a.jpg",
+        "images/S09_replace_b.jpg"
+      ],
+      "target_image": "images/S09_add.jpg",
+      "instruction_zh": "加上网球，保留羽毛球和护腕",
+      "instruction_en": "Add a tennis ball and keep both the shuttlecock and the sweatband.",
+      "alternate_en": "Put a tennis ball in the scene as an additional object."
+    },
+    {
+      "scene": "S09",
+      "reference_image": "images/S09_ref.jpg",
+      "candidate_images": [
+        "images/S09_add.jpg",
+        "images/S09_replace_a.jpg",
+        "images/S09_replace_b.jpg"
+      ],
+      "target_image": "images/S09_replace_a.jpg",
+      "instruction_zh": "把羽毛球换成网球",
+      "instruction_en": "Replace the shuttlecock with a tennis ball.",
+      "alternate_en": "Take away the shuttlecock and put a tennis ball in its place."
+    },
+    {
+      "scene": "S09",
+      "reference_image": "images/S09_ref.jpg",
+      "candidate_images": [
+        "images/S09_add.jpg",
+        "images/S09_replace_a.jpg",
+        "images/S09_replace_b.jpg"
+      ],
+      "target_image": "images/S09_replace_b.jpg",
+      "instruction_zh": "把护腕换成网球",
+      "instruction_en": "Replace the sweatband with a tennis ball.",
+      "alternate_en": "Take away the sweatband and put a tennis ball in its place."
+    },
+    {
+      "scene": "S10",
+      "reference_image": "images/S10_ref.jpg",
+      "candidate_images": [
+        "images/S10_add.jpg",
+        "images/S10_replace_a.jpg",
+        "images/S10_replace_b.jpg"
+      ],
+      "target_image": "images/S10_add.jpg",
+      "instruction_zh": "加上甜椒，保留洋葱和香蕉",
+      "instruction_en": "Add a green bell pepper and keep both the onion and the banana.",
+      "alternate_en": "Put a green bell pepper in the scene as an additional object."
+    },
+    {
+      "scene": "S10",
+      "reference_image": "images/S10_ref.jpg",
+      "candidate_images": [
+        "images/S10_add.jpg",
+        "images/S10_replace_a.jpg",
+        "images/S10_replace_b.jpg"
+      ],
+      "target_image": "images/S10_replace_a.jpg",
+      "instruction_zh": "把洋葱换成甜椒",
+      "instruction_en": "Replace the onion with a green bell pepper.",
+      "alternate_en": "Take away the onion and put a green bell pepper in its place."
+    },
+    {
+      "scene": "S10",
+      "reference_image": "images/S10_ref.jpg",
+      "candidate_images": [
+        "images/S10_add.jpg",
+        "images/S10_replace_a.jpg",
+        "images/S10_replace_b.jpg"
+      ],
+      "target_image": "images/S10_replace_b.jpg",
+      "instruction_zh": "把香蕉换成甜椒",
+      "instruction_en": "Replace the banana with a green bell pepper.",
+      "alternate_en": "Take away the banana and put a green bell pepper in its place."
+    },
+    {
+      "scene": "S11",
+      "reference_image": "images/S11_ref.jpg",
+      "candidate_images": [
+        "images/S11_add.jpg",
+        "images/S11_replace_a.jpg",
+        "images/S11_replace_b.jpg"
+      ],
+      "target_image": "images/S11_add.jpg",
+      "instruction_zh": "加上玩具帆船，保留玩具车和积木",
+      "instruction_en": "Add a toy sailboat and keep both the toy car and the wooden block.",
+      "alternate_en": "Put a toy sailboat in the scene as an additional object."
+    },
+    {
+      "scene": "S11",
+      "reference_image": "images/S11_ref.jpg",
+      "candidate_images": [
+        "images/S11_add.jpg",
+        "images/S11_replace_a.jpg",
+        "images/S11_replace_b.jpg"
+      ],
+      "target_image": "images/S11_replace_a.jpg",
+      "instruction_zh": "把玩具车换成玩具帆船",
+      "instruction_en": "Replace the toy car with a toy sailboat.",
+      "alternate_en": "Take away the toy car and put a toy sailboat in its place."
+    },
+    {
+      "scene": "S11",
+      "reference_image": "images/S11_ref.jpg",
+      "candidate_images": [
+        "images/S11_add.jpg",
+        "images/S11_replace_a.jpg",
+        "images/S11_replace_b.jpg"
+      ],
+      "target_image": "images/S11_replace_b.jpg",
+      "instruction_zh": "把积木换成玩具帆船",
+      "instruction_en": "Replace the wooden block with a toy sailboat.",
+      "alternate_en": "Take away the wooden block and put a toy sailboat in its place."
+    },
+    {
+      "scene": "S12",
+      "reference_image": "images/S12_ref.jpg",
+      "candidate_images": [
+        "images/S12_add.jpg",
+        "images/S12_replace_a.jpg",
+        "images/S12_replace_b.jpg"
+      ],
+      "target_image": "images/S12_add.jpg",
+      "instruction_zh": "加上棒球帽，保留墨镜和零钱包",
+      "instruction_en": "Add a navy baseball cap and keep both the sunglasses and the coin purse.",
+      "alternate_en": "Put a navy baseball cap in the scene as an additional object."
+    },
+    {
+      "scene": "S12",
+      "reference_image": "images/S12_ref.jpg",
+      "candidate_images": [
+        "images/S12_add.jpg",
+        "images/S12_replace_a.jpg",
+        "images/S12_replace_b.jpg"
+      ],
+      "target_image": "images/S12_replace_a.jpg",
+      "instruction_zh": "把墨镜换成棒球帽",
+      "instruction_en": "Replace the sunglasses with a navy baseball cap.",
+      "alternate_en": "Take away the sunglasses and put a navy baseball cap in its place."
+    },
+    {
+      "scene": "S12",
+      "reference_image": "images/S12_ref.jpg",
+      "candidate_images": [
+        "images/S12_add.jpg",
+        "images/S12_replace_a.jpg",
+        "images/S12_replace_b.jpg"
+      ],
+      "target_image": "images/S12_replace_b.jpg",
+      "instruction_zh": "把零钱包换成棒球帽",
+      "instruction_en": "Replace the coin purse with a navy baseball cap.",
+      "alternate_en": "Take away the coin purse and put a navy baseball cap in its place."
+    }
+  ]
+}

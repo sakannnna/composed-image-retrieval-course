@@ -1,0 +1,23 @@
+{
+ "source": "https://huggingface.co/datasets/Marqo/fashion200k/resolve/b9d0e6c9c14337620e442c93f40f7906942fe893/data/data-00004-of-00009.parquet",
+ "sha256": "1587d14f31864d1294192a9cae83de47cab6d0fa3ab8d215da9eecff78e6c9fc",
+ "eligible": 7746,
+ "gallery": 3072,
+ "n": 394,
+ "categories": {
+  "cropped pants": 447,
+  "full length pants": 513,
+  "straight-leg pants": 487,
+  "harem pants": 162,
+  "skinny pants": 611,
+  "leggings": 852
+ },
+ "kinds": {
+  "color": 334,
+  "cut": 32,
+  "fabric": 26,
+  "print": 2
+ },
+ "queries": "d0241c749f2231b5f4a05dd03964ce1da3cd42ad794c2f0f6b78deab3b5edf5f",
+ "labels": "2182c9f0b90cdc0f986c037b60a6a41f08ce136be8c504a2733f21bb42f3239c"
+}

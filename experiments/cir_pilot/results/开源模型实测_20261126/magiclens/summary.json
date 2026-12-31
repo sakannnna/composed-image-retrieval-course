@@ -1,0 +1,41 @@
+{
+  "model": "MagicLens CLIP-Large",
+  "metrics": {
+    "include_reference_author_text": {
+      "1": 149,
+      "10": 516,
+      "50": 917
+    },
+    "exclude_reference": {
+      "1": 152,
+      "10": 518,
+      "50": 916
+    },
+    "additive_exclude_reference": {
+      "1": 156,
+      "10": 507,
+      "50": 885
+    }
+  },
+  "query_count": 2017,
+  "gallery_count": 3817,
+  "broad_question_count": 144,
+  "broad_image_count": 48,
+  "strict_load": true,
+  "source": "https://github.com/google-deepmind/magiclens",
+  "code_commit": "5135f58be020614010104c3542d26b9e269d5e9f",
+  "port": "https://github.com/mat0k/magiclens-pytorch",
+  "port_commit": "fa22aba9d841e254cbb3642bae6e828557c3523c",
+  "weight_url": "https://storage.googleapis.com/gresearch/magiclens/models/magic_lens_clip_large.pkl",
+  "published_md5": "7d945f84acee4b28af3cdf7484bd66e4",
+  "checkpoint_bytes": 1861692696,
+  "fashioniq_training": false,
+  "precision": "FP32; TF32 disabled",
+  "device": "cuda",
+  "additive_control": "Same MagicLens-trained CLIP towers, cosine-normalized image + text, each normalized before addition; image-only index.",
+  "feature_dim": 768,
+  "input_resolution": 224,
+  "changed_caption_count_native": 426,
+  "cached_vs_direct_broad_max_abs": 2.468004822731018e-07,
+  "elapsed_seconds": 126.35607229999732
+}

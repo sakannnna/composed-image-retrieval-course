@@ -1,0 +1,77 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>改一处，留一处 · 开放属性检索</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6fb;color:#162944;font:15px/1.55 "Microsoft YaHei UI","PingFang SC",sans-serif;font-variant-numeric:tabular-nums}
+main,nav{max-width:1176px;margin:auto;padding:0 32px}header{background:#132947;color:white}nav,.bar,.line,.actions,.vote,.tab{display:flex;align-items:center;gap:9px;flex-wrap:wrap}nav,.bar,.line{justify-content:space-between}nav{height:59px}nav strong{display:flex;align-items:center;gap:10px;font-size:17px}nav svg{width:29px;height:29px}nav a{color:#dfe9ff;text-decoration:none;margin-left:22px}nav a:hover{text-decoration:underline}
+button,select{font:inherit;color:#193250;background:white;padding:7px 13px;border:1px solid #cad4e2;border-radius:7px;cursor:pointer}button:hover,select:hover{border-color:#3366dc;color:#1b50ce}button:focus-visible,select:focus-visible{outline:3px solid #e39837}button.go{background:#214fc2;border-color:#214fc2;color:white}button.go:hover{background:#12388e}.bar{margin:22px 0 18px}.tab{border:1px solid #ccd6e6;border-radius:8px;gap:0;overflow:hidden}.tab button{border:0;border-radius:0;background:#fff}.tab button.on{background:#d8e6ff;color:#1746aa;font-weight:700}.line{margin:20px 0 16px}h1,h2,p{margin:0}h1{font-size:clamp(24px,3vw,34px);letter-spacing:-1px;line-height:1.35}h2{font-size:24px}p,small{color:#536781}p{margin-top:5px}small{font-size:13px}#en{font:17px/1.4 Georgia,serif;margin-top:5px}
+.pics{display:grid;grid-template-columns:1.08fr 1fr 1fr 1fr;gap:14px}.pics.two{grid-template-columns:repeat(3,1fr);max-width:910px;margin:auto}.pic{display:block;position:relative;margin:0;padding:0;border:none;overflow:hidden;border-radius:9px;box-shadow:0 0 0 1px #ccd6e5;background:#e6ebf1}.pic img{display:block;aspect-ratio:1.05;width:100%;object-fit:contain}.pic:first-child{margin-right:8%;box-shadow:0 0 0 2px #15375b}button.pic:hover{box-shadow:0 0 0 3px #225ae0}.pic b,.pic em{position:absolute;left:10px;top:10px;border-radius:5px;padding:3px 10px;background:#172c48ed;color:white;font-size:15px;font-style:normal}.pic em{top:auto;bottom:10px;background:#096c59}.pic.wrong em{background:#9d3926}.pic.ok{box-shadow:0 0 0 3px #097659}.pic.wrong{box-shadow:0 0 0 3px #9d3926}
+.out{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin:18px 0}#response{color:#214db0;font-weight:700;font-size:17px}.votes{display:grid;grid-template-columns:repeat(3,1fr);border-radius:10px;background:white;padding:16px 0}.vote{justify-content:space-between;padding:0 22px;border-right:1px solid #d7dfe9}.vote:last-child{border:none}.vote strong{font-size:22px}.vote small{display:block}.yes{color:#047257}.no{color:#a13e29}details{padding:15px 0}summary{cursor:pointer;color:#204591;font-weight:600}
+section{margin:20px 0 32px;padding-top:20px;border-top:1px solid #bdccdf}table{width:100%;border-collapse:collapse;text-align:right;margin:15px 0;background:white;border-radius:9px;overflow:hidden}td,th{padding:10px 15px;border-bottom:1px solid #e0e7f1}th{color:#526783;font-size:14px}td:first-child,th:first-child{text-align:left}.best{background:#e1edff;color:#143e95;font-weight:bold}.foot{padding:5px 0 40px;max-width:84ch}.mini{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}.mini figure{margin:0}.mini img{width:100%;aspect-ratio:4/3;object-fit:contain;background:#e5ebf4;border-radius:8px}figcaption{font-weight:600}.rail{overflow-x:auto}#proof{font-size:14px}.hidden{display:none}
+@media(max-width:810px){main,nav{padding:0 15px}.pics,.pics.two{grid-template-columns:repeat(2,1fr);gap:9px}.pics.two .pic:first-child{grid-column:span 2;width:49%;margin:auto}.pic:first-child{margin:0}.votes{grid-template-columns:1fr;padding:2px 0}.vote{padding:8px 14px;border:0;border-bottom:1px solid #dfebf2}.vote strong{font-size:19px}nav{height:auto;padding-block:13px}nav strong{font-size:15px}nav a{margin:0 10px 0 0}body{font-size:14px}.bar{margin:14px 0;gap:12px}button,select{padding:6px 9px}select{max-width:180px}.pic b,.pic em{font-size:12px;left:6px;top:6px;padding:2px 6px}.pic em{top:auto;bottom:6px}th,td{padding:8px 7px;white-space:nowrap;font-size:13px}h2{font-size:20px}.mini{gap:6px}.mini figcaption{font-size:12px}.line{gap:10px}#en{font-size:15px}}
+</style></head>
+<body><header><nav><strong><svg viewBox="0 0 32 32" fill="none" stroke-width="3"><path stroke="#8cdac9" d="M2 8H30M23 2L30 8L23 14"/><path stroke="#fff" d="M30 24H2M9 18L2 24L9 30"/></svg>改一处，留一处</strong><div><a href="#stats">逐项成绩</a><a href="#cn" id="cnlink">中文改写</a><a href="#gallery" id="glink">大图库检索</a></div></nav></header>
+<main><div class="bar"><div id="sets" class="tab"></div><div class="actions"><select id="scene" aria-label="选择场景"></select><button id="next">下一场景</button><button id="diff">找分歧题</button></div></div>
+<div class="line"><div><h1 id="task"></h1><p id="en" lang="en"></p></div><div class="actions"><button id="ref">换参考图</button><button id="flip">对调要求</button><button id="mode"></button></div></div>
+<div class="pics" id="photos"></div>
+<div class="out"><span id="response" aria-live="polite"></span><button class="go" id="answer">揭晓模型选择</button></div>
+<div id="votes" class="votes"></div>
+<details><summary>模型从照片中读到了什么？</summary><div id="proof"></div><p>每张图分别回答两个属性问题。表内展示回答的第一个词元，可能只是半个词。排序使用整个首词元概率分布，不需要预先列出颜色、形状或物体名称。</p></details>
+<section id="stats"><div class="line"><h2 id="title"></h2><div class="tab" id="nums"></div></div><p id="desc"></p><div class="rail"><table id="tbl"></table></div><p id="conclusion"></p>
+<details><summary>这几种方法能说明什么？</summary><p>除 CLIP4Cir 对照外，其余方法使用同一个冻结的 Qwen3-VL-2B。直接判断把原句和两张图交给模型，比较“是”和“否”的分数。单图比较按指定属性分别读图，奖励该改的差异、惩罚该留的差异。双图比较让模型直接判断某个属性是否相同，并交换图片顺序取均值。训练融合只在合成开发集上学习两个权重和一个偏置。</p><p>每组固定两张候选图，交叉两张参考图和两条相反指令。三选一时每题再加入一个两项都变的候选。最高分相同算平分，不记为正确。组内共享图片，不可把所有题当作独立样本。</p></details></section>
+<section id="direction" hidden><h2>实拍三选一 · 左右与上下</h2><p>两种方向各 400 题。家具上方和下方的照片也可能伴随遮挡、光线、物体大小的变化。</p><div class="rail"><table id="spatial"></table></div></section>
+<section id="cn" hidden><h2>把同一组要求换成中文</h2><p id="cnstats"></p><p>在 12 个合成留出场景上手写 24 句中文，每句配四张参考图。模型自行提取要保留、要改变的属性。展开可核对全部原话、解析结果与三选一成绩。</p><details><summary>查看 24 句改写</summary><div class="rail"><table id="cnrows"></table></div></details></section>
+<section id="gallery" hidden><h2>扩大图库后，哪种请求更难？</h2><p>400 张实拍照片按家具与空间方向分成 6 个图库，排除参考图后每题还有 51、59 或 87 张。下表按第一名是否满足要求计分，每列各 400 题。只看保留项也能拿高分，因为同一件物体只剩一个位置可选，同位置的其他物体也都合格。</p><div class="rail"><table id="wide"></table></div><div class="line"><b id="ginfo"></b><div class="actions"><button id="gnext">下一题</button><button id="gfail">看单图比较的错题</button></div></div><div class="mini" id="gallerypics"></div><p id="gtext"></p></section>
+<p class="foot">这是本机实测回放。题干用英文模板生成，页面提供中文释义。开发集、留出集与实拍集均复用项目已有图片，题目在本轮重新构造。页面从项目数据目录读取图片。</p></main>
+<script>
+const D=__RESULTS__, $=id=>document.getElementById(id), labels={test:'合成留出',real:'真实照片',dev:'合成开发'}, methods={clip4cir:'CLIP4Cir',ref:'CLIP4Cir 仅图像',direct:'整句直接判断',single:'单图属性比较',pair:'双图逐项判断',uniform:'两路等权求差',product:'两路等权相乘',fusion:'训练融合',keep:'只检查保留项',change:'只检查改变项'};
+let set='test',i=0,q=0,n=3,reveal=false,chosen=-1,gi=0;
+const group=()=>D[set].groups[i], row=()=>group().rows[q], letter=x=>x<0?'平分':'ABC'[order().indexOf(x)];
+function order(){let p=[0,1];if(n===3)p.splice((i*7+q*5+1)%3,0,2);return p}
+function pred(r,m){let a=r.scores[m].slice(0,n),b=a.slice().sort((x,y)=>y-x);return b[0]-b[1]<=1e-8?-1:a.indexOf(b[0])}
+function tabs(id,items,current,fn){$(id).replaceChildren();for(let [v,l] of items){let b=document.createElement('button');b.textContent=l;b.className=v==current?'on':'';b.onclick=()=>fn(v);$(id).append(b)}}
+function choose(s){set=s;tabs('sets',Object.entries(labels).filter(([k])=>k in D),s,choose);$('scene').replaceChildren();D[s].groups.forEach((g,j)=>{if(j%2===0)$('scene').add(new Option(g.zh[0],j))});reset(0,0);stats()}
+function reset(j,k){i=j;q=k;reveal=false;chosen=-1;draw()}
+function draw(){
+let g=group(),r=row(),k=q%2,z=g.zh;$('scene').value=i-i%2;$('task').textContent='保留'+z[1+k]+'，改变'+z[2-k]+'。';$('en').textContent=r.text;
+$('mode').textContent=n===3?'切到二选一':'切到三选一';$('photos').className='pics'+(n===2?' two':'');$('photos').replaceChildren();
+for(let c of [-1,...order()]){
+let e=document.createElement(c<0?'div':'button'),ok=c===r.gold;e.className='pic'+(reveal&&ok?' ok':reveal&&c===chosen&&c>=0?' wrong':'');
+let img=document.createElement('img');img.src=D[set].root+(c<0?r.ref:r.options[c]);img.alt=c<0?'参考图':'候选 '+letter(c);e.append(img);
+let tag=document.createElement('b');tag.textContent=c<0?'参考图 '+(1+2*(i%2)+(q>>1))+'/4':letter(c);e.append(tag);
+if(c>=0){e.onclick=()=>{reveal=true;chosen=c;draw()};if(reveal){let el=document.createElement('em');el.textContent=ok?'正确答案':c===2?'两项都改了':'改错了属性';if(!ok)el.style.background='#344964';e.append(el)}}$('photos').append(e)}
+$('response').textContent=reveal?(chosen<0?'':'你选了 '+letter(chosen)+'　')+'正确答案 '+letter(r.gold):'点一张候选图，试试你的判断。';$('answer').textContent=reveal?'隐藏答案':'揭晓模型选择';
+$('votes').innerHTML=['direct','single','fusion'].map((m,j)=>{let v=pred(r,m),ok=v===r.gold;return '<div class="vote"><div><b>'+methods[m]+'</b><small>'+['看两张图，直接问是否符合','分别读属性，再比较变化','学习两种证据的权重'][j]+'</small></div><strong class="'+(reveal?ok?'yes':'no':'')+'">'+(reveal?letter(v)+(ok?' ✓':' ×'):'？')+'</strong></div>'}).join('');
+let fields=Object.keys(g.words);$('proof').replaceChildren();for(let f of fields){let p=document.createElement('p');p.textContent=f+'　'+[r.ref,...order().map(x=>r.options[x])].map((a,j)=>(j?'ABC'[j-1]:'参考')+' 「'+g.words[f][a]+'」').join('　');$('proof').append(p)}
+}
+function count(x){return (100*x).toFixed(1)+'%'}
+function stats(){
+tabs('nums',[[2,'二选一'],[3,'三选一']],n,x=>{n=x;reset(i,q);stats()});let d=D[set],N=d.groups.length*4;
+$('title').textContent=labels[set]+' · '+N+' 题';$('desc').textContent=({test:'12 个合成场景，未参与训练。',real:'50 对实物，每对分别测试左右和上下位置。',dev:'20 个开发场景，训练融合逐场景留出。'})[set]+'每组四题全对才通过。';
+$('tbl').innerHTML='<tr><th>方法</th><th>答对</th><th>准确率</th><th>整组通过</th>'+(n===3?'<th>多改</th>':'')+'<th>平分</th></tr>'+Object.entries(methods).filter(([m])=>m in d.summary).map(([m,name])=>{let s=d.summary[m][n];return '<tr class="'+(m==='single'?'best':'')+'"><td>'+name+'</td><td>'+s.correct+'/'+N+'</td><td>'+count(s.correct/N)+'</td><td>'+s.passed+'/'+N/4+'</td>'+(n===3?'<td>'+s.over+'</td>':'')+'<td>'+s.ties+'</td></tr>'}).join('');
+let a=d.intervals['direct'+n],b=d.intervals['single'+n];$('conclusion').textContent='训练融合相对整句判断的准确率差值，95% 配对重采样区间为 '+a.join(' 至 ')+' 个百分点。相对单图比较为 '+b.join(' 至 ')+' 个百分点。';
+}
+$('scene').onchange=e=>reset(+e.target.value,0);$('next').onclick=()=>reset((i-i%2+2)%D[set].groups.length,0);$('flip').onclick=()=>reset(i,q^1);$('ref').onclick=()=>reset(q>=2?i^1:i,q^2);
+$('answer').onclick=()=>{reveal=!reveal;chosen=-1;draw()};$('mode').onclick=()=>{n=5-n;reset(i,q);stats()};
+$('diff').onclick=()=>{let len=D[set].groups.length*4;for(let j=1;j<=len;j++){let x=(i*4+q+j)%len,r=D[set].groups[x>>2].rows[x%4];if(new Set(['direct','single','fusion'].map(m=>pred(r,m))).size>1){reset(x>>2,x%4);reveal=true;draw();return}}$('response').textContent='本组数据中三种方法的选择一致。'};
+function gallery(){
+let d=D.gallery,r=d.rows[gi],s=d.summary;$('gallery').hidden=false;
+$('wide').innerHTML='<tr><th>方法</th><th>保留物体，换位置</th><th>保留位置，换物体</th></tr>'+Object.entries({random:'随机期望',reference:'CLIP4Cir 仅图像',clip4cir:'CLIP4Cir',keep:'只看保留项',change:'只看改变项',single:'单图属性比较'}).map(([m,t])=>'<tr class="'+(m==='single'?'best':'')+'"><td>'+t+'</td>'+[0,1].map(k=>'<td>'+(m==='random'?count(s[k].random):s[k][m].top1+' / 400')+'</td>').join('')+'</tr>').join('');
+$('ginfo').textContent=(r.task?'保留位置，换物体':'保留物体，换位置')+'　'+r.size+' 张候选，'+r.positives+' 张符合';$('gallerypics').innerHTML=[['参考图',r.ref],['单图属性比较 · '+(r.models.single.rank===1&&!r.models.single.tie?'正确':'未命中'),r.models.single.top],['符合要求的示例',r.example]].map(([l,f])=>'<figure><img alt="'+l+'" src="'+D.real.root+f+'"><figcaption>'+l+'</figcaption></figure>').join('');$('gtext').textContent=r.instruction;
+}
+$('gnext').onclick=()=>{gi=(gi+1)%D.gallery.rows.length;gallery()};$('gfail').onclick=()=>{for(let j=0;j<D.gallery.rows.length;j++){gi=(gi+1)%D.gallery.rows.length;let r=D.gallery.rows[gi].models.single;if(r.rank!==1||r.tie)break}gallery()};
+if(D.audit){
+ $('direction').hidden=false;$('spatial').innerHTML='<tr><th>方法</th><th>左右答对</th><th>上下答对</th><th>左右多改</th><th>上下多改</th></tr>'+Object.entries(methods).map(([m,l])=>{let a=D.audit.direction.horizontal[m][3],b=D.audit.direction.vertical[m][3];return '<tr><td>'+l+'</td><td>'+a.correct+'</td><td>'+b.correct+'</td><td>'+a.over+'</td><td>'+b.over+'</td></tr>'}).join('')
+}
+if(D.chinese){
+ $('cn').hidden=false;let c=D.chinese.summary;$('cnstats').textContent='三选一共 96 题，整句直接判断答对 '+c.direct[3]+' 题，解析后逐项比较答对 '+c.single[3]+' 题。两种方式使用同一个视觉语言模型。';
+ if(D.order){let a=D.order.K,b=D.order.C;$('cnstats').textContent+=' 先说保留项时，逐项比较答对 '+a.single+'/'+a.n+'，先说改变项时答对 '+b.single+'/'+b.n+'。这是事后分组，场景和措辞也有差别。看过错误后加入语序规则，同批逐项比较答对 '+D.order.exploratory[3]+'/96，尚未独立验证。'}
+ for(let arr of [['中文要求','保留','改变','逐项答对'],...D.chinese.requests.map(z=>[z.request,z.fields[0]||'解析失败',z.fields[1]||'—',z.rows.filter(r=>Math.abs(Math.max(...r.single)-r.single[r.gold])<=1e-8&&r.single.filter(v=>Math.abs(v-Math.max(...r.single))<=1e-8).length===1).length+'/4'])]){
+ let tr=$('cnrows').insertRow();for(let x of arr)tr.insertCell().textContent=x}
+}else $('cnlink').hidden=true;
+choose('test');if(D.gallery)gallery();else $('glink').hidden=true
+</script></body></html>
+
+
+
+
+

@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "dataset": "macir-heldout",
+  "mode": "direct-edit",
+  "config_hash": "ec4ecb59128a66c1",
+  "records_checked": 16210,
+  "invalid_records": 0,
+  "unique_original_images": 2135,
+  "original_hash_evidence_file": ".\\experiments\\cir_pilot\\results\\固定验证_20261118\\macir-heldout\\audit_direct_cache_integrity.json",
+  "original_hash_evidence_sha256": "0833c369285a3adcf2c1fa92a2a039ce8a813ce64672fbdba70418900f4ff19a",
+  "image_hashes_reused_after_size_mtime_verification": 2135,
+  "image_hashes_recomputed_after_metadata_change": 0,
+  "original_image_bytes_covered": 3290874012,
+  "checks": "All cache keys and filenames independently reconstructed from frozen edit prompt, exact ordered image names, previously byte-verified original image SHA256 and unchanged file metadata. No model inference.",
+  "wall_seconds": 2.0206659999967087
+}

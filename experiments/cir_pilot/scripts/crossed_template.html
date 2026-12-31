@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>交叉四问 · 图文组合检索</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:0 32px 64px;max-width:1140px;background:#f8f8f4;color:#152837;font:16px/1.55 "Microsoft YaHei UI",sans-serif}header,.row,.toolbar,.controls,.under{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{padding:20px 0 14px;border-bottom:2px solid #162938}header b{display:flex;gap:12px;align-items:center}i{display:block;background:conic-gradient(#204bdc 25%,transparent 0 50%,#204bdc 0 75%,transparent 0);width:22px;height:22px}a{color:#204bdc;text-underline-offset:4px}small,.muted,p{color:#576570;font-size:14px}button,select{font:inherit;color:inherit;border:1px solid #bdc6cc;background:transparent;border-radius:6px;padding:7px 13px;cursor:pointer}button:hover,select:hover{background:#e7ecfc;border-color:#264dd3}button:focus-visible,select:focus-visible{outline:3px solid #ffab42}select{background:#fff}h1{font-size:clamp(24px,3vw,38px);letter-spacing:-1px;line-height:1.3;margin:0 0 6px}h2{margin:0;font-size:24px}.toolbar{padding:15px 0}.row{justify-content:flex-start;gap:8px}.top{margin:12px 0 20px}.photos{display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px}.shot{position:relative;padding:0;border:none;background:#eeede8;display:block;border-radius:9px;overflow:hidden;text-align:left}.shot img{display:block;width:100%;aspect-ratio:1;object-fit:contain}.shot span,.shot strong{position:absolute;left:12px;top:12px;padding:4px 12px;background:#142632ed;color:white;border-radius:4px;font-size:16px;font-weight:600}.shot strong{top:auto;bottom:12px;background:#147159}.shot.wrong strong{background:#a53823}.shot.right{outline:4px solid #147159}.shot.wrong{outline:4px solid #a53823}button.shot:hover{outline:4px solid #204bdc}.blue{background:#204bdc;color:white;border-color:#204bdc}.blue:hover{background:#1435af}.under{margin:18px 0 24px}.under b{font-size:17px}.panel{border-top:1px solid #b1bcc2;padding:20px 0;display:grid;grid-template-columns:1fr 1.15fr;gap:32px;align-items:center}.matrix{display:grid;grid-template-columns:auto 1fr 1fr;gap:6px;align-items:center;text-align:center;font-size:14px}.matrix button{font-weight:600;border:1px solid transparent;background:#e7eae9;min-height:43px}.matrix button.active{border-color:#204bdc;box-shadow:inset 0 0 0 1px #204bdc}.matrix .ok{color:#08634d;background:#deefe7}.matrix .bad{color:#9c351a;background:#fce7df}.matrix button:hover{border-color:#204bdc}.matrix small{padding:0 5px}p{margin:8px 0 0}.results{margin-top:14px;padding-top:22px;border-top:2px solid}table{width:100%;border-collapse:collapse;text-align:right;margin:16px 0;font-variant-numeric:tabular-nums}td,th{padding:10px 8px;border-bottom:1px solid #cdd3d6}td:first-child,th:first-child{text-align:left}th{font-size:14px;color:#52616d}.highlight{background:#e5ecfc}.extra{background:#efede7}details{padding:14px 0}summary{cursor:pointer;font-weight:bold}#prompt{font-family:Georgia,serif;font-size:17px;color:#52616d}.note{font-size:13px}.matrix .tag{font-size:13px}#outcome{color:#204bdc}
+@media(min-width:900px) and (max-height:850px){body{max-width:965px}header{padding:10px 0}.toolbar{padding:10px 0}.top{margin:5px 0 12px}h1{font-size:30px}.under{margin:13px 0}.panel{padding:14px 0}}
+@media(max-width:760px){body{padding:0 15px 36px;font-size:14px}.panel{grid-template-columns:1fr;gap:14px}.photos{gap:10px;grid-template-columns:1fr 1fr}.photos div.shot{grid-column:1/-1;width:49%;margin:auto}.shot span,.shot strong{left:5px;top:5px;font-size:12px;padding:2px 7px}.shot strong{top:auto;bottom:5px}button,select{padding:6px 8px}header small{display:none}h2{font-size:20px}.toolbar{gap:8px}.top{margin:4px 0 12px}th,td{padding:8px 3px;font-size:12px}.under{margin:14px 0}.matrix button{padding:5px;font-size:12px}#prompt{font-size:14px}.matrix small{font-size:12px}.note{font-size:12px}}
+</style></head><body>
+<header><b><i></i>交叉四问　/　图文组合检索</b><small>合成场景 · 本地实测回放</small><a href="#results">查看全部成绩 ↓</a></header>
+<div class="toolbar"><div class="row"><select id="scene" aria-label="场景"></select><button id="reverse">互换两组图片</button><button id="next">下一场景 →</button></div><div class="row"><button id="ref">换参考图</button><button id="axis">换指令</button></div></div>
+<div class="top"><h1 id="title"></h1><div id="prompt" lang="en"></div></div>
+<div class="photos"><div class="shot"><img id="source" alt="参考图"><span id="srclabel"></span></div>
+<button class="shot" id="a"><img alt="候选 A"><span>A</span><strong hidden></strong></button>
+<button class="shot" id="b"><img alt="候选 B"><span>B</span><strong hidden></strong></button></div>
+<div class="under"><b id="outcome" aria-live="polite"></b><div class="row"><button id="reset">重置本组</button><button class="blue" id="show">揭晓整组答案</button></div></div>
+<div class="panel"><div><div class="row"><select id="model" aria-label="对照方法"></select><b id="count"></b></div><p id="hint"></p><p>点右侧四格切题。每行用同一张参考图，每列用同一句指令，候选 A、B 始终固定。</p></div><div class="matrix" id="grid"></div></div>
+<section class="results" id="results"><h2>同样答对 87 题，能过几组？</h2>
+<p>20 个场景，每个场景交换一次参考图与候选图的角色，共 40 组。每组 4 题全对才算通过。最后一列要求同场景两个方向的 8 题全对。</p>
+<table><thead><tr><th>方法</th><th>单题 / 160</th><th>整组 / 40</th><th>场景 / 20</th></tr></thead><tbody id="scores"></tbody></table>
+<p>蓝底为按场景留出的小模型。灰底两项额外使用场景属性词表，适合检验机制，不能直接与只读原句的模型比较。此处复用已有 80 张合成图，题目为新构造的二选一，尚未验证真实图库。</p>
+<details><summary>为什么简单相加不可能四题全对？</summary><p>设每题的分差等于候选 A 得分减去候选 B 得分。如果分差能写成参考图贡献加指令贡献，那么左上和右下的分差之和，必然等于右上和左下的分差之和。正确答案沿两条对角线分别全选 A 和全选 B，一边要严格为正，另一边要严格为负，等式无法成立。平分不算对。</p><p>这个证明只适用于可分解的打分函数。某个模型在这里没有通过任何一组，不能倒推出它的架构没有图文交互。</p></details>
+<details><summary>小模型怎么学，属性词表又提供了什么？</summary><p>小模型用冻结的 CLIP 向量，比较两张候选图各自相对参考图的变化方向，再结合整句指令的相似度，用核岭回归学习偏好。每次用其他 19 个场景的 152 道题训练，预测剩下 1 个场景的 8 题。去掉文字后，同一图对的相反标签抵消，所有题都打平。</p><p>词表原型额外知道每项属性有哪些可能取值，以及该保留哪一项。它把图片投影到两种取值对应的文本差向量上，比较属性的变化幅度。没有提供哪张图对应哪个值。下方是当前场景使用的词表。</p><p id="vocab"></p></details></section>
+<script>
+const D=__DATA__, $=id=>document.getElementById(id);
+const methods={sum:'CLIP 相加',lincir:'LinCIR',clip4cir:'CLIP4Cir',magiclens:'MagicLens',learned:'交互小模型',visual:'小模型去掉文字',static:'词表 · 只看相似度',axis:'词表 · 区分改与留'};
+let group=26,q=0,shown=[],picks=[];
+const ab=n=>n<0?'平分':'AB'[n];
+for(let j=0;j<D.groups.length;j+=2)$('scene').add(new Option(D.groups[j].zh[0],j));
+for(let [m,name] of Object.entries(methods)){
+ $('model').add(new Option(name,m));let r=D.summary[m];
+ $('scores').insertAdjacentHTML('beforeend','<tr class="'+(m=='learned'?'highlight':['static','axis'].includes(m)?'extra':'')+'"><td>'+name+'</td><td>'+r.correct+'</td><td>'+r.passed+'</td><td>'+r.both+'</td></tr>')
+}
+$('model').value='clip4cir';
+function draw(){
+ let g=D.groups[group],k=q%2,r=q>>1,m=$('model').value,p=g.pred[m],gold=g.gold[q],z=g.zh;
+ $('scene').value=group-group%2;
+ $('title').textContent='保留'+z[k+1]+'，换掉'+z[2-k]+'。';
+ $('prompt').textContent=g.texts[k];
+ $('source').src=D.images[g.refs[r]];$('srclabel').textContent='参考图 '+(r+1);
+ $('reverse').textContent='交换图组 '+(group%2+1)+'/2';
+ for(let c=0;c<2;c++){
+  let e=$('ab'[c]),s=e.querySelector('strong');e.querySelector('img').src=D.images[g.opts[c]];
+  e.className='shot'+(shown[q]?(c==gold?' right':picks[q]==c?' wrong':''):'');
+  s.hidden=!shown[q]||(c!=gold&&picks[q]!=c);s.textContent=c==gold?'正确答案':'你的选择';
+ }
+ $('outcome').textContent=shown[q]?((picks[q]!=null?'你选了 '+ab(picks[q])+'　':'')+'答案 '+ab(gold)+'　'+methods[m]+' '+ab(p[q])):'你会选哪张？点击 A 或 B。';
+ $('count').textContent=shown.every(Boolean)?'本组答对 '+p.filter((x,j)=>x==g.gold[j]).length+' / 4':'已揭晓 '+shown.filter(Boolean).length+' / 4';
+ $('hint').textContent=({axis:'使用额外词表，奖励该改的差异，扣除该留的差异。',static:'使用相同词表，对两项差异都扣分。',learned:'只读图片和原句，在其余 19 个场景上训练。',visual:'删除指令后，相反的训练标签互相抵消，全部平分。',sum:'参考图和指令分别打分，再取平均。'})[m]||'冻结公开权重，用英文原句给两张候选图排序。';
+ $('grid').innerHTML='<small>模型选择</small><small>保留'+z[1]+'</small><small>保留'+z[2]+'</small>';
+ for(let j=0;j<4;j++){
+ if(j%2==0)$('grid').insertAdjacentHTML('beforeend','<span class="tag">参考图 '+(1+(j>>1))+'</span>');
+ let btn=document.createElement('button');btn.textContent=shown[j]?ab(p[j])+(p[j]==g.gold[j]?' ✓':' · 应选 '+ab(g.gold[j])):'？';
+ btn.className=(shown[j]?(p[j]==g.gold[j]?'ok':'bad'):'')+(q==j?' active':'');btn.onclick=()=>{q=j;draw()};$('grid').append(btn)
+ }
+ $('vocab').textContent=g.values.map((v,i)=>z[i+1]+'　'+v.join(' / ')).join('　·　');
+}
+function reset(n){group=n;q=0;shown=Array(4).fill(false);picks=Array(4).fill(null);draw()}
+$('scene').onchange=e=>reset(+e.target.value);$('next').onclick=()=>reset((group-group%2+2)%D.groups.length);
+$('reverse').onclick=()=>reset(group^1);$('reset').onclick=()=>reset(group);
+$('show').onclick=()=>{shown.fill(true);draw()};$('model').onchange=draw;
+$('ref').onclick=()=>{q^=2;draw()};$('axis').onclick=()=>{q^=1;draw()};
+for(let c=0;c<2;c++)$('ab'[c]).onclick=()=>{picks[q]=c;shown[q]=true;draw()};
+reset(group)
+</script></body></html>

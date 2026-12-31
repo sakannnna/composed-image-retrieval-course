@@ -8,7 +8,7 @@
 - 跑完 CIRCO 的全部 220 条公开验证查询，平均每条有 4.16 张标注正例。
 - 比较三个简单对照、LinCIR、SEARLE-XL；每种方法保存逐查询前 100 名和所有标注正例的完整排名。
 - 四个 mAP 指标逐一与未修改的 CIRCO 官方评分函数核对，一致。公开验证集可以本地评分，没有依赖邮件或测试服务器。
-- 生成 全部查询的离线展示页，可以查看参考图、修改文字、多张标注正确图及五种方法的前五名。
+- 生成 [全部查询的离线展示页](../../experiments/cir_pilot/results/circo/展示/index.html)，可以查看参考图、修改文字、多张标注正确图及五种方法的前五名。
 
 ## 实测结果
 
@@ -56,7 +56,7 @@ CIRCO 与 MA-CIR 的候选数量、图片来源、标注方式和主指标不同
 ## 可复核文件
 
 - [数据校验](../../experiments/cir_pilot/results/circo/data_audit.json)：文件大小、公开 MD5 和本地 SHA256、图库及查询审计。
-- [指标](../../experiments/cir_pilot/results/circo/metrics.json)、[运行配置与资源](../../experiments/cir_pilot/results/circo/run.json)、流程日志。
+- [指标](../../experiments/cir_pilot/results/circo/metrics.json)、[运行配置与资源](../../experiments/cir_pilot/results/circo/run.json)、[流程日志](../../experiments/cir_pilot/logs/circo_pipeline.log)。
 - `experiments/cir_pilot/results/circo/*_rankings.json`：每查询的所有标注正例排名及前 100 名。
 - `experiments/cir_pilot/results/circo/*_predictions.json`：可由官方评分脚本复核的前 50 名预测，没有上传。
 

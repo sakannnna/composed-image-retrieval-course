@@ -1,0 +1,33 @@
+{
+ "source": "toptee_train",
+ "gallery": 4887,
+ "queries": 1655,
+ "used_products": 2446,
+ "unique_references": 1237,
+ "unique_targets": 1655,
+ "unordered_pairs": 1638,
+ "components_with_queries": 811,
+ "max_component": 27,
+ "kind": {
+  "sleeve+color": 470,
+  "color+graphic": 387,
+  "color": 340,
+  "graphic": 40,
+  "sleeve": 79,
+  "sleeve+color+graphic": 246,
+  "other": 31,
+  "sleeve+graphic": 62
+ },
+ "guard": {
+  "2": 471,
+  "0": 797,
+  "1": 141,
+  "None": 246
+ },
+ "mode": {
+  "inferred": 1408,
+  "none": 246,
+  "explicit": 1
+ },
+ "parser_sha256": "f95f75043e3cabbbdd729b5f6eda1a68dfa44cdcca83aa0e5ac4046bddb3ffb4"
+}

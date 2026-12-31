@@ -1,0 +1,1639 @@
+{
+  "design": "All original 50 pairs, two queries x two designated candidates already retrieved in both original top tens. Two-candidate diagnostic only. Resolve human judgments separately after both branches are complete.",
+  "manifest_sha256": "f6cf0fd9627c3ebd3cb43bb1515ba9c75d37ffece32e606b61043d64bfae7870",
+  "baseline_sha256": "9d99f950bf226e859fb34e65189ada9aa49d2b8f98456f765a42e178b9060ecd",
+  "original_config_hash": "c423d02baa3cd5a3",
+  "development_plan_sha256": "bfae6c56c6c6827f509743bbcf6aa74c8b96aa9476a12472e1bc8035982ccdf8",
+  "overlay_spec": {
+    "version": "rgb-difference-v1",
+    "work_pixel_limit": 200704,
+    "work_resample": "PIL BOX on downsample; BILINEAR otherwise",
+    "coordinates": "reference resized directly to candidate working width and height",
+    "difference": "mean absolute RGB channel difference, original 0..255 scale",
+    "smoothing": "GaussianBlur radius 1.5 working pixels on rounded difference",
+    "noise_floor_rgb": 8,
+    "saturation_rgb": 88,
+    "max_alpha_uint8": 96,
+    "color_rgb": [
+      255,
+      103,
+      32
+    ],
+    "mask_upsampling": "BILINEAR to original candidate dimensions",
+    "shifted": "roll the full-resolution alpha mask by floor(width/2) and floor(height/2)"
+  },
+  "implementation_sha256": "4c9c7e275c2377d61fb7c341106257671dc87a4d40fdbe8b3c55809f42ce82bb",
+  "image_processor_size": {
+    "shortest_edge": 4096,
+    "longest_edge": 200704
+  },
+  "input": "original RGB reference + overlaid candidate, original direct prompt. No labels or names in prompt.",
+  "old_pair_verification": "original file content hashes in old key, image identity, token count, image grids",
+  "mode_order": [
+    "aligned",
+    "shifted"
+  ],
+  "queries": [
+    {
+      "pair_id": "P001",
+      "query_id": 1169,
+      "reference": "6395167611_1c33d5418f_o_edit_3.jpg",
+      "instruction": "Supplement the orange at the top",
+      "candidates": [
+        {
+          "name": "6395167611_1c33d5418f_o_edit_1.jpg",
+          "original_rank": 2
+        },
+        {
+          "name": "6395167611_1c33d5418f_o_edit_2.jpg",
+          "original_rank": 1
+        }
+      ]
+    },
+    {
+      "pair_id": "P001",
+      "query_id": 1273,
+      "reference": "6395167611_1c33d5418f_o_edit_3.jpg",
+      "instruction": "Embed the orange at the bottom",
+      "candidates": [
+        {
+          "name": "6395167611_1c33d5418f_o_edit_1.jpg",
+          "original_rank": 2
+        },
+        {
+          "name": "6395167611_1c33d5418f_o_edit_2.jpg",
+          "original_rank": 1
+        }
+      ]
+    },
+    {
+      "pair_id": "P002",
+      "query_id": 1060,
+      "reference": "4105506924_9ae4758416_o.jpg",
+      "instruction": "Exclude the person attempting to get the ball but in a disadvantaged position.",
+      "candidates": [
+        {
+          "name": "4105506924_9ae4758416_o_edit_2.jpg",
+          "original_rank": 3
+        },
+        {
+          "name": "4105506924_9ae4758416_o_edit_5.jpg",
+          "original_rank": 7
+        }
+      ]
+    },
+    {
+      "pair_id": "P002",
+      "query_id": 1226,
+      "reference": "4105506924_9ae4758416_o.jpg",
+      "instruction": "Interchange the person attempting to get the ball but in a disadvantaged position with a zebra",
+      "candidates": [
+        {
+          "name": "4105506924_9ae4758416_o_edit_2.jpg",
+          "original_rank": 6
+        },
+        {
+          "name": "4105506924_9ae4758416_o_edit_5.jpg",
+          "original_rank": 1
+        }
+      ]
+    },
+    {
+      "pair_id": "P003",
+      "query_id": 35,
+      "reference": "3848828176_dc7df2d079_o.jpg",
+      "instruction": "Interchange the animal whose head is turned to the side with a television",
+      "candidates": [
+        {
+          "name": "3848828176_dc7df2d079_o_edit_4.jpg",
+          "original_rank": 2
+        },
+        {
+          "name": "3848828176_dc7df2d079_o_edit_5.jpg",
+          "original_rank": 1
+        }
+      ]
+    },
+    {
+      "pair_id": "P003",
+      "query_id": 1379,
+      "reference": "3848828176_dc7df2d079_o.jpg",
+      "instruction": "Exchange the animal whose head tilted toward the sky for a television",
+      "candidates": [
+        {
+          "name": "3848828176_dc7df2d079_o_edit_4.jpg",
+          "original_rank": 5
+        },
+        {
+          "name": "3848828176_dc7df2d079_o_edit_5.jpg",
+          "original_rank": 1
+        }
+      ]
+    },
+    {
+      "pair_id": "P004",
+      "query_id": 884,
+      "reference": "5070013914_3ab4b05dd4_o.jpg",
+      "instruction": "Swap the bottom dice for a ball",
+      "candidates": [
+        {
+          "name": "5070013914_3ab4b05dd4_o_edit_1.jpg",
+          "original_rank": 6
+        },
+        {
+          "name": "5070013914_3ab4b05dd4_o_edit_5.jpg",
+          "original_rank": 3
+        }
+      ]
+    },
+    {
+      "pair_id": "P004",
+      "query_id": 969,
+      "reference": "5070013914_3ab4b05dd4_o.jpg",
+      "instruction": "Delete the dice at the top",
+      "candidates": [
+        {
+          "name": "5070013914_3ab4b05dd4_o_edit_1.jpg",
+          "original_rank": 5
+        },
+        {
+          "name": "5070013914_3ab4b05dd4_o_edit_5.jpg",
+          "original_rank": 9
+        }
+      ]
+    },
+    {
+      "pair_id": "P005",
+      "query_id": 1288,
+      "reference": "8250986478_9504271bd9_o.jpg",
+      "instruction": "Detach the baby dressed in green clothing",
+      "candidates": [
+        {
+          "name": "8250986478_9504271bd9_o_edit_2.jpg",
+          "original_rank": 5
+        },
+        {
+          "name": "8250986478_9504271bd9_o_edit_5.jpg",
+          "original_rank": 7
+        }
+      ]
+    },
+    {
+      "pair_id": "P005",
+      "query_id": 1903,
+      "reference": "8250986478_9504271bd9_o.jpg",
+      "instruction": "Interchange the baby dressed in green clothing with a tree",
+      "candidates": [
+        {
+          "name": "8250986478_9504271bd9_o_edit_2.jpg",
+          "original_rank": 4
+        },
+        {
+          "name": "8250986478_9504271bd9_o_edit_5.jpg",
+          "original_rank": 1
+        }
+      ]
+    },
+    {
+      "pair_id": "P006",
+      "query_id": 1347,
+      "reference": "4973040389_b710202428_o_edit_3.jpg",
+      "instruction": "Supplement the deer in the right",
+      "candidates": [
+        {
+          "name": "4973040389_b710202428_o_edit_1.jpg",
+          "original_rank": 1
+        },
+        {
+          "name": "4973040389_b710202428_o_edit_2.jpg",
+          "original_rank": 2
+        }
+      ]
+    },
+    {
+      "pair_id": "P006",
+      "query_id": 1487,
+      "reference": "4973040389_b710202428_o_edit_3.jpg",
+      "instruction": "Supplement the deer in the left",
+      "candidates": [
+        {
+          "name": "4973040389_b710202428_o_edit_1.jpg",
+          "original_rank": 1
+        },
+        {
+          "name": "4973040389_b710202428_o_edit_2.jpg",
+          "original_rank": 2
+        }
+      ]
+    },
+    {
+      "pair_id": "P007",
+      "query_id": 1318,
+      "reference": "5653242957_ee17f662a2_o.jpg",
+      "instruction": "Reassign the animal that is leaning its head toward the left lamb, as if nuzzling or gently nudging it to a sculpture",
+      "candidates": [
+        {
+          "name": "5653242957_ee17f662a2_o_edit_1.jpg",
+          "original_rank": 6
+        },
+        {
+          "name": "5653242957_ee17f662a2_o_edit_4.jpg",
+          "original_rank": 5
+        }
+      ]
+    },
+    {
+      "pair_id": "P007",
+      "query_id": 1746,
+      "reference": "5653242957_ee17f662a2_o.jpg",
+      "instruction": "Exclude the animal that is leaning its head toward the left lamb, as if nuzzling or gently nudging it.",
+      "candidates": [
+        {
+          "name": "5653242957_ee17f662a2_o_edit_1.jpg",
+          "original_rank": 4
+        },
+        {
+          "name": "5653242957_ee17f662a2_o_edit_4.jpg",
+          "original_rank": 10
+        }
+      ]
+    },
+    {
+      "pair_id": "P008",
+      "query_id": 218,
+      "reference": "7222841158_f12d8e39e9_o.jpg",
+      "instruction": "With a dragon",
+      "candidates": [
+        {
+          "name": "7222841158_f12d8e39e9_o_edit_1.jpg",
+          "original_rank": 6
+        },
+        {
+          "name": "7222841158_f12d8e39e9_o_edit_6.jpg",
+          "original_rank": 1
+        }
+      ]
+    },
+    {
+      "pair_id": "P008",
+      "query_id": 1831,
+      "reference": "7222841158_f12d8e39e9_o.jpg",
+      "instruction": "Extract a carriage",
+      "candidates": [
+        {
+          "name": "7222841158_f12d8e39e9_o_edit_1.jpg",
+          "original_rank": 4
+        },
+        {
+          "name": "7222841158_f12d8e39e9_o_edit_6.jpg",
+          "original_rank": 5
+        }
+      ]
+    },
+    {
+      "pair_id": "P009",
+      "query_id": 801,
+      "reference": "3221956035_6668d5848f_o.jpg",
+      "instruction": "Enclose an artwork",
+      "candidates": [
+        {
+          "name": "3221956035_6668d5848f_o_edit_4.jpg",
+          "original_rank": 2
+        },
+        {
+          "name": "3221956035_6668d5848f_o_edit_6.jpg",
+          "original_rank": 5
+        }
+      ]
+    },
+    {
+      "pair_id": "P009",
+      "query_id": 975,
+      "reference": "3221956035_6668d5848f_o.jpg",
+      "instruction": "Replace a reflective surface, typically made of glass with a metallic backing, used to see one's reflection or to enhance the appearance of a space with an artwork",
+      "candidates": [
+        {
+          "name": "3221956035_6668d5848f_o_edit_4.jpg",
+          "original_rank": 7
+        },
+        {
+          "name": "3221956035_6668d5848f_o_edit_6.jpg",
+          "original_rank": 5
+        }
+      ]
+    },
+    {
+      "pair_id": "P010",
+      "query_id": 1491,
+      "reference": "3798167191_6939c5d733_o.jpg",
+      "instruction": "Withdraw the smaller animal",
+      "candidates": [
+        {
+          "name": "3798167191_6939c5d733_o_edit_2.jpg",
+          "original_rank": 3
+        },
+        {
+          "name": "3798167191_6939c5d733_o_edit_4.jpg",
+          "original_rank": 5
+        }
+      ]
+    },
+    {
+      "pair_id": "P010",
+      "query_id": 1825,
+      "reference": "3798167191_6939c5d733_o.jpg",
+      "instruction": "Displace the larger animal with a cat",
+      "candidates": [
+        {
+          "name": "3798167191_6939c5d733_o_edit_2.jpg",
+          "original_rank": 6
+        },
+        {
+          "name": "3798167191_6939c5d733_o_edit_4.jpg",
+          "original_rank": 1
+        }
+      ]
+    },
+    {
+      "pair_id": "P011",
+      "query_id": 1198,
+      "reference": "16929899801_ffc01fb2c8_o.jpg",
+      "instruction": "Replace the dog that is looking at the other dog with its mouth open with a surfboard",
+      "candidates": [
+        {
+          "name": "16929899801_ffc01fb2c8_o_edit_4.jpg",
+          "original_rank": 2
+        },
+        {
+          "name": "16929899801_ffc01fb2c8_o_edit_5.jpg",
+          "original_rank": 3
+        }
+      ]
+    },
+    {
+      "pair_id": "P011",
+      "query_id": 1678,
+      "reference": "16929899801_ffc01fb2c8_o.jpg",
+      "instruction": "Adjust the dog that is digging in the sand to a surfboard",
+      "candidates": [
+        {
+          "name": "16929899801_ffc01fb2c8_o_edit_4.jpg",
+          "original_rank": 2
+        },
+        {
+          "name": "16929899801_ffc01fb2c8_o_edit_5.jpg",
+          "original_rank": 3
+        }
+      ]
+    },
+    {
+      "pair_id": "P012",
+      "query_id": 302,
+      "reference": "7222841158_f12d8e39e9_o_edit_3.jpg",
+      "instruction": "Include a rectangular piece of fabric with specific colors and patterns representing a country, often displayed on a pole to symbolize national identity.",
+      "candidates": [
+        {
+          "name": "7222841158_f12d8e39e9_o_edit_1.jpg",
+          "original_rank": 1
+        },
+        {
+          "name": "7222841158_f12d8e39e9_o_edit_2.jpg",
+          "original_rank": 7
+        }
+      ]
+    },
+    {
+      "pair_id": "P012",
+      "query_id": 852,
+      "reference": "7222841158_f12d8e39e9_o_edit_3.jpg",
+      "instruction": "Incorporate a four-wheeled vehicle typically pulled by horses, featuring a covered or open design, used historically for transporting people or goods.",
+      "candidates": [
+        {
+          "name": "7222841158_f12d8e39e9_o_edit_1.jpg",
+          "original_rank": 5
+        },
+        {
+          "name": "7222841158_f12d8e39e9_o_edit_2.jpg",
+          "original_rank": 1
+        }
+      ]
+    },
+    {
+      "pair_id": "P013",
+      "query_id": 116,
+      "reference": "16382354384_a77683d5e8_o.jpg",
+      "instruction": "Reassign the taller bird to a hippopotamus",
+      "candidates": [
+        {
+          "name": "16382354384_a77683d5e8_o_edit_4.jpg",
+          "original_rank": 1
+        },
+        {
+          "name": "16382354384_a77683d5e8_o_edit_5.jpg",
+          "original_rank": 3
+        }
+      ]
+    },
+    {
+      "pair_id": "P013",
+      "query_id": 549,
+      "reference": "16382354384_a77683d5e8_o.jpg",
+      "instruction": "Swap the smaller bird for a hippopotamus",
+      "candidates": [
+        {
+          "name": "16382354384_a77683d5e8_o_edit_4.jpg",
+          "original_rank": 1
+        },
+        {
+          "name": "16382354384_a77683d5e8_o_edit_5.jpg",
+          "original_rank": 2
+        }
+      ]
+    },
+    {
+      "pair_id": "P014",
+      "query_id": 98,
+      "reference": "3241320709_82c37830ea_o.jpg",
+      "instruction": "Substitute the left piece with a cookie",
+      "candidates": [
+        {
+          "name": "3241320709_82c37830ea_o_edit_2.jpg",
+          "original_rank": 6
+        },
+        {
+          "name": "3241320709_82c37830ea_o_edit_4.jpg",
+          "original_rank": 2
+        }
+      ]
+    },
+    {
+      "pair_id": "P014",
+      "query_id": 843,
+      "reference": "3241320709_82c37830ea_o.jpg",
+      "instruction": "Omit the right piece",
+      "candidates": [
+        {
+          "name": "3241320709_82c37830ea_o_edit_2.jpg",
+          "original_rank": 4
+        },
+        {
+          "name": "3241320709_82c37830ea_o_edit_4.jpg",
+          "original_rank": 3
+        }
+      ]
+    },
+    {
+      "pair_id": "P015",
+      "query_id": 342,
+      "reference": "301456293_ffc99ac489_o.jpg",
+      "instruction": "Substitute the animal at the top with a seal",
+      "candidates": [
+        {
+          "name": "301456293_ffc99ac489_o_edit_4.jpg",
+          "original_rank": 2
+        },
+        {
+          "name": "301456293_ffc99ac489_o_edit_5.jpg",
+          "original_rank": 1
+        }
+      ]
+    },
+    {
+      "pair_id": "P015",
+      "query_id": 1243,
+      "reference": "301456293_ffc99ac489_o.jpg",
+      "instruction": "Modify the animal at the bottom into a seal",
+      "candidates": [
+        {
+          "name": "301456293_ffc99ac489_o_edit_4.jpg",
+          "original_rank": 4
+        },
+        {
+          "name": "301456293_ffc99ac489_o_edit_5.jpg",
+          "original_rank": 3
+        }
+      ]
+    },
+    {
+      "pair_id": "P016",
+      "query_id": 956,
+      "reference": "1435886653_b9e31561db_o.jpg",
+      "instruction": "Interchange the left animal with a tv",
+      "candidates": [
+        {
+          "name": "1435886653_b9e31561db_o_edit_4.jpg",
+          "original_rank": 1
+        },
+        {
+          "name": "1435886653_b9e31561db_o_edit_5.jpg",
+          "original_rank": 3
+        }
+      ]
+    },
+    {
+      "pair_id": "P016",
+      "query_id": 1503,
+      "reference": "1435886653_b9e31561db_o.jpg",
+      "instruction": "Substitute the right animal with a tv",
+      "candidates": [
+        {
+          "name": "1435886653_b9e31561db_o_edit_4.jpg",
+          "original_rank": 2
+        },
+        {
+          "name": "1435886653_b9e31561db_o_edit_5.jpg",
+          "original_rank": 3
+        }
+      ]
+    },
+    {
+      "pair_id": "P017",
+      "query_id": 524,
+      "reference": "3467338552_58dc427cd4_o.jpg",
+      "instruction": "Remove a fork",
+      "candidates": [
+        {
+          "name": "3467338552_58dc427cd4_o_edit_1.jpg",
+          "original_rank": 5
+        },
+        {
+          "name": "3467338552_58dc427cd4_o_edit_2.jpg",
+          "original_rank": 4
+        }
+      ]
+    },
+    {
+      "pair_id": "P017",
+      "query_id": 988,
+      "reference": "3467338552_58dc427cd4_o.jpg",
+      "instruction": "Discard a knife.",
+      "candidates": [
+        {
+          "name": "3467338552_58dc427cd4_o_edit_1.jpg",
+          "original_rank": 2
+        },
+        {
+          "name": "3467338552_58dc427cd4_o_edit_2.jpg",
+          "original_rank": 6
+        }
+      ]
+    },
+    {
+      "pair_id": "P018",
+      "query_id": 860,
+      "reference": "20999566789_c19917e1e5_o.jpg",
+      "instruction": "Replace the ladder with a table",
+      "candidates": [
+        {
+          "name": "20999566789_c19917e1e5_o_edit_2.jpg",
+          "original_rank": 4
+        },
+        {
+          "name": "20999566789_c19917e1e5_o_edit_4.jpg",
+          "original_rank": 5
+        }
+      ]
+    },
+    {
+      "pair_id": "P018",
+      "query_id": 1561,
+      "reference": "20999566789_c19917e1e5_o.jpg",
+      "instruction": "Remove the hammer",
+      "candidates": [
+        {
+          "name": "20999566789_c19917e1e5_o_edit_2.jpg",
+          "original_rank": 4
+        },
+        {
+          "name": "20999566789_c19917e1e5_o_edit_4.jpg",
+          "original_rank": 3
+        }
+      ]
+    },
+    {
+      "pair_id": "P019",
+      "query_id": 1631,
+      "reference": "8113981728_48f9cf284b_o.jpg",
+      "instruction": "Embed a pillow",
+      "candidates": [
+        {
+          "name": "8113981728_48f9cf284b_o_edit_1.jpg",
+          "original_rank": 4
+        },
+        {
+          "name": "8113981728_48f9cf284b_o_edit_6.jpg",
+          "original_rank": 3
+        }
+      ]
+    },
+    {
+      "pair_id": "P019",
+      "query_id": 1674,
+      "reference": "8113981728_48f9cf284b_o.jpg",
+      "instruction": "Eliminate a microphone",
+      "candidates": [
+        {
+          "name": "8113981728_48f9cf284b_o_edit_1.jpg",
+          "original_rank": 4
+        },
+        {
+          "name": "8113981728_48f9cf284b_o_edit_6.jpg",
+          "original_rank": 2
+        }
+      ]
+    },
+    {
+      "pair_id": "P020",
+      "query_id": 46,
+      "reference": "12103945813_b6024f4edd_o.jpg",
+      "instruction": "Alternate the cushion that is farther away from the teddy bear with books",
+      "candidates": [
+        {
+          "name": "12103945813_b6024f4edd_o_edit_2.jpg",
+          "original_rank": 6
+        },
+        {
+          "name": "12103945813_b6024f4edd_o_edit_5.jpg",
+          "original_rank": 1
+        }
+      ]
+    },
+    {
+      "pair_id": "P020",
+      "query_id": 1827,
+      "reference": "12103945813_b6024f4edd_o.jpg",
+      "instruction": "Delete the cushion that is farther away from the teddy bear",
+      "candidates": [
+        {
+          "name": "12103945813_b6024f4edd_o_edit_2.jpg",
+          "original_rank": 6
+        },
+        {
+          "name": "12103945813_b6024f4edd_o_edit_5.jpg",
+          "original_rank": 4
+        }
+      ]
+    },
+    {
+      "pair_id": "P021",
+      "query_id": 1191,
+      "reference": "4571117484_d90c26c944_o.jpg",
+      "instruction": "Substitute the portable shelter made of fabric, typically used for outdoor camping with a car",
+      "candidates": [
+        {
+          "name": "4571117484_d90c26c944_o_edit_4.jpg",
+          "original_rank": 7
+        },
+        {
+          "name": "4571117484_d90c26c944_o_edit_6.jpg",
+          "original_rank": 1
+        }
+      ]
+    },
+    {
+      "pair_id": "P021",
+      "query_id": 1527,
+      "reference": "4571117484_d90c26c944_o.jpg",
+      "instruction": "Embed the four-wheeled vehicle, designed for transporting",
+      "candidates": [
+        {
+          "name": "4571117484_d90c26c944_o_edit_4.jpg",
+          "original_rank": 1
+        },
+        {
+          "name": "4571117484_d90c26c944_o_edit_6.jpg",
+          "original_rank": 2
+        }
+      ]
+    },
+    {
+      "pair_id": "P022",
+      "query_id": 864,
+      "reference": "8300262512_82d8dbb8b1_o.jpg",
+      "instruction": "Modify the larger one into a dog",
+      "candidates": [
+        {
+          "name": "8300262512_82d8dbb8b1_o_edit_4.jpg",
+          "original_rank": 4
+        },
+        {
+          "name": "8300262512_82d8dbb8b1_o_edit_5.jpg",
+          "original_rank": 1
+        }
+      ]
+    },
+    {
+      "pair_id": "P022",
+      "query_id": 1629,
+      "reference": "8300262512_82d8dbb8b1_o.jpg",
+      "instruction": "Displace the smaller one with a dog",
+      "candidates": [
+        {
+          "name": "8300262512_82d8dbb8b1_o_edit_4.jpg",
+          "original_rank": 3
+        },
+        {
+          "name": "8300262512_82d8dbb8b1_o_edit_5.jpg",
+          "original_rank": 1
+        }
+      ]
+    },
+    {
+      "pair_id": "P023",
+      "query_id": 415,
+      "reference": "5017871533_d0730e19f2_o.jpg",
+      "instruction": "Delete the weapon at the top",
+      "candidates": [
+        {
+          "name": "5017871533_d0730e19f2_o_edit_1.jpg",
+          "original_rank": 2
+        },
+        {
+          "name": "5017871533_d0730e19f2_o_edit_5.jpg",
+          "original_rank": 6
+        }
+      ]
+    },
+    {
+      "pair_id": "P023",
+      "query_id": 568,
+      "reference": "5017871533_d0730e19f2_o.jpg",
+      "instruction": "Modify the bottom weapon into a gun",
+      "candidates": [
+        {
+          "name": "5017871533_d0730e19f2_o_edit_1.jpg",
+          "original_rank": 6
+        },
+        {
+          "name": "5017871533_d0730e19f2_o_edit_5.jpg",
+          "original_rank": 3
+        }
+      ]
+    },
+    {
+      "pair_id": "P024",
+      "query_id": 229,
+      "reference": "2747973415_ea92f80354_o_edit_3.jpg",
+      "instruction": "Insert a person who is standing near a horse",
+      "candidates": [
+        {
+          "name": "2747973415_ea92f80354_o_edit_1.jpg",
+          "original_rank": 1
+        },
+        {
+          "name": "2747973415_ea92f80354_o_edit_2.jpg",
+          "original_rank": 4
+        }
+      ]
+    },
+    {
+      "pair_id": "P024",
+      "query_id": 279,
+      "reference": "2747973415_ea92f80354_o_edit_3.jpg",
+      "instruction": "Put a person who rides a horse",
+      "candidates": [
+        {
+          "name": "2747973415_ea92f80354_o_edit_1.jpg",
+          "original_rank": 1
+        },
+        {
+          "name": "2747973415_ea92f80354_o_edit_2.jpg",
+          "original_rank": 5
+        }
+      ]
+    },
+    {
+      "pair_id": "P025",
+      "query_id": 1533,
+      "reference": "4714887021_9f3da53271_o_edit_8.jpg",
+      "instruction": "Attach the white chicken",
+      "candidates": [
+        {
+          "name": "4714887021_9f3da53271_o_edit_1.jpg",
+          "original_rank": 4
+        },
+        {
+          "name": "4714887021_9f3da53271_o_edit_3.jpg",
+          "original_rank": 1
+        }
+      ]
+    },
+    {
+      "pair_id": "P025",
+      "query_id": 1818,
+      "reference": "4714887021_9f3da53271_o_edit_8.jpg",
+      "instruction": "Supplement two chickens that have same color",
+      "candidates": [
+        {
+          "name": "4714887021_9f3da53271_o_edit_1.jpg",
+          "original_rank": 1
+        },
+        {
+          "name": "4714887021_9f3da53271_o_edit_3.jpg",
+          "original_rank": 2
+        }
+      ]
+    },
+    {
+      "pair_id": "P026",
+      "query_id": 691,
+      "reference": "3175380_d0a684dfa1_o.jpg",
+      "instruction": "Alternate a pond with a bicycle",
+      "candidates": [
+        {
+          "name": "3175380_d0a684dfa1_o_edit_4.jpg",
+          "original_rank": 3
+        },
+        {
+          "name": "3175380_d0a684dfa1_o_edit_5.jpg",
+          "original_rank": 1
+        }
+      ]
+    },
+    {
+      "pair_id": "P026",
+      "query_id": 1753,
+      "reference": "3175380_d0a684dfa1_o.jpg",
+      "instruction": "Alternate the seating structure made of wooden slats positioned alongside the path, often used for resting or relaxation with a bicycle",
+      "candidates": [
+        {
+          "name": "3175380_d0a684dfa1_o_edit_4.jpg",
+          "original_rank": 1
+        },
+        {
+          "name": "3175380_d0a684dfa1_o_edit_5.jpg",
+          "original_rank": 3
+        }
+      ]
+    },
+    {
+      "pair_id": "P027",
+      "query_id": 865,
+      "reference": "6330335146_f6f4b6ddec_o.jpg",
+      "instruction": "Discard the player and ball that is focused on maintaining possession and advancing",
+      "candidates": [
+        {
+          "name": "6330335146_f6f4b6ddec_o_edit_1.jpg",
+          "original_rank": 5
+        },
+        {
+          "name": "6330335146_f6f4b6ddec_o_edit_2.jpg",
+          "original_rank": 3
+        }
+      ]
+    },
+    {
+      "pair_id": "P027",
+      "query_id": 1585,
+      "reference": "6330335146_f6f4b6ddec_o.jpg",
+      "instruction": "Get rid of the player that is in a defensive action, attempting a sliding tackle",
+      "candidates": [
+        {
+          "name": "6330335146_f6f4b6ddec_o_edit_1.jpg",
+          "original_rank": 7
+        },
+        {
+          "name": "6330335146_f6f4b6ddec_o_edit_2.jpg",
+          "original_rank": 3
+        }
+      ]
+    },
+    {
+      "pair_id": "P028",
+      "query_id": 230,
+      "reference": "19139336490_031961167b_o.jpg",
+      "instruction": "Get rid of the right object",
+      "candidates": [
+        {
+          "name": "19139336490_031961167b_o_edit_1.jpg",
+          "original_rank": 1
+        },
+        {
+          "name": "19139336490_031961167b_o_edit_2.jpg",
+          "original_rank": 3
+        }
+      ]
+    },
+    {
+      "pair_id": "P028",
+      "query_id": 1692,
+      "reference": "19139336490_031961167b_o.jpg",
+      "instruction": "Discard the left object",
+      "candidates": [
+        {
+          "name": "19139336490_031961167b_o_edit_1.jpg",
+          "original_rank": 1
+        },
+        {
+          "name": "19139336490_031961167b_o_edit_2.jpg",
+          "original_rank": 2
+        }
+      ]
+    },
+    {
+      "pair_id": "P029",
+      "query_id": 160,
+      "reference": "9129045473_30f06dd6ca_o_edit_3.jpg",
+      "instruction": "Add the lion that is shown in a calm and composed state, facing sideways.",
+      "candidates": [
+        {
+          "name": "9129045473_30f06dd6ca_o_edit_1.jpg",
+          "original_rank": 1
+        },
+        {
+          "name": "9129045473_30f06dd6ca_o_edit_2.jpg",
+          "original_rank": 2
+        }
+      ]
+    },
+    {
+      "pair_id": "P029",
+      "query_id": 1837,
+      "reference": "9129045473_30f06dd6ca_o_edit_3.jpg",
+      "instruction": "Insert the lion that is roaring with its mouth wide open, baring its teeth.",
+      "candidates": [
+        {
+          "name": "9129045473_30f06dd6ca_o_edit_1.jpg",
+          "original_rank": 1
+        },
+        {
+          "name": "9129045473_30f06dd6ca_o_edit_2.jpg",
+          "original_rank": 5
+        }
+      ]
+    },
+    {
+      "pair_id": "P030",
+      "query_id": 412,
+      "reference": "7704588078_3d98fbed67_o_edit_3.jpg",
+      "instruction": "Supplement a melon in the right",
+      "candidates": [
+        {
+          "name": "7704588078_3d98fbed67_o_edit_1.jpg",
+          "original_rank": 1
+        },
+        {
+          "name": "7704588078_3d98fbed67_o_edit_2.jpg",
+          "original_rank": 3
+        }
+      ]
+    },
+    {
+      "pair_id": "P030",
+      "query_id": 1639,
+      "reference": "7704588078_3d98fbed67_o_edit_3.jpg",
+      "instruction": "Attach a melon in the left",
+      "candidates": [
+        {
+          "name": "7704588078_3d98fbed67_o_edit_1.jpg",
+          "original_rank": 2
+        },
+        {
+          "name": "7704588078_3d98fbed67_o_edit_2.jpg",
+          "original_rank": 1
+        }
+      ]
+    },
+    {
+      "pair_id": "P031",
+      "query_id": 457,
+      "reference": "2629076964_a6dbcf67dd_o.jpg",
+      "instruction": "Get rid of an animal that is standing upright",
+      "candidates": [
+        {
+          "name": "2629076964_a6dbcf67dd_o_edit_1.jpg",
+          "original_rank": 1
+        },
+        {
+          "name": "2629076964_a6dbcf67dd_o_edit_2.jpg",
+          "original_rank": 10
+        }
+      ]
+    },
+    {
+      "pair_id": "P031",
+      "query_id": 1126,
+      "reference": "2629076964_a6dbcf67dd_o.jpg",
+      "instruction": "Detach an animal that is lying down on the grass",
+      "candidates": [
+        {
+          "name": "2629076964_a6dbcf67dd_o_edit_1.jpg",
+          "original_rank": 3
+        },
+        {
+          "name": "2629076964_a6dbcf67dd_o_edit_2.jpg",
+          "original_rank": 1
+        }
+      ]
+    },
+    {
+      "pair_id": "P032",
+      "query_id": 361,
+      "reference": "4754217517_c6822bdf5d_o.jpg",
+      "instruction": "Eliminate the left camera",
+      "candidates": [
+        {
+          "name": "4754217517_c6822bdf5d_o_edit_1.jpg",
+          "original_rank": 5
+        },
+        {
+          "name": "4754217517_c6822bdf5d_o_edit_2.jpg",
+          "original_rank": 3
+        }
+      ]
+    },
+    {
+      "pair_id": "P032",
+      "query_id": 685,
+      "reference": "4754217517_c6822bdf5d_o.jpg",
+      "instruction": "Detach the right camera",
+      "candidates": [
+        {
+          "name": "4754217517_c6822bdf5d_o_edit_1.jpg",
+          "original_rank": 7
+        },
+        {
+          "name": "4754217517_c6822bdf5d_o_edit_2.jpg",
+          "original_rank": 4
+        }
+      ]
+    },
+    {
+      "pair_id": "P033",
+      "query_id": 432,
+      "reference": "12497314793_60de88be8b_o.jpg",
+      "instruction": "Change the color of a black one to blue",
+      "candidates": [
+        {
+          "name": "12497314793_60de88be8b_o_edit_1.jpg",
+          "original_rank": 6
+        },
+        {
+          "name": "12497314793_60de88be8b_o_edit_5.jpg",
+          "original_rank": 1
+        }
+      ]
+    },
+    {
+      "pair_id": "P033",
+      "query_id": 451,
+      "reference": "12497314793_60de88be8b_o.jpg",
+      "instruction": "Detach a silver one",
+      "candidates": [
+        {
+          "name": "12497314793_60de88be8b_o_edit_1.jpg",
+          "original_rank": 8
+        },
+        {
+          "name": "12497314793_60de88be8b_o_edit_5.jpg",
+          "original_rank": 2
+        }
+      ]
+    },
+    {
+      "pair_id": "P034",
+      "query_id": 1033,
+      "reference": "1429766138_c12e7c8e93_o.jpg",
+      "instruction": "Incorporate a percussion instrument made of a hollow shell with a stretched membrane that produces sound when struck, commonly played with sticks or hands.",
+      "candidates": [
+        {
+          "name": "1429766138_c12e7c8e93_o_edit_4.jpg",
+          "original_rank": 3
+        },
+        {
+          "name": "1429766138_c12e7c8e93_o_edit_6.jpg",
+          "original_rank": 6
+        }
+      ]
+    },
+    {
+      "pair_id": "P034",
+      "query_id": 1326,
+      "reference": "1429766138_c12e7c8e93_o.jpg",
+      "instruction": "Displace a sheet music with a drum",
+      "candidates": [
+        {
+          "name": "1429766138_c12e7c8e93_o_edit_4.jpg",
+          "original_rank": 3
+        },
+        {
+          "name": "1429766138_c12e7c8e93_o_edit_6.jpg",
+          "original_rank": 5
+        }
+      ]
+    },
+    {
+      "pair_id": "P035",
+      "query_id": 832,
+      "reference": "4111539786_aa6640c72c_o.jpg",
+      "instruction": "Swap the left bird for an eagle",
+      "candidates": [
+        {
+          "name": "4111539786_aa6640c72c_o_edit_4.jpg",
+          "original_rank": 2
+        },
+        {
+          "name": "4111539786_aa6640c72c_o_edit_5.jpg",
+          "original_rank": 1
+        }
+      ]
+    },
+    {
+      "pair_id": "P035",
+      "query_id": 890,
+      "reference": "4111539786_aa6640c72c_o.jpg",
+      "instruction": "Modify the right bird into an eagle",
+      "candidates": [
+        {
+          "name": "4111539786_aa6640c72c_o_edit_4.jpg",
+          "original_rank": 2
+        },
+        {
+          "name": "4111539786_aa6640c72c_o_edit_5.jpg",
+          "original_rank": 1
+        }
+      ]
+    },
+    {
+      "pair_id": "P036",
+      "query_id": 894,
+      "reference": "3884311555_ce6f37b3fa_o.jpg",
+      "instruction": "Delete the smaller fish",
+      "candidates": [
+        {
+          "name": "3884311555_ce6f37b3fa_o_edit_2.jpg",
+          "original_rank": 4
+        },
+        {
+          "name": "3884311555_ce6f37b3fa_o_edit_5.jpg",
+          "original_rank": 5
+        }
+      ]
+    },
+    {
+      "pair_id": "P036",
+      "query_id": 1905,
+      "reference": "3884311555_ce6f37b3fa_o.jpg",
+      "instruction": "Make the smaller fish into an axe",
+      "candidates": [
+        {
+          "name": "3884311555_ce6f37b3fa_o_edit_2.jpg",
+          "original_rank": 4
+        },
+        {
+          "name": "3884311555_ce6f37b3fa_o_edit_5.jpg",
+          "original_rank": 3
+        }
+      ]
+    },
+    {
+      "pair_id": "P037",
+      "query_id": 260,
+      "reference": "5416814311_4bba0a0c30_o.jpg",
+      "instruction": "Swap the airplane that is designed for long-range missions and likely supports roles like transport or refueling for hot air ballon",
+      "candidates": [
+        {
+          "name": "5416814311_4bba0a0c30_o_edit_4.jpg",
+          "original_rank": 1
+        },
+        {
+          "name": "5416814311_4bba0a0c30_o_edit_5.jpg",
+          "original_rank": 4
+        }
+      ]
+    },
+    {
+      "pair_id": "P037",
+      "query_id": 840,
+      "reference": "5416814311_4bba0a0c30_o.jpg",
+      "instruction": "Adjust fighter jet to hot air ballon",
+      "candidates": [
+        {
+          "name": "5416814311_4bba0a0c30_o_edit_4.jpg",
+          "original_rank": 3
+        },
+        {
+          "name": "5416814311_4bba0a0c30_o_edit_5.jpg",
+          "original_rank": 4
+        }
+      ]
+    },
+    {
+      "pair_id": "P038",
+      "query_id": 812,
+      "reference": "15982003555_778e5124b6_o.jpg",
+      "instruction": "Clear the orange one",
+      "candidates": [
+        {
+          "name": "15982003555_778e5124b6_o_edit_1.jpg",
+          "original_rank": 5
+        },
+        {
+          "name": "15982003555_778e5124b6_o_edit_7.jpg",
+          "original_rank": 4
+        }
+      ]
+    },
+    {
+      "pair_id": "P038",
+      "query_id": 1258,
+      "reference": "15982003555_778e5124b6_o.jpg",
+      "instruction": "Change the color of red one to orange",
+      "candidates": [
+        {
+          "name": "15982003555_778e5124b6_o_edit_1.jpg",
+          "original_rank": 3
+        },
+        {
+          "name": "15982003555_778e5124b6_o_edit_7.jpg",
+          "original_rank": 5
+        }
+      ]
+    },
+    {
+      "pair_id": "P039",
+      "query_id": 104,
+      "reference": "16689620466_88781c1e41_o.jpg",
+      "instruction": "Change the green fruit to match the color of the adjacent pear",
+      "candidates": [
+        {
+          "name": "16689620466_88781c1e41_o_edit_3.jpg",
+          "original_rank": 3
+        },
+        {
+          "name": "16689620466_88781c1e41_o_edit_6.jpg",
+          "original_rank": 2
+        }
+      ]
+    },
+    {
+      "pair_id": "P039",
+      "query_id": 131,
+      "reference": "16689620466_88781c1e41_o.jpg",
+      "instruction": "Detach the green fruit",
+      "candidates": [
+        {
+          "name": "16689620466_88781c1e41_o_edit_3.jpg",
+          "original_rank": 2
+        },
+        {
+          "name": "16689620466_88781c1e41_o_edit_6.jpg",
+          "original_rank": 3
+        }
+      ]
+    },
+    {
+      "pair_id": "P040",
+      "query_id": 301,
+      "reference": "14710925530_0c6ce1a85b_o.jpg",
+      "instruction": "Remove the object that is flying higher than the other",
+      "candidates": [
+        {
+          "name": "14710925530_0c6ce1a85b_o_edit_1.jpg",
+          "original_rank": 3
+        },
+        {
+          "name": "14710925530_0c6ce1a85b_o_edit_5.jpg",
+          "original_rank": 6
+        }
+      ]
+    },
+    {
+      "pair_id": "P040",
+      "query_id": 1635,
+      "reference": "14710925530_0c6ce1a85b_o.jpg",
+      "instruction": "Modify the object that is flying lower than the other into a kite",
+      "candidates": [
+        {
+          "name": "14710925530_0c6ce1a85b_o_edit_1.jpg",
+          "original_rank": 6
+        },
+        {
+          "name": "14710925530_0c6ce1a85b_o_edit_5.jpg",
+          "original_rank": 1
+        }
+      ]
+    },
+    {
+      "pair_id": "P041",
+      "query_id": 1101,
+      "reference": "2920027764_1cdced3057_o.jpg",
+      "instruction": "Discard a long piece of fabric worn around the neck, tied in a knot, and often used as part of formal or professional attire.",
+      "candidates": [
+        {
+          "name": "2920027764_1cdced3057_o_edit_1.jpg",
+          "original_rank": 3
+        },
+        {
+          "name": "2920027764_1cdced3057_o_edit_4.jpg",
+          "original_rank": 1
+        }
+      ]
+    },
+    {
+      "pair_id": "P041",
+      "query_id": 1824,
+      "reference": "2920027764_1cdced3057_o.jpg",
+      "instruction": "Displace a long piece of fabric worn around the neck, tied in a knot, and often used as part of formal or professional attire with a butterfly",
+      "candidates": [
+        {
+          "name": "2920027764_1cdced3057_o_edit_1.jpg",
+          "original_rank": 5
+        },
+        {
+          "name": "2920027764_1cdced3057_o_edit_4.jpg",
+          "original_rank": 2
+        }
+      ]
+    },
+    {
+      "pair_id": "P042",
+      "query_id": 234,
+      "reference": "5208130749_6dd62e75d9_o.jpg",
+      "instruction": "Adjust the bird that is flying lower to a monkey",
+      "candidates": [
+        {
+          "name": "5208130749_6dd62e75d9_o_edit_1.jpg",
+          "original_rank": 5
+        },
+        {
+          "name": "5208130749_6dd62e75d9_o_edit_5.jpg",
+          "original_rank": 1
+        }
+      ]
+    },
+    {
+      "pair_id": "P042",
+      "query_id": 480,
+      "reference": "5208130749_6dd62e75d9_o.jpg",
+      "instruction": "Withdraw the bird that is on the hanging bag, positioned higher up",
+      "candidates": [
+        {
+          "name": "5208130749_6dd62e75d9_o_edit_1.jpg",
+          "original_rank": 1
+        },
+        {
+          "name": "5208130749_6dd62e75d9_o_edit_5.jpg",
+          "original_rank": 3
+        }
+      ]
+    },
+    {
+      "pair_id": "P043",
+      "query_id": 470,
+      "reference": "17333933346_9ab5e323c6_o.jpg",
+      "instruction": "Exchange the larger one for a christmas tree",
+      "candidates": [
+        {
+          "name": "17333933346_9ab5e323c6_o_edit_4.jpg",
+          "original_rank": 3
+        },
+        {
+          "name": "17333933346_9ab5e323c6_o_edit_5.jpg",
+          "original_rank": 1
+        }
+      ]
+    },
+    {
+      "pair_id": "P043",
+      "query_id": 1578,
+      "reference": "17333933346_9ab5e323c6_o.jpg",
+      "instruction": "Displace the smaller one with a christmas tree",
+      "candidates": [
+        {
+          "name": "17333933346_9ab5e323c6_o_edit_4.jpg",
+          "original_rank": 3
+        },
+        {
+          "name": "17333933346_9ab5e323c6_o_edit_5.jpg",
+          "original_rank": 1
+        }
+      ]
+    },
+    {
+      "pair_id": "P044",
+      "query_id": 512,
+      "reference": "11409661743_0a7a3d5059_o.jpg",
+      "instruction": "Adjust the smaller device to a can",
+      "candidates": [
+        {
+          "name": "11409661743_0a7a3d5059_o_edit_2.jpg",
+          "original_rank": 9
+        },
+        {
+          "name": "11409661743_0a7a3d5059_o_edit_5.jpg",
+          "original_rank": 2
+        }
+      ]
+    },
+    {
+      "pair_id": "P044",
+      "query_id": 1715,
+      "reference": "11409661743_0a7a3d5059_o.jpg",
+      "instruction": "Remove the smaller device",
+      "candidates": [
+        {
+          "name": "11409661743_0a7a3d5059_o_edit_2.jpg",
+          "original_rank": 3
+        },
+        {
+          "name": "11409661743_0a7a3d5059_o_edit_5.jpg",
+          "original_rank": 5
+        }
+      ]
+    },
+    {
+      "pair_id": "P045",
+      "query_id": 244,
+      "reference": "6336015146_7a334e983f_o.jpg",
+      "instruction": "Interchange the animal that is located behind with a car",
+      "candidates": [
+        {
+          "name": "6336015146_7a334e983f_o_edit_4.jpg",
+          "original_rank": 1
+        },
+        {
+          "name": "6336015146_7a334e983f_o_edit_5.jpg",
+          "original_rank": 3
+        }
+      ]
+    },
+    {
+      "pair_id": "P045",
+      "query_id": 1129,
+      "reference": "6336015146_7a334e983f_o.jpg",
+      "instruction": "Substitute the animal that is ahead of the other one with a car",
+      "candidates": [
+        {
+          "name": "6336015146_7a334e983f_o_edit_4.jpg",
+          "original_rank": 1
+        },
+        {
+          "name": "6336015146_7a334e983f_o_edit_5.jpg",
+          "original_rank": 3
+        }
+      ]
+    },
+    {
+      "pair_id": "P046",
+      "query_id": 245,
+      "reference": "1795867315_f1b4f239f8_o.jpg",
+      "instruction": "Eliminate a fruit with red color",
+      "candidates": [
+        {
+          "name": "1795867315_f1b4f239f8_o_edit_2.jpg",
+          "original_rank": 5
+        },
+        {
+          "name": "1795867315_f1b4f239f8_o_edit_3.jpg",
+          "original_rank": 9
+        }
+      ]
+    },
+    {
+      "pair_id": "P046",
+      "query_id": 1256,
+      "reference": "1795867315_f1b4f239f8_o.jpg",
+      "instruction": "Discard a fruit with green color",
+      "candidates": [
+        {
+          "name": "1795867315_f1b4f239f8_o_edit_2.jpg",
+          "original_rank": 8
+        },
+        {
+          "name": "1795867315_f1b4f239f8_o_edit_3.jpg",
+          "original_rank": 6
+        }
+      ]
+    },
+    {
+      "pair_id": "P047",
+      "query_id": 1357,
+      "reference": "83986167_aa2a65a73f_o_edit_3.jpg",
+      "instruction": "Include a brown dog",
+      "candidates": [
+        {
+          "name": "83986167_aa2a65a73f_o_edit_1.jpg",
+          "original_rank": 2
+        },
+        {
+          "name": "83986167_aa2a65a73f_o_edit_2.jpg",
+          "original_rank": 1
+        }
+      ]
+    },
+    {
+      "pair_id": "P047",
+      "query_id": 1828,
+      "reference": "83986167_aa2a65a73f_o_edit_3.jpg",
+      "instruction": "Put a white dog",
+      "candidates": [
+        {
+          "name": "83986167_aa2a65a73f_o_edit_1.jpg",
+          "original_rank": 1
+        },
+        {
+          "name": "83986167_aa2a65a73f_o_edit_2.jpg",
+          "original_rank": 6
+        }
+      ]
+    },
+    {
+      "pair_id": "P048",
+      "query_id": 899,
+      "reference": "3467338552_58dc427cd4_o_edit_11.jpg",
+      "instruction": "Embed a fork",
+      "candidates": [
+        {
+          "name": "3467338552_58dc427cd4_o_edit_8.jpg",
+          "original_rank": 1
+        },
+        {
+          "name": "3467338552_58dc427cd4_o_edit_9.jpg",
+          "original_rank": 2
+        }
+      ]
+    },
+    {
+      "pair_id": "P048",
+      "query_id": 1210,
+      "reference": "3467338552_58dc427cd4_o_edit_11.jpg",
+      "instruction": "Enclose a knife",
+      "candidates": [
+        {
+          "name": "3467338552_58dc427cd4_o_edit_8.jpg",
+          "original_rank": 2
+        },
+        {
+          "name": "3467338552_58dc427cd4_o_edit_9.jpg",
+          "original_rank": 1
+        }
+      ]
+    },
+    {
+      "pair_id": "P049",
+      "query_id": 1224,
+      "reference": "2814860138_d89eb89e76_o_edit_3.jpg",
+      "instruction": "Insert the white cow",
+      "candidates": [
+        {
+          "name": "2814860138_d89eb89e76_o_edit_1.jpg",
+          "original_rank": 1
+        },
+        {
+          "name": "2814860138_d89eb89e76_o_edit_2.jpg",
+          "original_rank": 8
+        }
+      ]
+    },
+    {
+      "pair_id": "P049",
+      "query_id": 1637,
+      "reference": "2814860138_d89eb89e76_o_edit_3.jpg",
+      "instruction": "Add the black cow",
+      "candidates": [
+        {
+          "name": "2814860138_d89eb89e76_o_edit_1.jpg",
+          "original_rank": 2
+        },
+        {
+          "name": "2814860138_d89eb89e76_o_edit_2.jpg",
+          "original_rank": 7
+        }
+      ]
+    },
+    {
+      "pair_id": "P050",
+      "query_id": 632,
+      "reference": "129832125_044a720855_o.jpg",
+      "instruction": "Replace a bird that is bent over, with its head lowered toward the water, with a crocodile",
+      "candidates": [
+        {
+          "name": "129832125_044a720855_o_edit_4.jpg",
+          "original_rank": 3
+        },
+        {
+          "name": "129832125_044a720855_o_edit_5.jpg",
+          "original_rank": 1
+        }
+      ]
+    },
+    {
+      "pair_id": "P050",
+      "query_id": 915,
+      "reference": "129832125_044a720855_o.jpg",
+      "instruction": "Adjust a bird that is standing upright to a crocodile",
+      "candidates": [
+        {
+          "name": "129832125_044a720855_o_edit_4.jpg",
+          "original_rank": 3
+        },
+        {
+          "name": "129832125_044a720855_o_edit_5.jpg",
+          "original_rank": 1
+        }
+      ]
+    }
+  ],
+  "expected_calls_per_mode": 200
+}

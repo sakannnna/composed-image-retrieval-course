@@ -1,0 +1,1249 @@
+[
+  {
+    "query_id": 928,
+    "target_description": "two giraffes in a grassy field with a small tree, but the right giraffe is missing",
+    "required": [
+      "the image contains two giraffes in a grassy field",
+      "the right giraffe is not present"
+    ],
+    "forbidden": [
+      "the image contains a giraffe on the right side"
+    ],
+    "valid_description": true,
+    "valid_constraints": true,
+    "candidate_ids": [
+      "3564158884_899c5676e2_o_edit_7.jpg",
+      "3564158884_899c5676e2_o_edit_2.jpg",
+      "3564158884_899c5676e2_o_edit_1.jpg",
+      "3564158884_899c5676e2_o_edit_5.jpg",
+      "4628372252_50b398a39e_o_edit_5.jpg",
+      "4628372252_50b398a39e_o_edit_7.jpg",
+      "4628372252_50b398a39e_o.jpg",
+      "4628372252_50b398a39e_o_edit_6.jpg",
+      "8645814897_7cc0e4445c_o_edit_4.jpg",
+      "8645814897_7cc0e4445c_o_edit_5.jpg"
+    ],
+    "raw_scores": {
+      "target_description": [
+        0.2756282389163971,
+        0.27446889877319336,
+        0.2654743194580078,
+        0.23788973689079285,
+        0.2521336078643799,
+        0.2691180109977722,
+        0.26003193855285645,
+        0.2543157637119293,
+        0.21908053755760193,
+        0.23119580745697021
+      ],
+      "soft_constraints": [
+        0.13504371047019958,
+        0.130644291639328,
+        0.12750321626663208,
+        0.10759390145540237,
+        0.11653795838356018,
+        0.12276946753263474,
+        0.122346431016922,
+        0.11489503085613251,
+        0.10472865402698517,
+        0.11878272891044617
+      ]
+    }
+  },
+  {
+    "query_id": 1279,
+    "target_description": "A tennis match on a blue court with a person in a defensive stance on the court.",
+    "required": [
+      "the image contains a tennis court with a net",
+      "a person is in a defensive stance"
+    ],
+    "forbidden": [
+      "a person in a standing position"
+    ],
+    "valid_description": true,
+    "valid_constraints": true,
+    "candidate_ids": [
+      "6372707471_23fe613331_o_edit_6.jpg",
+      "6372707471_23fe613331_o_edit_2.jpg",
+      "6372707471_23fe613331_o_edit_5.jpg",
+      "6372707471_23fe613331_o.jpg",
+      "6372707471_23fe613331_o_edit_7.jpg",
+      "6372707471_23fe613331_o_edit_1.jpg",
+      "6372707471_23fe613331_o_edit_4.jpg",
+      "6330335146_f6f4b6ddec_o.jpg",
+      "8300262512_82d8dbb8b1_o_edit_1.jpg",
+      "6330335146_f6f4b6ddec_o_edit_7.jpg"
+    ],
+    "raw_scores": {
+      "target_description": [
+        0.2822614908218384,
+        0.28023308515548706,
+        0.26106536388397217,
+        0.2727853059768677,
+        0.27099084854125977,
+        0.270013689994812,
+        0.2602463960647583,
+        0.19767653942108154,
+        0.1680450737476349,
+        0.19395038485527039
+      ],
+      "soft_constraints": [
+        0.14339399337768555,
+        0.13305753469467163,
+        0.12918397784233093,
+        0.13262373208999634,
+        0.13970905542373657,
+        0.12655358016490936,
+        0.12670846283435822,
+        0.07225583493709564,
+        0.10050871968269348,
+        0.07092568278312683
+      ]
+    }
+  },
+  {
+    "query_id": 1387,
+    "target_description": "a white refrigerator with a washing machine's features, including a control panel and a large glass door, placed in a laundry room",
+    "required": [
+      "the appliance is a refrigerator",
+      "the appliance has a control panel and a large glass door"
+    ],
+    "forbidden": [
+      "the appliance is a washing machine"
+    ],
+    "valid_description": true,
+    "valid_constraints": true,
+    "candidate_ids": [
+      "5497433341_8320f65620_o_edit_4.jpg",
+      "5497433341_8320f65620_o_edit_1.jpg",
+      "5497433341_8320f65620_o_edit_6.jpg",
+      "5497433341_8320f65620_o_edit_7.jpg",
+      "5497433341_8320f65620_o_edit_5.jpg",
+      "4471217462_08a17391f1_o_edit_3.jpg",
+      "15202858944_9d55d0e453_o_edit_3.jpg",
+      "4530783457_c61d6daf27_o_edit_3.jpg",
+      "5497433341_8320f65620_o_edit_3.jpg",
+      "5497433341_8320f65620_o_edit_2.jpg"
+    ],
+    "raw_scores": {
+      "target_description": [
+        0.27531617879867554,
+        0.2641567885875702,
+        0.25093603134155273,
+        0.23411250114440918,
+        0.21872755885124207,
+        0.18386439979076385,
+        0.17095160484313965,
+        0.16966034471988678,
+        0.17320118844509125,
+        0.1619720458984375
+      ],
+      "soft_constraints": [
+        0.11684465408325195,
+        0.10142305493354797,
+        0.10038916021585464,
+        0.09306052327156067,
+        0.09688098728656769,
+        0.09809887409210205,
+        0.07771250605583191,
+        0.06898336857557297,
+        0.09147663414478302,
+        0.0828656479716301
+      ]
+    }
+  },
+  {
+    "query_id": 225,
+    "target_description": "a small brown bear cub standing in a grassy field with a larger bear in the background",
+    "required": [
+      "the image contains a small brown bear cub in the foreground",
+      "the image contains a larger bear in the background"
+    ],
+    "forbidden": [
+      "the larger bear is present in the image"
+    ],
+    "valid_description": true,
+    "valid_constraints": true,
+    "candidate_ids": [
+      "7956369104_bcf31a77d5_o_edit_6.jpg",
+      "7956369104_bcf31a77d5_o_edit_5.jpg",
+      "7956369104_bcf31a77d5_o_edit_7.jpg",
+      "7956369104_bcf31a77d5_o_edit_2.jpg",
+      "7956369104_bcf31a77d5_o_edit_4.jpg",
+      "5830439873_b1fb00506f_o_edit_1.jpg",
+      "2574577105_a7558f9905_o_edit_4.jpg",
+      "7956369104_bcf31a77d5_o_edit_1.jpg",
+      "5830439873_b1fb00506f_o.jpg",
+      "5830439873_b1fb00506f_o_edit_6.jpg"
+    ],
+    "raw_scores": {
+      "target_description": [
+        0.25797685980796814,
+        0.25134000182151794,
+        0.2481025755405426,
+        0.2552446722984314,
+        0.2691121995449066,
+        0.25284549593925476,
+        0.2528032958507538,
+        0.271193265914917,
+        0.22775137424468994,
+        0.21060903370380402
+      ],
+      "soft_constraints": [
+        0.1448013335466385,
+        0.14043587446212769,
+        0.13668248057365417,
+        0.13303959369659424,
+        0.165548175573349,
+        0.13880866765975952,
+        0.13433846831321716,
+        0.152766615152359,
+        0.11384263634681702,
+        0.11903420090675354
+      ]
+    }
+  },
+  {
+    "query_id": 1040,
+    "target_description": "a gravel path with a dog in the left side of the image",
+    "required": [
+      "a dog in the left side of the image"
+    ],
+    "forbidden": [
+      "a person in the left side of the image"
+    ],
+    "valid_description": true,
+    "valid_constraints": true,
+    "candidate_ids": [
+      "2066042092_26a78de4e9_o_edit_1.jpg",
+      "2066042092_26a78de4e9_o_edit_2.jpg",
+      "2066042092_26a78de4e9_o.jpg",
+      "2066042092_26a78de4e9_o_edit_7.jpg",
+      "2066042092_26a78de4e9_o_edit_5.jpg",
+      "2066042092_26a78de4e9_o_edit_4.jpg",
+      "3798167191_6939c5d733_o_edit_3.jpg",
+      "17257084598_5746730698_o_edit_1.jpg",
+      "17257084598_5746730698_o.jpg",
+      "3633202099_ec23d3db0d_o_edit_3.jpg"
+    ],
+    "raw_scores": {
+      "target_description": [
+        0.24837055802345276,
+        0.23954427242279053,
+        0.21943727135658264,
+        0.20060190558433533,
+        0.2151702344417572,
+        0.1823846697807312,
+        0.22482815384864807,
+        0.20949731767177582,
+        0.20025470852851868,
+        0.20633675158023834
+      ],
+      "soft_constraints": [
+        0.13709306716918945,
+        0.13458581268787384,
+        0.13152414560317993,
+        0.13205939531326294,
+        0.11771553754806519,
+        0.11138297617435455,
+        0.13124875724315643,
+        0.12144102901220322,
+        0.11626031249761581,
+        0.12582717835903168
+      ]
+    }
+  },
+  {
+    "query_id": 1308,
+    "target_description": "a baby elephant and an adult elephant standing together on a rocky ground",
+    "required": [
+      "the larger animal is an adult elephant",
+      "the smaller animal is a baby elephant"
+    ],
+    "forbidden": [
+      "the larger animal is a bear"
+    ],
+    "valid_description": true,
+    "valid_constraints": true,
+    "candidate_ids": [
+      "5527903591_dbb0129244_o_edit_5.jpg",
+      "5527903591_dbb0129244_o_edit_4.jpg",
+      "2574577105_a7558f9905_o_edit_4.jpg",
+      "4944747240_34a7715704_o_edit_6.jpg",
+      "4944747240_34a7715704_o_edit_7.jpg",
+      "4944747240_34a7715704_o.jpg",
+      "5527903591_dbb0129244_o_edit_6.jpg",
+      "602661399_e744115741_o_edit_4.jpg",
+      "602661399_e744115741_o_edit_6.jpg",
+      "5830439873_b1fb00506f_o_edit_1.jpg"
+    ],
+    "raw_scores": {
+      "target_description": [
+        0.2071666121482849,
+        0.18689745664596558,
+        0.15392157435417175,
+        0.11606691777706146,
+        0.09610503911972046,
+        0.13185063004493713,
+        0.20552051067352295,
+        0.12303560972213745,
+        0.090064637362957,
+        0.1267847716808319
+      ],
+      "soft_constraints": [
+        0.12326671183109283,
+        0.11331242322921753,
+        0.08461141586303711,
+        0.05043900012969971,
+        0.049277082085609436,
+        0.051364466547966,
+        0.14551801979541779,
+        0.08025150001049042,
+        0.06445865333080292,
+        0.04974550008773804
+      ]
+    }
+  },
+  {
+    "query_id": 382,
+    "target_description": "A koala mother and a smaller koala cub, with the smaller one removed from the image.",
+    "required": [
+      "the image contains a koala mother and a smaller koala cub",
+      "the smaller koala cub is not present in the image"
+    ],
+    "forbidden": [
+      "the image contains a koala cub"
+    ],
+    "valid_description": true,
+    "valid_constraints": true,
+    "candidate_ids": [
+      "526345171_abc4b7f11f_o_edit_4.jpg",
+      "526345171_abc4b7f11f_o_edit_7.jpg",
+      "526345171_abc4b7f11f_o_edit_5.jpg",
+      "5527903591_dbb0129244_o_edit_4.jpg",
+      "526345171_abc4b7f11f_o_edit_6.jpg",
+      "5527903591_dbb0129244_o.jpg",
+      "526345171_abc4b7f11f_o_edit_1.jpg",
+      "4967513438_8e460f6633_o.jpg",
+      "5527903591_dbb0129244_o_edit_5.jpg",
+      "2574577105_a7558f9905_o_edit_4.jpg"
+    ],
+    "raw_scores": {
+      "target_description": [
+        0.2437872588634491,
+        0.28445398807525635,
+        0.25687065720558167,
+        0.17740032076835632,
+        0.2510278522968292,
+        0.1839073896408081,
+        0.2459309995174408,
+        0.20333370566368103,
+        0.16005776822566986,
+        0.18760521709918976
+      ],
+      "soft_constraints": [
+        0.12848374247550964,
+        0.14542120695114136,
+        0.13502517342567444,
+        0.10140344500541687,
+        0.12833333015441895,
+        0.10893765091896057,
+        0.12393304705619812,
+        0.11196894198656082,
+        0.09947455674409866,
+        0.11130338162183762
+      ]
+    }
+  },
+  {
+    "query_id": 367,
+    "target_description": "a laundry room with a white washing machine, a shelf with cleaning supplies, and a countertop with towels.",
+    "required": [
+      "the image contains a washing machine",
+      "the image has a shelf with cleaning supplies"
+    ],
+    "forbidden": [
+      "the image contains a refrigerator"
+    ],
+    "valid_description": true,
+    "valid_constraints": true,
+    "candidate_ids": [
+      "5497433341_8320f65620_o_edit_5.jpg",
+      "5497433341_8320f65620_o_edit_4.jpg",
+      "5497433341_8320f65620_o_edit_1.jpg",
+      "5497433341_8320f65620_o_edit_6.jpg",
+      "5497433341_8320f65620_o_edit_3.jpg",
+      "5497433341_8320f65620_o_edit_7.jpg",
+      "5497433341_8320f65620_o_edit_2.jpg",
+      "4471217462_08a17391f1_o_edit_3.jpg",
+      "21049166654_04425e8a22_o.jpg",
+      "16107026269_c339a55760_o_edit_3.jpg"
+    ],
+    "raw_scores": {
+      "target_description": [
+        0.28417348861694336,
+        0.2924425005912781,
+        0.28980064392089844,
+        0.2977284789085388,
+        0.2206251174211502,
+        0.2985553443431854,
+        0.2519616484642029,
+        0.2297099083662033,
+        0.1833495795726776,
+        0.19735917448997498
+      ],
+      "soft_constraints": [
+        0.12397963553667068,
+        0.12266543507575989,
+        0.13439086079597473,
+        0.1282152235507965,
+        0.1144162267446518,
+        0.13756543397903442,
+        0.12406891584396362,
+        0.10473743081092834,
+        0.10286390781402588,
+        0.08496521413326263
+      ]
+    }
+  },
+  {
+    "query_id": 1599,
+    "target_description": "an image of two guitars, with the larger one being a trumpet",
+    "required": [
+      "the larger guitar is a trumpet",
+      "the smaller guitar is an acoustic guitar"
+    ],
+    "forbidden": [
+      "the larger guitar is an acoustic guitar"
+    ],
+    "valid_description": true,
+    "valid_constraints": true,
+    "candidate_ids": [
+      "7441147580_09b1d27ba5_o_edit_5.jpg",
+      "7441147580_09b1d27ba5_o_edit_4.jpg",
+      "7441147580_09b1d27ba5_o_edit_6.jpg",
+      "7441147580_09b1d27ba5_o_edit_1.jpg",
+      "7441147580_09b1d27ba5_o_edit_7.jpg",
+      "7441147580_09b1d27ba5_o_edit_2.jpg",
+      "16201335060_473511d8bd_o.jpg",
+      "16201335060_473511d8bd_o_edit_2.jpg",
+      "521907607_acea1d92ca_o_edit_3.jpg",
+      "1435886653_b9e31561db_o_edit_3.jpg"
+    ],
+    "raw_scores": {
+      "target_description": [
+        0.32276979088783264,
+        0.2674023509025574,
+        0.2724612355232239,
+        0.23935306072235107,
+        0.24880334734916687,
+        0.24422433972358704,
+        0.2156158685684204,
+        0.17335808277130127,
+        0.1884240210056305,
+        0.2107475996017456
+      ],
+      "soft_constraints": [
+        0.13727158308029175,
+        0.11796926707029343,
+        0.1131279319524765,
+        0.09983058273792267,
+        0.10565803945064545,
+        0.09929826855659485,
+        0.08200790733098984,
+        0.07197068631649017,
+        0.07043474167585373,
+        0.08224096894264221
+      ]
+    }
+  },
+  {
+    "query_id": 31,
+    "target_description": "A man in a suit standing at a podium with a microphone, but without any flowers on the podium.",
+    "required": [
+      "the man is standing at a podium with a microphone",
+      "the podium has no flowers on it"
+    ],
+    "forbidden": [
+      "the flower is present on the podium"
+    ],
+    "valid_description": true,
+    "valid_constraints": true,
+    "candidate_ids": [
+      "14166011059_7deb267c19_o_edit_6.jpg",
+      "14166011059_7deb267c19_o_edit_2.jpg",
+      "14166011059_7deb267c19_o_edit_5.jpg",
+      "14166011059_7deb267c19_o_edit_7.jpg",
+      "14166011059_7deb267c19_o_edit_4.jpg",
+      "8716133488_9238ed098a_o_edit_2.jpg",
+      "14166011059_7deb267c19_o_edit_1.jpg",
+      "8716133488_9238ed098a_o_edit_5.jpg",
+      "14166011059_7deb267c19_o_edit_3.jpg",
+      "11671154134_dc6583db07_o_edit_1.jpg"
+    ],
+    "raw_scores": {
+      "target_description": [
+        0.23918253183364868,
+        0.24722759425640106,
+        0.23045310378074646,
+        0.2401949018239975,
+        0.21513989567756653,
+        0.17448203265666962,
+        0.21957531571388245,
+        0.14918652176856995,
+        0.21659919619560242,
+        0.13610228896141052
+      ],
+      "soft_constraints": [
+        0.09424540400505066,
+        0.09300048649311066,
+        0.0873006284236908,
+        0.0922703891992569,
+        0.09631599485874176,
+        0.060669928789138794,
+        0.10694415122270584,
+        0.03447370231151581,
+        0.10657995194196701,
+        0.03293435275554657
+      ]
+    }
+  },
+  {
+    "query_id": 1412,
+    "target_description": "a black dice with white dots, placed on a textured surface with an orange dice in the background",
+    "required": [
+      "the image contains a black dice with white dots",
+      "the image has an orange dice in the background"
+    ],
+    "forbidden": [
+      "the image should not have a black dice with white dots"
+    ],
+    "valid_description": true,
+    "valid_constraints": true,
+    "candidate_ids": [
+      "4857389063_5ea27080bd_o_edit_10.jpg",
+      "4857389063_5ea27080bd_o_edit_3.jpg",
+      "4857389063_5ea27080bd_o_edit_1.jpg",
+      "4857389063_5ea27080bd_o.jpg",
+      "4857389063_5ea27080bd_o_edit_9.jpg",
+      "4857389063_5ea27080bd_o_edit_4.jpg",
+      "4857389063_5ea27080bd_o_edit_2.jpg",
+      "4857389063_5ea27080bd_o_edit_7.jpg",
+      "4857389063_5ea27080bd_o_edit_6.jpg",
+      "5070013914_3ab4b05dd4_o_edit_2.jpg"
+    ],
+    "raw_scores": {
+      "target_description": [
+        0.3139777183532715,
+        0.29267388582229614,
+        0.2753145694732666,
+        0.26529476046562195,
+        0.251395583152771,
+        0.2774910628795624,
+        0.24811528623104095,
+        0.24820998311042786,
+        0.2864675223827362,
+        0.2654251158237457
+      ],
+      "soft_constraints": [
+        0.1438833326101303,
+        0.1325506567955017,
+        0.1253592073917389,
+        0.12047186493873596,
+        0.12625610828399658,
+        0.12402702867984772,
+        0.11568894982337952,
+        0.12155819684267044,
+        0.12225812673568726,
+        0.11813920736312866
+      ]
+    }
+  },
+  {
+    "query_id": 869,
+    "target_description": "A tennis player in a blue shirt and white shorts is in a defensive stance on a blue court, while a gorilla is in the background.",
+    "required": [
+      "the person in a defensive stance is replaced with a gorilla",
+      "the gorilla is in the background"
+    ],
+    "forbidden": [
+      "the original person in a defensive stance is not present"
+    ],
+    "valid_description": true,
+    "valid_constraints": true,
+    "candidate_ids": [
+      "6372707471_23fe613331_o_edit_5.jpg",
+      "6372707471_23fe613331_o_edit_4.jpg",
+      "6372707471_23fe613331_o_edit_6.jpg",
+      "6372707471_23fe613331_o_edit_7.jpg",
+      "6372707471_23fe613331_o_edit_1.jpg",
+      "6372707471_23fe613331_o_edit_3.jpg",
+      "6372707471_23fe613331_o_edit_2.jpg",
+      "3564158884_899c5676e2_o_edit_4.jpg",
+      "602661399_e744115741_o_edit_4.jpg",
+      "4105506924_9ae4758416_o_edit_6.jpg"
+    ],
+    "raw_scores": {
+      "target_description": [
+        0.3180629014968872,
+        0.3305211365222931,
+        0.276294469833374,
+        0.2461826652288437,
+        0.25286397337913513,
+        0.26047903299331665,
+        0.2589969038963318,
+        0.1717129647731781,
+        0.14587214589118958,
+        0.14880213141441345
+      ],
+      "soft_constraints": [
+        0.11800066381692886,
+        0.13356390595436096,
+        0.07416362315416336,
+        0.04814716428518295,
+        0.052499920129776,
+        0.048308417201042175,
+        0.036256492137908936,
+        0.10724086314439774,
+        0.10206528007984161,
+        0.09795855730772018
+      ]
+    }
+  },
+  {
+    "query_id": 1158,
+    "target_description": "two shiny silver spheres on a light surface",
+    "required": [
+      "the image contains two spheres",
+      "the spheres are on a light surface"
+    ],
+    "forbidden": [
+      "the right sphere is present"
+    ],
+    "valid_description": true,
+    "valid_constraints": true,
+    "candidate_ids": [
+      "521907607_acea1d92ca_o_edit_7.jpg",
+      "521907607_acea1d92ca_o_edit_2.jpg",
+      "521907607_acea1d92ca_o_edit_1.jpg",
+      "521907607_acea1d92ca_o_edit_6.jpg",
+      "521907607_acea1d92ca_o_edit_4.jpg",
+      "521907607_acea1d92ca_o_edit_5.jpg",
+      "5278697924_7565672823_o_edit_2.jpg",
+      "9845074334_90826fb4e2_o_edit_3.jpg",
+      "3467338552_58dc427cd4_o_edit_9.jpg",
+      "5278697924_7565672823_o.jpg"
+    ],
+    "raw_scores": {
+      "target_description": [
+        0.29627716541290283,
+        0.29403242468833923,
+        0.29103580117225647,
+        0.25995656847953796,
+        0.2599887549877167,
+        0.2691742181777954,
+        0.1723601073026657,
+        0.19417105615139008,
+        0.09384569525718689,
+        0.18469390273094177
+      ],
+      "soft_constraints": [
+        0.1385943591594696,
+        0.13782517611980438,
+        0.1377229392528534,
+        0.12982365489006042,
+        0.12205344438552856,
+        0.13522222638130188,
+        0.09557071328163147,
+        0.10437136143445969,
+        0.07966581732034683,
+        0.09733428061008453
+      ]
+    }
+  },
+  {
+    "query_id": 1207,
+    "target_description": "a green grassy field with a blue pole in the background and a black bird on the grass",
+    "required": [
+      "the image contains a black bird on the grass",
+      "the image has a blue pole in the background"
+    ],
+    "forbidden": [
+      "the image has no blue pole in the background"
+    ],
+    "valid_description": true,
+    "valid_constraints": true,
+    "candidate_ids": [
+      "17344237212_53e0d25da6_o_edit_1.jpg",
+      "6860873069_7b217768e2_o_edit_4.jpg",
+      "4714887021_9f3da53271_o_edit_8.jpg",
+      "13377224523_8c2b3ba80d_o_edit_4.jpg",
+      "342019265_7b916a35d1_o_edit_5.jpg",
+      "342019265_7b916a35d1_o_edit_6.jpg",
+      "6860873069_7b217768e2_o_edit_5.jpg",
+      "342019265_7b916a35d1_o_edit_2.jpg",
+      "3633202099_ec23d3db0d_o_edit_3.jpg",
+      "17344237212_53e0d25da6_o_edit_4.jpg"
+    ],
+    "raw_scores": {
+      "target_description": [
+        0.21711358428001404,
+        0.18710464239120483,
+        0.1824469268321991,
+        0.1533586084842682,
+        0.14187295734882355,
+        0.13932643830776215,
+        0.1813071370124817,
+        0.15046009421348572,
+        0.22739462554454803,
+        0.18806268274784088
+      ],
+      "soft_constraints": [
+        0.1142246276140213,
+        0.11152703315019608,
+        0.12793052196502686,
+        0.09695158153772354,
+        0.10031327605247498,
+        0.09712246060371399,
+        0.10001496970653534,
+        0.10104978829622269,
+        0.12138868868350983,
+        0.09386041760444641
+      ]
+    }
+  },
+  {
+    "query_id": 1386,
+    "target_description": "two wooden shelves with the longer one now positioned as a ladder",
+    "required": [
+      "the longer object is now a ladder",
+      "the shorter object remains as a shelf"
+    ],
+    "forbidden": [
+      "the longer object is not a ladder",
+      "the shorter object is not a shelf"
+    ],
+    "valid_description": true,
+    "valid_constraints": true,
+    "candidate_ids": [
+      "16107026269_c339a55760_o_edit_6.jpg",
+      "16107026269_c339a55760_o_edit_4.jpg",
+      "16107026269_c339a55760_o_edit_5.jpg",
+      "16107026269_c339a55760_o_edit_1.jpg",
+      "16107026269_c339a55760_o_edit_7.jpg",
+      "20999566789_c19917e1e5_o_edit_7.jpg",
+      "20999566789_c19917e1e5_o.jpg",
+      "20999566789_c19917e1e5_o_edit_6.jpg",
+      "16107026269_c339a55760_o_edit_2.jpg",
+      "20999566789_c19917e1e5_o_edit_2.jpg"
+    ],
+    "raw_scores": {
+      "target_description": [
+        0.20628240704536438,
+        0.22257038950920105,
+        0.20000751316547394,
+        0.18280543386936188,
+        0.1866501271724701,
+        0.22103525698184967,
+        0.219126358628273,
+        0.2224944829940796,
+        0.17092658579349518,
+        0.2026987373828888
+      ],
+      "soft_constraints": [
+        0.0817028135061264,
+        0.0893140435218811,
+        0.09613162279129028,
+        0.09279400110244751,
+        0.07735370099544525,
+        0.12248843908309937,
+        0.12435390055179596,
+        0.1223917305469513,
+        0.09378030151128769,
+        0.11387667059898376
+      ]
+    }
+  },
+  {
+    "query_id": 1844,
+    "target_description": "A sea lion swimming in an aquarium, with a smaller sea lion in the background.",
+    "required": [
+      "the sea lion in the foreground is the main subject",
+      "the sea lion is swimming in an aquarium"
+    ],
+    "forbidden": [
+      "the farther sea lion is not visible"
+    ],
+    "valid_description": true,
+    "valid_constraints": true,
+    "candidate_ids": [
+      "3350144292_acb1c75ea0_o_edit_2.jpg",
+      "3350144292_acb1c75ea0_o_edit_7.jpg",
+      "3350144292_acb1c75ea0_o_edit_1.jpg",
+      "3369802942_173d66c4ff_o_edit_3.jpg",
+      "3350144292_acb1c75ea0_o_edit_6.jpg",
+      "3350144292_acb1c75ea0_o_edit_3.jpg",
+      "3350144292_acb1c75ea0_o_edit_5.jpg",
+      "3369802942_173d66c4ff_o_edit_2.jpg",
+      "5604175375_1745e96f25_o_edit_1.jpg",
+      "5604175375_1745e96f25_o_edit_3.jpg"
+    ],
+    "raw_scores": {
+      "target_description": [
+        0.32215893268585205,
+        0.3148922324180603,
+        0.2844664752483368,
+        0.29480674862861633,
+        0.30157965421676636,
+        0.25313466787338257,
+        0.29197484254837036,
+        0.2142777442932129,
+        0.22463616728782654,
+        0.2486436367034912
+      ],
+      "soft_constraints": [
+        0.15200422704219818,
+        0.1457223743200302,
+        0.13537746667861938,
+        0.13656488060951233,
+        0.13542847335338593,
+        0.11978843808174133,
+        0.13159045577049255,
+        0.09441787004470825,
+        0.10004748404026031,
+        0.11858280003070831
+      ]
+    }
+  },
+  {
+    "query_id": 1555,
+    "target_description": "a concrete bench with a person standing on it holding a skateboard vertically",
+    "required": [
+      "a person standing on the concrete bench",
+      "the person is holding a skateboard vertically in his hands"
+    ],
+    "forbidden": [
+      "a person standing on the concrete bench",
+      "the person is holding a skateboard vertically in his hands"
+    ],
+    "valid_description": true,
+    "valid_constraints": true,
+    "candidate_ids": [
+      "1018881953_a1ea1a97fb_o_edit_1.jpg",
+      "1018881953_a1ea1a97fb_o_edit_5.jpg",
+      "1018881953_a1ea1a97fb_o_edit_7.jpg",
+      "1018881953_a1ea1a97fb_o.jpg",
+      "1018881953_a1ea1a97fb_o_edit_6.jpg",
+      "1018881953_a1ea1a97fb_o_edit_2.jpg",
+      "1018881953_a1ea1a97fb_o_edit_4.jpg",
+      "2462285958_f2e4222296_o_edit_3.jpg",
+      "2462285958_f2e4222296_o_edit_1.jpg",
+      "478698978_4dfd889dee_o_edit_3.jpg"
+    ],
+    "raw_scores": {
+      "target_description": [
+        0.26489242911338806,
+        0.2760179042816162,
+        0.26384836435317993,
+        0.2687314450740814,
+        0.2595714330673218,
+        0.2639872431755066,
+        0.22240421175956726,
+        0.22873970866203308,
+        0.22799257934093475,
+        0.20765455067157745
+      ],
+      "soft_constraints": [
+        0.10707452148199081,
+        0.11539983749389648,
+        0.10977759957313538,
+        0.10898075997829437,
+        0.10869179666042328,
+        0.11037996411323547,
+        0.09904263913631439,
+        0.09546252340078354,
+        0.09261362254619598,
+        0.09246718883514404
+      ]
+    }
+  },
+  {
+    "query_id": 772,
+    "target_description": "a person riding a bicycle on a track, with the person in front being replaced by a car",
+    "required": [
+      "the person in front is a cyclist",
+      "the person in front is on a bicycle"
+    ],
+    "forbidden": [
+      "the person in front is a car"
+    ],
+    "valid_description": true,
+    "valid_constraints": true,
+    "candidate_ids": [
+      "4674549826_7f88c417d6_o_edit_6.jpg",
+      "4674549826_7f88c417d6_o_edit_7.jpg",
+      "4674549826_7f88c417d6_o_edit_2.jpg",
+      "4674549826_7f88c417d6_o_edit_5.jpg",
+      "4674549826_7f88c417d6_o_edit_1.jpg",
+      "4674549826_7f88c417d6_o_edit_3.jpg",
+      "15982003555_778e5124b6_o_edit_1.jpg",
+      "5037953551_3dc5a9b244_o.jpg",
+      "5037953551_3dc5a9b244_o_edit_6.jpg",
+      "5037953551_3dc5a9b244_o_edit_7.jpg"
+    ],
+    "raw_scores": {
+      "target_description": [
+        0.2752716541290283,
+        0.2825254499912262,
+        0.26267069578170776,
+        0.2626045346260071,
+        0.2718430161476135,
+        0.2722717523574829,
+        0.13535171747207642,
+        0.22387060523033142,
+        0.24138709902763367,
+        0.2176247239112854
+      ],
+      "soft_constraints": [
+        0.1322992593050003,
+        0.14343631267547607,
+        0.1380385458469391,
+        0.13790974020957947,
+        0.11317108571529388,
+        0.1126108467578888,
+        0.04558055102825165,
+        0.16770905256271362,
+        0.16565775871276855,
+        0.16577622294425964
+      ]
+    }
+  },
+  {
+    "query_id": 1461,
+    "target_description": "A white thermos with a blue lid and a floral pattern, placed next to a red thermos with a floral pattern.",
+    "required": [
+      "the white thermos with a blue lid and a floral pattern is present",
+      "the red thermos with a floral pattern is not present"
+    ],
+    "forbidden": [
+      "the red thermos with a floral pattern is present"
+    ],
+    "valid_description": true,
+    "valid_constraints": true,
+    "candidate_ids": [
+      "2805921670_3464e9a8bb_o_edit_6.jpg",
+      "2805921670_3464e9a8bb_o_edit_5.jpg",
+      "2805921670_3464e9a8bb_o_edit_4.jpg",
+      "2805921670_3464e9a8bb_o_edit_2.jpg",
+      "2805921670_3464e9a8bb_o_edit_1.jpg",
+      "11285673_cb5e242171_o_edit_4.jpg",
+      "11285673_cb5e242171_o_edit_2.jpg",
+      "11285673_cb5e242171_o_edit_5.jpg",
+      "1795867315_f1b4f239f8_o_edit_2.jpg",
+      "1795867315_f1b4f239f8_o_edit_1.jpg"
+    ],
+    "raw_scores": {
+      "target_description": [
+        0.3090086579322815,
+        0.27312400937080383,
+        0.308645635843277,
+        0.2687859535217285,
+        0.27907827496528625,
+        0.20084935426712036,
+        0.20477226376533508,
+        0.20654086768627167,
+        0.15380090475082397,
+        0.13448551297187805
+      ],
+      "soft_constraints": [
+        0.12279418110847473,
+        0.11226101964712143,
+        0.14179040491580963,
+        0.11489656567573547,
+        0.1384795755147934,
+        0.08655313402414322,
+        0.09315811097621918,
+        0.09568032622337341,
+        0.061581969261169434,
+        0.05578312277793884
+      ]
+    }
+  },
+  {
+    "query_id": 1478,
+    "target_description": "a ukulele and a mug of coffee on a carpet",
+    "required": [
+      "a ukulele",
+      "a mug of coffee"
+    ],
+    "forbidden": [
+      "a portable carry-on used for holding personal items, designed to be worn on the back"
+    ],
+    "valid_description": true,
+    "valid_constraints": true,
+    "candidate_ids": [
+      "107705750_4447689a3a_o_edit_6.jpg",
+      "107705750_4447689a3a_o_edit_5.jpg",
+      "478698978_4dfd889dee_o_edit_1.jpg",
+      "7441147580_09b1d27ba5_o_edit_2.jpg",
+      "7441147580_09b1d27ba5_o_edit_6.jpg",
+      "107705750_4447689a3a_o_edit_4.jpg",
+      "12215774463_6db4d55c25_o_edit_6.jpg",
+      "478698978_4dfd889dee_o.jpg",
+      "478698978_4dfd889dee_o_edit_2.jpg",
+      "7441147580_09b1d27ba5_o.jpg"
+    ],
+    "raw_scores": {
+      "target_description": [
+        0.3495241403579712,
+        0.24319562315940857,
+        0.12318364530801773,
+        0.15831990540027618,
+        0.16116046905517578,
+        0.235859677195549,
+        0.15599384903907776,
+        0.10275869816541672,
+        0.11364640295505524,
+        0.14295609295368195
+      ],
+      "soft_constraints": [
+        0.15215161442756653,
+        0.09279343485832214,
+        -0.016587749123573303,
+        0.08296360820531845,
+        0.08150377869606018,
+        0.04293011128902435,
+        -0.00744222104549408,
+        -0.0173800066113472,
+        -0.0036726072430610657,
+        0.07046577334403992
+      ]
+    }
+  },
+  {
+    "query_id": 1293,
+    "target_description": "A person sitting on a concrete bench holding a skateboard vertically in his hands, while another person is standing on the bench holding a skateboard vertically in his hands.",
+    "required": [
+      "the person standing on the concrete bench is holding a skateboard vertically in his hands",
+      "the person sitting on the concrete bench is holding a skateboard vertically in his hands"
+    ],
+    "forbidden": [
+      "the person standing on the concrete bench is not holding a skateboard vertically in his hands",
+      "the person sitting on the concrete bench is not holding a skateboard vertically in his hands"
+    ],
+    "valid_description": true,
+    "valid_constraints": true,
+    "candidate_ids": [
+      "1018881953_a1ea1a97fb_o_edit_5.jpg",
+      "1018881953_a1ea1a97fb_o_edit_1.jpg",
+      "1018881953_a1ea1a97fb_o_edit_7.jpg",
+      "1018881953_a1ea1a97fb_o_edit_6.jpg",
+      "1018881953_a1ea1a97fb_o_edit_2.jpg",
+      "1018881953_a1ea1a97fb_o_edit_3.jpg",
+      "1018881953_a1ea1a97fb_o_edit_4.jpg",
+      "4674549826_7f88c417d6_o_edit_3.jpg",
+      "4674549826_7f88c417d6_o_edit_1.jpg",
+      "2667276253_e762b7db41_o_edit_3.jpg"
+    ],
+    "raw_scores": {
+      "target_description": [
+        0.294350802898407,
+        0.27852100133895874,
+        0.2875887155532837,
+        0.2866547107696533,
+        0.2578998804092407,
+        0.23413613438606262,
+        0.2376633584499359,
+        0.20544953644275665,
+        0.1990811824798584,
+        0.20001494884490967
+      ],
+      "soft_constraints": [
+        0.13972485065460205,
+        0.12785962224006653,
+        0.13742852210998535,
+        0.13328281044960022,
+        0.12826615571975708,
+        0.11960873007774353,
+        0.11052820086479187,
+        0.10047276318073273,
+        0.09854377806186676,
+        0.10628795623779297
+      ]
+    }
+  },
+  {
+    "query_id": 1284,
+    "target_description": "a clean and organized laundry room with a washing machine and a shelf with cleaning supplies and towels",
+    "required": [
+      "a washing machine is present",
+      "the washing machine is not a household appliance designed to clean clothes and textiles by agitating them in water with detergent"
+    ],
+    "forbidden": [
+      "a household appliance designed to clean clothes and textiles by agitating them in water with detergent"
+    ],
+    "valid_description": true,
+    "valid_constraints": true,
+    "candidate_ids": [
+      "5497433341_8320f65620_o_edit_6.jpg",
+      "5497433341_8320f65620_o_edit_1.jpg",
+      "5497433341_8320f65620_o_edit_4.jpg",
+      "5497433341_8320f65620_o_edit_7.jpg",
+      "5497433341_8320f65620_o_edit_5.jpg",
+      "15202858944_9d55d0e453_o_edit_3.jpg",
+      "1795867315_f1b4f239f8_o_edit_10.jpg",
+      "4471217462_08a17391f1_o_edit_4.jpg",
+      "3634015608_bf2e276710_o_edit_3.jpg",
+      "5497433341_8320f65620_o_edit_2.jpg"
+    ],
+    "raw_scores": {
+      "target_description": [
+        0.30717921257019043,
+        0.2976604402065277,
+        0.29792308807373047,
+        0.3079730272293091,
+        0.2926517724990845,
+        0.17764846980571747,
+        0.12566430866718292,
+        0.1691245436668396,
+        0.18062807619571686,
+        0.258891224861145
+      ],
+      "soft_constraints": [
+        0.09755691885948181,
+        0.10602159798145294,
+        0.09142845869064331,
+        0.10507280379533768,
+        0.09711067378520966,
+        0.10134032368659973,
+        0.08854761719703674,
+        0.08036026358604431,
+        0.10201781988143921,
+        0.07847844809293747
+      ]
+    }
+  },
+  {
+    "query_id": 1036,
+    "target_description": "a bathroom with a toilet and a toilet paper holder, but no sink",
+    "required": [
+      "the image contains a toilet",
+      "the image has a toilet paper holder on the wall"
+    ],
+    "forbidden": [
+      "the image contains a sink"
+    ],
+    "valid_description": true,
+    "valid_constraints": true,
+    "candidate_ids": [
+      "4471217462_08a17391f1_o_edit_5.jpg",
+      "4471217462_08a17391f1_o_edit_4.jpg",
+      "4471217462_08a17391f1_o_edit_2.jpg",
+      "4471217462_08a17391f1_o_edit_6.jpg",
+      "4471217462_08a17391f1_o_edit_7.jpg",
+      "4471217462_08a17391f1_o_edit_3.jpg",
+      "4471217462_08a17391f1_o_edit_1.jpg",
+      "15202858944_9d55d0e453_o_edit_3.jpg",
+      "2021233703_4a56a5d7ef_o_edit_3.jpg",
+      "3634015608_bf2e276710_o_edit_1.jpg"
+    ],
+    "raw_scores": {
+      "target_description": [
+        0.2531130909919739,
+        0.24748137593269348,
+        0.24665936827659607,
+        0.24960166215896606,
+        0.2317834347486496,
+        0.18939070403575897,
+        0.2381860315799713,
+        0.143016517162323,
+        0.19667330384254456,
+        0.14536914229393005
+      ],
+      "soft_constraints": [
+        0.10635051876306534,
+        0.11636310070753098,
+        0.13099022209644318,
+        0.13303500413894653,
+        0.13253682851791382,
+        0.10527574270963669,
+        0.14276444911956787,
+        0.05569098889827728,
+        0.10358842462301254,
+        0.07319410890340805
+      ]
+    }
+  },
+  {
+    "query_id": 749,
+    "target_description": "",
+    "required": [],
+    "forbidden": [],
+    "valid_description": false,
+    "valid_constraints": false,
+    "candidate_ids": [
+      "107705750_4447689a3a_o_edit_6.jpg",
+      "107705750_4447689a3a_o_edit_4.jpg",
+      "107705750_4447689a3a_o_edit_7.jpg",
+      "107705750_4447689a3a_o_edit_5.jpg",
+      "12215774463_6db4d55c25_o_edit_2.jpg",
+      "1825416129_7974fbccb1_o_edit_1.jpg",
+      "12215774463_6db4d55c25_o_edit_6.jpg",
+      "12215774463_6db4d55c25_o_edit_4.jpg",
+      "3467338552_58dc427cd4_o_edit_11.jpg",
+      "12215774463_6db4d55c25_o.jpg"
+    ],
+    "raw_scores": {}
+  },
+  {
+    "query_id": 1377,
+    "target_description": "three dice, one red, one green, and one orange, on a textured surface",
+    "required": [
+      "the image contains a red die, a green die, and an orange die",
+      "the orange die is not present in the image"
+    ],
+    "forbidden": [
+      "the image contains an orange die"
+    ],
+    "valid_description": true,
+    "valid_constraints": true,
+    "candidate_ids": [
+      "4857389063_5ea27080bd_o_edit_10.jpg",
+      "4857389063_5ea27080bd_o_edit_3.jpg",
+      "4857389063_5ea27080bd_o_edit_1.jpg",
+      "4857389063_5ea27080bd_o_edit_4.jpg",
+      "4857389063_5ea27080bd_o_edit_8.jpg",
+      "4857389063_5ea27080bd_o_edit_9.jpg",
+      "4857389063_5ea27080bd_o_edit_2.jpg",
+      "4857389063_5ea27080bd_o_edit_7.jpg",
+      "4857389063_5ea27080bd_o_edit_6.jpg",
+      "5070013914_3ab4b05dd4_o_edit_2.jpg"
+    ],
+    "raw_scores": {
+      "target_description": [
+        0.30204421281814575,
+        0.30658262968063354,
+        0.2893691062927246,
+        0.29079699516296387,
+        0.27028369903564453,
+        0.2795920968055725,
+        0.2799820899963379,
+        0.2834164500236511,
+        0.29730725288391113,
+        0.28079754114151
+      ],
+      "soft_constraints": [
+        0.1330384463071823,
+        0.14259576797485352,
+        0.13970798254013062,
+        0.14601367712020874,
+        0.12389712780714035,
+        0.1288933902978897,
+        0.14136973023414612,
+        0.14026358723640442,
+        0.14096342027187347,
+        0.13307492434978485
+      ]
+    }
+  }
+]

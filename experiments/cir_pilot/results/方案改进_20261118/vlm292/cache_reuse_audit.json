@@ -1,0 +1,88 @@
+{
+  "source": ".\\experiments\\cir_pilot\\results\\方案试跑_20261118\\vlm100",
+  "destination": ".\\experiments\\cir_pilot\\results\\方案改进_20261118\\vlm292",
+  "old_queries": 100,
+  "development_queries": 292,
+  "cached_model_calls_verified_and_copied": 1000,
+  "new_model_calls_required": 1920,
+  "config_hash": "c423d02baa3cd5a3",
+  "checks": [
+    "old 100 query order preserved",
+    "exact top10 candidate IDs and order",
+    "unchanged original instruction and reference",
+    "current model signature matches old run",
+    "prompt hash matches current prompt",
+    "cache key recomputed from actual reference/candidate file SHA256",
+    "copied files byte identical"
+  ],
+  "historical_inference_seconds_reused": 151.35165580007015,
+  "unique_images_hashed": 531,
+  "top100_tail_differences": [
+    {
+      "query_id": 928,
+      "differing_ranks": [
+        34,
+        35,
+        63,
+        64,
+        75,
+        76,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99
+      ]
+    },
+    {
+      "query_id": 31,
+      "differing_ranks": [
+        52,
+        53,
+        54,
+        55,
+        82,
+        83,
+        89,
+        90,
+        97,
+        98
+      ]
+    },
+    {
+      "query_id": 1284,
+      "differing_ranks": [
+        46,
+        47
+      ]
+    },
+    {
+      "query_id": 382,
+      "differing_ranks": [
+        33,
+        34,
+        35,
+        36,
+        51,
+        52,
+        57,
+        58,
+        59,
+        60,
+        65,
+        66,
+        69,
+        70,
+        76,
+        77,
+        87,
+        88,
+        93,
+        94
+      ]
+    }
+  ],
+  "tail_difference_note": "All differences occur below rank 10; no impact on copied candidates or their evaluation. Existing baseline files were not changed.",
+  "gpu_calls": 0
+}

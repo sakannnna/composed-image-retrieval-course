@@ -1,0 +1,122 @@
+{
+  "pancake": {
+    "accepted": true,
+    "observed_states": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "notes": "左上蓝莓无黄油、右上蓝莓有黄油、左下草莓有黄油、右下草莓无黄油。盘子和煎饼摆位一致，浆果形状和堆放随种类自然改变。"
+  },
+  "mailbox": {
+    "accepted": true,
+    "observed_states": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "notes": "邮箱门开合、侧面红旗横竖在四格中均清楚。打开的门向前伸出，背景绿篱和木架大体稳定。"
+  },
+  "washer": {
+    "accepted": true,
+    "observed_states": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "notes": "上排橙毛巾、下排蓝毛巾，左列滚筒门关闭、右列打开。毛巾厚度和位置有轻微差异。"
+  },
+  "sneaker": {
+    "accepted": true,
+    "observed_states": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "notes": "鞋面青绿或橙色、鞋带黑或白，四种组合齐全。鞋外形、走线、背景柜台和工具基本对齐。"
+  },
+  "chess": {
+    "accepted": true,
+    "observed_states": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "notes": "白色马和车的轮廓明确，黑卒出现在右上与右下。棋盘格纹和棋子摆位有小幅变化。"
+  },
+  "easel": {
+    "accepted": true,
+    "observed_states": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "notes": "上排两个三角形、下排两个圆形；绿色位于左上和右下。白画布位置稳定，颜料色块足以判断。"
+  },
+  "pitcher": {
+    "accepted": true,
+    "observed_states": [
+      1,
+      2,
+      0,
+      3
+    ],
+    "notes": "高水罐与矮茶壶清楚可分，柠檬相对于壶的左右位置均能辨认；换壶伴随壶嘴、把手和轮廓一并变化。"
+  },
+  "tent": {
+    "accepted": true,
+    "observed_states": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "notes": "左列开门、右列关门，上排白天、下排星夜；夜间周围景物同步变暗，但帐篷门状态仍清晰。"
+  },
+  "sushi": {
+    "accepted": true,
+    "observed_states": [
+      0,
+      2,
+      3,
+      1
+    ],
+    "notes": "上排一块寿司、下排三块；盘色依次黑、白、白、黑。各格盘沿靠近边框，数量与颜色仍完整可辨。"
+  },
+  "lighthouse": {
+    "accepted": true,
+    "observed_states": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "notes": "上排阴天、下排晴天；左列黑条纹、右列红条纹。海面颜色和整体光线随着天空改变，塔体结构和海岸位置一致。"
+  },
+  "soap": {
+    "accepted": true,
+    "observed_states": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "notes": "左上方皂卷巾，右上圆皂叠巾，左下圆皂卷巾，右下方皂叠巾。肥皂及毛巾均可见，外形变化伴随面积和阴影变化。"
+  },
+  "train": {
+    "accepted": true,
+    "observed_states": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "notes": "上排机车烟囱和排障器朝左、下排朝右，左上及右下为木支架桥。石桥和木桥的结构随材料共同改变，模型可利用桥拱或支架线索。"
+  }
+}

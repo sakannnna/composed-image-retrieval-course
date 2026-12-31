@@ -1,0 +1,28 @@
+{
+  "lincir": {
+    "development_ids": [
+      6,
+      13,
+      21,
+      23,
+      26,
+      28,
+      31,
+      32,
+      45,
+      48,
+      49,
+      51,
+      57,
+      58,
+      60,
+      80
+    ],
+    "n": 16,
+    "max_feature_abs_difference": 0.00041231513023376465,
+    "min_query_cosine": 0.9999986290931702,
+    "raw_gallery_top1_matches": 16,
+    "cpu_encoding_seconds": 4.767304400011199,
+    "scope": "Numerical CPU/GPU parity check on pre-existing development queries; no held-out parameter selection."
+  }
+}

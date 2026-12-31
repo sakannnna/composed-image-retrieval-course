@@ -1,0 +1,2484 @@
+{
+  "mode": "structured-v2",
+  "config_hash": "c73d68755c60a4af",
+  "probe": {
+    "seed": 20261118,
+    "selection": "fixed shuffled condition-stratified pilot subset; no outcome-based selection",
+    "query_ids": [
+      928,
+      1279,
+      1387,
+      225,
+      1040,
+      1308,
+      382,
+      367,
+      1599,
+      31,
+      1412,
+      869,
+      1158,
+      1207,
+      1386,
+      1844,
+      1555,
+      772,
+      1461,
+      1478,
+      1293,
+      1284,
+      1036,
+      749,
+      1377
+    ],
+    "top_k": 10,
+    "candidate_generator": "saved LinCIR full-gallery pilot",
+    "condition_counts": {
+      "remove": 9,
+      "add": 8,
+      "replace": 8
+    },
+    "query_count": 25,
+    "split": "development only",
+    "heldout_accessed": false,
+    "candidates": {
+      "928": [
+        "3564158884_899c5676e2_o_edit_7.jpg",
+        "3564158884_899c5676e2_o_edit_2.jpg",
+        "3564158884_899c5676e2_o_edit_1.jpg",
+        "3564158884_899c5676e2_o_edit_5.jpg",
+        "4628372252_50b398a39e_o_edit_5.jpg",
+        "4628372252_50b398a39e_o_edit_7.jpg",
+        "4628372252_50b398a39e_o.jpg",
+        "4628372252_50b398a39e_o_edit_6.jpg",
+        "8645814897_7cc0e4445c_o_edit_4.jpg",
+        "8645814897_7cc0e4445c_o_edit_5.jpg"
+      ],
+      "1279": [
+        "6372707471_23fe613331_o_edit_6.jpg",
+        "6372707471_23fe613331_o_edit_2.jpg",
+        "6372707471_23fe613331_o_edit_5.jpg",
+        "6372707471_23fe613331_o.jpg",
+        "6372707471_23fe613331_o_edit_7.jpg",
+        "6372707471_23fe613331_o_edit_1.jpg",
+        "6372707471_23fe613331_o_edit_4.jpg",
+        "6330335146_f6f4b6ddec_o.jpg",
+        "8300262512_82d8dbb8b1_o_edit_1.jpg",
+        "6330335146_f6f4b6ddec_o_edit_7.jpg"
+      ],
+      "1387": [
+        "5497433341_8320f65620_o_edit_4.jpg",
+        "5497433341_8320f65620_o_edit_1.jpg",
+        "5497433341_8320f65620_o_edit_6.jpg",
+        "5497433341_8320f65620_o_edit_7.jpg",
+        "5497433341_8320f65620_o_edit_5.jpg",
+        "4471217462_08a17391f1_o_edit_3.jpg",
+        "15202858944_9d55d0e453_o_edit_3.jpg",
+        "4530783457_c61d6daf27_o_edit_3.jpg",
+        "5497433341_8320f65620_o_edit_3.jpg",
+        "5497433341_8320f65620_o_edit_2.jpg"
+      ],
+      "225": [
+        "7956369104_bcf31a77d5_o_edit_6.jpg",
+        "7956369104_bcf31a77d5_o_edit_5.jpg",
+        "7956369104_bcf31a77d5_o_edit_7.jpg",
+        "7956369104_bcf31a77d5_o_edit_2.jpg",
+        "7956369104_bcf31a77d5_o_edit_4.jpg",
+        "5830439873_b1fb00506f_o_edit_1.jpg",
+        "2574577105_a7558f9905_o_edit_4.jpg",
+        "7956369104_bcf31a77d5_o_edit_1.jpg",
+        "5830439873_b1fb00506f_o.jpg",
+        "5830439873_b1fb00506f_o_edit_6.jpg"
+      ],
+      "1040": [
+        "2066042092_26a78de4e9_o_edit_1.jpg",
+        "2066042092_26a78de4e9_o_edit_2.jpg",
+        "2066042092_26a78de4e9_o.jpg",
+        "2066042092_26a78de4e9_o_edit_7.jpg",
+        "2066042092_26a78de4e9_o_edit_5.jpg",
+        "2066042092_26a78de4e9_o_edit_4.jpg",
+        "3798167191_6939c5d733_o_edit_3.jpg",
+        "17257084598_5746730698_o_edit_1.jpg",
+        "17257084598_5746730698_o.jpg",
+        "3633202099_ec23d3db0d_o_edit_3.jpg"
+      ],
+      "1308": [
+        "5527903591_dbb0129244_o_edit_5.jpg",
+        "5527903591_dbb0129244_o_edit_4.jpg",
+        "2574577105_a7558f9905_o_edit_4.jpg",
+        "4944747240_34a7715704_o_edit_6.jpg",
+        "4944747240_34a7715704_o_edit_7.jpg",
+        "4944747240_34a7715704_o.jpg",
+        "5527903591_dbb0129244_o_edit_6.jpg",
+        "602661399_e744115741_o_edit_4.jpg",
+        "602661399_e744115741_o_edit_6.jpg",
+        "5830439873_b1fb00506f_o_edit_1.jpg"
+      ],
+      "382": [
+        "526345171_abc4b7f11f_o_edit_4.jpg",
+        "526345171_abc4b7f11f_o_edit_7.jpg",
+        "526345171_abc4b7f11f_o_edit_5.jpg",
+        "5527903591_dbb0129244_o_edit_4.jpg",
+        "526345171_abc4b7f11f_o_edit_6.jpg",
+        "5527903591_dbb0129244_o.jpg",
+        "526345171_abc4b7f11f_o_edit_1.jpg",
+        "4967513438_8e460f6633_o.jpg",
+        "5527903591_dbb0129244_o_edit_5.jpg",
+        "2574577105_a7558f9905_o_edit_4.jpg"
+      ],
+      "367": [
+        "5497433341_8320f65620_o_edit_5.jpg",
+        "5497433341_8320f65620_o_edit_4.jpg",
+        "5497433341_8320f65620_o_edit_1.jpg",
+        "5497433341_8320f65620_o_edit_6.jpg",
+        "5497433341_8320f65620_o_edit_3.jpg",
+        "5497433341_8320f65620_o_edit_7.jpg",
+        "5497433341_8320f65620_o_edit_2.jpg",
+        "4471217462_08a17391f1_o_edit_3.jpg",
+        "21049166654_04425e8a22_o.jpg",
+        "16107026269_c339a55760_o_edit_3.jpg"
+      ],
+      "1599": [
+        "7441147580_09b1d27ba5_o_edit_5.jpg",
+        "7441147580_09b1d27ba5_o_edit_4.jpg",
+        "7441147580_09b1d27ba5_o_edit_6.jpg",
+        "7441147580_09b1d27ba5_o_edit_1.jpg",
+        "7441147580_09b1d27ba5_o_edit_7.jpg",
+        "7441147580_09b1d27ba5_o_edit_2.jpg",
+        "16201335060_473511d8bd_o.jpg",
+        "16201335060_473511d8bd_o_edit_2.jpg",
+        "521907607_acea1d92ca_o_edit_3.jpg",
+        "1435886653_b9e31561db_o_edit_3.jpg"
+      ],
+      "31": [
+        "14166011059_7deb267c19_o_edit_6.jpg",
+        "14166011059_7deb267c19_o_edit_2.jpg",
+        "14166011059_7deb267c19_o_edit_5.jpg",
+        "14166011059_7deb267c19_o_edit_7.jpg",
+        "14166011059_7deb267c19_o_edit_4.jpg",
+        "8716133488_9238ed098a_o_edit_2.jpg",
+        "14166011059_7deb267c19_o_edit_1.jpg",
+        "8716133488_9238ed098a_o_edit_5.jpg",
+        "14166011059_7deb267c19_o_edit_3.jpg",
+        "11671154134_dc6583db07_o_edit_1.jpg"
+      ],
+      "1412": [
+        "4857389063_5ea27080bd_o_edit_10.jpg",
+        "4857389063_5ea27080bd_o_edit_3.jpg",
+        "4857389063_5ea27080bd_o_edit_1.jpg",
+        "4857389063_5ea27080bd_o.jpg",
+        "4857389063_5ea27080bd_o_edit_9.jpg",
+        "4857389063_5ea27080bd_o_edit_4.jpg",
+        "4857389063_5ea27080bd_o_edit_2.jpg",
+        "4857389063_5ea27080bd_o_edit_7.jpg",
+        "4857389063_5ea27080bd_o_edit_6.jpg",
+        "5070013914_3ab4b05dd4_o_edit_2.jpg"
+      ],
+      "869": [
+        "6372707471_23fe613331_o_edit_5.jpg",
+        "6372707471_23fe613331_o_edit_4.jpg",
+        "6372707471_23fe613331_o_edit_6.jpg",
+        "6372707471_23fe613331_o_edit_7.jpg",
+        "6372707471_23fe613331_o_edit_1.jpg",
+        "6372707471_23fe613331_o_edit_3.jpg",
+        "6372707471_23fe613331_o_edit_2.jpg",
+        "3564158884_899c5676e2_o_edit_4.jpg",
+        "602661399_e744115741_o_edit_4.jpg",
+        "4105506924_9ae4758416_o_edit_6.jpg"
+      ],
+      "1158": [
+        "521907607_acea1d92ca_o_edit_7.jpg",
+        "521907607_acea1d92ca_o_edit_2.jpg",
+        "521907607_acea1d92ca_o_edit_1.jpg",
+        "521907607_acea1d92ca_o_edit_6.jpg",
+        "521907607_acea1d92ca_o_edit_4.jpg",
+        "521907607_acea1d92ca_o_edit_5.jpg",
+        "5278697924_7565672823_o_edit_2.jpg",
+        "9845074334_90826fb4e2_o_edit_3.jpg",
+        "3467338552_58dc427cd4_o_edit_9.jpg",
+        "5278697924_7565672823_o.jpg"
+      ],
+      "1207": [
+        "17344237212_53e0d25da6_o_edit_1.jpg",
+        "6860873069_7b217768e2_o_edit_4.jpg",
+        "4714887021_9f3da53271_o_edit_8.jpg",
+        "13377224523_8c2b3ba80d_o_edit_4.jpg",
+        "342019265_7b916a35d1_o_edit_5.jpg",
+        "342019265_7b916a35d1_o_edit_6.jpg",
+        "6860873069_7b217768e2_o_edit_5.jpg",
+        "342019265_7b916a35d1_o_edit_2.jpg",
+        "3633202099_ec23d3db0d_o_edit_3.jpg",
+        "17344237212_53e0d25da6_o_edit_4.jpg"
+      ],
+      "1386": [
+        "16107026269_c339a55760_o_edit_6.jpg",
+        "16107026269_c339a55760_o_edit_4.jpg",
+        "16107026269_c339a55760_o_edit_5.jpg",
+        "16107026269_c339a55760_o_edit_1.jpg",
+        "16107026269_c339a55760_o_edit_7.jpg",
+        "20999566789_c19917e1e5_o_edit_7.jpg",
+        "20999566789_c19917e1e5_o.jpg",
+        "20999566789_c19917e1e5_o_edit_6.jpg",
+        "16107026269_c339a55760_o_edit_2.jpg",
+        "20999566789_c19917e1e5_o_edit_2.jpg"
+      ],
+      "1844": [
+        "3350144292_acb1c75ea0_o_edit_2.jpg",
+        "3350144292_acb1c75ea0_o_edit_7.jpg",
+        "3350144292_acb1c75ea0_o_edit_1.jpg",
+        "3369802942_173d66c4ff_o_edit_3.jpg",
+        "3350144292_acb1c75ea0_o_edit_6.jpg",
+        "3350144292_acb1c75ea0_o_edit_3.jpg",
+        "3350144292_acb1c75ea0_o_edit_5.jpg",
+        "3369802942_173d66c4ff_o_edit_2.jpg",
+        "5604175375_1745e96f25_o_edit_1.jpg",
+        "5604175375_1745e96f25_o_edit_3.jpg"
+      ],
+      "1555": [
+        "1018881953_a1ea1a97fb_o_edit_1.jpg",
+        "1018881953_a1ea1a97fb_o_edit_5.jpg",
+        "1018881953_a1ea1a97fb_o_edit_7.jpg",
+        "1018881953_a1ea1a97fb_o.jpg",
+        "1018881953_a1ea1a97fb_o_edit_6.jpg",
+        "1018881953_a1ea1a97fb_o_edit_2.jpg",
+        "1018881953_a1ea1a97fb_o_edit_4.jpg",
+        "2462285958_f2e4222296_o_edit_3.jpg",
+        "2462285958_f2e4222296_o_edit_1.jpg",
+        "478698978_4dfd889dee_o_edit_3.jpg"
+      ],
+      "772": [
+        "4674549826_7f88c417d6_o_edit_6.jpg",
+        "4674549826_7f88c417d6_o_edit_7.jpg",
+        "4674549826_7f88c417d6_o_edit_2.jpg",
+        "4674549826_7f88c417d6_o_edit_5.jpg",
+        "4674549826_7f88c417d6_o_edit_1.jpg",
+        "4674549826_7f88c417d6_o_edit_3.jpg",
+        "15982003555_778e5124b6_o_edit_1.jpg",
+        "5037953551_3dc5a9b244_o.jpg",
+        "5037953551_3dc5a9b244_o_edit_6.jpg",
+        "5037953551_3dc5a9b244_o_edit_7.jpg"
+      ],
+      "1461": [
+        "2805921670_3464e9a8bb_o_edit_6.jpg",
+        "2805921670_3464e9a8bb_o_edit_5.jpg",
+        "2805921670_3464e9a8bb_o_edit_4.jpg",
+        "2805921670_3464e9a8bb_o_edit_2.jpg",
+        "2805921670_3464e9a8bb_o_edit_1.jpg",
+        "11285673_cb5e242171_o_edit_4.jpg",
+        "11285673_cb5e242171_o_edit_2.jpg",
+        "11285673_cb5e242171_o_edit_5.jpg",
+        "1795867315_f1b4f239f8_o_edit_2.jpg",
+        "1795867315_f1b4f239f8_o_edit_1.jpg"
+      ],
+      "1478": [
+        "107705750_4447689a3a_o_edit_6.jpg",
+        "107705750_4447689a3a_o_edit_5.jpg",
+        "478698978_4dfd889dee_o_edit_1.jpg",
+        "7441147580_09b1d27ba5_o_edit_2.jpg",
+        "7441147580_09b1d27ba5_o_edit_6.jpg",
+        "107705750_4447689a3a_o_edit_4.jpg",
+        "12215774463_6db4d55c25_o_edit_6.jpg",
+        "478698978_4dfd889dee_o.jpg",
+        "478698978_4dfd889dee_o_edit_2.jpg",
+        "7441147580_09b1d27ba5_o.jpg"
+      ],
+      "1293": [
+        "1018881953_a1ea1a97fb_o_edit_5.jpg",
+        "1018881953_a1ea1a97fb_o_edit_1.jpg",
+        "1018881953_a1ea1a97fb_o_edit_7.jpg",
+        "1018881953_a1ea1a97fb_o_edit_6.jpg",
+        "1018881953_a1ea1a97fb_o_edit_2.jpg",
+        "1018881953_a1ea1a97fb_o_edit_3.jpg",
+        "1018881953_a1ea1a97fb_o_edit_4.jpg",
+        "4674549826_7f88c417d6_o_edit_3.jpg",
+        "4674549826_7f88c417d6_o_edit_1.jpg",
+        "2667276253_e762b7db41_o_edit_3.jpg"
+      ],
+      "1284": [
+        "5497433341_8320f65620_o_edit_6.jpg",
+        "5497433341_8320f65620_o_edit_1.jpg",
+        "5497433341_8320f65620_o_edit_4.jpg",
+        "5497433341_8320f65620_o_edit_7.jpg",
+        "5497433341_8320f65620_o_edit_5.jpg",
+        "15202858944_9d55d0e453_o_edit_3.jpg",
+        "1795867315_f1b4f239f8_o_edit_10.jpg",
+        "4471217462_08a17391f1_o_edit_4.jpg",
+        "3634015608_bf2e276710_o_edit_3.jpg",
+        "5497433341_8320f65620_o_edit_2.jpg"
+      ],
+      "1036": [
+        "4471217462_08a17391f1_o_edit_5.jpg",
+        "4471217462_08a17391f1_o_edit_4.jpg",
+        "4471217462_08a17391f1_o_edit_2.jpg",
+        "4471217462_08a17391f1_o_edit_6.jpg",
+        "4471217462_08a17391f1_o_edit_7.jpg",
+        "4471217462_08a17391f1_o_edit_3.jpg",
+        "4471217462_08a17391f1_o_edit_1.jpg",
+        "15202858944_9d55d0e453_o_edit_3.jpg",
+        "2021233703_4a56a5d7ef_o_edit_3.jpg",
+        "3634015608_bf2e276710_o_edit_1.jpg"
+      ],
+      "749": [
+        "107705750_4447689a3a_o_edit_6.jpg",
+        "107705750_4447689a3a_o_edit_4.jpg",
+        "107705750_4447689a3a_o_edit_7.jpg",
+        "107705750_4447689a3a_o_edit_5.jpg",
+        "12215774463_6db4d55c25_o_edit_2.jpg",
+        "1825416129_7974fbccb1_o_edit_1.jpg",
+        "12215774463_6db4d55c25_o_edit_6.jpg",
+        "12215774463_6db4d55c25_o_edit_4.jpg",
+        "3467338552_58dc427cd4_o_edit_11.jpg",
+        "12215774463_6db4d55c25_o.jpg"
+      ],
+      "1377": [
+        "4857389063_5ea27080bd_o_edit_10.jpg",
+        "4857389063_5ea27080bd_o_edit_3.jpg",
+        "4857389063_5ea27080bd_o_edit_1.jpg",
+        "4857389063_5ea27080bd_o_edit_4.jpg",
+        "4857389063_5ea27080bd_o_edit_8.jpg",
+        "4857389063_5ea27080bd_o_edit_9.jpg",
+        "4857389063_5ea27080bd_o_edit_2.jpg",
+        "4857389063_5ea27080bd_o_edit_7.jpg",
+        "4857389063_5ea27080bd_o_edit_6.jpg",
+        "5070013914_3ab4b05dd4_o_edit_2.jpg"
+      ]
+    }
+  },
+  "new_calls_this_invocation": 230,
+  "load_seconds": 2.4244916000170633,
+  "new_call_seconds": [
+    1.7270549999957439,
+    0.9526780000014696,
+    0.9556046000216156,
+    0.8393164000008255,
+    1.083639000018593,
+    0.8503883999946993,
+    0.7839033000054769,
+    0.8231712999986485,
+    0.842537499993341,
+    0.8793557999888435,
+    0.8938681000145152,
+    0.8871654999966267,
+    0.8690540000097826,
+    0.8967615000146907,
+    0.8631088000256568,
+    0.808099999994738,
+    0.887185400002636,
+    0.8878255999879912,
+    0.904727199987974,
+    0.9007788000162691,
+    0.8734604000055697,
+    0.8827145000104792,
+    0.8289086000004318,
+    0.865887100022519,
+    1.1823358999972697,
+    0.9096361999982037,
+    0.9688841000024695,
+    0.9208641999866813,
+    0.8165575999883004,
+    0.7950433999940287,
+    0.7667328999959864,
+    0.8881035999802407,
+    0.9210833000252023,
+    0.7998889000155032,
+    0.8153759999840986,
+    0.7608085999963805,
+    0.7233585999929346,
+    0.7990046000049915,
+    0.7701030999887735,
+    0.7670854000025429,
+    0.92170329997316,
+    0.9530508000170812,
+    0.8773957999947015,
+    0.8560785999870859,
+    0.8733995000075083,
+    0.8456900000164751,
+    0.9100603999977466,
+    0.9688313999795355,
+    1.734861600009026,
+    1.116638800012879,
+    1.1438333000114653,
+    0.8552268000203185,
+    0.9698535000206903,
+    1.0340816999960225,
+    0.9454091000079643,
+    0.825685899995733,
+    0.8472894999722484,
+    0.8736119999957737,
+    0.9337529999902472,
+    0.8712657999712974,
+    0.8435182000102941,
+    0.9528867000190075,
+    0.9234278000076301,
+    0.8308236000011675,
+    0.8123868000111543,
+    0.81238210000447,
+    0.7926583999942522,
+    0.8072025000001304,
+    0.8467224000196438,
+    0.9586006999888923,
+    0.9792310999764595,
+    1.0316451999824494,
+    0.8941175999934785,
+    1.4460457999957725,
+    1.1767191999824718,
+    1.0934040000138339,
+    1.0497389000083786,
+    0.9715838999836706,
+    0.9353341999812983,
+    0.974251399980858,
+    0.9763245999929495,
+    0.977773700025864,
+    1.0188134999771137,
+    1.0025984999956563,
+    1.0353246000013314,
+    1.0365771000215318,
+    1.0224763999867719,
+    1.0984491999843158,
+    1.153100000025006,
+    0.8923668999923393,
+    0.6925846000085585,
+    0.9309350000112318,
+    0.9780322999868076,
+    1.0347956000186969,
+    0.9725083999801427,
+    0.9299212000041734,
+    1.1236833999864757,
+    1.0955185000202619,
+    1.805180499999551,
+    1.0675853000138886,
+    0.9466729999985546,
+    1.0217399999964982,
+    1.0232440000108909,
+    0.8411764999909792,
+    0.8832321000227239,
+    0.8882252000039443,
+    0.8747853999957442,
+    0.8759892000234686,
+    0.9013893000083044,
+    0.9143041000061203,
+    0.9372678999789059,
+    0.7189474999904633,
+    0.8591152000008151,
+    0.9590119999775197,
+    0.8932108000153676,
+    0.8573997000057716,
+    0.8604364999919198,
+    0.8982198000012431,
+    0.9399698000052013,
+    0.9285368999990169,
+    0.9017428000224754,
+    0.9091693000227679,
+    1.0613965999800712,
+    1.619056499999715,
+    1.0600508999777958,
+    0.902611400000751,
+    0.9975688999984413,
+    0.8883888999989722,
+    0.9008552000159398,
+    0.9301265999965835,
+    1.1145108000200707,
+    1.0044471999863163,
+    1.0832570999918971,
+    0.9588763999927323,
+    1.0055107999942265,
+    0.9916941999981645,
+    1.0744991000101436,
+    0.960557999991579,
+    0.9812524000008125,
+    1.0166963000083342,
+    1.0318445000157226,
+    1.223376800015103,
+    1.0231504999974277,
+    1.0111635000212118,
+    0.9354282999993302,
+    0.9049905999854673,
+    0.986046100006206,
+    0.885513399989577,
+    0.8881281000212766,
+    0.8904243000142742,
+    0.9708652000117581,
+    0.9725050999841187,
+    0.9419861999922432,
+    1.0687625000136904,
+    0.9905356999952346,
+    0.9485932000097819,
+    1.0680493999971077,
+    0.9769000000087544,
+    1.0375602999993134,
+    1.0188976000063121,
+    0.9336980000080075,
+    0.8888336999807507,
+    0.9871748000150546,
+    1.2584353999991436,
+    1.025749199994607,
+    0.9240195000020321,
+    0.980440000013914,
+    0.9326942000188865,
+    0.8496477000007872,
+    0.8937091999978293,
+    0.936155899980804,
+    0.9148769000021275,
+    0.895447899994906,
+    0.8876257000083569,
+    0.911920899990946,
+    0.9507289000030141,
+    1.0710156000277493,
+    0.9790267999924254,
+    0.9188882000162266,
+    0.8950551000016276,
+    0.9295891000074334,
+    0.9695864999957848,
+    0.9079659000271931,
+    0.8726773000089452,
+    0.9221760999935213,
+    1.1670630000007804,
+    1.5290834999759682,
+    1.0709543999982998,
+    1.103373999998439,
+    0.992757400003029,
+    1.1775817000016104,
+    1.152155700023286,
+    0.9357922000053804,
+    1.0961807999992743,
+    0.9987729999993462,
+    1.0611364000069443,
+    1.0090682999871206,
+    0.9956439999805298,
+    1.0199193000153173,
+    1.1006281999871135,
+    0.8780138999863993,
+    0.9452717999811284,
+    0.8998589999973774,
+    0.9193761000060476,
+    0.9738486999995075,
+    0.9474570000020321,
+    1.0067760999954771,
+    0.9206071000080556,
+    0.9417347999988124,
+    1.7154922999907285,
+    1.4473379999981262,
+    1.0978392999968491,
+    0.9010916000115685,
+    0.9688966000103392,
+    1.1154093999939505,
+    0.9040200000163168,
+    0.8734052999934647,
+    0.8525992000068072,
+    0.8817878999980167,
+    0.9999851000029594,
+    0.9137219999975059,
+    0.9138555999961682,
+    0.9001467000052799,
+    0.9601545000041369,
+    0.9426429999875836,
+    0.8737852000049315,
+    0.9230928999895696,
+    0.9348886999941897,
+    1.075174400000833,
+    0.9656582000025082
+  ],
+  "cached_and_new_records": 250,
+  "invalid_records": 10,
+  "evaluation": {
+    "overall": {
+      "n": 25,
+      "baseline": {
+        "R@1": 20.0,
+        "R@5": 68.0,
+        "R@10": 88.0
+      },
+      "reranked": {
+        "R@1": 24.0,
+        "R@5": 68.0,
+        "R@10": 88.0
+      },
+      "top1_improved": 3,
+      "top1_degraded": 2,
+      "query_fallbacks": 1,
+      "target_in_candidates": 22
+    },
+    "by_condition": {
+      "add": {
+        "n": 8,
+        "baseline": {
+          "R@1": 25.0,
+          "R@5": 75.0,
+          "R@10": 87.5
+        },
+        "reranked": {
+          "R@1": 25.0,
+          "R@5": 62.5,
+          "R@10": 87.5
+        },
+        "top1_improved": 1,
+        "top1_degraded": 1,
+        "query_fallbacks": 0,
+        "target_in_candidates": 7
+      },
+      "remove": {
+        "n": 9,
+        "baseline": {
+          "R@1": 11.11111111111111,
+          "R@5": 44.44444444444444,
+          "R@10": 88.88888888888889
+        },
+        "reranked": {
+          "R@1": 22.22222222222222,
+          "R@5": 55.55555555555556,
+          "R@10": 88.88888888888889
+        },
+        "top1_improved": 1,
+        "top1_degraded": 0,
+        "query_fallbacks": 0,
+        "target_in_candidates": 8
+      },
+      "replace": {
+        "n": 8,
+        "baseline": {
+          "R@1": 25.0,
+          "R@5": 87.5,
+          "R@10": 87.5
+        },
+        "reranked": {
+          "R@1": 25.0,
+          "R@5": 87.5,
+          "R@10": 87.5
+        },
+        "top1_improved": 1,
+        "top1_degraded": 1,
+        "query_fallbacks": 1,
+        "target_in_candidates": 7
+      }
+    },
+    "scoring": "0.2 * linear original-rank prior + 0.8 * semantic score; any invalid/all-unknown candidate makes the whole query fall back to original order",
+    "only_complete_queries": true,
+    "rows": [
+      {
+        "query_id": 928,
+        "reference_image": "3564158884_899c5676e2_o.jpg",
+        "relative_caption": "Withdraw the right giraffe",
+        "target_image": "3564158884_899c5676e2_o_edit_2.jpg",
+        "condition_type": "remove",
+        "composition_type": "left_right",
+        "query_fallback": false,
+        "base_rank": 2,
+        "target_rank": 2,
+        "top_k": [
+          {
+            "image": "3564158884_899c5676e2_o_edit_7.jpg",
+            "score": 0.8400000000000001,
+            "original_rank": 1,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "3564158884_899c5676e2_o_edit_2.jpg",
+            "score": 0.8177777777777779,
+            "original_rank": 2,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "3564158884_899c5676e2_o_edit_1.jpg",
+            "score": 0.7955555555555557,
+            "original_rank": 3,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "3564158884_899c5676e2_o_edit_5.jpg",
+            "score": 0.7733333333333334,
+            "original_rank": 4,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "4628372252_50b398a39e_o_edit_5.jpg",
+            "score": 0.7511111111111113,
+            "original_rank": 5,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "4628372252_50b398a39e_o_edit_7.jpg",
+            "score": 0.728888888888889,
+            "original_rank": 6,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "4628372252_50b398a39e_o.jpg",
+            "score": 0.7066666666666668,
+            "original_rank": 7,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "4628372252_50b398a39e_o_edit_6.jpg",
+            "score": 0.6844444444444445,
+            "original_rank": 8,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "8645814897_7cc0e4445c_o_edit_4.jpg",
+            "score": 0.6622222222222224,
+            "original_rank": 9,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "8645814897_7cc0e4445c_o_edit_5.jpg",
+            "score": 0.6400000000000001,
+            "original_rank": 10,
+            "semantic_score": 0.8
+          }
+        ]
+      },
+      {
+        "query_id": 1279,
+        "reference_image": "6372707471_23fe613331_o_edit_3.jpg",
+        "relative_caption": "Append a person who is in a defensive stance",
+        "target_image": "6372707471_23fe613331_o_edit_1.jpg",
+        "condition_type": "add",
+        "composition_type": "action",
+        "query_fallback": false,
+        "base_rank": 6,
+        "target_rank": 9,
+        "top_k": [
+          {
+            "image": "6372707471_23fe613331_o_edit_6.jpg",
+            "score": 1.0,
+            "original_rank": 1,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "6372707471_23fe613331_o_edit_2.jpg",
+            "score": 0.9777777777777779,
+            "original_rank": 2,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "6372707471_23fe613331_o_edit_5.jpg",
+            "score": 0.9555555555555556,
+            "original_rank": 3,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "6372707471_23fe613331_o.jpg",
+            "score": 0.9333333333333333,
+            "original_rank": 4,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "6372707471_23fe613331_o_edit_7.jpg",
+            "score": 0.9111111111111112,
+            "original_rank": 5,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "6372707471_23fe613331_o_edit_4.jpg",
+            "score": 0.8666666666666667,
+            "original_rank": 7,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "6330335146_f6f4b6ddec_o.jpg",
+            "score": 0.8444444444444444,
+            "original_rank": 8,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "6330335146_f6f4b6ddec_o_edit_7.jpg",
+            "score": 0.8,
+            "original_rank": 10,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "6372707471_23fe613331_o_edit_1.jpg",
+            "score": 0.728888888888889,
+            "original_rank": 6,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "8300262512_82d8dbb8b1_o_edit_1.jpg",
+            "score": 0.6622222222222224,
+            "original_rank": 9,
+            "semantic_score": 0.8
+          }
+        ]
+      },
+      {
+        "query_id": 1387,
+        "reference_image": "5497433341_8320f65620_o.jpg",
+        "relative_caption": "Modify a washing machine into a refrigerator",
+        "target_image": "5497433341_8320f65620_o_edit_5.jpg",
+        "condition_type": "replace",
+        "composition_type": "naive_object",
+        "query_fallback": false,
+        "base_rank": 5,
+        "target_rank": 2,
+        "top_k": [
+          {
+            "image": "5497433341_8320f65620_o_edit_4.jpg",
+            "score": 1.0,
+            "original_rank": 1,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "5497433341_8320f65620_o_edit_5.jpg",
+            "score": 0.7511111111111113,
+            "original_rank": 5,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "5497433341_8320f65620_o_edit_1.jpg",
+            "score": 0.6577777777777778,
+            "original_rank": 2,
+            "semantic_score": 0.6
+          },
+          {
+            "image": "5497433341_8320f65620_o_edit_6.jpg",
+            "score": 0.6355555555555555,
+            "original_rank": 3,
+            "semantic_score": 0.6
+          },
+          {
+            "image": "5497433341_8320f65620_o_edit_7.jpg",
+            "score": 0.6133333333333333,
+            "original_rank": 4,
+            "semantic_score": 0.6
+          },
+          {
+            "image": "4471217462_08a17391f1_o_edit_3.jpg",
+            "score": 0.5688888888888889,
+            "original_rank": 6,
+            "semantic_score": 0.6
+          },
+          {
+            "image": "5497433341_8320f65620_o_edit_3.jpg",
+            "score": 0.5022222222222222,
+            "original_rank": 9,
+            "semantic_score": 0.6
+          },
+          {
+            "image": "5497433341_8320f65620_o_edit_2.jpg",
+            "score": 0.48,
+            "original_rank": 10,
+            "semantic_score": 0.6
+          },
+          {
+            "image": "15202858944_9d55d0e453_o_edit_3.jpg",
+            "score": 0.3866666666666667,
+            "original_rank": 7,
+            "semantic_score": 0.4
+          },
+          {
+            "image": "4530783457_c61d6daf27_o_edit_3.jpg",
+            "score": 0.3644444444444445,
+            "original_rank": 8,
+            "semantic_score": 0.4
+          }
+        ]
+      },
+      {
+        "query_id": 225,
+        "reference_image": "7956369104_bcf31a77d5_o.jpg",
+        "relative_caption": "Detach the larger bear",
+        "target_image": "7956369104_bcf31a77d5_o_edit_1.jpg",
+        "condition_type": "remove",
+        "composition_type": "size",
+        "query_fallback": false,
+        "base_rank": 8,
+        "target_rank": 8,
+        "top_k": [
+          {
+            "image": "7956369104_bcf31a77d5_o_edit_6.jpg",
+            "score": 0.8400000000000001,
+            "original_rank": 1,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "7956369104_bcf31a77d5_o_edit_5.jpg",
+            "score": 0.8177777777777779,
+            "original_rank": 2,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "7956369104_bcf31a77d5_o_edit_7.jpg",
+            "score": 0.7955555555555557,
+            "original_rank": 3,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "7956369104_bcf31a77d5_o_edit_2.jpg",
+            "score": 0.7733333333333334,
+            "original_rank": 4,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "7956369104_bcf31a77d5_o_edit_4.jpg",
+            "score": 0.7511111111111113,
+            "original_rank": 5,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "5830439873_b1fb00506f_o_edit_1.jpg",
+            "score": 0.728888888888889,
+            "original_rank": 6,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "2574577105_a7558f9905_o_edit_4.jpg",
+            "score": 0.7066666666666668,
+            "original_rank": 7,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "7956369104_bcf31a77d5_o_edit_1.jpg",
+            "score": 0.6844444444444445,
+            "original_rank": 8,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "5830439873_b1fb00506f_o.jpg",
+            "score": 0.6622222222222224,
+            "original_rank": 9,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "5830439873_b1fb00506f_o_edit_6.jpg",
+            "score": 0.6400000000000001,
+            "original_rank": 10,
+            "semantic_score": 0.8
+          }
+        ]
+      },
+      {
+        "query_id": 1040,
+        "reference_image": "2066042092_26a78de4e9_o_edit_3.jpg",
+        "relative_caption": "With a dog in the left side of the image",
+        "target_image": "2066042092_26a78de4e9_o_edit_2.jpg",
+        "condition_type": "add",
+        "composition_type": "left_right",
+        "query_fallback": false,
+        "base_rank": 2,
+        "target_rank": 2,
+        "top_k": [
+          {
+            "image": "2066042092_26a78de4e9_o_edit_1.jpg",
+            "score": 1.0,
+            "original_rank": 1,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "2066042092_26a78de4e9_o_edit_2.jpg",
+            "score": 0.9777777777777779,
+            "original_rank": 2,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "2066042092_26a78de4e9_o.jpg",
+            "score": 0.9555555555555556,
+            "original_rank": 3,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "2066042092_26a78de4e9_o_edit_7.jpg",
+            "score": 0.9333333333333333,
+            "original_rank": 4,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "2066042092_26a78de4e9_o_edit_5.jpg",
+            "score": 0.9111111111111112,
+            "original_rank": 5,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "2066042092_26a78de4e9_o_edit_4.jpg",
+            "score": 0.888888888888889,
+            "original_rank": 6,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "3798167191_6939c5d733_o_edit_3.jpg",
+            "score": 0.8666666666666667,
+            "original_rank": 7,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "17257084598_5746730698_o_edit_1.jpg",
+            "score": 0.8444444444444444,
+            "original_rank": 8,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "17257084598_5746730698_o.jpg",
+            "score": 0.8222222222222223,
+            "original_rank": 9,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "3633202099_ec23d3db0d_o_edit_3.jpg",
+            "score": 0.8,
+            "original_rank": 10,
+            "semantic_score": 1.0
+          }
+        ]
+      },
+      {
+        "query_id": 1308,
+        "reference_image": "5527903591_dbb0129244_o.jpg",
+        "relative_caption": "Adjust the larger animal to a bear",
+        "target_image": "5527903591_dbb0129244_o_edit_4.jpg",
+        "condition_type": "replace",
+        "composition_type": "size",
+        "query_fallback": false,
+        "base_rank": 2,
+        "target_rank": 3,
+        "top_k": [
+          {
+            "image": "5527903591_dbb0129244_o_edit_5.jpg",
+            "score": 1.0,
+            "original_rank": 1,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "5527903591_dbb0129244_o_edit_6.jpg",
+            "score": 0.8666666666666667,
+            "original_rank": 7,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "5527903591_dbb0129244_o_edit_4.jpg",
+            "score": 0.8177777777777779,
+            "original_rank": 2,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "5830439873_b1fb00506f_o_edit_1.jpg",
+            "score": 0.8,
+            "original_rank": 10,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "4944747240_34a7715704_o_edit_6.jpg",
+            "score": 0.7733333333333334,
+            "original_rank": 4,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "4944747240_34a7715704_o_edit_7.jpg",
+            "score": 0.7511111111111113,
+            "original_rank": 5,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "4944747240_34a7715704_o.jpg",
+            "score": 0.728888888888889,
+            "original_rank": 6,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "2574577105_a7558f9905_o_edit_4.jpg",
+            "score": 0.6355555555555555,
+            "original_rank": 3,
+            "semantic_score": 0.6
+          },
+          {
+            "image": "602661399_e744115741_o_edit_4.jpg",
+            "score": 0.5244444444444444,
+            "original_rank": 8,
+            "semantic_score": 0.6
+          },
+          {
+            "image": "602661399_e744115741_o_edit_6.jpg",
+            "score": 0.5022222222222222,
+            "original_rank": 9,
+            "semantic_score": 0.6
+          }
+        ]
+      },
+      {
+        "query_id": 382,
+        "reference_image": "526345171_abc4b7f11f_o.jpg",
+        "relative_caption": "Withdraw the smaller one",
+        "target_image": "526345171_abc4b7f11f_o_edit_2.jpg",
+        "condition_type": "remove",
+        "composition_type": "size",
+        "query_fallback": false,
+        "base_rank": 18,
+        "target_rank": 18,
+        "top_k": [
+          {
+            "image": "526345171_abc4b7f11f_o_edit_4.jpg",
+            "score": 0.6799999999999999,
+            "original_rank": 1,
+            "semantic_score": 0.6
+          },
+          {
+            "image": "526345171_abc4b7f11f_o_edit_7.jpg",
+            "score": 0.6577777777777778,
+            "original_rank": 2,
+            "semantic_score": 0.6
+          },
+          {
+            "image": "526345171_abc4b7f11f_o_edit_5.jpg",
+            "score": 0.6355555555555555,
+            "original_rank": 3,
+            "semantic_score": 0.6
+          },
+          {
+            "image": "5527903591_dbb0129244_o_edit_4.jpg",
+            "score": 0.6133333333333333,
+            "original_rank": 4,
+            "semantic_score": 0.6
+          },
+          {
+            "image": "526345171_abc4b7f11f_o_edit_6.jpg",
+            "score": 0.5911111111111111,
+            "original_rank": 5,
+            "semantic_score": 0.6
+          },
+          {
+            "image": "5527903591_dbb0129244_o.jpg",
+            "score": 0.5688888888888889,
+            "original_rank": 6,
+            "semantic_score": 0.6
+          },
+          {
+            "image": "526345171_abc4b7f11f_o_edit_1.jpg",
+            "score": 0.5466666666666666,
+            "original_rank": 7,
+            "semantic_score": 0.6
+          },
+          {
+            "image": "4967513438_8e460f6633_o.jpg",
+            "score": 0.5244444444444444,
+            "original_rank": 8,
+            "semantic_score": 0.6
+          },
+          {
+            "image": "5527903591_dbb0129244_o_edit_5.jpg",
+            "score": 0.5022222222222222,
+            "original_rank": 9,
+            "semantic_score": 0.6
+          },
+          {
+            "image": "2574577105_a7558f9905_o_edit_4.jpg",
+            "score": 0.48,
+            "original_rank": 10,
+            "semantic_score": 0.6
+          }
+        ]
+      },
+      {
+        "query_id": 367,
+        "reference_image": "5497433341_8320f65620_o.jpg",
+        "relative_caption": "Supplement a refrigerator",
+        "target_image": "5497433341_8320f65620_o_edit_6.jpg",
+        "condition_type": "add",
+        "composition_type": "naive_object",
+        "query_fallback": false,
+        "base_rank": 4,
+        "target_rank": 3,
+        "top_k": [
+          {
+            "image": "5497433341_8320f65620_o_edit_5.jpg",
+            "score": 1.0,
+            "original_rank": 1,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "5497433341_8320f65620_o_edit_1.jpg",
+            "score": 0.9555555555555556,
+            "original_rank": 3,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "5497433341_8320f65620_o_edit_6.jpg",
+            "score": 0.9333333333333333,
+            "original_rank": 4,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "5497433341_8320f65620_o_edit_3.jpg",
+            "score": 0.9111111111111112,
+            "original_rank": 5,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "5497433341_8320f65620_o_edit_7.jpg",
+            "score": 0.888888888888889,
+            "original_rank": 6,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "5497433341_8320f65620_o_edit_2.jpg",
+            "score": 0.8666666666666667,
+            "original_rank": 7,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "4471217462_08a17391f1_o_edit_3.jpg",
+            "score": 0.8444444444444444,
+            "original_rank": 8,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "5497433341_8320f65620_o_edit_4.jpg",
+            "score": 0.8177777777777779,
+            "original_rank": 2,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "21049166654_04425e8a22_o.jpg",
+            "score": 0.6622222222222224,
+            "original_rank": 9,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "16107026269_c339a55760_o_edit_3.jpg",
+            "score": 0.6400000000000001,
+            "original_rank": 10,
+            "semantic_score": 0.8
+          }
+        ]
+      },
+      {
+        "query_id": 1599,
+        "reference_image": "7441147580_09b1d27ba5_o.jpg",
+        "relative_caption": "Reassign the larger one to a trumpet",
+        "target_image": "7441147580_09b1d27ba5_o_edit_4.jpg",
+        "condition_type": "replace",
+        "composition_type": "size",
+        "query_fallback": false,
+        "base_rank": 2,
+        "target_rank": 1,
+        "top_k": [
+          {
+            "image": "7441147580_09b1d27ba5_o_edit_4.jpg",
+            "score": 0.8177777777777779,
+            "original_rank": 2,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "7441147580_09b1d27ba5_o_edit_1.jpg",
+            "score": 0.7733333333333334,
+            "original_rank": 4,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "7441147580_09b1d27ba5_o_edit_5.jpg",
+            "score": 0.6799999999999999,
+            "original_rank": 1,
+            "semantic_score": 0.6
+          },
+          {
+            "image": "7441147580_09b1d27ba5_o_edit_6.jpg",
+            "score": 0.6355555555555555,
+            "original_rank": 3,
+            "semantic_score": 0.6
+          },
+          {
+            "image": "7441147580_09b1d27ba5_o_edit_7.jpg",
+            "score": 0.5911111111111111,
+            "original_rank": 5,
+            "semantic_score": 0.6
+          },
+          {
+            "image": "7441147580_09b1d27ba5_o_edit_2.jpg",
+            "score": 0.5688888888888889,
+            "original_rank": 6,
+            "semantic_score": 0.6
+          },
+          {
+            "image": "16201335060_473511d8bd_o.jpg",
+            "score": 0.5466666666666666,
+            "original_rank": 7,
+            "semantic_score": 0.6
+          },
+          {
+            "image": "16201335060_473511d8bd_o_edit_2.jpg",
+            "score": 0.5244444444444444,
+            "original_rank": 8,
+            "semantic_score": 0.6
+          },
+          {
+            "image": "521907607_acea1d92ca_o_edit_3.jpg",
+            "score": 0.4222222222222222,
+            "original_rank": 9,
+            "semantic_score": 0.5
+          },
+          {
+            "image": "1435886653_b9e31561db_o_edit_3.jpg",
+            "score": 0.32000000000000006,
+            "original_rank": 10,
+            "semantic_score": 0.4
+          }
+        ]
+      },
+      {
+        "query_id": 31,
+        "reference_image": "14166011059_7deb267c19_o.jpg",
+        "relative_caption": "Remove the flower.",
+        "target_image": "14166011059_7deb267c19_o_edit_1.jpg",
+        "condition_type": "remove",
+        "composition_type": "naive_object",
+        "query_fallback": false,
+        "base_rank": 7,
+        "target_rank": 4,
+        "top_k": [
+          {
+            "image": "14166011059_7deb267c19_o_edit_5.jpg",
+            "score": 0.9555555555555556,
+            "original_rank": 3,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "14166011059_7deb267c19_o_edit_4.jpg",
+            "score": 0.9111111111111112,
+            "original_rank": 5,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "8716133488_9238ed098a_o_edit_2.jpg",
+            "score": 0.888888888888889,
+            "original_rank": 6,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "14166011059_7deb267c19_o_edit_1.jpg",
+            "score": 0.8666666666666667,
+            "original_rank": 7,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "8716133488_9238ed098a_o_edit_5.jpg",
+            "score": 0.8444444444444444,
+            "original_rank": 8,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "14166011059_7deb267c19_o_edit_6.jpg",
+            "score": 0.8400000000000001,
+            "original_rank": 1,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "14166011059_7deb267c19_o_edit_3.jpg",
+            "score": 0.8222222222222223,
+            "original_rank": 9,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "14166011059_7deb267c19_o_edit_2.jpg",
+            "score": 0.8177777777777779,
+            "original_rank": 2,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "14166011059_7deb267c19_o_edit_7.jpg",
+            "score": 0.7733333333333334,
+            "original_rank": 4,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "11671154134_dc6583db07_o_edit_1.jpg",
+            "score": 0.6400000000000001,
+            "original_rank": 10,
+            "semantic_score": 0.8
+          }
+        ]
+      },
+      {
+        "query_id": 1412,
+        "reference_image": "4857389063_5ea27080bd_o_edit_8.jpg",
+        "relative_caption": "Enclose a orange dice",
+        "target_image": "4857389063_5ea27080bd_o_edit_1.jpg",
+        "condition_type": "add",
+        "composition_type": "color",
+        "query_fallback": false,
+        "base_rank": 3,
+        "target_rank": 1,
+        "top_k": [
+          {
+            "image": "4857389063_5ea27080bd_o_edit_1.jpg",
+            "score": 0.9555555555555556,
+            "original_rank": 3,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "4857389063_5ea27080bd_o.jpg",
+            "score": 0.9333333333333333,
+            "original_rank": 4,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "4857389063_5ea27080bd_o_edit_4.jpg",
+            "score": 0.888888888888889,
+            "original_rank": 6,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "4857389063_5ea27080bd_o_edit_10.jpg",
+            "score": 0.8400000000000001,
+            "original_rank": 1,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "4857389063_5ea27080bd_o_edit_3.jpg",
+            "score": 0.8177777777777779,
+            "original_rank": 2,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "4857389063_5ea27080bd_o_edit_7.jpg",
+            "score": 0.6844444444444445,
+            "original_rank": 8,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "4857389063_5ea27080bd_o_edit_6.jpg",
+            "score": 0.6622222222222224,
+            "original_rank": 9,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "4857389063_5ea27080bd_o_edit_9.jpg",
+            "score": 0.5911111111111111,
+            "original_rank": 5,
+            "semantic_score": 0.6
+          },
+          {
+            "image": "4857389063_5ea27080bd_o_edit_2.jpg",
+            "score": 0.5466666666666666,
+            "original_rank": 7,
+            "semantic_score": 0.6
+          },
+          {
+            "image": "5070013914_3ab4b05dd4_o_edit_2.jpg",
+            "score": 0.32000000000000006,
+            "original_rank": 10,
+            "semantic_score": 0.4
+          }
+        ]
+      },
+      {
+        "query_id": 869,
+        "reference_image": "6372707471_23fe613331_o.jpg",
+        "relative_caption": "Swap the person who is in a defensive stance for a gorilla",
+        "target_image": "6372707471_23fe613331_o_edit_5.jpg",
+        "condition_type": "replace",
+        "composition_type": "action",
+        "query_fallback": false,
+        "base_rank": 1,
+        "target_rank": 2,
+        "top_k": [
+          {
+            "image": "6372707471_23fe613331_o_edit_2.jpg",
+            "score": 0.8666666666666667,
+            "original_rank": 7,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "6372707471_23fe613331_o_edit_5.jpg",
+            "score": 0.8400000000000001,
+            "original_rank": 1,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "6372707471_23fe613331_o_edit_4.jpg",
+            "score": 0.8177777777777779,
+            "original_rank": 2,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "6372707471_23fe613331_o_edit_6.jpg",
+            "score": 0.7955555555555557,
+            "original_rank": 3,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "6372707471_23fe613331_o_edit_7.jpg",
+            "score": 0.7733333333333334,
+            "original_rank": 4,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "6372707471_23fe613331_o_edit_1.jpg",
+            "score": 0.7511111111111113,
+            "original_rank": 5,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "6372707471_23fe613331_o_edit_3.jpg",
+            "score": 0.728888888888889,
+            "original_rank": 6,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "3564158884_899c5676e2_o_edit_4.jpg",
+            "score": 0.5244444444444444,
+            "original_rank": 8,
+            "semantic_score": 0.6
+          },
+          {
+            "image": "602661399_e744115741_o_edit_4.jpg",
+            "score": 0.5022222222222222,
+            "original_rank": 9,
+            "semantic_score": 0.6
+          },
+          {
+            "image": "4105506924_9ae4758416_o_edit_6.jpg",
+            "score": 0.48,
+            "original_rank": 10,
+            "semantic_score": 0.6
+          }
+        ]
+      },
+      {
+        "query_id": 1158,
+        "reference_image": "521907607_acea1d92ca_o.jpg",
+        "relative_caption": "Remove a right one",
+        "target_image": "521907607_acea1d92ca_o_edit_2.jpg",
+        "condition_type": "remove",
+        "composition_type": "left_right",
+        "query_fallback": false,
+        "base_rank": 2,
+        "target_rank": 1,
+        "top_k": [
+          {
+            "image": "521907607_acea1d92ca_o_edit_2.jpg",
+            "score": 0.9777777777777779,
+            "original_rank": 2,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "521907607_acea1d92ca_o_edit_7.jpg",
+            "score": 0.8400000000000001,
+            "original_rank": 1,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "521907607_acea1d92ca_o_edit_1.jpg",
+            "score": 0.7955555555555557,
+            "original_rank": 3,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "521907607_acea1d92ca_o_edit_6.jpg",
+            "score": 0.7733333333333334,
+            "original_rank": 4,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "521907607_acea1d92ca_o_edit_4.jpg",
+            "score": 0.7511111111111113,
+            "original_rank": 5,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "521907607_acea1d92ca_o_edit_5.jpg",
+            "score": 0.728888888888889,
+            "original_rank": 6,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "5278697924_7565672823_o_edit_2.jpg",
+            "score": 0.7066666666666668,
+            "original_rank": 7,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "9845074334_90826fb4e2_o_edit_3.jpg",
+            "score": 0.6844444444444445,
+            "original_rank": 8,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "3467338552_58dc427cd4_o_edit_9.jpg",
+            "score": 0.6622222222222224,
+            "original_rank": 9,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "5278697924_7565672823_o.jpg",
+            "score": 0.6400000000000001,
+            "original_rank": 10,
+            "semantic_score": 0.8
+          }
+        ]
+      },
+      {
+        "query_id": 1207,
+        "reference_image": "17344237212_53e0d25da6_o_edit_3.jpg",
+        "relative_caption": "Add a black bird",
+        "target_image": "17344237212_53e0d25da6_o_edit_2.jpg",
+        "condition_type": "add",
+        "composition_type": "color",
+        "query_fallback": false,
+        "base_rank": 44,
+        "target_rank": 44,
+        "top_k": [
+          {
+            "image": "17344237212_53e0d25da6_o_edit_1.jpg",
+            "score": 1.0,
+            "original_rank": 1,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "17344237212_53e0d25da6_o_edit_4.jpg",
+            "score": 0.8,
+            "original_rank": 10,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "13377224523_8c2b3ba80d_o_edit_4.jpg",
+            "score": 0.6133333333333333,
+            "original_rank": 4,
+            "semantic_score": 0.6
+          },
+          {
+            "image": "342019265_7b916a35d1_o_edit_5.jpg",
+            "score": 0.5911111111111111,
+            "original_rank": 5,
+            "semantic_score": 0.6
+          },
+          {
+            "image": "342019265_7b916a35d1_o_edit_6.jpg",
+            "score": 0.5688888888888889,
+            "original_rank": 6,
+            "semantic_score": 0.6
+          },
+          {
+            "image": "6860873069_7b217768e2_o_edit_5.jpg",
+            "score": 0.5466666666666666,
+            "original_rank": 7,
+            "semantic_score": 0.6
+          },
+          {
+            "image": "342019265_7b916a35d1_o_edit_2.jpg",
+            "score": 0.5244444444444444,
+            "original_rank": 8,
+            "semantic_score": 0.6
+          },
+          {
+            "image": "6860873069_7b217768e2_o_edit_4.jpg",
+            "score": 0.4977777777777779,
+            "original_rank": 2,
+            "semantic_score": 0.4
+          },
+          {
+            "image": "3633202099_ec23d3db0d_o_edit_3.jpg",
+            "score": 0.34222222222222226,
+            "original_rank": 9,
+            "semantic_score": 0.4
+          },
+          {
+            "image": "4714887021_9f3da53271_o_edit_8.jpg",
+            "score": 0.3155555555555556,
+            "original_rank": 3,
+            "semantic_score": 0.2
+          }
+        ]
+      },
+      {
+        "query_id": 1386,
+        "reference_image": "16107026269_c339a55760_o.jpg",
+        "relative_caption": "Reassign the longer object to a ladder",
+        "target_image": "16107026269_c339a55760_o_edit_4.jpg",
+        "condition_type": "replace",
+        "composition_type": "size",
+        "query_fallback": false,
+        "base_rank": 2,
+        "target_rank": 2,
+        "top_k": [
+          {
+            "image": "16107026269_c339a55760_o_edit_6.jpg",
+            "score": 0.7333333333333334,
+            "original_rank": 1,
+            "semantic_score": 0.6666666666666666
+          },
+          {
+            "image": "16107026269_c339a55760_o_edit_4.jpg",
+            "score": 0.7111111111111111,
+            "original_rank": 2,
+            "semantic_score": 0.6666666666666666
+          },
+          {
+            "image": "20999566789_c19917e1e5_o_edit_6.jpg",
+            "score": 0.7111111111111111,
+            "original_rank": 8,
+            "semantic_score": 0.8333333333333334
+          },
+          {
+            "image": "16107026269_c339a55760_o_edit_1.jpg",
+            "score": 0.6666666666666666,
+            "original_rank": 4,
+            "semantic_score": 0.6666666666666666
+          },
+          {
+            "image": "16107026269_c339a55760_o_edit_7.jpg",
+            "score": 0.6444444444444445,
+            "original_rank": 5,
+            "semantic_score": 0.6666666666666666
+          },
+          {
+            "image": "20999566789_c19917e1e5_o_edit_7.jpg",
+            "score": 0.6222222222222222,
+            "original_rank": 6,
+            "semantic_score": 0.6666666666666666
+          },
+          {
+            "image": "20999566789_c19917e1e5_o.jpg",
+            "score": 0.6,
+            "original_rank": 7,
+            "semantic_score": 0.6666666666666666
+          },
+          {
+            "image": "16107026269_c339a55760_o_edit_5.jpg",
+            "score": 0.5555555555555556,
+            "original_rank": 3,
+            "semantic_score": 0.5
+          },
+          {
+            "image": "16107026269_c339a55760_o_edit_2.jpg",
+            "score": 0.5555555555555556,
+            "original_rank": 9,
+            "semantic_score": 0.6666666666666666
+          },
+          {
+            "image": "20999566789_c19917e1e5_o_edit_2.jpg",
+            "score": 0.5333333333333333,
+            "original_rank": 10,
+            "semantic_score": 0.6666666666666666
+          }
+        ]
+      },
+      {
+        "query_id": 1844,
+        "reference_image": "3350144292_acb1c75ea0_o.jpg",
+        "relative_caption": "Omit the farther one",
+        "target_image": "3350144292_acb1c75ea0_o_edit_2.jpg",
+        "condition_type": "remove",
+        "composition_type": "spatial_reasoning",
+        "query_fallback": false,
+        "base_rank": 1,
+        "target_rank": 1,
+        "top_k": [
+          {
+            "image": "3350144292_acb1c75ea0_o_edit_2.jpg",
+            "score": 0.8400000000000001,
+            "original_rank": 1,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "3350144292_acb1c75ea0_o_edit_7.jpg",
+            "score": 0.8177777777777779,
+            "original_rank": 2,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "3350144292_acb1c75ea0_o_edit_1.jpg",
+            "score": 0.7955555555555557,
+            "original_rank": 3,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "3369802942_173d66c4ff_o_edit_3.jpg",
+            "score": 0.7733333333333334,
+            "original_rank": 4,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "3350144292_acb1c75ea0_o_edit_6.jpg",
+            "score": 0.7511111111111113,
+            "original_rank": 5,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "3350144292_acb1c75ea0_o_edit_3.jpg",
+            "score": 0.728888888888889,
+            "original_rank": 6,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "3350144292_acb1c75ea0_o_edit_5.jpg",
+            "score": 0.7066666666666668,
+            "original_rank": 7,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "3369802942_173d66c4ff_o_edit_2.jpg",
+            "score": 0.6844444444444445,
+            "original_rank": 8,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "5604175375_1745e96f25_o_edit_1.jpg",
+            "score": 0.6622222222222224,
+            "original_rank": 9,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "5604175375_1745e96f25_o_edit_3.jpg",
+            "score": 0.6400000000000001,
+            "original_rank": 10,
+            "semantic_score": 0.8
+          }
+        ]
+      },
+      {
+        "query_id": 1555,
+        "reference_image": "1018881953_a1ea1a97fb_o_edit_3.jpg",
+        "relative_caption": "Include the person that is standing on the concrete bench and holding a skateboard vertically in his hands.",
+        "target_image": "1018881953_a1ea1a97fb_o_edit_1.jpg",
+        "condition_type": "add",
+        "composition_type": "action",
+        "query_fallback": false,
+        "base_rank": 1,
+        "target_rank": 1,
+        "top_k": [
+          {
+            "image": "1018881953_a1ea1a97fb_o_edit_1.jpg",
+            "score": 0.7333333333333334,
+            "original_rank": 1,
+            "semantic_score": 0.6666666666666666
+          },
+          {
+            "image": "1018881953_a1ea1a97fb_o_edit_5.jpg",
+            "score": 0.7111111111111111,
+            "original_rank": 2,
+            "semantic_score": 0.6666666666666666
+          },
+          {
+            "image": "1018881953_a1ea1a97fb_o_edit_7.jpg",
+            "score": 0.6888888888888889,
+            "original_rank": 3,
+            "semantic_score": 0.6666666666666666
+          },
+          {
+            "image": "1018881953_a1ea1a97fb_o.jpg",
+            "score": 0.6666666666666666,
+            "original_rank": 4,
+            "semantic_score": 0.6666666666666666
+          },
+          {
+            "image": "1018881953_a1ea1a97fb_o_edit_6.jpg",
+            "score": 0.6444444444444445,
+            "original_rank": 5,
+            "semantic_score": 0.6666666666666666
+          },
+          {
+            "image": "1018881953_a1ea1a97fb_o_edit_2.jpg",
+            "score": 0.6222222222222222,
+            "original_rank": 6,
+            "semantic_score": 0.6666666666666666
+          },
+          {
+            "image": "1018881953_a1ea1a97fb_o_edit_4.jpg",
+            "score": 0.6,
+            "original_rank": 7,
+            "semantic_score": 0.6666666666666666
+          },
+          {
+            "image": "2462285958_f2e4222296_o_edit_3.jpg",
+            "score": 0.5777777777777777,
+            "original_rank": 8,
+            "semantic_score": 0.6666666666666666
+          },
+          {
+            "image": "2462285958_f2e4222296_o_edit_1.jpg",
+            "score": 0.5555555555555556,
+            "original_rank": 9,
+            "semantic_score": 0.6666666666666666
+          },
+          {
+            "image": "478698978_4dfd889dee_o_edit_3.jpg",
+            "score": 0.5333333333333333,
+            "original_rank": 10,
+            "semantic_score": 0.6666666666666666
+          }
+        ]
+      },
+      {
+        "query_id": 772,
+        "reference_image": "4674549826_7f88c417d6_o.jpg",
+        "relative_caption": "Modify the person that is ahead of the other one into a car",
+        "target_image": "4674549826_7f88c417d6_o_edit_4.jpg",
+        "condition_type": "replace",
+        "composition_type": "spatial_reasoning",
+        "query_fallback": false,
+        "base_rank": 203,
+        "target_rank": 203,
+        "top_k": [
+          {
+            "image": "4674549826_7f88c417d6_o_edit_6.jpg",
+            "score": 1.0,
+            "original_rank": 1,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "4674549826_7f88c417d6_o_edit_7.jpg",
+            "score": 0.9777777777777779,
+            "original_rank": 2,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "4674549826_7f88c417d6_o_edit_2.jpg",
+            "score": 0.9555555555555556,
+            "original_rank": 3,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "4674549826_7f88c417d6_o_edit_5.jpg",
+            "score": 0.9333333333333333,
+            "original_rank": 4,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "4674549826_7f88c417d6_o_edit_1.jpg",
+            "score": 0.9111111111111112,
+            "original_rank": 5,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "4674549826_7f88c417d6_o_edit_3.jpg",
+            "score": 0.888888888888889,
+            "original_rank": 6,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "15982003555_778e5124b6_o_edit_1.jpg",
+            "score": 0.8666666666666667,
+            "original_rank": 7,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "5037953551_3dc5a9b244_o.jpg",
+            "score": 0.8444444444444444,
+            "original_rank": 8,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "5037953551_3dc5a9b244_o_edit_6.jpg",
+            "score": 0.8222222222222223,
+            "original_rank": 9,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "5037953551_3dc5a9b244_o_edit_7.jpg",
+            "score": 0.8,
+            "original_rank": 10,
+            "semantic_score": 1.0
+          }
+        ]
+      },
+      {
+        "query_id": 1461,
+        "reference_image": "2805921670_3464e9a8bb_o.jpg",
+        "relative_caption": "Erase the red one",
+        "target_image": "2805921670_3464e9a8bb_o_edit_1.jpg",
+        "condition_type": "remove",
+        "composition_type": "color",
+        "query_fallback": false,
+        "base_rank": 5,
+        "target_rank": 3,
+        "top_k": [
+          {
+            "image": "2805921670_3464e9a8bb_o_edit_5.jpg",
+            "score": 0.8177777777777779,
+            "original_rank": 2,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "2805921670_3464e9a8bb_o_edit_2.jpg",
+            "score": 0.7733333333333334,
+            "original_rank": 4,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "2805921670_3464e9a8bb_o_edit_1.jpg",
+            "score": 0.7511111111111113,
+            "original_rank": 5,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "11285673_cb5e242171_o_edit_4.jpg",
+            "score": 0.728888888888889,
+            "original_rank": 6,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "11285673_cb5e242171_o_edit_2.jpg",
+            "score": 0.7066666666666668,
+            "original_rank": 7,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "11285673_cb5e242171_o_edit_5.jpg",
+            "score": 0.6844444444444445,
+            "original_rank": 8,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "1795867315_f1b4f239f8_o_edit_2.jpg",
+            "score": 0.6622222222222224,
+            "original_rank": 9,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "1795867315_f1b4f239f8_o_edit_1.jpg",
+            "score": 0.6400000000000001,
+            "original_rank": 10,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "2805921670_3464e9a8bb_o_edit_4.jpg",
+            "score": 0.6355555555555555,
+            "original_rank": 3,
+            "semantic_score": 0.6
+          },
+          {
+            "image": "2805921670_3464e9a8bb_o_edit_6.jpg",
+            "score": 0.52,
+            "original_rank": 1,
+            "semantic_score": 0.4
+          }
+        ]
+      },
+      {
+        "query_id": 1478,
+        "reference_image": "107705750_4447689a3a_o.jpg",
+        "relative_caption": "Append the portable carry-on used for holding personal items, designed to be worn on the back",
+        "target_image": "107705750_4447689a3a_o_edit_6.jpg",
+        "condition_type": "add",
+        "composition_type": "object_reasoning",
+        "query_fallback": false,
+        "base_rank": 1,
+        "target_rank": 3,
+        "top_k": [
+          {
+            "image": "7441147580_09b1d27ba5_o_edit_2.jpg",
+            "score": 0.9333333333333333,
+            "original_rank": 4,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "7441147580_09b1d27ba5_o_edit_6.jpg",
+            "score": 0.9111111111111112,
+            "original_rank": 5,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "107705750_4447689a3a_o_edit_6.jpg",
+            "score": 0.8400000000000001,
+            "original_rank": 1,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "107705750_4447689a3a_o_edit_5.jpg",
+            "score": 0.8177777777777779,
+            "original_rank": 2,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "7441147580_09b1d27ba5_o.jpg",
+            "score": 0.8,
+            "original_rank": 10,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "478698978_4dfd889dee_o_edit_1.jpg",
+            "score": 0.7955555555555557,
+            "original_rank": 3,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "107705750_4447689a3a_o_edit_4.jpg",
+            "score": 0.728888888888889,
+            "original_rank": 6,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "12215774463_6db4d55c25_o_edit_6.jpg",
+            "score": 0.7066666666666668,
+            "original_rank": 7,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "478698978_4dfd889dee_o.jpg",
+            "score": 0.6844444444444445,
+            "original_rank": 8,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "478698978_4dfd889dee_o_edit_2.jpg",
+            "score": 0.6622222222222224,
+            "original_rank": 9,
+            "semantic_score": 0.8
+          }
+        ]
+      },
+      {
+        "query_id": 1293,
+        "reference_image": "1018881953_a1ea1a97fb_o.jpg",
+        "relative_caption": "Interchange the person that is standing on the concrete bench and holding a skateboard vertically in his hands, with a person sitting",
+        "target_image": "1018881953_a1ea1a97fb_o_edit_5.jpg",
+        "condition_type": "replace",
+        "composition_type": "action",
+        "query_fallback": false,
+        "base_rank": 1,
+        "target_rank": 1,
+        "top_k": [
+          {
+            "image": "1018881953_a1ea1a97fb_o_edit_5.jpg",
+            "score": 0.6000000000000001,
+            "original_rank": 1,
+            "semantic_score": 0.5
+          },
+          {
+            "image": "1018881953_a1ea1a97fb_o_edit_1.jpg",
+            "score": 0.5777777777777778,
+            "original_rank": 2,
+            "semantic_score": 0.5
+          },
+          {
+            "image": "1018881953_a1ea1a97fb_o_edit_7.jpg",
+            "score": 0.5555555555555556,
+            "original_rank": 3,
+            "semantic_score": 0.5
+          },
+          {
+            "image": "1018881953_a1ea1a97fb_o_edit_6.jpg",
+            "score": 0.5333333333333333,
+            "original_rank": 4,
+            "semantic_score": 0.5
+          },
+          {
+            "image": "1018881953_a1ea1a97fb_o_edit_2.jpg",
+            "score": 0.5111111111111112,
+            "original_rank": 5,
+            "semantic_score": 0.5
+          },
+          {
+            "image": "1018881953_a1ea1a97fb_o_edit_3.jpg",
+            "score": 0.48888888888888893,
+            "original_rank": 6,
+            "semantic_score": 0.5
+          },
+          {
+            "image": "1018881953_a1ea1a97fb_o_edit_4.jpg",
+            "score": 0.4666666666666667,
+            "original_rank": 7,
+            "semantic_score": 0.5
+          },
+          {
+            "image": "4674549826_7f88c417d6_o_edit_3.jpg",
+            "score": 0.4444444444444445,
+            "original_rank": 8,
+            "semantic_score": 0.5
+          },
+          {
+            "image": "4674549826_7f88c417d6_o_edit_1.jpg",
+            "score": 0.4222222222222222,
+            "original_rank": 9,
+            "semantic_score": 0.5
+          },
+          {
+            "image": "2667276253_e762b7db41_o_edit_3.jpg",
+            "score": 0.4,
+            "original_rank": 10,
+            "semantic_score": 0.5
+          }
+        ]
+      },
+      {
+        "query_id": 1284,
+        "reference_image": "5497433341_8320f65620_o.jpg",
+        "relative_caption": "Eliminate a household appliance designed to clean clothes and textiles by agitating them in water with detergent",
+        "target_image": "5497433341_8320f65620_o_edit_2.jpg",
+        "condition_type": "remove",
+        "composition_type": "object_reasoning",
+        "query_fallback": false,
+        "base_rank": 10,
+        "target_rank": 10,
+        "top_k": [
+          {
+            "image": "5497433341_8320f65620_o_edit_6.jpg",
+            "score": 1.0,
+            "original_rank": 1,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "5497433341_8320f65620_o_edit_1.jpg",
+            "score": 0.9777777777777779,
+            "original_rank": 2,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "5497433341_8320f65620_o_edit_4.jpg",
+            "score": 0.9555555555555556,
+            "original_rank": 3,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "5497433341_8320f65620_o_edit_7.jpg",
+            "score": 0.9333333333333333,
+            "original_rank": 4,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "5497433341_8320f65620_o_edit_5.jpg",
+            "score": 0.9111111111111112,
+            "original_rank": 5,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "15202858944_9d55d0e453_o_edit_3.jpg",
+            "score": 0.888888888888889,
+            "original_rank": 6,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "1795867315_f1b4f239f8_o_edit_10.jpg",
+            "score": 0.8666666666666667,
+            "original_rank": 7,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "4471217462_08a17391f1_o_edit_4.jpg",
+            "score": 0.8444444444444444,
+            "original_rank": 8,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "3634015608_bf2e276710_o_edit_3.jpg",
+            "score": 0.8222222222222223,
+            "original_rank": 9,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "5497433341_8320f65620_o_edit_2.jpg",
+            "score": 0.8,
+            "original_rank": 10,
+            "semantic_score": 1.0
+          }
+        ]
+      },
+      {
+        "query_id": 1036,
+        "reference_image": "4471217462_08a17391f1_o.jpg",
+        "relative_caption": "Enclose a sink.",
+        "target_image": "4471217462_08a17391f1_o_edit_6.jpg",
+        "condition_type": "add",
+        "composition_type": "naive_object",
+        "query_fallback": false,
+        "base_rank": 4,
+        "target_rank": 10,
+        "top_k": [
+          {
+            "image": "4471217462_08a17391f1_o_edit_2.jpg",
+            "score": 0.9555555555555556,
+            "original_rank": 3,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "4471217462_08a17391f1_o_edit_7.jpg",
+            "score": 0.9111111111111112,
+            "original_rank": 5,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "4471217462_08a17391f1_o_edit_3.jpg",
+            "score": 0.888888888888889,
+            "original_rank": 6,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "4471217462_08a17391f1_o_edit_1.jpg",
+            "score": 0.8666666666666667,
+            "original_rank": 7,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "15202858944_9d55d0e453_o_edit_3.jpg",
+            "score": 0.8444444444444444,
+            "original_rank": 8,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "4471217462_08a17391f1_o_edit_5.jpg",
+            "score": 0.8400000000000001,
+            "original_rank": 1,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "2021233703_4a56a5d7ef_o_edit_3.jpg",
+            "score": 0.8222222222222223,
+            "original_rank": 9,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "4471217462_08a17391f1_o_edit_4.jpg",
+            "score": 0.8177777777777779,
+            "original_rank": 2,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "3634015608_bf2e276710_o_edit_1.jpg",
+            "score": 0.8,
+            "original_rank": 10,
+            "semantic_score": 1.0
+          },
+          {
+            "image": "4471217462_08a17391f1_o_edit_6.jpg",
+            "score": 0.7733333333333334,
+            "original_rank": 4,
+            "semantic_score": 0.8
+          }
+        ]
+      },
+      {
+        "query_id": 749,
+        "reference_image": "107705750_4447689a3a_o.jpg",
+        "relative_caption": "Displace the container used for holding and drinking liquids. with a backpack",
+        "target_image": "107705750_4447689a3a_o_edit_5.jpg",
+        "condition_type": "replace",
+        "composition_type": "object_reasoning",
+        "query_fallback": true,
+        "base_rank": 4,
+        "target_rank": 4,
+        "top_k": [
+          {
+            "image": "107705750_4447689a3a_o_edit_6.jpg",
+            "score": 1.0,
+            "original_rank": 1,
+            "semantic_score": null
+          },
+          {
+            "image": "107705750_4447689a3a_o_edit_4.jpg",
+            "score": 0.8888888888888888,
+            "original_rank": 2,
+            "semantic_score": null
+          },
+          {
+            "image": "107705750_4447689a3a_o_edit_7.jpg",
+            "score": 0.7777777777777778,
+            "original_rank": 3,
+            "semantic_score": null
+          },
+          {
+            "image": "107705750_4447689a3a_o_edit_5.jpg",
+            "score": 0.6666666666666666,
+            "original_rank": 4,
+            "semantic_score": null
+          },
+          {
+            "image": "12215774463_6db4d55c25_o_edit_2.jpg",
+            "score": 0.5555555555555556,
+            "original_rank": 5,
+            "semantic_score": null
+          },
+          {
+            "image": "1825416129_7974fbccb1_o_edit_1.jpg",
+            "score": 0.4444444444444444,
+            "original_rank": 6,
+            "semantic_score": null
+          },
+          {
+            "image": "12215774463_6db4d55c25_o_edit_6.jpg",
+            "score": 0.3333333333333333,
+            "original_rank": 7,
+            "semantic_score": null
+          },
+          {
+            "image": "12215774463_6db4d55c25_o_edit_4.jpg",
+            "score": 0.2222222222222222,
+            "original_rank": 8,
+            "semantic_score": null
+          },
+          {
+            "image": "3467338552_58dc427cd4_o_edit_11.jpg",
+            "score": 0.1111111111111111,
+            "original_rank": 9,
+            "semantic_score": null
+          },
+          {
+            "image": "12215774463_6db4d55c25_o.jpg",
+            "score": 0.0,
+            "original_rank": 10,
+            "semantic_score": null
+          }
+        ]
+      },
+      {
+        "query_id": 1377,
+        "reference_image": "4857389063_5ea27080bd_o.jpg",
+        "relative_caption": "Get rid of an orange dice",
+        "target_image": "4857389063_5ea27080bd_o_edit_2.jpg",
+        "condition_type": "remove",
+        "composition_type": "color",
+        "query_fallback": false,
+        "base_rank": 7,
+        "target_rank": 7,
+        "top_k": [
+          {
+            "image": "4857389063_5ea27080bd_o_edit_10.jpg",
+            "score": 0.8400000000000001,
+            "original_rank": 1,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "4857389063_5ea27080bd_o_edit_3.jpg",
+            "score": 0.8177777777777779,
+            "original_rank": 2,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "4857389063_5ea27080bd_o_edit_1.jpg",
+            "score": 0.7955555555555557,
+            "original_rank": 3,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "4857389063_5ea27080bd_o_edit_4.jpg",
+            "score": 0.7733333333333334,
+            "original_rank": 4,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "4857389063_5ea27080bd_o_edit_8.jpg",
+            "score": 0.7511111111111113,
+            "original_rank": 5,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "4857389063_5ea27080bd_o_edit_9.jpg",
+            "score": 0.728888888888889,
+            "original_rank": 6,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "4857389063_5ea27080bd_o_edit_2.jpg",
+            "score": 0.7066666666666668,
+            "original_rank": 7,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "4857389063_5ea27080bd_o_edit_7.jpg",
+            "score": 0.6844444444444445,
+            "original_rank": 8,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "4857389063_5ea27080bd_o_edit_6.jpg",
+            "score": 0.6622222222222224,
+            "original_rank": 9,
+            "semantic_score": 0.8
+          },
+          {
+            "image": "5070013914_3ab4b05dd4_o_edit_2.jpg",
+            "score": 0.6400000000000001,
+            "original_rank": 10,
+            "semantic_score": 0.8
+          }
+        ]
+      }
+    ]
+  }
+}

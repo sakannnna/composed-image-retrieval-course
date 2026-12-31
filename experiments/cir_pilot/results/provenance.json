@@ -1,0 +1,36 @@
+{
+  "date": "2026-10-26",
+  "files": {
+    "MACIR_dataset.zip": {
+      "bytes": 3548156459,
+      "sha256": "8f7f55cec52b10d162af6177f6762c00b8bcfc957bc2cceef4391cfc18c2cf51",
+      "source": "https://drive.google.com/file/d/1IxDgtPZ2cO3ZGgcH2hDltxJZm-w0pzDY/view"
+    },
+    "SEARLE_ViT-L14.pt": {
+      "bytes": 56652823,
+      "sha256": "0ce31fb8eecaad95cdf60287dbad2ac9f968d79b74559f11b462701ce4693b95",
+      "source": "https://github.com/miccunifi/SEARLE/releases/download/weights/SEARLE_ViT-L14.pt",
+      "hash_note": "Locally computed identifier; no author-published digest used."
+    }
+  },
+  "repository_commits": {
+    "lincir": "1dec42d118da816be2a43fd43cc0746e05f63881",
+    "macir": "50e33027a0ee1d0be1bcc7b0c170b8b88d75565a"
+  },
+  "browser_qa": {
+    "next_query_button": "passed",
+    "failure_filter": "passed",
+    "visible_images_loaded": "27/27",
+    "horizontal_overflow": false,
+    "screenshot": "results/展示/browser_preview.png"
+  },
+  "circo": {
+    "repository_commit": "ba9a9346a8840513bc5d0beccdaf6dd0f5c3c6fa",
+    "data_audit": "circo/data_audit.json",
+    "archive_sha256": "0a57aa17c76037b304e090d6e09c60e55f2f22bbc754d2f5fc692aca4093ef5c",
+    "download_sources": [
+      "https://scidata.sjtu.edu.cn/records/7rp0x-d6e31",
+      "https://s3.amazonaws.com/images.cocodataset.org/zips/unlabeled2017.zip"
+    ]
+  }
+}

@@ -1,0 +1,422 @@
+[
+  {
+    "id": "sneaker",
+    "name": "帆布运动鞋",
+    "axes": [
+      "鞋面颜色",
+      "鞋带颜色"
+    ],
+    "axis_states": [
+      [
+        "turquoise canvas upper",
+        "orange canvas upper"
+      ],
+      [
+        "thick black shoelaces",
+        "thick white shoelaces"
+      ]
+    ],
+    "instructions": [
+      [
+        "Make the shoe's canvas upper turquoise",
+        "Make the shoe's canvas upper orange"
+      ],
+      [
+        "Give the shoe black laces",
+        "Give the shoe white laces"
+      ]
+    ],
+    "layout": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "prompt": "Make a square 2 by 2 contact sheet for a computer-vision study. Exactly four separate edge-to-edge square photographs of the SAME scene from the SAME locked camera, four equal quadrant cells split at the exact horizontal and vertical midlines. Each quadrant is its own complete rectangular photo, approximately pixel-aligned background and same framing, no lines, frames, captions, letters, panel labels, dividers, margins or collage overlap. Realistic photographs. Each main object must be entirely within its own panel. Follow the specific state in each quadrant independently even if similar objects repeat. A single low-top canvas sneaker on a shoemaker's light gray bench, side-three-quarter view with all laces and the side visible, textured canvas and white sole. Keep design and orientation fixed.\nTop left: turquoise canvas upper, thick black shoelaces.\nTop right: orange canvas upper, thick black shoelaces.\nBottom left: turquoise canvas upper, thick white shoelaces.\nBottom right: orange canvas upper, thick white shoelaces."
+  },
+  {
+    "id": "pancake",
+    "name": "莓果松饼",
+    "axes": [
+      "浆果种类",
+      "黄油有无"
+    ],
+    "axis_states": [
+      [
+        "sliced strawberries on top",
+        "blueberries on top"
+      ],
+      [
+        "NO butter anywhere",
+        "one large square pat of yellow butter on top"
+      ]
+    ],
+    "instructions": [
+      [
+        "Use sliced strawberries for the berry topping",
+        "Use blueberries for the berry topping"
+      ],
+      [
+        "Leave the pancakes without butter",
+        "Add a square pat of butter to the pancakes"
+      ]
+    ],
+    "layout": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "prompt": "Make a square 2 by 2 contact sheet for a computer-vision study. Exactly four separate edge-to-edge square photographs of the SAME scene from the SAME locked camera, four equal quadrant cells split at the exact horizontal and vertical midlines. Each quadrant is its own complete rectangular photo, approximately pixel-aligned background and same framing, no lines, frames, captions, letters, panel labels, dividers, margins or collage overlap. Realistic photographs. Each main object must be entirely within its own panel. Follow the specific state in each quadrant independently even if similar objects repeat. A stack of pancakes on the same white plate, seen from above at an angle on a plain dark counter. Berries occupy the left half of the pancake top; its right half is entirely visible for the optional yellow butter pat. No syrup, other food or utensils.\nTop left: blueberries on top, NO butter anywhere.\nTop right: blueberries on top, one large square pat of yellow butter on top.\nBottom left: sliced strawberries on top, one large square pat of yellow butter on top.\nBottom right: sliced strawberries on top, NO butter anywhere."
+  },
+  {
+    "id": "mailbox",
+    "name": "美式邮箱",
+    "axes": [
+      "箱门状态",
+      "侧旗位置"
+    ],
+    "axis_states": [
+      [
+        "front door shut flush",
+        "front door swung fully down revealing the empty interior"
+      ],
+      [
+        "red side flag horizontal in the lowered position",
+        "red side flag vertical in the raised position"
+      ]
+    ],
+    "instructions": [
+      [
+        "Close the front door of the mailbox",
+        "Open the front door of the mailbox"
+      ],
+      [
+        "Lower the red mailbox flag",
+        "Raise the red mailbox flag"
+      ]
+    ],
+    "layout": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "prompt": "Make a square 2 by 2 contact sheet for a computer-vision study. Exactly four separate edge-to-edge square photographs of the SAME scene from the SAME locked camera, four equal quadrant cells split at the exact horizontal and vertical midlines. Each quadrant is its own complete rectangular photo, approximately pixel-aligned background and same framing, no lines, frames, captions, letters, panel labels, dividers, margins or collage overlap. Realistic photographs. Each main object must be entirely within its own panel. Follow the specific state in each quadrant independently even if similar objects repeat. A single navy traditional American roadside mailbox on a wooden post, in three-quarter view with BOTH the front hinged door and the red side flag in full view. Its hinged red flag can point horizontally along the side or straight up. Fixed green hedge background.\nTop left: front door shut flush, red side flag vertical in the raised position.\nTop right: front door swung fully down revealing the empty interior, red side flag horizontal in the lowered position.\nBottom left: front door swung fully down revealing the empty interior, red side flag vertical in the raised position.\nBottom right: front door shut flush, red side flag horizontal in the lowered position."
+  },
+  {
+    "id": "lighthouse",
+    "name": "海岸灯塔",
+    "axes": [
+      "塔身条纹颜色",
+      "天气"
+    ],
+    "axis_states": [
+      [
+        "broad red bands on the white lighthouse",
+        "broad black bands on the white lighthouse"
+      ],
+      [
+        "a bright clear blue sky",
+        "a heavily overcast gray daytime sky"
+      ]
+    ],
+    "instructions": [
+      [
+        "Make the colored bands on the lighthouse red",
+        "Make the colored bands on the lighthouse black"
+      ],
+      [
+        "Give the coast a clear blue sky",
+        "Give the coast an overcast gray sky"
+      ]
+    ],
+    "layout": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "prompt": "Make a square 2 by 2 contact sheet for a computer-vision study. Exactly four separate edge-to-edge square photographs of the SAME scene from the SAME locked camera, four equal quadrant cells split at the exact horizontal and vertical midlines. Each quadrant is its own complete rectangular photo, approximately pixel-aligned background and same framing, no lines, frames, captions, letters, panel labels, dividers, margins or collage overlap. Realistic photographs. Each main object must be entirely within its own panel. Follow the specific state in each quadrant independently even if similar objects repeat. The very same cylindrical lighthouse on a rocky headland in the middle of a photographic landscape, framed at medium distance. White tower with broad colored horizontal bands; fixed camera and sea, zero lettering, calm sea in both weather states.\nTop left: broad black bands on the white lighthouse, a heavily overcast gray daytime sky.\nTop right: broad red bands on the white lighthouse, a heavily overcast gray daytime sky.\nBottom left: broad black bands on the white lighthouse, a bright clear blue sky.\nBottom right: broad red bands on the white lighthouse, a bright clear blue sky."
+  },
+  {
+    "id": "sushi",
+    "name": "握寿司餐盘",
+    "axes": [
+      "寿司数量",
+      "餐盘颜色"
+    ],
+    "axis_states": [
+      [
+        "exactly ONE piece of salmon nigiri, centered",
+        "exactly THREE separate salmon nigiri in one line"
+      ],
+      [
+        "a black plate",
+        "a white plate"
+      ]
+    ],
+    "instructions": [
+      [
+        "Put one piece of salmon nigiri on the plate",
+        "Put three pieces of salmon nigiri on the plate"
+      ],
+      [
+        "Use a black plate",
+        "Use a white plate"
+      ]
+    ],
+    "layout": [
+      0,
+      2,
+      3,
+      1
+    ],
+    "prompt": "Make a square 2 by 2 contact sheet for a computer-vision study. Exactly four separate edge-to-edge square photographs of the SAME scene from the SAME locked camera, four equal quadrant cells split at the exact horizontal and vertical midlines. Each quadrant is its own complete rectangular photo, approximately pixel-aligned background and same framing, no lines, frames, captions, letters, panel labels, dividers, margins or collage overlap. Realistic photographs. Each main object must be entirely within its own panel. Follow the specific state in each quadrant independently even if similar objects repeat. A plain rectangular ceramic sushi plate, on a wooden sushi counter, close high three-quarter view. Each salmon nigiri is one separate piece of rice with a salmon slice, no other objects, garnishes, markings or food.\nTop left: exactly ONE piece of salmon nigiri, centered, a black plate.\nTop right: exactly ONE piece of salmon nigiri, centered, a white plate.\nBottom left: exactly THREE separate salmon nigiri in one line, a white plate.\nBottom right: exactly THREE separate salmon nigiri in one line, a black plate."
+  },
+  {
+    "id": "pitcher",
+    "name": "陶壶与柠檬",
+    "axes": [
+      "容器种类",
+      "柠檬左右位置"
+    ],
+    "axis_states": [
+      [
+        "a squat lidded blue teapot with spout",
+        "a tall open blue water pitcher with handle"
+      ],
+      [
+        "the lemon sits LEFT of the vessel",
+        "the lemon sits RIGHT of the vessel"
+      ]
+    ],
+    "instructions": [
+      [
+        "Use a lidded teapot as the blue vessel",
+        "Use an open water pitcher as the blue vessel"
+      ],
+      [
+        "Place the lemon to the left of the vessel",
+        "Place the lemon to the right of the vessel"
+      ]
+    ],
+    "layout": [
+      1,
+      2,
+      0,
+      3
+    ],
+    "prompt": "Make a square 2 by 2 contact sheet for a computer-vision study. Exactly four separate edge-to-edge square photographs of the SAME scene from the SAME locked camera, four equal quadrant cells split at the exact horizontal and vertical midlines. Each quadrant is its own complete rectangular photo, approximately pixel-aligned background and same framing, no lines, frames, captions, letters, panel labels, dividers, margins or collage overlap. Realistic photographs. Each main object must be entirely within its own panel. Follow the specific state in each quadrant independently even if similar objects repeat. One cobalt blue glazed vessel at center and exactly one yellow lemon next to it on a wooden shelf. Natural front view. Vessel is either a squat round teapot with lid and long spout, or a tall open-topped water pitcher without a lid. Keep the vessel centered; the lemon is on either the viewer's left or right.\nTop left: a tall open blue water pitcher with handle, the lemon sits LEFT of the vessel.\nTop right: a squat lidded blue teapot with spout, the lemon sits RIGHT of the vessel.\nBottom left: a squat lidded blue teapot with spout, the lemon sits LEFT of the vessel.\nBottom right: a tall open blue water pitcher with handle, the lemon sits RIGHT of the vessel."
+  },
+  {
+    "id": "washer",
+    "name": "洗衣机",
+    "axes": [
+      "滚筒门状态",
+      "毛巾颜色"
+    ],
+    "axis_states": [
+      [
+        "glass door closed flush",
+        "glass door wide open out to the left, dark empty drum exposed"
+      ],
+      [
+        "a blue folded towel on top",
+        "an orange folded towel on top"
+      ]
+    ],
+    "instructions": [
+      [
+        "Close the washing machine door",
+        "Open the washing machine door"
+      ],
+      [
+        "Make the folded towel blue",
+        "Make the folded towel orange"
+      ]
+    ],
+    "layout": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "prompt": "Make a square 2 by 2 contact sheet for a computer-vision study. Exactly four separate edge-to-edge square photographs of the SAME scene from the SAME locked camera, four equal quadrant cells split at the exact horizontal and vertical midlines. Each quadrant is its own complete rectangular photo, approximately pixel-aligned background and same framing, no lines, frames, captions, letters, panel labels, dividers, margins or collage overlap. Realistic photographs. Each main object must be entirely within its own panel. Follow the specific state in each quadrant independently even if similar objects repeat. One white front-loading washing machine facing camera, circular glass door in middle, neatly folded single thick towel on top clearly visible against a pale laundry-room wall. Keep white appliance chassis stationary, door hinges on the left.\nTop left: glass door closed flush, an orange folded towel on top.\nTop right: glass door wide open out to the left, dark empty drum exposed, an orange folded towel on top.\nBottom left: glass door closed flush, a blue folded towel on top.\nBottom right: glass door wide open out to the left, dark empty drum exposed, a blue folded towel on top."
+  },
+  {
+    "id": "easel",
+    "name": "画架上的图形",
+    "axes": [
+      "图形形状",
+      "图形颜色"
+    ],
+    "axis_states": [
+      [
+        "one filled circle",
+        "one filled triangle"
+      ],
+      [
+        "the shape is dark violet",
+        "the shape is vivid green"
+      ]
+    ],
+    "instructions": [
+      [
+        "Paint a filled circle on the canvas",
+        "Paint a filled triangle on the canvas"
+      ],
+      [
+        "Paint the shape violet",
+        "Paint the shape green"
+      ]
+    ],
+    "layout": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "prompt": "Make a square 2 by 2 contact sheet for a computer-vision study. Exactly four separate edge-to-edge square photographs of the SAME scene from the SAME locked camera, four equal quadrant cells split at the exact horizontal and vertical midlines. Each quadrant is its own complete rectangular photo, approximately pixel-aligned background and same framing, no lines, frames, captions, letters, panel labels, dividers, margins or collage overlap. Realistic photographs. Each main object must be entirely within its own panel. Follow the specific state in each quadrant independently even if similar objects repeat. A wooden studio easel holding the same large square white canvas, frontal view, plain neutral wall. On canvas there is exactly one big perfectly solid geometric shape, dead center. Nothing else is painted.\nTop left: one filled triangle, the shape is vivid green.\nTop right: one filled triangle, the shape is dark violet.\nBottom left: one filled circle, the shape is dark violet.\nBottom right: one filled circle, the shape is vivid green."
+  },
+  {
+    "id": "chess",
+    "name": "棋子静物",
+    "axes": [
+      "白色棋子类型",
+      "黑卒有无"
+    ],
+    "axis_states": [
+      [
+        "a white knight on the left",
+        "a white rook on the left"
+      ],
+      [
+        "the right-hand square is empty, no black pawn",
+        "one black pawn on the right-hand square"
+      ]
+    ],
+    "instructions": [
+      [
+        "Use a white knight for the left piece",
+        "Use a white rook for the left piece"
+      ],
+      [
+        "Leave the right-hand square empty",
+        "Put a black pawn on the right-hand square"
+      ]
+    ],
+    "layout": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "prompt": "Make a square 2 by 2 contact sheet for a computer-vision study. Exactly four separate edge-to-edge square photographs of the SAME scene from the SAME locked camera, four equal quadrant cells split at the exact horizontal and vertical midlines. Each quadrant is its own complete rectangular photo, approximately pixel-aligned background and same framing, no lines, frames, captions, letters, panel labels, dividers, margins or collage overlap. Realistic photographs. Each main object must be entirely within its own panel. Follow the specific state in each quadrant independently even if similar objects repeat. Close photographic view of two designated spaces on a small wood chessboard. On the left square stands a single large classic ivory chess piece, either a sculpted horse-head knight or a castellated-tower rook. The square on the right is either empty or has one clearly visible small black pawn. No other pieces anywhere. Fixed camera.\nTop left: a white knight on the left, the right-hand square is empty, no black pawn.\nTop right: a white rook on the left, one black pawn on the right-hand square.\nBottom left: a white rook on the left, the right-hand square is empty, no black pawn.\nBottom right: a white knight on the left, one black pawn on the right-hand square."
+  },
+  {
+    "id": "tent",
+    "name": "营地帐篷",
+    "axes": [
+      "帐篷门状态",
+      "昼夜"
+    ],
+    "axis_states": [
+      [
+        "the entrance zipped fully shut with an orange flap",
+        "the entrance wide open with an obvious dark doorway"
+      ],
+      [
+        "daytime under a pale blue sky",
+        "nighttime under a starry dark sky"
+      ]
+    ],
+    "instructions": [
+      [
+        "Zip the tent entrance shut",
+        "Open the entrance of the tent"
+      ],
+      [
+        "Show the campsite during the day",
+        "Show the campsite at night"
+      ]
+    ],
+    "layout": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "prompt": "Make a square 2 by 2 contact sheet for a computer-vision study. Exactly four separate edge-to-edge square photographs of the SAME scene from the SAME locked camera, four equal quadrant cells split at the exact horizontal and vertical midlines. Each quadrant is its own complete rectangular photo, approximately pixel-aligned background and same framing, no lines, frames, captions, letters, panel labels, dividers, margins or collage overlap. Realistic photographs. Each main object must be entirely within its own panel. Follow the specific state in each quadrant independently even if similar objects repeat. A single prominent burnt-orange dome tent with front entrance facing the camera on the same lakeshore. Fixed camera. The zip flap either completely closes the doorway or is rolled to the sides, exposing the dark open doorway. Night version has natural cool illumination enough to see the tent and entrance.\nTop left: the entrance wide open with an obvious dark doorway, daytime under a pale blue sky.\nTop right: the entrance zipped fully shut with an orange flap, daytime under a pale blue sky.\nBottom left: the entrance wide open with an obvious dark doorway, nighttime under a starry dark sky.\nBottom right: the entrance zipped fully shut with an orange flap, nighttime under a starry dark sky."
+  },
+  {
+    "id": "train",
+    "name": "玩具火车桥",
+    "axes": [
+      "车头朝向",
+      "桥梁材料"
+    ],
+    "axis_states": [
+      [
+        "funnel and front of engine point LEFT, cab on right",
+        "funnel and front of engine point RIGHT, cab on left"
+      ],
+      [
+        "gray stone masonry arch bridge",
+        "brown timber trestle bridge"
+      ]
+    ],
+    "instructions": [
+      [
+        "Point the front of the locomotive to the left",
+        "Point the front of the locomotive to the right"
+      ],
+      [
+        "Use a stone arch bridge under the train",
+        "Use a wooden trestle bridge under the train"
+      ]
+    ],
+    "layout": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "prompt": "Make a square 2 by 2 contact sheet for a computer-vision study. Exactly four separate edge-to-edge square photographs of the SAME scene from the SAME locked camera, four equal quadrant cells split at the exact horizontal and vertical midlines. Each quadrant is its own complete rectangular photo, approximately pixel-aligned background and same framing, no lines, frames, captions, letters, panel labels, dividers, margins or collage overlap. Realistic photographs. Each main object must be entirely within its own panel. Follow the specific state in each quadrant independently even if similar objects repeat. A small red vintage toy steam locomotive in full side view on the middle of a miniature bridge above a creek. The funnel is on the front of the locomotive, the cab at the rear, NO carriage. Different bridge materials unmistakable: gray masonry arch or brown wooden trestle. Miniature evergreen landscape.\nTop left: funnel and front of engine point LEFT, cab on right, brown timber trestle bridge.\nTop right: funnel and front of engine point LEFT, cab on right, gray stone masonry arch bridge.\nBottom left: funnel and front of engine point RIGHT, cab on left, gray stone masonry arch bridge.\nBottom right: funnel and front of engine point RIGHT, cab on left, brown timber trestle bridge."
+  },
+  {
+    "id": "soap",
+    "name": "浴室里的香皂与毛巾",
+    "axes": [
+      "香皂轮廓",
+      "毛巾形态"
+    ],
+    "axis_states": [
+      [
+        "round disk-shaped bar of soap",
+        "rectangular block-shaped bar of soap"
+      ],
+      [
+        "the towel folded flat into a neat rectangle",
+        "the towel rolled into a tight cylinder, curled end visible"
+      ]
+    ],
+    "instructions": [
+      [
+        "Use a round bar of soap",
+        "Use a rectangular bar of soap"
+      ],
+      [
+        "Fold the towel flat",
+        "Roll the towel into a cylinder"
+      ]
+    ],
+    "layout": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "prompt": "Make a square 2 by 2 contact sheet for a computer-vision study. Exactly four separate edge-to-edge square photographs of the SAME scene from the SAME locked camera, four equal quadrant cells split at the exact horizontal and vertical midlines. Each quadrant is its own complete rectangular photo, approximately pixel-aligned background and same framing, no lines, frames, captions, letters, panel labels, dividers, margins or collage overlap. Realistic photographs. Each main object must be entirely within its own panel. Follow the specific state in each quadrant independently even if similar objects repeat. A single big, solid lavender bar of soap on the left of a light stone vanity and exactly one cream hand towel on the right. Close, fixed high three-quarter view. Soap silhouette is either a perfect round disk or a rectangular block; towel is either folded into a flat rectangle or tightly rolled with spiral end facing viewer.\nTop left: rectangular block-shaped bar of soap, the towel rolled into a tight cylinder, curled end visible.\nTop right: round disk-shaped bar of soap, the towel folded flat into a neat rectangle.\nBottom left: round disk-shaped bar of soap, the towel rolled into a tight cylinder, curled end visible.\nBottom right: rectangular block-shaped bar of soap, the towel folded flat into a neat rectangle."
+  }
+]

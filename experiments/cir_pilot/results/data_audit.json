@@ -1,0 +1,57 @@
+{
+  "dataset_root": ".\\experiments\\cir_pilot\\data\\MACIR_dataset",
+  "archive_bytes": 3548156459,
+  "uncompressed_bytes": 3618812390,
+  "queries": 1913,
+  "gallery_images": 2298,
+  "verified_images": 2298,
+  "image_validation": "Pillow verify for all files; complete pixel decoding happens during feature extraction",
+  "condition_counts": {
+    "add": 547,
+    "replace": 682,
+    "remove": 684
+  },
+  "composition_counts": {
+    "left_right": 252,
+    "color": 294,
+    "object_reasoning": 285,
+    "spatial_reasoning": 161,
+    "naive_object": 268,
+    "top_bottom": 243,
+    "size": 168,
+    "action": 242
+  },
+  "source_family_groups": 286,
+  "development_queries": 292,
+  "heldout_queries": 1621,
+  "pilot_queries": 100,
+  "pilot_condition_counts": {
+    "add": 30,
+    "remove": 38,
+    "replace": 32
+  },
+  "pilot_composition_counts": {
+    "action": 14,
+    "color": 14,
+    "left_right": 14,
+    "naive_object": 14,
+    "object_reasoning": 14,
+    "top_bottom": 13,
+    "size": 9,
+    "spatial_reasoning": 8
+  },
+  "image_size_counts": {
+    "(2592, 1944)": 80,
+    "(1280, 960)": 56,
+    "(612, 612)": 56,
+    "(640, 640)": 50,
+    "(2048, 1536)": 47,
+    "(1024, 768)": 42,
+    "(3264, 2448)": 41,
+    "(3648, 2736)": 40,
+    "(2448, 3264)": 35,
+    "(640, 480)": 33
+  },
+  "metadata_sha256": "31c019ae910050070d396a19308b25f08ed947d694873feb6b775ff89234de9d",
+  "gallery_sha256": "736da06e38b912a47c13de322b03a4f51dfda23f1bea5208d94706cf98f9d119"
+}

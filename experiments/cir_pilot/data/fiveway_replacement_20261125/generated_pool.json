@@ -1,0 +1,78 @@
+[
+  {
+    "scene": "G01",
+    "axis": "horizontal",
+    "old": "banana",
+    "new": "orange",
+    "decoy": "apple",
+    "source": "generated",
+    "frames": {
+      "ref0": "gfaf61360a352ce74b3.png",
+      "replace0": "g1ac99c13892dd529a1.png",
+      "replace1": "g835ea2f89afc232170.png",
+      "add": "g80d2f8a33e5090f065.png",
+      "decoy0": "g5714ccad0e80ae57db.png",
+      "decoy1": "g8b92d8a28f87c4445e.png"
+    },
+    "board": "bananas.png",
+    "board_sha256": "82142a66f3b53487d4d968670092c1304098fa0508f0bf923dd3bc46c14f19b8",
+    "source_generation_id": "34c61f26-ccc0-4247-a6eb-e62b95c0ea22"
+  },
+  {
+    "scene": "G02",
+    "axis": "vertical",
+    "old": "book",
+    "new": "cell phone",
+    "decoy": "remote",
+    "source": "generated",
+    "frames": {
+      "ref0": "g9115d39e68821f4c34.png",
+      "replace0": "g2cffa96602b8186521.png",
+      "replace1": "gca49a2c13c212a783d.png",
+      "add": "gce6aa647d3e6255aa2.png",
+      "decoy0": "g73d63b0be3bd59bcd9.png",
+      "decoy1": "g75b2886ca4b1bc81bd.png"
+    },
+    "board": "books.png",
+    "board_sha256": "f7e0464a138d43e36ba3d8d0071810bee901dbbc5aed616d1210800939a2cbb8",
+    "source_generation_id": "ae6564df-f011-4b68-b5c9-92754e45b9f2"
+  },
+  {
+    "scene": "G03",
+    "axis": "horizontal",
+    "old": "bowl",
+    "new": "cup",
+    "decoy": "wine glass",
+    "source": "generated",
+    "frames": {
+      "ref0": "gdff329635e96025d60.png",
+      "replace0": "g772a8a0c84f536f399.png",
+      "replace1": "ga695f8af7a2191d957.png",
+      "add": "g1aa60e9711a3c75d60.png",
+      "decoy0": "g7c01f091fab3b41d21.png",
+      "decoy1": "g36611009e77f75e69a.png"
+    },
+    "board": "bowls.png",
+    "board_sha256": "b20d00f27d1e32881f14005b49d2c8c5c5b728af0f45c3b5ca687c77e5f0dd02",
+    "source_generation_id": "3e46d9c1-0acc-4bd4-b718-eec470247697"
+  },
+  {
+    "scene": "G04",
+    "axis": "vertical",
+    "old": "toothbrush",
+    "new": "spoon",
+    "decoy": "fork",
+    "source": "generated",
+    "frames": {
+      "ref0": "gd2fa7151d63d5d9040.png",
+      "replace0": "ga4c91604adc6ced8b0.png",
+      "replace1": "g4937d999452aaf7d32.png",
+      "add": "g03c77126c9efdd40f3.png",
+      "decoy0": "g63bd598aa1b16e8dc0.png",
+      "decoy1": "g32d785bf4081723def.png"
+    },
+    "board": "brushes.png",
+    "board_sha256": "151d124a3d342b9777550b61c8606fde5f9c86154e3a6a4660eac1cdf50983a8",
+    "source_generation_id": "41372ab4-9903-4760-bf99-278f4d46ad5f"
+  }
+]

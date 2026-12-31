@@ -1,0 +1,30 @@
+<main><nav><div class="flex"><select id="a" aria-label="基准方法"></select> 与 <select id="b" aria-label="对照方法"></select><select id="f" aria-label="筛选"><option value="all">全部查询</option><option value="win">新进前五</option><option value="loss">跌出前五</option><option value="both">均进前 20</option><option value="miss">未进前 20</option><option value="five">升至首位</option><option value="lostfive">失去首位</option></select><input id="q" placeholder="题号或英文描述" aria-label="搜索"></div></nav>
+<div class="flex"><b id="stats"></b><div><button id="prev">上一题</button>　<span id="pos"></span>　<button id="next">下一题</button></div></div>
+<section id="detail"><div class="title"><div class="flex"><span id="qid"></span><span id="badge"></span></div><div id="question"></div><p id="guard"></p></div>
+<div class="tiles" id="photos"></div>
+<p style="margin-top:14px">绿色框为配对目标。点击商品可查看原图，横向滚动查看全部候选。</p>
+<div id="strips"></div></section>
+<section class="panel"><div class="flex"><h2>全量命中率</h2><small>分母为 __N__，筛选只影响逐题浏览</small></div>
+<table><thead><tr><th>方法</th><th>前 1</th><th>前 5</th><th>前 10</th><th>前 20</th></tr></thead><tbody id="rows"></tbody></table></section>
+<footer>只展示已保存的真实检索结果。每题排除参考商品，未补入配对目标。指令由商品标题自动构造，保留属性按替换词类型推断。配对目标并非唯一合理答案。</footer></main>
+<script>
+const D=__DATA__,$=id=>document.getElementById(id),N=D.names,src=id=>'../../data/fashion200k_pants/images/'+id+'.jpg',pic=id=>'<a target="_blank" href="'+src(id)+'"><img alt="'+id+'" src="'+src(id)+'"></a>';
+let a,b,j=0,list=[];for(let key of ['a','b'])$(key).innerHTML=Object.entries(N).map(([k,v])=>'<option value="'+k+'">'+v+'</option>').join('');
+$('a').value='direct';$('b').value='full';
+const rk=(r,k)=>r.ranks[k]??101,fmt=n=>n>20?'未入围':'第 '+n+' 名';
+function refresh(){
+a=$('a').value;b=$('b').value;let q=$('q').value.trim().toLowerCase(),f=$('f').value,w=0,l=0;
+list=D.rows.filter(r=>{let x=rk(r,a),y=rk(r,b),win=x>5&&y<=5,loss=x<=5&&y>5;w+=win;l+=loss;
+return (!q||(/^\d+$/.test(q)?String(r.i)===q:r.caps.join(' ').toLowerCase().includes(q)))&&({all:true,win,loss,both:x<=20&&y<=20,miss:x>20&&y>20,five:x>1&&y==1,lostfive:x==1&&y>1})[f]});
+$('stats').textContent='全量前五　新进 '+w+'　跌出 '+l+'　净变化 '+(w>=l?'+':'')+(w-l);
+$('rows').innerHTML=Object.keys(N).map(k=>'<tr class="'+([a,b].includes(k)?'focus':'')+'"><td>'+N[k]+'</td>'+D.counts[k].slice(0,4).map(n=>'<td>'+(100*n/D.rows.length).toFixed(2)+'% <small>('+n+')</small></td>').join('')+'</tr>').join('');
+j=0;show()}
+function show(){
+$('detail').hidden=!list.length;$('prev').disabled=$('next').disabled=list.length<2;$('pos').textContent=list.length?(j+1)+' / '+list.length:'没有符合条件的题目';if(!list.length)return;
+let r=list[j],x=rk(r,a),y=rk(r,b);$('qid').textContent='题号 '+r.i+'　·　配对目标 '+fmt(x)+' → '+fmt(y);$('question').textContent=r.caps.join('　／　');
+$('guard').textContent='推断保留　'+(r.guard==null?'无':['裤长','主色'][r.guard])+'　·　商品标题（仅供核对）　'+D.titles[r.a]+' → '+D.titles[r.target];
+$('badge').className=x>5&&y<=5?'up':x<=5&&y>5?'down':'';$('badge').textContent=x>20?'未进前 20':x>5&&y<=5?'新进前五':x<=5&&y>5?'跌出前五':x==y?'名次不变':x>y?'上升':'下降';
+$('photos').innerHTML=[[r.a,'参考图'],[r.target,'配对目标'],[r.top[a][0],N[a]+' 首选'],[r.top[b][0],N[b]+' 首选']].map(([id,t])=>'<figure><figcaption><b>'+t+'</b><small>'+id+'</small></figcaption>'+pic(id)+'</figure>').join('');
+$('strips').innerHTML=[a,b].map(k=>'<h2 class="title">'+N[k]+'　<small>'+fmt(rk(r,k))+'</small></h2><div class="strip">'+r.top[k].map((id,i)=>'<a class="'+(id==r.target?'match':'')+'" href="'+src(id)+'" target="_blank"><img alt="'+id+'" src="'+src(id)+'">'+(i+1)+'</a>').join('')+'</div>').join('')}
+for(let id of ['a','b','f','q'])$(id).oninput=refresh;$('prev').onclick=()=>{j=(j+list.length-1)%list.length;show()};$('next').onclick=()=>{j=(j+1)%list.length;show()};refresh()
+</script></html>

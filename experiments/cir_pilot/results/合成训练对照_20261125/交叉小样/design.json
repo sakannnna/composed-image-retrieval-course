@@ -1,0 +1,14 @@
+{
+  "role": "Exploratory design check after the training questions were diagnosed, separate from all training, the frozen primary evaluation and model selection.",
+  "source": "One new, entirely synthetic tabletop scene with the same red and blue ceramic mugs and a green apple. Only object positions vary.",
+  "layout": [["red_blue","apple_blue","red_apple"],["blue_red","apple_red","blue_apple"]],
+  "image_pairs": [
+    {"text":"replace the red mug with a green apple, leaving the blue mug where it is", "references":["red_blue","blue_red"],"choices":["apple_blue","blue_apple"],"correct":[0,1]},
+    {"text":"replace the blue mug with a green apple, leaving the red mug where it is", "references":["red_blue","blue_red"],"choices":["red_apple","apple_red"],"correct":[0,1]}
+  ],
+  "text_pairs": [
+    {"reference":"red_blue","texts":["replace the upper mug with a green apple","replace the lower mug with a green apple"],"choices":["apple_blue","red_apple"],"correct":[0,1]},
+    {"reference":"blue_red","texts":["replace the upper mug with a green apple","replace the lower mug with a green apple"],"choices":["apple_red","blue_apple"],"correct":[0,1]}
+  ],
+  "scoring": "One scene only. Strict cosine-score margins: ties are misses. Report correct queries /8 and both correct among the two reference-change pairs and two text-change pairs. Use frozen CLIP text only, original LinCIR, and each of the six already-trained checkpoints. Check image contents and crop before scoring. One retry is permissible for a malformed layout."
+}

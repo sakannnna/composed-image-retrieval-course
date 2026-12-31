@@ -1,0 +1,38 @@
+{
+  "pinpoint_example": {
+    "url": "https://i.pinimg.com/736x/af/d9/de/afd9ded10f1efd368cd8294da0bb34ce.jpg",
+    "method": "HEAD",
+    "status": 200,
+    "content_type": "image/jpeg",
+    "content_length": "176279",
+    "content_range": null,
+    "body_bytes_read": 0
+  },
+  "fisd_negation": {
+    "url": "https://huggingface.co/datasets/code-kunkun/FISD/resolve/main/images/negation.tar.gz",
+    "method": "HEAD",
+    "status": 200,
+    "content_type": "application/gzip",
+    "content_length": "937654954",
+    "content_range": null,
+    "body_bytes_read": 0
+  },
+  "icir_first_shard": {
+    "url": "https://huggingface.co/datasets/billpsomas/icir/resolve/main/webdataset/database/database-000000.tar",
+    "method": "HEAD",
+    "status": 200,
+    "content_type": "application/x-tar",
+    "content_length": "914790400",
+    "content_range": null,
+    "body_bytes_read": 0
+  },
+  "edir_first_part": {
+    "url": "https://huggingface.co/datasets/EDIR-BENCH/EDIR/resolve/main/imgs_mc.tar.partaa",
+    "method": "HEAD",
+    "status": 200,
+    "content_type": "application/octet-stream",
+    "content_length": "5368709120",
+    "content_range": null,
+    "body_bytes_read": 0
+  }
+}

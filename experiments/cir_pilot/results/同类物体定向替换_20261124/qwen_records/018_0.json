@@ -1,0 +1,24 @@
+{
+  "query_id": "I10-1",
+  "reference": "I10_872de367.jpg",
+  "candidate": "I10_6bd9c3bc.jpg",
+  "key": "c20f5cd7c158cc5d571cea4b5b2423b0b21362b00e5e0c512afde1fe436b6dac",
+  "status": "ok",
+  "yes_logit": 32.25,
+  "no_logit": 30.875,
+  "margin": 1.375,
+  "conditional_yes_probability": 0.7981867790222168,
+  "image_grid_thw": [
+    [
+      1,
+      28,
+      28
+    ],
+    [
+      1,
+      28,
+      28
+    ]
+  ],
+  "input_tokens": 502
+}

@@ -1,0 +1,56 @@
+{
+  "rows": [
+    {
+      "query_id": "R01-top",
+      "reference": "d86acb827249560dae9d11e4c9ed48b2.png",
+      "candidates": [
+        "37113250293068ddd9a86600ae0d7c9d.png",
+        "87a928d94f4fc4bc272649300de3aa69.png",
+        "de612d05db005b64da53dc0404fb5b2e.png"
+      ],
+      "margins": [
+        1.25,
+        0.125,
+        1.125
+      ],
+      "yes_logits": [
+        31.875,
+        31.25,
+        32.0
+      ],
+      "no_logits": [
+        30.625,
+        31.125,
+        30.875
+      ]
+    },
+    {
+      "query_id": "R01-bottom",
+      "reference": "d86acb827249560dae9d11e4c9ed48b2.png",
+      "candidates": [
+        "37113250293068ddd9a86600ae0d7c9d.png",
+        "87a928d94f4fc4bc272649300de3aa69.png",
+        "de612d05db005b64da53dc0404fb5b2e.png"
+      ],
+      "margins": [
+        1.5,
+        0.625,
+        1.625
+      ],
+      "yes_logits": [
+        32.25,
+        31.5,
+        32.25
+      ],
+      "no_logits": [
+        30.75,
+        30.875,
+        30.625
+      ]
+    }
+  ],
+  "new_or_reused_scores": 6,
+  "manifest_sha256": "92371a5c422e615a268f3fb9bab615ddd1e6f6f20a24ca10227b7220d8533ca3",
+  "original_config_hash": "c423d02baa3cd5a3",
+  "wall_seconds": 7.887031099991873
+}

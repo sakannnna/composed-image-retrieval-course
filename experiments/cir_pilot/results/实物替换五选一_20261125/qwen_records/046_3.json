@@ -1,0 +1,24 @@
+{
+  "query_id": "qa5c40f517079cf59b6",
+  "reference": "000000197022.jpg",
+  "candidate": "000000146489.jpg",
+  "key": "82b6a132c9c9d4c6169f9748fa0114cd435a61c13c8c8c5ddcfe56da5901de31",
+  "status": "ok",
+  "yes_logit": 31.875,
+  "no_logit": 31.125,
+  "margin": 0.75,
+  "conditional_yes_probability": 0.6791787147521973,
+  "image_grid_thw": [
+    [
+      1,
+      24,
+      32
+    ],
+    [
+      1,
+      24,
+      32
+    ]
+  ],
+  "input_tokens": 503
+}

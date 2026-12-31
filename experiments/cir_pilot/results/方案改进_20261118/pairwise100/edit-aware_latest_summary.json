@@ -1,0 +1,5168 @@
+{
+  "prompt": "edit-aware",
+  "config_hash": "53c847b34b99638d",
+  "probe": {
+    "query_ids": [
+      928,
+      1279,
+      1387,
+      225,
+      1040,
+      1308,
+      382,
+      367,
+      1599,
+      31,
+      1412,
+      869,
+      1158,
+      1207,
+      1386,
+      1844,
+      1555,
+      772,
+      1461,
+      1478,
+      1293,
+      1284,
+      1036,
+      749,
+      1377,
+      1249,
+      477,
+      1437,
+      1789,
+      981,
+      1830,
+      1012,
+      338,
+      1525,
+      173,
+      1600,
+      1502,
+      1463,
+      183,
+      815,
+      1252,
+      545,
+      836,
+      1303,
+      1065,
+      562,
+      1756,
+      738,
+      1833,
+      408,
+      128,
+      149,
+      1157,
+      1495,
+      1508,
+      1218,
+      1634,
+      598,
+      1615,
+      946,
+      1222,
+      1081,
+      879,
+      657,
+      912,
+      617,
+      249,
+      99,
+      1287,
+      1130,
+      144,
+      198,
+      399,
+      162,
+      1764,
+      907,
+      1039,
+      1877,
+      312,
+      436,
+      343,
+      1771,
+      1699,
+      1289,
+      1707,
+      1355,
+      964,
+      130,
+      1779,
+      908,
+      1721,
+      1509,
+      1500,
+      1021,
+      1572,
+      347,
+      706,
+      670,
+      510,
+      1383
+    ],
+    "top_k": 10,
+    "source_direct_config_hash": "c423d02baa3cd5a3",
+    "source_manifest_sha256": "6bb6914a98e12e5b4625b76561a853322669f997d1cfdd3d92df41f396549b0f",
+    "split": "development only",
+    "heldout_accessed": false,
+    "eligible_query_ids": [
+      225,
+      1040,
+      382,
+      367,
+      31,
+      1412,
+      1158,
+      1844,
+      1555,
+      772,
+      1461,
+      1293,
+      1284,
+      1036,
+      749,
+      1377,
+      1249,
+      1437,
+      1789,
+      981,
+      1830,
+      1012,
+      1502,
+      183,
+      1252,
+      545,
+      836,
+      1756,
+      1833,
+      408,
+      128,
+      149,
+      1495,
+      1508,
+      1634,
+      1615,
+      946,
+      1222,
+      879,
+      657,
+      912,
+      617,
+      249,
+      1287,
+      1130,
+      144,
+      399,
+      1764,
+      907,
+      1039,
+      1877,
+      436,
+      1699,
+      1289,
+      1707,
+      1355,
+      1779,
+      1721,
+      1509,
+      1500,
+      1572,
+      706,
+      510
+    ],
+    "tasks": [
+      {
+        "query_id": 928,
+        "reference": "3564158884_899c5676e2_o.jpg",
+        "instruction": "Withdraw the right giraffe",
+        "candidates": [
+          "3564158884_899c5676e2_o_edit_7.jpg",
+          "3564158884_899c5676e2_o_edit_2.jpg",
+          "3564158884_899c5676e2_o_edit_1.jpg",
+          "3564158884_899c5676e2_o_edit_5.jpg",
+          "4628372252_50b398a39e_o_edit_5.jpg",
+          "4628372252_50b398a39e_o_edit_7.jpg",
+          "4628372252_50b398a39e_o.jpg",
+          "4628372252_50b398a39e_o_edit_6.jpg",
+          "8645814897_7cc0e4445c_o_edit_4.jpg",
+          "8645814897_7cc0e4445c_o_edit_5.jpg"
+        ],
+        "pure_order": [
+          "3564158884_899c5676e2_o_edit_7.jpg",
+          "3564158884_899c5676e2_o_edit_1.jpg",
+          "3564158884_899c5676e2_o_edit_2.jpg",
+          "4628372252_50b398a39e_o.jpg",
+          "4628372252_50b398a39e_o_edit_7.jpg",
+          "3564158884_899c5676e2_o_edit_5.jpg",
+          "4628372252_50b398a39e_o_edit_6.jpg",
+          "4628372252_50b398a39e_o_edit_5.jpg",
+          "8645814897_7cc0e4445c_o_edit_5.jpg",
+          "8645814897_7cc0e4445c_o_edit_4.jpg"
+        ],
+        "lincir_winner": "3564158884_899c5676e2_o_edit_7.jpg",
+        "pure_winner": "3564158884_899c5676e2_o_edit_7.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": false
+      },
+      {
+        "query_id": 1279,
+        "reference": "6372707471_23fe613331_o_edit_3.jpg",
+        "instruction": "Append a person who is in a defensive stance",
+        "candidates": [
+          "6372707471_23fe613331_o_edit_6.jpg",
+          "6372707471_23fe613331_o_edit_2.jpg",
+          "6372707471_23fe613331_o_edit_5.jpg",
+          "6372707471_23fe613331_o.jpg",
+          "6372707471_23fe613331_o_edit_7.jpg",
+          "6372707471_23fe613331_o_edit_1.jpg",
+          "6372707471_23fe613331_o_edit_4.jpg",
+          "6330335146_f6f4b6ddec_o.jpg",
+          "8300262512_82d8dbb8b1_o_edit_1.jpg",
+          "6330335146_f6f4b6ddec_o_edit_7.jpg"
+        ],
+        "pure_order": [
+          "6372707471_23fe613331_o_edit_6.jpg",
+          "6372707471_23fe613331_o_edit_5.jpg",
+          "6372707471_23fe613331_o.jpg",
+          "6372707471_23fe613331_o_edit_7.jpg",
+          "6372707471_23fe613331_o_edit_1.jpg",
+          "6372707471_23fe613331_o_edit_2.jpg",
+          "6372707471_23fe613331_o_edit_4.jpg",
+          "6330335146_f6f4b6ddec_o.jpg",
+          "6330335146_f6f4b6ddec_o_edit_7.jpg",
+          "8300262512_82d8dbb8b1_o_edit_1.jpg"
+        ],
+        "lincir_winner": "6372707471_23fe613331_o_edit_6.jpg",
+        "pure_winner": "6372707471_23fe613331_o_edit_6.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": false
+      },
+      {
+        "query_id": 1387,
+        "reference": "5497433341_8320f65620_o.jpg",
+        "instruction": "Modify a washing machine into a refrigerator",
+        "candidates": [
+          "5497433341_8320f65620_o_edit_4.jpg",
+          "5497433341_8320f65620_o_edit_1.jpg",
+          "5497433341_8320f65620_o_edit_6.jpg",
+          "5497433341_8320f65620_o_edit_7.jpg",
+          "5497433341_8320f65620_o_edit_5.jpg",
+          "4471217462_08a17391f1_o_edit_3.jpg",
+          "15202858944_9d55d0e453_o_edit_3.jpg",
+          "4530783457_c61d6daf27_o_edit_3.jpg",
+          "5497433341_8320f65620_o_edit_3.jpg",
+          "5497433341_8320f65620_o_edit_2.jpg"
+        ],
+        "pure_order": [
+          "5497433341_8320f65620_o_edit_4.jpg",
+          "5497433341_8320f65620_o_edit_5.jpg",
+          "5497433341_8320f65620_o_edit_6.jpg",
+          "5497433341_8320f65620_o_edit_2.jpg",
+          "15202858944_9d55d0e453_o_edit_3.jpg",
+          "5497433341_8320f65620_o_edit_3.jpg",
+          "4471217462_08a17391f1_o_edit_3.jpg",
+          "5497433341_8320f65620_o_edit_1.jpg",
+          "5497433341_8320f65620_o_edit_7.jpg",
+          "4530783457_c61d6daf27_o_edit_3.jpg"
+        ],
+        "lincir_winner": "5497433341_8320f65620_o_edit_4.jpg",
+        "pure_winner": "5497433341_8320f65620_o_edit_4.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": false
+      },
+      {
+        "query_id": 225,
+        "reference": "7956369104_bcf31a77d5_o.jpg",
+        "instruction": "Detach the larger bear",
+        "candidates": [
+          "7956369104_bcf31a77d5_o_edit_6.jpg",
+          "7956369104_bcf31a77d5_o_edit_5.jpg",
+          "7956369104_bcf31a77d5_o_edit_7.jpg",
+          "7956369104_bcf31a77d5_o_edit_2.jpg",
+          "7956369104_bcf31a77d5_o_edit_4.jpg",
+          "5830439873_b1fb00506f_o_edit_1.jpg",
+          "2574577105_a7558f9905_o_edit_4.jpg",
+          "7956369104_bcf31a77d5_o_edit_1.jpg",
+          "5830439873_b1fb00506f_o.jpg",
+          "5830439873_b1fb00506f_o_edit_6.jpg"
+        ],
+        "pure_order": [
+          "7956369104_bcf31a77d5_o_edit_2.jpg",
+          "7956369104_bcf31a77d5_o_edit_7.jpg",
+          "7956369104_bcf31a77d5_o_edit_1.jpg",
+          "7956369104_bcf31a77d5_o_edit_6.jpg",
+          "7956369104_bcf31a77d5_o_edit_4.jpg",
+          "7956369104_bcf31a77d5_o_edit_5.jpg",
+          "2574577105_a7558f9905_o_edit_4.jpg",
+          "5830439873_b1fb00506f_o_edit_6.jpg",
+          "5830439873_b1fb00506f_o.jpg",
+          "5830439873_b1fb00506f_o_edit_1.jpg"
+        ],
+        "lincir_winner": "7956369104_bcf31a77d5_o_edit_6.jpg",
+        "pure_winner": "7956369104_bcf31a77d5_o_edit_2.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 1040,
+        "reference": "2066042092_26a78de4e9_o_edit_3.jpg",
+        "instruction": "With a dog in the left side of the image",
+        "candidates": [
+          "2066042092_26a78de4e9_o_edit_1.jpg",
+          "2066042092_26a78de4e9_o_edit_2.jpg",
+          "2066042092_26a78de4e9_o.jpg",
+          "2066042092_26a78de4e9_o_edit_7.jpg",
+          "2066042092_26a78de4e9_o_edit_5.jpg",
+          "2066042092_26a78de4e9_o_edit_4.jpg",
+          "3798167191_6939c5d733_o_edit_3.jpg",
+          "17257084598_5746730698_o_edit_1.jpg",
+          "17257084598_5746730698_o.jpg",
+          "3633202099_ec23d3db0d_o_edit_3.jpg"
+        ],
+        "pure_order": [
+          "2066042092_26a78de4e9_o.jpg",
+          "2066042092_26a78de4e9_o_edit_7.jpg",
+          "2066042092_26a78de4e9_o_edit_1.jpg",
+          "2066042092_26a78de4e9_o_edit_5.jpg",
+          "2066042092_26a78de4e9_o_edit_4.jpg",
+          "3798167191_6939c5d733_o_edit_3.jpg",
+          "2066042092_26a78de4e9_o_edit_2.jpg",
+          "17257084598_5746730698_o_edit_1.jpg",
+          "17257084598_5746730698_o.jpg",
+          "3633202099_ec23d3db0d_o_edit_3.jpg"
+        ],
+        "lincir_winner": "2066042092_26a78de4e9_o_edit_1.jpg",
+        "pure_winner": "2066042092_26a78de4e9_o.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 1308,
+        "reference": "5527903591_dbb0129244_o.jpg",
+        "instruction": "Adjust the larger animal to a bear",
+        "candidates": [
+          "5527903591_dbb0129244_o_edit_5.jpg",
+          "5527903591_dbb0129244_o_edit_4.jpg",
+          "2574577105_a7558f9905_o_edit_4.jpg",
+          "4944747240_34a7715704_o_edit_6.jpg",
+          "4944747240_34a7715704_o_edit_7.jpg",
+          "4944747240_34a7715704_o.jpg",
+          "5527903591_dbb0129244_o_edit_6.jpg",
+          "602661399_e744115741_o_edit_4.jpg",
+          "602661399_e744115741_o_edit_6.jpg",
+          "5830439873_b1fb00506f_o_edit_1.jpg"
+        ],
+        "pure_order": [
+          "5527903591_dbb0129244_o_edit_5.jpg",
+          "5527903591_dbb0129244_o_edit_4.jpg",
+          "602661399_e744115741_o_edit_4.jpg",
+          "4944747240_34a7715704_o.jpg",
+          "2574577105_a7558f9905_o_edit_4.jpg",
+          "4944747240_34a7715704_o_edit_7.jpg",
+          "4944747240_34a7715704_o_edit_6.jpg",
+          "5527903591_dbb0129244_o_edit_6.jpg",
+          "602661399_e744115741_o_edit_6.jpg",
+          "5830439873_b1fb00506f_o_edit_1.jpg"
+        ],
+        "lincir_winner": "5527903591_dbb0129244_o_edit_5.jpg",
+        "pure_winner": "5527903591_dbb0129244_o_edit_5.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": false
+      },
+      {
+        "query_id": 382,
+        "reference": "526345171_abc4b7f11f_o.jpg",
+        "instruction": "Withdraw the smaller one",
+        "candidates": [
+          "526345171_abc4b7f11f_o_edit_4.jpg",
+          "526345171_abc4b7f11f_o_edit_7.jpg",
+          "526345171_abc4b7f11f_o_edit_5.jpg",
+          "5527903591_dbb0129244_o_edit_4.jpg",
+          "526345171_abc4b7f11f_o_edit_6.jpg",
+          "5527903591_dbb0129244_o.jpg",
+          "526345171_abc4b7f11f_o_edit_1.jpg",
+          "4967513438_8e460f6633_o.jpg",
+          "5527903591_dbb0129244_o_edit_5.jpg",
+          "2574577105_a7558f9905_o_edit_4.jpg"
+        ],
+        "pure_order": [
+          "526345171_abc4b7f11f_o_edit_7.jpg",
+          "526345171_abc4b7f11f_o_edit_1.jpg",
+          "526345171_abc4b7f11f_o_edit_6.jpg",
+          "526345171_abc4b7f11f_o_edit_5.jpg",
+          "526345171_abc4b7f11f_o_edit_4.jpg",
+          "5527903591_dbb0129244_o.jpg",
+          "4967513438_8e460f6633_o.jpg",
+          "5527903591_dbb0129244_o_edit_5.jpg",
+          "2574577105_a7558f9905_o_edit_4.jpg",
+          "5527903591_dbb0129244_o_edit_4.jpg"
+        ],
+        "lincir_winner": "526345171_abc4b7f11f_o_edit_4.jpg",
+        "pure_winner": "526345171_abc4b7f11f_o_edit_7.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 367,
+        "reference": "5497433341_8320f65620_o.jpg",
+        "instruction": "Supplement a refrigerator",
+        "candidates": [
+          "5497433341_8320f65620_o_edit_5.jpg",
+          "5497433341_8320f65620_o_edit_4.jpg",
+          "5497433341_8320f65620_o_edit_1.jpg",
+          "5497433341_8320f65620_o_edit_6.jpg",
+          "5497433341_8320f65620_o_edit_3.jpg",
+          "5497433341_8320f65620_o_edit_7.jpg",
+          "5497433341_8320f65620_o_edit_2.jpg",
+          "4471217462_08a17391f1_o_edit_3.jpg",
+          "21049166654_04425e8a22_o.jpg",
+          "16107026269_c339a55760_o_edit_3.jpg"
+        ],
+        "pure_order": [
+          "5497433341_8320f65620_o_edit_4.jpg",
+          "5497433341_8320f65620_o_edit_5.jpg",
+          "4471217462_08a17391f1_o_edit_3.jpg",
+          "5497433341_8320f65620_o_edit_7.jpg",
+          "16107026269_c339a55760_o_edit_3.jpg",
+          "5497433341_8320f65620_o_edit_1.jpg",
+          "5497433341_8320f65620_o_edit_3.jpg",
+          "5497433341_8320f65620_o_edit_6.jpg",
+          "5497433341_8320f65620_o_edit_2.jpg",
+          "21049166654_04425e8a22_o.jpg"
+        ],
+        "lincir_winner": "5497433341_8320f65620_o_edit_5.jpg",
+        "pure_winner": "5497433341_8320f65620_o_edit_4.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 1599,
+        "reference": "7441147580_09b1d27ba5_o.jpg",
+        "instruction": "Reassign the larger one to a trumpet",
+        "candidates": [
+          "7441147580_09b1d27ba5_o_edit_5.jpg",
+          "7441147580_09b1d27ba5_o_edit_4.jpg",
+          "7441147580_09b1d27ba5_o_edit_6.jpg",
+          "7441147580_09b1d27ba5_o_edit_1.jpg",
+          "7441147580_09b1d27ba5_o_edit_7.jpg",
+          "7441147580_09b1d27ba5_o_edit_2.jpg",
+          "16201335060_473511d8bd_o.jpg",
+          "16201335060_473511d8bd_o_edit_2.jpg",
+          "521907607_acea1d92ca_o_edit_3.jpg",
+          "1435886653_b9e31561db_o_edit_3.jpg"
+        ],
+        "pure_order": [
+          "7441147580_09b1d27ba5_o_edit_5.jpg",
+          "7441147580_09b1d27ba5_o_edit_6.jpg",
+          "7441147580_09b1d27ba5_o_edit_4.jpg",
+          "7441147580_09b1d27ba5_o_edit_2.jpg",
+          "7441147580_09b1d27ba5_o_edit_1.jpg",
+          "7441147580_09b1d27ba5_o_edit_7.jpg",
+          "521907607_acea1d92ca_o_edit_3.jpg",
+          "1435886653_b9e31561db_o_edit_3.jpg",
+          "16201335060_473511d8bd_o.jpg",
+          "16201335060_473511d8bd_o_edit_2.jpg"
+        ],
+        "lincir_winner": "7441147580_09b1d27ba5_o_edit_5.jpg",
+        "pure_winner": "7441147580_09b1d27ba5_o_edit_5.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": false
+      },
+      {
+        "query_id": 31,
+        "reference": "14166011059_7deb267c19_o.jpg",
+        "instruction": "Remove the flower.",
+        "candidates": [
+          "14166011059_7deb267c19_o_edit_6.jpg",
+          "14166011059_7deb267c19_o_edit_2.jpg",
+          "14166011059_7deb267c19_o_edit_5.jpg",
+          "14166011059_7deb267c19_o_edit_7.jpg",
+          "14166011059_7deb267c19_o_edit_4.jpg",
+          "8716133488_9238ed098a_o_edit_2.jpg",
+          "14166011059_7deb267c19_o_edit_1.jpg",
+          "8716133488_9238ed098a_o_edit_5.jpg",
+          "14166011059_7deb267c19_o_edit_3.jpg",
+          "11671154134_dc6583db07_o_edit_1.jpg"
+        ],
+        "pure_order": [
+          "14166011059_7deb267c19_o_edit_5.jpg",
+          "14166011059_7deb267c19_o_edit_2.jpg",
+          "14166011059_7deb267c19_o_edit_6.jpg",
+          "14166011059_7deb267c19_o_edit_4.jpg",
+          "14166011059_7deb267c19_o_edit_3.jpg",
+          "14166011059_7deb267c19_o_edit_7.jpg",
+          "14166011059_7deb267c19_o_edit_1.jpg",
+          "8716133488_9238ed098a_o_edit_2.jpg",
+          "8716133488_9238ed098a_o_edit_5.jpg",
+          "11671154134_dc6583db07_o_edit_1.jpg"
+        ],
+        "lincir_winner": "14166011059_7deb267c19_o_edit_6.jpg",
+        "pure_winner": "14166011059_7deb267c19_o_edit_5.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 1412,
+        "reference": "4857389063_5ea27080bd_o_edit_8.jpg",
+        "instruction": "Enclose a orange dice",
+        "candidates": [
+          "4857389063_5ea27080bd_o_edit_10.jpg",
+          "4857389063_5ea27080bd_o_edit_3.jpg",
+          "4857389063_5ea27080bd_o_edit_1.jpg",
+          "4857389063_5ea27080bd_o.jpg",
+          "4857389063_5ea27080bd_o_edit_9.jpg",
+          "4857389063_5ea27080bd_o_edit_4.jpg",
+          "4857389063_5ea27080bd_o_edit_2.jpg",
+          "4857389063_5ea27080bd_o_edit_7.jpg",
+          "4857389063_5ea27080bd_o_edit_6.jpg",
+          "5070013914_3ab4b05dd4_o_edit_2.jpg"
+        ],
+        "pure_order": [
+          "4857389063_5ea27080bd_o_edit_1.jpg",
+          "4857389063_5ea27080bd_o_edit_10.jpg",
+          "4857389063_5ea27080bd_o_edit_4.jpg",
+          "4857389063_5ea27080bd_o.jpg",
+          "4857389063_5ea27080bd_o_edit_7.jpg",
+          "4857389063_5ea27080bd_o_edit_3.jpg",
+          "4857389063_5ea27080bd_o_edit_6.jpg",
+          "4857389063_5ea27080bd_o_edit_2.jpg",
+          "4857389063_5ea27080bd_o_edit_9.jpg",
+          "5070013914_3ab4b05dd4_o_edit_2.jpg"
+        ],
+        "lincir_winner": "4857389063_5ea27080bd_o_edit_10.jpg",
+        "pure_winner": "4857389063_5ea27080bd_o_edit_1.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 869,
+        "reference": "6372707471_23fe613331_o.jpg",
+        "instruction": "Swap the person who is in a defensive stance for a gorilla",
+        "candidates": [
+          "6372707471_23fe613331_o_edit_5.jpg",
+          "6372707471_23fe613331_o_edit_4.jpg",
+          "6372707471_23fe613331_o_edit_6.jpg",
+          "6372707471_23fe613331_o_edit_7.jpg",
+          "6372707471_23fe613331_o_edit_1.jpg",
+          "6372707471_23fe613331_o_edit_3.jpg",
+          "6372707471_23fe613331_o_edit_2.jpg",
+          "3564158884_899c5676e2_o_edit_4.jpg",
+          "602661399_e744115741_o_edit_4.jpg",
+          "4105506924_9ae4758416_o_edit_6.jpg"
+        ],
+        "pure_order": [
+          "6372707471_23fe613331_o_edit_5.jpg",
+          "6372707471_23fe613331_o_edit_4.jpg",
+          "6372707471_23fe613331_o_edit_6.jpg",
+          "6372707471_23fe613331_o_edit_3.jpg",
+          "6372707471_23fe613331_o_edit_1.jpg",
+          "6372707471_23fe613331_o_edit_2.jpg",
+          "6372707471_23fe613331_o_edit_7.jpg",
+          "3564158884_899c5676e2_o_edit_4.jpg",
+          "602661399_e744115741_o_edit_4.jpg",
+          "4105506924_9ae4758416_o_edit_6.jpg"
+        ],
+        "lincir_winner": "6372707471_23fe613331_o_edit_5.jpg",
+        "pure_winner": "6372707471_23fe613331_o_edit_5.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": false
+      },
+      {
+        "query_id": 1158,
+        "reference": "521907607_acea1d92ca_o.jpg",
+        "instruction": "Remove a right one",
+        "candidates": [
+          "521907607_acea1d92ca_o_edit_7.jpg",
+          "521907607_acea1d92ca_o_edit_2.jpg",
+          "521907607_acea1d92ca_o_edit_1.jpg",
+          "521907607_acea1d92ca_o_edit_6.jpg",
+          "521907607_acea1d92ca_o_edit_4.jpg",
+          "521907607_acea1d92ca_o_edit_5.jpg",
+          "5278697924_7565672823_o_edit_2.jpg",
+          "9845074334_90826fb4e2_o_edit_3.jpg",
+          "3467338552_58dc427cd4_o_edit_9.jpg",
+          "5278697924_7565672823_o.jpg"
+        ],
+        "pure_order": [
+          "521907607_acea1d92ca_o_edit_2.jpg",
+          "521907607_acea1d92ca_o_edit_1.jpg",
+          "521907607_acea1d92ca_o_edit_7.jpg",
+          "521907607_acea1d92ca_o_edit_5.jpg",
+          "521907607_acea1d92ca_o_edit_6.jpg",
+          "521907607_acea1d92ca_o_edit_4.jpg",
+          "5278697924_7565672823_o_edit_2.jpg",
+          "3467338552_58dc427cd4_o_edit_9.jpg",
+          "9845074334_90826fb4e2_o_edit_3.jpg",
+          "5278697924_7565672823_o.jpg"
+        ],
+        "lincir_winner": "521907607_acea1d92ca_o_edit_7.jpg",
+        "pure_winner": "521907607_acea1d92ca_o_edit_2.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 1207,
+        "reference": "17344237212_53e0d25da6_o_edit_3.jpg",
+        "instruction": "Add a black bird",
+        "candidates": [
+          "17344237212_53e0d25da6_o_edit_1.jpg",
+          "6860873069_7b217768e2_o_edit_4.jpg",
+          "4714887021_9f3da53271_o_edit_8.jpg",
+          "13377224523_8c2b3ba80d_o_edit_4.jpg",
+          "342019265_7b916a35d1_o_edit_5.jpg",
+          "342019265_7b916a35d1_o_edit_6.jpg",
+          "6860873069_7b217768e2_o_edit_5.jpg",
+          "342019265_7b916a35d1_o_edit_2.jpg",
+          "3633202099_ec23d3db0d_o_edit_3.jpg",
+          "17344237212_53e0d25da6_o_edit_4.jpg"
+        ],
+        "pure_order": [
+          "17344237212_53e0d25da6_o_edit_1.jpg",
+          "17344237212_53e0d25da6_o_edit_4.jpg",
+          "6860873069_7b217768e2_o_edit_4.jpg",
+          "4714887021_9f3da53271_o_edit_8.jpg",
+          "6860873069_7b217768e2_o_edit_5.jpg",
+          "3633202099_ec23d3db0d_o_edit_3.jpg",
+          "13377224523_8c2b3ba80d_o_edit_4.jpg",
+          "342019265_7b916a35d1_o_edit_2.jpg",
+          "342019265_7b916a35d1_o_edit_5.jpg",
+          "342019265_7b916a35d1_o_edit_6.jpg"
+        ],
+        "lincir_winner": "17344237212_53e0d25da6_o_edit_1.jpg",
+        "pure_winner": "17344237212_53e0d25da6_o_edit_1.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": false
+      },
+      {
+        "query_id": 1386,
+        "reference": "16107026269_c339a55760_o.jpg",
+        "instruction": "Reassign the longer object to a ladder",
+        "candidates": [
+          "16107026269_c339a55760_o_edit_6.jpg",
+          "16107026269_c339a55760_o_edit_4.jpg",
+          "16107026269_c339a55760_o_edit_5.jpg",
+          "16107026269_c339a55760_o_edit_1.jpg",
+          "16107026269_c339a55760_o_edit_7.jpg",
+          "20999566789_c19917e1e5_o_edit_7.jpg",
+          "20999566789_c19917e1e5_o.jpg",
+          "20999566789_c19917e1e5_o_edit_6.jpg",
+          "16107026269_c339a55760_o_edit_2.jpg",
+          "20999566789_c19917e1e5_o_edit_2.jpg"
+        ],
+        "pure_order": [
+          "16107026269_c339a55760_o_edit_6.jpg",
+          "16107026269_c339a55760_o_edit_5.jpg",
+          "16107026269_c339a55760_o_edit_2.jpg",
+          "16107026269_c339a55760_o_edit_1.jpg",
+          "16107026269_c339a55760_o_edit_7.jpg",
+          "16107026269_c339a55760_o_edit_4.jpg",
+          "20999566789_c19917e1e5_o.jpg",
+          "20999566789_c19917e1e5_o_edit_6.jpg",
+          "20999566789_c19917e1e5_o_edit_7.jpg",
+          "20999566789_c19917e1e5_o_edit_2.jpg"
+        ],
+        "lincir_winner": "16107026269_c339a55760_o_edit_6.jpg",
+        "pure_winner": "16107026269_c339a55760_o_edit_6.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": false
+      },
+      {
+        "query_id": 1844,
+        "reference": "3350144292_acb1c75ea0_o.jpg",
+        "instruction": "Omit the farther one",
+        "candidates": [
+          "3350144292_acb1c75ea0_o_edit_2.jpg",
+          "3350144292_acb1c75ea0_o_edit_7.jpg",
+          "3350144292_acb1c75ea0_o_edit_1.jpg",
+          "3369802942_173d66c4ff_o_edit_3.jpg",
+          "3350144292_acb1c75ea0_o_edit_6.jpg",
+          "3350144292_acb1c75ea0_o_edit_3.jpg",
+          "3350144292_acb1c75ea0_o_edit_5.jpg",
+          "3369802942_173d66c4ff_o_edit_2.jpg",
+          "5604175375_1745e96f25_o_edit_1.jpg",
+          "5604175375_1745e96f25_o_edit_3.jpg"
+        ],
+        "pure_order": [
+          "3350144292_acb1c75ea0_o_edit_7.jpg",
+          "3350144292_acb1c75ea0_o_edit_2.jpg",
+          "3350144292_acb1c75ea0_o_edit_6.jpg",
+          "3350144292_acb1c75ea0_o_edit_5.jpg",
+          "5604175375_1745e96f25_o_edit_1.jpg",
+          "3350144292_acb1c75ea0_o_edit_1.jpg",
+          "3350144292_acb1c75ea0_o_edit_3.jpg",
+          "3369802942_173d66c4ff_o_edit_2.jpg",
+          "5604175375_1745e96f25_o_edit_3.jpg",
+          "3369802942_173d66c4ff_o_edit_3.jpg"
+        ],
+        "lincir_winner": "3350144292_acb1c75ea0_o_edit_2.jpg",
+        "pure_winner": "3350144292_acb1c75ea0_o_edit_7.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 1555,
+        "reference": "1018881953_a1ea1a97fb_o_edit_3.jpg",
+        "instruction": "Include the person that is standing on the concrete bench and holding a skateboard vertically in his hands.",
+        "candidates": [
+          "1018881953_a1ea1a97fb_o_edit_1.jpg",
+          "1018881953_a1ea1a97fb_o_edit_5.jpg",
+          "1018881953_a1ea1a97fb_o_edit_7.jpg",
+          "1018881953_a1ea1a97fb_o.jpg",
+          "1018881953_a1ea1a97fb_o_edit_6.jpg",
+          "1018881953_a1ea1a97fb_o_edit_2.jpg",
+          "1018881953_a1ea1a97fb_o_edit_4.jpg",
+          "2462285958_f2e4222296_o_edit_3.jpg",
+          "2462285958_f2e4222296_o_edit_1.jpg",
+          "478698978_4dfd889dee_o_edit_3.jpg"
+        ],
+        "pure_order": [
+          "1018881953_a1ea1a97fb_o_edit_7.jpg",
+          "1018881953_a1ea1a97fb_o_edit_6.jpg",
+          "1018881953_a1ea1a97fb_o_edit_1.jpg",
+          "1018881953_a1ea1a97fb_o_edit_4.jpg",
+          "1018881953_a1ea1a97fb_o.jpg",
+          "1018881953_a1ea1a97fb_o_edit_5.jpg",
+          "478698978_4dfd889dee_o_edit_3.jpg",
+          "1018881953_a1ea1a97fb_o_edit_2.jpg",
+          "2462285958_f2e4222296_o_edit_1.jpg",
+          "2462285958_f2e4222296_o_edit_3.jpg"
+        ],
+        "lincir_winner": "1018881953_a1ea1a97fb_o_edit_1.jpg",
+        "pure_winner": "1018881953_a1ea1a97fb_o_edit_7.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 772,
+        "reference": "4674549826_7f88c417d6_o.jpg",
+        "instruction": "Modify the person that is ahead of the other one into a car",
+        "candidates": [
+          "4674549826_7f88c417d6_o_edit_6.jpg",
+          "4674549826_7f88c417d6_o_edit_7.jpg",
+          "4674549826_7f88c417d6_o_edit_2.jpg",
+          "4674549826_7f88c417d6_o_edit_5.jpg",
+          "4674549826_7f88c417d6_o_edit_1.jpg",
+          "4674549826_7f88c417d6_o_edit_3.jpg",
+          "15982003555_778e5124b6_o_edit_1.jpg",
+          "5037953551_3dc5a9b244_o.jpg",
+          "5037953551_3dc5a9b244_o_edit_6.jpg",
+          "5037953551_3dc5a9b244_o_edit_7.jpg"
+        ],
+        "pure_order": [
+          "4674549826_7f88c417d6_o_edit_5.jpg",
+          "5037953551_3dc5a9b244_o_edit_6.jpg",
+          "4674549826_7f88c417d6_o_edit_6.jpg",
+          "4674549826_7f88c417d6_o_edit_7.jpg",
+          "4674549826_7f88c417d6_o_edit_1.jpg",
+          "4674549826_7f88c417d6_o_edit_2.jpg",
+          "4674549826_7f88c417d6_o_edit_3.jpg",
+          "15982003555_778e5124b6_o_edit_1.jpg",
+          "5037953551_3dc5a9b244_o.jpg",
+          "5037953551_3dc5a9b244_o_edit_7.jpg"
+        ],
+        "lincir_winner": "4674549826_7f88c417d6_o_edit_6.jpg",
+        "pure_winner": "4674549826_7f88c417d6_o_edit_5.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 1461,
+        "reference": "2805921670_3464e9a8bb_o.jpg",
+        "instruction": "Erase the red one",
+        "candidates": [
+          "2805921670_3464e9a8bb_o_edit_6.jpg",
+          "2805921670_3464e9a8bb_o_edit_5.jpg",
+          "2805921670_3464e9a8bb_o_edit_4.jpg",
+          "2805921670_3464e9a8bb_o_edit_2.jpg",
+          "2805921670_3464e9a8bb_o_edit_1.jpg",
+          "11285673_cb5e242171_o_edit_4.jpg",
+          "11285673_cb5e242171_o_edit_2.jpg",
+          "11285673_cb5e242171_o_edit_5.jpg",
+          "1795867315_f1b4f239f8_o_edit_2.jpg",
+          "1795867315_f1b4f239f8_o_edit_1.jpg"
+        ],
+        "pure_order": [
+          "2805921670_3464e9a8bb_o_edit_1.jpg",
+          "2805921670_3464e9a8bb_o_edit_5.jpg",
+          "2805921670_3464e9a8bb_o_edit_2.jpg",
+          "2805921670_3464e9a8bb_o_edit_6.jpg",
+          "2805921670_3464e9a8bb_o_edit_4.jpg",
+          "11285673_cb5e242171_o_edit_4.jpg",
+          "11285673_cb5e242171_o_edit_2.jpg",
+          "1795867315_f1b4f239f8_o_edit_2.jpg",
+          "11285673_cb5e242171_o_edit_5.jpg",
+          "1795867315_f1b4f239f8_o_edit_1.jpg"
+        ],
+        "lincir_winner": "2805921670_3464e9a8bb_o_edit_6.jpg",
+        "pure_winner": "2805921670_3464e9a8bb_o_edit_1.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 1478,
+        "reference": "107705750_4447689a3a_o.jpg",
+        "instruction": "Append the portable carry-on used for holding personal items, designed to be worn on the back",
+        "candidates": [
+          "107705750_4447689a3a_o_edit_6.jpg",
+          "107705750_4447689a3a_o_edit_5.jpg",
+          "478698978_4dfd889dee_o_edit_1.jpg",
+          "7441147580_09b1d27ba5_o_edit_2.jpg",
+          "7441147580_09b1d27ba5_o_edit_6.jpg",
+          "107705750_4447689a3a_o_edit_4.jpg",
+          "12215774463_6db4d55c25_o_edit_6.jpg",
+          "478698978_4dfd889dee_o.jpg",
+          "478698978_4dfd889dee_o_edit_2.jpg",
+          "7441147580_09b1d27ba5_o.jpg"
+        ],
+        "pure_order": [
+          "107705750_4447689a3a_o_edit_6.jpg",
+          "107705750_4447689a3a_o_edit_5.jpg",
+          "107705750_4447689a3a_o_edit_4.jpg",
+          "12215774463_6db4d55c25_o_edit_6.jpg",
+          "478698978_4dfd889dee_o.jpg",
+          "478698978_4dfd889dee_o_edit_2.jpg",
+          "478698978_4dfd889dee_o_edit_1.jpg",
+          "7441147580_09b1d27ba5_o_edit_6.jpg",
+          "7441147580_09b1d27ba5_o_edit_2.jpg",
+          "7441147580_09b1d27ba5_o.jpg"
+        ],
+        "lincir_winner": "107705750_4447689a3a_o_edit_6.jpg",
+        "pure_winner": "107705750_4447689a3a_o_edit_6.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": false
+      },
+      {
+        "query_id": 1293,
+        "reference": "1018881953_a1ea1a97fb_o.jpg",
+        "instruction": "Interchange the person that is standing on the concrete bench and holding a skateboard vertically in his hands, with a person sitting",
+        "candidates": [
+          "1018881953_a1ea1a97fb_o_edit_5.jpg",
+          "1018881953_a1ea1a97fb_o_edit_1.jpg",
+          "1018881953_a1ea1a97fb_o_edit_7.jpg",
+          "1018881953_a1ea1a97fb_o_edit_6.jpg",
+          "1018881953_a1ea1a97fb_o_edit_2.jpg",
+          "1018881953_a1ea1a97fb_o_edit_3.jpg",
+          "1018881953_a1ea1a97fb_o_edit_4.jpg",
+          "4674549826_7f88c417d6_o_edit_3.jpg",
+          "4674549826_7f88c417d6_o_edit_1.jpg",
+          "2667276253_e762b7db41_o_edit_3.jpg"
+        ],
+        "pure_order": [
+          "1018881953_a1ea1a97fb_o_edit_6.jpg",
+          "1018881953_a1ea1a97fb_o_edit_4.jpg",
+          "1018881953_a1ea1a97fb_o_edit_5.jpg",
+          "1018881953_a1ea1a97fb_o_edit_7.jpg",
+          "1018881953_a1ea1a97fb_o_edit_2.jpg",
+          "1018881953_a1ea1a97fb_o_edit_3.jpg",
+          "1018881953_a1ea1a97fb_o_edit_1.jpg",
+          "4674549826_7f88c417d6_o_edit_1.jpg",
+          "2667276253_e762b7db41_o_edit_3.jpg",
+          "4674549826_7f88c417d6_o_edit_3.jpg"
+        ],
+        "lincir_winner": "1018881953_a1ea1a97fb_o_edit_5.jpg",
+        "pure_winner": "1018881953_a1ea1a97fb_o_edit_6.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 1284,
+        "reference": "5497433341_8320f65620_o.jpg",
+        "instruction": "Eliminate a household appliance designed to clean clothes and textiles by agitating them in water with detergent",
+        "candidates": [
+          "5497433341_8320f65620_o_edit_6.jpg",
+          "5497433341_8320f65620_o_edit_1.jpg",
+          "5497433341_8320f65620_o_edit_4.jpg",
+          "5497433341_8320f65620_o_edit_7.jpg",
+          "5497433341_8320f65620_o_edit_5.jpg",
+          "15202858944_9d55d0e453_o_edit_3.jpg",
+          "1795867315_f1b4f239f8_o_edit_10.jpg",
+          "4471217462_08a17391f1_o_edit_4.jpg",
+          "3634015608_bf2e276710_o_edit_3.jpg",
+          "5497433341_8320f65620_o_edit_2.jpg"
+        ],
+        "pure_order": [
+          "5497433341_8320f65620_o_edit_7.jpg",
+          "5497433341_8320f65620_o_edit_6.jpg",
+          "5497433341_8320f65620_o_edit_5.jpg",
+          "5497433341_8320f65620_o_edit_2.jpg",
+          "5497433341_8320f65620_o_edit_4.jpg",
+          "5497433341_8320f65620_o_edit_1.jpg",
+          "1795867315_f1b4f239f8_o_edit_10.jpg",
+          "4471217462_08a17391f1_o_edit_4.jpg",
+          "15202858944_9d55d0e453_o_edit_3.jpg",
+          "3634015608_bf2e276710_o_edit_3.jpg"
+        ],
+        "lincir_winner": "5497433341_8320f65620_o_edit_6.jpg",
+        "pure_winner": "5497433341_8320f65620_o_edit_7.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 1036,
+        "reference": "4471217462_08a17391f1_o.jpg",
+        "instruction": "Enclose a sink.",
+        "candidates": [
+          "4471217462_08a17391f1_o_edit_5.jpg",
+          "4471217462_08a17391f1_o_edit_4.jpg",
+          "4471217462_08a17391f1_o_edit_2.jpg",
+          "4471217462_08a17391f1_o_edit_6.jpg",
+          "4471217462_08a17391f1_o_edit_7.jpg",
+          "4471217462_08a17391f1_o_edit_3.jpg",
+          "4471217462_08a17391f1_o_edit_1.jpg",
+          "15202858944_9d55d0e453_o_edit_3.jpg",
+          "2021233703_4a56a5d7ef_o_edit_3.jpg",
+          "3634015608_bf2e276710_o_edit_1.jpg"
+        ],
+        "pure_order": [
+          "4471217462_08a17391f1_o_edit_6.jpg",
+          "4471217462_08a17391f1_o_edit_5.jpg",
+          "4471217462_08a17391f1_o_edit_4.jpg",
+          "4471217462_08a17391f1_o_edit_3.jpg",
+          "15202858944_9d55d0e453_o_edit_3.jpg",
+          "4471217462_08a17391f1_o_edit_1.jpg",
+          "4471217462_08a17391f1_o_edit_2.jpg",
+          "3634015608_bf2e276710_o_edit_1.jpg",
+          "2021233703_4a56a5d7ef_o_edit_3.jpg",
+          "4471217462_08a17391f1_o_edit_7.jpg"
+        ],
+        "lincir_winner": "4471217462_08a17391f1_o_edit_5.jpg",
+        "pure_winner": "4471217462_08a17391f1_o_edit_6.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 749,
+        "reference": "107705750_4447689a3a_o.jpg",
+        "instruction": "Displace the container used for holding and drinking liquids. with a backpack",
+        "candidates": [
+          "107705750_4447689a3a_o_edit_6.jpg",
+          "107705750_4447689a3a_o_edit_4.jpg",
+          "107705750_4447689a3a_o_edit_7.jpg",
+          "107705750_4447689a3a_o_edit_5.jpg",
+          "12215774463_6db4d55c25_o_edit_2.jpg",
+          "1825416129_7974fbccb1_o_edit_1.jpg",
+          "12215774463_6db4d55c25_o_edit_6.jpg",
+          "12215774463_6db4d55c25_o_edit_4.jpg",
+          "3467338552_58dc427cd4_o_edit_11.jpg",
+          "12215774463_6db4d55c25_o.jpg"
+        ],
+        "pure_order": [
+          "107705750_4447689a3a_o_edit_5.jpg",
+          "107705750_4447689a3a_o_edit_6.jpg",
+          "107705750_4447689a3a_o_edit_4.jpg",
+          "12215774463_6db4d55c25_o_edit_2.jpg",
+          "12215774463_6db4d55c25_o.jpg",
+          "12215774463_6db4d55c25_o_edit_4.jpg",
+          "12215774463_6db4d55c25_o_edit_6.jpg",
+          "107705750_4447689a3a_o_edit_7.jpg",
+          "1825416129_7974fbccb1_o_edit_1.jpg",
+          "3467338552_58dc427cd4_o_edit_11.jpg"
+        ],
+        "lincir_winner": "107705750_4447689a3a_o_edit_6.jpg",
+        "pure_winner": "107705750_4447689a3a_o_edit_5.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 1377,
+        "reference": "4857389063_5ea27080bd_o.jpg",
+        "instruction": "Get rid of an orange dice",
+        "candidates": [
+          "4857389063_5ea27080bd_o_edit_10.jpg",
+          "4857389063_5ea27080bd_o_edit_3.jpg",
+          "4857389063_5ea27080bd_o_edit_1.jpg",
+          "4857389063_5ea27080bd_o_edit_4.jpg",
+          "4857389063_5ea27080bd_o_edit_8.jpg",
+          "4857389063_5ea27080bd_o_edit_9.jpg",
+          "4857389063_5ea27080bd_o_edit_2.jpg",
+          "4857389063_5ea27080bd_o_edit_7.jpg",
+          "4857389063_5ea27080bd_o_edit_6.jpg",
+          "5070013914_3ab4b05dd4_o_edit_2.jpg"
+        ],
+        "pure_order": [
+          "4857389063_5ea27080bd_o_edit_2.jpg",
+          "4857389063_5ea27080bd_o_edit_8.jpg",
+          "4857389063_5ea27080bd_o_edit_3.jpg",
+          "4857389063_5ea27080bd_o_edit_7.jpg",
+          "4857389063_5ea27080bd_o_edit_1.jpg",
+          "4857389063_5ea27080bd_o_edit_9.jpg",
+          "4857389063_5ea27080bd_o_edit_10.jpg",
+          "4857389063_5ea27080bd_o_edit_6.jpg",
+          "4857389063_5ea27080bd_o_edit_4.jpg",
+          "5070013914_3ab4b05dd4_o_edit_2.jpg"
+        ],
+        "lincir_winner": "4857389063_5ea27080bd_o_edit_10.jpg",
+        "pure_winner": "4857389063_5ea27080bd_o_edit_2.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 1249,
+        "reference": "14166011059_7deb267c19_o_edit_3.jpg",
+        "instruction": "Embed the audio device used to amplify the speaker's voice during the presentation.",
+        "candidates": [
+          "14166011059_7deb267c19_o_edit_4.jpg",
+          "14166011059_7deb267c19_o_edit_6.jpg",
+          "14166011059_7deb267c19_o_edit_1.jpg",
+          "14166011059_7deb267c19_o_edit_2.jpg",
+          "14166011059_7deb267c19_o_edit_5.jpg",
+          "14166011059_7deb267c19_o_edit_7.jpg",
+          "14166011059_7deb267c19_o.jpg",
+          "8113981728_48f9cf284b_o_edit_2.jpg",
+          "11409661743_0a7a3d5059_o_edit_5.jpg",
+          "8113981728_48f9cf284b_o_edit_5.jpg"
+        ],
+        "pure_order": [
+          "14166011059_7deb267c19_o_edit_7.jpg",
+          "14166011059_7deb267c19_o_edit_6.jpg",
+          "14166011059_7deb267c19_o_edit_1.jpg",
+          "14166011059_7deb267c19_o.jpg",
+          "14166011059_7deb267c19_o_edit_4.jpg",
+          "8113981728_48f9cf284b_o_edit_2.jpg",
+          "14166011059_7deb267c19_o_edit_2.jpg",
+          "8113981728_48f9cf284b_o_edit_5.jpg",
+          "14166011059_7deb267c19_o_edit_5.jpg",
+          "11409661743_0a7a3d5059_o_edit_5.jpg"
+        ],
+        "lincir_winner": "14166011059_7deb267c19_o_edit_4.jpg",
+        "pure_winner": "14166011059_7deb267c19_o_edit_7.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 477,
+        "reference": "558030590_17b5ecf0e8_o.jpg",
+        "instruction": "Overwrite a top fish with a knife",
+        "candidates": [
+          "558030590_17b5ecf0e8_o_edit_6.jpg",
+          "558030590_17b5ecf0e8_o_edit_4.jpg",
+          "3884311555_ce6f37b3fa_o_edit_3.jpg",
+          "558030590_17b5ecf0e8_o_edit_5.jpg",
+          "3884311555_ce6f37b3fa_o_edit_5.jpg",
+          "3884311555_ce6f37b3fa_o_edit_4.jpg",
+          "558030590_17b5ecf0e8_o_edit_2.jpg",
+          "3884311555_ce6f37b3fa_o_edit_6.jpg",
+          "3884311555_ce6f37b3fa_o_edit_2.jpg",
+          "3884311555_ce6f37b3fa_o_edit_1.jpg"
+        ],
+        "pure_order": [
+          "558030590_17b5ecf0e8_o_edit_6.jpg",
+          "558030590_17b5ecf0e8_o_edit_5.jpg",
+          "558030590_17b5ecf0e8_o_edit_4.jpg",
+          "558030590_17b5ecf0e8_o_edit_2.jpg",
+          "3884311555_ce6f37b3fa_o_edit_2.jpg",
+          "3884311555_ce6f37b3fa_o_edit_3.jpg",
+          "3884311555_ce6f37b3fa_o_edit_5.jpg",
+          "3884311555_ce6f37b3fa_o_edit_1.jpg",
+          "3884311555_ce6f37b3fa_o_edit_6.jpg",
+          "3884311555_ce6f37b3fa_o_edit_4.jpg"
+        ],
+        "lincir_winner": "558030590_17b5ecf0e8_o_edit_6.jpg",
+        "pure_winner": "558030590_17b5ecf0e8_o_edit_6.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": false
+      },
+      {
+        "query_id": 1437,
+        "reference": "5433834620_0517efc08c_o.jpg",
+        "instruction": "Withdraw the smaller ship",
+        "candidates": [
+          "5433834620_0517efc08c_o_edit_4.jpg",
+          "5433834620_0517efc08c_o_edit_6.jpg",
+          "5433834620_0517efc08c_o_edit_5.jpg",
+          "5433834620_0517efc08c_o_edit_2.jpg",
+          "5433834620_0517efc08c_o_edit_1.jpg",
+          "15076407225_e68aaf7bf2_o_edit_2.jpg",
+          "15076407225_e68aaf7bf2_o.jpg",
+          "15076407225_e68aaf7bf2_o_edit_1.jpg",
+          "5433834620_0517efc08c_o_edit_7.jpg",
+          "2385164071_3985cb5069_o_edit_4.jpg"
+        ],
+        "pure_order": [
+          "5433834620_0517efc08c_o_edit_1.jpg",
+          "5433834620_0517efc08c_o_edit_5.jpg",
+          "5433834620_0517efc08c_o_edit_2.jpg",
+          "5433834620_0517efc08c_o_edit_6.jpg",
+          "5433834620_0517efc08c_o_edit_7.jpg",
+          "15076407225_e68aaf7bf2_o_edit_2.jpg",
+          "5433834620_0517efc08c_o_edit_4.jpg",
+          "15076407225_e68aaf7bf2_o_edit_1.jpg",
+          "15076407225_e68aaf7bf2_o.jpg",
+          "2385164071_3985cb5069_o_edit_4.jpg"
+        ],
+        "lincir_winner": "5433834620_0517efc08c_o_edit_4.jpg",
+        "pure_winner": "5433834620_0517efc08c_o_edit_1.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 1789,
+        "reference": "1018881953_a1ea1a97fb_o.jpg",
+        "instruction": "Incorporate a person who is sitting",
+        "candidates": [
+          "1018881953_a1ea1a97fb_o_edit_5.jpg",
+          "1018881953_a1ea1a97fb_o_edit_6.jpg",
+          "1018881953_a1ea1a97fb_o_edit_7.jpg",
+          "1018881953_a1ea1a97fb_o_edit_1.jpg",
+          "1018881953_a1ea1a97fb_o_edit_2.jpg",
+          "1018881953_a1ea1a97fb_o_edit_4.jpg",
+          "1018881953_a1ea1a97fb_o_edit_3.jpg",
+          "2462285958_f2e4222296_o_edit_3.jpg",
+          "9282885068_00ec40588c_o_edit_3.jpg",
+          "5731813537_7a3f8f88d8_o_edit_1.jpg"
+        ],
+        "pure_order": [
+          "1018881953_a1ea1a97fb_o_edit_6.jpg",
+          "1018881953_a1ea1a97fb_o_edit_4.jpg",
+          "1018881953_a1ea1a97fb_o_edit_5.jpg",
+          "1018881953_a1ea1a97fb_o_edit_7.jpg",
+          "1018881953_a1ea1a97fb_o_edit_1.jpg",
+          "9282885068_00ec40588c_o_edit_3.jpg",
+          "1018881953_a1ea1a97fb_o_edit_2.jpg",
+          "1018881953_a1ea1a97fb_o_edit_3.jpg",
+          "2462285958_f2e4222296_o_edit_3.jpg",
+          "5731813537_7a3f8f88d8_o_edit_1.jpg"
+        ],
+        "lincir_winner": "1018881953_a1ea1a97fb_o_edit_5.jpg",
+        "pure_winner": "1018881953_a1ea1a97fb_o_edit_6.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 981,
+        "reference": "9477983568_1599483306_o.jpg",
+        "instruction": "Substitute the fish that is closer to the camera with a seal",
+        "candidates": [
+          "9477983568_1599483306_o_edit_4.jpg",
+          "9477983568_1599483306_o_edit_5.jpg",
+          "9477983568_1599483306_o_edit_6.jpg",
+          "3350144292_acb1c75ea0_o_edit_7.jpg",
+          "3350144292_acb1c75ea0_o.jpg",
+          "3350144292_acb1c75ea0_o_edit_6.jpg",
+          "6386028829_1aa651598e_o_edit_3.jpg",
+          "3350144292_acb1c75ea0_o_edit_2.jpg",
+          "2526396252_bce29802c7_o_edit_6.jpg",
+          "5604175375_1745e96f25_o_edit_3.jpg"
+        ],
+        "pure_order": [
+          "9477983568_1599483306_o_edit_6.jpg",
+          "9477983568_1599483306_o_edit_4.jpg",
+          "9477983568_1599483306_o_edit_5.jpg",
+          "3350144292_acb1c75ea0_o_edit_7.jpg",
+          "3350144292_acb1c75ea0_o.jpg",
+          "3350144292_acb1c75ea0_o_edit_2.jpg",
+          "3350144292_acb1c75ea0_o_edit_6.jpg",
+          "2526396252_bce29802c7_o_edit_6.jpg",
+          "6386028829_1aa651598e_o_edit_3.jpg",
+          "5604175375_1745e96f25_o_edit_3.jpg"
+        ],
+        "lincir_winner": "9477983568_1599483306_o_edit_4.jpg",
+        "pure_winner": "9477983568_1599483306_o_edit_6.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 1830,
+        "reference": "3633202099_ec23d3db0d_o.jpg",
+        "instruction": "Delete the dog that is sitting upright",
+        "candidates": [
+          "3633202099_ec23d3db0d_o_edit_7.jpg",
+          "3633202099_ec23d3db0d_o_edit_2.jpg",
+          "3633202099_ec23d3db0d_o_edit_1.jpg",
+          "2066042092_26a78de4e9_o.jpg",
+          "3633202099_ec23d3db0d_o_edit_4.jpg",
+          "83986167_aa2a65a73f_o_edit_5.jpg",
+          "7857041256_2efd778cd2_o_edit_4.jpg",
+          "8645814897_7cc0e4445c_o.jpg",
+          "3633202099_ec23d3db0d_o_edit_6.jpg",
+          "2066042092_26a78de4e9_o_edit_7.jpg"
+        ],
+        "pure_order": [
+          "3633202099_ec23d3db0d_o_edit_2.jpg",
+          "3633202099_ec23d3db0d_o_edit_1.jpg",
+          "3633202099_ec23d3db0d_o_edit_7.jpg",
+          "3633202099_ec23d3db0d_o_edit_6.jpg",
+          "3633202099_ec23d3db0d_o_edit_4.jpg",
+          "8645814897_7cc0e4445c_o.jpg",
+          "83986167_aa2a65a73f_o_edit_5.jpg",
+          "2066042092_26a78de4e9_o_edit_7.jpg",
+          "2066042092_26a78de4e9_o.jpg",
+          "7857041256_2efd778cd2_o_edit_4.jpg"
+        ],
+        "lincir_winner": "3633202099_ec23d3db0d_o_edit_7.jpg",
+        "pure_winner": "3633202099_ec23d3db0d_o_edit_2.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 1012,
+        "reference": "3112739384_e026bc5d04_o_edit_3.jpg",
+        "instruction": "Include a horse drawing at the top",
+        "candidates": [
+          "3112739384_e026bc5d04_o_edit_2.jpg",
+          "3112739384_e026bc5d04_o_edit_7.jpg",
+          "3112739384_e026bc5d04_o.jpg",
+          "3112739384_e026bc5d04_o_edit_1.jpg",
+          "521907607_acea1d92ca_o_edit_3.jpg",
+          "8568929410_7743461956_o_edit_3.jpg",
+          "139994906_b5ea95adab_o_edit_7.jpg",
+          "3112739384_e026bc5d04_o_edit_5.jpg",
+          "3112739384_e026bc5d04_o_edit_4.jpg",
+          "3112739384_e026bc5d04_o_edit_6.jpg"
+        ],
+        "pure_order": [
+          "3112739384_e026bc5d04_o.jpg",
+          "3112739384_e026bc5d04_o_edit_7.jpg",
+          "3112739384_e026bc5d04_o_edit_2.jpg",
+          "3112739384_e026bc5d04_o_edit_5.jpg",
+          "3112739384_e026bc5d04_o_edit_1.jpg",
+          "3112739384_e026bc5d04_o_edit_6.jpg",
+          "3112739384_e026bc5d04_o_edit_4.jpg",
+          "139994906_b5ea95adab_o_edit_7.jpg",
+          "8568929410_7743461956_o_edit_3.jpg",
+          "521907607_acea1d92ca_o_edit_3.jpg"
+        ],
+        "lincir_winner": "3112739384_e026bc5d04_o_edit_2.jpg",
+        "pure_winner": "3112739384_e026bc5d04_o.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 338,
+        "reference": "6372707471_23fe613331_o.jpg",
+        "instruction": "Adjust the person who tries to hit the ball to a gorilla",
+        "candidates": [
+          "6372707471_23fe613331_o_edit_5.jpg",
+          "6372707471_23fe613331_o_edit_4.jpg",
+          "6372707471_23fe613331_o_edit_6.jpg",
+          "6372707471_23fe613331_o_edit_3.jpg",
+          "6372707471_23fe613331_o_edit_1.jpg",
+          "6372707471_23fe613331_o_edit_7.jpg",
+          "6372707471_23fe613331_o_edit_2.jpg",
+          "2204499955_cc1454e720_o_edit_5.jpg",
+          "3564158884_899c5676e2_o_edit_4.jpg",
+          "3564158884_899c5676e2_o_edit_5.jpg"
+        ],
+        "pure_order": [
+          "6372707471_23fe613331_o_edit_5.jpg",
+          "6372707471_23fe613331_o_edit_6.jpg",
+          "6372707471_23fe613331_o_edit_4.jpg",
+          "6372707471_23fe613331_o_edit_3.jpg",
+          "3564158884_899c5676e2_o_edit_5.jpg",
+          "6372707471_23fe613331_o_edit_1.jpg",
+          "6372707471_23fe613331_o_edit_7.jpg",
+          "6372707471_23fe613331_o_edit_2.jpg",
+          "3564158884_899c5676e2_o_edit_4.jpg",
+          "2204499955_cc1454e720_o_edit_5.jpg"
+        ],
+        "lincir_winner": "6372707471_23fe613331_o_edit_5.jpg",
+        "pure_winner": "6372707471_23fe613331_o_edit_5.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": false
+      },
+      {
+        "query_id": 1525,
+        "reference": "107705750_4447689a3a_o.jpg",
+        "instruction": "Remove the cup.",
+        "candidates": [
+          "107705750_4447689a3a_o_edit_7.jpg",
+          "3467338552_58dc427cd4_o_edit_9.jpg",
+          "107705750_4447689a3a_o_edit_6.jpg",
+          "3467338552_58dc427cd4_o_edit_8.jpg",
+          "3467338552_58dc427cd4_o_edit_11.jpg",
+          "3467338552_58dc427cd4_o_edit_10.jpg",
+          "3467338552_58dc427cd4_o_edit_1.jpg",
+          "11285673_cb5e242171_o_edit_2.jpg",
+          "3467338552_58dc427cd4_o_edit_3.jpg",
+          "107705750_4447689a3a_o_edit_1.jpg"
+        ],
+        "pure_order": [
+          "107705750_4447689a3a_o_edit_7.jpg",
+          "107705750_4447689a3a_o_edit_1.jpg",
+          "107705750_4447689a3a_o_edit_6.jpg",
+          "3467338552_58dc427cd4_o_edit_11.jpg",
+          "11285673_cb5e242171_o_edit_2.jpg",
+          "3467338552_58dc427cd4_o_edit_10.jpg",
+          "3467338552_58dc427cd4_o_edit_8.jpg",
+          "3467338552_58dc427cd4_o_edit_1.jpg",
+          "3467338552_58dc427cd4_o_edit_3.jpg",
+          "3467338552_58dc427cd4_o_edit_9.jpg"
+        ],
+        "lincir_winner": "107705750_4447689a3a_o_edit_7.jpg",
+        "pure_winner": "107705750_4447689a3a_o_edit_7.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": false
+      },
+      {
+        "query_id": 173,
+        "reference": "14166011059_7deb267c19_o_edit_3.jpg",
+        "instruction": "Attach the flower.",
+        "candidates": [
+          "14166011059_7deb267c19_o_edit_2.jpg",
+          "14166011059_7deb267c19_o_edit_6.jpg",
+          "14166011059_7deb267c19_o.jpg",
+          "14166011059_7deb267c19_o_edit_5.jpg",
+          "14166011059_7deb267c19_o_edit_7.jpg",
+          "14166011059_7deb267c19_o_edit_4.jpg",
+          "8716133488_9238ed098a_o_edit_2.jpg",
+          "8716133488_9238ed098a_o_edit_5.jpg",
+          "14166011059_7deb267c19_o_edit_1.jpg",
+          "8716133488_9238ed098a_o.jpg"
+        ],
+        "pure_order": [
+          "14166011059_7deb267c19_o_edit_2.jpg",
+          "14166011059_7deb267c19_o_edit_7.jpg",
+          "14166011059_7deb267c19_o.jpg",
+          "14166011059_7deb267c19_o_edit_5.jpg",
+          "14166011059_7deb267c19_o_edit_6.jpg",
+          "8716133488_9238ed098a_o_edit_2.jpg",
+          "8716133488_9238ed098a_o_edit_5.jpg",
+          "8716133488_9238ed098a_o.jpg",
+          "14166011059_7deb267c19_o_edit_1.jpg",
+          "14166011059_7deb267c19_o_edit_4.jpg"
+        ],
+        "lincir_winner": "14166011059_7deb267c19_o_edit_2.jpg",
+        "pure_winner": "14166011059_7deb267c19_o_edit_2.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": false
+      },
+      {
+        "query_id": 1600,
+        "reference": "2066042092_26a78de4e9_o.jpg",
+        "instruction": "Substitute a left dog with a cat",
+        "candidates": [
+          "2066042092_26a78de4e9_o_edit_6.jpg",
+          "2066042092_26a78de4e9_o_edit_5.jpg",
+          "2066042092_26a78de4e9_o_edit_4.jpg",
+          "2066042092_26a78de4e9_o_edit_7.jpg",
+          "2066042092_26a78de4e9_o_edit_1.jpg",
+          "5589209883_d4e85eb8c2_o_edit_6.jpg",
+          "2066042092_26a78de4e9_o_edit_2.jpg",
+          "3798167191_6939c5d733_o_edit_4.jpg",
+          "3798167191_6939c5d733_o_edit_5.jpg",
+          "6860873069_7b217768e2_o_edit_7.jpg"
+        ],
+        "pure_order": [
+          "2066042092_26a78de4e9_o_edit_6.jpg",
+          "2066042092_26a78de4e9_o_edit_5.jpg",
+          "2066042092_26a78de4e9_o_edit_4.jpg",
+          "5589209883_d4e85eb8c2_o_edit_6.jpg",
+          "2066042092_26a78de4e9_o_edit_2.jpg",
+          "2066042092_26a78de4e9_o_edit_7.jpg",
+          "2066042092_26a78de4e9_o_edit_1.jpg",
+          "3798167191_6939c5d733_o_edit_4.jpg",
+          "3798167191_6939c5d733_o_edit_5.jpg",
+          "6860873069_7b217768e2_o_edit_7.jpg"
+        ],
+        "lincir_winner": "2066042092_26a78de4e9_o_edit_6.jpg",
+        "pure_winner": "2066042092_26a78de4e9_o_edit_6.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": false
+      },
+      {
+        "query_id": 1502,
+        "reference": "5429182029_848fd0de89_o.jpg",
+        "instruction": "Delete the smaller object",
+        "candidates": [
+          "5429182029_848fd0de89_o_edit_6.jpg",
+          "5429182029_848fd0de89_o_edit_7.jpg",
+          "5429182029_848fd0de89_o_edit_2.jpg",
+          "5429182029_848fd0de89_o_edit_5.jpg",
+          "8568929410_7743461956_o_edit_1.jpg",
+          "5017871533_d0730e19f2_o_edit_5.jpg",
+          "8173482551_e0dfbd7899_o_edit_7.jpg",
+          "8568929410_7743461956_o_edit_2.jpg",
+          "5017871533_d0730e19f2_o_edit_4.jpg",
+          "3467338552_58dc427cd4_o_edit_9.jpg"
+        ],
+        "pure_order": [
+          "5429182029_848fd0de89_o_edit_2.jpg",
+          "5429182029_848fd0de89_o_edit_5.jpg",
+          "5429182029_848fd0de89_o_edit_7.jpg",
+          "5429182029_848fd0de89_o_edit_6.jpg",
+          "8173482551_e0dfbd7899_o_edit_7.jpg",
+          "5017871533_d0730e19f2_o_edit_5.jpg",
+          "5017871533_d0730e19f2_o_edit_4.jpg",
+          "8568929410_7743461956_o_edit_1.jpg",
+          "8568929410_7743461956_o_edit_2.jpg",
+          "3467338552_58dc427cd4_o_edit_9.jpg"
+        ],
+        "lincir_winner": "5429182029_848fd0de89_o_edit_6.jpg",
+        "pure_winner": "5429182029_848fd0de89_o_edit_2.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 1463,
+        "reference": "3633202099_ec23d3db0d_o_edit_3.jpg",
+        "instruction": "Append the dog that is lying down on the grass in a relaxed posture",
+        "candidates": [
+          "3633202099_ec23d3db0d_o_edit_2.jpg",
+          "3633202099_ec23d3db0d_o_edit_1.jpg",
+          "15013294535_674943d7f0_o_edit_3.jpg",
+          "83986167_aa2a65a73f_o_edit_1.jpg",
+          "3633202099_ec23d3db0d_o.jpg",
+          "5653242957_ee17f662a2_o_edit_3.jpg",
+          "3633202099_ec23d3db0d_o_edit_7.jpg",
+          "2066042092_26a78de4e9_o_edit_1.jpg",
+          "83986167_aa2a65a73f_o_edit_3.jpg",
+          "8256785296_40a54efcae_o_edit_3.jpg"
+        ],
+        "pure_order": [
+          "3633202099_ec23d3db0d_o_edit_2.jpg",
+          "3633202099_ec23d3db0d_o.jpg",
+          "3633202099_ec23d3db0d_o_edit_7.jpg",
+          "83986167_aa2a65a73f_o_edit_1.jpg",
+          "3633202099_ec23d3db0d_o_edit_1.jpg",
+          "2066042092_26a78de4e9_o_edit_1.jpg",
+          "83986167_aa2a65a73f_o_edit_3.jpg",
+          "5653242957_ee17f662a2_o_edit_3.jpg",
+          "15013294535_674943d7f0_o_edit_3.jpg",
+          "8256785296_40a54efcae_o_edit_3.jpg"
+        ],
+        "lincir_winner": "3633202099_ec23d3db0d_o_edit_2.jpg",
+        "pure_winner": "3633202099_ec23d3db0d_o_edit_2.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": false
+      },
+      {
+        "query_id": 183,
+        "reference": "318026910_159a1e30f0_o.jpg",
+        "instruction": "Make the animal that is positioned closer to the camera into a horse",
+        "candidates": [
+          "318026910_159a1e30f0_o_edit_4.jpg",
+          "318026910_159a1e30f0_o_edit_5.jpg",
+          "318026910_159a1e30f0_o_edit_6.jpg",
+          "139994906_b5ea95adab_o_edit_7.jpg",
+          "139994906_b5ea95adab_o_edit_1.jpg",
+          "139994906_b5ea95adab_o_edit_2.jpg",
+          "4042032869_ed5a00beac_o_edit_4.jpg",
+          "139994906_b5ea95adab_o.jpg",
+          "318026910_159a1e30f0_o_edit_7.jpg",
+          "4042032869_ed5a00beac_o_edit_5.jpg"
+        ],
+        "pure_order": [
+          "318026910_159a1e30f0_o_edit_5.jpg",
+          "4042032869_ed5a00beac_o_edit_5.jpg",
+          "318026910_159a1e30f0_o_edit_4.jpg",
+          "139994906_b5ea95adab_o_edit_7.jpg",
+          "4042032869_ed5a00beac_o_edit_4.jpg",
+          "139994906_b5ea95adab_o.jpg",
+          "318026910_159a1e30f0_o_edit_6.jpg",
+          "139994906_b5ea95adab_o_edit_1.jpg",
+          "139994906_b5ea95adab_o_edit_2.jpg",
+          "318026910_159a1e30f0_o_edit_7.jpg"
+        ],
+        "lincir_winner": "318026910_159a1e30f0_o_edit_4.jpg",
+        "pure_winner": "318026910_159a1e30f0_o_edit_5.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 815,
+        "reference": "4857389063_5ea27080bd_o.jpg",
+        "instruction": "Withdraw a green dice",
+        "candidates": [
+          "4857389063_5ea27080bd_o_edit_8.jpg",
+          "4857389063_5ea27080bd_o_edit_1.jpg",
+          "4857389063_5ea27080bd_o_edit_4.jpg",
+          "4857389063_5ea27080bd_o_edit_10.jpg",
+          "4857389063_5ea27080bd_o_edit_2.jpg",
+          "4857389063_5ea27080bd_o_edit_3.jpg",
+          "5070013914_3ab4b05dd4_o_edit_2.jpg",
+          "4857389063_5ea27080bd_o_edit_5.jpg",
+          "4857389063_5ea27080bd_o_edit_7.jpg",
+          "4857389063_5ea27080bd_o_edit_9.jpg"
+        ],
+        "pure_order": [
+          "4857389063_5ea27080bd_o_edit_8.jpg",
+          "4857389063_5ea27080bd_o_edit_2.jpg",
+          "4857389063_5ea27080bd_o_edit_5.jpg",
+          "4857389063_5ea27080bd_o_edit_7.jpg",
+          "4857389063_5ea27080bd_o_edit_9.jpg",
+          "4857389063_5ea27080bd_o_edit_1.jpg",
+          "4857389063_5ea27080bd_o_edit_4.jpg",
+          "4857389063_5ea27080bd_o_edit_3.jpg",
+          "4857389063_5ea27080bd_o_edit_10.jpg",
+          "5070013914_3ab4b05dd4_o_edit_2.jpg"
+        ],
+        "lincir_winner": "4857389063_5ea27080bd_o_edit_8.jpg",
+        "pure_winner": "4857389063_5ea27080bd_o_edit_8.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": false
+      },
+      {
+        "query_id": 1252,
+        "reference": "13917318906_9c51002d7a_o_edit_3.jpg",
+        "instruction": "Put the flowers in the left",
+        "candidates": [
+          "8716133488_9238ed098a_o_edit_2.jpg",
+          "13917318906_9c51002d7a_o_edit_2.jpg",
+          "13917318906_9c51002d7a_o_edit_1.jpg",
+          "13917318906_9c51002d7a_o_edit_5.jpg",
+          "8716133488_9238ed098a_o_edit_5.jpg",
+          "13917318906_9c51002d7a_o_edit_6.jpg",
+          "13917318906_9c51002d7a_o.jpg",
+          "383965780_db4815011c_o_edit_2.jpg",
+          "13917318906_9c51002d7a_o_edit_4.jpg",
+          "13917318906_9c51002d7a_o_edit_7.jpg"
+        ],
+        "pure_order": [
+          "13917318906_9c51002d7a_o_edit_2.jpg",
+          "13917318906_9c51002d7a_o_edit_6.jpg",
+          "13917318906_9c51002d7a_o.jpg",
+          "8716133488_9238ed098a_o_edit_5.jpg",
+          "8716133488_9238ed098a_o_edit_2.jpg",
+          "13917318906_9c51002d7a_o_edit_7.jpg",
+          "13917318906_9c51002d7a_o_edit_5.jpg",
+          "383965780_db4815011c_o_edit_2.jpg",
+          "13917318906_9c51002d7a_o_edit_1.jpg",
+          "13917318906_9c51002d7a_o_edit_4.jpg"
+        ],
+        "lincir_winner": "8716133488_9238ed098a_o_edit_2.jpg",
+        "pure_winner": "13917318906_9c51002d7a_o_edit_2.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 545,
+        "reference": "3350144292_acb1c75ea0_o.jpg",
+        "instruction": "Overwrite the farther one with a lobster",
+        "candidates": [
+          "3350144292_acb1c75ea0_o_edit_6.jpg",
+          "3350144292_acb1c75ea0_o_edit_5.jpg",
+          "3350144292_acb1c75ea0_o_edit_4.jpg",
+          "3369802942_173d66c4ff_o_edit_3.jpg",
+          "3350144292_acb1c75ea0_o_edit_1.jpg",
+          "3350144292_acb1c75ea0_o_edit_2.jpg",
+          "5604175375_1745e96f25_o_edit_3.jpg",
+          "15202858944_9d55d0e453_o_edit_2.jpg",
+          "6386028829_1aa651598e_o_edit_3.jpg",
+          "3350144292_acb1c75ea0_o_edit_7.jpg"
+        ],
+        "pure_order": [
+          "3350144292_acb1c75ea0_o_edit_5.jpg",
+          "3350144292_acb1c75ea0_o_edit_6.jpg",
+          "3350144292_acb1c75ea0_o_edit_4.jpg",
+          "15202858944_9d55d0e453_o_edit_2.jpg",
+          "3350144292_acb1c75ea0_o_edit_2.jpg",
+          "3369802942_173d66c4ff_o_edit_3.jpg",
+          "3350144292_acb1c75ea0_o_edit_1.jpg",
+          "5604175375_1745e96f25_o_edit_3.jpg",
+          "6386028829_1aa651598e_o_edit_3.jpg",
+          "3350144292_acb1c75ea0_o_edit_7.jpg"
+        ],
+        "lincir_winner": "3350144292_acb1c75ea0_o_edit_6.jpg",
+        "pure_winner": "3350144292_acb1c75ea0_o_edit_5.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 836,
+        "reference": "107705750_4447689a3a_o.jpg",
+        "instruction": "Remove the guitar.",
+        "candidates": [
+          "107705750_4447689a3a_o_edit_7.jpg",
+          "107705750_4447689a3a_o_edit_6.jpg",
+          "107705750_4447689a3a_o_edit_2.jpg",
+          "7441147580_09b1d27ba5_o_edit_2.jpg",
+          "7441147580_09b1d27ba5_o_edit_6.jpg",
+          "107705750_4447689a3a_o_edit_5.jpg",
+          "7441147580_09b1d27ba5_o.jpg",
+          "7441147580_09b1d27ba5_o_edit_5.jpg",
+          "3467338552_58dc427cd4_o_edit_9.jpg",
+          "7441147580_09b1d27ba5_o_edit_1.jpg"
+        ],
+        "pure_order": [
+          "107705750_4447689a3a_o_edit_5.jpg",
+          "107705750_4447689a3a_o_edit_7.jpg",
+          "107705750_4447689a3a_o_edit_2.jpg",
+          "107705750_4447689a3a_o_edit_6.jpg",
+          "7441147580_09b1d27ba5_o_edit_6.jpg",
+          "7441147580_09b1d27ba5_o.jpg",
+          "7441147580_09b1d27ba5_o_edit_1.jpg",
+          "7441147580_09b1d27ba5_o_edit_2.jpg",
+          "7441147580_09b1d27ba5_o_edit_5.jpg",
+          "3467338552_58dc427cd4_o_edit_9.jpg"
+        ],
+        "lincir_winner": "107705750_4447689a3a_o_edit_7.jpg",
+        "pure_winner": "107705750_4447689a3a_o_edit_5.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 1303,
+        "reference": "5497433341_8320f65620_o.jpg",
+        "instruction": "Append an appliance used for storing food and beverages at low temperatures to preserve freshness and prevent spoilage.",
+        "candidates": [
+          "5497433341_8320f65620_o_edit_4.jpg",
+          "5497433341_8320f65620_o_edit_1.jpg",
+          "5497433341_8320f65620_o_edit_6.jpg",
+          "5497433341_8320f65620_o_edit_5.jpg",
+          "5497433341_8320f65620_o_edit_7.jpg",
+          "21049166654_04425e8a22_o.jpg",
+          "21049166654_04425e8a22_o_edit_1.jpg",
+          "21049166654_04425e8a22_o_edit_2.jpg",
+          "5497433341_8320f65620_o_edit_3.jpg",
+          "4471217462_08a17391f1_o_edit_3.jpg"
+        ],
+        "pure_order": [
+          "5497433341_8320f65620_o_edit_4.jpg",
+          "5497433341_8320f65620_o_edit_5.jpg",
+          "5497433341_8320f65620_o_edit_7.jpg",
+          "5497433341_8320f65620_o_edit_6.jpg",
+          "5497433341_8320f65620_o_edit_3.jpg",
+          "4471217462_08a17391f1_o_edit_3.jpg",
+          "5497433341_8320f65620_o_edit_1.jpg",
+          "21049166654_04425e8a22_o_edit_1.jpg",
+          "21049166654_04425e8a22_o_edit_2.jpg",
+          "21049166654_04425e8a22_o.jpg"
+        ],
+        "lincir_winner": "5497433341_8320f65620_o_edit_4.jpg",
+        "pure_winner": "5497433341_8320f65620_o_edit_4.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": false
+      },
+      {
+        "query_id": 1065,
+        "reference": "5497433341_8320f65620_o.jpg",
+        "instruction": "Swap towels for a refrigerator",
+        "candidates": [
+          "5497433341_8320f65620_o_edit_4.jpg",
+          "5497433341_8320f65620_o_edit_5.jpg",
+          "5497433341_8320f65620_o_edit_6.jpg",
+          "5497433341_8320f65620_o_edit_7.jpg",
+          "5497433341_8320f65620_o_edit_1.jpg",
+          "5497433341_8320f65620_o_edit_2.jpg",
+          "4471217462_08a17391f1_o_edit_3.jpg",
+          "16107026269_c339a55760_o.jpg",
+          "5497433341_8320f65620_o_edit_3.jpg",
+          "16107026269_c339a55760_o_edit_1.jpg"
+        ],
+        "pure_order": [
+          "5497433341_8320f65620_o_edit_4.jpg",
+          "5497433341_8320f65620_o_edit_5.jpg",
+          "5497433341_8320f65620_o_edit_6.jpg",
+          "5497433341_8320f65620_o_edit_3.jpg",
+          "5497433341_8320f65620_o_edit_2.jpg",
+          "4471217462_08a17391f1_o_edit_3.jpg",
+          "5497433341_8320f65620_o_edit_7.jpg",
+          "5497433341_8320f65620_o_edit_1.jpg",
+          "16107026269_c339a55760_o_edit_1.jpg",
+          "16107026269_c339a55760_o.jpg"
+        ],
+        "lincir_winner": "5497433341_8320f65620_o_edit_4.jpg",
+        "pure_winner": "5497433341_8320f65620_o_edit_4.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": false
+      },
+      {
+        "query_id": 562,
+        "reference": "318026910_159a1e30f0_o.jpg",
+        "instruction": "Remove the animal that is positioned closer to the camera",
+        "candidates": [
+          "318026910_159a1e30f0_o_edit_2.jpg",
+          "318026910_159a1e30f0_o_edit_7.jpg",
+          "318026910_159a1e30f0_o_edit_1.jpg",
+          "2249374425_002c2bc338_o_edit_6.jpg",
+          "318026910_159a1e30f0_o_edit_4.jpg",
+          "3032065490_1050f64c2c_o_edit_2.jpg",
+          "4518792265_88814d3a5f_o_edit_6.jpg",
+          "2249374425_002c2bc338_o_edit_5.jpg",
+          "318026910_159a1e30f0_o_edit_3.jpg",
+          "3032065490_1050f64c2c_o_edit_5.jpg"
+        ],
+        "pure_order": [
+          "318026910_159a1e30f0_o_edit_2.jpg",
+          "318026910_159a1e30f0_o_edit_7.jpg",
+          "318026910_159a1e30f0_o_edit_1.jpg",
+          "318026910_159a1e30f0_o_edit_3.jpg",
+          "318026910_159a1e30f0_o_edit_4.jpg",
+          "2249374425_002c2bc338_o_edit_5.jpg",
+          "2249374425_002c2bc338_o_edit_6.jpg",
+          "3032065490_1050f64c2c_o_edit_5.jpg",
+          "4518792265_88814d3a5f_o_edit_6.jpg",
+          "3032065490_1050f64c2c_o_edit_2.jpg"
+        ],
+        "lincir_winner": "318026910_159a1e30f0_o_edit_2.jpg",
+        "pure_winner": "318026910_159a1e30f0_o_edit_2.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": false
+      },
+      {
+        "query_id": 1756,
+        "reference": "4471217462_08a17391f1_o_edit_3.jpg",
+        "instruction": "Enclose a tissue.",
+        "candidates": [
+          "4471217462_08a17391f1_o_edit_1.jpg",
+          "4471217462_08a17391f1_o_edit_2.jpg",
+          "4471217462_08a17391f1_o_edit_7.jpg",
+          "6433689_90a600eeae_o_edit_3.jpg",
+          "4471217462_08a17391f1_o.jpg",
+          "529733791_236179fdc9_o_edit_8.jpg",
+          "4233793154_e6301601ba_o_edit_3.jpg",
+          "12215774463_6db4d55c25_o_edit_3.jpg",
+          "3634015608_bf2e276710_o_edit_3.jpg",
+          "529733791_236179fdc9_o_edit_7.jpg"
+        ],
+        "pure_order": [
+          "4471217462_08a17391f1_o_edit_7.jpg",
+          "529733791_236179fdc9_o_edit_7.jpg",
+          "4471217462_08a17391f1_o_edit_1.jpg",
+          "6433689_90a600eeae_o_edit_3.jpg",
+          "529733791_236179fdc9_o_edit_8.jpg",
+          "4471217462_08a17391f1_o.jpg",
+          "4471217462_08a17391f1_o_edit_2.jpg",
+          "12215774463_6db4d55c25_o_edit_3.jpg",
+          "3634015608_bf2e276710_o_edit_3.jpg",
+          "4233793154_e6301601ba_o_edit_3.jpg"
+        ],
+        "lincir_winner": "4471217462_08a17391f1_o_edit_1.jpg",
+        "pure_winner": "4471217462_08a17391f1_o_edit_7.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 738,
+        "reference": "17344237212_53e0d25da6_o.jpg",
+        "instruction": "Exchange the black one for a fire hydrant",
+        "candidates": [
+          "17344237212_53e0d25da6_o_edit_6.jpg",
+          "17344237212_53e0d25da6_o_edit_4.jpg",
+          "2462285958_f2e4222296_o_edit_7.jpg",
+          "2462285958_f2e4222296_o_edit_6.jpg",
+          "2462285958_f2e4222296_o_edit_5.jpg",
+          "2003903390_cf276f7fe7_o_edit_4.jpg",
+          "2003903390_cf276f7fe7_o_edit_5.jpg",
+          "2462285958_f2e4222296_o.jpg",
+          "2462285958_f2e4222296_o_edit_2.jpg",
+          "17344237212_53e0d25da6_o_edit_5.jpg"
+        ],
+        "pure_order": [
+          "17344237212_53e0d25da6_o_edit_6.jpg",
+          "17344237212_53e0d25da6_o_edit_4.jpg",
+          "17344237212_53e0d25da6_o_edit_5.jpg",
+          "2462285958_f2e4222296_o_edit_6.jpg",
+          "2462285958_f2e4222296_o_edit_2.jpg",
+          "2462285958_f2e4222296_o_edit_7.jpg",
+          "2462285958_f2e4222296_o_edit_5.jpg",
+          "2462285958_f2e4222296_o.jpg",
+          "2003903390_cf276f7fe7_o_edit_5.jpg",
+          "2003903390_cf276f7fe7_o_edit_4.jpg"
+        ],
+        "lincir_winner": "17344237212_53e0d25da6_o_edit_6.jpg",
+        "pure_winner": "17344237212_53e0d25da6_o_edit_6.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": false
+      },
+      {
+        "query_id": 1833,
+        "reference": "5497433341_8320f65620_o.jpg",
+        "instruction": "Clear a piece of absorbent fabric used for drying or wiping the body, hands, or objects, often made of cotton or microfiber.",
+        "candidates": [
+          "5497433341_8320f65620_o_edit_6.jpg",
+          "5497433341_8320f65620_o_edit_7.jpg",
+          "107705750_4447689a3a_o_edit_3.jpg",
+          "5497433341_8320f65620_o_edit_1.jpg",
+          "5497433341_8320f65620_o_edit_5.jpg",
+          "4471217462_08a17391f1_o_edit_3.jpg",
+          "5497433341_8320f65620_o_edit_4.jpg",
+          "6940046964_72ee4b90bb_o_edit_3.jpg",
+          "6433689_90a600eeae_o_edit_3.jpg",
+          "4471217462_08a17391f1_o_edit_7.jpg"
+        ],
+        "pure_order": [
+          "6433689_90a600eeae_o_edit_3.jpg",
+          "4471217462_08a17391f1_o_edit_7.jpg",
+          "5497433341_8320f65620_o_edit_5.jpg",
+          "5497433341_8320f65620_o_edit_4.jpg",
+          "6940046964_72ee4b90bb_o_edit_3.jpg",
+          "5497433341_8320f65620_o_edit_6.jpg",
+          "5497433341_8320f65620_o_edit_7.jpg",
+          "5497433341_8320f65620_o_edit_1.jpg",
+          "4471217462_08a17391f1_o_edit_3.jpg",
+          "107705750_4447689a3a_o_edit_3.jpg"
+        ],
+        "lincir_winner": "5497433341_8320f65620_o_edit_6.jpg",
+        "pure_winner": "6433689_90a600eeae_o_edit_3.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 408,
+        "reference": "2770851915_3e7c76fa2d_o_edit_3.jpg",
+        "instruction": "Insert the bird at the bottom",
+        "candidates": [
+          "14663777252_59877a645a_o_edit_3.jpg",
+          "14663777252_59877a645a_o_edit_1.jpg",
+          "2770851915_3e7c76fa2d_o_edit_2.jpg",
+          "6386028829_1aa651598e_o_edit_3.jpg",
+          "129832125_044a720855_o_edit_3.jpg",
+          "419350391_14a347fb7b_o_edit_2.jpg",
+          "6821613087_af6f14453e_o_edit_3.jpg",
+          "16382354384_a77683d5e8_o_edit_3.jpg",
+          "5826983005_00ec3fae13_o_edit_3.jpg",
+          "419350391_14a347fb7b_o_edit_3.jpg"
+        ],
+        "pure_order": [
+          "16382354384_a77683d5e8_o_edit_3.jpg",
+          "419350391_14a347fb7b_o_edit_2.jpg",
+          "14663777252_59877a645a_o_edit_1.jpg",
+          "2770851915_3e7c76fa2d_o_edit_2.jpg",
+          "14663777252_59877a645a_o_edit_3.jpg",
+          "129832125_044a720855_o_edit_3.jpg",
+          "6821613087_af6f14453e_o_edit_3.jpg",
+          "419350391_14a347fb7b_o_edit_3.jpg",
+          "5826983005_00ec3fae13_o_edit_3.jpg",
+          "6386028829_1aa651598e_o_edit_3.jpg"
+        ],
+        "lincir_winner": "14663777252_59877a645a_o_edit_3.jpg",
+        "pure_winner": "16382354384_a77683d5e8_o_edit_3.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 128,
+        "reference": "4471217462_08a17391f1_o.jpg",
+        "instruction": "Alternate a tissue with a sink",
+        "candidates": [
+          "4471217462_08a17391f1_o_edit_7.jpg",
+          "4471217462_08a17391f1_o_edit_1.jpg",
+          "4471217462_08a17391f1_o_edit_4.jpg",
+          "6433689_90a600eeae_o_edit_3.jpg",
+          "4471217462_08a17391f1_o_edit_2.jpg",
+          "4471217462_08a17391f1_o_edit_5.jpg",
+          "4471217462_08a17391f1_o_edit_6.jpg",
+          "4471217462_08a17391f1_o_edit_3.jpg",
+          "6433689_90a600eeae_o_edit_1.jpg",
+          "15202858944_9d55d0e453_o_edit_3.jpg"
+        ],
+        "pure_order": [
+          "4471217462_08a17391f1_o_edit_6.jpg",
+          "4471217462_08a17391f1_o_edit_4.jpg",
+          "4471217462_08a17391f1_o_edit_5.jpg",
+          "4471217462_08a17391f1_o_edit_7.jpg",
+          "4471217462_08a17391f1_o_edit_2.jpg",
+          "4471217462_08a17391f1_o_edit_3.jpg",
+          "4471217462_08a17391f1_o_edit_1.jpg",
+          "6433689_90a600eeae_o_edit_3.jpg",
+          "15202858944_9d55d0e453_o_edit_3.jpg",
+          "6433689_90a600eeae_o_edit_1.jpg"
+        ],
+        "lincir_winner": "4471217462_08a17391f1_o_edit_7.jpg",
+        "pure_winner": "4471217462_08a17391f1_o_edit_6.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 149,
+        "reference": "2326777711_5ae80e2eb4_o.jpg",
+        "instruction": "Get rid of a slower ship that is slightly behind the other ship",
+        "candidates": [
+          "2385164071_3985cb5069_o_edit_3.jpg",
+          "3661161979_da62e83d75_o.jpg",
+          "2385164071_3985cb5069_o_edit_4.jpg",
+          "2326777711_5ae80e2eb4_o_edit_3.jpg",
+          "3661161979_da62e83d75_o_edit_1.jpg",
+          "3661161979_da62e83d75_o_edit_2.jpg",
+          "15775095916_0e7830e3f0_o_edit_3.jpg",
+          "3661161979_da62e83d75_o_edit_6.jpg",
+          "2326777711_5ae80e2eb4_o_edit_1.jpg",
+          "3661161979_da62e83d75_o_edit_7.jpg"
+        ],
+        "pure_order": [
+          "2326777711_5ae80e2eb4_o_edit_1.jpg",
+          "3661161979_da62e83d75_o.jpg",
+          "3661161979_da62e83d75_o_edit_7.jpg",
+          "2326777711_5ae80e2eb4_o_edit_3.jpg",
+          "3661161979_da62e83d75_o_edit_1.jpg",
+          "2385164071_3985cb5069_o_edit_4.jpg",
+          "3661161979_da62e83d75_o_edit_6.jpg",
+          "3661161979_da62e83d75_o_edit_2.jpg",
+          "2385164071_3985cb5069_o_edit_3.jpg",
+          "15775095916_0e7830e3f0_o_edit_3.jpg"
+        ],
+        "lincir_winner": "2385164071_3985cb5069_o_edit_3.jpg",
+        "pure_winner": "2326777711_5ae80e2eb4_o_edit_1.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 1157,
+        "reference": "17344237212_53e0d25da6_o_edit_3.jpg",
+        "instruction": "Incorporate a white bird",
+        "candidates": [
+          "17344237212_53e0d25da6_o_edit_1.jpg",
+          "6860873069_7b217768e2_o_edit_4.jpg",
+          "6860873069_7b217768e2_o_edit_5.jpg",
+          "8256785296_40a54efcae_o_edit_1.jpg",
+          "17344237212_53e0d25da6_o_edit_4.jpg",
+          "1435886653_b9e31561db_o_edit_2.jpg",
+          "3633202099_ec23d3db0d_o_edit_3.jpg",
+          "83986167_aa2a65a73f_o_edit_1.jpg",
+          "2003903390_cf276f7fe7_o_edit_2.jpg",
+          "5653242957_ee17f662a2_o_edit_3.jpg"
+        ],
+        "pure_order": [
+          "17344237212_53e0d25da6_o_edit_1.jpg",
+          "17344237212_53e0d25da6_o_edit_4.jpg",
+          "5653242957_ee17f662a2_o_edit_3.jpg",
+          "6860873069_7b217768e2_o_edit_4.jpg",
+          "3633202099_ec23d3db0d_o_edit_3.jpg",
+          "8256785296_40a54efcae_o_edit_1.jpg",
+          "2003903390_cf276f7fe7_o_edit_2.jpg",
+          "83986167_aa2a65a73f_o_edit_1.jpg",
+          "6860873069_7b217768e2_o_edit_5.jpg",
+          "1435886653_b9e31561db_o_edit_2.jpg"
+        ],
+        "lincir_winner": "17344237212_53e0d25da6_o_edit_1.jpg",
+        "pure_winner": "17344237212_53e0d25da6_o_edit_1.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": false
+      },
+      {
+        "query_id": 1495,
+        "reference": "9845074334_90826fb4e2_o.jpg",
+        "instruction": "Reassign the smaller one to an apple",
+        "candidates": [
+          "9845074334_90826fb4e2_o_edit_6.jpg",
+          "9845074334_90826fb4e2_o_edit_5.jpg",
+          "9845074334_90826fb4e2_o_edit_4.jpg",
+          "9845074334_90826fb4e2_o_edit_7.jpg",
+          "5278697924_7565672823_o_edit_6.jpg",
+          "9845074334_90826fb4e2_o_edit_2.jpg",
+          "9845074334_90826fb4e2_o_edit_1.jpg",
+          "11409661743_0a7a3d5059_o_edit_7.jpg",
+          "5278697924_7565672823_o_edit_5.jpg",
+          "11409661743_0a7a3d5059_o.jpg"
+        ],
+        "pure_order": [
+          "9845074334_90826fb4e2_o_edit_5.jpg",
+          "9845074334_90826fb4e2_o_edit_6.jpg",
+          "11409661743_0a7a3d5059_o_edit_7.jpg",
+          "11409661743_0a7a3d5059_o.jpg",
+          "9845074334_90826fb4e2_o_edit_4.jpg",
+          "5278697924_7565672823_o_edit_6.jpg",
+          "5278697924_7565672823_o_edit_5.jpg",
+          "9845074334_90826fb4e2_o_edit_2.jpg",
+          "9845074334_90826fb4e2_o_edit_7.jpg",
+          "9845074334_90826fb4e2_o_edit_1.jpg"
+        ],
+        "lincir_winner": "9845074334_90826fb4e2_o_edit_6.jpg",
+        "pure_winner": "9845074334_90826fb4e2_o_edit_5.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 1508,
+        "reference": "2066042092_26a78de4e9_o.jpg",
+        "instruction": "Exclude a left dog",
+        "candidates": [
+          "2066042092_26a78de4e9_o_edit_7.jpg",
+          "2066042092_26a78de4e9_o_edit_6.jpg",
+          "2066042092_26a78de4e9_o_edit_5.jpg",
+          "2066042092_26a78de4e9_o_edit_2.jpg",
+          "2066042092_26a78de4e9_o_edit_1.jpg",
+          "6860873069_7b217768e2_o.jpg",
+          "2066042092_26a78de4e9_o_edit_4.jpg",
+          "3633202099_ec23d3db0d_o.jpg",
+          "6860873069_7b217768e2_o_edit_7.jpg",
+          "83986167_aa2a65a73f_o_edit_7.jpg"
+        ],
+        "pure_order": [
+          "2066042092_26a78de4e9_o_edit_1.jpg",
+          "2066042092_26a78de4e9_o_edit_2.jpg",
+          "2066042092_26a78de4e9_o_edit_7.jpg",
+          "2066042092_26a78de4e9_o_edit_6.jpg",
+          "2066042092_26a78de4e9_o_edit_4.jpg",
+          "3633202099_ec23d3db0d_o.jpg",
+          "2066042092_26a78de4e9_o_edit_5.jpg",
+          "6860873069_7b217768e2_o.jpg",
+          "6860873069_7b217768e2_o_edit_7.jpg",
+          "83986167_aa2a65a73f_o_edit_7.jpg"
+        ],
+        "lincir_winner": "2066042092_26a78de4e9_o_edit_7.jpg",
+        "pure_winner": "2066042092_26a78de4e9_o_edit_1.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 1218,
+        "reference": "4471217462_08a17391f1_o_edit_3.jpg",
+        "instruction": "Put a toilet.",
+        "candidates": [
+          "4471217462_08a17391f1_o_edit_2.jpg",
+          "4471217462_08a17391f1_o_edit_1.jpg",
+          "4471217462_08a17391f1_o.jpg",
+          "4471217462_08a17391f1_o_edit_6.jpg",
+          "4471217462_08a17391f1_o_edit_5.jpg",
+          "4471217462_08a17391f1_o_edit_7.jpg",
+          "4471217462_08a17391f1_o_edit_4.jpg",
+          "16107026269_c339a55760_o_edit_3.jpg",
+          "2021233703_4a56a5d7ef_o_edit_3.jpg",
+          "3634015608_bf2e276710_o_edit_3.jpg"
+        ],
+        "pure_order": [
+          "4471217462_08a17391f1_o_edit_2.jpg",
+          "4471217462_08a17391f1_o.jpg",
+          "4471217462_08a17391f1_o_edit_4.jpg",
+          "4471217462_08a17391f1_o_edit_1.jpg",
+          "4471217462_08a17391f1_o_edit_6.jpg",
+          "4471217462_08a17391f1_o_edit_5.jpg",
+          "4471217462_08a17391f1_o_edit_7.jpg",
+          "2021233703_4a56a5d7ef_o_edit_3.jpg",
+          "3634015608_bf2e276710_o_edit_3.jpg",
+          "16107026269_c339a55760_o_edit_3.jpg"
+        ],
+        "lincir_winner": "4471217462_08a17391f1_o_edit_2.jpg",
+        "pure_winner": "4471217462_08a17391f1_o_edit_2.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": false
+      },
+      {
+        "query_id": 1634,
+        "reference": "173598947_13c299d255_o.jpg",
+        "instruction": "Alternate the top object with a construction",
+        "candidates": [
+          "2385164071_3985cb5069_o_edit_3.jpg",
+          "3474202060_725151d366_o_edit_3.jpg",
+          "2385164071_3985cb5069_o_edit_4.jpg",
+          "8006948020_cb5d41e426_o_edit_1.jpg",
+          "173598947_13c299d255_o_edit_1.jpg",
+          "409089506_e2df96c948_o_edit_5.jpg",
+          "6386028829_1aa651598e_o_edit_3.jpg",
+          "8006948020_cb5d41e426_o_edit_3.jpg",
+          "173598947_13c299d255_o_edit_2.jpg",
+          "173598947_13c299d255_o_edit_4.jpg"
+        ],
+        "pure_order": [
+          "173598947_13c299d255_o_edit_1.jpg",
+          "173598947_13c299d255_o_edit_4.jpg",
+          "173598947_13c299d255_o_edit_2.jpg",
+          "2385164071_3985cb5069_o_edit_4.jpg",
+          "409089506_e2df96c948_o_edit_5.jpg",
+          "2385164071_3985cb5069_o_edit_3.jpg",
+          "3474202060_725151d366_o_edit_3.jpg",
+          "8006948020_cb5d41e426_o_edit_3.jpg",
+          "6386028829_1aa651598e_o_edit_3.jpg",
+          "8006948020_cb5d41e426_o_edit_1.jpg"
+        ],
+        "lincir_winner": "2385164071_3985cb5069_o_edit_3.jpg",
+        "pure_winner": "173598947_13c299d255_o_edit_1.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 598,
+        "reference": "3474202060_725151d366_o.jpg",
+        "instruction": "Get rid of the top object",
+        "candidates": [
+          "3474202060_725151d366_o_edit_1.jpg",
+          "3474202060_725151d366_o_edit_4.jpg",
+          "3474202060_725151d366_o_edit_6.jpg",
+          "3474202060_725151d366_o_edit_5.jpg",
+          "3474202060_725151d366_o_edit_2.jpg",
+          "3474202060_725151d366_o_edit_7.jpg",
+          "8716133488_9238ed098a_o_edit_3.jpg",
+          "3474202060_725151d366_o_edit_3.jpg",
+          "1795867315_f1b4f239f8_o_edit_10.jpg",
+          "15796819179_18daa4aa5a_o_edit_5.jpg"
+        ],
+        "pure_order": [
+          "3474202060_725151d366_o_edit_1.jpg",
+          "3474202060_725151d366_o_edit_3.jpg",
+          "3474202060_725151d366_o_edit_2.jpg",
+          "3474202060_725151d366_o_edit_4.jpg",
+          "3474202060_725151d366_o_edit_6.jpg",
+          "3474202060_725151d366_o_edit_7.jpg",
+          "3474202060_725151d366_o_edit_5.jpg",
+          "1795867315_f1b4f239f8_o_edit_10.jpg",
+          "15796819179_18daa4aa5a_o_edit_5.jpg",
+          "8716133488_9238ed098a_o_edit_3.jpg"
+        ],
+        "lincir_winner": "3474202060_725151d366_o_edit_1.jpg",
+        "pure_winner": "3474202060_725151d366_o_edit_1.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": false
+      },
+      {
+        "query_id": 1615,
+        "reference": "4807499812_60aa381900_o_edit_3.jpg",
+        "instruction": "Embed the toy helicopter at the bottom",
+        "candidates": [
+          "4807499812_60aa381900_o_edit_1.jpg",
+          "4807499812_60aa381900_o_edit_2.jpg",
+          "3800981842_20de82d3c4_o_edit_1.jpg",
+          "4807499812_60aa381900_o_edit_7.jpg",
+          "4807499812_60aa381900_o.jpg",
+          "14642699249_92b992d0d3_o_edit_1.jpg",
+          "3068396770_db722331a5_o_edit_2.jpg",
+          "3800981842_20de82d3c4_o_edit_3.jpg",
+          "4807499812_60aa381900_o_edit_6.jpg",
+          "8006948020_cb5d41e426_o_edit_3.jpg"
+        ],
+        "pure_order": [
+          "4807499812_60aa381900_o_edit_7.jpg",
+          "4807499812_60aa381900_o_edit_1.jpg",
+          "4807499812_60aa381900_o_edit_2.jpg",
+          "4807499812_60aa381900_o.jpg",
+          "4807499812_60aa381900_o_edit_6.jpg",
+          "3068396770_db722331a5_o_edit_2.jpg",
+          "14642699249_92b992d0d3_o_edit_1.jpg",
+          "3800981842_20de82d3c4_o_edit_1.jpg",
+          "3800981842_20de82d3c4_o_edit_3.jpg",
+          "8006948020_cb5d41e426_o_edit_3.jpg"
+        ],
+        "lincir_winner": "4807499812_60aa381900_o_edit_1.jpg",
+        "pure_winner": "4807499812_60aa381900_o_edit_7.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 946,
+        "reference": "2066042092_26a78de4e9_o.jpg",
+        "instruction": "Adjust a right dog to a cat",
+        "candidates": [
+          "2066042092_26a78de4e9_o_edit_6.jpg",
+          "2066042092_26a78de4e9_o_edit_5.jpg",
+          "2066042092_26a78de4e9_o_edit_4.jpg",
+          "2066042092_26a78de4e9_o_edit_7.jpg",
+          "2066042092_26a78de4e9_o_edit_1.jpg",
+          "5589209883_d4e85eb8c2_o_edit_6.jpg",
+          "2066042092_26a78de4e9_o_edit_2.jpg",
+          "3798167191_6939c5d733_o_edit_4.jpg",
+          "3798167191_6939c5d733_o_edit_5.jpg",
+          "8256785296_40a54efcae_o_edit_1.jpg"
+        ],
+        "pure_order": [
+          "2066042092_26a78de4e9_o_edit_5.jpg",
+          "2066042092_26a78de4e9_o_edit_6.jpg",
+          "2066042092_26a78de4e9_o_edit_4.jpg",
+          "2066042092_26a78de4e9_o_edit_1.jpg",
+          "2066042092_26a78de4e9_o_edit_7.jpg",
+          "2066042092_26a78de4e9_o_edit_2.jpg",
+          "5589209883_d4e85eb8c2_o_edit_6.jpg",
+          "8256785296_40a54efcae_o_edit_1.jpg",
+          "3798167191_6939c5d733_o_edit_4.jpg",
+          "3798167191_6939c5d733_o_edit_5.jpg"
+        ],
+        "lincir_winner": "2066042092_26a78de4e9_o_edit_6.jpg",
+        "pure_winner": "2066042092_26a78de4e9_o_edit_5.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 1222,
+        "reference": "9845074334_90826fb4e2_o.jpg",
+        "instruction": "Withdraw the smaller one",
+        "candidates": [
+          "9845074334_90826fb4e2_o_edit_7.jpg",
+          "9845074334_90826fb4e2_o_edit_6.jpg",
+          "9845074334_90826fb4e2_o_edit_2.jpg",
+          "9845074334_90826fb4e2_o_edit_1.jpg",
+          "9845074334_90826fb4e2_o_edit_5.jpg",
+          "9845074334_90826fb4e2_o_edit_4.jpg",
+          "5278697924_7565672823_o_edit_1.jpg",
+          "4674549826_7f88c417d6_o_edit_7.jpg",
+          "4233793154_e6301601ba_o.jpg",
+          "4674549826_7f88c417d6_o_edit_1.jpg"
+        ],
+        "pure_order": [
+          "9845074334_90826fb4e2_o_edit_1.jpg",
+          "9845074334_90826fb4e2_o_edit_6.jpg",
+          "9845074334_90826fb4e2_o_edit_5.jpg",
+          "9845074334_90826fb4e2_o_edit_7.jpg",
+          "9845074334_90826fb4e2_o_edit_2.jpg",
+          "9845074334_90826fb4e2_o_edit_4.jpg",
+          "5278697924_7565672823_o_edit_1.jpg",
+          "4674549826_7f88c417d6_o_edit_7.jpg",
+          "4233793154_e6301601ba_o.jpg",
+          "4674549826_7f88c417d6_o_edit_1.jpg"
+        ],
+        "lincir_winner": "9845074334_90826fb4e2_o_edit_7.jpg",
+        "pure_winner": "9845074334_90826fb4e2_o_edit_1.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 1081,
+        "reference": "3564158884_899c5676e2_o_edit_3.jpg",
+        "instruction": "Append a giraffe in the left",
+        "candidates": [
+          "3564158884_899c5676e2_o_edit_2.jpg",
+          "3564158884_899c5676e2_o_edit_1.jpg",
+          "3564158884_899c5676e2_o.jpg",
+          "3564158884_899c5676e2_o_edit_7.jpg",
+          "4628372252_50b398a39e_o_edit_1.jpg",
+          "4628372252_50b398a39e_o_edit_3.jpg",
+          "4628372252_50b398a39e_o_edit_2.jpg",
+          "3564158884_899c5676e2_o_edit_5.jpg",
+          "4628372252_50b398a39e_o_edit_7.jpg",
+          "4628372252_50b398a39e_o_edit_6.jpg"
+        ],
+        "pure_order": [
+          "3564158884_899c5676e2_o_edit_2.jpg",
+          "3564158884_899c5676e2_o_edit_7.jpg",
+          "3564158884_899c5676e2_o.jpg",
+          "3564158884_899c5676e2_o_edit_1.jpg",
+          "3564158884_899c5676e2_o_edit_5.jpg",
+          "4628372252_50b398a39e_o_edit_7.jpg",
+          "4628372252_50b398a39e_o_edit_2.jpg",
+          "4628372252_50b398a39e_o_edit_6.jpg",
+          "4628372252_50b398a39e_o_edit_3.jpg",
+          "4628372252_50b398a39e_o_edit_1.jpg"
+        ],
+        "lincir_winner": "3564158884_899c5676e2_o_edit_2.jpg",
+        "pure_winner": "3564158884_899c5676e2_o_edit_2.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": false
+      },
+      {
+        "query_id": 879,
+        "reference": "6110284999_bdf7887b72_o.jpg",
+        "instruction": "Alternate the kitten that is standing and looking to the sided with a monkey",
+        "candidates": [
+          "6110284999_bdf7887b72_o_edit_5.jpg",
+          "6110284999_bdf7887b72_o_edit_4.jpg",
+          "6110284999_bdf7887b72_o_edit_6.jpg",
+          "2673384057_bf9e0535be_o.jpg",
+          "2673384057_bf9e0535be_o_edit_5.jpg",
+          "1770352767_4c7559409c_o_edit_1.jpg",
+          "240454322_806b793391_o.jpg",
+          "1770352767_4c7559409c_o.jpg",
+          "240454322_806b793391_o_edit_7.jpg",
+          "6110284999_bdf7887b72_o_edit_2.jpg"
+        ],
+        "pure_order": [
+          "6110284999_bdf7887b72_o_edit_4.jpg",
+          "6110284999_bdf7887b72_o_edit_6.jpg",
+          "6110284999_bdf7887b72_o_edit_5.jpg",
+          "240454322_806b793391_o_edit_7.jpg",
+          "240454322_806b793391_o.jpg",
+          "1770352767_4c7559409c_o.jpg",
+          "2673384057_bf9e0535be_o.jpg",
+          "1770352767_4c7559409c_o_edit_1.jpg",
+          "6110284999_bdf7887b72_o_edit_2.jpg",
+          "2673384057_bf9e0535be_o_edit_5.jpg"
+        ],
+        "lincir_winner": "6110284999_bdf7887b72_o_edit_5.jpg",
+        "pure_winner": "6110284999_bdf7887b72_o_edit_4.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 657,
+        "reference": "2066042092_26a78de4e9_o.jpg",
+        "instruction": "Extract a right dog",
+        "candidates": [
+          "2066042092_26a78de4e9_o_edit_7.jpg",
+          "2066042092_26a78de4e9_o_edit_2.jpg",
+          "2066042092_26a78de4e9_o_edit_1.jpg",
+          "2066042092_26a78de4e9_o_edit_6.jpg",
+          "2066042092_26a78de4e9_o_edit_5.jpg",
+          "6860873069_7b217768e2_o.jpg",
+          "2066042092_26a78de4e9_o_edit_4.jpg",
+          "8256785296_40a54efcae_o_edit_1.jpg",
+          "83986167_aa2a65a73f_o.jpg",
+          "6860873069_7b217768e2_o_edit_7.jpg"
+        ],
+        "pure_order": [
+          "2066042092_26a78de4e9_o_edit_1.jpg",
+          "2066042092_26a78de4e9_o_edit_7.jpg",
+          "2066042092_26a78de4e9_o_edit_6.jpg",
+          "2066042092_26a78de4e9_o_edit_2.jpg",
+          "83986167_aa2a65a73f_o.jpg",
+          "6860873069_7b217768e2_o.jpg",
+          "2066042092_26a78de4e9_o_edit_4.jpg",
+          "6860873069_7b217768e2_o_edit_7.jpg",
+          "2066042092_26a78de4e9_o_edit_5.jpg",
+          "8256785296_40a54efcae_o_edit_1.jpg"
+        ],
+        "lincir_winner": "2066042092_26a78de4e9_o_edit_7.jpg",
+        "pure_winner": "2066042092_26a78de4e9_o_edit_1.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 912,
+        "reference": "3558172108_7642b70c9d_o_edit_3.jpg",
+        "instruction": "Insert a scuplture in the left",
+        "candidates": [
+          "4972066783_bf8ce9fd4e_o_edit_3.jpg",
+          "529733791_236179fdc9_o_edit_8.jpg",
+          "6940046964_72ee4b90bb_o_edit_3.jpg",
+          "185002970_9b8ee37891_o_edit_2.jpg",
+          "383965780_db4815011c_o_edit_1.jpg",
+          "1795867315_f1b4f239f8_o_edit_10.jpg",
+          "2240020153_40f4e08d06_o_edit_3.jpg",
+          "529733791_236179fdc9_o_edit_3.jpg",
+          "2471138966_0611b8f078_o_edit_3.jpg",
+          "15936527456_87cc597046_o_edit_3.jpg"
+        ],
+        "pure_order": [
+          "529733791_236179fdc9_o_edit_3.jpg",
+          "529733791_236179fdc9_o_edit_8.jpg",
+          "185002970_9b8ee37891_o_edit_2.jpg",
+          "383965780_db4815011c_o_edit_1.jpg",
+          "6940046964_72ee4b90bb_o_edit_3.jpg",
+          "1795867315_f1b4f239f8_o_edit_10.jpg",
+          "2240020153_40f4e08d06_o_edit_3.jpg",
+          "2471138966_0611b8f078_o_edit_3.jpg",
+          "4972066783_bf8ce9fd4e_o_edit_3.jpg",
+          "15936527456_87cc597046_o_edit_3.jpg"
+        ],
+        "lincir_winner": "4972066783_bf8ce9fd4e_o_edit_3.jpg",
+        "pure_winner": "529733791_236179fdc9_o_edit_3.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 617,
+        "reference": "15140241655_eb7c0a42ca_o.jpg",
+        "instruction": "Change the yellow helmet to gray",
+        "candidates": [
+          "15140241655_eb7c0a42ca_o_edit_7.jpg",
+          "15140241655_eb7c0a42ca_o_edit_5.jpg",
+          "15140241655_eb7c0a42ca_o_edit_6.jpg",
+          "15140241655_eb7c0a42ca_o_edit_4.jpg",
+          "15140241655_eb7c0a42ca_o_edit_1.jpg",
+          "15140241655_eb7c0a42ca_o_edit_2.jpg",
+          "19139336490_031961167b_o_edit_6.jpg",
+          "409089506_e2df96c948_o_edit_5.jpg",
+          "19139336490_031961167b_o_edit_5.jpg",
+          "521907607_acea1d92ca_o.jpg"
+        ],
+        "pure_order": [
+          "15140241655_eb7c0a42ca_o_edit_2.jpg",
+          "15140241655_eb7c0a42ca_o_edit_7.jpg",
+          "15140241655_eb7c0a42ca_o_edit_4.jpg",
+          "15140241655_eb7c0a42ca_o_edit_5.jpg",
+          "15140241655_eb7c0a42ca_o_edit_1.jpg",
+          "19139336490_031961167b_o_edit_6.jpg",
+          "19139336490_031961167b_o_edit_5.jpg",
+          "409089506_e2df96c948_o_edit_5.jpg",
+          "521907607_acea1d92ca_o.jpg",
+          "15140241655_eb7c0a42ca_o_edit_6.jpg"
+        ],
+        "lincir_winner": "15140241655_eb7c0a42ca_o_edit_7.jpg",
+        "pure_winner": "15140241655_eb7c0a42ca_o_edit_2.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 249,
+        "reference": "4674549826_7f88c417d6_o.jpg",
+        "instruction": "Remove the person that is ahead of the other one",
+        "candidates": [
+          "4674549826_7f88c417d6_o_edit_7.jpg",
+          "4674549826_7f88c417d6_o_edit_6.jpg",
+          "4674549826_7f88c417d6_o_edit_2.jpg",
+          "4674549826_7f88c417d6_o_edit_5.jpg",
+          "4674549826_7f88c417d6_o_edit_1.jpg",
+          "4674549826_7f88c417d6_o_edit_3.jpg",
+          "5037953551_3dc5a9b244_o_edit_6.jpg",
+          "5037953551_3dc5a9b244_o.jpg",
+          "5037953551_3dc5a9b244_o_edit_5.jpg",
+          "5037953551_3dc5a9b244_o_edit_7.jpg"
+        ],
+        "pure_order": [
+          "4674549826_7f88c417d6_o_edit_2.jpg",
+          "4674549826_7f88c417d6_o_edit_1.jpg",
+          "4674549826_7f88c417d6_o_edit_7.jpg",
+          "4674549826_7f88c417d6_o_edit_5.jpg",
+          "5037953551_3dc5a9b244_o_edit_5.jpg",
+          "5037953551_3dc5a9b244_o.jpg",
+          "5037953551_3dc5a9b244_o_edit_7.jpg",
+          "4674549826_7f88c417d6_o_edit_6.jpg",
+          "5037953551_3dc5a9b244_o_edit_6.jpg",
+          "4674549826_7f88c417d6_o_edit_3.jpg"
+        ],
+        "lincir_winner": "4674549826_7f88c417d6_o_edit_7.jpg",
+        "pure_winner": "4674549826_7f88c417d6_o_edit_2.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 99,
+        "reference": "5497433341_8320f65620_o_edit_3.jpg",
+        "instruction": "Insert a household appliance designed to clean clothes and textiles by agitating them in water with detergent",
+        "candidates": [
+          "5497433341_8320f65620_o_edit_1.jpg",
+          "5497433341_8320f65620_o_edit_4.jpg",
+          "5497433341_8320f65620_o_edit_6.jpg",
+          "5497433341_8320f65620_o.jpg",
+          "5497433341_8320f65620_o_edit_7.jpg",
+          "5497433341_8320f65620_o_edit_5.jpg",
+          "15202858944_9d55d0e453_o_edit_3.jpg",
+          "5497433341_8320f65620_o_edit_2.jpg",
+          "1795867315_f1b4f239f8_o_edit_10.jpg",
+          "4471217462_08a17391f1_o_edit_4.jpg"
+        ],
+        "pure_order": [
+          "5497433341_8320f65620_o_edit_1.jpg",
+          "5497433341_8320f65620_o_edit_4.jpg",
+          "5497433341_8320f65620_o_edit_7.jpg",
+          "5497433341_8320f65620_o.jpg",
+          "5497433341_8320f65620_o_edit_6.jpg",
+          "5497433341_8320f65620_o_edit_5.jpg",
+          "5497433341_8320f65620_o_edit_2.jpg",
+          "1795867315_f1b4f239f8_o_edit_10.jpg",
+          "15202858944_9d55d0e453_o_edit_3.jpg",
+          "4471217462_08a17391f1_o_edit_4.jpg"
+        ],
+        "lincir_winner": "5497433341_8320f65620_o_edit_1.jpg",
+        "pure_winner": "5497433341_8320f65620_o_edit_1.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": false
+      },
+      {
+        "query_id": 1287,
+        "reference": "14166011059_7deb267c19_o.jpg",
+        "instruction": "Overwrite the microphone with a trophy",
+        "candidates": [
+          "14166011059_7deb267c19_o_edit_5.jpg",
+          "14166011059_7deb267c19_o_edit_6.jpg",
+          "14166011059_7deb267c19_o_edit_4.jpg",
+          "14166011059_7deb267c19_o_edit_2.jpg",
+          "14166011059_7deb267c19_o_edit_7.jpg",
+          "8113981728_48f9cf284b_o_edit_2.jpg",
+          "14166011059_7deb267c19_o_edit_1.jpg",
+          "14166011059_7deb267c19_o_edit_3.jpg",
+          "8113981728_48f9cf284b_o_edit_5.jpg",
+          "2021233703_4a56a5d7ef_o_edit_3.jpg"
+        ],
+        "pure_order": [
+          "14166011059_7deb267c19_o_edit_6.jpg",
+          "14166011059_7deb267c19_o_edit_4.jpg",
+          "14166011059_7deb267c19_o_edit_5.jpg",
+          "14166011059_7deb267c19_o_edit_3.jpg",
+          "14166011059_7deb267c19_o_edit_2.jpg",
+          "14166011059_7deb267c19_o_edit_1.jpg",
+          "14166011059_7deb267c19_o_edit_7.jpg",
+          "8113981728_48f9cf284b_o_edit_2.jpg",
+          "8113981728_48f9cf284b_o_edit_5.jpg",
+          "2021233703_4a56a5d7ef_o_edit_3.jpg"
+        ],
+        "lincir_winner": "14166011059_7deb267c19_o_edit_5.jpg",
+        "pure_winner": "14166011059_7deb267c19_o_edit_6.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 1130,
+        "reference": "2667276253_e762b7db41_o.jpg",
+        "instruction": "Clear a red one",
+        "candidates": [
+          "2667276253_e762b7db41_o_edit_5.jpg",
+          "2667276253_e762b7db41_o_edit_6.jpg",
+          "2667276253_e762b7db41_o_edit_7.jpg",
+          "2667276253_e762b7db41_o_edit_4.jpg",
+          "2667276253_e762b7db41_o_edit_2.jpg",
+          "2667276253_e762b7db41_o_edit_1.jpg",
+          "16525555508_5cd6738a3d_o_edit_6.jpg",
+          "16525555508_5cd6738a3d_o.jpg",
+          "16525555508_5cd6738a3d_o_edit_4.jpg",
+          "16525555508_5cd6738a3d_o_edit_5.jpg"
+        ],
+        "pure_order": [
+          "2667276253_e762b7db41_o_edit_2.jpg",
+          "2667276253_e762b7db41_o_edit_4.jpg",
+          "2667276253_e762b7db41_o_edit_7.jpg",
+          "16525555508_5cd6738a3d_o_edit_6.jpg",
+          "2667276253_e762b7db41_o_edit_5.jpg",
+          "2667276253_e762b7db41_o_edit_6.jpg",
+          "2667276253_e762b7db41_o_edit_1.jpg",
+          "16525555508_5cd6738a3d_o_edit_5.jpg",
+          "16525555508_5cd6738a3d_o.jpg",
+          "16525555508_5cd6738a3d_o_edit_4.jpg"
+        ],
+        "lincir_winner": "2667276253_e762b7db41_o_edit_5.jpg",
+        "pure_winner": "2667276253_e762b7db41_o_edit_2.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 144,
+        "reference": "15140241655_eb7c0a42ca_o_edit_3.jpg",
+        "instruction": "Include the gray helmet",
+        "candidates": [
+          "15140241655_eb7c0a42ca_o_edit_7.jpg",
+          "15140241655_eb7c0a42ca_o_edit_2.jpg",
+          "15140241655_eb7c0a42ca_o_edit_1.jpg",
+          "15140241655_eb7c0a42ca_o_edit_4.jpg",
+          "15140241655_eb7c0a42ca_o_edit_6.jpg",
+          "15140241655_eb7c0a42ca_o.jpg",
+          "19139336490_031961167b_o_edit_6.jpg",
+          "15140241655_eb7c0a42ca_o_edit_5.jpg",
+          "20999566789_c19917e1e5_o_edit_1.jpg",
+          "15936527456_87cc597046_o_edit_3.jpg"
+        ],
+        "pure_order": [
+          "15140241655_eb7c0a42ca_o_edit_2.jpg",
+          "15140241655_eb7c0a42ca_o_edit_7.jpg",
+          "15140241655_eb7c0a42ca_o_edit_6.jpg",
+          "15140241655_eb7c0a42ca_o.jpg",
+          "15140241655_eb7c0a42ca_o_edit_4.jpg",
+          "19139336490_031961167b_o_edit_6.jpg",
+          "15140241655_eb7c0a42ca_o_edit_5.jpg",
+          "15140241655_eb7c0a42ca_o_edit_1.jpg",
+          "20999566789_c19917e1e5_o_edit_1.jpg",
+          "15936527456_87cc597046_o_edit_3.jpg"
+        ],
+        "lincir_winner": "15140241655_eb7c0a42ca_o_edit_7.jpg",
+        "pure_winner": "15140241655_eb7c0a42ca_o_edit_2.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 198,
+        "reference": "6855337825_bc676cf812_o.jpg",
+        "instruction": "Make the bottom knife into chopsticks",
+        "candidates": [
+          "6855337825_bc676cf812_o_edit_5.jpg",
+          "6855337825_bc676cf812_o_edit_6.jpg",
+          "6855337825_bc676cf812_o_edit_4.jpg",
+          "3467338552_58dc427cd4_o_edit_9.jpg",
+          "5041421238_2f6222a7c5_o.jpg",
+          "6433689_90a600eeae_o.jpg",
+          "7944267410_c4cace3860_o_edit_4.jpg",
+          "6855337825_bc676cf812_o_edit_7.jpg",
+          "5041421238_2f6222a7c5_o_edit_5.jpg",
+          "3467338552_58dc427cd4_o_edit_1.jpg"
+        ],
+        "pure_order": [
+          "6855337825_bc676cf812_o_edit_5.jpg",
+          "5041421238_2f6222a7c5_o_edit_5.jpg",
+          "5041421238_2f6222a7c5_o.jpg",
+          "6855337825_bc676cf812_o_edit_6.jpg",
+          "3467338552_58dc427cd4_o_edit_1.jpg",
+          "3467338552_58dc427cd4_o_edit_9.jpg",
+          "6433689_90a600eeae_o.jpg",
+          "7944267410_c4cace3860_o_edit_4.jpg",
+          "6855337825_bc676cf812_o_edit_4.jpg",
+          "6855337825_bc676cf812_o_edit_7.jpg"
+        ],
+        "lincir_winner": "6855337825_bc676cf812_o_edit_5.jpg",
+        "pure_winner": "6855337825_bc676cf812_o_edit_5.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": false
+      },
+      {
+        "query_id": 399,
+        "reference": "4471217462_08a17391f1_o.jpg",
+        "instruction": "Withdraw a tissue",
+        "candidates": [
+          "4471217462_08a17391f1_o_edit_1.jpg",
+          "4471217462_08a17391f1_o_edit_7.jpg",
+          "6433689_90a600eeae_o_edit_3.jpg",
+          "4471217462_08a17391f1_o_edit_4.jpg",
+          "4471217462_08a17391f1_o_edit_2.jpg",
+          "4471217462_08a17391f1_o_edit_3.jpg",
+          "4471217462_08a17391f1_o_edit_6.jpg",
+          "6433689_90a600eeae_o_edit_1.jpg",
+          "4471217462_08a17391f1_o_edit_5.jpg",
+          "3953466378_3706c60ab0_o_edit_3.jpg"
+        ],
+        "pure_order": [
+          "4471217462_08a17391f1_o_edit_7.jpg",
+          "4471217462_08a17391f1_o_edit_6.jpg",
+          "4471217462_08a17391f1_o_edit_1.jpg",
+          "4471217462_08a17391f1_o_edit_3.jpg",
+          "3953466378_3706c60ab0_o_edit_3.jpg",
+          "4471217462_08a17391f1_o_edit_4.jpg",
+          "4471217462_08a17391f1_o_edit_5.jpg",
+          "6433689_90a600eeae_o_edit_3.jpg",
+          "4471217462_08a17391f1_o_edit_2.jpg",
+          "6433689_90a600eeae_o_edit_1.jpg"
+        ],
+        "lincir_winner": "4471217462_08a17391f1_o_edit_1.jpg",
+        "pure_winner": "4471217462_08a17391f1_o_edit_7.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 162,
+        "reference": "20440427275_4329d2bf42_o_edit_3.jpg",
+        "instruction": "Add a white ice cream",
+        "candidates": [
+          "20440427275_4329d2bf42_o_edit_2.jpg",
+          "20440427275_4329d2bf42_o_edit_1.jpg",
+          "5278697924_7565672823_o_edit_3.jpg",
+          "20440427275_4329d2bf42_o_edit_4.jpg",
+          "3120458646_0585b01f3d_o_edit_3.jpg",
+          "20440427275_4329d2bf42_o_edit_7.jpg",
+          "1795867315_f1b4f239f8_o_edit_10.jpg",
+          "3957332524_b6c5460f5b_o_edit_3.jpg",
+          "2911211501_8491a7c217_o_edit_3.jpg",
+          "3953466378_3706c60ab0_o_edit_3.jpg"
+        ],
+        "pure_order": [
+          "20440427275_4329d2bf42_o_edit_2.jpg",
+          "20440427275_4329d2bf42_o_edit_7.jpg",
+          "20440427275_4329d2bf42_o_edit_1.jpg",
+          "20440427275_4329d2bf42_o_edit_4.jpg",
+          "1795867315_f1b4f239f8_o_edit_10.jpg",
+          "3957332524_b6c5460f5b_o_edit_3.jpg",
+          "2911211501_8491a7c217_o_edit_3.jpg",
+          "3120458646_0585b01f3d_o_edit_3.jpg",
+          "5278697924_7565672823_o_edit_3.jpg",
+          "3953466378_3706c60ab0_o_edit_3.jpg"
+        ],
+        "lincir_winner": "20440427275_4329d2bf42_o_edit_2.jpg",
+        "pure_winner": "20440427275_4329d2bf42_o_edit_2.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": false
+      },
+      {
+        "query_id": 1764,
+        "reference": "4471217462_08a17391f1_o.jpg",
+        "instruction": "Reassign a soft, disposable paper product used for hygiene purposes, such as wiping or cleaning to a sink",
+        "candidates": [
+          "4471217462_08a17391f1_o_edit_7.jpg",
+          "4471217462_08a17391f1_o_edit_5.jpg",
+          "4471217462_08a17391f1_o_edit_4.jpg",
+          "4471217462_08a17391f1_o_edit_2.jpg",
+          "6433689_90a600eeae_o_edit_3.jpg",
+          "4471217462_08a17391f1_o_edit_6.jpg",
+          "4471217462_08a17391f1_o_edit_1.jpg",
+          "15202858944_9d55d0e453_o_edit_3.jpg",
+          "3953466378_3706c60ab0_o_edit_3.jpg",
+          "4471217462_08a17391f1_o_edit_3.jpg"
+        ],
+        "pure_order": [
+          "4471217462_08a17391f1_o_edit_6.jpg",
+          "4471217462_08a17391f1_o_edit_4.jpg",
+          "4471217462_08a17391f1_o_edit_5.jpg",
+          "4471217462_08a17391f1_o_edit_7.jpg",
+          "6433689_90a600eeae_o_edit_3.jpg",
+          "3953466378_3706c60ab0_o_edit_3.jpg",
+          "4471217462_08a17391f1_o_edit_2.jpg",
+          "4471217462_08a17391f1_o_edit_3.jpg",
+          "4471217462_08a17391f1_o_edit_1.jpg",
+          "15202858944_9d55d0e453_o_edit_3.jpg"
+        ],
+        "lincir_winner": "4471217462_08a17391f1_o_edit_7.jpg",
+        "pure_winner": "4471217462_08a17391f1_o_edit_6.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 907,
+        "reference": "6855337825_bc676cf812_o.jpg",
+        "instruction": "Remove the top knife from two",
+        "candidates": [
+          "6855337825_bc676cf812_o_edit_5.jpg",
+          "6855337825_bc676cf812_o_edit_6.jpg",
+          "6855337825_bc676cf812_o_edit_2.jpg",
+          "6855337825_bc676cf812_o_edit_1.jpg",
+          "6855337825_bc676cf812_o_edit_7.jpg",
+          "8173482551_e0dfbd7899_o_edit_2.jpg",
+          "3467338552_58dc427cd4_o_edit_9.jpg",
+          "5041421238_2f6222a7c5_o_edit_1.jpg",
+          "6855337825_bc676cf812_o_edit_4.jpg",
+          "7944267410_c4cace3860_o_edit_4.jpg"
+        ],
+        "pure_order": [
+          "6855337825_bc676cf812_o_edit_2.jpg",
+          "6855337825_bc676cf812_o_edit_1.jpg",
+          "6855337825_bc676cf812_o_edit_6.jpg",
+          "6855337825_bc676cf812_o_edit_7.jpg",
+          "6855337825_bc676cf812_o_edit_4.jpg",
+          "6855337825_bc676cf812_o_edit_5.jpg",
+          "8173482551_e0dfbd7899_o_edit_2.jpg",
+          "3467338552_58dc427cd4_o_edit_9.jpg",
+          "7944267410_c4cace3860_o_edit_4.jpg",
+          "5041421238_2f6222a7c5_o_edit_1.jpg"
+        ],
+        "lincir_winner": "6855337825_bc676cf812_o_edit_5.jpg",
+        "pure_winner": "6855337825_bc676cf812_o_edit_2.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 1039,
+        "reference": "3327552902_be45b31796_o_edit_3.jpg",
+        "instruction": "Supplement a bird at the bottom",
+        "candidates": [
+          "5826983005_00ec3fae13_o_edit_3.jpg",
+          "17281921982_c811578eab_o_edit_3.jpg",
+          "3327552902_be45b31796_o_edit_2.jpg",
+          "3327552902_be45b31796_o_edit_4.jpg",
+          "4972066783_bf8ce9fd4e_o_edit_3.jpg",
+          "3327552902_be45b31796_o_edit_5.jpg",
+          "521907607_acea1d92ca_o_edit_3.jpg",
+          "4952903497_dc4b187592_o_edit_3.jpg",
+          "3327552902_be45b31796_o_edit_1.jpg",
+          "6110284999_bdf7887b72_o_edit_3.jpg"
+        ],
+        "pure_order": [
+          "3327552902_be45b31796_o_edit_1.jpg",
+          "3327552902_be45b31796_o_edit_4.jpg",
+          "3327552902_be45b31796_o_edit_2.jpg",
+          "3327552902_be45b31796_o_edit_5.jpg",
+          "17281921982_c811578eab_o_edit_3.jpg",
+          "4972066783_bf8ce9fd4e_o_edit_3.jpg",
+          "4952903497_dc4b187592_o_edit_3.jpg",
+          "5826983005_00ec3fae13_o_edit_3.jpg",
+          "6110284999_bdf7887b72_o_edit_3.jpg",
+          "521907607_acea1d92ca_o_edit_3.jpg"
+        ],
+        "lincir_winner": "5826983005_00ec3fae13_o_edit_3.jpg",
+        "pure_winner": "3327552902_be45b31796_o_edit_1.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 1877,
+        "reference": "3558172108_7642b70c9d_o.jpg",
+        "instruction": "Interchange a right panda scuplture with a human scuplture",
+        "candidates": [
+          "3558172108_7642b70c9d_o_edit_4.jpg",
+          "3558172108_7642b70c9d_o_edit_6.jpg",
+          "3558172108_7642b70c9d_o_edit_7.jpg",
+          "3558172108_7642b70c9d_o_edit_5.jpg",
+          "3558172108_7642b70c9d_o_edit_2.jpg",
+          "3558172108_7642b70c9d_o_edit_1.jpg",
+          "4967513438_8e460f6633_o_edit_4.jpg",
+          "4967513438_8e460f6633_o_edit_5.jpg",
+          "3068396770_db722331a5_o_edit_4.jpg",
+          "3068396770_db722331a5_o.jpg"
+        ],
+        "pure_order": [
+          "3558172108_7642b70c9d_o_edit_6.jpg",
+          "3558172108_7642b70c9d_o_edit_4.jpg",
+          "3558172108_7642b70c9d_o_edit_5.jpg",
+          "3068396770_db722331a5_o_edit_4.jpg",
+          "3558172108_7642b70c9d_o_edit_2.jpg",
+          "3558172108_7642b70c9d_o_edit_1.jpg",
+          "3068396770_db722331a5_o.jpg",
+          "4967513438_8e460f6633_o_edit_4.jpg",
+          "3558172108_7642b70c9d_o_edit_7.jpg",
+          "4967513438_8e460f6633_o_edit_5.jpg"
+        ],
+        "lincir_winner": "3558172108_7642b70c9d_o_edit_4.jpg",
+        "pure_winner": "3558172108_7642b70c9d_o_edit_6.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 312,
+        "reference": "3564158884_899c5676e2_o.jpg",
+        "instruction": "Discard the left giraffe",
+        "candidates": [
+          "3564158884_899c5676e2_o_edit_7.jpg",
+          "3564158884_899c5676e2_o_edit_2.jpg",
+          "3564158884_899c5676e2_o_edit_1.jpg",
+          "3564158884_899c5676e2_o_edit_5.jpg",
+          "4628372252_50b398a39e_o_edit_5.jpg",
+          "4628372252_50b398a39e_o_edit_7.jpg",
+          "4628372252_50b398a39e_o_edit_6.jpg",
+          "8645814897_7cc0e4445c_o_edit_5.jpg",
+          "3564158884_899c5676e2_o_edit_6.jpg",
+          "8645814897_7cc0e4445c_o_edit_4.jpg"
+        ],
+        "pure_order": [
+          "3564158884_899c5676e2_o_edit_7.jpg",
+          "3564158884_899c5676e2_o_edit_1.jpg",
+          "3564158884_899c5676e2_o_edit_2.jpg",
+          "3564158884_899c5676e2_o_edit_6.jpg",
+          "3564158884_899c5676e2_o_edit_5.jpg",
+          "4628372252_50b398a39e_o_edit_7.jpg",
+          "4628372252_50b398a39e_o_edit_5.jpg",
+          "4628372252_50b398a39e_o_edit_6.jpg",
+          "8645814897_7cc0e4445c_o_edit_5.jpg",
+          "8645814897_7cc0e4445c_o_edit_4.jpg"
+        ],
+        "lincir_winner": "3564158884_899c5676e2_o_edit_7.jpg",
+        "pure_winner": "3564158884_899c5676e2_o_edit_7.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": false
+      },
+      {
+        "query_id": 436,
+        "reference": "521907607_acea1d92ca_o_edit_3.jpg",
+        "instruction": "Supplement a left one",
+        "candidates": [
+          "5278697924_7565672823_o_edit_3.jpg",
+          "3120458646_0585b01f3d_o_edit_3.jpg",
+          "3800981842_20de82d3c4_o_edit_3.jpg",
+          "2240020153_40f4e08d06_o_edit_3.jpg",
+          "5041421238_2f6222a7c5_o_edit_3.jpg",
+          "8006948020_cb5d41e426_o_edit_3.jpg",
+          "6386028829_1aa651598e_o_edit_3.jpg",
+          "13444929493_0196f98727_o_edit_3.jpg",
+          "4972066783_bf8ce9fd4e_o_edit_3.jpg",
+          "521907607_acea1d92ca_o_edit_2.jpg"
+        ],
+        "pure_order": [
+          "521907607_acea1d92ca_o_edit_2.jpg",
+          "5278697924_7565672823_o_edit_3.jpg",
+          "5041421238_2f6222a7c5_o_edit_3.jpg",
+          "4972066783_bf8ce9fd4e_o_edit_3.jpg",
+          "8006948020_cb5d41e426_o_edit_3.jpg",
+          "13444929493_0196f98727_o_edit_3.jpg",
+          "3120458646_0585b01f3d_o_edit_3.jpg",
+          "3800981842_20de82d3c4_o_edit_3.jpg",
+          "6386028829_1aa651598e_o_edit_3.jpg",
+          "2240020153_40f4e08d06_o_edit_3.jpg"
+        ],
+        "lincir_winner": "5278697924_7565672823_o_edit_3.jpg",
+        "pure_winner": "521907607_acea1d92ca_o_edit_2.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 343,
+        "reference": "521907607_acea1d92ca_o.jpg",
+        "instruction": "Displace a right one with a coffee cup",
+        "candidates": [
+          "521907607_acea1d92ca_o_edit_6.jpg",
+          "521907607_acea1d92ca_o_edit_5.jpg",
+          "521907607_acea1d92ca_o_edit_4.jpg",
+          "3467338552_58dc427cd4_o_edit_10.jpg",
+          "3467338552_58dc427cd4_o_edit_1.jpg",
+          "3467338552_58dc427cd4_o_edit_8.jpg",
+          "3467338552_58dc427cd4_o_edit_9.jpg",
+          "3467338552_58dc427cd4_o_edit_2.jpg",
+          "3467338552_58dc427cd4_o_edit_11.jpg",
+          "3467338552_58dc427cd4_o_edit_7.jpg"
+        ],
+        "pure_order": [
+          "521907607_acea1d92ca_o_edit_6.jpg",
+          "521907607_acea1d92ca_o_edit_5.jpg",
+          "521907607_acea1d92ca_o_edit_4.jpg",
+          "3467338552_58dc427cd4_o_edit_11.jpg",
+          "3467338552_58dc427cd4_o_edit_1.jpg",
+          "3467338552_58dc427cd4_o_edit_10.jpg",
+          "3467338552_58dc427cd4_o_edit_8.jpg",
+          "3467338552_58dc427cd4_o_edit_2.jpg",
+          "3467338552_58dc427cd4_o_edit_9.jpg",
+          "3467338552_58dc427cd4_o_edit_7.jpg"
+        ],
+        "lincir_winner": "521907607_acea1d92ca_o_edit_6.jpg",
+        "pure_winner": "521907607_acea1d92ca_o_edit_6.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": false
+      },
+      {
+        "query_id": 1771,
+        "reference": "3327552902_be45b31796_o.jpg",
+        "instruction": "Erase the top animal",
+        "candidates": [
+          "3327552902_be45b31796_o_edit_2.jpg",
+          "4983563791_e98ac58222_o.jpg",
+          "521907607_acea1d92ca_o_edit_3.jpg",
+          "16578464617_df1ac5e167_o_edit_7.jpg",
+          "2003903390_cf276f7fe7_o_edit_5.jpg",
+          "5278697924_7565672823_o_edit_3.jpg",
+          "318026910_159a1e30f0_o_edit_5.jpg",
+          "3327552902_be45b31796_o_edit_4.jpg",
+          "318026910_159a1e30f0_o_edit_4.jpg",
+          "4952903497_dc4b187592_o_edit_1.jpg"
+        ],
+        "pure_order": [
+          "3327552902_be45b31796_o_edit_2.jpg",
+          "3327552902_be45b31796_o_edit_4.jpg",
+          "521907607_acea1d92ca_o_edit_3.jpg",
+          "2003903390_cf276f7fe7_o_edit_5.jpg",
+          "16578464617_df1ac5e167_o_edit_7.jpg",
+          "4952903497_dc4b187592_o_edit_1.jpg",
+          "4983563791_e98ac58222_o.jpg",
+          "5278697924_7565672823_o_edit_3.jpg",
+          "318026910_159a1e30f0_o_edit_5.jpg",
+          "318026910_159a1e30f0_o_edit_4.jpg"
+        ],
+        "lincir_winner": "3327552902_be45b31796_o_edit_2.jpg",
+        "pure_winner": "3327552902_be45b31796_o_edit_2.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": false
+      },
+      {
+        "query_id": 1699,
+        "reference": "6372707471_23fe613331_o_edit_3.jpg",
+        "instruction": "Append a person who tries to hit the ball",
+        "candidates": [
+          "6372707471_23fe613331_o_edit_2.jpg",
+          "6372707471_23fe613331_o_edit_1.jpg",
+          "6372707471_23fe613331_o.jpg",
+          "6372707471_23fe613331_o_edit_7.jpg",
+          "6372707471_23fe613331_o_edit_6.jpg",
+          "6372707471_23fe613331_o_edit_5.jpg",
+          "2204499955_cc1454e720_o_edit_5.jpg",
+          "6372707471_23fe613331_o_edit_4.jpg",
+          "5070013914_3ab4b05dd4_o_edit_6.jpg",
+          "5070013914_3ab4b05dd4_o_edit_4.jpg"
+        ],
+        "pure_order": [
+          "6372707471_23fe613331_o.jpg",
+          "6372707471_23fe613331_o_edit_2.jpg",
+          "6372707471_23fe613331_o_edit_6.jpg",
+          "6372707471_23fe613331_o_edit_5.jpg",
+          "6372707471_23fe613331_o_edit_1.jpg",
+          "6372707471_23fe613331_o_edit_7.jpg",
+          "6372707471_23fe613331_o_edit_4.jpg",
+          "2204499955_cc1454e720_o_edit_5.jpg",
+          "5070013914_3ab4b05dd4_o_edit_6.jpg",
+          "5070013914_3ab4b05dd4_o_edit_4.jpg"
+        ],
+        "lincir_winner": "6372707471_23fe613331_o_edit_2.jpg",
+        "pure_winner": "6372707471_23fe613331_o.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 1289,
+        "reference": "2805921670_3464e9a8bb_o.jpg",
+        "instruction": "Change the white one to purple one",
+        "candidates": [
+          "2805921670_3464e9a8bb_o_edit_4.jpg",
+          "2805921670_3464e9a8bb_o_edit_5.jpg",
+          "2805921670_3464e9a8bb_o_edit_6.jpg",
+          "2805921670_3464e9a8bb_o_edit_1.jpg",
+          "6136526742_36a7ddae6a_o_edit_6.jpg",
+          "11285673_cb5e242171_o_edit_4.jpg",
+          "11285673_cb5e242171_o_edit_5.jpg",
+          "6136526742_36a7ddae6a_o_edit_4.jpg",
+          "2805921670_3464e9a8bb_o_edit_2.jpg",
+          "3467338552_58dc427cd4_o_edit_10.jpg"
+        ],
+        "pure_order": [
+          "2805921670_3464e9a8bb_o_edit_5.jpg",
+          "2805921670_3464e9a8bb_o_edit_4.jpg",
+          "2805921670_3464e9a8bb_o_edit_6.jpg",
+          "2805921670_3464e9a8bb_o_edit_2.jpg",
+          "6136526742_36a7ddae6a_o_edit_6.jpg",
+          "11285673_cb5e242171_o_edit_4.jpg",
+          "6136526742_36a7ddae6a_o_edit_4.jpg",
+          "2805921670_3464e9a8bb_o_edit_1.jpg",
+          "11285673_cb5e242171_o_edit_5.jpg",
+          "3467338552_58dc427cd4_o_edit_10.jpg"
+        ],
+        "lincir_winner": "2805921670_3464e9a8bb_o_edit_4.jpg",
+        "pure_winner": "2805921670_3464e9a8bb_o_edit_5.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 1707,
+        "reference": "6110284999_bdf7887b72_o.jpg",
+        "instruction": "Detach the kitten that is lying down on its side and its head raised",
+        "candidates": [
+          "6110284999_bdf7887b72_o_edit_1.jpg",
+          "6110284999_bdf7887b72_o_edit_2.jpg",
+          "1770352767_4c7559409c_o_edit_1.jpg",
+          "6110284999_bdf7887b72_o_edit_7.jpg",
+          "1770352767_4c7559409c_o_edit_2.jpg",
+          "2673384057_bf9e0535be_o.jpg",
+          "1770352767_4c7559409c_o.jpg",
+          "4518792265_88814d3a5f_o_edit_3.jpg",
+          "9282885068_00ec40588c_o_edit_2.jpg",
+          "6110284999_bdf7887b72_o_edit_6.jpg"
+        ],
+        "pure_order": [
+          "6110284999_bdf7887b72_o_edit_2.jpg",
+          "6110284999_bdf7887b72_o_edit_1.jpg",
+          "1770352767_4c7559409c_o_edit_1.jpg",
+          "6110284999_bdf7887b72_o_edit_7.jpg",
+          "2673384057_bf9e0535be_o.jpg",
+          "6110284999_bdf7887b72_o_edit_6.jpg",
+          "1770352767_4c7559409c_o.jpg",
+          "1770352767_4c7559409c_o_edit_2.jpg",
+          "9282885068_00ec40588c_o_edit_2.jpg",
+          "4518792265_88814d3a5f_o_edit_3.jpg"
+        ],
+        "lincir_winner": "6110284999_bdf7887b72_o_edit_1.jpg",
+        "pure_winner": "6110284999_bdf7887b72_o_edit_2.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 1355,
+        "reference": "3112739384_e026bc5d04_o_edit_3.jpg",
+        "instruction": "Incorporate a horse drawing at the bottom",
+        "candidates": [
+          "3112739384_e026bc5d04_o_edit_2.jpg",
+          "3112739384_e026bc5d04_o.jpg",
+          "3112739384_e026bc5d04_o_edit_7.jpg",
+          "3112739384_e026bc5d04_o_edit_1.jpg",
+          "521907607_acea1d92ca_o_edit_3.jpg",
+          "3112739384_e026bc5d04_o_edit_5.jpg",
+          "3112739384_e026bc5d04_o_edit_4.jpg",
+          "3112739384_e026bc5d04_o_edit_6.jpg",
+          "5037953551_3dc5a9b244_o_edit_6.jpg",
+          "139994906_b5ea95adab_o_edit_7.jpg"
+        ],
+        "pure_order": [
+          "3112739384_e026bc5d04_o.jpg",
+          "3112739384_e026bc5d04_o_edit_2.jpg",
+          "3112739384_e026bc5d04_o_edit_1.jpg",
+          "3112739384_e026bc5d04_o_edit_6.jpg",
+          "3112739384_e026bc5d04_o_edit_7.jpg",
+          "3112739384_e026bc5d04_o_edit_4.jpg",
+          "3112739384_e026bc5d04_o_edit_5.jpg",
+          "139994906_b5ea95adab_o_edit_7.jpg",
+          "5037953551_3dc5a9b244_o_edit_6.jpg",
+          "521907607_acea1d92ca_o_edit_3.jpg"
+        ],
+        "lincir_winner": "3112739384_e026bc5d04_o_edit_2.jpg",
+        "pure_winner": "3112739384_e026bc5d04_o.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 964,
+        "reference": "5497433341_8320f65620_o.jpg",
+        "instruction": "Replace a household appliance designed to clean clothes and textiles by agitating them in water with detergent with a refrigerator",
+        "candidates": [
+          "5497433341_8320f65620_o_edit_4.jpg",
+          "5497433341_8320f65620_o_edit_6.jpg",
+          "5497433341_8320f65620_o_edit_1.jpg",
+          "5497433341_8320f65620_o_edit_7.jpg",
+          "15202858944_9d55d0e453_o_edit_3.jpg",
+          "5497433341_8320f65620_o_edit_5.jpg",
+          "1795867315_f1b4f239f8_o_edit_10.jpg",
+          "3634015608_bf2e276710_o_edit_3.jpg",
+          "4471217462_08a17391f1_o_edit_3.jpg",
+          "521907607_acea1d92ca_o_edit_3.jpg"
+        ],
+        "pure_order": [
+          "5497433341_8320f65620_o_edit_4.jpg",
+          "5497433341_8320f65620_o_edit_5.jpg",
+          "5497433341_8320f65620_o_edit_6.jpg",
+          "1795867315_f1b4f239f8_o_edit_10.jpg",
+          "5497433341_8320f65620_o_edit_7.jpg",
+          "4471217462_08a17391f1_o_edit_3.jpg",
+          "5497433341_8320f65620_o_edit_1.jpg",
+          "521907607_acea1d92ca_o_edit_3.jpg",
+          "15202858944_9d55d0e453_o_edit_3.jpg",
+          "3634015608_bf2e276710_o_edit_3.jpg"
+        ],
+        "lincir_winner": "5497433341_8320f65620_o_edit_4.jpg",
+        "pure_winner": "5497433341_8320f65620_o_edit_4.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": false
+      },
+      {
+        "query_id": 130,
+        "reference": "20440427275_4329d2bf42_o.jpg",
+        "instruction": "Detach the white ice cream",
+        "candidates": [
+          "20440427275_4329d2bf42_o_edit_2.jpg",
+          "20440427275_4329d2bf42_o_edit_6.jpg",
+          "20440427275_4329d2bf42_o_edit_1.jpg",
+          "20440427275_4329d2bf42_o_edit_4.jpg",
+          "20440427275_4329d2bf42_o_edit_7.jpg",
+          "20440427275_4329d2bf42_o_edit_5.jpg",
+          "15796819179_18daa4aa5a_o_edit_4.jpg",
+          "1795867315_f1b4f239f8_o_edit_10.jpg",
+          "5278697924_7565672823_o_edit_3.jpg",
+          "3120458646_0585b01f3d_o_edit_3.jpg"
+        ],
+        "pure_order": [
+          "20440427275_4329d2bf42_o_edit_2.jpg",
+          "20440427275_4329d2bf42_o_edit_7.jpg",
+          "20440427275_4329d2bf42_o_edit_6.jpg",
+          "20440427275_4329d2bf42_o_edit_4.jpg",
+          "15796819179_18daa4aa5a_o_edit_4.jpg",
+          "20440427275_4329d2bf42_o_edit_1.jpg",
+          "20440427275_4329d2bf42_o_edit_5.jpg",
+          "1795867315_f1b4f239f8_o_edit_10.jpg",
+          "3120458646_0585b01f3d_o_edit_3.jpg",
+          "5278697924_7565672823_o_edit_3.jpg"
+        ],
+        "lincir_winner": "20440427275_4329d2bf42_o_edit_2.jpg",
+        "pure_winner": "20440427275_4329d2bf42_o_edit_2.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": false
+      },
+      {
+        "query_id": 1779,
+        "reference": "4471217462_08a17391f1_o.jpg",
+        "instruction": "Enclose a basin with a faucet, used for washing hands, face, or other small items, often installed in bathrooms or kitchens.",
+        "candidates": [
+          "4471217462_08a17391f1_o_edit_5.jpg",
+          "4471217462_08a17391f1_o_edit_4.jpg",
+          "4471217462_08a17391f1_o_edit_2.jpg",
+          "4471217462_08a17391f1_o_edit_6.jpg",
+          "4471217462_08a17391f1_o_edit_7.jpg",
+          "4471217462_08a17391f1_o_edit_1.jpg",
+          "4471217462_08a17391f1_o_edit_3.jpg",
+          "15202858944_9d55d0e453_o_edit_3.jpg",
+          "8113981728_48f9cf284b_o_edit_2.jpg",
+          "2021233703_4a56a5d7ef_o_edit_3.jpg"
+        ],
+        "pure_order": [
+          "4471217462_08a17391f1_o_edit_6.jpg",
+          "4471217462_08a17391f1_o_edit_5.jpg",
+          "4471217462_08a17391f1_o_edit_4.jpg",
+          "4471217462_08a17391f1_o_edit_3.jpg",
+          "2021233703_4a56a5d7ef_o_edit_3.jpg",
+          "15202858944_9d55d0e453_o_edit_3.jpg",
+          "4471217462_08a17391f1_o_edit_2.jpg",
+          "4471217462_08a17391f1_o_edit_1.jpg",
+          "8113981728_48f9cf284b_o_edit_2.jpg",
+          "4471217462_08a17391f1_o_edit_7.jpg"
+        ],
+        "lincir_winner": "4471217462_08a17391f1_o_edit_5.jpg",
+        "pure_winner": "4471217462_08a17391f1_o_edit_6.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 908,
+        "reference": "5497433341_8320f65620_o.jpg",
+        "instruction": "Adjust a piece of absorbent fabric used for drying or wiping the body, hands, or objects, often made of cotton or microfiber to a refrigerator",
+        "candidates": [
+          "5497433341_8320f65620_o_edit_4.jpg",
+          "5497433341_8320f65620_o_edit_6.jpg",
+          "5497433341_8320f65620_o_edit_7.jpg",
+          "5497433341_8320f65620_o_edit_1.jpg",
+          "5497433341_8320f65620_o_edit_5.jpg",
+          "4471217462_08a17391f1_o_edit_3.jpg",
+          "6940046964_72ee4b90bb_o_edit_3.jpg",
+          "107705750_4447689a3a_o_edit_3.jpg",
+          "3634015608_bf2e276710_o_edit_3.jpg",
+          "5497433341_8320f65620_o_edit_2.jpg"
+        ],
+        "pure_order": [
+          "5497433341_8320f65620_o_edit_4.jpg",
+          "5497433341_8320f65620_o_edit_5.jpg",
+          "6940046964_72ee4b90bb_o_edit_3.jpg",
+          "5497433341_8320f65620_o_edit_2.jpg",
+          "5497433341_8320f65620_o_edit_6.jpg",
+          "5497433341_8320f65620_o_edit_7.jpg",
+          "4471217462_08a17391f1_o_edit_3.jpg",
+          "5497433341_8320f65620_o_edit_1.jpg",
+          "3634015608_bf2e276710_o_edit_3.jpg",
+          "107705750_4447689a3a_o_edit_3.jpg"
+        ],
+        "lincir_winner": "5497433341_8320f65620_o_edit_4.jpg",
+        "pure_winner": "5497433341_8320f65620_o_edit_4.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": false
+      },
+      {
+        "query_id": 1721,
+        "reference": "6110284999_bdf7887b72_o.jpg",
+        "instruction": "Erase the kitten that is standing and looking to the side",
+        "candidates": [
+          "1770352767_4c7559409c_o_edit_1.jpg",
+          "9282885068_00ec40588c_o.jpg",
+          "1770352767_4c7559409c_o_edit_2.jpg",
+          "1770352767_4c7559409c_o.jpg",
+          "2673384057_bf9e0535be_o.jpg",
+          "1770352767_4c7559409c_o_edit_6.jpg",
+          "9282885068_00ec40588c_o_edit_2.jpg",
+          "6110284999_bdf7887b72_o_edit_2.jpg",
+          "1770352767_4c7559409c_o_edit_4.jpg",
+          "2673384057_bf9e0535be_o_edit_7.jpg"
+        ],
+        "pure_order": [
+          "6110284999_bdf7887b72_o_edit_2.jpg",
+          "1770352767_4c7559409c_o_edit_1.jpg",
+          "9282885068_00ec40588c_o.jpg",
+          "1770352767_4c7559409c_o_edit_2.jpg",
+          "2673384057_bf9e0535be_o.jpg",
+          "9282885068_00ec40588c_o_edit_2.jpg",
+          "1770352767_4c7559409c_o.jpg",
+          "1770352767_4c7559409c_o_edit_4.jpg",
+          "1770352767_4c7559409c_o_edit_6.jpg",
+          "2673384057_bf9e0535be_o_edit_7.jpg"
+        ],
+        "lincir_winner": "1770352767_4c7559409c_o_edit_1.jpg",
+        "pure_winner": "6110284999_bdf7887b72_o_edit_2.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 1509,
+        "reference": "2667276253_e762b7db41_o.jpg",
+        "instruction": "Change the color of a red one to green",
+        "candidates": [
+          "2667276253_e762b7db41_o_edit_4.jpg",
+          "2667276253_e762b7db41_o_edit_6.jpg",
+          "2667276253_e762b7db41_o_edit_5.jpg",
+          "2667276253_e762b7db41_o_edit_7.jpg",
+          "2667276253_e762b7db41_o_edit_1.jpg",
+          "2667276253_e762b7db41_o_edit_2.jpg",
+          "16525555508_5cd6738a3d_o_edit_4.jpg",
+          "16525555508_5cd6738a3d_o_edit_5.jpg",
+          "16525555508_5cd6738a3d_o_edit_6.jpg",
+          "4489441347_e3619bc850_o_edit_4.jpg"
+        ],
+        "pure_order": [
+          "2667276253_e762b7db41_o_edit_5.jpg",
+          "2667276253_e762b7db41_o_edit_4.jpg",
+          "16525555508_5cd6738a3d_o_edit_5.jpg",
+          "16525555508_5cd6738a3d_o_edit_4.jpg",
+          "2667276253_e762b7db41_o_edit_2.jpg",
+          "4489441347_e3619bc850_o_edit_4.jpg",
+          "2667276253_e762b7db41_o_edit_7.jpg",
+          "2667276253_e762b7db41_o_edit_6.jpg",
+          "2667276253_e762b7db41_o_edit_1.jpg",
+          "16525555508_5cd6738a3d_o_edit_6.jpg"
+        ],
+        "lincir_winner": "2667276253_e762b7db41_o_edit_4.jpg",
+        "pure_winner": "2667276253_e762b7db41_o_edit_5.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 1500,
+        "reference": "107705750_4447689a3a_o.jpg",
+        "instruction": "Remove the container used for holding and drinking liquids.",
+        "candidates": [
+          "107705750_4447689a3a_o_edit_6.jpg",
+          "107705750_4447689a3a_o_edit_7.jpg",
+          "3467338552_58dc427cd4_o_edit_9.jpg",
+          "3467338552_58dc427cd4_o_edit_8.jpg",
+          "3467338552_58dc427cd4_o_edit_10.jpg",
+          "3467338552_58dc427cd4_o_edit_1.jpg",
+          "3467338552_58dc427cd4_o_edit_11.jpg",
+          "3467338552_58dc427cd4_o_edit_3.jpg",
+          "3467338552_58dc427cd4_o_edit_2.jpg",
+          "3467338552_58dc427cd4_o_edit_7.jpg"
+        ],
+        "pure_order": [
+          "107705750_4447689a3a_o_edit_7.jpg",
+          "107705750_4447689a3a_o_edit_6.jpg",
+          "3467338552_58dc427cd4_o_edit_11.jpg",
+          "3467338552_58dc427cd4_o_edit_10.jpg",
+          "3467338552_58dc427cd4_o_edit_8.jpg",
+          "3467338552_58dc427cd4_o_edit_9.jpg",
+          "3467338552_58dc427cd4_o_edit_3.jpg",
+          "3467338552_58dc427cd4_o_edit_1.jpg",
+          "3467338552_58dc427cd4_o_edit_2.jpg",
+          "3467338552_58dc427cd4_o_edit_7.jpg"
+        ],
+        "lincir_winner": "107705750_4447689a3a_o_edit_6.jpg",
+        "pure_winner": "107705750_4447689a3a_o_edit_7.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 1021,
+        "reference": "3112739384_e026bc5d04_o.jpg",
+        "instruction": "Interchange the top object with a carrot",
+        "candidates": [
+          "3112739384_e026bc5d04_o_edit_6.jpg",
+          "3112739384_e026bc5d04_o_edit_4.jpg",
+          "3112739384_e026bc5d04_o_edit_5.jpg",
+          "3112739384_e026bc5d04_o_edit_7.jpg",
+          "3112739384_e026bc5d04_o_edit_2.jpg",
+          "3112739384_e026bc5d04_o_edit_1.jpg",
+          "3346626262_4d5b636821_o_edit_4.jpg",
+          "3346626262_4d5b636821_o_edit_6.jpg",
+          "14738708728_00f1ccf1c3_o_edit_7.jpg",
+          "14738708728_00f1ccf1c3_o.jpg"
+        ],
+        "pure_order": [
+          "3112739384_e026bc5d04_o_edit_6.jpg",
+          "3112739384_e026bc5d04_o_edit_4.jpg",
+          "3112739384_e026bc5d04_o_edit_5.jpg",
+          "3346626262_4d5b636821_o_edit_6.jpg",
+          "14738708728_00f1ccf1c3_o.jpg",
+          "3112739384_e026bc5d04_o_edit_1.jpg",
+          "14738708728_00f1ccf1c3_o_edit_7.jpg",
+          "3112739384_e026bc5d04_o_edit_2.jpg",
+          "3112739384_e026bc5d04_o_edit_7.jpg",
+          "3346626262_4d5b636821_o_edit_4.jpg"
+        ],
+        "lincir_winner": "3112739384_e026bc5d04_o_edit_6.jpg",
+        "pure_winner": "3112739384_e026bc5d04_o_edit_6.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": false
+      },
+      {
+        "query_id": 1572,
+        "reference": "3474202060_725151d366_o.jpg",
+        "instruction": "Swap the top object for a stop sign",
+        "candidates": [
+          "3474202060_725151d366_o_edit_4.jpg",
+          "3474202060_725151d366_o_edit_5.jpg",
+          "3474202060_725151d366_o_edit_6.jpg",
+          "3474202060_725151d366_o_edit_1.jpg",
+          "3474202060_725151d366_o_edit_2.jpg",
+          "3474202060_725151d366_o_edit_7.jpg",
+          "3474202060_725151d366_o_edit_3.jpg",
+          "1795867315_f1b4f239f8_o_edit_10.jpg",
+          "2021233703_4a56a5d7ef_o_edit_3.jpg",
+          "185002970_9b8ee37891_o_edit_7.jpg"
+        ],
+        "pure_order": [
+          "3474202060_725151d366_o_edit_6.jpg",
+          "3474202060_725151d366_o_edit_4.jpg",
+          "3474202060_725151d366_o_edit_5.jpg",
+          "3474202060_725151d366_o_edit_3.jpg",
+          "3474202060_725151d366_o_edit_1.jpg",
+          "3474202060_725151d366_o_edit_2.jpg",
+          "3474202060_725151d366_o_edit_7.jpg",
+          "2021233703_4a56a5d7ef_o_edit_3.jpg",
+          "185002970_9b8ee37891_o_edit_7.jpg",
+          "1795867315_f1b4f239f8_o_edit_10.jpg"
+        ],
+        "lincir_winner": "3474202060_725151d366_o_edit_4.jpg",
+        "pure_winner": "3474202060_725151d366_o_edit_6.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 347,
+        "reference": "6372707471_23fe613331_o.jpg",
+        "instruction": "Withdraw the person who is in a defensive stance",
+        "candidates": [
+          "6372707471_23fe613331_o_edit_6.jpg",
+          "6372707471_23fe613331_o_edit_7.jpg",
+          "6372707471_23fe613331_o_edit_2.jpg",
+          "6372707471_23fe613331_o_edit_1.jpg",
+          "6372707471_23fe613331_o_edit_5.jpg",
+          "6372707471_23fe613331_o_edit_3.jpg",
+          "6372707471_23fe613331_o_edit_4.jpg",
+          "6330335146_f6f4b6ddec_o.jpg",
+          "6330335146_f6f4b6ddec_o_edit_7.jpg",
+          "8300262512_82d8dbb8b1_o_edit_1.jpg"
+        ],
+        "pure_order": [
+          "6372707471_23fe613331_o_edit_6.jpg",
+          "6372707471_23fe613331_o_edit_5.jpg",
+          "6372707471_23fe613331_o_edit_7.jpg",
+          "6372707471_23fe613331_o_edit_2.jpg",
+          "6372707471_23fe613331_o_edit_1.jpg",
+          "6372707471_23fe613331_o_edit_3.jpg",
+          "6372707471_23fe613331_o_edit_4.jpg",
+          "6330335146_f6f4b6ddec_o.jpg",
+          "6330335146_f6f4b6ddec_o_edit_7.jpg",
+          "8300262512_82d8dbb8b1_o_edit_1.jpg"
+        ],
+        "lincir_winner": "6372707471_23fe613331_o_edit_6.jpg",
+        "pure_winner": "6372707471_23fe613331_o_edit_6.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": false
+      },
+      {
+        "query_id": 706,
+        "reference": "14166011059_7deb267c19_o.jpg",
+        "instruction": "Remove the microphone",
+        "candidates": [
+          "14166011059_7deb267c19_o_edit_6.jpg",
+          "14166011059_7deb267c19_o_edit_2.jpg",
+          "14166011059_7deb267c19_o_edit_7.jpg",
+          "14166011059_7deb267c19_o_edit_5.jpg",
+          "14166011059_7deb267c19_o_edit_4.jpg",
+          "14166011059_7deb267c19_o_edit_1.jpg",
+          "14166011059_7deb267c19_o_edit_3.jpg",
+          "8113981728_48f9cf284b_o_edit_2.jpg",
+          "8113981728_48f9cf284b_o_edit_5.jpg",
+          "2920027764_1cdced3057_o_edit_4.jpg"
+        ],
+        "pure_order": [
+          "14166011059_7deb267c19_o_edit_2.jpg",
+          "14166011059_7deb267c19_o_edit_5.jpg",
+          "14166011059_7deb267c19_o_edit_3.jpg",
+          "14166011059_7deb267c19_o_edit_6.jpg",
+          "14166011059_7deb267c19_o_edit_1.jpg",
+          "14166011059_7deb267c19_o_edit_7.jpg",
+          "14166011059_7deb267c19_o_edit_4.jpg",
+          "8113981728_48f9cf284b_o_edit_2.jpg",
+          "8113981728_48f9cf284b_o_edit_5.jpg",
+          "2920027764_1cdced3057_o_edit_4.jpg"
+        ],
+        "lincir_winner": "14166011059_7deb267c19_o_edit_6.jpg",
+        "pure_winner": "14166011059_7deb267c19_o_edit_2.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 670,
+        "reference": "3633202099_ec23d3db0d_o.jpg",
+        "instruction": "Delete the dog that is lying down on the grass in a relaxed posture",
+        "candidates": [
+          "3633202099_ec23d3db0d_o_edit_2.jpg",
+          "3633202099_ec23d3db0d_o_edit_7.jpg",
+          "3633202099_ec23d3db0d_o_edit_1.jpg",
+          "83986167_aa2a65a73f_o_edit_5.jpg",
+          "11255493144_6ea8167f67_o_edit_1.jpg",
+          "3633202099_ec23d3db0d_o_edit_3.jpg",
+          "83986167_aa2a65a73f_o_edit_1.jpg",
+          "3633202099_ec23d3db0d_o_edit_5.jpg",
+          "3633202099_ec23d3db0d_o_edit_4.jpg",
+          "3633202099_ec23d3db0d_o_edit_6.jpg"
+        ],
+        "pure_order": [
+          "3633202099_ec23d3db0d_o_edit_2.jpg",
+          "3633202099_ec23d3db0d_o_edit_1.jpg",
+          "3633202099_ec23d3db0d_o_edit_7.jpg",
+          "3633202099_ec23d3db0d_o_edit_3.jpg",
+          "3633202099_ec23d3db0d_o_edit_6.jpg",
+          "3633202099_ec23d3db0d_o_edit_5.jpg",
+          "83986167_aa2a65a73f_o_edit_5.jpg",
+          "3633202099_ec23d3db0d_o_edit_4.jpg",
+          "83986167_aa2a65a73f_o_edit_1.jpg",
+          "11255493144_6ea8167f67_o_edit_1.jpg"
+        ],
+        "lincir_winner": "3633202099_ec23d3db0d_o_edit_2.jpg",
+        "pure_winner": "3633202099_ec23d3db0d_o_edit_2.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": false
+      },
+      {
+        "query_id": 510,
+        "reference": "14166011059_7deb267c19_o.jpg",
+        "instruction": "Exclude the audio device used to amplify the speaker's voice during the presentation.",
+        "candidates": [
+          "14166011059_7deb267c19_o_edit_6.jpg",
+          "14166011059_7deb267c19_o_edit_5.jpg",
+          "14166011059_7deb267c19_o_edit_2.jpg",
+          "14166011059_7deb267c19_o_edit_4.jpg",
+          "14166011059_7deb267c19_o_edit_7.jpg",
+          "14166011059_7deb267c19_o_edit_1.jpg",
+          "14166011059_7deb267c19_o_edit_3.jpg",
+          "8113981728_48f9cf284b_o_edit_2.jpg",
+          "2920027764_1cdced3057_o_edit_4.jpg",
+          "8113981728_48f9cf284b_o_edit_5.jpg"
+        ],
+        "pure_order": [
+          "14166011059_7deb267c19_o_edit_2.jpg",
+          "14166011059_7deb267c19_o_edit_3.jpg",
+          "14166011059_7deb267c19_o_edit_1.jpg",
+          "14166011059_7deb267c19_o_edit_6.jpg",
+          "14166011059_7deb267c19_o_edit_5.jpg",
+          "14166011059_7deb267c19_o_edit_4.jpg",
+          "14166011059_7deb267c19_o_edit_7.jpg",
+          "2920027764_1cdced3057_o_edit_4.jpg",
+          "8113981728_48f9cf284b_o_edit_5.jpg",
+          "8113981728_48f9cf284b_o_edit_2.jpg"
+        ],
+        "lincir_winner": "14166011059_7deb267c19_o_edit_6.jpg",
+        "pure_winner": "14166011059_7deb267c19_o_edit_2.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": true
+      },
+      {
+        "query_id": 1383,
+        "reference": "107705750_4447689a3a_o.jpg",
+        "instruction": "Remove the stringed musical instrument with a hollow body and a neck.",
+        "candidates": [
+          "107705750_4447689a3a_o_edit_7.jpg",
+          "107705750_4447689a3a_o_edit_6.jpg",
+          "107705750_4447689a3a_o_edit_2.jpg",
+          "7441147580_09b1d27ba5_o_edit_2.jpg",
+          "7441147580_09b1d27ba5_o_edit_6.jpg",
+          "7441147580_09b1d27ba5_o_edit_5.jpg",
+          "7898476144_19608abcca_o_edit_1.jpg",
+          "107705750_4447689a3a_o_edit_5.jpg",
+          "7898476144_19608abcca_o_edit_2.jpg",
+          "7441147580_09b1d27ba5_o.jpg"
+        ],
+        "pure_order": [
+          "107705750_4447689a3a_o_edit_7.jpg",
+          "107705750_4447689a3a_o_edit_6.jpg",
+          "107705750_4447689a3a_o_edit_2.jpg",
+          "107705750_4447689a3a_o_edit_5.jpg",
+          "7898476144_19608abcca_o_edit_2.jpg",
+          "7898476144_19608abcca_o_edit_1.jpg",
+          "7441147580_09b1d27ba5_o.jpg",
+          "7441147580_09b1d27ba5_o_edit_6.jpg",
+          "7441147580_09b1d27ba5_o_edit_5.jpg",
+          "7441147580_09b1d27ba5_o_edit_2.jpg"
+        ],
+        "lincir_winner": "107705750_4447689a3a_o_edit_7.jpg",
+        "pure_winner": "107705750_4447689a3a_o_edit_7.jpg",
+        "source_scores_valid": true,
+        "needs_comparison": false
+      }
+    ]
+  },
+  "choice_tokens": {
+    "A": 32,
+    "B": 33
+  },
+  "comparison_queries_completed": 63,
+  "all_queries_complete": true,
+  "new_calls_this_invocation": 126,
+  "cache_hits_this_invocation": 0,
+  "processed_model_calls_this_invocation": 126,
+  "load_seconds": 2.4680228999932297,
+  "new_model_inference_seconds": 35.00266349990852,
+  "cached_inference_seconds_reused": 0.0,
+  "invalid_records": 0,
+  "guard_definition": "Only different winners are compared. Accept pure-VLM top-K if mean signed logit margin > 0 or both margins > 0, respectively; otherwise retain the entire LinCIR order. Unchanged winners also retain LinCIR. Invalid or tied comparisons retain LinCIR.",
+  "warning": "Development diagnostics; two fixed prompts and two decision rules, not independent validation. Conditional A/B probabilities are not calibrated confidence.",
+  "metrics": {
+    "mean_logit": {
+      "overall": {
+        "n": 100,
+        "R@1": 25.0,
+        "R@5": 80.0,
+        "R@10": 88.0,
+        "gained_top1_ids": [
+          1412,
+          1036,
+          1377,
+          1789,
+          1502,
+          1252,
+          1039,
+          436,
+          1779
+        ],
+        "lost_top1_ids": [
+          1844,
+          1555,
+          1293,
+          981,
+          1012,
+          1756,
+          1615,
+          1699,
+          1572
+        ]
+      },
+      "accepted_queries": 35,
+      "condition_type": {
+        "add": {
+          "n": 30,
+          "R@1": 50.0,
+          "R@5": 80.0,
+          "R@10": 90.0,
+          "gained_top1_ids": [
+            1412,
+            1036,
+            1789,
+            1252,
+            1039,
+            436,
+            1779
+          ],
+          "lost_top1_ids": [
+            1555,
+            1012,
+            1756,
+            1615,
+            1699
+          ]
+        },
+        "remove": {
+          "n": 38,
+          "R@1": 7.894736842105263,
+          "R@5": 68.42105263157895,
+          "R@10": 78.94736842105263,
+          "gained_top1_ids": [
+            1377,
+            1502
+          ],
+          "lost_top1_ids": [
+            1844,
+            1572
+          ]
+        },
+        "replace": {
+          "n": 32,
+          "R@1": 21.875,
+          "R@5": 93.75,
+          "R@10": 96.875,
+          "gained_top1_ids": [],
+          "lost_top1_ids": [
+            1293,
+            981
+          ]
+        }
+      },
+      "composition_type": {
+        "action": {
+          "n": 14,
+          "R@1": 21.428571428571427,
+          "R@5": 85.71428571428571,
+          "R@10": 92.85714285714286,
+          "gained_top1_ids": [
+            1789
+          ],
+          "lost_top1_ids": [
+            1555,
+            1293,
+            1699
+          ]
+        },
+        "color": {
+          "n": 14,
+          "R@1": 35.714285714285715,
+          "R@5": 85.71428571428571,
+          "R@10": 92.85714285714286,
+          "gained_top1_ids": [
+            1412,
+            1377
+          ],
+          "lost_top1_ids": []
+        },
+        "left_right": {
+          "n": 14,
+          "R@1": 21.428571428571427,
+          "R@5": 85.71428571428571,
+          "R@10": 92.85714285714286,
+          "gained_top1_ids": [
+            1252,
+            436
+          ],
+          "lost_top1_ids": []
+        },
+        "naive_object": {
+          "n": 14,
+          "R@1": 35.714285714285715,
+          "R@5": 64.28571428571429,
+          "R@10": 85.71428571428571,
+          "gained_top1_ids": [
+            1036
+          ],
+          "lost_top1_ids": [
+            1756
+          ]
+        },
+        "object_reasoning": {
+          "n": 14,
+          "R@1": 28.571428571428573,
+          "R@5": 78.57142857142857,
+          "R@10": 85.71428571428571,
+          "gained_top1_ids": [
+            1779
+          ],
+          "lost_top1_ids": []
+        },
+        "size": {
+          "n": 9,
+          "R@1": 11.11111111111111,
+          "R@5": 77.77777777777777,
+          "R@10": 88.88888888888889,
+          "gained_top1_ids": [
+            1502
+          ],
+          "lost_top1_ids": []
+        },
+        "spatial_reasoning": {
+          "n": 8,
+          "R@1": 12.5,
+          "R@5": 75.0,
+          "R@10": 75.0,
+          "gained_top1_ids": [],
+          "lost_top1_ids": [
+            1844,
+            981
+          ]
+        },
+        "top_bottom": {
+          "n": 13,
+          "R@1": 23.076923076923077,
+          "R@5": 84.61538461538461,
+          "R@10": 84.61538461538461,
+          "gained_top1_ids": [
+            1039
+          ],
+          "lost_top1_ids": [
+            1012,
+            1615,
+            1572
+          ]
+        }
+      }
+    },
+    "both_orders": {
+      "overall": {
+        "n": 100,
+        "R@1": 25.0,
+        "R@5": 77.0,
+        "R@10": 88.0,
+        "gained_top1_ids": [],
+        "lost_top1_ids": []
+      },
+      "accepted_queries": 0,
+      "condition_type": {
+        "add": {
+          "n": 30,
+          "R@1": 43.333333333333336,
+          "R@5": 80.0,
+          "R@10": 90.0,
+          "gained_top1_ids": [],
+          "lost_top1_ids": []
+        },
+        "remove": {
+          "n": 38,
+          "R@1": 7.894736842105263,
+          "R@5": 65.78947368421052,
+          "R@10": 78.94736842105263,
+          "gained_top1_ids": [],
+          "lost_top1_ids": []
+        },
+        "replace": {
+          "n": 32,
+          "R@1": 28.125,
+          "R@5": 87.5,
+          "R@10": 96.875,
+          "gained_top1_ids": [],
+          "lost_top1_ids": []
+        }
+      },
+      "composition_type": {
+        "action": {
+          "n": 14,
+          "R@1": 35.714285714285715,
+          "R@5": 85.71428571428571,
+          "R@10": 92.85714285714286,
+          "gained_top1_ids": [],
+          "lost_top1_ids": []
+        },
+        "color": {
+          "n": 14,
+          "R@1": 21.428571428571427,
+          "R@5": 78.57142857142857,
+          "R@10": 92.85714285714286,
+          "gained_top1_ids": [],
+          "lost_top1_ids": []
+        },
+        "left_right": {
+          "n": 14,
+          "R@1": 7.142857142857143,
+          "R@5": 85.71428571428571,
+          "R@10": 92.85714285714286,
+          "gained_top1_ids": [],
+          "lost_top1_ids": []
+        },
+        "naive_object": {
+          "n": 14,
+          "R@1": 35.714285714285715,
+          "R@5": 71.42857142857143,
+          "R@10": 85.71428571428571,
+          "gained_top1_ids": [],
+          "lost_top1_ids": []
+        },
+        "object_reasoning": {
+          "n": 14,
+          "R@1": 21.428571428571427,
+          "R@5": 71.42857142857143,
+          "R@10": 85.71428571428571,
+          "gained_top1_ids": [],
+          "lost_top1_ids": []
+        },
+        "size": {
+          "n": 9,
+          "R@1": 0.0,
+          "R@5": 77.77777777777777,
+          "R@10": 88.88888888888889,
+          "gained_top1_ids": [],
+          "lost_top1_ids": []
+        },
+        "spatial_reasoning": {
+          "n": 8,
+          "R@1": 37.5,
+          "R@5": 75.0,
+          "R@10": 75.0,
+          "gained_top1_ids": [],
+          "lost_top1_ids": []
+        },
+        "top_bottom": {
+          "n": 13,
+          "R@1": 38.46153846153846,
+          "R@5": 69.23076923076923,
+          "R@10": 84.61538461538461,
+          "gained_top1_ids": [],
+          "lost_top1_ids": []
+        }
+      }
+    }
+  },
+  "decisions": [
+    {
+      "query_id": 928,
+      "needs_comparison": false,
+      "valid_comparison": false,
+      "pure_logit_margins": [],
+      "mean_pure_logit_margin": null,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": false
+    },
+    {
+      "query_id": 1279,
+      "needs_comparison": false,
+      "valid_comparison": false,
+      "pure_logit_margins": [],
+      "mean_pure_logit_margin": null,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": false
+    },
+    {
+      "query_id": 1387,
+      "needs_comparison": false,
+      "valid_comparison": false,
+      "pure_logit_margins": [],
+      "mean_pure_logit_margin": null,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": false
+    },
+    {
+      "query_id": 225,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        1.125,
+        -3.0
+      ],
+      "mean_pure_logit_margin": -0.9375,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 1040,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        2.5,
+        -1.875
+      ],
+      "mean_pure_logit_margin": 0.3125,
+      "accepts": {
+        "mean_logit": true,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 1308,
+      "needs_comparison": false,
+      "valid_comparison": false,
+      "pure_logit_margins": [],
+      "mean_pure_logit_margin": null,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": false
+    },
+    {
+      "query_id": 382,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        1.875,
+        -1.25
+      ],
+      "mean_pure_logit_margin": 0.3125,
+      "accepts": {
+        "mean_logit": true,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 367,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        1.875,
+        -1.75
+      ],
+      "mean_pure_logit_margin": 0.0625,
+      "accepts": {
+        "mean_logit": true,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 1599,
+      "needs_comparison": false,
+      "valid_comparison": false,
+      "pure_logit_margins": [],
+      "mean_pure_logit_margin": null,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": false
+    },
+    {
+      "query_id": 31,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        3.0,
+        -2.5
+      ],
+      "mean_pure_logit_margin": 0.25,
+      "accepts": {
+        "mean_logit": true,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 1412,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        3.25,
+        -2.25
+      ],
+      "mean_pure_logit_margin": 0.5,
+      "accepts": {
+        "mean_logit": true,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 869,
+      "needs_comparison": false,
+      "valid_comparison": false,
+      "pure_logit_margins": [],
+      "mean_pure_logit_margin": null,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": false
+    },
+    {
+      "query_id": 1158,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        1.875,
+        -3.0
+      ],
+      "mean_pure_logit_margin": -0.5625,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 1207,
+      "needs_comparison": false,
+      "valid_comparison": false,
+      "pure_logit_margins": [],
+      "mean_pure_logit_margin": null,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": false
+    },
+    {
+      "query_id": 1386,
+      "needs_comparison": false,
+      "valid_comparison": false,
+      "pure_logit_margins": [],
+      "mean_pure_logit_margin": null,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": false
+    },
+    {
+      "query_id": 1844,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        3.0,
+        -1.625
+      ],
+      "mean_pure_logit_margin": 0.6875,
+      "accepts": {
+        "mean_logit": true,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 1555,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        2.875,
+        -1.5
+      ],
+      "mean_pure_logit_margin": 0.6875,
+      "accepts": {
+        "mean_logit": true,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 772,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        3.0,
+        -3.75
+      ],
+      "mean_pure_logit_margin": -0.375,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 1461,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        2.5,
+        -2.875
+      ],
+      "mean_pure_logit_margin": -0.1875,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 1478,
+      "needs_comparison": false,
+      "valid_comparison": false,
+      "pure_logit_margins": [],
+      "mean_pure_logit_margin": null,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": false
+    },
+    {
+      "query_id": 1293,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        3.125,
+        -2.75
+      ],
+      "mean_pure_logit_margin": 0.1875,
+      "accepts": {
+        "mean_logit": true,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 1284,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        3.5,
+        -2.75
+      ],
+      "mean_pure_logit_margin": 0.375,
+      "accepts": {
+        "mean_logit": true,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 1036,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        2.0,
+        -1.75
+      ],
+      "mean_pure_logit_margin": 0.125,
+      "accepts": {
+        "mean_logit": true,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 749,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        3.375,
+        -3.5
+      ],
+      "mean_pure_logit_margin": -0.0625,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 1377,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        2.75,
+        -2.5
+      ],
+      "mean_pure_logit_margin": 0.125,
+      "accepts": {
+        "mean_logit": true,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 1249,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        2.625,
+        -2.375
+      ],
+      "mean_pure_logit_margin": 0.125,
+      "accepts": {
+        "mean_logit": true,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 477,
+      "needs_comparison": false,
+      "valid_comparison": false,
+      "pure_logit_margins": [],
+      "mean_pure_logit_margin": null,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": false
+    },
+    {
+      "query_id": 1437,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        2.375,
+        -1.5
+      ],
+      "mean_pure_logit_margin": 0.4375,
+      "accepts": {
+        "mean_logit": true,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 1789,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        1.875,
+        -1.0
+      ],
+      "mean_pure_logit_margin": 0.4375,
+      "accepts": {
+        "mean_logit": true,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 981,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        2.25,
+        -1.75
+      ],
+      "mean_pure_logit_margin": 0.25,
+      "accepts": {
+        "mean_logit": true,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 1830,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        1.875,
+        -2.875
+      ],
+      "mean_pure_logit_margin": -0.5,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 1012,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        2.125,
+        -1.0
+      ],
+      "mean_pure_logit_margin": 0.5625,
+      "accepts": {
+        "mean_logit": true,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 338,
+      "needs_comparison": false,
+      "valid_comparison": false,
+      "pure_logit_margins": [],
+      "mean_pure_logit_margin": null,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": false
+    },
+    {
+      "query_id": 1525,
+      "needs_comparison": false,
+      "valid_comparison": false,
+      "pure_logit_margins": [],
+      "mean_pure_logit_margin": null,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": false
+    },
+    {
+      "query_id": 173,
+      "needs_comparison": false,
+      "valid_comparison": false,
+      "pure_logit_margins": [],
+      "mean_pure_logit_margin": null,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": false
+    },
+    {
+      "query_id": 1600,
+      "needs_comparison": false,
+      "valid_comparison": false,
+      "pure_logit_margins": [],
+      "mean_pure_logit_margin": null,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": false
+    },
+    {
+      "query_id": 1502,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        2.625,
+        -2.25
+      ],
+      "mean_pure_logit_margin": 0.1875,
+      "accepts": {
+        "mean_logit": true,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 1463,
+      "needs_comparison": false,
+      "valid_comparison": false,
+      "pure_logit_margins": [],
+      "mean_pure_logit_margin": null,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": false
+    },
+    {
+      "query_id": 183,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        2.375,
+        -2.75
+      ],
+      "mean_pure_logit_margin": -0.1875,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 815,
+      "needs_comparison": false,
+      "valid_comparison": false,
+      "pure_logit_margins": [],
+      "mean_pure_logit_margin": null,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": false
+    },
+    {
+      "query_id": 1252,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        2.75,
+        -1.25
+      ],
+      "mean_pure_logit_margin": 0.75,
+      "accepts": {
+        "mean_logit": true,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 545,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        1.875,
+        -1.875
+      ],
+      "mean_pure_logit_margin": 0.0,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 836,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        1.5,
+        -2.0
+      ],
+      "mean_pure_logit_margin": -0.25,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 1303,
+      "needs_comparison": false,
+      "valid_comparison": false,
+      "pure_logit_margins": [],
+      "mean_pure_logit_margin": null,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": false
+    },
+    {
+      "query_id": 1065,
+      "needs_comparison": false,
+      "valid_comparison": false,
+      "pure_logit_margins": [],
+      "mean_pure_logit_margin": null,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": false
+    },
+    {
+      "query_id": 562,
+      "needs_comparison": false,
+      "valid_comparison": false,
+      "pure_logit_margins": [],
+      "mean_pure_logit_margin": null,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": false
+    },
+    {
+      "query_id": 1756,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        2.5,
+        -1.5
+      ],
+      "mean_pure_logit_margin": 0.5,
+      "accepts": {
+        "mean_logit": true,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 738,
+      "needs_comparison": false,
+      "valid_comparison": false,
+      "pure_logit_margins": [],
+      "mean_pure_logit_margin": null,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": false
+    },
+    {
+      "query_id": 1833,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        3.875,
+        -3.875
+      ],
+      "mean_pure_logit_margin": 0.0,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 408,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        2.25,
+        -2.0
+      ],
+      "mean_pure_logit_margin": 0.125,
+      "accepts": {
+        "mean_logit": true,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 128,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        1.875,
+        -1.75
+      ],
+      "mean_pure_logit_margin": 0.0625,
+      "accepts": {
+        "mean_logit": true,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 149,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        3.25,
+        -2.75
+      ],
+      "mean_pure_logit_margin": 0.25,
+      "accepts": {
+        "mean_logit": true,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 1157,
+      "needs_comparison": false,
+      "valid_comparison": false,
+      "pure_logit_margins": [],
+      "mean_pure_logit_margin": null,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": false
+    },
+    {
+      "query_id": 1495,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        2.625,
+        -2.875
+      ],
+      "mean_pure_logit_margin": -0.125,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 1508,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        2.125,
+        -2.5
+      ],
+      "mean_pure_logit_margin": -0.1875,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 1218,
+      "needs_comparison": false,
+      "valid_comparison": false,
+      "pure_logit_margins": [],
+      "mean_pure_logit_margin": null,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": false
+    },
+    {
+      "query_id": 1634,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        4.0,
+        -3.125
+      ],
+      "mean_pure_logit_margin": 0.4375,
+      "accepts": {
+        "mean_logit": true,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 598,
+      "needs_comparison": false,
+      "valid_comparison": false,
+      "pure_logit_margins": [],
+      "mean_pure_logit_margin": null,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": false
+    },
+    {
+      "query_id": 1615,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        1.625,
+        -1.125
+      ],
+      "mean_pure_logit_margin": 0.25,
+      "accepts": {
+        "mean_logit": true,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 946,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        2.125,
+        -2.625
+      ],
+      "mean_pure_logit_margin": -0.25,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 1222,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        2.25,
+        -2.875
+      ],
+      "mean_pure_logit_margin": -0.3125,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 1081,
+      "needs_comparison": false,
+      "valid_comparison": false,
+      "pure_logit_margins": [],
+      "mean_pure_logit_margin": null,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": false
+    },
+    {
+      "query_id": 879,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        2.5,
+        -2.5
+      ],
+      "mean_pure_logit_margin": 0.0,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 657,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        3.125,
+        -3.75
+      ],
+      "mean_pure_logit_margin": -0.3125,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 912,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        2.5,
+        -2.75
+      ],
+      "mean_pure_logit_margin": -0.125,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 617,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        2.5,
+        -2.625
+      ],
+      "mean_pure_logit_margin": -0.0625,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 249,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        2.375,
+        -3.0
+      ],
+      "mean_pure_logit_margin": -0.3125,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 99,
+      "needs_comparison": false,
+      "valid_comparison": false,
+      "pure_logit_margins": [],
+      "mean_pure_logit_margin": null,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": false
+    },
+    {
+      "query_id": 1287,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        2.75,
+        -3.0
+      ],
+      "mean_pure_logit_margin": -0.125,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 1130,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        2.125,
+        -3.5
+      ],
+      "mean_pure_logit_margin": -0.6875,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 144,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        1.25,
+        -2.0
+      ],
+      "mean_pure_logit_margin": -0.375,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 198,
+      "needs_comparison": false,
+      "valid_comparison": false,
+      "pure_logit_margins": [],
+      "mean_pure_logit_margin": null,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": false
+    },
+    {
+      "query_id": 399,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        3.375,
+        -1.875
+      ],
+      "mean_pure_logit_margin": 0.75,
+      "accepts": {
+        "mean_logit": true,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 162,
+      "needs_comparison": false,
+      "valid_comparison": false,
+      "pure_logit_margins": [],
+      "mean_pure_logit_margin": null,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": false
+    },
+    {
+      "query_id": 1764,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        2.75,
+        -2.5
+      ],
+      "mean_pure_logit_margin": 0.125,
+      "accepts": {
+        "mean_logit": true,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 907,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        2.5,
+        -3.375
+      ],
+      "mean_pure_logit_margin": -0.4375,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 1039,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        2.875,
+        -1.125
+      ],
+      "mean_pure_logit_margin": 0.875,
+      "accepts": {
+        "mean_logit": true,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 1877,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        2.875,
+        -1.75
+      ],
+      "mean_pure_logit_margin": 0.5625,
+      "accepts": {
+        "mean_logit": true,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 312,
+      "needs_comparison": false,
+      "valid_comparison": false,
+      "pure_logit_margins": [],
+      "mean_pure_logit_margin": null,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": false
+    },
+    {
+      "query_id": 436,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        3.375,
+        -3.25
+      ],
+      "mean_pure_logit_margin": 0.0625,
+      "accepts": {
+        "mean_logit": true,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 343,
+      "needs_comparison": false,
+      "valid_comparison": false,
+      "pure_logit_margins": [],
+      "mean_pure_logit_margin": null,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": false
+    },
+    {
+      "query_id": 1771,
+      "needs_comparison": false,
+      "valid_comparison": false,
+      "pure_logit_margins": [],
+      "mean_pure_logit_margin": null,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": false
+    },
+    {
+      "query_id": 1699,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        1.5,
+        -1.375
+      ],
+      "mean_pure_logit_margin": 0.0625,
+      "accepts": {
+        "mean_logit": true,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 1289,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        2.375,
+        -2.5
+      ],
+      "mean_pure_logit_margin": -0.0625,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 1707,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        3.0,
+        -3.625
+      ],
+      "mean_pure_logit_margin": -0.3125,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 1355,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        2.25,
+        -0.75
+      ],
+      "mean_pure_logit_margin": 0.75,
+      "accepts": {
+        "mean_logit": true,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 964,
+      "needs_comparison": false,
+      "valid_comparison": false,
+      "pure_logit_margins": [],
+      "mean_pure_logit_margin": null,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": false
+    },
+    {
+      "query_id": 130,
+      "needs_comparison": false,
+      "valid_comparison": false,
+      "pure_logit_margins": [],
+      "mean_pure_logit_margin": null,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": false
+    },
+    {
+      "query_id": 1779,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        2.625,
+        -2.25
+      ],
+      "mean_pure_logit_margin": 0.1875,
+      "accepts": {
+        "mean_logit": true,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 908,
+      "needs_comparison": false,
+      "valid_comparison": false,
+      "pure_logit_margins": [],
+      "mean_pure_logit_margin": null,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": false
+    },
+    {
+      "query_id": 1721,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        3.0,
+        -2.875
+      ],
+      "mean_pure_logit_margin": 0.0625,
+      "accepts": {
+        "mean_logit": true,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 1509,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        2.625,
+        -3.25
+      ],
+      "mean_pure_logit_margin": -0.3125,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 1500,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        2.625,
+        -2.5
+      ],
+      "mean_pure_logit_margin": 0.0625,
+      "accepts": {
+        "mean_logit": true,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 1021,
+      "needs_comparison": false,
+      "valid_comparison": false,
+      "pure_logit_margins": [],
+      "mean_pure_logit_margin": null,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": false
+    },
+    {
+      "query_id": 1572,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        2.25,
+        -1.625
+      ],
+      "mean_pure_logit_margin": 0.3125,
+      "accepts": {
+        "mean_logit": true,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 347,
+      "needs_comparison": false,
+      "valid_comparison": false,
+      "pure_logit_margins": [],
+      "mean_pure_logit_margin": null,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": false
+    },
+    {
+      "query_id": 706,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        2.375,
+        -2.5
+      ],
+      "mean_pure_logit_margin": -0.0625,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 670,
+      "needs_comparison": false,
+      "valid_comparison": false,
+      "pure_logit_margins": [],
+      "mean_pure_logit_margin": null,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": false
+    },
+    {
+      "query_id": 510,
+      "needs_comparison": true,
+      "valid_comparison": true,
+      "pure_logit_margins": [
+        2.875,
+        -3.375
+      ],
+      "mean_pure_logit_margin": -0.25,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": true
+    },
+    {
+      "query_id": 1383,
+      "needs_comparison": false,
+      "valid_comparison": false,
+      "pure_logit_margins": [],
+      "mean_pure_logit_margin": null,
+      "accepts": {
+        "mean_logit": false,
+        "both_orders": false
+      },
+      "order_disagrees": false
+    }
+  ],
+  "wall_seconds_this_invocation": 67.06724010000471,
+  "wall_time_scope": "This invocation through evaluation and ranking writes; excludes final summary writes. Historical cached inference time is separate."
+}

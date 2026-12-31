@@ -1,0 +1,3362 @@
+[
+  {
+    "qid": "q001",
+    "reference": "154be83accb17c536c34.png",
+    "instruction": "Give the helmet a white base color. Keep everything else the same.",
+    "candidates": [
+      "d9440f2c7d5461ed17e5.png",
+      "33326d26647879d73404.png",
+      "5d464b5e53dc5e09dfc6.png"
+    ]
+  },
+  {
+    "qid": "q001-keep",
+    "reference": "154be83accb17c536c34.png",
+    "instruction": "Give the helmet a white base color. Keep everything else the same. In particular, check that the graphic on the helmet matches the reference photo.",
+    "candidates": [
+      "d9440f2c7d5461ed17e5.png",
+      "33326d26647879d73404.png",
+      "5d464b5e53dc5e09dfc6.png"
+    ]
+  },
+  {
+    "qid": "q002",
+    "reference": "154be83accb17c536c34.png",
+    "instruction": "Put a black lightning bolt on the shell. Keep everything else the same.",
+    "candidates": [
+      "d9440f2c7d5461ed17e5.png",
+      "33326d26647879d73404.png",
+      "5d464b5e53dc5e09dfc6.png"
+    ]
+  },
+  {
+    "qid": "q002-keep",
+    "reference": "154be83accb17c536c34.png",
+    "instruction": "Put a black lightning bolt on the shell. Keep everything else the same. In particular, check that the base color of the helmet matches the reference photo.",
+    "candidates": [
+      "d9440f2c7d5461ed17e5.png",
+      "33326d26647879d73404.png",
+      "5d464b5e53dc5e09dfc6.png"
+    ]
+  },
+  {
+    "qid": "q003",
+    "reference": "154be83accb17c536c34.png",
+    "instruction": "Give the helmet a white base color. Put a black lightning bolt on the shell. Keep everything else the same.",
+    "candidates": [
+      "d9440f2c7d5461ed17e5.png",
+      "33326d26647879d73404.png",
+      "5d464b5e53dc5e09dfc6.png"
+    ]
+  },
+  {
+    "qid": "q003-0",
+    "reference": "154be83accb17c536c34.png",
+    "instruction": "Give the helmet a white base color. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "d9440f2c7d5461ed17e5.png",
+      "33326d26647879d73404.png",
+      "5d464b5e53dc5e09dfc6.png"
+    ]
+  },
+  {
+    "qid": "q003-1",
+    "reference": "154be83accb17c536c34.png",
+    "instruction": "Put a black lightning bolt on the shell. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "d9440f2c7d5461ed17e5.png",
+      "33326d26647879d73404.png",
+      "5d464b5e53dc5e09dfc6.png"
+    ]
+  },
+  {
+    "qid": "q004",
+    "reference": "d9440f2c7d5461ed17e5.png",
+    "instruction": "Give the helmet a red base color. Keep everything else the same.",
+    "candidates": [
+      "5d464b5e53dc5e09dfc6.png",
+      "33326d26647879d73404.png",
+      "154be83accb17c536c34.png"
+    ]
+  },
+  {
+    "qid": "q004-keep",
+    "reference": "d9440f2c7d5461ed17e5.png",
+    "instruction": "Give the helmet a red base color. Keep everything else the same. In particular, check that the graphic on the helmet matches the reference photo.",
+    "candidates": [
+      "5d464b5e53dc5e09dfc6.png",
+      "33326d26647879d73404.png",
+      "154be83accb17c536c34.png"
+    ]
+  },
+  {
+    "qid": "q005",
+    "reference": "d9440f2c7d5461ed17e5.png",
+    "instruction": "Put a black lightning bolt on the shell. Keep everything else the same.",
+    "candidates": [
+      "154be83accb17c536c34.png",
+      "33326d26647879d73404.png",
+      "5d464b5e53dc5e09dfc6.png"
+    ]
+  },
+  {
+    "qid": "q005-keep",
+    "reference": "d9440f2c7d5461ed17e5.png",
+    "instruction": "Put a black lightning bolt on the shell. Keep everything else the same. In particular, check that the base color of the helmet matches the reference photo.",
+    "candidates": [
+      "154be83accb17c536c34.png",
+      "33326d26647879d73404.png",
+      "5d464b5e53dc5e09dfc6.png"
+    ]
+  },
+  {
+    "qid": "q006",
+    "reference": "d9440f2c7d5461ed17e5.png",
+    "instruction": "Put a black lightning bolt on the shell. Give the helmet a red base color. Keep everything else the same.",
+    "candidates": [
+      "154be83accb17c536c34.png",
+      "5d464b5e53dc5e09dfc6.png",
+      "33326d26647879d73404.png"
+    ]
+  },
+  {
+    "qid": "q006-0",
+    "reference": "d9440f2c7d5461ed17e5.png",
+    "instruction": "Put a black lightning bolt on the shell. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "154be83accb17c536c34.png",
+      "5d464b5e53dc5e09dfc6.png",
+      "33326d26647879d73404.png"
+    ]
+  },
+  {
+    "qid": "q006-1",
+    "reference": "d9440f2c7d5461ed17e5.png",
+    "instruction": "Give the helmet a red base color. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "154be83accb17c536c34.png",
+      "5d464b5e53dc5e09dfc6.png",
+      "33326d26647879d73404.png"
+    ]
+  },
+  {
+    "qid": "q007",
+    "reference": "5d464b5e53dc5e09dfc6.png",
+    "instruction": "Give the helmet a white base color. Keep everything else the same.",
+    "candidates": [
+      "154be83accb17c536c34.png",
+      "d9440f2c7d5461ed17e5.png",
+      "33326d26647879d73404.png"
+    ]
+  },
+  {
+    "qid": "q007-keep",
+    "reference": "5d464b5e53dc5e09dfc6.png",
+    "instruction": "Give the helmet a white base color. Keep everything else the same. In particular, check that the graphic on the helmet matches the reference photo.",
+    "candidates": [
+      "154be83accb17c536c34.png",
+      "d9440f2c7d5461ed17e5.png",
+      "33326d26647879d73404.png"
+    ]
+  },
+  {
+    "qid": "q008",
+    "reference": "5d464b5e53dc5e09dfc6.png",
+    "instruction": "Leave the shell free of graphics. Keep everything else the same.",
+    "candidates": [
+      "d9440f2c7d5461ed17e5.png",
+      "154be83accb17c536c34.png",
+      "33326d26647879d73404.png"
+    ]
+  },
+  {
+    "qid": "q008-keep",
+    "reference": "5d464b5e53dc5e09dfc6.png",
+    "instruction": "Leave the shell free of graphics. Keep everything else the same. In particular, check that the base color of the helmet matches the reference photo.",
+    "candidates": [
+      "d9440f2c7d5461ed17e5.png",
+      "154be83accb17c536c34.png",
+      "33326d26647879d73404.png"
+    ]
+  },
+  {
+    "qid": "q009",
+    "reference": "5d464b5e53dc5e09dfc6.png",
+    "instruction": "Give the helmet a white base color. Leave the shell free of graphics. Keep everything else the same.",
+    "candidates": [
+      "154be83accb17c536c34.png",
+      "33326d26647879d73404.png",
+      "d9440f2c7d5461ed17e5.png"
+    ]
+  },
+  {
+    "qid": "q009-0",
+    "reference": "5d464b5e53dc5e09dfc6.png",
+    "instruction": "Give the helmet a white base color. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "154be83accb17c536c34.png",
+      "33326d26647879d73404.png",
+      "d9440f2c7d5461ed17e5.png"
+    ]
+  },
+  {
+    "qid": "q009-1",
+    "reference": "5d464b5e53dc5e09dfc6.png",
+    "instruction": "Leave the shell free of graphics. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "154be83accb17c536c34.png",
+      "33326d26647879d73404.png",
+      "d9440f2c7d5461ed17e5.png"
+    ]
+  },
+  {
+    "qid": "q010",
+    "reference": "33326d26647879d73404.png",
+    "instruction": "Give the helmet a red base color. Keep everything else the same.",
+    "candidates": [
+      "154be83accb17c536c34.png",
+      "d9440f2c7d5461ed17e5.png",
+      "5d464b5e53dc5e09dfc6.png"
+    ]
+  },
+  {
+    "qid": "q010-keep",
+    "reference": "33326d26647879d73404.png",
+    "instruction": "Give the helmet a red base color. Keep everything else the same. In particular, check that the graphic on the helmet matches the reference photo.",
+    "candidates": [
+      "154be83accb17c536c34.png",
+      "d9440f2c7d5461ed17e5.png",
+      "5d464b5e53dc5e09dfc6.png"
+    ]
+  },
+  {
+    "qid": "q011",
+    "reference": "33326d26647879d73404.png",
+    "instruction": "Leave the shell free of graphics. Keep everything else the same.",
+    "candidates": [
+      "5d464b5e53dc5e09dfc6.png",
+      "154be83accb17c536c34.png",
+      "d9440f2c7d5461ed17e5.png"
+    ]
+  },
+  {
+    "qid": "q011-keep",
+    "reference": "33326d26647879d73404.png",
+    "instruction": "Leave the shell free of graphics. Keep everything else the same. In particular, check that the base color of the helmet matches the reference photo.",
+    "candidates": [
+      "5d464b5e53dc5e09dfc6.png",
+      "154be83accb17c536c34.png",
+      "d9440f2c7d5461ed17e5.png"
+    ]
+  },
+  {
+    "qid": "q012",
+    "reference": "33326d26647879d73404.png",
+    "instruction": "Leave the shell free of graphics. Give the helmet a red base color. Keep everything else the same.",
+    "candidates": [
+      "d9440f2c7d5461ed17e5.png",
+      "154be83accb17c536c34.png",
+      "5d464b5e53dc5e09dfc6.png"
+    ]
+  },
+  {
+    "qid": "q012-0",
+    "reference": "33326d26647879d73404.png",
+    "instruction": "Leave the shell free of graphics. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "d9440f2c7d5461ed17e5.png",
+      "154be83accb17c536c34.png",
+      "5d464b5e53dc5e09dfc6.png"
+    ]
+  },
+  {
+    "qid": "q012-1",
+    "reference": "33326d26647879d73404.png",
+    "instruction": "Give the helmet a red base color. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "d9440f2c7d5461ed17e5.png",
+      "154be83accb17c536c34.png",
+      "5d464b5e53dc5e09dfc6.png"
+    ]
+  },
+  {
+    "qid": "q013",
+    "reference": "a4d81e3cc7cfccab0428.png",
+    "instruction": "I'd like a turquoise cushion. Keep everything else the same.",
+    "candidates": [
+      "b6cdaff8d68bb938aefd.png",
+      "8c696ef2fec3aa9a29ed.png",
+      "f77d0e2ab4754e0bc920.png"
+    ]
+  },
+  {
+    "qid": "q013-keep",
+    "reference": "a4d81e3cc7cfccab0428.png",
+    "instruction": "I'd like a turquoise cushion. Keep everything else the same. In particular, check that the fabric pattern matches the reference photo.",
+    "candidates": [
+      "b6cdaff8d68bb938aefd.png",
+      "8c696ef2fec3aa9a29ed.png",
+      "f77d0e2ab4754e0bc920.png"
+    ]
+  },
+  {
+    "qid": "q014",
+    "reference": "a4d81e3cc7cfccab0428.png",
+    "instruction": "Give the fabric a black check pattern. Keep everything else the same.",
+    "candidates": [
+      "b6cdaff8d68bb938aefd.png",
+      "8c696ef2fec3aa9a29ed.png",
+      "f77d0e2ab4754e0bc920.png"
+    ]
+  },
+  {
+    "qid": "q014-keep",
+    "reference": "a4d81e3cc7cfccab0428.png",
+    "instruction": "Give the fabric a black check pattern. Keep everything else the same. In particular, check that the cushion's base color matches the reference photo.",
+    "candidates": [
+      "b6cdaff8d68bb938aefd.png",
+      "8c696ef2fec3aa9a29ed.png",
+      "f77d0e2ab4754e0bc920.png"
+    ]
+  },
+  {
+    "qid": "q015",
+    "reference": "a4d81e3cc7cfccab0428.png",
+    "instruction": "I'd like a turquoise cushion. Give the fabric a black check pattern. Keep everything else the same.",
+    "candidates": [
+      "8c696ef2fec3aa9a29ed.png",
+      "f77d0e2ab4754e0bc920.png",
+      "b6cdaff8d68bb938aefd.png"
+    ]
+  },
+  {
+    "qid": "q015-0",
+    "reference": "a4d81e3cc7cfccab0428.png",
+    "instruction": "I'd like a turquoise cushion. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "8c696ef2fec3aa9a29ed.png",
+      "f77d0e2ab4754e0bc920.png",
+      "b6cdaff8d68bb938aefd.png"
+    ]
+  },
+  {
+    "qid": "q015-1",
+    "reference": "a4d81e3cc7cfccab0428.png",
+    "instruction": "Give the fabric a black check pattern. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "8c696ef2fec3aa9a29ed.png",
+      "f77d0e2ab4754e0bc920.png",
+      "b6cdaff8d68bb938aefd.png"
+    ]
+  },
+  {
+    "qid": "q016",
+    "reference": "8c696ef2fec3aa9a29ed.png",
+    "instruction": "I'd like a golden yellow cushion. Keep everything else the same.",
+    "candidates": [
+      "b6cdaff8d68bb938aefd.png",
+      "a4d81e3cc7cfccab0428.png",
+      "f77d0e2ab4754e0bc920.png"
+    ]
+  },
+  {
+    "qid": "q016-keep",
+    "reference": "8c696ef2fec3aa9a29ed.png",
+    "instruction": "I'd like a golden yellow cushion. Keep everything else the same. In particular, check that the fabric pattern matches the reference photo.",
+    "candidates": [
+      "b6cdaff8d68bb938aefd.png",
+      "a4d81e3cc7cfccab0428.png",
+      "f77d0e2ab4754e0bc920.png"
+    ]
+  },
+  {
+    "qid": "q017",
+    "reference": "8c696ef2fec3aa9a29ed.png",
+    "instruction": "Give the fabric a black check pattern. Keep everything else the same.",
+    "candidates": [
+      "f77d0e2ab4754e0bc920.png",
+      "a4d81e3cc7cfccab0428.png",
+      "b6cdaff8d68bb938aefd.png"
+    ]
+  },
+  {
+    "qid": "q017-keep",
+    "reference": "8c696ef2fec3aa9a29ed.png",
+    "instruction": "Give the fabric a black check pattern. Keep everything else the same. In particular, check that the cushion's base color matches the reference photo.",
+    "candidates": [
+      "f77d0e2ab4754e0bc920.png",
+      "a4d81e3cc7cfccab0428.png",
+      "b6cdaff8d68bb938aefd.png"
+    ]
+  },
+  {
+    "qid": "q018",
+    "reference": "8c696ef2fec3aa9a29ed.png",
+    "instruction": "Give the fabric a black check pattern. I'd like a golden yellow cushion. Keep everything else the same.",
+    "candidates": [
+      "b6cdaff8d68bb938aefd.png",
+      "f77d0e2ab4754e0bc920.png",
+      "a4d81e3cc7cfccab0428.png"
+    ]
+  },
+  {
+    "qid": "q018-0",
+    "reference": "8c696ef2fec3aa9a29ed.png",
+    "instruction": "Give the fabric a black check pattern. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "b6cdaff8d68bb938aefd.png",
+      "f77d0e2ab4754e0bc920.png",
+      "a4d81e3cc7cfccab0428.png"
+    ]
+  },
+  {
+    "qid": "q018-1",
+    "reference": "8c696ef2fec3aa9a29ed.png",
+    "instruction": "I'd like a golden yellow cushion. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "b6cdaff8d68bb938aefd.png",
+      "f77d0e2ab4754e0bc920.png",
+      "a4d81e3cc7cfccab0428.png"
+    ]
+  },
+  {
+    "qid": "q019",
+    "reference": "f77d0e2ab4754e0bc920.png",
+    "instruction": "I'd like a turquoise cushion. Keep everything else the same.",
+    "candidates": [
+      "b6cdaff8d68bb938aefd.png",
+      "a4d81e3cc7cfccab0428.png",
+      "8c696ef2fec3aa9a29ed.png"
+    ]
+  },
+  {
+    "qid": "q019-keep",
+    "reference": "f77d0e2ab4754e0bc920.png",
+    "instruction": "I'd like a turquoise cushion. Keep everything else the same. In particular, check that the fabric pattern matches the reference photo.",
+    "candidates": [
+      "b6cdaff8d68bb938aefd.png",
+      "a4d81e3cc7cfccab0428.png",
+      "8c696ef2fec3aa9a29ed.png"
+    ]
+  },
+  {
+    "qid": "q020",
+    "reference": "f77d0e2ab4754e0bc920.png",
+    "instruction": "Use unpatterned fabric. Keep everything else the same.",
+    "candidates": [
+      "a4d81e3cc7cfccab0428.png",
+      "8c696ef2fec3aa9a29ed.png",
+      "b6cdaff8d68bb938aefd.png"
+    ]
+  },
+  {
+    "qid": "q020-keep",
+    "reference": "f77d0e2ab4754e0bc920.png",
+    "instruction": "Use unpatterned fabric. Keep everything else the same. In particular, check that the cushion's base color matches the reference photo.",
+    "candidates": [
+      "a4d81e3cc7cfccab0428.png",
+      "8c696ef2fec3aa9a29ed.png",
+      "b6cdaff8d68bb938aefd.png"
+    ]
+  },
+  {
+    "qid": "q021",
+    "reference": "f77d0e2ab4754e0bc920.png",
+    "instruction": "I'd like a turquoise cushion. Use unpatterned fabric. Keep everything else the same.",
+    "candidates": [
+      "b6cdaff8d68bb938aefd.png",
+      "8c696ef2fec3aa9a29ed.png",
+      "a4d81e3cc7cfccab0428.png"
+    ]
+  },
+  {
+    "qid": "q021-0",
+    "reference": "f77d0e2ab4754e0bc920.png",
+    "instruction": "I'd like a turquoise cushion. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "b6cdaff8d68bb938aefd.png",
+      "8c696ef2fec3aa9a29ed.png",
+      "a4d81e3cc7cfccab0428.png"
+    ]
+  },
+  {
+    "qid": "q021-1",
+    "reference": "f77d0e2ab4754e0bc920.png",
+    "instruction": "Use unpatterned fabric. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "b6cdaff8d68bb938aefd.png",
+      "8c696ef2fec3aa9a29ed.png",
+      "a4d81e3cc7cfccab0428.png"
+    ]
+  },
+  {
+    "qid": "q022",
+    "reference": "b6cdaff8d68bb938aefd.png",
+    "instruction": "I'd like a golden yellow cushion. Keep everything else the same.",
+    "candidates": [
+      "f77d0e2ab4754e0bc920.png",
+      "8c696ef2fec3aa9a29ed.png",
+      "a4d81e3cc7cfccab0428.png"
+    ]
+  },
+  {
+    "qid": "q022-keep",
+    "reference": "b6cdaff8d68bb938aefd.png",
+    "instruction": "I'd like a golden yellow cushion. Keep everything else the same. In particular, check that the fabric pattern matches the reference photo.",
+    "candidates": [
+      "f77d0e2ab4754e0bc920.png",
+      "8c696ef2fec3aa9a29ed.png",
+      "a4d81e3cc7cfccab0428.png"
+    ]
+  },
+  {
+    "qid": "q023",
+    "reference": "b6cdaff8d68bb938aefd.png",
+    "instruction": "Use unpatterned fabric. Keep everything else the same.",
+    "candidates": [
+      "8c696ef2fec3aa9a29ed.png",
+      "a4d81e3cc7cfccab0428.png",
+      "f77d0e2ab4754e0bc920.png"
+    ]
+  },
+  {
+    "qid": "q023-keep",
+    "reference": "b6cdaff8d68bb938aefd.png",
+    "instruction": "Use unpatterned fabric. Keep everything else the same. In particular, check that the cushion's base color matches the reference photo.",
+    "candidates": [
+      "8c696ef2fec3aa9a29ed.png",
+      "a4d81e3cc7cfccab0428.png",
+      "f77d0e2ab4754e0bc920.png"
+    ]
+  },
+  {
+    "qid": "q024",
+    "reference": "b6cdaff8d68bb938aefd.png",
+    "instruction": "Use unpatterned fabric. I'd like a golden yellow cushion. Keep everything else the same.",
+    "candidates": [
+      "a4d81e3cc7cfccab0428.png",
+      "f77d0e2ab4754e0bc920.png",
+      "8c696ef2fec3aa9a29ed.png"
+    ]
+  },
+  {
+    "qid": "q024-0",
+    "reference": "b6cdaff8d68bb938aefd.png",
+    "instruction": "Use unpatterned fabric. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "a4d81e3cc7cfccab0428.png",
+      "f77d0e2ab4754e0bc920.png",
+      "8c696ef2fec3aa9a29ed.png"
+    ]
+  },
+  {
+    "qid": "q024-1",
+    "reference": "b6cdaff8d68bb938aefd.png",
+    "instruction": "I'd like a golden yellow cushion. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "a4d81e3cc7cfccab0428.png",
+      "f77d0e2ab4754e0bc920.png",
+      "8c696ef2fec3aa9a29ed.png"
+    ]
+  },
+  {
+    "qid": "q025",
+    "reference": "34794e87638296521b47.png",
+    "instruction": "Set out three croissants on the board. Keep everything else the same.",
+    "candidates": [
+      "047bc9a7f315fcf9047a.png",
+      "73707579111371f5a835.png",
+      "9ab6509b1ab8dfa03af4.png"
+    ]
+  },
+  {
+    "qid": "q025-keep",
+    "reference": "34794e87638296521b47.png",
+    "instruction": "Set out three croissants on the board. Keep everything else the same. In particular, check that whether serving tongs are present matches the reference photo.",
+    "candidates": [
+      "047bc9a7f315fcf9047a.png",
+      "73707579111371f5a835.png",
+      "9ab6509b1ab8dfa03af4.png"
+    ]
+  },
+  {
+    "qid": "q026",
+    "reference": "34794e87638296521b47.png",
+    "instruction": "Put serving tongs beside the board. Keep everything else the same.",
+    "candidates": [
+      "047bc9a7f315fcf9047a.png",
+      "9ab6509b1ab8dfa03af4.png",
+      "73707579111371f5a835.png"
+    ]
+  },
+  {
+    "qid": "q026-keep",
+    "reference": "34794e87638296521b47.png",
+    "instruction": "Put serving tongs beside the board. Keep everything else the same. In particular, check that the number of croissants matches the reference photo.",
+    "candidates": [
+      "047bc9a7f315fcf9047a.png",
+      "9ab6509b1ab8dfa03af4.png",
+      "73707579111371f5a835.png"
+    ]
+  },
+  {
+    "qid": "q027",
+    "reference": "34794e87638296521b47.png",
+    "instruction": "Set out three croissants on the board. Put serving tongs beside the board. Keep everything else the same.",
+    "candidates": [
+      "73707579111371f5a835.png",
+      "047bc9a7f315fcf9047a.png",
+      "9ab6509b1ab8dfa03af4.png"
+    ]
+  },
+  {
+    "qid": "q027-0",
+    "reference": "34794e87638296521b47.png",
+    "instruction": "Set out three croissants on the board. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "73707579111371f5a835.png",
+      "047bc9a7f315fcf9047a.png",
+      "9ab6509b1ab8dfa03af4.png"
+    ]
+  },
+  {
+    "qid": "q027-1",
+    "reference": "34794e87638296521b47.png",
+    "instruction": "Put serving tongs beside the board. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "73707579111371f5a835.png",
+      "047bc9a7f315fcf9047a.png",
+      "9ab6509b1ab8dfa03af4.png"
+    ]
+  },
+  {
+    "qid": "q028",
+    "reference": "047bc9a7f315fcf9047a.png",
+    "instruction": "Set out just one croissant on the board. Keep everything else the same.",
+    "candidates": [
+      "9ab6509b1ab8dfa03af4.png",
+      "34794e87638296521b47.png",
+      "73707579111371f5a835.png"
+    ]
+  },
+  {
+    "qid": "q028-keep",
+    "reference": "047bc9a7f315fcf9047a.png",
+    "instruction": "Set out just one croissant on the board. Keep everything else the same. In particular, check that whether serving tongs are present matches the reference photo.",
+    "candidates": [
+      "9ab6509b1ab8dfa03af4.png",
+      "34794e87638296521b47.png",
+      "73707579111371f5a835.png"
+    ]
+  },
+  {
+    "qid": "q029",
+    "reference": "047bc9a7f315fcf9047a.png",
+    "instruction": "Put serving tongs beside the board. Keep everything else the same.",
+    "candidates": [
+      "73707579111371f5a835.png",
+      "34794e87638296521b47.png",
+      "9ab6509b1ab8dfa03af4.png"
+    ]
+  },
+  {
+    "qid": "q029-keep",
+    "reference": "047bc9a7f315fcf9047a.png",
+    "instruction": "Put serving tongs beside the board. Keep everything else the same. In particular, check that the number of croissants matches the reference photo.",
+    "candidates": [
+      "73707579111371f5a835.png",
+      "34794e87638296521b47.png",
+      "9ab6509b1ab8dfa03af4.png"
+    ]
+  },
+  {
+    "qid": "q030",
+    "reference": "047bc9a7f315fcf9047a.png",
+    "instruction": "Put serving tongs beside the board. Set out just one croissant on the board. Keep everything else the same.",
+    "candidates": [
+      "73707579111371f5a835.png",
+      "34794e87638296521b47.png",
+      "9ab6509b1ab8dfa03af4.png"
+    ]
+  },
+  {
+    "qid": "q030-0",
+    "reference": "047bc9a7f315fcf9047a.png",
+    "instruction": "Put serving tongs beside the board. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "73707579111371f5a835.png",
+      "34794e87638296521b47.png",
+      "9ab6509b1ab8dfa03af4.png"
+    ]
+  },
+  {
+    "qid": "q030-1",
+    "reference": "047bc9a7f315fcf9047a.png",
+    "instruction": "Set out just one croissant on the board. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "73707579111371f5a835.png",
+      "34794e87638296521b47.png",
+      "9ab6509b1ab8dfa03af4.png"
+    ]
+  },
+  {
+    "qid": "q031",
+    "reference": "73707579111371f5a835.png",
+    "instruction": "Set out three croissants on the board. Keep everything else the same.",
+    "candidates": [
+      "047bc9a7f315fcf9047a.png",
+      "9ab6509b1ab8dfa03af4.png",
+      "34794e87638296521b47.png"
+    ]
+  },
+  {
+    "qid": "q031-keep",
+    "reference": "73707579111371f5a835.png",
+    "instruction": "Set out three croissants on the board. Keep everything else the same. In particular, check that whether serving tongs are present matches the reference photo.",
+    "candidates": [
+      "047bc9a7f315fcf9047a.png",
+      "9ab6509b1ab8dfa03af4.png",
+      "34794e87638296521b47.png"
+    ]
+  },
+  {
+    "qid": "q032",
+    "reference": "73707579111371f5a835.png",
+    "instruction": "Take the tongs off the counter. Keep everything else the same.",
+    "candidates": [
+      "047bc9a7f315fcf9047a.png",
+      "9ab6509b1ab8dfa03af4.png",
+      "34794e87638296521b47.png"
+    ]
+  },
+  {
+    "qid": "q032-keep",
+    "reference": "73707579111371f5a835.png",
+    "instruction": "Take the tongs off the counter. Keep everything else the same. In particular, check that the number of croissants matches the reference photo.",
+    "candidates": [
+      "047bc9a7f315fcf9047a.png",
+      "9ab6509b1ab8dfa03af4.png",
+      "34794e87638296521b47.png"
+    ]
+  },
+  {
+    "qid": "q033",
+    "reference": "73707579111371f5a835.png",
+    "instruction": "Set out three croissants on the board. Take the tongs off the counter. Keep everything else the same.",
+    "candidates": [
+      "047bc9a7f315fcf9047a.png",
+      "9ab6509b1ab8dfa03af4.png",
+      "34794e87638296521b47.png"
+    ]
+  },
+  {
+    "qid": "q033-0",
+    "reference": "73707579111371f5a835.png",
+    "instruction": "Set out three croissants on the board. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "047bc9a7f315fcf9047a.png",
+      "9ab6509b1ab8dfa03af4.png",
+      "34794e87638296521b47.png"
+    ]
+  },
+  {
+    "qid": "q033-1",
+    "reference": "73707579111371f5a835.png",
+    "instruction": "Take the tongs off the counter. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "047bc9a7f315fcf9047a.png",
+      "9ab6509b1ab8dfa03af4.png",
+      "34794e87638296521b47.png"
+    ]
+  },
+  {
+    "qid": "q034",
+    "reference": "9ab6509b1ab8dfa03af4.png",
+    "instruction": "Set out just one croissant on the board. Keep everything else the same.",
+    "candidates": [
+      "73707579111371f5a835.png",
+      "047bc9a7f315fcf9047a.png",
+      "34794e87638296521b47.png"
+    ]
+  },
+  {
+    "qid": "q034-keep",
+    "reference": "9ab6509b1ab8dfa03af4.png",
+    "instruction": "Set out just one croissant on the board. Keep everything else the same. In particular, check that whether serving tongs are present matches the reference photo.",
+    "candidates": [
+      "73707579111371f5a835.png",
+      "047bc9a7f315fcf9047a.png",
+      "34794e87638296521b47.png"
+    ]
+  },
+  {
+    "qid": "q035",
+    "reference": "9ab6509b1ab8dfa03af4.png",
+    "instruction": "Take the tongs off the counter. Keep everything else the same.",
+    "candidates": [
+      "73707579111371f5a835.png",
+      "34794e87638296521b47.png",
+      "047bc9a7f315fcf9047a.png"
+    ]
+  },
+  {
+    "qid": "q035-keep",
+    "reference": "9ab6509b1ab8dfa03af4.png",
+    "instruction": "Take the tongs off the counter. Keep everything else the same. In particular, check that the number of croissants matches the reference photo.",
+    "candidates": [
+      "73707579111371f5a835.png",
+      "34794e87638296521b47.png",
+      "047bc9a7f315fcf9047a.png"
+    ]
+  },
+  {
+    "qid": "q036",
+    "reference": "9ab6509b1ab8dfa03af4.png",
+    "instruction": "Take the tongs off the counter. Set out just one croissant on the board. Keep everything else the same.",
+    "candidates": [
+      "34794e87638296521b47.png",
+      "047bc9a7f315fcf9047a.png",
+      "73707579111371f5a835.png"
+    ]
+  },
+  {
+    "qid": "q036-0",
+    "reference": "9ab6509b1ab8dfa03af4.png",
+    "instruction": "Take the tongs off the counter. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "34794e87638296521b47.png",
+      "047bc9a7f315fcf9047a.png",
+      "73707579111371f5a835.png"
+    ]
+  },
+  {
+    "qid": "q036-1",
+    "reference": "9ab6509b1ab8dfa03af4.png",
+    "instruction": "Set out just one croissant on the board. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "34794e87638296521b47.png",
+      "047bc9a7f315fcf9047a.png",
+      "73707579111371f5a835.png"
+    ]
+  },
+  {
+    "qid": "q037",
+    "reference": "251a55ed0c6793706a7a.png",
+    "instruction": "Show three guitar picks on the mat. Keep everything else the same.",
+    "candidates": [
+      "5e1abb51f15e0371b5a2.png",
+      "1a70b7a8cf5885e765d0.png",
+      "1bc06805ddc340f4a171.png"
+    ]
+  },
+  {
+    "qid": "q037-keep",
+    "reference": "251a55ed0c6793706a7a.png",
+    "instruction": "Show three guitar picks on the mat. Keep everything else the same. In particular, check that whether the tuning fork is present matches the reference photo.",
+    "candidates": [
+      "5e1abb51f15e0371b5a2.png",
+      "1a70b7a8cf5885e765d0.png",
+      "1bc06805ddc340f4a171.png"
+    ]
+  },
+  {
+    "qid": "q038",
+    "reference": "251a55ed0c6793706a7a.png",
+    "instruction": "Lay a tuning fork beside the mat. Keep everything else the same.",
+    "candidates": [
+      "1bc06805ddc340f4a171.png",
+      "5e1abb51f15e0371b5a2.png",
+      "1a70b7a8cf5885e765d0.png"
+    ]
+  },
+  {
+    "qid": "q038-keep",
+    "reference": "251a55ed0c6793706a7a.png",
+    "instruction": "Lay a tuning fork beside the mat. Keep everything else the same. In particular, check that the number of guitar picks matches the reference photo.",
+    "candidates": [
+      "1bc06805ddc340f4a171.png",
+      "5e1abb51f15e0371b5a2.png",
+      "1a70b7a8cf5885e765d0.png"
+    ]
+  },
+  {
+    "qid": "q039",
+    "reference": "251a55ed0c6793706a7a.png",
+    "instruction": "Show three guitar picks on the mat. Lay a tuning fork beside the mat. Keep everything else the same.",
+    "candidates": [
+      "5e1abb51f15e0371b5a2.png",
+      "1a70b7a8cf5885e765d0.png",
+      "1bc06805ddc340f4a171.png"
+    ]
+  },
+  {
+    "qid": "q039-0",
+    "reference": "251a55ed0c6793706a7a.png",
+    "instruction": "Show three guitar picks on the mat. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "5e1abb51f15e0371b5a2.png",
+      "1a70b7a8cf5885e765d0.png",
+      "1bc06805ddc340f4a171.png"
+    ]
+  },
+  {
+    "qid": "q039-1",
+    "reference": "251a55ed0c6793706a7a.png",
+    "instruction": "Lay a tuning fork beside the mat. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "5e1abb51f15e0371b5a2.png",
+      "1a70b7a8cf5885e765d0.png",
+      "1bc06805ddc340f4a171.png"
+    ]
+  },
+  {
+    "qid": "q040",
+    "reference": "1a70b7a8cf5885e765d0.png",
+    "instruction": "Show a single guitar pick on the mat. Keep everything else the same.",
+    "candidates": [
+      "5e1abb51f15e0371b5a2.png",
+      "251a55ed0c6793706a7a.png",
+      "1bc06805ddc340f4a171.png"
+    ]
+  },
+  {
+    "qid": "q040-keep",
+    "reference": "1a70b7a8cf5885e765d0.png",
+    "instruction": "Show a single guitar pick on the mat. Keep everything else the same. In particular, check that whether the tuning fork is present matches the reference photo.",
+    "candidates": [
+      "5e1abb51f15e0371b5a2.png",
+      "251a55ed0c6793706a7a.png",
+      "1bc06805ddc340f4a171.png"
+    ]
+  },
+  {
+    "qid": "q041",
+    "reference": "1a70b7a8cf5885e765d0.png",
+    "instruction": "Lay a tuning fork beside the mat. Keep everything else the same.",
+    "candidates": [
+      "251a55ed0c6793706a7a.png",
+      "1bc06805ddc340f4a171.png",
+      "5e1abb51f15e0371b5a2.png"
+    ]
+  },
+  {
+    "qid": "q041-keep",
+    "reference": "1a70b7a8cf5885e765d0.png",
+    "instruction": "Lay a tuning fork beside the mat. Keep everything else the same. In particular, check that the number of guitar picks matches the reference photo.",
+    "candidates": [
+      "251a55ed0c6793706a7a.png",
+      "1bc06805ddc340f4a171.png",
+      "5e1abb51f15e0371b5a2.png"
+    ]
+  },
+  {
+    "qid": "q042",
+    "reference": "1a70b7a8cf5885e765d0.png",
+    "instruction": "Lay a tuning fork beside the mat. Show a single guitar pick on the mat. Keep everything else the same.",
+    "candidates": [
+      "251a55ed0c6793706a7a.png",
+      "5e1abb51f15e0371b5a2.png",
+      "1bc06805ddc340f4a171.png"
+    ]
+  },
+  {
+    "qid": "q042-0",
+    "reference": "1a70b7a8cf5885e765d0.png",
+    "instruction": "Lay a tuning fork beside the mat. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "251a55ed0c6793706a7a.png",
+      "5e1abb51f15e0371b5a2.png",
+      "1bc06805ddc340f4a171.png"
+    ]
+  },
+  {
+    "qid": "q042-1",
+    "reference": "1a70b7a8cf5885e765d0.png",
+    "instruction": "Show a single guitar pick on the mat. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "251a55ed0c6793706a7a.png",
+      "5e1abb51f15e0371b5a2.png",
+      "1bc06805ddc340f4a171.png"
+    ]
+  },
+  {
+    "qid": "q043",
+    "reference": "1bc06805ddc340f4a171.png",
+    "instruction": "Show three guitar picks on the mat. Keep everything else the same.",
+    "candidates": [
+      "1a70b7a8cf5885e765d0.png",
+      "251a55ed0c6793706a7a.png",
+      "5e1abb51f15e0371b5a2.png"
+    ]
+  },
+  {
+    "qid": "q043-keep",
+    "reference": "1bc06805ddc340f4a171.png",
+    "instruction": "Show three guitar picks on the mat. Keep everything else the same. In particular, check that whether the tuning fork is present matches the reference photo.",
+    "candidates": [
+      "1a70b7a8cf5885e765d0.png",
+      "251a55ed0c6793706a7a.png",
+      "5e1abb51f15e0371b5a2.png"
+    ]
+  },
+  {
+    "qid": "q044",
+    "reference": "1bc06805ddc340f4a171.png",
+    "instruction": "Clear away the tuning fork. Keep everything else the same.",
+    "candidates": [
+      "1a70b7a8cf5885e765d0.png",
+      "5e1abb51f15e0371b5a2.png",
+      "251a55ed0c6793706a7a.png"
+    ]
+  },
+  {
+    "qid": "q044-keep",
+    "reference": "1bc06805ddc340f4a171.png",
+    "instruction": "Clear away the tuning fork. Keep everything else the same. In particular, check that the number of guitar picks matches the reference photo.",
+    "candidates": [
+      "1a70b7a8cf5885e765d0.png",
+      "5e1abb51f15e0371b5a2.png",
+      "251a55ed0c6793706a7a.png"
+    ]
+  },
+  {
+    "qid": "q045",
+    "reference": "1bc06805ddc340f4a171.png",
+    "instruction": "Show three guitar picks on the mat. Clear away the tuning fork. Keep everything else the same.",
+    "candidates": [
+      "5e1abb51f15e0371b5a2.png",
+      "251a55ed0c6793706a7a.png",
+      "1a70b7a8cf5885e765d0.png"
+    ]
+  },
+  {
+    "qid": "q045-0",
+    "reference": "1bc06805ddc340f4a171.png",
+    "instruction": "Show three guitar picks on the mat. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "5e1abb51f15e0371b5a2.png",
+      "251a55ed0c6793706a7a.png",
+      "1a70b7a8cf5885e765d0.png"
+    ]
+  },
+  {
+    "qid": "q045-1",
+    "reference": "1bc06805ddc340f4a171.png",
+    "instruction": "Clear away the tuning fork. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "5e1abb51f15e0371b5a2.png",
+      "251a55ed0c6793706a7a.png",
+      "1a70b7a8cf5885e765d0.png"
+    ]
+  },
+  {
+    "qid": "q046",
+    "reference": "5e1abb51f15e0371b5a2.png",
+    "instruction": "Show a single guitar pick on the mat. Keep everything else the same.",
+    "candidates": [
+      "1bc06805ddc340f4a171.png",
+      "1a70b7a8cf5885e765d0.png",
+      "251a55ed0c6793706a7a.png"
+    ]
+  },
+  {
+    "qid": "q046-keep",
+    "reference": "5e1abb51f15e0371b5a2.png",
+    "instruction": "Show a single guitar pick on the mat. Keep everything else the same. In particular, check that whether the tuning fork is present matches the reference photo.",
+    "candidates": [
+      "1bc06805ddc340f4a171.png",
+      "1a70b7a8cf5885e765d0.png",
+      "251a55ed0c6793706a7a.png"
+    ]
+  },
+  {
+    "qid": "q047",
+    "reference": "5e1abb51f15e0371b5a2.png",
+    "instruction": "Clear away the tuning fork. Keep everything else the same.",
+    "candidates": [
+      "251a55ed0c6793706a7a.png",
+      "1a70b7a8cf5885e765d0.png",
+      "1bc06805ddc340f4a171.png"
+    ]
+  },
+  {
+    "qid": "q047-keep",
+    "reference": "5e1abb51f15e0371b5a2.png",
+    "instruction": "Clear away the tuning fork. Keep everything else the same. In particular, check that the number of guitar picks matches the reference photo.",
+    "candidates": [
+      "251a55ed0c6793706a7a.png",
+      "1a70b7a8cf5885e765d0.png",
+      "1bc06805ddc340f4a171.png"
+    ]
+  },
+  {
+    "qid": "q048",
+    "reference": "5e1abb51f15e0371b5a2.png",
+    "instruction": "Clear away the tuning fork. Show a single guitar pick on the mat. Keep everything else the same.",
+    "candidates": [
+      "1bc06805ddc340f4a171.png",
+      "251a55ed0c6793706a7a.png",
+      "1a70b7a8cf5885e765d0.png"
+    ]
+  },
+  {
+    "qid": "q048-0",
+    "reference": "5e1abb51f15e0371b5a2.png",
+    "instruction": "Clear away the tuning fork. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "1bc06805ddc340f4a171.png",
+      "251a55ed0c6793706a7a.png",
+      "1a70b7a8cf5885e765d0.png"
+    ]
+  },
+  {
+    "qid": "q048-1",
+    "reference": "5e1abb51f15e0371b5a2.png",
+    "instruction": "Show a single guitar pick on the mat. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "1bc06805ddc340f4a171.png",
+      "251a55ed0c6793706a7a.png",
+      "1a70b7a8cf5885e765d0.png"
+    ]
+  },
+  {
+    "qid": "q049",
+    "reference": "59852a16c9bbf2674b82.png",
+    "instruction": "Use a yellow roll of tape as the accessory. Keep everything else the same.",
+    "candidates": [
+      "86e3a684e50b8e434d0e.png",
+      "f5abecfe475d40542c04.png",
+      "f858eabfacad535d3311.png"
+    ]
+  },
+  {
+    "qid": "q049-keep",
+    "reference": "59852a16c9bbf2674b82.png",
+    "instruction": "Use a yellow roll of tape as the accessory. Keep everything else the same. In particular, check that which side of the camera holds the accessory matches the reference photo.",
+    "candidates": [
+      "86e3a684e50b8e434d0e.png",
+      "f5abecfe475d40542c04.png",
+      "f858eabfacad535d3311.png"
+    ]
+  },
+  {
+    "qid": "q050",
+    "reference": "59852a16c9bbf2674b82.png",
+    "instruction": "Set the accessory on the camera's right as seen in the picture. Keep everything else the same.",
+    "candidates": [
+      "86e3a684e50b8e434d0e.png",
+      "f858eabfacad535d3311.png",
+      "f5abecfe475d40542c04.png"
+    ]
+  },
+  {
+    "qid": "q050-keep",
+    "reference": "59852a16c9bbf2674b82.png",
+    "instruction": "Set the accessory on the camera's right as seen in the picture. Keep everything else the same. In particular, check that the identity of the accessory matches the reference photo.",
+    "candidates": [
+      "86e3a684e50b8e434d0e.png",
+      "f858eabfacad535d3311.png",
+      "f5abecfe475d40542c04.png"
+    ]
+  },
+  {
+    "qid": "q051",
+    "reference": "59852a16c9bbf2674b82.png",
+    "instruction": "Use a yellow roll of tape as the accessory. Set the accessory on the camera's right as seen in the picture. Keep everything else the same.",
+    "candidates": [
+      "f5abecfe475d40542c04.png",
+      "86e3a684e50b8e434d0e.png",
+      "f858eabfacad535d3311.png"
+    ]
+  },
+  {
+    "qid": "q051-0",
+    "reference": "59852a16c9bbf2674b82.png",
+    "instruction": "Use a yellow roll of tape as the accessory. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "f5abecfe475d40542c04.png",
+      "86e3a684e50b8e434d0e.png",
+      "f858eabfacad535d3311.png"
+    ]
+  },
+  {
+    "qid": "q051-1",
+    "reference": "59852a16c9bbf2674b82.png",
+    "instruction": "Set the accessory on the camera's right as seen in the picture. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "f5abecfe475d40542c04.png",
+      "86e3a684e50b8e434d0e.png",
+      "f858eabfacad535d3311.png"
+    ]
+  },
+  {
+    "qid": "q052",
+    "reference": "86e3a684e50b8e434d0e.png",
+    "instruction": "Use a lens cap as the accessory. Keep everything else the same.",
+    "candidates": [
+      "59852a16c9bbf2674b82.png",
+      "f5abecfe475d40542c04.png",
+      "f858eabfacad535d3311.png"
+    ]
+  },
+  {
+    "qid": "q052-keep",
+    "reference": "86e3a684e50b8e434d0e.png",
+    "instruction": "Use a lens cap as the accessory. Keep everything else the same. In particular, check that which side of the camera holds the accessory matches the reference photo.",
+    "candidates": [
+      "59852a16c9bbf2674b82.png",
+      "f5abecfe475d40542c04.png",
+      "f858eabfacad535d3311.png"
+    ]
+  },
+  {
+    "qid": "q053",
+    "reference": "86e3a684e50b8e434d0e.png",
+    "instruction": "Set the accessory on the camera's right as seen in the picture. Keep everything else the same.",
+    "candidates": [
+      "f5abecfe475d40542c04.png",
+      "f858eabfacad535d3311.png",
+      "59852a16c9bbf2674b82.png"
+    ]
+  },
+  {
+    "qid": "q053-keep",
+    "reference": "86e3a684e50b8e434d0e.png",
+    "instruction": "Set the accessory on the camera's right as seen in the picture. Keep everything else the same. In particular, check that the identity of the accessory matches the reference photo.",
+    "candidates": [
+      "f5abecfe475d40542c04.png",
+      "f858eabfacad535d3311.png",
+      "59852a16c9bbf2674b82.png"
+    ]
+  },
+  {
+    "qid": "q054",
+    "reference": "86e3a684e50b8e434d0e.png",
+    "instruction": "Set the accessory on the camera's right as seen in the picture. Use a lens cap as the accessory. Keep everything else the same.",
+    "candidates": [
+      "f5abecfe475d40542c04.png",
+      "f858eabfacad535d3311.png",
+      "59852a16c9bbf2674b82.png"
+    ]
+  },
+  {
+    "qid": "q054-0",
+    "reference": "86e3a684e50b8e434d0e.png",
+    "instruction": "Set the accessory on the camera's right as seen in the picture. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "f5abecfe475d40542c04.png",
+      "f858eabfacad535d3311.png",
+      "59852a16c9bbf2674b82.png"
+    ]
+  },
+  {
+    "qid": "q054-1",
+    "reference": "86e3a684e50b8e434d0e.png",
+    "instruction": "Use a lens cap as the accessory. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "f5abecfe475d40542c04.png",
+      "f858eabfacad535d3311.png",
+      "59852a16c9bbf2674b82.png"
+    ]
+  },
+  {
+    "qid": "q055",
+    "reference": "f858eabfacad535d3311.png",
+    "instruction": "Use a yellow roll of tape as the accessory. Keep everything else the same.",
+    "candidates": [
+      "f5abecfe475d40542c04.png",
+      "59852a16c9bbf2674b82.png",
+      "86e3a684e50b8e434d0e.png"
+    ]
+  },
+  {
+    "qid": "q055-keep",
+    "reference": "f858eabfacad535d3311.png",
+    "instruction": "Use a yellow roll of tape as the accessory. Keep everything else the same. In particular, check that which side of the camera holds the accessory matches the reference photo.",
+    "candidates": [
+      "f5abecfe475d40542c04.png",
+      "59852a16c9bbf2674b82.png",
+      "86e3a684e50b8e434d0e.png"
+    ]
+  },
+  {
+    "qid": "q056",
+    "reference": "f858eabfacad535d3311.png",
+    "instruction": "Set the accessory on the camera's left as seen in the picture. Keep everything else the same.",
+    "candidates": [
+      "59852a16c9bbf2674b82.png",
+      "f5abecfe475d40542c04.png",
+      "86e3a684e50b8e434d0e.png"
+    ]
+  },
+  {
+    "qid": "q056-keep",
+    "reference": "f858eabfacad535d3311.png",
+    "instruction": "Set the accessory on the camera's left as seen in the picture. Keep everything else the same. In particular, check that the identity of the accessory matches the reference photo.",
+    "candidates": [
+      "59852a16c9bbf2674b82.png",
+      "f5abecfe475d40542c04.png",
+      "86e3a684e50b8e434d0e.png"
+    ]
+  },
+  {
+    "qid": "q057",
+    "reference": "f858eabfacad535d3311.png",
+    "instruction": "Use a yellow roll of tape as the accessory. Set the accessory on the camera's left as seen in the picture. Keep everything else the same.",
+    "candidates": [
+      "86e3a684e50b8e434d0e.png",
+      "59852a16c9bbf2674b82.png",
+      "f5abecfe475d40542c04.png"
+    ]
+  },
+  {
+    "qid": "q057-0",
+    "reference": "f858eabfacad535d3311.png",
+    "instruction": "Use a yellow roll of tape as the accessory. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "86e3a684e50b8e434d0e.png",
+      "59852a16c9bbf2674b82.png",
+      "f5abecfe475d40542c04.png"
+    ]
+  },
+  {
+    "qid": "q057-1",
+    "reference": "f858eabfacad535d3311.png",
+    "instruction": "Set the accessory on the camera's left as seen in the picture. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "86e3a684e50b8e434d0e.png",
+      "59852a16c9bbf2674b82.png",
+      "f5abecfe475d40542c04.png"
+    ]
+  },
+  {
+    "qid": "q058",
+    "reference": "f5abecfe475d40542c04.png",
+    "instruction": "Use a lens cap as the accessory. Keep everything else the same.",
+    "candidates": [
+      "59852a16c9bbf2674b82.png",
+      "f858eabfacad535d3311.png",
+      "86e3a684e50b8e434d0e.png"
+    ]
+  },
+  {
+    "qid": "q058-keep",
+    "reference": "f5abecfe475d40542c04.png",
+    "instruction": "Use a lens cap as the accessory. Keep everything else the same. In particular, check that which side of the camera holds the accessory matches the reference photo.",
+    "candidates": [
+      "59852a16c9bbf2674b82.png",
+      "f858eabfacad535d3311.png",
+      "86e3a684e50b8e434d0e.png"
+    ]
+  },
+  {
+    "qid": "q059",
+    "reference": "f5abecfe475d40542c04.png",
+    "instruction": "Set the accessory on the camera's left as seen in the picture. Keep everything else the same.",
+    "candidates": [
+      "86e3a684e50b8e434d0e.png",
+      "f858eabfacad535d3311.png",
+      "59852a16c9bbf2674b82.png"
+    ]
+  },
+  {
+    "qid": "q059-keep",
+    "reference": "f5abecfe475d40542c04.png",
+    "instruction": "Set the accessory on the camera's left as seen in the picture. Keep everything else the same. In particular, check that the identity of the accessory matches the reference photo.",
+    "candidates": [
+      "86e3a684e50b8e434d0e.png",
+      "f858eabfacad535d3311.png",
+      "59852a16c9bbf2674b82.png"
+    ]
+  },
+  {
+    "qid": "q060",
+    "reference": "f5abecfe475d40542c04.png",
+    "instruction": "Set the accessory on the camera's left as seen in the picture. Use a lens cap as the accessory. Keep everything else the same.",
+    "candidates": [
+      "f858eabfacad535d3311.png",
+      "59852a16c9bbf2674b82.png",
+      "86e3a684e50b8e434d0e.png"
+    ]
+  },
+  {
+    "qid": "q060-0",
+    "reference": "f5abecfe475d40542c04.png",
+    "instruction": "Set the accessory on the camera's left as seen in the picture. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "f858eabfacad535d3311.png",
+      "59852a16c9bbf2674b82.png",
+      "86e3a684e50b8e434d0e.png"
+    ]
+  },
+  {
+    "qid": "q060-1",
+    "reference": "f5abecfe475d40542c04.png",
+    "instruction": "Use a lens cap as the accessory. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "f858eabfacad535d3311.png",
+      "59852a16c9bbf2674b82.png",
+      "86e3a684e50b8e434d0e.png"
+    ]
+  },
+  {
+    "qid": "q061",
+    "reference": "5c7ed15c35939211e892.png",
+    "instruction": "Put a rubber duck in place of the small object. Keep everything else the same.",
+    "candidates": [
+      "d7d92683844d046d19e3.png",
+      "eaed0b6deeb4b4c0d087.png",
+      "dce0b850f56cae5369e2.png"
+    ]
+  },
+  {
+    "qid": "q061-keep",
+    "reference": "5c7ed15c35939211e892.png",
+    "instruction": "Put a rubber duck in place of the small object. Keep everything else the same. In particular, check that its position relative to the birdhouse matches the reference photo.",
+    "candidates": [
+      "d7d92683844d046d19e3.png",
+      "eaed0b6deeb4b4c0d087.png",
+      "dce0b850f56cae5369e2.png"
+    ]
+  },
+  {
+    "qid": "q062",
+    "reference": "5c7ed15c35939211e892.png",
+    "instruction": "Move the object to the right of the birdhouse. Keep everything else the same.",
+    "candidates": [
+      "dce0b850f56cae5369e2.png",
+      "d7d92683844d046d19e3.png",
+      "eaed0b6deeb4b4c0d087.png"
+    ]
+  },
+  {
+    "qid": "q062-keep",
+    "reference": "5c7ed15c35939211e892.png",
+    "instruction": "Move the object to the right of the birdhouse. Keep everything else the same. In particular, check that the identity of the object beside the birdhouse matches the reference photo.",
+    "candidates": [
+      "dce0b850f56cae5369e2.png",
+      "d7d92683844d046d19e3.png",
+      "eaed0b6deeb4b4c0d087.png"
+    ]
+  },
+  {
+    "qid": "q063",
+    "reference": "5c7ed15c35939211e892.png",
+    "instruction": "Put a rubber duck in place of the small object. Move the object to the right of the birdhouse. Keep everything else the same.",
+    "candidates": [
+      "d7d92683844d046d19e3.png",
+      "dce0b850f56cae5369e2.png",
+      "eaed0b6deeb4b4c0d087.png"
+    ]
+  },
+  {
+    "qid": "q063-0",
+    "reference": "5c7ed15c35939211e892.png",
+    "instruction": "Put a rubber duck in place of the small object. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "d7d92683844d046d19e3.png",
+      "dce0b850f56cae5369e2.png",
+      "eaed0b6deeb4b4c0d087.png"
+    ]
+  },
+  {
+    "qid": "q063-1",
+    "reference": "5c7ed15c35939211e892.png",
+    "instruction": "Move the object to the right of the birdhouse. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "d7d92683844d046d19e3.png",
+      "dce0b850f56cae5369e2.png",
+      "eaed0b6deeb4b4c0d087.png"
+    ]
+  },
+  {
+    "qid": "q064",
+    "reference": "d7d92683844d046d19e3.png",
+    "instruction": "Put a pine cone in place of the small object. Keep everything else the same.",
+    "candidates": [
+      "eaed0b6deeb4b4c0d087.png",
+      "dce0b850f56cae5369e2.png",
+      "5c7ed15c35939211e892.png"
+    ]
+  },
+  {
+    "qid": "q064-keep",
+    "reference": "d7d92683844d046d19e3.png",
+    "instruction": "Put a pine cone in place of the small object. Keep everything else the same. In particular, check that its position relative to the birdhouse matches the reference photo.",
+    "candidates": [
+      "eaed0b6deeb4b4c0d087.png",
+      "dce0b850f56cae5369e2.png",
+      "5c7ed15c35939211e892.png"
+    ]
+  },
+  {
+    "qid": "q065",
+    "reference": "d7d92683844d046d19e3.png",
+    "instruction": "Move the object to the right of the birdhouse. Keep everything else the same.",
+    "candidates": [
+      "5c7ed15c35939211e892.png",
+      "eaed0b6deeb4b4c0d087.png",
+      "dce0b850f56cae5369e2.png"
+    ]
+  },
+  {
+    "qid": "q065-keep",
+    "reference": "d7d92683844d046d19e3.png",
+    "instruction": "Move the object to the right of the birdhouse. Keep everything else the same. In particular, check that the identity of the object beside the birdhouse matches the reference photo.",
+    "candidates": [
+      "5c7ed15c35939211e892.png",
+      "eaed0b6deeb4b4c0d087.png",
+      "dce0b850f56cae5369e2.png"
+    ]
+  },
+  {
+    "qid": "q066",
+    "reference": "d7d92683844d046d19e3.png",
+    "instruction": "Move the object to the right of the birdhouse. Put a pine cone in place of the small object. Keep everything else the same.",
+    "candidates": [
+      "dce0b850f56cae5369e2.png",
+      "eaed0b6deeb4b4c0d087.png",
+      "5c7ed15c35939211e892.png"
+    ]
+  },
+  {
+    "qid": "q066-0",
+    "reference": "d7d92683844d046d19e3.png",
+    "instruction": "Move the object to the right of the birdhouse. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "dce0b850f56cae5369e2.png",
+      "eaed0b6deeb4b4c0d087.png",
+      "5c7ed15c35939211e892.png"
+    ]
+  },
+  {
+    "qid": "q066-1",
+    "reference": "d7d92683844d046d19e3.png",
+    "instruction": "Put a pine cone in place of the small object. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "dce0b850f56cae5369e2.png",
+      "eaed0b6deeb4b4c0d087.png",
+      "5c7ed15c35939211e892.png"
+    ]
+  },
+  {
+    "qid": "q067",
+    "reference": "eaed0b6deeb4b4c0d087.png",
+    "instruction": "Put a rubber duck in place of the small object. Keep everything else the same.",
+    "candidates": [
+      "5c7ed15c35939211e892.png",
+      "dce0b850f56cae5369e2.png",
+      "d7d92683844d046d19e3.png"
+    ]
+  },
+  {
+    "qid": "q067-keep",
+    "reference": "eaed0b6deeb4b4c0d087.png",
+    "instruction": "Put a rubber duck in place of the small object. Keep everything else the same. In particular, check that its position relative to the birdhouse matches the reference photo.",
+    "candidates": [
+      "5c7ed15c35939211e892.png",
+      "dce0b850f56cae5369e2.png",
+      "d7d92683844d046d19e3.png"
+    ]
+  },
+  {
+    "qid": "q068",
+    "reference": "eaed0b6deeb4b4c0d087.png",
+    "instruction": "Move the object to the left of the birdhouse. Keep everything else the same.",
+    "candidates": [
+      "dce0b850f56cae5369e2.png",
+      "5c7ed15c35939211e892.png",
+      "d7d92683844d046d19e3.png"
+    ]
+  },
+  {
+    "qid": "q068-keep",
+    "reference": "eaed0b6deeb4b4c0d087.png",
+    "instruction": "Move the object to the left of the birdhouse. Keep everything else the same. In particular, check that the identity of the object beside the birdhouse matches the reference photo.",
+    "candidates": [
+      "dce0b850f56cae5369e2.png",
+      "5c7ed15c35939211e892.png",
+      "d7d92683844d046d19e3.png"
+    ]
+  },
+  {
+    "qid": "q069",
+    "reference": "eaed0b6deeb4b4c0d087.png",
+    "instruction": "Put a rubber duck in place of the small object. Move the object to the left of the birdhouse. Keep everything else the same.",
+    "candidates": [
+      "d7d92683844d046d19e3.png",
+      "dce0b850f56cae5369e2.png",
+      "5c7ed15c35939211e892.png"
+    ]
+  },
+  {
+    "qid": "q069-0",
+    "reference": "eaed0b6deeb4b4c0d087.png",
+    "instruction": "Put a rubber duck in place of the small object. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "d7d92683844d046d19e3.png",
+      "dce0b850f56cae5369e2.png",
+      "5c7ed15c35939211e892.png"
+    ]
+  },
+  {
+    "qid": "q069-1",
+    "reference": "eaed0b6deeb4b4c0d087.png",
+    "instruction": "Move the object to the left of the birdhouse. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "d7d92683844d046d19e3.png",
+      "dce0b850f56cae5369e2.png",
+      "5c7ed15c35939211e892.png"
+    ]
+  },
+  {
+    "qid": "q070",
+    "reference": "dce0b850f56cae5369e2.png",
+    "instruction": "Put a pine cone in place of the small object. Keep everything else the same.",
+    "candidates": [
+      "d7d92683844d046d19e3.png",
+      "eaed0b6deeb4b4c0d087.png",
+      "5c7ed15c35939211e892.png"
+    ]
+  },
+  {
+    "qid": "q070-keep",
+    "reference": "dce0b850f56cae5369e2.png",
+    "instruction": "Put a pine cone in place of the small object. Keep everything else the same. In particular, check that its position relative to the birdhouse matches the reference photo.",
+    "candidates": [
+      "d7d92683844d046d19e3.png",
+      "eaed0b6deeb4b4c0d087.png",
+      "5c7ed15c35939211e892.png"
+    ]
+  },
+  {
+    "qid": "q071",
+    "reference": "dce0b850f56cae5369e2.png",
+    "instruction": "Move the object to the left of the birdhouse. Keep everything else the same.",
+    "candidates": [
+      "d7d92683844d046d19e3.png",
+      "5c7ed15c35939211e892.png",
+      "eaed0b6deeb4b4c0d087.png"
+    ]
+  },
+  {
+    "qid": "q071-keep",
+    "reference": "dce0b850f56cae5369e2.png",
+    "instruction": "Move the object to the left of the birdhouse. Keep everything else the same. In particular, check that the identity of the object beside the birdhouse matches the reference photo.",
+    "candidates": [
+      "d7d92683844d046d19e3.png",
+      "5c7ed15c35939211e892.png",
+      "eaed0b6deeb4b4c0d087.png"
+    ]
+  },
+  {
+    "qid": "q072",
+    "reference": "dce0b850f56cae5369e2.png",
+    "instruction": "Move the object to the left of the birdhouse. Put a pine cone in place of the small object. Keep everything else the same.",
+    "candidates": [
+      "5c7ed15c35939211e892.png",
+      "d7d92683844d046d19e3.png",
+      "eaed0b6deeb4b4c0d087.png"
+    ]
+  },
+  {
+    "qid": "q072-0",
+    "reference": "dce0b850f56cae5369e2.png",
+    "instruction": "Move the object to the left of the birdhouse. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "5c7ed15c35939211e892.png",
+      "d7d92683844d046d19e3.png",
+      "eaed0b6deeb4b4c0d087.png"
+    ]
+  },
+  {
+    "qid": "q072-1",
+    "reference": "dce0b850f56cae5369e2.png",
+    "instruction": "Put a pine cone in place of the small object. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "5c7ed15c35939211e892.png",
+      "d7d92683844d046d19e3.png",
+      "eaed0b6deeb4b4c0d087.png"
+    ]
+  },
+  {
+    "qid": "q073",
+    "reference": "e7f01c68595bcb2c6bf1.png",
+    "instruction": "Fit a square dark-framed mirror. Keep everything else the same.",
+    "candidates": [
+      "137bc0341fd5eae49d63.png",
+      "2846f742218430b51886.png",
+      "f3b3821eb97edd97eeeb.png"
+    ]
+  },
+  {
+    "qid": "q073-keep",
+    "reference": "e7f01c68595bcb2c6bf1.png",
+    "instruction": "Fit a square dark-framed mirror. Keep everything else the same. In particular, check that the wall finish matches the reference photo.",
+    "candidates": [
+      "137bc0341fd5eae49d63.png",
+      "2846f742218430b51886.png",
+      "f3b3821eb97edd97eeeb.png"
+    ]
+  },
+  {
+    "qid": "q074",
+    "reference": "e7f01c68595bcb2c6bf1.png",
+    "instruction": "Finish the wall in dark slate. Keep everything else the same.",
+    "candidates": [
+      "f3b3821eb97edd97eeeb.png",
+      "137bc0341fd5eae49d63.png",
+      "2846f742218430b51886.png"
+    ]
+  },
+  {
+    "qid": "q074-keep",
+    "reference": "e7f01c68595bcb2c6bf1.png",
+    "instruction": "Finish the wall in dark slate. Keep everything else the same. In particular, check that the style of the mirror matches the reference photo.",
+    "candidates": [
+      "f3b3821eb97edd97eeeb.png",
+      "137bc0341fd5eae49d63.png",
+      "2846f742218430b51886.png"
+    ]
+  },
+  {
+    "qid": "q075",
+    "reference": "e7f01c68595bcb2c6bf1.png",
+    "instruction": "Fit a square dark-framed mirror. Finish the wall in dark slate. Keep everything else the same.",
+    "candidates": [
+      "f3b3821eb97edd97eeeb.png",
+      "137bc0341fd5eae49d63.png",
+      "2846f742218430b51886.png"
+    ]
+  },
+  {
+    "qid": "q075-0",
+    "reference": "e7f01c68595bcb2c6bf1.png",
+    "instruction": "Fit a square dark-framed mirror. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "f3b3821eb97edd97eeeb.png",
+      "137bc0341fd5eae49d63.png",
+      "2846f742218430b51886.png"
+    ]
+  },
+  {
+    "qid": "q075-1",
+    "reference": "e7f01c68595bcb2c6bf1.png",
+    "instruction": "Finish the wall in dark slate. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "f3b3821eb97edd97eeeb.png",
+      "137bc0341fd5eae49d63.png",
+      "2846f742218430b51886.png"
+    ]
+  },
+  {
+    "qid": "q076",
+    "reference": "137bc0341fd5eae49d63.png",
+    "instruction": "Fit a round brass-framed mirror. Keep everything else the same.",
+    "candidates": [
+      "2846f742218430b51886.png",
+      "e7f01c68595bcb2c6bf1.png",
+      "f3b3821eb97edd97eeeb.png"
+    ]
+  },
+  {
+    "qid": "q076-keep",
+    "reference": "137bc0341fd5eae49d63.png",
+    "instruction": "Fit a round brass-framed mirror. Keep everything else the same. In particular, check that the wall finish matches the reference photo.",
+    "candidates": [
+      "2846f742218430b51886.png",
+      "e7f01c68595bcb2c6bf1.png",
+      "f3b3821eb97edd97eeeb.png"
+    ]
+  },
+  {
+    "qid": "q077",
+    "reference": "137bc0341fd5eae49d63.png",
+    "instruction": "Finish the wall in dark slate. Keep everything else the same.",
+    "candidates": [
+      "e7f01c68595bcb2c6bf1.png",
+      "2846f742218430b51886.png",
+      "f3b3821eb97edd97eeeb.png"
+    ]
+  },
+  {
+    "qid": "q077-keep",
+    "reference": "137bc0341fd5eae49d63.png",
+    "instruction": "Finish the wall in dark slate. Keep everything else the same. In particular, check that the style of the mirror matches the reference photo.",
+    "candidates": [
+      "e7f01c68595bcb2c6bf1.png",
+      "2846f742218430b51886.png",
+      "f3b3821eb97edd97eeeb.png"
+    ]
+  },
+  {
+    "qid": "q078",
+    "reference": "137bc0341fd5eae49d63.png",
+    "instruction": "Finish the wall in dark slate. Fit a round brass-framed mirror. Keep everything else the same.",
+    "candidates": [
+      "f3b3821eb97edd97eeeb.png",
+      "2846f742218430b51886.png",
+      "e7f01c68595bcb2c6bf1.png"
+    ]
+  },
+  {
+    "qid": "q078-0",
+    "reference": "137bc0341fd5eae49d63.png",
+    "instruction": "Finish the wall in dark slate. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "f3b3821eb97edd97eeeb.png",
+      "2846f742218430b51886.png",
+      "e7f01c68595bcb2c6bf1.png"
+    ]
+  },
+  {
+    "qid": "q078-1",
+    "reference": "137bc0341fd5eae49d63.png",
+    "instruction": "Fit a round brass-framed mirror. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "f3b3821eb97edd97eeeb.png",
+      "2846f742218430b51886.png",
+      "e7f01c68595bcb2c6bf1.png"
+    ]
+  },
+  {
+    "qid": "q079",
+    "reference": "f3b3821eb97edd97eeeb.png",
+    "instruction": "Fit a square dark-framed mirror. Keep everything else the same.",
+    "candidates": [
+      "e7f01c68595bcb2c6bf1.png",
+      "2846f742218430b51886.png",
+      "137bc0341fd5eae49d63.png"
+    ]
+  },
+  {
+    "qid": "q079-keep",
+    "reference": "f3b3821eb97edd97eeeb.png",
+    "instruction": "Fit a square dark-framed mirror. Keep everything else the same. In particular, check that the wall finish matches the reference photo.",
+    "candidates": [
+      "e7f01c68595bcb2c6bf1.png",
+      "2846f742218430b51886.png",
+      "137bc0341fd5eae49d63.png"
+    ]
+  },
+  {
+    "qid": "q080",
+    "reference": "f3b3821eb97edd97eeeb.png",
+    "instruction": "Finish the wall in white subway tile. Keep everything else the same.",
+    "candidates": [
+      "e7f01c68595bcb2c6bf1.png",
+      "2846f742218430b51886.png",
+      "137bc0341fd5eae49d63.png"
+    ]
+  },
+  {
+    "qid": "q080-keep",
+    "reference": "f3b3821eb97edd97eeeb.png",
+    "instruction": "Finish the wall in white subway tile. Keep everything else the same. In particular, check that the style of the mirror matches the reference photo.",
+    "candidates": [
+      "e7f01c68595bcb2c6bf1.png",
+      "2846f742218430b51886.png",
+      "137bc0341fd5eae49d63.png"
+    ]
+  },
+  {
+    "qid": "q081",
+    "reference": "f3b3821eb97edd97eeeb.png",
+    "instruction": "Fit a square dark-framed mirror. Finish the wall in white subway tile. Keep everything else the same.",
+    "candidates": [
+      "2846f742218430b51886.png",
+      "137bc0341fd5eae49d63.png",
+      "e7f01c68595bcb2c6bf1.png"
+    ]
+  },
+  {
+    "qid": "q081-0",
+    "reference": "f3b3821eb97edd97eeeb.png",
+    "instruction": "Fit a square dark-framed mirror. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "2846f742218430b51886.png",
+      "137bc0341fd5eae49d63.png",
+      "e7f01c68595bcb2c6bf1.png"
+    ]
+  },
+  {
+    "qid": "q081-1",
+    "reference": "f3b3821eb97edd97eeeb.png",
+    "instruction": "Finish the wall in white subway tile. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "2846f742218430b51886.png",
+      "137bc0341fd5eae49d63.png",
+      "e7f01c68595bcb2c6bf1.png"
+    ]
+  },
+  {
+    "qid": "q082",
+    "reference": "2846f742218430b51886.png",
+    "instruction": "Fit a round brass-framed mirror. Keep everything else the same.",
+    "candidates": [
+      "e7f01c68595bcb2c6bf1.png",
+      "f3b3821eb97edd97eeeb.png",
+      "137bc0341fd5eae49d63.png"
+    ]
+  },
+  {
+    "qid": "q082-keep",
+    "reference": "2846f742218430b51886.png",
+    "instruction": "Fit a round brass-framed mirror. Keep everything else the same. In particular, check that the wall finish matches the reference photo.",
+    "candidates": [
+      "e7f01c68595bcb2c6bf1.png",
+      "f3b3821eb97edd97eeeb.png",
+      "137bc0341fd5eae49d63.png"
+    ]
+  },
+  {
+    "qid": "q083",
+    "reference": "2846f742218430b51886.png",
+    "instruction": "Finish the wall in white subway tile. Keep everything else the same.",
+    "candidates": [
+      "137bc0341fd5eae49d63.png",
+      "e7f01c68595bcb2c6bf1.png",
+      "f3b3821eb97edd97eeeb.png"
+    ]
+  },
+  {
+    "qid": "q083-keep",
+    "reference": "2846f742218430b51886.png",
+    "instruction": "Finish the wall in white subway tile. Keep everything else the same. In particular, check that the style of the mirror matches the reference photo.",
+    "candidates": [
+      "137bc0341fd5eae49d63.png",
+      "e7f01c68595bcb2c6bf1.png",
+      "f3b3821eb97edd97eeeb.png"
+    ]
+  },
+  {
+    "qid": "q084",
+    "reference": "2846f742218430b51886.png",
+    "instruction": "Finish the wall in white subway tile. Fit a round brass-framed mirror. Keep everything else the same.",
+    "candidates": [
+      "f3b3821eb97edd97eeeb.png",
+      "137bc0341fd5eae49d63.png",
+      "e7f01c68595bcb2c6bf1.png"
+    ]
+  },
+  {
+    "qid": "q084-0",
+    "reference": "2846f742218430b51886.png",
+    "instruction": "Finish the wall in white subway tile. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "f3b3821eb97edd97eeeb.png",
+      "137bc0341fd5eae49d63.png",
+      "e7f01c68595bcb2c6bf1.png"
+    ]
+  },
+  {
+    "qid": "q084-1",
+    "reference": "2846f742218430b51886.png",
+    "instruction": "Fit a round brass-framed mirror. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "f3b3821eb97edd97eeeb.png",
+      "137bc0341fd5eae49d63.png",
+      "e7f01c68595bcb2c6bf1.png"
+    ]
+  },
+  {
+    "qid": "q085",
+    "reference": "4ce9614d07f6dec5dcd3.png",
+    "instruction": "Switch to a rectangular digital clock. Keep everything else the same.",
+    "candidates": [
+      "2dbde357bfb7040dff1b.png",
+      "b569f4253ceb1b9d2424.png",
+      "065d564899e73f3b758b.png"
+    ]
+  },
+  {
+    "qid": "q085-keep",
+    "reference": "4ce9614d07f6dec5dcd3.png",
+    "instruction": "Switch to a rectangular digital clock. Keep everything else the same. In particular, check that the wall material matches the reference photo.",
+    "candidates": [
+      "2dbde357bfb7040dff1b.png",
+      "b569f4253ceb1b9d2424.png",
+      "065d564899e73f3b758b.png"
+    ]
+  },
+  {
+    "qid": "q086",
+    "reference": "4ce9614d07f6dec5dcd3.png",
+    "instruction": "Give the wall a bare concrete finish. Keep everything else the same.",
+    "candidates": [
+      "2dbde357bfb7040dff1b.png",
+      "b569f4253ceb1b9d2424.png",
+      "065d564899e73f3b758b.png"
+    ]
+  },
+  {
+    "qid": "q086-keep",
+    "reference": "4ce9614d07f6dec5dcd3.png",
+    "instruction": "Give the wall a bare concrete finish. Keep everything else the same. In particular, check that the type of clock matches the reference photo.",
+    "candidates": [
+      "2dbde357bfb7040dff1b.png",
+      "b569f4253ceb1b9d2424.png",
+      "065d564899e73f3b758b.png"
+    ]
+  },
+  {
+    "qid": "q087",
+    "reference": "4ce9614d07f6dec5dcd3.png",
+    "instruction": "Switch to a rectangular digital clock. Give the wall a bare concrete finish. Keep everything else the same.",
+    "candidates": [
+      "065d564899e73f3b758b.png",
+      "b569f4253ceb1b9d2424.png",
+      "2dbde357bfb7040dff1b.png"
+    ]
+  },
+  {
+    "qid": "q087-0",
+    "reference": "4ce9614d07f6dec5dcd3.png",
+    "instruction": "Switch to a rectangular digital clock. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "065d564899e73f3b758b.png",
+      "b569f4253ceb1b9d2424.png",
+      "2dbde357bfb7040dff1b.png"
+    ]
+  },
+  {
+    "qid": "q087-1",
+    "reference": "4ce9614d07f6dec5dcd3.png",
+    "instruction": "Give the wall a bare concrete finish. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "065d564899e73f3b758b.png",
+      "b569f4253ceb1b9d2424.png",
+      "2dbde357bfb7040dff1b.png"
+    ]
+  },
+  {
+    "qid": "q088",
+    "reference": "065d564899e73f3b758b.png",
+    "instruction": "Use a round clock with hands. Keep everything else the same.",
+    "candidates": [
+      "2dbde357bfb7040dff1b.png",
+      "b569f4253ceb1b9d2424.png",
+      "4ce9614d07f6dec5dcd3.png"
+    ]
+  },
+  {
+    "qid": "q088-keep",
+    "reference": "065d564899e73f3b758b.png",
+    "instruction": "Use a round clock with hands. Keep everything else the same. In particular, check that the wall material matches the reference photo.",
+    "candidates": [
+      "2dbde357bfb7040dff1b.png",
+      "b569f4253ceb1b9d2424.png",
+      "4ce9614d07f6dec5dcd3.png"
+    ]
+  },
+  {
+    "qid": "q089",
+    "reference": "065d564899e73f3b758b.png",
+    "instruction": "Give the wall a bare concrete finish. Keep everything else the same.",
+    "candidates": [
+      "4ce9614d07f6dec5dcd3.png",
+      "b569f4253ceb1b9d2424.png",
+      "2dbde357bfb7040dff1b.png"
+    ]
+  },
+  {
+    "qid": "q089-keep",
+    "reference": "065d564899e73f3b758b.png",
+    "instruction": "Give the wall a bare concrete finish. Keep everything else the same. In particular, check that the type of clock matches the reference photo.",
+    "candidates": [
+      "4ce9614d07f6dec5dcd3.png",
+      "b569f4253ceb1b9d2424.png",
+      "2dbde357bfb7040dff1b.png"
+    ]
+  },
+  {
+    "qid": "q090",
+    "reference": "065d564899e73f3b758b.png",
+    "instruction": "Give the wall a bare concrete finish. Use a round clock with hands. Keep everything else the same.",
+    "candidates": [
+      "4ce9614d07f6dec5dcd3.png",
+      "b569f4253ceb1b9d2424.png",
+      "2dbde357bfb7040dff1b.png"
+    ]
+  },
+  {
+    "qid": "q090-0",
+    "reference": "065d564899e73f3b758b.png",
+    "instruction": "Give the wall a bare concrete finish. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "4ce9614d07f6dec5dcd3.png",
+      "b569f4253ceb1b9d2424.png",
+      "2dbde357bfb7040dff1b.png"
+    ]
+  },
+  {
+    "qid": "q090-1",
+    "reference": "065d564899e73f3b758b.png",
+    "instruction": "Use a round clock with hands. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "4ce9614d07f6dec5dcd3.png",
+      "b569f4253ceb1b9d2424.png",
+      "2dbde357bfb7040dff1b.png"
+    ]
+  },
+  {
+    "qid": "q091",
+    "reference": "2dbde357bfb7040dff1b.png",
+    "instruction": "Switch to a rectangular digital clock. Keep everything else the same.",
+    "candidates": [
+      "065d564899e73f3b758b.png",
+      "4ce9614d07f6dec5dcd3.png",
+      "b569f4253ceb1b9d2424.png"
+    ]
+  },
+  {
+    "qid": "q091-keep",
+    "reference": "2dbde357bfb7040dff1b.png",
+    "instruction": "Switch to a rectangular digital clock. Keep everything else the same. In particular, check that the wall material matches the reference photo.",
+    "candidates": [
+      "065d564899e73f3b758b.png",
+      "4ce9614d07f6dec5dcd3.png",
+      "b569f4253ceb1b9d2424.png"
+    ]
+  },
+  {
+    "qid": "q092",
+    "reference": "2dbde357bfb7040dff1b.png",
+    "instruction": "Cover the wall with warm cork. Keep everything else the same.",
+    "candidates": [
+      "b569f4253ceb1b9d2424.png",
+      "4ce9614d07f6dec5dcd3.png",
+      "065d564899e73f3b758b.png"
+    ]
+  },
+  {
+    "qid": "q092-keep",
+    "reference": "2dbde357bfb7040dff1b.png",
+    "instruction": "Cover the wall with warm cork. Keep everything else the same. In particular, check that the type of clock matches the reference photo.",
+    "candidates": [
+      "b569f4253ceb1b9d2424.png",
+      "4ce9614d07f6dec5dcd3.png",
+      "065d564899e73f3b758b.png"
+    ]
+  },
+  {
+    "qid": "q093",
+    "reference": "2dbde357bfb7040dff1b.png",
+    "instruction": "Switch to a rectangular digital clock. Cover the wall with warm cork. Keep everything else the same.",
+    "candidates": [
+      "b569f4253ceb1b9d2424.png",
+      "065d564899e73f3b758b.png",
+      "4ce9614d07f6dec5dcd3.png"
+    ]
+  },
+  {
+    "qid": "q093-0",
+    "reference": "2dbde357bfb7040dff1b.png",
+    "instruction": "Switch to a rectangular digital clock. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "b569f4253ceb1b9d2424.png",
+      "065d564899e73f3b758b.png",
+      "4ce9614d07f6dec5dcd3.png"
+    ]
+  },
+  {
+    "qid": "q093-1",
+    "reference": "2dbde357bfb7040dff1b.png",
+    "instruction": "Cover the wall with warm cork. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "b569f4253ceb1b9d2424.png",
+      "065d564899e73f3b758b.png",
+      "4ce9614d07f6dec5dcd3.png"
+    ]
+  },
+  {
+    "qid": "q094",
+    "reference": "b569f4253ceb1b9d2424.png",
+    "instruction": "Use a round clock with hands. Keep everything else the same.",
+    "candidates": [
+      "2dbde357bfb7040dff1b.png",
+      "065d564899e73f3b758b.png",
+      "4ce9614d07f6dec5dcd3.png"
+    ]
+  },
+  {
+    "qid": "q094-keep",
+    "reference": "b569f4253ceb1b9d2424.png",
+    "instruction": "Use a round clock with hands. Keep everything else the same. In particular, check that the wall material matches the reference photo.",
+    "candidates": [
+      "2dbde357bfb7040dff1b.png",
+      "065d564899e73f3b758b.png",
+      "4ce9614d07f6dec5dcd3.png"
+    ]
+  },
+  {
+    "qid": "q095",
+    "reference": "b569f4253ceb1b9d2424.png",
+    "instruction": "Cover the wall with warm cork. Keep everything else the same.",
+    "candidates": [
+      "2dbde357bfb7040dff1b.png",
+      "4ce9614d07f6dec5dcd3.png",
+      "065d564899e73f3b758b.png"
+    ]
+  },
+  {
+    "qid": "q095-keep",
+    "reference": "b569f4253ceb1b9d2424.png",
+    "instruction": "Cover the wall with warm cork. Keep everything else the same. In particular, check that the type of clock matches the reference photo.",
+    "candidates": [
+      "2dbde357bfb7040dff1b.png",
+      "4ce9614d07f6dec5dcd3.png",
+      "065d564899e73f3b758b.png"
+    ]
+  },
+  {
+    "qid": "q096",
+    "reference": "b569f4253ceb1b9d2424.png",
+    "instruction": "Cover the wall with warm cork. Use a round clock with hands. Keep everything else the same.",
+    "candidates": [
+      "065d564899e73f3b758b.png",
+      "2dbde357bfb7040dff1b.png",
+      "4ce9614d07f6dec5dcd3.png"
+    ]
+  },
+  {
+    "qid": "q096-0",
+    "reference": "b569f4253ceb1b9d2424.png",
+    "instruction": "Cover the wall with warm cork. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "065d564899e73f3b758b.png",
+      "2dbde357bfb7040dff1b.png",
+      "4ce9614d07f6dec5dcd3.png"
+    ]
+  },
+  {
+    "qid": "q096-1",
+    "reference": "b569f4253ceb1b9d2424.png",
+    "instruction": "Use a round clock with hands. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "065d564899e73f3b758b.png",
+      "2dbde357bfb7040dff1b.png",
+      "4ce9614d07f6dec5dcd3.png"
+    ]
+  },
+  {
+    "qid": "q097",
+    "reference": "975f526f314ec4c968bc.png",
+    "instruction": "Repaint the toolbox blue. Keep everything else the same.",
+    "candidates": [
+      "8f123d12e0abd28f20dc.png",
+      "ac3de2ba733ec9a3addf.png",
+      "ed724b0598e50fd80100.png"
+    ]
+  },
+  {
+    "qid": "q097-keep",
+    "reference": "975f526f314ec4c968bc.png",
+    "instruction": "Repaint the toolbox blue. Keep everything else the same. In particular, check that whether the toolbox is open or shut matches the reference photo.",
+    "candidates": [
+      "8f123d12e0abd28f20dc.png",
+      "ac3de2ba733ec9a3addf.png",
+      "ed724b0598e50fd80100.png"
+    ]
+  },
+  {
+    "qid": "q098",
+    "reference": "975f526f314ec4c968bc.png",
+    "instruction": "Lift the toolbox lid wide open. Keep everything else the same.",
+    "candidates": [
+      "ac3de2ba733ec9a3addf.png",
+      "8f123d12e0abd28f20dc.png",
+      "ed724b0598e50fd80100.png"
+    ]
+  },
+  {
+    "qid": "q098-keep",
+    "reference": "975f526f314ec4c968bc.png",
+    "instruction": "Lift the toolbox lid wide open. Keep everything else the same. In particular, check that the exterior color of the toolbox matches the reference photo.",
+    "candidates": [
+      "ac3de2ba733ec9a3addf.png",
+      "8f123d12e0abd28f20dc.png",
+      "ed724b0598e50fd80100.png"
+    ]
+  },
+  {
+    "qid": "q099",
+    "reference": "975f526f314ec4c968bc.png",
+    "instruction": "Repaint the toolbox blue. Lift the toolbox lid wide open. Keep everything else the same.",
+    "candidates": [
+      "ed724b0598e50fd80100.png",
+      "8f123d12e0abd28f20dc.png",
+      "ac3de2ba733ec9a3addf.png"
+    ]
+  },
+  {
+    "qid": "q099-0",
+    "reference": "975f526f314ec4c968bc.png",
+    "instruction": "Repaint the toolbox blue. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "ed724b0598e50fd80100.png",
+      "8f123d12e0abd28f20dc.png",
+      "ac3de2ba733ec9a3addf.png"
+    ]
+  },
+  {
+    "qid": "q099-1",
+    "reference": "975f526f314ec4c968bc.png",
+    "instruction": "Lift the toolbox lid wide open. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "ed724b0598e50fd80100.png",
+      "8f123d12e0abd28f20dc.png",
+      "ac3de2ba733ec9a3addf.png"
+    ]
+  },
+  {
+    "qid": "q100",
+    "reference": "8f123d12e0abd28f20dc.png",
+    "instruction": "Repaint the toolbox red. Keep everything else the same.",
+    "candidates": [
+      "ed724b0598e50fd80100.png",
+      "ac3de2ba733ec9a3addf.png",
+      "975f526f314ec4c968bc.png"
+    ]
+  },
+  {
+    "qid": "q100-keep",
+    "reference": "8f123d12e0abd28f20dc.png",
+    "instruction": "Repaint the toolbox red. Keep everything else the same. In particular, check that whether the toolbox is open or shut matches the reference photo.",
+    "candidates": [
+      "ed724b0598e50fd80100.png",
+      "ac3de2ba733ec9a3addf.png",
+      "975f526f314ec4c968bc.png"
+    ]
+  },
+  {
+    "qid": "q101",
+    "reference": "8f123d12e0abd28f20dc.png",
+    "instruction": "Lift the toolbox lid wide open. Keep everything else the same.",
+    "candidates": [
+      "975f526f314ec4c968bc.png",
+      "ac3de2ba733ec9a3addf.png",
+      "ed724b0598e50fd80100.png"
+    ]
+  },
+  {
+    "qid": "q101-keep",
+    "reference": "8f123d12e0abd28f20dc.png",
+    "instruction": "Lift the toolbox lid wide open. Keep everything else the same. In particular, check that the exterior color of the toolbox matches the reference photo.",
+    "candidates": [
+      "975f526f314ec4c968bc.png",
+      "ac3de2ba733ec9a3addf.png",
+      "ed724b0598e50fd80100.png"
+    ]
+  },
+  {
+    "qid": "q102",
+    "reference": "8f123d12e0abd28f20dc.png",
+    "instruction": "Lift the toolbox lid wide open. Repaint the toolbox red. Keep everything else the same.",
+    "candidates": [
+      "ac3de2ba733ec9a3addf.png",
+      "975f526f314ec4c968bc.png",
+      "ed724b0598e50fd80100.png"
+    ]
+  },
+  {
+    "qid": "q102-0",
+    "reference": "8f123d12e0abd28f20dc.png",
+    "instruction": "Lift the toolbox lid wide open. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "ac3de2ba733ec9a3addf.png",
+      "975f526f314ec4c968bc.png",
+      "ed724b0598e50fd80100.png"
+    ]
+  },
+  {
+    "qid": "q102-1",
+    "reference": "8f123d12e0abd28f20dc.png",
+    "instruction": "Repaint the toolbox red. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "ac3de2ba733ec9a3addf.png",
+      "975f526f314ec4c968bc.png",
+      "ed724b0598e50fd80100.png"
+    ]
+  },
+  {
+    "qid": "q103",
+    "reference": "ed724b0598e50fd80100.png",
+    "instruction": "Repaint the toolbox blue. Keep everything else the same.",
+    "candidates": [
+      "975f526f314ec4c968bc.png",
+      "ac3de2ba733ec9a3addf.png",
+      "8f123d12e0abd28f20dc.png"
+    ]
+  },
+  {
+    "qid": "q103-keep",
+    "reference": "ed724b0598e50fd80100.png",
+    "instruction": "Repaint the toolbox blue. Keep everything else the same. In particular, check that whether the toolbox is open or shut matches the reference photo.",
+    "candidates": [
+      "975f526f314ec4c968bc.png",
+      "ac3de2ba733ec9a3addf.png",
+      "8f123d12e0abd28f20dc.png"
+    ]
+  },
+  {
+    "qid": "q104",
+    "reference": "ed724b0598e50fd80100.png",
+    "instruction": "Shut the toolbox lid. Keep everything else the same.",
+    "candidates": [
+      "ac3de2ba733ec9a3addf.png",
+      "975f526f314ec4c968bc.png",
+      "8f123d12e0abd28f20dc.png"
+    ]
+  },
+  {
+    "qid": "q104-keep",
+    "reference": "ed724b0598e50fd80100.png",
+    "instruction": "Shut the toolbox lid. Keep everything else the same. In particular, check that the exterior color of the toolbox matches the reference photo.",
+    "candidates": [
+      "ac3de2ba733ec9a3addf.png",
+      "975f526f314ec4c968bc.png",
+      "8f123d12e0abd28f20dc.png"
+    ]
+  },
+  {
+    "qid": "q105",
+    "reference": "ed724b0598e50fd80100.png",
+    "instruction": "Repaint the toolbox blue. Shut the toolbox lid. Keep everything else the same.",
+    "candidates": [
+      "ac3de2ba733ec9a3addf.png",
+      "8f123d12e0abd28f20dc.png",
+      "975f526f314ec4c968bc.png"
+    ]
+  },
+  {
+    "qid": "q105-0",
+    "reference": "ed724b0598e50fd80100.png",
+    "instruction": "Repaint the toolbox blue. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "ac3de2ba733ec9a3addf.png",
+      "8f123d12e0abd28f20dc.png",
+      "975f526f314ec4c968bc.png"
+    ]
+  },
+  {
+    "qid": "q105-1",
+    "reference": "ed724b0598e50fd80100.png",
+    "instruction": "Shut the toolbox lid. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "ac3de2ba733ec9a3addf.png",
+      "8f123d12e0abd28f20dc.png",
+      "975f526f314ec4c968bc.png"
+    ]
+  },
+  {
+    "qid": "q106",
+    "reference": "ac3de2ba733ec9a3addf.png",
+    "instruction": "Repaint the toolbox red. Keep everything else the same.",
+    "candidates": [
+      "ed724b0598e50fd80100.png",
+      "8f123d12e0abd28f20dc.png",
+      "975f526f314ec4c968bc.png"
+    ]
+  },
+  {
+    "qid": "q106-keep",
+    "reference": "ac3de2ba733ec9a3addf.png",
+    "instruction": "Repaint the toolbox red. Keep everything else the same. In particular, check that whether the toolbox is open or shut matches the reference photo.",
+    "candidates": [
+      "ed724b0598e50fd80100.png",
+      "8f123d12e0abd28f20dc.png",
+      "975f526f314ec4c968bc.png"
+    ]
+  },
+  {
+    "qid": "q107",
+    "reference": "ac3de2ba733ec9a3addf.png",
+    "instruction": "Shut the toolbox lid. Keep everything else the same.",
+    "candidates": [
+      "ed724b0598e50fd80100.png",
+      "975f526f314ec4c968bc.png",
+      "8f123d12e0abd28f20dc.png"
+    ]
+  },
+  {
+    "qid": "q107-keep",
+    "reference": "ac3de2ba733ec9a3addf.png",
+    "instruction": "Shut the toolbox lid. Keep everything else the same. In particular, check that the exterior color of the toolbox matches the reference photo.",
+    "candidates": [
+      "ed724b0598e50fd80100.png",
+      "975f526f314ec4c968bc.png",
+      "8f123d12e0abd28f20dc.png"
+    ]
+  },
+  {
+    "qid": "q108",
+    "reference": "ac3de2ba733ec9a3addf.png",
+    "instruction": "Shut the toolbox lid. Repaint the toolbox red. Keep everything else the same.",
+    "candidates": [
+      "ed724b0598e50fd80100.png",
+      "975f526f314ec4c968bc.png",
+      "8f123d12e0abd28f20dc.png"
+    ]
+  },
+  {
+    "qid": "q108-0",
+    "reference": "ac3de2ba733ec9a3addf.png",
+    "instruction": "Shut the toolbox lid. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "ed724b0598e50fd80100.png",
+      "975f526f314ec4c968bc.png",
+      "8f123d12e0abd28f20dc.png"
+    ]
+  },
+  {
+    "qid": "q108-1",
+    "reference": "ac3de2ba733ec9a3addf.png",
+    "instruction": "Repaint the toolbox red. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "ed724b0598e50fd80100.png",
+      "975f526f314ec4c968bc.png",
+      "8f123d12e0abd28f20dc.png"
+    ]
+  },
+  {
+    "qid": "q109",
+    "reference": "8d4b05485069f6ec810e.png",
+    "instruction": "Use yellow paper for the fan. Keep everything else the same.",
+    "candidates": [
+      "bda8202f7c127f7f82e1.png",
+      "035f6d1a3938520d40f7.png",
+      "94b25b117dcc8877e699.png"
+    ]
+  },
+  {
+    "qid": "q109-keep",
+    "reference": "8d4b05485069f6ec810e.png",
+    "instruction": "Use yellow paper for the fan. Keep everything else the same. In particular, check that whether the fan is spread or folded matches the reference photo.",
+    "candidates": [
+      "bda8202f7c127f7f82e1.png",
+      "035f6d1a3938520d40f7.png",
+      "94b25b117dcc8877e699.png"
+    ]
+  },
+  {
+    "qid": "q110",
+    "reference": "8d4b05485069f6ec810e.png",
+    "instruction": "Spread the fan fully open. Keep everything else the same.",
+    "candidates": [
+      "bda8202f7c127f7f82e1.png",
+      "94b25b117dcc8877e699.png",
+      "035f6d1a3938520d40f7.png"
+    ]
+  },
+  {
+    "qid": "q110-keep",
+    "reference": "8d4b05485069f6ec810e.png",
+    "instruction": "Spread the fan fully open. Keep everything else the same. In particular, check that the color of the paper matches the reference photo.",
+    "candidates": [
+      "bda8202f7c127f7f82e1.png",
+      "94b25b117dcc8877e699.png",
+      "035f6d1a3938520d40f7.png"
+    ]
+  },
+  {
+    "qid": "q111",
+    "reference": "8d4b05485069f6ec810e.png",
+    "instruction": "Use yellow paper for the fan. Spread the fan fully open. Keep everything else the same.",
+    "candidates": [
+      "94b25b117dcc8877e699.png",
+      "bda8202f7c127f7f82e1.png",
+      "035f6d1a3938520d40f7.png"
+    ]
+  },
+  {
+    "qid": "q111-0",
+    "reference": "8d4b05485069f6ec810e.png",
+    "instruction": "Use yellow paper for the fan. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "94b25b117dcc8877e699.png",
+      "bda8202f7c127f7f82e1.png",
+      "035f6d1a3938520d40f7.png"
+    ]
+  },
+  {
+    "qid": "q111-1",
+    "reference": "8d4b05485069f6ec810e.png",
+    "instruction": "Spread the fan fully open. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "94b25b117dcc8877e699.png",
+      "bda8202f7c127f7f82e1.png",
+      "035f6d1a3938520d40f7.png"
+    ]
+  },
+  {
+    "qid": "q112",
+    "reference": "bda8202f7c127f7f82e1.png",
+    "instruction": "Use pink paper for the fan. Keep everything else the same.",
+    "candidates": [
+      "94b25b117dcc8877e699.png",
+      "8d4b05485069f6ec810e.png",
+      "035f6d1a3938520d40f7.png"
+    ]
+  },
+  {
+    "qid": "q112-keep",
+    "reference": "bda8202f7c127f7f82e1.png",
+    "instruction": "Use pink paper for the fan. Keep everything else the same. In particular, check that whether the fan is spread or folded matches the reference photo.",
+    "candidates": [
+      "94b25b117dcc8877e699.png",
+      "8d4b05485069f6ec810e.png",
+      "035f6d1a3938520d40f7.png"
+    ]
+  },
+  {
+    "qid": "q113",
+    "reference": "bda8202f7c127f7f82e1.png",
+    "instruction": "Spread the fan fully open. Keep everything else the same.",
+    "candidates": [
+      "035f6d1a3938520d40f7.png",
+      "94b25b117dcc8877e699.png",
+      "8d4b05485069f6ec810e.png"
+    ]
+  },
+  {
+    "qid": "q113-keep",
+    "reference": "bda8202f7c127f7f82e1.png",
+    "instruction": "Spread the fan fully open. Keep everything else the same. In particular, check that the color of the paper matches the reference photo.",
+    "candidates": [
+      "035f6d1a3938520d40f7.png",
+      "94b25b117dcc8877e699.png",
+      "8d4b05485069f6ec810e.png"
+    ]
+  },
+  {
+    "qid": "q114",
+    "reference": "bda8202f7c127f7f82e1.png",
+    "instruction": "Spread the fan fully open. Use pink paper for the fan. Keep everything else the same.",
+    "candidates": [
+      "94b25b117dcc8877e699.png",
+      "035f6d1a3938520d40f7.png",
+      "8d4b05485069f6ec810e.png"
+    ]
+  },
+  {
+    "qid": "q114-0",
+    "reference": "bda8202f7c127f7f82e1.png",
+    "instruction": "Spread the fan fully open. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "94b25b117dcc8877e699.png",
+      "035f6d1a3938520d40f7.png",
+      "8d4b05485069f6ec810e.png"
+    ]
+  },
+  {
+    "qid": "q114-1",
+    "reference": "bda8202f7c127f7f82e1.png",
+    "instruction": "Use pink paper for the fan. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "94b25b117dcc8877e699.png",
+      "035f6d1a3938520d40f7.png",
+      "8d4b05485069f6ec810e.png"
+    ]
+  },
+  {
+    "qid": "q115",
+    "reference": "94b25b117dcc8877e699.png",
+    "instruction": "Use yellow paper for the fan. Keep everything else the same.",
+    "candidates": [
+      "bda8202f7c127f7f82e1.png",
+      "035f6d1a3938520d40f7.png",
+      "8d4b05485069f6ec810e.png"
+    ]
+  },
+  {
+    "qid": "q115-keep",
+    "reference": "94b25b117dcc8877e699.png",
+    "instruction": "Use yellow paper for the fan. Keep everything else the same. In particular, check that whether the fan is spread or folded matches the reference photo.",
+    "candidates": [
+      "bda8202f7c127f7f82e1.png",
+      "035f6d1a3938520d40f7.png",
+      "8d4b05485069f6ec810e.png"
+    ]
+  },
+  {
+    "qid": "q116",
+    "reference": "94b25b117dcc8877e699.png",
+    "instruction": "Fold the fan all the way shut. Keep everything else the same.",
+    "candidates": [
+      "8d4b05485069f6ec810e.png",
+      "035f6d1a3938520d40f7.png",
+      "bda8202f7c127f7f82e1.png"
+    ]
+  },
+  {
+    "qid": "q116-keep",
+    "reference": "94b25b117dcc8877e699.png",
+    "instruction": "Fold the fan all the way shut. Keep everything else the same. In particular, check that the color of the paper matches the reference photo.",
+    "candidates": [
+      "8d4b05485069f6ec810e.png",
+      "035f6d1a3938520d40f7.png",
+      "bda8202f7c127f7f82e1.png"
+    ]
+  },
+  {
+    "qid": "q117",
+    "reference": "94b25b117dcc8877e699.png",
+    "instruction": "Use yellow paper for the fan. Fold the fan all the way shut. Keep everything else the same.",
+    "candidates": [
+      "8d4b05485069f6ec810e.png",
+      "bda8202f7c127f7f82e1.png",
+      "035f6d1a3938520d40f7.png"
+    ]
+  },
+  {
+    "qid": "q117-0",
+    "reference": "94b25b117dcc8877e699.png",
+    "instruction": "Use yellow paper for the fan. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "8d4b05485069f6ec810e.png",
+      "bda8202f7c127f7f82e1.png",
+      "035f6d1a3938520d40f7.png"
+    ]
+  },
+  {
+    "qid": "q117-1",
+    "reference": "94b25b117dcc8877e699.png",
+    "instruction": "Fold the fan all the way shut. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "8d4b05485069f6ec810e.png",
+      "bda8202f7c127f7f82e1.png",
+      "035f6d1a3938520d40f7.png"
+    ]
+  },
+  {
+    "qid": "q118",
+    "reference": "035f6d1a3938520d40f7.png",
+    "instruction": "Use pink paper for the fan. Keep everything else the same.",
+    "candidates": [
+      "94b25b117dcc8877e699.png",
+      "bda8202f7c127f7f82e1.png",
+      "8d4b05485069f6ec810e.png"
+    ]
+  },
+  {
+    "qid": "q118-keep",
+    "reference": "035f6d1a3938520d40f7.png",
+    "instruction": "Use pink paper for the fan. Keep everything else the same. In particular, check that whether the fan is spread or folded matches the reference photo.",
+    "candidates": [
+      "94b25b117dcc8877e699.png",
+      "bda8202f7c127f7f82e1.png",
+      "8d4b05485069f6ec810e.png"
+    ]
+  },
+  {
+    "qid": "q119",
+    "reference": "035f6d1a3938520d40f7.png",
+    "instruction": "Fold the fan all the way shut. Keep everything else the same.",
+    "candidates": [
+      "bda8202f7c127f7f82e1.png",
+      "8d4b05485069f6ec810e.png",
+      "94b25b117dcc8877e699.png"
+    ]
+  },
+  {
+    "qid": "q119-keep",
+    "reference": "035f6d1a3938520d40f7.png",
+    "instruction": "Fold the fan all the way shut. Keep everything else the same. In particular, check that the color of the paper matches the reference photo.",
+    "candidates": [
+      "bda8202f7c127f7f82e1.png",
+      "8d4b05485069f6ec810e.png",
+      "94b25b117dcc8877e699.png"
+    ]
+  },
+  {
+    "qid": "q120",
+    "reference": "035f6d1a3938520d40f7.png",
+    "instruction": "Fold the fan all the way shut. Use pink paper for the fan. Keep everything else the same.",
+    "candidates": [
+      "94b25b117dcc8877e699.png",
+      "8d4b05485069f6ec810e.png",
+      "bda8202f7c127f7f82e1.png"
+    ]
+  },
+  {
+    "qid": "q120-0",
+    "reference": "035f6d1a3938520d40f7.png",
+    "instruction": "Fold the fan all the way shut. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "94b25b117dcc8877e699.png",
+      "8d4b05485069f6ec810e.png",
+      "bda8202f7c127f7f82e1.png"
+    ]
+  },
+  {
+    "qid": "q120-1",
+    "reference": "035f6d1a3938520d40f7.png",
+    "instruction": "Use pink paper for the fan. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "94b25b117dcc8877e699.png",
+      "8d4b05485069f6ec810e.png",
+      "bda8202f7c127f7f82e1.png"
+    ]
+  },
+  {
+    "qid": "q121",
+    "reference": "f6cfdb5576a49a6264cc.png",
+    "instruction": "Turn the bus so its front points right. Keep everything else the same.",
+    "candidates": [
+      "d19567d2d747bb872bce.png",
+      "a6f6743effb3a97eac7b.png",
+      "35170e6f9299c539f7e9.png"
+    ]
+  },
+  {
+    "qid": "q121-keep",
+    "reference": "f6cfdb5576a49a6264cc.png",
+    "instruction": "Turn the bus so its front points right. Keep everything else the same. In particular, check that the time of day matches the reference photo.",
+    "candidates": [
+      "d19567d2d747bb872bce.png",
+      "a6f6743effb3a97eac7b.png",
+      "35170e6f9299c539f7e9.png"
+    ]
+  },
+  {
+    "qid": "q122",
+    "reference": "f6cfdb5576a49a6264cc.png",
+    "instruction": "Show the stop at night under the streetlights. Keep everything else the same.",
+    "candidates": [
+      "d19567d2d747bb872bce.png",
+      "35170e6f9299c539f7e9.png",
+      "a6f6743effb3a97eac7b.png"
+    ]
+  },
+  {
+    "qid": "q122-keep",
+    "reference": "f6cfdb5576a49a6264cc.png",
+    "instruction": "Show the stop at night under the streetlights. Keep everything else the same. In particular, check that which direction the bus faces matches the reference photo.",
+    "candidates": [
+      "d19567d2d747bb872bce.png",
+      "35170e6f9299c539f7e9.png",
+      "a6f6743effb3a97eac7b.png"
+    ]
+  },
+  {
+    "qid": "q123",
+    "reference": "f6cfdb5576a49a6264cc.png",
+    "instruction": "Turn the bus so its front points right. Show the stop at night under the streetlights. Keep everything else the same.",
+    "candidates": [
+      "a6f6743effb3a97eac7b.png",
+      "d19567d2d747bb872bce.png",
+      "35170e6f9299c539f7e9.png"
+    ]
+  },
+  {
+    "qid": "q123-0",
+    "reference": "f6cfdb5576a49a6264cc.png",
+    "instruction": "Turn the bus so its front points right. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "a6f6743effb3a97eac7b.png",
+      "d19567d2d747bb872bce.png",
+      "35170e6f9299c539f7e9.png"
+    ]
+  },
+  {
+    "qid": "q123-1",
+    "reference": "f6cfdb5576a49a6264cc.png",
+    "instruction": "Show the stop at night under the streetlights. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "a6f6743effb3a97eac7b.png",
+      "d19567d2d747bb872bce.png",
+      "35170e6f9299c539f7e9.png"
+    ]
+  },
+  {
+    "qid": "q124",
+    "reference": "35170e6f9299c539f7e9.png",
+    "instruction": "Turn the bus so its front points left. Keep everything else the same.",
+    "candidates": [
+      "f6cfdb5576a49a6264cc.png",
+      "d19567d2d747bb872bce.png",
+      "a6f6743effb3a97eac7b.png"
+    ]
+  },
+  {
+    "qid": "q124-keep",
+    "reference": "35170e6f9299c539f7e9.png",
+    "instruction": "Turn the bus so its front points left. Keep everything else the same. In particular, check that the time of day matches the reference photo.",
+    "candidates": [
+      "f6cfdb5576a49a6264cc.png",
+      "d19567d2d747bb872bce.png",
+      "a6f6743effb3a97eac7b.png"
+    ]
+  },
+  {
+    "qid": "q125",
+    "reference": "35170e6f9299c539f7e9.png",
+    "instruction": "Show the stop at night under the streetlights. Keep everything else the same.",
+    "candidates": [
+      "d19567d2d747bb872bce.png",
+      "f6cfdb5576a49a6264cc.png",
+      "a6f6743effb3a97eac7b.png"
+    ]
+  },
+  {
+    "qid": "q125-keep",
+    "reference": "35170e6f9299c539f7e9.png",
+    "instruction": "Show the stop at night under the streetlights. Keep everything else the same. In particular, check that which direction the bus faces matches the reference photo.",
+    "candidates": [
+      "d19567d2d747bb872bce.png",
+      "f6cfdb5576a49a6264cc.png",
+      "a6f6743effb3a97eac7b.png"
+    ]
+  },
+  {
+    "qid": "q126",
+    "reference": "35170e6f9299c539f7e9.png",
+    "instruction": "Show the stop at night under the streetlights. Turn the bus so its front points left. Keep everything else the same.",
+    "candidates": [
+      "d19567d2d747bb872bce.png",
+      "f6cfdb5576a49a6264cc.png",
+      "a6f6743effb3a97eac7b.png"
+    ]
+  },
+  {
+    "qid": "q126-0",
+    "reference": "35170e6f9299c539f7e9.png",
+    "instruction": "Show the stop at night under the streetlights. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "d19567d2d747bb872bce.png",
+      "f6cfdb5576a49a6264cc.png",
+      "a6f6743effb3a97eac7b.png"
+    ]
+  },
+  {
+    "qid": "q126-1",
+    "reference": "35170e6f9299c539f7e9.png",
+    "instruction": "Turn the bus so its front points left. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "d19567d2d747bb872bce.png",
+      "f6cfdb5576a49a6264cc.png",
+      "a6f6743effb3a97eac7b.png"
+    ]
+  },
+  {
+    "qid": "q127",
+    "reference": "a6f6743effb3a97eac7b.png",
+    "instruction": "Turn the bus so its front points right. Keep everything else the same.",
+    "candidates": [
+      "35170e6f9299c539f7e9.png",
+      "f6cfdb5576a49a6264cc.png",
+      "d19567d2d747bb872bce.png"
+    ]
+  },
+  {
+    "qid": "q127-keep",
+    "reference": "a6f6743effb3a97eac7b.png",
+    "instruction": "Turn the bus so its front points right. Keep everything else the same. In particular, check that the time of day matches the reference photo.",
+    "candidates": [
+      "35170e6f9299c539f7e9.png",
+      "f6cfdb5576a49a6264cc.png",
+      "d19567d2d747bb872bce.png"
+    ]
+  },
+  {
+    "qid": "q128",
+    "reference": "a6f6743effb3a97eac7b.png",
+    "instruction": "Show the stop at noon. Keep everything else the same.",
+    "candidates": [
+      "35170e6f9299c539f7e9.png",
+      "f6cfdb5576a49a6264cc.png",
+      "d19567d2d747bb872bce.png"
+    ]
+  },
+  {
+    "qid": "q128-keep",
+    "reference": "a6f6743effb3a97eac7b.png",
+    "instruction": "Show the stop at noon. Keep everything else the same. In particular, check that which direction the bus faces matches the reference photo.",
+    "candidates": [
+      "35170e6f9299c539f7e9.png",
+      "f6cfdb5576a49a6264cc.png",
+      "d19567d2d747bb872bce.png"
+    ]
+  },
+  {
+    "qid": "q129",
+    "reference": "a6f6743effb3a97eac7b.png",
+    "instruction": "Turn the bus so its front points right. Show the stop at noon. Keep everything else the same.",
+    "candidates": [
+      "f6cfdb5576a49a6264cc.png",
+      "d19567d2d747bb872bce.png",
+      "35170e6f9299c539f7e9.png"
+    ]
+  },
+  {
+    "qid": "q129-0",
+    "reference": "a6f6743effb3a97eac7b.png",
+    "instruction": "Turn the bus so its front points right. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "f6cfdb5576a49a6264cc.png",
+      "d19567d2d747bb872bce.png",
+      "35170e6f9299c539f7e9.png"
+    ]
+  },
+  {
+    "qid": "q129-1",
+    "reference": "a6f6743effb3a97eac7b.png",
+    "instruction": "Show the stop at noon. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "f6cfdb5576a49a6264cc.png",
+      "d19567d2d747bb872bce.png",
+      "35170e6f9299c539f7e9.png"
+    ]
+  },
+  {
+    "qid": "q130",
+    "reference": "d19567d2d747bb872bce.png",
+    "instruction": "Turn the bus so its front points left. Keep everything else the same.",
+    "candidates": [
+      "35170e6f9299c539f7e9.png",
+      "a6f6743effb3a97eac7b.png",
+      "f6cfdb5576a49a6264cc.png"
+    ]
+  },
+  {
+    "qid": "q130-keep",
+    "reference": "d19567d2d747bb872bce.png",
+    "instruction": "Turn the bus so its front points left. Keep everything else the same. In particular, check that the time of day matches the reference photo.",
+    "candidates": [
+      "35170e6f9299c539f7e9.png",
+      "a6f6743effb3a97eac7b.png",
+      "f6cfdb5576a49a6264cc.png"
+    ]
+  },
+  {
+    "qid": "q131",
+    "reference": "d19567d2d747bb872bce.png",
+    "instruction": "Show the stop at noon. Keep everything else the same.",
+    "candidates": [
+      "35170e6f9299c539f7e9.png",
+      "f6cfdb5576a49a6264cc.png",
+      "a6f6743effb3a97eac7b.png"
+    ]
+  },
+  {
+    "qid": "q131-keep",
+    "reference": "d19567d2d747bb872bce.png",
+    "instruction": "Show the stop at noon. Keep everything else the same. In particular, check that which direction the bus faces matches the reference photo.",
+    "candidates": [
+      "35170e6f9299c539f7e9.png",
+      "f6cfdb5576a49a6264cc.png",
+      "a6f6743effb3a97eac7b.png"
+    ]
+  },
+  {
+    "qid": "q132",
+    "reference": "d19567d2d747bb872bce.png",
+    "instruction": "Show the stop at noon. Turn the bus so its front points left. Keep everything else the same.",
+    "candidates": [
+      "35170e6f9299c539f7e9.png",
+      "f6cfdb5576a49a6264cc.png",
+      "a6f6743effb3a97eac7b.png"
+    ]
+  },
+  {
+    "qid": "q132-0",
+    "reference": "d19567d2d747bb872bce.png",
+    "instruction": "Show the stop at noon. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "35170e6f9299c539f7e9.png",
+      "f6cfdb5576a49a6264cc.png",
+      "a6f6743effb3a97eac7b.png"
+    ]
+  },
+  {
+    "qid": "q132-1",
+    "reference": "d19567d2d747bb872bce.png",
+    "instruction": "Turn the bus so its front points left. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "35170e6f9299c539f7e9.png",
+      "f6cfdb5576a49a6264cc.png",
+      "a6f6743effb3a97eac7b.png"
+    ]
+  },
+  {
+    "qid": "q133",
+    "reference": "733efcbb4c587fbf37a3.png",
+    "instruction": "Have the horse face right. Keep everything else the same.",
+    "candidates": [
+      "604969036964f417e2fb.png",
+      "c24b333a069459b66f31.png",
+      "3b4508d2552002dec082.png"
+    ]
+  },
+  {
+    "qid": "q133-keep",
+    "reference": "733efcbb4c587fbf37a3.png",
+    "instruction": "Have the horse face right. Keep everything else the same. In particular, check that the lighting and time of day matches the reference photo.",
+    "candidates": [
+      "604969036964f417e2fb.png",
+      "c24b333a069459b66f31.png",
+      "3b4508d2552002dec082.png"
+    ]
+  },
+  {
+    "qid": "q134",
+    "reference": "733efcbb4c587fbf37a3.png",
+    "instruction": "Show the paddock at sunset. Keep everything else the same.",
+    "candidates": [
+      "604969036964f417e2fb.png",
+      "3b4508d2552002dec082.png",
+      "c24b333a069459b66f31.png"
+    ]
+  },
+  {
+    "qid": "q134-keep",
+    "reference": "733efcbb4c587fbf37a3.png",
+    "instruction": "Show the paddock at sunset. Keep everything else the same. In particular, check that which direction the horse faces matches the reference photo.",
+    "candidates": [
+      "604969036964f417e2fb.png",
+      "3b4508d2552002dec082.png",
+      "c24b333a069459b66f31.png"
+    ]
+  },
+  {
+    "qid": "q135",
+    "reference": "733efcbb4c587fbf37a3.png",
+    "instruction": "Have the horse face right. Show the paddock at sunset. Keep everything else the same.",
+    "candidates": [
+      "c24b333a069459b66f31.png",
+      "3b4508d2552002dec082.png",
+      "604969036964f417e2fb.png"
+    ]
+  },
+  {
+    "qid": "q135-0",
+    "reference": "733efcbb4c587fbf37a3.png",
+    "instruction": "Have the horse face right. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "c24b333a069459b66f31.png",
+      "3b4508d2552002dec082.png",
+      "604969036964f417e2fb.png"
+    ]
+  },
+  {
+    "qid": "q135-1",
+    "reference": "733efcbb4c587fbf37a3.png",
+    "instruction": "Show the paddock at sunset. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "c24b333a069459b66f31.png",
+      "3b4508d2552002dec082.png",
+      "604969036964f417e2fb.png"
+    ]
+  },
+  {
+    "qid": "q136",
+    "reference": "604969036964f417e2fb.png",
+    "instruction": "Have the horse face left. Keep everything else the same.",
+    "candidates": [
+      "c24b333a069459b66f31.png",
+      "3b4508d2552002dec082.png",
+      "733efcbb4c587fbf37a3.png"
+    ]
+  },
+  {
+    "qid": "q136-keep",
+    "reference": "604969036964f417e2fb.png",
+    "instruction": "Have the horse face left. Keep everything else the same. In particular, check that the lighting and time of day matches the reference photo.",
+    "candidates": [
+      "c24b333a069459b66f31.png",
+      "3b4508d2552002dec082.png",
+      "733efcbb4c587fbf37a3.png"
+    ]
+  },
+  {
+    "qid": "q137",
+    "reference": "604969036964f417e2fb.png",
+    "instruction": "Show the paddock at sunset. Keep everything else the same.",
+    "candidates": [
+      "c24b333a069459b66f31.png",
+      "733efcbb4c587fbf37a3.png",
+      "3b4508d2552002dec082.png"
+    ]
+  },
+  {
+    "qid": "q137-keep",
+    "reference": "604969036964f417e2fb.png",
+    "instruction": "Show the paddock at sunset. Keep everything else the same. In particular, check that which direction the horse faces matches the reference photo.",
+    "candidates": [
+      "c24b333a069459b66f31.png",
+      "733efcbb4c587fbf37a3.png",
+      "3b4508d2552002dec082.png"
+    ]
+  },
+  {
+    "qid": "q138",
+    "reference": "604969036964f417e2fb.png",
+    "instruction": "Show the paddock at sunset. Have the horse face left. Keep everything else the same.",
+    "candidates": [
+      "c24b333a069459b66f31.png",
+      "3b4508d2552002dec082.png",
+      "733efcbb4c587fbf37a3.png"
+    ]
+  },
+  {
+    "qid": "q138-0",
+    "reference": "604969036964f417e2fb.png",
+    "instruction": "Show the paddock at sunset. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "c24b333a069459b66f31.png",
+      "3b4508d2552002dec082.png",
+      "733efcbb4c587fbf37a3.png"
+    ]
+  },
+  {
+    "qid": "q138-1",
+    "reference": "604969036964f417e2fb.png",
+    "instruction": "Have the horse face left. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "c24b333a069459b66f31.png",
+      "3b4508d2552002dec082.png",
+      "733efcbb4c587fbf37a3.png"
+    ]
+  },
+  {
+    "qid": "q139",
+    "reference": "3b4508d2552002dec082.png",
+    "instruction": "Have the horse face right. Keep everything else the same.",
+    "candidates": [
+      "c24b333a069459b66f31.png",
+      "604969036964f417e2fb.png",
+      "733efcbb4c587fbf37a3.png"
+    ]
+  },
+  {
+    "qid": "q139-keep",
+    "reference": "3b4508d2552002dec082.png",
+    "instruction": "Have the horse face right. Keep everything else the same. In particular, check that the lighting and time of day matches the reference photo.",
+    "candidates": [
+      "c24b333a069459b66f31.png",
+      "604969036964f417e2fb.png",
+      "733efcbb4c587fbf37a3.png"
+    ]
+  },
+  {
+    "qid": "q140",
+    "reference": "3b4508d2552002dec082.png",
+    "instruction": "Show the paddock in daylight under a high sun. Keep everything else the same.",
+    "candidates": [
+      "604969036964f417e2fb.png",
+      "c24b333a069459b66f31.png",
+      "733efcbb4c587fbf37a3.png"
+    ]
+  },
+  {
+    "qid": "q140-keep",
+    "reference": "3b4508d2552002dec082.png",
+    "instruction": "Show the paddock in daylight under a high sun. Keep everything else the same. In particular, check that which direction the horse faces matches the reference photo.",
+    "candidates": [
+      "604969036964f417e2fb.png",
+      "c24b333a069459b66f31.png",
+      "733efcbb4c587fbf37a3.png"
+    ]
+  },
+  {
+    "qid": "q141",
+    "reference": "3b4508d2552002dec082.png",
+    "instruction": "Have the horse face right. Show the paddock in daylight under a high sun. Keep everything else the same.",
+    "candidates": [
+      "733efcbb4c587fbf37a3.png",
+      "c24b333a069459b66f31.png",
+      "604969036964f417e2fb.png"
+    ]
+  },
+  {
+    "qid": "q141-0",
+    "reference": "3b4508d2552002dec082.png",
+    "instruction": "Have the horse face right. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "733efcbb4c587fbf37a3.png",
+      "c24b333a069459b66f31.png",
+      "604969036964f417e2fb.png"
+    ]
+  },
+  {
+    "qid": "q141-1",
+    "reference": "3b4508d2552002dec082.png",
+    "instruction": "Show the paddock in daylight under a high sun. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "733efcbb4c587fbf37a3.png",
+      "c24b333a069459b66f31.png",
+      "604969036964f417e2fb.png"
+    ]
+  },
+  {
+    "qid": "q142",
+    "reference": "c24b333a069459b66f31.png",
+    "instruction": "Have the horse face left. Keep everything else the same.",
+    "candidates": [
+      "3b4508d2552002dec082.png",
+      "733efcbb4c587fbf37a3.png",
+      "604969036964f417e2fb.png"
+    ]
+  },
+  {
+    "qid": "q142-keep",
+    "reference": "c24b333a069459b66f31.png",
+    "instruction": "Have the horse face left. Keep everything else the same. In particular, check that the lighting and time of day matches the reference photo.",
+    "candidates": [
+      "3b4508d2552002dec082.png",
+      "733efcbb4c587fbf37a3.png",
+      "604969036964f417e2fb.png"
+    ]
+  },
+  {
+    "qid": "q143",
+    "reference": "c24b333a069459b66f31.png",
+    "instruction": "Show the paddock in daylight under a high sun. Keep everything else the same.",
+    "candidates": [
+      "733efcbb4c587fbf37a3.png",
+      "3b4508d2552002dec082.png",
+      "604969036964f417e2fb.png"
+    ]
+  },
+  {
+    "qid": "q143-keep",
+    "reference": "c24b333a069459b66f31.png",
+    "instruction": "Show the paddock in daylight under a high sun. Keep everything else the same. In particular, check that which direction the horse faces matches the reference photo.",
+    "candidates": [
+      "733efcbb4c587fbf37a3.png",
+      "3b4508d2552002dec082.png",
+      "604969036964f417e2fb.png"
+    ]
+  },
+  {
+    "qid": "q144",
+    "reference": "c24b333a069459b66f31.png",
+    "instruction": "Show the paddock in daylight under a high sun. Have the horse face left. Keep everything else the same.",
+    "candidates": [
+      "3b4508d2552002dec082.png",
+      "733efcbb4c587fbf37a3.png",
+      "604969036964f417e2fb.png"
+    ]
+  },
+  {
+    "qid": "q144-0",
+    "reference": "c24b333a069459b66f31.png",
+    "instruction": "Show the paddock in daylight under a high sun. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "3b4508d2552002dec082.png",
+      "733efcbb4c587fbf37a3.png",
+      "604969036964f417e2fb.png"
+    ]
+  },
+  {
+    "qid": "q144-1",
+    "reference": "c24b333a069459b66f31.png",
+    "instruction": "Have the horse face left. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "3b4508d2552002dec082.png",
+      "733efcbb4c587fbf37a3.png",
+      "604969036964f417e2fb.png"
+    ]
+  }
+]

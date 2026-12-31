@@ -1,0 +1,22 @@
+{
+  "source": ".\\experiments\\cir_pilot\\results\\方案改进_20261118\\vlm100_edit",
+  "destination": ".\\experiments\\cir_pilot\\results\\方案改进_20261118\\vlm292_edit",
+  "mode": "direct-edit",
+  "old_queries": 100,
+  "development_queries": 292,
+  "cached_model_calls_verified_and_copied": 1000,
+  "new_model_calls_required": 1920,
+  "config_hash": "ec4ecb59128a66c1",
+  "checks": [
+    "old100 query order preserved",
+    "exact top10 candidate IDs and order",
+    "unchanged original instruction and reference",
+    "current model signature matches source",
+    "current edit-aware prompt hash matches source",
+    "cache key recomputed from actual reference/candidate file SHA256",
+    "copied files byte identical"
+  ],
+  "historical_inference_seconds_reused": 179.638682200748,
+  "unique_images_hashed": 531,
+  "gpu_calls": 0
+}

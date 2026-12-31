@@ -1,0 +1,56 @@
+{
+ "sizes": {
+  "cirr1": {
+   "gallery": 4904,
+   "queries": 7906,
+   "ref_prompt": 7906
+  },
+  "cirr2": {
+   "gallery": 4904,
+   "queries": 8118,
+   "ref_prompt": 8118
+  },
+  "cirr3": {
+   "gallery": 4906,
+   "queries": 7762,
+   "ref_prompt": 7762
+  },
+  "cirrdev": {
+   "gallery": 1457,
+   "queries": 2247,
+   "ref_prompt": 2247
+  },
+  "cirrval": {
+   "gallery": 2297,
+   "queries": 4181,
+   "ref_prompt": 4175
+  }
+ },
+ "overlap_ids": 0,
+ "overlap_sha": 0,
+ "overlap_six_image_members": 0,
+ "retained_train_phash_matches": 0,
+ "before_exclusion_pair_flags": {
+  "train/near": 425,
+  "fashioniq_dress_val/check": 15,
+  "train/file": 219,
+  "train/check": 95,
+  "mit3/near": 2,
+  "cirrval/near": 62,
+  "toptee_train/check": 12,
+  "cirrval/file": 25,
+  "mit3/check": 1,
+  "cirrval/check": 15,
+  "zapval/check": 11,
+  "mit2/near": 1,
+  "mit2/check": 1,
+  "fashioniq_toptee_val/check": 2,
+  "fashion200k_pants/check": 1,
+  "mitval/check": 1,
+  "macir/near": 1,
+  "macir/check": 1,
+  "mit5/near": 1,
+  "mit1/check": 1,
+  "fashioniq_shirt_val/check": 1
+ }
+}

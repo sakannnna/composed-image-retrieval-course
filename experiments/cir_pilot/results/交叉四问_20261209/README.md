@@ -1,6 +1,6 @@
 # 固定两个候选，模型会随参考图和指令一起改变选择吗？
 
-打开互动演示 · [逐题记录](results.json) · [实验脚本](../../scripts/crossed_retrieval.py)
+[打开互动演示](index.html) · [逐题记录](results.json) · [实验脚本](../../scripts/crossed_retrieval.py)
 
 ## 一分钟演示
 

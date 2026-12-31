@@ -1,0 +1,47 @@
+{
+  "model": "CLIP4Cir FashionIQ supervised RN50x4_fullft",
+  "gallery_count": 3817,
+  "query_count": 2017,
+  "metrics": {
+    "exclude_reference": {
+      "1": 272,
+      "10": 812,
+      "50": 1282
+    },
+    "include_reference_author_text": {
+      "1": 237,
+      "10": 797,
+      "50": 1278
+    },
+    "equal_sum_exclude_reference": {
+      "1": 177,
+      "10": 605,
+      "50": 1072
+    },
+    "native_sum_exclude_reference": {
+      "1": 239,
+      "10": 765,
+      "50": 1254
+    }
+  },
+  "sha256": {
+    "fiq_clip_RN50x4_fullft.pt": "4111ac139cf96ac0cf31b30bf8f55b654247b06f0f5fbee4fe8dcc8c1c7cfd2f",
+    "fiq_comb_RN50x4_fullft.pt": "7c7c0a10fb4c995cb1ded9ad70a58891d50c622263c54131523bfb232b493f8e"
+  },
+  "input_resolution": 288,
+  "precision": "upstream build_model then FP32 eval",
+  "feature_dim": 640,
+  "code_license": "MIT",
+  "source": "https://github.com/ABaldrati/CLIP4Cir",
+  "fashioniq_training": true,
+  "code_commit": "56bb547909d57bd8b5d2ef7ba55149962f77d482",
+  "clip_commit": "d05afc436d78f1c48dc0dbf8e5980a9d471f35f6",
+  "combining_functions": {
+    "combiner": "released FashionIQ Combiner",
+    "sum": "normalize(normalize(image) + normalize(text))",
+    "native_sum": "upstream element_wise_sum, normalize(image + text)"
+  },
+  "historical_weights_readme": "https://github.com/ABaldrati/CLIP4Cir/tree/6969561",
+  "source_weights_folder": "https://drive.google.com/drive/folders/1BPE33_XSm33Min0OaGW2Sl9rcddZ-WF-",
+  "elapsed_seconds": 48.73144430000684
+}
