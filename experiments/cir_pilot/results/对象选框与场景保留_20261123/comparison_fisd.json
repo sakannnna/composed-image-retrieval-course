@@ -1,0 +1,362 @@
+{
+  "split": "fisd",
+  "protocol_sha256": "e07514ffab00c725669f1ab4a60d79861f2b75578b4974a576d6cecbaa170e84",
+  "scores_sha256": "92b7c73e98c5d1fa37a85e16ceb1eef7a81c341c42f859a2fc29926797384395",
+  "groups": {
+    "all": {
+      "n": 200,
+      "methods": {
+        "pixel": {
+          "correct": 181,
+          "tie": 2,
+          "incorrect": 17,
+          "half_tie_pct": 91.0
+        },
+        "noun": {
+          "correct": 177,
+          "tie": 2,
+          "incorrect": 21,
+          "half_tie_pct": 89.0
+        },
+        "outside": {
+          "correct": 178,
+          "tie": 2,
+          "incorrect": 20,
+          "half_tie_pct": 89.5
+        },
+        "center": {
+          "correct": 179,
+          "tie": 2,
+          "incorrect": 19,
+          "half_tie_pct": 90.0
+        },
+        "rotated": {
+          "correct": 177,
+          "tie": 2,
+          "incorrect": 21,
+          "half_tie_pct": 89.0
+        },
+        "full_context": {
+          "correct": 179,
+          "tie": 2,
+          "incorrect": 19,
+          "half_tie_pct": 90.0
+        }
+      },
+      "candidate_boxes_changed": 253,
+      "candidate_pairs": 400
+    },
+    "parsed": {
+      "n": 141,
+      "methods": {
+        "pixel": {
+          "correct": 131,
+          "tie": 0,
+          "incorrect": 10,
+          "half_tie_pct": 92.90780141843972
+        },
+        "noun": {
+          "correct": 127,
+          "tie": 0,
+          "incorrect": 14,
+          "half_tie_pct": 90.0709219858156
+        },
+        "outside": {
+          "correct": 128,
+          "tie": 0,
+          "incorrect": 13,
+          "half_tie_pct": 90.78014184397163
+        },
+        "center": {
+          "correct": 129,
+          "tie": 0,
+          "incorrect": 12,
+          "half_tie_pct": 91.48936170212765
+        },
+        "rotated": {
+          "correct": 127,
+          "tie": 0,
+          "incorrect": 14,
+          "half_tie_pct": 90.0709219858156
+        },
+        "full_context": {
+          "correct": 129,
+          "tie": 0,
+          "incorrect": 12,
+          "half_tie_pct": 91.48936170212765
+        }
+      },
+      "candidate_boxes_changed": 253,
+      "candidate_pairs": 282
+    },
+    "unparsed": {
+      "n": 59,
+      "methods": {
+        "pixel": {
+          "correct": 50,
+          "tie": 2,
+          "incorrect": 7,
+          "half_tie_pct": 86.4406779661017
+        },
+        "noun": {
+          "correct": 50,
+          "tie": 2,
+          "incorrect": 7,
+          "half_tie_pct": 86.4406779661017
+        },
+        "outside": {
+          "correct": 50,
+          "tie": 2,
+          "incorrect": 7,
+          "half_tie_pct": 86.4406779661017
+        },
+        "center": {
+          "correct": 50,
+          "tie": 2,
+          "incorrect": 7,
+          "half_tie_pct": 86.4406779661017
+        },
+        "rotated": {
+          "correct": 50,
+          "tie": 2,
+          "incorrect": 7,
+          "half_tie_pct": 86.4406779661017
+        },
+        "full_context": {
+          "correct": 50,
+          "tie": 2,
+          "incorrect": 7,
+          "half_tie_pct": 86.4406779661017
+        }
+      },
+      "candidate_boxes_changed": 0,
+      "candidate_pairs": 118
+    },
+    "remove": {
+      "n": 8,
+      "methods": {
+        "pixel": {
+          "correct": 8,
+          "tie": 0,
+          "incorrect": 0,
+          "half_tie_pct": 100.0
+        },
+        "noun": {
+          "correct": 7,
+          "tie": 0,
+          "incorrect": 1,
+          "half_tie_pct": 87.5
+        },
+        "outside": {
+          "correct": 7,
+          "tie": 0,
+          "incorrect": 1,
+          "half_tie_pct": 87.5
+        },
+        "center": {
+          "correct": 7,
+          "tie": 0,
+          "incorrect": 1,
+          "half_tie_pct": 87.5
+        },
+        "rotated": {
+          "correct": 7,
+          "tie": 0,
+          "incorrect": 1,
+          "half_tie_pct": 87.5
+        },
+        "full_context": {
+          "correct": 7,
+          "tie": 0,
+          "incorrect": 1,
+          "half_tie_pct": 87.5
+        }
+      },
+      "candidate_boxes_changed": 15,
+      "candidate_pairs": 16
+    },
+    "replace": {
+      "n": 133,
+      "methods": {
+        "pixel": {
+          "correct": 123,
+          "tie": 0,
+          "incorrect": 10,
+          "half_tie_pct": 92.4812030075188
+        },
+        "noun": {
+          "correct": 120,
+          "tie": 0,
+          "incorrect": 13,
+          "half_tie_pct": 90.22556390977444
+        },
+        "outside": {
+          "correct": 121,
+          "tie": 0,
+          "incorrect": 12,
+          "half_tie_pct": 90.97744360902256
+        },
+        "center": {
+          "correct": 122,
+          "tie": 0,
+          "incorrect": 11,
+          "half_tie_pct": 91.72932330827066
+        },
+        "rotated": {
+          "correct": 120,
+          "tie": 0,
+          "incorrect": 13,
+          "half_tie_pct": 90.22556390977444
+        },
+        "full_context": {
+          "correct": 122,
+          "tie": 0,
+          "incorrect": 11,
+          "half_tie_pct": 91.72932330827066
+        }
+      },
+      "candidate_boxes_changed": 238,
+      "candidate_pairs": 266
+    }
+  },
+  "comparisons": {
+    "noun_vs_pixel": {
+      "gains": 1,
+      "losses": 5,
+      "paired": {
+        "difference_percentage_points": -2.0,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          -4.5,
+          0.0
+        ],
+        "clusters": 200,
+        "replicates": 10000,
+        "warning": null
+      },
+      "gained_ids": [
+        190
+      ],
+      "lost_ids": [
+        11,
+        40,
+        50,
+        195,
+        196
+      ]
+    },
+    "outside_vs_noun": {
+      "gains": 1,
+      "losses": 0,
+      "paired": {
+        "difference_percentage_points": 0.5,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          0.0,
+          1.5
+        ],
+        "clusters": 200,
+        "replicates": 10000,
+        "warning": null
+      },
+      "gained_ids": [
+        196
+      ],
+      "lost_ids": []
+    },
+    "outside_vs_pixel": {
+      "gains": 1,
+      "losses": 4,
+      "paired": {
+        "difference_percentage_points": -1.5,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          -4.0,
+          0.5
+        ],
+        "clusters": 200,
+        "replicates": 10000,
+        "warning": null
+      },
+      "gained_ids": [
+        190
+      ],
+      "lost_ids": [
+        11,
+        40,
+        50,
+        195
+      ]
+    },
+    "noun_vs_center": {
+      "gains": 0,
+      "losses": 2,
+      "paired": {
+        "difference_percentage_points": -1.0,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          -2.5,
+          0.0
+        ],
+        "clusters": 200,
+        "replicates": 10000,
+        "warning": null
+      },
+      "gained_ids": [],
+      "lost_ids": [
+        50,
+        195
+      ]
+    },
+    "noun_vs_rotated": {
+      "gains": 0,
+      "losses": 0,
+      "paired": {
+        "difference_percentage_points": 0.0,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          0.0,
+          0.0
+        ],
+        "clusters": 200,
+        "replicates": 10000,
+        "warning": null
+      },
+      "gained_ids": [],
+      "lost_ids": []
+    },
+    "outside_vs_full_context": {
+      "gains": 0,
+      "losses": 1,
+      "paired": {
+        "difference_percentage_points": -0.5,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          -1.5,
+          0.0
+        ],
+        "clusters": 200,
+        "replicates": 10000,
+        "warning": null
+      },
+      "gained_ids": [],
+      "lost_ids": [
+        40
+      ]
+    },
+    "full_context_vs_noun": {
+      "gains": 2,
+      "losses": 0,
+      "paired": {
+        "difference_percentage_points": 1.0,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          0.0,
+          2.5
+        ],
+        "clusters": 200,
+        "replicates": 10000,
+        "warning": null
+      },
+      "gained_ids": [
+        40,
+        196
+      ],
+      "lost_ids": []
+    }
+  },
+  "previous_calibrated_predictions_matched": true
+}

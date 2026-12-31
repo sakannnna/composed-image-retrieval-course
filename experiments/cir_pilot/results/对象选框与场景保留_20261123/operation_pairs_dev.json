@@ -1,0 +1,216 @@
+{
+  "status": "Exploratory slice after scoring. Match exact reference and parsed new-object phrase, different official targets, both targets already in both original top tens. Repeated images and instructions are permitted; counts describe query pairs.",
+  "n_pairs": 8,
+  "n_references": 2,
+  "n_families": 2,
+  "n_image_triplets": 4,
+  "methods": {
+    "pixel": {
+      "both_strictly_correct": 1,
+      "only_add_correct": 1,
+      "only_replace_correct": 4,
+      "neither_correct": 2,
+      "any_tie": 0
+    },
+    "noun": {
+      "both_strictly_correct": 1,
+      "only_add_correct": 1,
+      "only_replace_correct": 4,
+      "neither_correct": 2,
+      "any_tie": 0
+    },
+    "outside": {
+      "both_strictly_correct": 1,
+      "only_add_correct": 3,
+      "only_replace_correct": 4,
+      "neither_correct": 0,
+      "any_tie": 0
+    }
+  },
+  "pairs": [
+    {
+      "reference": "4471217462_08a17391f1_o.jpg",
+      "family": "4471217462_08a17391f1_o",
+      "new_prompt": "a photo of sink",
+      "add_id": 1036,
+      "replace_id": 128,
+      "target_add": "4471217462_08a17391f1_o_edit_6.jpg",
+      "target_replace": "4471217462_08a17391f1_o_edit_5.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          -0.0008212028920944192,
+          -1.3253248963824364
+        ],
+        "noun": [
+          -0.0008212028920944192,
+          -1.3253248963824364
+        ],
+        "outside": [
+          0.0015327037393753074,
+          -1.3276788030139062
+        ]
+      }
+    },
+    {
+      "reference": "4471217462_08a17391f1_o.jpg",
+      "family": "4471217462_08a17391f1_o",
+      "new_prompt": "a photo of sink",
+      "add_id": 1036,
+      "replace_id": 204,
+      "target_add": "4471217462_08a17391f1_o_edit_6.jpg",
+      "target_replace": "4471217462_08a17391f1_o_edit_4.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          1.1354804825024662,
+          -0.15804378656729146
+        ],
+        "noun": [
+          0.9688448433188688,
+          -0.023405515561281565
+        ],
+        "outside": [
+          1.0363693956641447,
+          -0.058285557637392404
+        ]
+      }
+    },
+    {
+      "reference": "4471217462_08a17391f1_o.jpg",
+      "family": "4471217462_08a17391f1_o",
+      "new_prompt": "a photo of sink",
+      "add_id": 1036,
+      "replace_id": 830,
+      "target_add": "4471217462_08a17391f1_o_edit_6.jpg",
+      "target_replace": "4471217462_08a17391f1_o_edit_4.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          1.1354804825024662,
+          0.44831067916666845
+        ],
+        "noun": [
+          0.9688448433188688,
+          0.5547695931750503
+        ],
+        "outside": [
+          1.0363693956641447,
+          0.44866092770874166
+        ]
+      }
+    },
+    {
+      "reference": "4471217462_08a17391f1_o.jpg",
+      "family": "4471217462_08a17391f1_o",
+      "new_prompt": "a photo of sink",
+      "add_id": 1036,
+      "replace_id": 1764,
+      "target_add": "4471217462_08a17391f1_o_edit_6.jpg",
+      "target_replace": "4471217462_08a17391f1_o_edit_5.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          -0.0008212028920944192,
+          -0.34055736144292137
+        ],
+        "noun": [
+          -0.0008212028920944192,
+          -0.34055736144292137
+        ],
+        "outside": [
+          0.0015327037393753074,
+          -0.3429112680743911
+        ]
+      }
+    },
+    {
+      "reference": "5497433341_8320f65620_o.jpg",
+      "family": "5497433341_8320f65620_o",
+      "new_prompt": "a photo of refrigerator",
+      "add_id": 367,
+      "replace_id": 908,
+      "target_add": "5497433341_8320f65620_o_edit_6.jpg",
+      "target_replace": "5497433341_8320f65620_o_edit_4.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          -4.965031652118258,
+          2.3231895996160783
+        ],
+        "noun": [
+          -4.965031652118258,
+          2.3231895996160783
+        ],
+        "outside": [
+          -4.973034052516512,
+          2.3311920000143327
+        ]
+      }
+    },
+    {
+      "reference": "5497433341_8320f65620_o.jpg",
+      "family": "5497433341_8320f65620_o",
+      "new_prompt": "a photo of refrigerator",
+      "add_id": 367,
+      "replace_id": 964,
+      "target_add": "5497433341_8320f65620_o_edit_6.jpg",
+      "target_replace": "5497433341_8320f65620_o_edit_5.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          -1.6122852863819064,
+          0.985272824583327
+        ],
+        "noun": [
+          -1.6122852863819064,
+          0.985272824583327
+        ],
+        "outside": [
+          -1.5146125854999486,
+          0.887600123701369
+        ]
+      }
+    },
+    {
+      "reference": "5497433341_8320f65620_o.jpg",
+      "family": "5497433341_8320f65620_o",
+      "new_prompt": "a photo of refrigerator",
+      "add_id": 367,
+      "replace_id": 1065,
+      "target_add": "5497433341_8320f65620_o_edit_6.jpg",
+      "target_replace": "5497433341_8320f65620_o_edit_4.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          -4.965031652118258,
+          3.701692354039902
+        ],
+        "noun": [
+          -4.965031652118258,
+          3.701692354039902
+        ],
+        "outside": [
+          -4.973034052516512,
+          3.709694754438156
+        ]
+      }
+    },
+    {
+      "reference": "5497433341_8320f65620_o.jpg",
+      "family": "5497433341_8320f65620_o",
+      "new_prompt": "a photo of refrigerator",
+      "add_id": 367,
+      "replace_id": 1387,
+      "target_add": "5497433341_8320f65620_o_edit_6.jpg",
+      "target_replace": "5497433341_8320f65620_o_edit_5.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          -1.6122852863819064,
+          1.324689182581686
+        ],
+        "noun": [
+          -1.6122852863819064,
+          1.324689182581686
+        ],
+        "outside": [
+          -1.5146125854999486,
+          1.227016481699728
+        ]
+      }
+    }
+  ]
+}

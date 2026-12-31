@@ -1,0 +1,203 @@
+[
+  {
+    "qid": 32,
+    "family": "4674549826_7f88c417d6_o",
+    "kind": "loss",
+    "instruction": "Reassign the person that is slower than the other one to a car",
+    "reference": "4674549826_7f88c417d6_o.jpg",
+    "ground_truth": "4674549826_7f88c417d6_o_edit_5.jpg",
+    "prior_top": "4674549826_7f88c417d6_o_edit_5.jpg",
+    "new_top": "4674549826_7f88c417d6_o_edit_6.jpg",
+    "prior_rank": 1,
+    "new_rank": 2,
+    "side": null,
+    "boxes": null,
+    "old": "a photo of person",
+    "new": "a photo of car",
+    "composition_type": "spatial_reasoning",
+    "ranks": {
+      "strong": 1,
+      "global": 2,
+      "halves": 2,
+      "anchored": 2,
+      "named_only": 1,
+      "wrong_side": 2
+    }
+  },
+  {
+    "qid": 183,
+    "family": "318026910_159a1e30f0_o",
+    "kind": "both_wrong",
+    "instruction": "Make the animal that is positioned closer to the camera into a horse",
+    "reference": "318026910_159a1e30f0_o.jpg",
+    "ground_truth": "318026910_159a1e30f0_o_edit_4.jpg",
+    "prior_top": "318026910_159a1e30f0_o_edit_5.jpg",
+    "new_top": "4042032869_ed5a00beac_o_edit_5.jpg",
+    "prior_rank": 3,
+    "new_rank": 3,
+    "side": null,
+    "boxes": null,
+    "old": "a photo of animal",
+    "new": "a photo of horse",
+    "composition_type": "spatial_reasoning",
+    "ranks": {
+      "strong": 3,
+      "global": 3,
+      "halves": 3,
+      "anchored": 3,
+      "named_only": 3,
+      "wrong_side": 3
+    }
+  },
+  {
+    "qid": 854,
+    "family": "2326777711_5ae80e2eb4_o",
+    "kind": "both_wrong",
+    "instruction": "Modify a faster ship that is ahead of other ship into a helicopter",
+    "reference": "2326777711_5ae80e2eb4_o.jpg",
+    "ground_truth": "2326777711_5ae80e2eb4_o_edit_4.jpg",
+    "prior_top": "2326777711_5ae80e2eb4_o_edit_6.jpg",
+    "new_top": "2326777711_5ae80e2eb4_o_edit_5.jpg",
+    "prior_rank": 3,
+    "new_rank": 3,
+    "side": null,
+    "boxes": null,
+    "old": "a photo of faster ship",
+    "new": "a photo of helicopter",
+    "composition_type": "spatial_reasoning",
+    "ranks": {
+      "strong": 3,
+      "global": 3,
+      "halves": 3,
+      "anchored": 3,
+      "named_only": 3,
+      "wrong_side": 3
+    }
+  },
+  {
+    "qid": 1114,
+    "family": "5433834620_0517efc08c_o",
+    "kind": "both_wrong",
+    "instruction": "Swap the bigger ship for a brand new one",
+    "reference": "5433834620_0517efc08c_o.jpg",
+    "ground_truth": "5433834620_0517efc08c_o_edit_4.jpg",
+    "prior_top": "5433834620_0517efc08c_o_edit_5.jpg",
+    "new_top": "5433834620_0517efc08c_o_edit_1.jpg",
+    "prior_rank": 6,
+    "new_rank": 6,
+    "side": null,
+    "boxes": null,
+    "old": "a photo of ship",
+    "new": "a photo of brand new object",
+    "composition_type": "size",
+    "ranks": {
+      "strong": 6,
+      "global": 6,
+      "halves": 6,
+      "anchored": 6,
+      "named_only": 6,
+      "wrong_side": 6
+    }
+  },
+  {
+    "qid": 1285,
+    "family": "107705750_4447689a3a_o",
+    "kind": "gain",
+    "instruction": "Replace the stringed musical instrument with a hollow body and a neck with a backpack",
+    "reference": "107705750_4447689a3a_o.jpg",
+    "ground_truth": "107705750_4447689a3a_o_edit_4.jpg",
+    "prior_top": "107705750_4447689a3a_o_edit_5.jpg",
+    "new_top": "107705750_4447689a3a_o_edit_4.jpg",
+    "prior_rank": 2,
+    "new_rank": 1,
+    "side": null,
+    "boxes": null,
+    "old": "a photo of stringed musical instrument with hollow body and neck",
+    "new": "a photo of backpack",
+    "composition_type": "object_reasoning",
+    "ranks": {
+      "strong": 2,
+      "global": 1,
+      "halves": 1,
+      "anchored": 1,
+      "named_only": 2,
+      "wrong_side": 1
+    }
+  },
+  {
+    "qid": 1710,
+    "family": "3564158884_899c5676e2_o",
+    "kind": "gain",
+    "instruction": "Alternate the right giraffe with a monkey",
+    "reference": "3564158884_899c5676e2_o.jpg",
+    "ground_truth": "3564158884_899c5676e2_o_edit_5.jpg",
+    "prior_top": "3564158884_899c5676e2_o_edit_6.jpg",
+    "new_top": "3564158884_899c5676e2_o_edit_5.jpg",
+    "prior_rank": 2,
+    "new_rank": 1,
+    "side": "right",
+    "boxes": [
+      [
+        0.416,
+        0.52,
+        0.896,
+        1.0
+      ],
+      [
+        0.0,
+        0.52,
+        0.48,
+        1.0
+      ]
+    ],
+    "old": "a photo of giraffe",
+    "new": "a photo of monkey",
+    "composition_type": "left_right",
+    "ranks": {
+      "strong": 2,
+      "global": 2,
+      "halves": 1,
+      "anchored": 1,
+      "named_only": 1,
+      "wrong_side": 2
+    }
+  },
+  {
+    "qid": 1877,
+    "family": "3558172108_7642b70c9d_o",
+    "kind": "gain",
+    "instruction": "Interchange a right panda scuplture with a human scuplture",
+    "reference": "3558172108_7642b70c9d_o.jpg",
+    "ground_truth": "3558172108_7642b70c9d_o_edit_5.jpg",
+    "prior_top": "3558172108_7642b70c9d_o_edit_6.jpg",
+    "new_top": "3558172108_7642b70c9d_o_edit_5.jpg",
+    "prior_rank": 2,
+    "new_rank": 1,
+    "side": "right",
+    "boxes": [
+      [
+        0.576,
+        0.144,
+        0.856,
+        0.424
+      ],
+      [
+        0.144,
+        0.144,
+        0.424,
+        0.424
+      ]
+    ],
+    "old": "a photo of panda scuplture",
+    "new": "a photo of human scuplture",
+    "composition_type": "left_right",
+    "ranks": {
+      "strong": 2,
+      "global": 2,
+      "halves": 2,
+      "anchored": 1,
+      "named_only": 1,
+      "wrong_side": 2
+    }
+  }
+]

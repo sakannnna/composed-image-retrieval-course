@@ -1,0 +1,7631 @@
+{
+  "rows": [
+    {
+      "qid": 1,
+      "instruction": "Change the bunches of parsley to bunches of cilantro.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\001\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\001\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\001\\b.png"
+      ],
+      "old": "a photo of bunches of parsley",
+      "new": "a photo of bunches of cilantro",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 2,
+      "instruction": "Change the color of the jay from red to blue.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\002\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\002\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\002\\b.png"
+      ],
+      "old": "a photo of jay from red",
+      "new": "a photo of blue",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 3,
+      "instruction": "Remove the cake entirely and replace it with a series of large, flat rocks arranged in a stair-like formation, still outdoors, with the human figures now sitting on the rocks.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\003\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\003\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\003\\b.png"
+      ],
+      "old": "a photo of cake entirely and replace it with series of large",
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 4,
+      "instruction": "Replace the vintage car with an army tank.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\004\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\004\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\004\\b.png"
+      ],
+      "old": "a photo of vintage car",
+      "new": "a photo of army tank",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 5,
+      "instruction": "Change the color of the limousine from white to black.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\005\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\005\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\005\\b.png"
+      ],
+      "old": "a photo of limousine from white",
+      "new": "a photo of black",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 6,
+      "instruction": "Change the color of the models dress from pink to blue.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\006\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\006\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\006\\b.png"
+      ],
+      "old": "a photo of models dress from pink",
+      "new": "a photo of blue",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 7,
+      "instruction": "Change the scene to a grassy field.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\007\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\007\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\007\\b.png"
+      ],
+      "old": "a photo of scene",
+      "new": "a photo of grassy field",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 8,
+      "instruction": "Change the color of the beverage to pink.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\008\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\008\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\008\\b.png"
+      ],
+      "old": "a photo of beverage",
+      "new": "a photo of pink beverage",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 9,
+      "instruction": "Change the color of the stove from white to red.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\009\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\009\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\009\\b.png"
+      ],
+      "old": "a photo of stove from white",
+      "new": "a photo of red",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 10,
+      "instruction": "Change the outdoor parking spot to an indoor garage.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\010\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\010\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\010\\b.png"
+      ],
+      "old": "a photo of outdoor parking spot",
+      "new": "a photo of indoor garage",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 11,
+      "instruction": "Remove the butterfly from the image and replace it with a centipede.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\011\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\011\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\011\\b.png"
+      ],
+      "old": "a photo of butterfly from image and replace it with centipede",
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 12,
+      "instruction": "Change the womans clothing to a black shirt.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\012\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\012\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\012\\b.png"
+      ],
+      "old": "a photo of womans clothing",
+      "new": "a photo of black shirt",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 13,
+      "instruction": "Edit the image to change the metallic face into a skull made of transparent material, while maintaining the human skeleton face shape.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\013\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\013\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\013\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 14,
+      "instruction": "Change the guys clothes to casual attire.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\014\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\014\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\014\\b.png"
+      ],
+      "old": "a photo of guys clothes",
+      "new": "a photo of casual attire",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 15,
+      "instruction": "Replace the roast chicken with a vegetable stir-fry.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\015\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\015\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\015\\b.png"
+      ],
+      "old": "a photo of roast chicken",
+      "new": "a photo of vegetable stir fry",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 16,
+      "instruction": "Change the color of the robes from purple and red to blue and green.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\016\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\016\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\016\\b.png"
+      ],
+      "old": "a photo of robes from purple and red",
+      "new": "a photo of blue and green",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 17,
+      "instruction": "Replace the bowling ball with a soccer ball.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\017\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\017\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\017\\b.png"
+      ],
+      "old": "a photo of bowling ball",
+      "new": "a photo of soccer ball",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 18,
+      "instruction": "Change the setting from dessert to grass and bushes environment.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\018\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\018\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\018\\b.png"
+      ],
+      "old": "a photo of setting from dessert",
+      "new": "a photo of grass and bushes environment",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 19,
+      "instruction": "Change the color of the moth from white to black.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\019\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\019\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\019\\b.png"
+      ],
+      "old": "a photo of moth from white",
+      "new": "a photo of black",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 20,
+      "instruction": "Change the grassy lawn to a sandy beach.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\020\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\020\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\020\\b.png"
+      ],
+      "old": "a photo of grassy lawn",
+      "new": "a photo of sandy beach",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 21,
+      "instruction": "Edit the image to change the mans cowboy hat into a hard hat.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\021\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\021\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\021\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 22,
+      "instruction": "Change a girl into a boy.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\022\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\022\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\022\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 23,
+      "instruction": "Change the tool room background to a park setting.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\023\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\023\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\023\\b.png"
+      ],
+      "old": "a photo of tool room background",
+      "new": "a photo of park setting",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 24,
+      "instruction": "Change the type of couch from a tan one to a white wicker couch.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\024\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\024\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\024\\b.png"
+      ],
+      "old": "a photo of type of couch from tan object",
+      "new": "a photo of white wicker couch",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 25,
+      "instruction": "Change the boat to a wooden structure.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\025\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\025\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\025\\b.png"
+      ],
+      "old": "a photo of boat",
+      "new": "a photo of wooden structure",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 26,
+      "instruction": "Remove the oysters from the plates and replace them with a selection of colorful fruits.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\026\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\026\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\026\\b.png"
+      ],
+      "old": "a photo of oysters from plates and replace them with selection of colorful fruits",
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 27,
+      "instruction": "Change the color of the leaf that the caterpillars are crawling on to pink and green.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\027\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\027\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\027\\b.png"
+      ],
+      "old": "a photo of leaf",
+      "new": "a photo of pink and green",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 28,
+      "instruction": "Change the colors of the seahorse to blue.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\028\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\028\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\028\\b.png"
+      ],
+      "old": "a photo of colors of seahorse",
+      "new": "a photo of blue seahorse",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 29,
+      "instruction": "Change the street setting to a park environment.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\029\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\029\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\029\\b.png"
+      ],
+      "old": "a photo of street setting",
+      "new": "a photo of park environment",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 30,
+      "instruction": "Edit the image to replace the rack of clothes with a matching set of shelves containing cloth bins, maintaining a consistent theme.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\030\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\030\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\030\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 31,
+      "instruction": "Change the color of the womans dress from tan to blue.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\031\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\031\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\031\\b.png"
+      ],
+      "old": "a photo of womans dress from tan",
+      "new": "a photo of blue tan",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 32,
+      "instruction": "Change the black cat to a white cat.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\032\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\032\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\032\\b.png"
+      ],
+      "old": "a photo of black cat",
+      "new": "a photo of white cat",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 33,
+      "instruction": "Remove some of the existing blue flowers and replace them with green icing leaves to create a more balanced and natural look.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\033\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\033\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\033\\b.png"
+      ],
+      "old": "a photo of some of existing blue flowers and replace them with green icing leaves to create more balanced and natural look",
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 34,
+      "instruction": "Change the gender of the performers on the ice to create an image of a woman and woman performing a routine.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\034\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\034\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\034\\b.png"
+      ],
+      "old": "a photo of gender of performers",
+      "new": "a photo of create image of woman and woman performing routine",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 35,
+      "instruction": "Edit the image to change the mans surroundings from a walkway to a beach.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\035\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\035\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\035\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 36,
+      "instruction": "Change the color of the jeep from green to red.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\036\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\036\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\036\\b.png"
+      ],
+      "old": "a photo of jeep from green",
+      "new": "a photo of red",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 37,
+      "instruction": "Change the color of the lizard from red to green.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\037\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\037\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\037\\b.png"
+      ],
+      "old": "a photo of lizard from red",
+      "new": "a photo of green",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 38,
+      "instruction": "Edit the image to change the color of the bowls from copper to silver.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\038\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\038\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\038\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 39,
+      "instruction": "Edit the image to change the mans outfit to a doctors coat and stethoscope, with medical equipment in the background.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\039\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\039\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\039\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 40,
+      "instruction": "Change the man and womans attire from wedding attire to casual clothes.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\040\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\040\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\040\\b.png"
+      ],
+      "old": "a photo of man and womans attire from wedding attire",
+      "new": "a photo of casual clothes",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 41,
+      "instruction": "Edit the image to change the color of the mans fedora and suit to red.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\041\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\041\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\041\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 42,
+      "instruction": "Change the pattern of the womans shirt from solid to striped.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\042\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\042\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\042\\b.png"
+      ],
+      "old": "a photo of pattern of womans shirt from solid",
+      "new": "a photo of striped",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 43,
+      "instruction": "Change the color and style of the brides outfit to match the grooms traditional attire.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\043\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\043\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\043\\b.png"
+      ],
+      "old": "a photo of color and style of brides outfit",
+      "new": "a photo of match grooms traditional attire",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 44,
+      "instruction": "Change the girl to a toddler.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\044\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\044\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\044\\b.png"
+      ],
+      "old": "a photo of girl",
+      "new": "a photo of toddler",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 45,
+      "instruction": "Edit the image to change the sand turtle into a sand sculpture of a different animal, such as a sand crab.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\045\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\045\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\045\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 46,
+      "instruction": "Remove the helmet and replace the bike shirt and shorts with regular clothing.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\046\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\046\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\046\\b.png"
+      ],
+      "old": "a photo of helmet and replace bike shirt and shorts with regular clothing",
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 47,
+      "instruction": "Change the girls footwear from sneakers to sandals.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\047\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\047\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\047\\b.png"
+      ],
+      "old": "a photo of girls footwear from sneakers",
+      "new": "a photo of sandals",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 48,
+      "instruction": "Change the dog's color from black to brown, and adjust the room's color to better match the dog's color.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\048\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\048\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\048\\b.png"
+      ],
+      "old": "a photo of dog s color from black to brown",
+      "new": "a photo of better match dog s color",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 49,
+      "instruction": "Change the setting of the image from snowy landscape to rock.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\049\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\049\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\049\\b.png"
+      ],
+      "old": "a photo of setting of image from snowy landscape",
+      "new": "a photo of rock",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 50,
+      "instruction": "Change the basketball to a soccer ball.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\050\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\050\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\050\\b.png"
+      ],
+      "old": "a photo of basketball",
+      "new": "a photo of soccer ball",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 51,
+      "instruction": "Change the blow up water float into a small rowboat.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\051\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\051\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\051\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 52,
+      "instruction": "Edit the image to change the floor from wooden to a polished marble.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\052\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\052\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\052\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 53,
+      "instruction": "Change the white flowers to red roses.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\053\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\053\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\053\\b.png"
+      ],
+      "old": "a photo of white flowers",
+      "new": "a photo of red roses",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 54,
+      "instruction": "Replace the watermelon juice with pineapple juice.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\054\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\054\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\054\\b.png"
+      ],
+      "old": "a photo of watermelon juice",
+      "new": "a photo of pineapple juice",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 55,
+      "instruction": "Change the lion into a tiger.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\055\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\055\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\055\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 56,
+      "instruction": "Change the color of mans jacket to orange.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\056\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\056\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\056\\b.png"
+      ],
+      "old": "a photo of mans jacket",
+      "new": "a photo of orange jacket",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 57,
+      "instruction": "Change the color of the flowers surrounding the SUV to red.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\057\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\057\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\057\\b.png"
+      ],
+      "old": "a photo of flowers surrounding suv",
+      "new": "a photo of red suv",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 58,
+      "instruction": "Change the woman to a man.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\058\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\058\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\058\\b.png"
+      ],
+      "old": "a photo of woman",
+      "new": "a photo of man",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 59,
+      "instruction": "Replace the second sheep with a goat.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\059\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\059\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\059\\b.png"
+      ],
+      "old": "a photo of second sheep",
+      "new": "a photo of goat",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 60,
+      "instruction": "Change the color of the parrot to blue.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\060\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\060\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\060\\b.png"
+      ],
+      "old": "a photo of parrot",
+      "new": "a photo of blue parrot",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 61,
+      "instruction": "Change the color of the ladybug from black and red to yellow and black.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\061\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\061\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\061\\b.png"
+      ],
+      "old": "a photo of ladybug from black and red",
+      "new": "a photo of yellow and black",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 62,
+      "instruction": "Change the color of the balloons from purple and pink to blue and green.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\062\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\062\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\062\\b.png"
+      ],
+      "old": "a photo of balloons from purple and pink",
+      "new": "a photo of blue and green",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 63,
+      "instruction": "Edit the image to change the color of the ceiling to blue.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\063\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\063\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\063\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 64,
+      "instruction": "Change the surface of the street to a dirt trail.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\064\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\064\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\064\\b.png"
+      ],
+      "old": "a photo of surface of street",
+      "new": "a photo of dirt trail",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 65,
+      "instruction": "Edit the image to replace the flower candies with different candies that complement the chocolate theme, such as chocolate chips.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\065\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\065\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\065\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 66,
+      "instruction": "Change the image to show a large white rabbit instead of a small brown hamster.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\066\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\066\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\066\\b.png"
+      ],
+      "old": null,
+      "new": "a photo of show large white rabbit instead of small brown hamster",
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 67,
+      "instruction": "Change the object that the man is riding from a bicycle to a skateboard.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\067\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\067\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\067\\b.png"
+      ],
+      "old": null,
+      "new": "a photo of skateboard",
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 68,
+      "instruction": "Change the mans relaxation location from a hammock to a jacuzzi.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\068\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\068\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\068\\b.png"
+      ],
+      "old": "a photo of mans relaxation location from hammock",
+      "new": "a photo of jacuzzi",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 69,
+      "instruction": "Change the color of the womans dress from mint to lavender.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\069\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\069\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\069\\b.png"
+      ],
+      "old": "a photo of womans dress from mint",
+      "new": "a photo of lavender",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 70,
+      "instruction": "Modify the image to replace the dog with a different animal, such as a cat.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\070\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\070\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\070\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 71,
+      "instruction": "Change the object near the koala from a tree to a pole.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\071\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\071\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\071\\b.png"
+      ],
+      "old": "a photo of object near koala from tree",
+      "new": "a photo of pole",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 72,
+      "instruction": "Replace the didgeridoo with a saxophone.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\072\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\072\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\072\\b.png"
+      ],
+      "old": "a photo of didgeridoo",
+      "new": "a photo of saxophone",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 73,
+      "instruction": "Replace the statue of a giraffe with a statue of a hippo.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\073\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\073\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\073\\b.png"
+      ],
+      "old": "a photo of statue of giraffe",
+      "new": "a photo of statue of hippo",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 74,
+      "instruction": "Change the group of young men into a group of young women.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\074\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\074\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\074\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 75,
+      "instruction": "Change the color of the carriage from white to black.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\075\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\075\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\075\\b.png"
+      ],
+      "old": "a photo of carriage from white",
+      "new": "a photo of black",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 76,
+      "instruction": "Change the setting of the image to a racing track.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\076\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\076\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\076\\b.png"
+      ],
+      "old": "a photo of setting of image",
+      "new": "a photo of racing track",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 77,
+      "instruction": "Change the womans surroundings to a traditional library setting.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\077\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\077\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\077\\b.png"
+      ],
+      "old": "a photo of womans surroundings",
+      "new": "a photo of traditional library setting",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 78,
+      "instruction": "Change the eagle to a falcon.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\078\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\078\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\078\\b.png"
+      ],
+      "old": "a photo of eagle",
+      "new": "a photo of falcon",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 79,
+      "instruction": "Change the setting of the man from sitting in a rickshaw to sitting on a park bench.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\079\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\079\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\079\\b.png"
+      ],
+      "old": "a photo of setting of man from sitting in rickshaw",
+      "new": "a photo of sitting on park bench",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 80,
+      "instruction": "Change the color of the flower in the bottom left corner of the image to red.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\080\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\080\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\080\\b.png"
+      ],
+      "old": "a photo of flower",
+      "new": "a photo of red flower",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 81,
+      "instruction": "Change the location of the printer from table to the floor.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\081\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\081\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\081\\b.png"
+      ],
+      "old": "a photo of location of printer from table",
+      "new": "a photo of floor",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 82,
+      "instruction": "Change the type of flooring to a grass surface.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\082\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\082\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\082\\b.png"
+      ],
+      "old": "a photo of type of flooring",
+      "new": "a photo of grass surface",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 83,
+      "instruction": "Change the color of the wall from yellow to blue.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\083\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\083\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\083\\b.png"
+      ],
+      "old": "a photo of wall from yellow",
+      "new": "a photo of blue",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 84,
+      "instruction": "Edit the image to change the costumes color scheme.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\084\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\084\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\084\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 85,
+      "instruction": "Change the artichoke to a purple eggplant.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\085\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\085\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\085\\b.png"
+      ],
+      "old": "a photo of artichoke",
+      "new": "a photo of purple eggplant",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 86,
+      "instruction": "Change the scene to a tower light house beside a sandy beach.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\086\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\086\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\086\\b.png"
+      ],
+      "old": "a photo of scene",
+      "new": "a photo of tower light house beside sandy beach",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 87,
+      "instruction": "Change the color of the pot from blue to green.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\087\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\087\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\087\\b.png"
+      ],
+      "old": "a photo of pot from blue",
+      "new": "a photo of green",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 88,
+      "instruction": "Change the color of the limousine to black.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\088\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\088\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\088\\b.png"
+      ],
+      "old": "a photo of limousine",
+      "new": "a photo of black limousine",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 89,
+      "instruction": "Change the color of the house from white to blue.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\089\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\089\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\089\\b.png"
+      ],
+      "old": "a photo of house from white",
+      "new": "a photo of blue",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 90,
+      "instruction": "Change the color of the car from red to green.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\090\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\090\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\090\\b.png"
+      ],
+      "old": "a photo of car from red",
+      "new": "a photo of green",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 91,
+      "instruction": "Replace the brick wall with a mental wall.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\091\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\091\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\091\\b.png"
+      ],
+      "old": "a photo of brick wall",
+      "new": "a photo of mental wall",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 92,
+      "instruction": "Change the scene to take place in a garden with the man and woman sitting on a bench, while softly illuminated by twinkling string lights strung between trees.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\092\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\092\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\092\\b.png"
+      ],
+      "old": "a photo of scene",
+      "new": "a photo of take place in garden with man and woman sitting on bench",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 93,
+      "instruction": "Change the color of the tree leaves to red.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\093\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\093\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\093\\b.png"
+      ],
+      "old": "a photo of tree leaves",
+      "new": "a photo of red leaves",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 94,
+      "instruction": "Change the material of the bag from leather to denim.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\094\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\094\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\094\\b.png"
+      ],
+      "old": "a photo of material of bag from leather",
+      "new": "a photo of denim",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 95,
+      "instruction": "Change the womans hair color to blonde.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\095\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\095\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\095\\b.png"
+      ],
+      "old": "a photo of womans hair color",
+      "new": "a photo of blonde",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 96,
+      "instruction": "Change the color of the meat from red to green.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\096\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\096\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\096\\b.png"
+      ],
+      "old": "a photo of meat from red",
+      "new": "a photo of green",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 97,
+      "instruction": "Change the color of the SUV to red and replace the building with a park.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\097\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\097\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\097\\b.png"
+      ],
+      "old": "a photo of suv",
+      "new": "a photo of red and replace building with park",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 98,
+      "instruction": "Modify the image so that the bee is now sitting on a purple flower instead of a red one.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\098\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\098\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\098\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 99,
+      "instruction": "Change the drink from coffee to juice.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\099\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\099\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\099\\b.png"
+      ],
+      "old": "a photo of drink from coffee",
+      "new": "a photo of juice",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 100,
+      "instruction": "Change the bird into a reptile.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\100\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\100\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\100\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 101,
+      "instruction": "Change the color of the lilies from pink to blue.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\101\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\101\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\101\\b.png"
+      ],
+      "old": "a photo of lilies from pink",
+      "new": "a photo of blue",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 102,
+      "instruction": "Change the models outfit to a red dress and swap high heels with comfortable sneakers.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\102\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\102\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\102\\b.png"
+      ],
+      "old": "a photo of models outfit",
+      "new": "a photo of red dress and swap high heels with comfortable sneakers",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 103,
+      "instruction": "Change the color of the tree leaves to green.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\103\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\103\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\103\\b.png"
+      ],
+      "old": "a photo of tree leaves",
+      "new": "a photo of green leaves",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 104,
+      "instruction": "Change the mans pose to be leaning against the car with his hands still in his pockets.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\104\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\104\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\104\\b.png"
+      ],
+      "old": "a photo of mans pose",
+      "new": "a photo of be leaning against car with his hands still in his pockets",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 105,
+      "instruction": "Change the corner of the room to a professional music studio setting.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\105\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\105\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\105\\b.png"
+      ],
+      "old": "a photo of corner of room",
+      "new": "a photo of professional music studio setting",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 106,
+      "instruction": "Change the color of the jellyfish to pink.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\106\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\106\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\106\\b.png"
+      ],
+      "old": "a photo of jellyfish",
+      "new": "a photo of pink jellyfish",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 107,
+      "instruction": "Change the ice cream serving container to a waffle bowl.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\107\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\107\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\107\\b.png"
+      ],
+      "old": "a photo of ice cream serving container",
+      "new": "a photo of waffle bowl",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 108,
+      "instruction": "Change the color of the dress from white and black to red.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\108\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\108\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\108\\b.png"
+      ],
+      "old": "a photo of dress from white and black",
+      "new": "a photo of red",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 109,
+      "instruction": "Edit the image so that the jukebox is replaced with a vintage radio.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\109\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\109\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\109\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 110,
+      "instruction": "Change the boat to a kayak.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\110\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\110\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\110\\b.png"
+      ],
+      "old": "a photo of boat",
+      "new": "a photo of kayak",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 111,
+      "instruction": "Change the animal from a mule to a horse.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\111\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\111\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\111\\b.png"
+      ],
+      "old": "a photo of animal from mule",
+      "new": "a photo of horse",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 112,
+      "instruction": "Change the color of the dragonfly to purple.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\112\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\112\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\112\\b.png"
+      ],
+      "old": "a photo of dragonfly",
+      "new": "a photo of purple dragonfly",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 113,
+      "instruction": "Change the large jeep style limousine into a classic red convertible sports car.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\113\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\113\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\113\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 114,
+      "instruction": "Modify the image to change the floor tiles from tile to hardwood.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\114\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\114\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\114\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 115,
+      "instruction": "Edit the image to replace the metal lamp with a vintage table lamp.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\115\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\115\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\115\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 116,
+      "instruction": "Change the moths habitat from a flower to a fern leaf.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\116\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\116\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\116\\b.png"
+      ],
+      "old": "a photo of moths habitat from flower",
+      "new": "a photo of fern leaf",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 117,
+      "instruction": "Change the color of the candles to match the cake.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\117\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\117\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\117\\b.png"
+      ],
+      "old": "a photo of candles",
+      "new": "a photo of match cake",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 118,
+      "instruction": "Modify the image to show soccer players wearing casual clothes, rather than uniforms.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\118\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\118\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\118\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 119,
+      "instruction": "Change the image to show a leopard instead of a lion.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\119\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\119\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\119\\b.png"
+      ],
+      "old": null,
+      "new": "a photo of show leopard instead of lion",
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 120,
+      "instruction": "Edit the image to change the setting of the piano from a close-up view of the keys to a piano in a concert hall with stage lighting.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\120\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\120\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\120\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 121,
+      "instruction": "Remove the raw meat and replace it with a variety of colorful fruits and vegetables.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\121\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\121\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\121\\b.png"
+      ],
+      "old": "a photo of raw meat and replace it with variety of colorful fruits and vegetables",
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 122,
+      "instruction": "Replace the grapefruit with a sliced watermelon on the plate.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\122\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\122\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\122\\b.png"
+      ],
+      "old": "a photo of grapefruit",
+      "new": "a photo of sliced watermelon",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 123,
+      "instruction": "Remove the hats from the men and have them reaching up to catch the frisbee instead of just standing.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\123\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\123\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\123\\b.png"
+      ],
+      "old": "a photo of hats from men and have them reaching up to catch frisbee instead of just standing",
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 124,
+      "instruction": "Edit the image to change the boys knit cap to a beret.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\124\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\124\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\124\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 125,
+      "instruction": "Change the plain white background for a more interesting setting, such as a rustic wooden table.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\125\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\125\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\125\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 126,
+      "instruction": "Change the flying eagle into a soaring hawk.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\126\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\126\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\126\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 127,
+      "instruction": "Change the animal from a sea otter in a marine environment to a fox in a forest.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\127\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\127\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\127\\b.png"
+      ],
+      "old": "a photo of animal from sea otter in marine environment",
+      "new": "a photo of fox in forest",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 128,
+      "instruction": "Edit the image to change the color of the boys sports uniform.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\128\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\128\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\128\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 129,
+      "instruction": "Edit the image to highlight a different type of impressive tableware, such as a glass or metal bowl, instead of chinaware.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\129\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\129\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\129\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 130,
+      "instruction": "Modify the image to show a stack of croissants instead of pancakes.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\130\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\130\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\130\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 131,
+      "instruction": "Edit the image to replace the Leffe beer with a soft drink, such as Coca-Cola.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\131\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\131\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\131\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 132,
+      "instruction": "Change the setting of the image to a modern, upscale hotel room.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\132\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\132\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\132\\b.png"
+      ],
+      "old": "a photo of setting of image",
+      "new": "a photo of modern",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 133,
+      "instruction": "Change the scene to a group of young women playing musical instruments in a modern music studio.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\133\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\133\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\133\\b.png"
+      ],
+      "old": "a photo of scene",
+      "new": "a photo of group of young women playing musical instruments in modern music studio",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 134,
+      "instruction": "Edit the image to replace the red cherries with blueberries.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\134\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\134\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\134\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 135,
+      "instruction": "Edit the image to change the hat the man is wearing to a New York Yankees hat.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\135\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\135\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\135\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 136,
+      "instruction": "Edit the image to change the helmet held by the bronze person to a sword.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\136\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\136\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\136\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 137,
+      "instruction": "Replace the bottle in the mans hand with a cup of coffee.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\137\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\137\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\137\\b.png"
+      ],
+      "old": "a photo of bottle",
+      "new": "a photo of cup of coffee",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 138,
+      "instruction": "Show a smaller group of women, without helmets, rollerblading in a park instead of skating.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\138\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\138\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\138\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 139,
+      "instruction": "Edit the image to change the setting of the car from a building on display to a scenic outdoor environment.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\139\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\139\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\139\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 140,
+      "instruction": "Change the color of the helicopter from gray to blue.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\140\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\140\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\140\\b.png"
+      ],
+      "old": "a photo of helicopter from gray",
+      "new": "a photo of blue",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 141,
+      "instruction": "Change the yellow tram to a single-decker green bus.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\141\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\141\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\141\\b.png"
+      ],
+      "old": "a photo of yellow tram",
+      "new": "a photo of single decker green bus",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 142,
+      "instruction": "Remove the vehicles from the scene and replace them with large boulders.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\142\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\142\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\142\\b.png"
+      ],
+      "old": "a photo of vehicles from scene and replace them with large boulders",
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 143,
+      "instruction": "Edit the image to show the motorcycle riding on a scenic mountain road instead of a regular road.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\143\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\143\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\143\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 144,
+      "instruction": "Change the colors of the tents from red and white to blue and yellow.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\144\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\144\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\144\\b.png"
+      ],
+      "old": "a photo of colors of tents from red and white",
+      "new": "a photo of blue and yellow",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 145,
+      "instruction": "Change the color of the car that is currently gray to blue.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\145\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\145\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\145\\b.png"
+      ],
+      "old": "a photo of car",
+      "new": "a photo of blue car",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 146,
+      "instruction": "Change the location of the cat to a cozy armchair inside a house.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\146\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\146\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\146\\b.png"
+      ],
+      "old": "a photo of location of cat",
+      "new": "a photo of cozy armchair inside house",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 147,
+      "instruction": "Change the mans outfit to a red shirt and blue jeans.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\147\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\147\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\147\\b.png"
+      ],
+      "old": "a photo of mans outfit",
+      "new": "a photo of red shirt and blue jeans",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 148,
+      "instruction": "Edit the image to replace the seafood with a selection of different types of pastries.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\148\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\148\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\148\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 149,
+      "instruction": "Change the image from color to black and white.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\149\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\149\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\149\\b.png"
+      ],
+      "old": "a photo of image from color",
+      "new": "a photo of black and white",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 150,
+      "instruction": "Change the monkey into a large, colorful parrot.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\150\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\150\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\150\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 151,
+      "instruction": "Modify the image to change the spiders surroundings to a colorful, blooming meadow.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\151\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\151\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\151\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 152,
+      "instruction": "Change the white vehicle to a red fire truck.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\152\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\152\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\152\\b.png"
+      ],
+      "old": "a photo of white vehicle",
+      "new": "a photo of red fire truck",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 153,
+      "instruction": "Replace the garnishes with pumpkins instead of cherries.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\153\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\153\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\153\\b.png"
+      ],
+      "old": "a photo of garnishes",
+      "new": "a photo of pumpkins instead of cherries",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 154,
+      "instruction": "Change the wooden bench to a picnic table.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\154\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\154\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\154\\b.png"
+      ],
+      "old": "a photo of wooden bench",
+      "new": "a photo of picnic table",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 155,
+      "instruction": "Change the woman in the image to a man.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\155\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\155\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\155\\b.png"
+      ],
+      "old": "a photo of woman",
+      "new": "a photo of man",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 156,
+      "instruction": "Change the scene to a more scenic location, such as a beach at sunset.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\156\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\156\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\156\\b.png"
+      ],
+      "old": "a photo of scene",
+      "new": "a photo of more scenic location",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 157,
+      "instruction": "Edit the image to change the mans clothing to a traditional dress from a different culture, such as a Japanese kimono.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\157\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\157\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\157\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 158,
+      "instruction": "Change the black tiled floor to white marble tiles.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\158\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\158\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\158\\b.png"
+      ],
+      "old": "a photo of black tiled floor",
+      "new": "a photo of white marble tiles",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 159,
+      "instruction": "Change the color of the grapes from green to purple.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\159\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\159\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\159\\b.png"
+      ],
+      "old": "a photo of grapes from green",
+      "new": "a photo of purple",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 160,
+      "instruction": "Edit the image so that the bottle of milk is replaced with a bottle of orange juice.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\160\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\160\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\160\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 161,
+      "instruction": "Change the image so that the leopard is lying down in a savannah instead of standing in a forest.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\161\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\161\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\161\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 162,
+      "instruction": "Change womans sunglasses color to blue and shirt color to grey.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\162\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\162\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\162\\b.png"
+      ],
+      "old": "a photo of womans sunglasses color to blue and shirt color",
+      "new": "a photo of grey color",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 163,
+      "instruction": "Change the color of the car from maroon to blue.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\163\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\163\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\163\\b.png"
+      ],
+      "old": "a photo of car from maroon",
+      "new": "a photo of blue maroon",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 164,
+      "instruction": "Make the womans jacket green and change the background behind her to a scene of a lush forest.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\164\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\164\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\164\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 165,
+      "instruction": "Edit the image to add a moss-covered tree trunk instead of the rock.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\165\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\165\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\165\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 166,
+      "instruction": "Change the color of the persons shoes to black.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\166\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\166\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\166\\b.png"
+      ],
+      "old": "a photo of persons shoes",
+      "new": "a photo of black shoes",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 167,
+      "instruction": "Replace the civilian car with a military jeep.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\167\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\167\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\167\\b.png"
+      ],
+      "old": "a photo of civilian car",
+      "new": "a photo of military jeep",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 168,
+      "instruction": "Change the skateboarder from male to female.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\168\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\168\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\168\\b.png"
+      ],
+      "old": "a photo of skateboarder from male",
+      "new": "a photo of female",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 169,
+      "instruction": "Change the red panda to giant panda.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\169\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\169\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\169\\b.png"
+      ],
+      "old": "a photo of red panda",
+      "new": "a photo of giant panda",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 170,
+      "instruction": "Replace the steak in the sandwich with chicken.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\170\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\170\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\170\\b.png"
+      ],
+      "old": "a photo of steak",
+      "new": "a photo of chicken",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 171,
+      "instruction": "Change the womans shirt color to blue.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\171\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\171\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\171\\b.png"
+      ],
+      "old": "a photo of womans shirt color",
+      "new": "a photo of blue color",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 172,
+      "instruction": "Change the guys hair color to blonde.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\172\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\172\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\172\\b.png"
+      ],
+      "old": "a photo of guys hair color",
+      "new": "a photo of blonde",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 173,
+      "instruction": "Change the parking lot to a park.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\173\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\173\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\173\\b.png"
+      ],
+      "old": "a photo of parking lot",
+      "new": "a photo of park",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 174,
+      "instruction": "Change the ethnicity of the women to Asian.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\174\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\174\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\174\\b.png"
+      ],
+      "old": "a photo of ethnicity of women",
+      "new": "a photo of asian",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 175,
+      "instruction": "Change the scene from a stadium to an open countryside.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\175\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\175\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\175\\b.png"
+      ],
+      "old": "a photo of scene from stadium",
+      "new": "a photo of open countryside",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 176,
+      "instruction": "Edit the image to show a cup on a table with juice in it instead of milk.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\176\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\176\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\176\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 177,
+      "instruction": "Edit the image to replace all the red straws with yellow ones to make them more harmonious with the color of the lemons.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\177\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\177\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\177\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 178,
+      "instruction": "Edit the image to change the shape of the toilet from elongated to round.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\178\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\178\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\178\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 179,
+      "instruction": "Edit the image to replace the bread on top of the casserole with croutons.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\179\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\179\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\179\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 180,
+      "instruction": "Change the cow into a different animal, such as a deer.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\180\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\180\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\180\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 181,
+      "instruction": "Edit the image to show a bathrobe hanging over the raised sink in the bathroom instead of a towel.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\181\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\181\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\181\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 182,
+      "instruction": "Replace the Ham sausage topping on the pizza with fruit.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\182\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\182\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\182\\b.png"
+      ],
+      "old": "a photo of ham sausage topping",
+      "new": "a photo of fruit",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 183,
+      "instruction": "Edit the image to change the sculpture of a lion sitting down to a sculpture of a tiger sitting down.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\183\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\183\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\183\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 184,
+      "instruction": "Change the womans top color to red.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\184\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\184\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\184\\b.png"
+      ],
+      "old": "a photo of womans color",
+      "new": "a photo of red color",
+      "eligible": true,
+      "side": "top",
+      "boxes": [
+        [
+          0.288,
+          0.288,
+          0.568,
+          0.568
+        ],
+        [
+          0.288,
+          0.576,
+          0.568,
+          0.856
+        ]
+      ]
+    },
+    {
+      "qid": 185,
+      "instruction": "Change the image so that the cheetah is now lying near a fence.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\185\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\185\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\185\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 186,
+      "instruction": "Change the decoration in the room to include a clock instead of a picture.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\186\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\186\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\186\\b.png"
+      ],
+      "old": "a photo of decoration",
+      "new": "a photo of include clock instead of picture",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 187,
+      "instruction": "Edit the image to change the gender of the character from male to female.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\187\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\187\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\187\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 188,
+      "instruction": "Change the young boy to a young girl.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\188\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\188\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\188\\b.png"
+      ],
+      "old": "a photo of young boy",
+      "new": "a photo of young girl",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 189,
+      "instruction": "Replace the avocado in the salad with cheese.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\189\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\189\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\189\\b.png"
+      ],
+      "old": "a photo of avocado",
+      "new": "a photo of cheese",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 190,
+      "instruction": "Change the color of the girls hair to silver and the skirt to green.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\190\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\190\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\190\\b.png"
+      ],
+      "old": "a photo of girls hair to silver and skirt",
+      "new": "a photo of green skirt",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 191,
+      "instruction": "Change the color of the sherbet from red to blue.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\191\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\191\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\191\\b.png"
+      ],
+      "old": "a photo of sherbet from red",
+      "new": "a photo of blue",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 192,
+      "instruction": "Change the girls clothes into christmas outfits.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\192\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\192\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\192\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 193,
+      "instruction": "Edit the image to show a firework instead of a missile.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\193\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\193\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\193\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 194,
+      "instruction": "Modify the image so that the girl is now standing on a sandy beach instead of grass.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\194\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\194\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\194\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 195,
+      "instruction": "Replace the plush cat with a stuffed panda.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\195\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\195\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\195\\b.png"
+      ],
+      "old": "a photo of plush cat",
+      "new": "a photo of stuffed panda",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 196,
+      "instruction": "Change the mood of the boy to be more serious.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\196\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\196\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\196\\b.png"
+      ],
+      "old": "a photo of mood of boy",
+      "new": "a photo of be more serious",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 197,
+      "instruction": "Modify the image to change the color of the tractor to light green.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\197\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\197\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\197\\b.png"
+      ],
+      "old": null,
+      "new": null,
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 198,
+      "instruction": "Replace the orange juice with a different type of juice, such as lemon juice.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\198\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\198\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\198\\b.png"
+      ],
+      "old": "a photo of orange juice",
+      "new": "a photo of different type of juice",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 199,
+      "instruction": "Change the object that the woman is using to take a picture.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\199\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\199\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\199\\b.png"
+      ],
+      "old": null,
+      "new": "a photo of take picture",
+      "eligible": false,
+      "side": null,
+      "boxes": null
+    },
+    {
+      "qid": 200,
+      "instruction": "Change the color of the cake to blue and the flowers to yellow.",
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\200\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\200\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\200\\b.png"
+      ],
+      "old": "a photo of cake to blue and flowers",
+      "new": "a photo of yellow flowers",
+      "eligible": true,
+      "side": null,
+      "boxes": null
+    }
+  ],
+  "scores": {
+    "strong": [
+      [
+        2.247082603671496,
+        0.7212962116981904
+      ],
+      [
+        -1.7975910564789563,
+        1.6895242189887054
+      ],
+      [
+        2.095854588422905,
+        1.159135821681709
+      ],
+      [
+        0.523682506884916,
+        3.6888476015481473
+      ],
+      [
+        0.13063297881069671,
+        3.4868588126234625
+      ],
+      [
+        -0.22427706991285246,
+        3.269743258677714
+      ],
+      [
+        -1.422889421426769,
+        3.2086193580076716
+      ],
+      [
+        3.264140682172025,
+        3.002144620062881
+      ],
+      [
+        0.516154829399385,
+        1.6879793770538087
+      ],
+      [
+        3.245421747690078,
+        4.95280848444762
+      ],
+      [
+        -0.20115971534634902,
+        0.27748648825497807
+      ],
+      [
+        0.8736507337572262,
+        2.657239385666863
+      ],
+      [
+        0.25,
+        1.5
+      ],
+      [
+        2.378203294451302,
+        1.3991012436389936
+      ],
+      [
+        5.476819972254881,
+        -0.38541310592252137
+      ],
+      [
+        1.3495302177459072,
+        2.5015302732550517
+      ],
+      [
+        3.72528913875161,
+        2.6709717678067157
+      ],
+      [
+        4.737108422513552,
+        3.450838378214764
+      ],
+      [
+        3.0179653647424476,
+        0.14443845796167165
+      ],
+      [
+        0.6795201280405737,
+        -3.4998895963811556
+      ],
+      [
+        0.875,
+        0.75
+      ],
+      [
+        3.75,
+        2.125
+      ],
+      [
+        2.1921777685137833,
+        1.5691549479810014
+      ],
+      [
+        -2.055175581167475,
+        -0.368567225096199
+      ],
+      [
+        1.4811375378094513,
+        0.08316381069059309
+      ],
+      [
+        3.0484550203095395,
+        1.5065976174099713
+      ],
+      [
+        -0.6122908645702964,
+        2.7026686363054253
+      ],
+      [
+        3.6047968916674114,
+        4.085113090888198
+      ],
+      [
+        4.779542405682492,
+        3.2408754549533425
+      ],
+      [
+        3.375,
+        2.875
+      ],
+      [
+        -0.5772433486856299,
+        -1.3619261141712904
+      ],
+      [
+        2.639515303736804,
+        3.816209338256166
+      ],
+      [
+        0.42698353108325354,
+        3.5086855241917045
+      ],
+      [
+        2.977731428166169,
+        2.4410294924571003
+      ],
+      [
+        2.75,
+        -1.0
+      ],
+      [
+        2.6711598792736018,
+        1.0355164574939768
+      ],
+      [
+        2.2653622075945865,
+        -1.881674289035006
+      ],
+      [
+        1.0,
+        0.375
+      ],
+      [
+        2.0,
+        0.875
+      ],
+      [
+        3.374351696682726,
+        3.088119529940977
+      ],
+      [
+        0.625,
+        2.25
+      ],
+      [
+        -0.645107584188862,
+        3.167965170830681
+      ],
+      [
+        -0.5404319331866151,
+        1.327727475190538
+      ],
+      [
+        3.672004839353476,
+        1.6506254042480264
+      ],
+      [
+        0.5,
+        2.875
+      ],
+      [
+        2.4235832226586345,
+        1.334140904141392
+      ],
+      [
+        2.379519535001195,
+        1.1674582998050396
+      ],
+      [
+        3.6940262057155726,
+        2.0044841567673646
+      ],
+      [
+        -0.0681766798739962,
+        5.406920637110274
+      ],
+      [
+        4.382570720999659,
+        4.631004310261136
+      ],
+      [
+        -0.125,
+        -0.5
+      ],
+      [
+        1.375,
+        -0.125
+      ],
+      [
+        0.03007968402355954,
+        1.609559627618446
+      ],
+      [
+        1.543228984328989,
+        2.1173234973354993
+      ],
+      [
+        -2.375,
+        -1.25
+      ],
+      [
+        4.188601999869919,
+        3.161009420878468
+      ],
+      [
+        1.472804199341211,
+        3.8763292159395246
+      ],
+      [
+        1.6262895361140595,
+        1.9181510815649314
+      ],
+      [
+        2.028922613817354,
+        0.21617583913761343
+      ],
+      [
+        4.535292820224691,
+        3.2937710689883724
+      ],
+      [
+        -1.3532966973985059,
+        3.4792827435096134
+      ],
+      [
+        -0.5217568091110885,
+        1.4218047757448349
+      ],
+      [
+        1.5,
+        -0.625
+      ],
+      [
+        3.3651973907650263,
+        2.520942682285447
+      ],
+      [
+        1.875,
+        3.875
+      ],
+      [
+        1.0842499112532742,
+        -2.1660716429914393
+      ],
+      [
+        4.864142323614461,
+        1.8191522709190906
+      ],
+      [
+        2.073760005040153,
+        3.7674182982552487
+      ],
+      [
+        1.4336597463678908,
+        4.8385509226641386
+      ],
+      [
+        3.375,
+        2.75
+      ],
+      [
+        0.22481716034219074,
+        4.1998007814741385
+      ],
+      [
+        2.8989137377623018,
+        0.6057015829952165
+      ],
+      [
+        2.852435228892003,
+        2.4622347673654863
+      ],
+      [
+        4.5,
+        1.0
+      ],
+      [
+        3.871922188286866,
+        2.485890153606541
+      ],
+      [
+        2.88859639839887,
+        3.1072778787970115
+      ],
+      [
+        2.564859816336446,
+        4.756089258837594
+      ],
+      [
+        -1.835779124399596,
+        0.5212105818447376
+      ],
+      [
+        6.353045166050238,
+        4.398074267260964
+      ],
+      [
+        2.258671788956448,
+        -1.0036994881634929
+      ],
+      [
+        2.3084867350892835,
+        -2.502231002892739
+      ],
+      [
+        1.3176104520203613,
+        1.7112400456370263
+      ],
+      [
+        3.2614887700309283,
+        0.18042528687284337
+      ],
+      [
+        3.375,
+        2.625
+      ],
+      [
+        0.9779335934925131,
+        -0.863073506938344
+      ],
+      [
+        2.996555794279032,
+        0.26775562575004336
+      ],
+      [
+        4.6641771069950435,
+        -0.2968088501890065
+      ],
+      [
+        -0.006493998433480586,
+        4.0578629070226295
+      ],
+      [
+        -0.7604231674381954,
+        2.441382093059083
+      ],
+      [
+        4.544542417356322,
+        -0.46225714195682877
+      ],
+      [
+        1.5317962549512527,
+        2.8665163900399775
+      ],
+      [
+        4.905929184741501,
+        1.0406764613320134
+      ],
+      [
+        3.3640886159235843,
+        2.9654444396117414
+      ],
+      [
+        3.0475453524942218,
+        -1.2650449649773825
+      ],
+      [
+        -0.9299299407692616,
+        3.3947104222262765
+      ],
+      [
+        -2.7400667457919634,
+        -0.41955067328541207
+      ],
+      [
+        -1.2141420690671185,
+        0.032764190142724
+      ],
+      [
+        1.25,
+        2.625
+      ],
+      [
+        2.5146006986825573,
+        4.474050319748686
+      ],
+      [
+        2.375,
+        -1.25
+      ],
+      [
+        0.06291012421840553,
+        0.9149737043074095
+      ],
+      [
+        -2.7863799842108046,
+        3.646882793158022
+      ],
+      [
+        -0.5464168181780208,
+        0.7495426388664393
+      ],
+      [
+        0.726628749312207,
+        0.4431419171659029
+      ],
+      [
+        3.255536745605755,
+        2.0756339513397695
+      ],
+      [
+        1.0744954499518644,
+        5.09657408157698
+      ],
+      [
+        1.369250520916681,
+        -0.49834118451543313
+      ],
+      [
+        0.7298054705098818,
+        5.078978817090185
+      ],
+      [
+        1.625,
+        3.0
+      ],
+      [
+        -0.8657156099836243,
+        2.412922675620798
+      ],
+      [
+        3.423335113467318,
+        4.289981582032946
+      ],
+      [
+        -0.6079720308161742,
+        2.6018050227192595
+      ],
+      [
+        1.375,
+        -1.625
+      ],
+      [
+        1.875,
+        0.375
+      ],
+      [
+        1.375,
+        2.25
+      ],
+      [
+        3.1001760938303544,
+        2.116879378506025
+      ],
+      [
+        3.761496762197487,
+        3.342281337538934
+      ],
+      [
+        0.25,
+        -0.75
+      ],
+      [
+        -3.1007830569278205,
+        2.7415734655366877
+      ],
+      [
+        -0.125,
+        2.875
+      ],
+      [
+        -0.2949435052675764,
+        1.8103808169177087
+      ],
+      [
+        2.439977308203268,
+        0.16370695184986506
+      ],
+      [
+        -1.1390377577514328,
+        -1.966607924712217
+      ],
+      [
+        2.25,
+        0.625
+      ],
+      [
+        5.625,
+        0.875
+      ],
+      [
+        -0.5,
+        1.25
+      ],
+      [
+        3.880510992444541,
+        8.410906443105386
+      ],
+      [
+        1.75,
+        2.625
+      ],
+      [
+        -0.625,
+        1.875
+      ],
+      [
+        -0.75,
+        -0.875
+      ],
+      [
+        -0.25,
+        3.375
+      ],
+      [
+        1.6897811861291179,
+        4.435240360460041
+      ],
+      [
+        3.515453308361389,
+        -2.243939140489822
+      ],
+      [
+        1.25,
+        2.125
+      ],
+      [
+        1.0,
+        1.125
+      ],
+      [
+        0.25,
+        1.375
+      ],
+      [
+        1.6869526618038937,
+        4.150694359262218
+      ],
+      [
+        -0.5,
+        -1.625
+      ],
+      [
+        -1.375,
+        4.625
+      ],
+      [
+        3.772005170994759,
+        0.630103176988025
+      ],
+      [
+        3.00660517763727,
+        3.218530352232355
+      ],
+      [
+        2.465443343901763,
+        1.0696562324998944
+      ],
+      [
+        2.0,
+        1.0
+      ],
+      [
+        4.416780202527958,
+        1.2767359166503758
+      ],
+      [
+        4.103866957341258,
+        1.631617178546261
+      ],
+      [
+        5.495876709513139,
+        2.1546612381976473
+      ],
+      [
+        0.9730199075668781,
+        3.683641131688507
+      ],
+      [
+        -0.75,
+        4.0
+      ],
+      [
+        4.89189698779444,
+        -0.7064810574216929
+      ],
+      [
+        -4.0,
+        -1.75
+      ],
+      [
+        -1.125,
+        3.5
+      ],
+      [
+        -1.1735950987916972,
+        1.3142913927515647
+      ],
+      [
+        3.3767901398201197,
+        -0.9180618998418618
+      ],
+      [
+        1.1148241153787564,
+        4.323249074100601
+      ],
+      [
+        0.8363679096996628,
+        3.8270879806095945
+      ],
+      [
+        2.831177862704279,
+        2.5003415754430875
+      ],
+      [
+        2.375,
+        -1.0
+      ],
+      [
+        0.055691350890373914,
+        -0.5173235248780057
+      ],
+      [
+        3.477676130978007,
+        0.28695312060880895
+      ],
+      [
+        1.0,
+        1.375
+      ],
+      [
+        2.375,
+        -1.0
+      ],
+      [
+        -0.8969502234303236,
+        4.410549385443733
+      ],
+      [
+        2.519509539588162,
+        -0.08439147441860781
+      ],
+      [
+        1.625,
+        -0.75
+      ],
+      [
+        -2.875,
+        1.25
+      ],
+      [
+        0.8365524326536492,
+        0.9594826495506249
+      ],
+      [
+        2.7983793689654153,
+        2.0817840440074122
+      ],
+      [
+        1.7265900977301636,
+        4.778052691913864
+      ],
+      [
+        -3.3256696216531783,
+        -0.539364315598254
+      ],
+      [
+        2.0262459633915197,
+        4.942615516129431
+      ],
+      [
+        2.082693740018693,
+        3.804813559098214
+      ],
+      [
+        3.340878849942054,
+        4.638472802488581
+      ],
+      [
+        -0.18228496417452417,
+        4.87199586174032
+      ],
+      [
+        2.007005864014824,
+        4.35427404480173
+      ],
+      [
+        4.171706198740788,
+        6.657989208204374
+      ],
+      [
+        2.625,
+        0.5
+      ],
+      [
+        3.0,
+        3.125
+      ],
+      [
+        -0.375,
+        -0.375
+      ],
+      [
+        2.893811202831043,
+        1.8423752157534339
+      ],
+      [
+        3.0,
+        3.0
+      ],
+      [
+        1.0,
+        -0.375
+      ],
+      [
+        5.481260415154872,
+        3.5995462254642097
+      ],
+      [
+        2.875,
+        -0.625
+      ],
+      [
+        5.3524214911279095,
+        1.1485171675242396
+      ],
+      [
+        -0.25,
+        1.75
+      ],
+      [
+        2.4069278905340123,
+        1.8788463246780271
+      ],
+      [
+        1.625,
+        1.375
+      ],
+      [
+        4.421593286020155,
+        5.817164024135667
+      ],
+      [
+        4.105832264335426,
+        -1.0064463285099288
+      ],
+      [
+        -1.4487239742405829,
+        -1.3640206387789635
+      ],
+      [
+        2.608269919259366,
+        0.5735354279753413
+      ],
+      [
+        1.5,
+        2.5
+      ],
+      [
+        -0.625,
+        -0.875
+      ],
+      [
+        2.125,
+        1.75
+      ],
+      [
+        3.458618547257213,
+        3.8343954552719186
+      ],
+      [
+        2.480827814272241,
+        2.4575590406867094
+      ],
+      [
+        -0.875,
+        -1.375
+      ],
+      [
+        0.7746004027994065,
+        -0.36107741138736443
+      ],
+      [
+        3.5473542792874557,
+        2.5106498381443876
+      ],
+      [
+        4.7498839202674645,
+        2.2620076579119988
+      ]
+    ],
+    "global": [
+      [
+        2.231346027501767,
+        0.7440620288188616
+      ],
+      [
+        -1.7182785456905156,
+        2.1235254561427124
+      ],
+      [
+        2.095854588422905,
+        1.159135821681709
+      ],
+      [
+        1.0555907898950412,
+        4.680377870932531
+      ],
+      [
+        0.09960403008642685,
+        3.548289706461868
+      ],
+      [
+        -0.026692850635947396,
+        3.7964635813462664
+      ],
+      [
+        -1.7967681518877705,
+        3.230420120050075
+      ],
+      [
+        3.607141405686731,
+        3.26749718073579
+      ],
+      [
+        0.7742235511408229,
+        1.8506280846820589
+      ],
+      [
+        3.6326739071067538,
+        5.5270365402227855
+      ],
+      [
+        -0.20115971534634902,
+        0.27748648825497807
+      ],
+      [
+        1.1526046692425593,
+        2.8743618654744485
+      ],
+      [
+        0.25,
+        1.5
+      ],
+      [
+        2.390789951409167,
+        1.4380630304157747
+      ],
+      [
+        7.001429150559553,
+        -0.24383031888562562
+      ],
+      [
+        1.5630000061780285,
+        3.095497100982906
+      ],
+      [
+        4.570775697725399,
+        2.8373374769625137
+      ],
+      [
+        4.842298029060908,
+        3.8469484956502193
+      ],
+      [
+        3.5496213431538837,
+        0.3238714610296419
+      ],
+      [
+        1.1363994718780734,
+        -3.468080013074843
+      ],
+      [
+        0.875,
+        0.75
+      ],
+      [
+        3.75,
+        2.125
+      ],
+      [
+        2.790036216095313,
+        2.416808657333018
+      ],
+      [
+        -1.9172843705518399,
+        0.1803238647604256
+      ],
+      [
+        1.5973927839122612,
+        -0.112109722772885
+      ],
+      [
+        3.0484550203095395,
+        1.5065976174099713
+      ],
+      [
+        -0.26148156704590375,
+        2.99419422281364
+      ],
+      [
+        3.6338001020331836,
+        4.359343835577901
+      ],
+      [
+        5.048676655220675,
+        3.5949032030612527
+      ],
+      [
+        3.375,
+        2.875
+      ],
+      [
+        -0.4630810731179791,
+        -1.2761561199869156
+      ],
+      [
+        2.7576056557803135,
+        4.14875812421088
+      ],
+      [
+        0.42698353108325354,
+        3.5086855241917045
+      ],
+      [
+        3.2022911171068134,
+        2.4770823397381987
+      ],
+      [
+        2.75,
+        -1.0
+      ],
+      [
+        3.0455429488484347,
+        1.7011397051174204
+      ],
+      [
+        2.57966085225649,
+        -1.8656279736034111
+      ],
+      [
+        1.0,
+        0.375
+      ],
+      [
+        2.0,
+        0.875
+      ],
+      [
+        4.076371887338912,
+        3.7717666912906314
+      ],
+      [
+        0.625,
+        2.25
+      ],
+      [
+        -0.4807395619556143,
+        3.499475140959217
+      ],
+      [
+        -0.4327388710227257,
+        1.2214923519510803
+      ],
+      [
+        4.205132773094092,
+        1.8530335205588613
+      ],
+      [
+        0.5,
+        2.875
+      ],
+      [
+        2.4235832226586345,
+        1.334140904141392
+      ],
+      [
+        2.401336855958975,
+        1.093449009840006
+      ],
+      [
+        3.662866997559404,
+        2.0524207429648302
+      ],
+      [
+        0.006103969549603044,
+        5.622396121839087
+      ],
+      [
+        4.923138804524363,
+        5.592742892961627
+      ],
+      [
+        -0.125,
+        -0.5
+      ],
+      [
+        1.375,
+        -0.125
+      ],
+      [
+        0.5427366074070339,
+        2.613658057894363
+      ],
+      [
+        1.6935662408201733,
+        2.890449700902289
+      ],
+      [
+        -2.375,
+        -1.25
+      ],
+      [
+        4.19304684861598,
+        3.4528822929181437
+      ],
+      [
+        2.059637892428312,
+        3.9978188674407034
+      ],
+      [
+        1.8620537620589361,
+        2.1381325191139267
+      ],
+      [
+        2.1760158502637346,
+        0.22783959267693724
+      ],
+      [
+        4.6741826694106345,
+        3.3367127324026122
+      ],
+      [
+        -1.3584109249318463,
+        3.748370967086159
+      ],
+      [
+        -0.47875324999853963,
+        2.0893281519228313
+      ],
+      [
+        1.5,
+        -0.625
+      ],
+      [
+        3.948438730537966,
+        3.1294004375828695
+      ],
+      [
+        1.875,
+        3.875
+      ],
+      [
+        1.0842499112532742,
+        -2.1660716429914393
+      ],
+      [
+        4.864142323614461,
+        1.8191522709190906
+      ],
+      [
+        3.057936402363761,
+        4.732880140970989
+      ],
+      [
+        1.8578748880517078,
+        5.240883355232212
+      ],
+      [
+        3.375,
+        2.75
+      ],
+      [
+        0.2167862540225725,
+        4.409487202332045
+      ],
+      [
+        3.5723935853722986,
+        1.0509456345112724
+      ],
+      [
+        3.762641777761613,
+        3.369583534288437
+      ],
+      [
+        4.5,
+        1.0
+      ],
+      [
+        3.9835310660649195,
+        2.612788442333348
+      ],
+      [
+        3.4100401640093265,
+        3.3381771177559663
+      ],
+      [
+        3.075217592993193,
+        5.238998984816565
+      ],
+      [
+        -1.8181374533976848,
+        0.81657636523067
+      ],
+      [
+        7.127637327228827,
+        5.517931027166779
+      ],
+      [
+        2.452267395790144,
+        -0.9542648859029033
+      ],
+      [
+        2.4442241691188626,
+        -2.477167845811135
+      ],
+      [
+        1.8797968049289726,
+        2.1168525590599923
+      ],
+      [
+        3.5593666237672097,
+        0.4502305962355529
+      ],
+      [
+        3.375,
+        2.625
+      ],
+      [
+        1.7705254260706953,
+        -0.569496826814538
+      ],
+      [
+        3.1649325082701973,
+        0.11713846957228419
+      ],
+      [
+        4.720271494541225,
+        -0.2767648884852292
+      ],
+      [
+        0.035581735220720445,
+        4.0893400407660945
+      ],
+      [
+        -0.7533935632714492,
+        2.588898522483369
+      ],
+      [
+        4.732669386507521,
+        -0.42699432630255096
+      ],
+      [
+        1.6350492739935658,
+        2.949361514456031
+      ],
+      [
+        5.062456346339706,
+        1.4115052686859868
+      ],
+      [
+        3.670677613987983,
+        3.4418837461242164
+      ],
+      [
+        3.6629727161581336,
+        -1.2316628248773802
+      ],
+      [
+        -0.7996888000460332,
+        3.6495695828581716
+      ],
+      [
+        -2.665641033564142,
+        0.2283731985893972
+      ],
+      [
+        -1.0553464943871478,
+        0.09920006737646767
+      ],
+      [
+        1.25,
+        2.625
+      ],
+      [
+        2.3747505627899277,
+        4.825883126812743
+      ],
+      [
+        2.375,
+        -1.25
+      ],
+      [
+        0.40407332733863716,
+        1.5650058856001818
+      ],
+      [
+        -2.6353882780332123,
+        4.134339338391749
+      ],
+      [
+        -0.4306746609646309,
+        0.8603109933642893
+      ],
+      [
+        0.5897322098327129,
+        0.5182800725368536
+      ],
+      [
+        3.5716888153234008,
+        2.1781104662156583
+      ],
+      [
+        1.3527298293179046,
+        5.473220265008129
+      ],
+      [
+        1.7251643369365737,
+        -0.5577673226929472
+      ],
+      [
+        1.1466356339589308,
+        5.706818009838255
+      ],
+      [
+        1.625,
+        3.0
+      ],
+      [
+        -0.6848380976627482,
+        2.745316265981678
+      ],
+      [
+        3.696310267688376,
+        4.433311544189659
+      ],
+      [
+        -0.388456692276097,
+        2.9165399733809187
+      ],
+      [
+        1.375,
+        -1.625
+      ],
+      [
+        1.875,
+        0.375
+      ],
+      [
+        1.375,
+        2.25
+      ],
+      [
+        3.4092718676762654,
+        2.462195311733564
+      ],
+      [
+        3.869829731445782,
+        3.314568865755773
+      ],
+      [
+        0.25,
+        -0.75
+      ],
+      [
+        -3.1007830569278205,
+        2.7415734655366877
+      ],
+      [
+        -0.125,
+        2.875
+      ],
+      [
+        -0.2949435052675764,
+        1.8103808169177087
+      ],
+      [
+        3.1191121651127816,
+        0.5065890458233229
+      ],
+      [
+        -1.1390377577514328,
+        -1.966607924712217
+      ],
+      [
+        2.25,
+        0.625
+      ],
+      [
+        5.625,
+        0.875
+      ],
+      [
+        -0.5,
+        1.25
+      ],
+      [
+        4.975812277830626,
+        10.17998541306083
+      ],
+      [
+        1.75,
+        2.625
+      ],
+      [
+        -0.625,
+        1.875
+      ],
+      [
+        -0.75,
+        -0.875
+      ],
+      [
+        -0.25,
+        3.375
+      ],
+      [
+        1.6424428419723758,
+        4.51631072863823
+      ],
+      [
+        4.201051711576797,
+        -1.9653564930470044
+      ],
+      [
+        1.25,
+        2.125
+      ],
+      [
+        1.0,
+        1.125
+      ],
+      [
+        0.25,
+        1.375
+      ],
+      [
+        1.9309003726457878,
+        4.809230037201871
+      ],
+      [
+        -0.5,
+        -1.625
+      ],
+      [
+        -1.375,
+        4.625
+      ],
+      [
+        3.769538656288147,
+        0.6761577861079171
+      ],
+      [
+        3.5912178712748797,
+        4.018841899005073
+      ],
+      [
+        2.465443343901763,
+        1.0696562324998944
+      ],
+      [
+        2.0,
+        1.0
+      ],
+      [
+        5.647826614668089,
+        2.403979256665787
+      ],
+      [
+        4.364066172604386,
+        1.743207578884434
+      ],
+      [
+        6.079508981249999,
+        2.660117380325161
+      ],
+      [
+        1.0936470845147697,
+        3.9972145368351057
+      ],
+      [
+        -0.75,
+        4.0
+      ],
+      [
+        5.172146409279208,
+        -0.8023340061469164
+      ],
+      [
+        -4.0,
+        -1.75
+      ],
+      [
+        -1.125,
+        3.5
+      ],
+      [
+        -0.6937521435451295,
+        2.124749754854073
+      ],
+      [
+        3.65881400554969,
+        -0.933211938367324
+      ],
+      [
+        1.560791133983035,
+        4.776122128992426
+      ],
+      [
+        0.8024484709799133,
+        4.1646380619222505
+      ],
+      [
+        2.8134770143018235,
+        2.5228009175875172
+      ],
+      [
+        2.375,
+        -1.0
+      ],
+      [
+        0.5348894397598264,
+        -0.20248438715992423
+      ],
+      [
+        3.711556747702498,
+        0.756292778183701
+      ],
+      [
+        1.0,
+        1.375
+      ],
+      [
+        2.375,
+        -1.0
+      ],
+      [
+        -1.184567333146262,
+        4.188256693974541
+      ],
+      [
+        2.6633081106681313,
+        0.054312664389344595
+      ],
+      [
+        1.625,
+        -0.75
+      ],
+      [
+        -2.875,
+        1.25
+      ],
+      [
+        0.8785420189696983,
+        1.0933660904176912
+      ],
+      [
+        2.8449979590968173,
+        2.0679636547217286
+      ],
+      [
+        1.8582537405538597,
+        5.023379263080379
+      ],
+      [
+        -3.3994213357337504,
+        0.07902573418712155
+      ],
+      [
+        2.036030028578497,
+        5.553230754676756
+      ],
+      [
+        2.1502230458343896,
+        3.920836868627042
+      ],
+      [
+        3.394519739760834,
+        4.653951576928124
+      ],
+      [
+        -0.13597172677566133,
+        5.074516668082683
+      ],
+      [
+        2.2131489936318,
+        4.594553001282054
+      ],
+      [
+        4.965080630991645,
+        7.238199586597905
+      ],
+      [
+        2.625,
+        0.5
+      ],
+      [
+        3.0,
+        3.125
+      ],
+      [
+        -0.375,
+        -0.375
+      ],
+      [
+        2.893811202831043,
+        1.8423752157534339
+      ],
+      [
+        3.0,
+        3.0
+      ],
+      [
+        1.0,
+        -0.375
+      ],
+      [
+        6.032005591306267,
+        3.749137920981511
+      ],
+      [
+        2.875,
+        -0.625
+      ],
+      [
+        5.472179511283041,
+        1.3976982686228963
+      ],
+      [
+        -0.25,
+        1.75
+      ],
+      [
+        2.4421393344350744,
+        1.8507490397202606
+      ],
+      [
+        1.625,
+        1.375
+      ],
+      [
+        4.7446479833847235,
+        6.227027596703368
+      ],
+      [
+        4.520771042020591,
+        -0.93942325239289
+      ],
+      [
+        -1.281793488956627,
+        -1.016069677338162
+      ],
+      [
+        3.0657379614095057,
+        1.0232266192909922
+      ],
+      [
+        1.5,
+        2.5
+      ],
+      [
+        -0.625,
+        -0.875
+      ],
+      [
+        2.125,
+        1.75
+      ],
+      [
+        3.821446427565245,
+        4.530781665892322
+      ],
+      [
+        2.5553200869603168,
+        2.5098605518551893
+      ],
+      [
+        -0.875,
+        -1.375
+      ],
+      [
+        0.9001963859172253,
+        -0.29799497528771596
+      ],
+      [
+        3.5473542792874557,
+        2.5106498381443876
+      ],
+      [
+        4.886156678512933,
+        2.1962955487038918
+      ]
+    ],
+    "halves": [
+      [
+        2.231346027501767,
+        0.7440620288188616
+      ],
+      [
+        -1.7182785456905156,
+        2.1235254561427124
+      ],
+      [
+        2.095854588422905,
+        1.159135821681709
+      ],
+      [
+        1.0555907898950412,
+        4.680377870932531
+      ],
+      [
+        0.09960403008642685,
+        3.548289706461868
+      ],
+      [
+        -0.026692850635947396,
+        3.7964635813462664
+      ],
+      [
+        -1.7967681518877705,
+        3.230420120050075
+      ],
+      [
+        3.607141405686731,
+        3.26749718073579
+      ],
+      [
+        0.7742235511408229,
+        1.8506280846820589
+      ],
+      [
+        3.6326739071067538,
+        5.5270365402227855
+      ],
+      [
+        -0.20115971534634902,
+        0.27748648825497807
+      ],
+      [
+        1.1526046692425593,
+        2.8743618654744485
+      ],
+      [
+        0.25,
+        1.5
+      ],
+      [
+        2.390789951409167,
+        1.4380630304157747
+      ],
+      [
+        7.001429150559553,
+        -0.24383031888562562
+      ],
+      [
+        1.5630000061780285,
+        3.095497100982906
+      ],
+      [
+        4.570775697725399,
+        2.8373374769625137
+      ],
+      [
+        4.842298029060908,
+        3.8469484956502193
+      ],
+      [
+        3.5496213431538837,
+        0.3238714610296419
+      ],
+      [
+        1.1363994718780734,
+        -3.468080013074843
+      ],
+      [
+        0.875,
+        0.75
+      ],
+      [
+        3.75,
+        2.125
+      ],
+      [
+        2.790036216095313,
+        2.416808657333018
+      ],
+      [
+        -1.9172843705518399,
+        0.1803238647604256
+      ],
+      [
+        1.5973927839122612,
+        -0.112109722772885
+      ],
+      [
+        3.0484550203095395,
+        1.5065976174099713
+      ],
+      [
+        -0.26148156704590375,
+        2.99419422281364
+      ],
+      [
+        3.6338001020331836,
+        4.359343835577901
+      ],
+      [
+        5.048676655220675,
+        3.5949032030612527
+      ],
+      [
+        3.375,
+        2.875
+      ],
+      [
+        -0.4630810731179791,
+        -1.2761561199869156
+      ],
+      [
+        2.7576056557803135,
+        4.14875812421088
+      ],
+      [
+        0.42698353108325354,
+        3.5086855241917045
+      ],
+      [
+        3.2022911171068134,
+        2.4770823397381987
+      ],
+      [
+        2.75,
+        -1.0
+      ],
+      [
+        3.0455429488484347,
+        1.7011397051174204
+      ],
+      [
+        2.57966085225649,
+        -1.8656279736034111
+      ],
+      [
+        1.0,
+        0.375
+      ],
+      [
+        2.0,
+        0.875
+      ],
+      [
+        4.076371887338912,
+        3.7717666912906314
+      ],
+      [
+        0.625,
+        2.25
+      ],
+      [
+        -0.4807395619556143,
+        3.499475140959217
+      ],
+      [
+        -0.4327388710227257,
+        1.2214923519510803
+      ],
+      [
+        4.205132773094092,
+        1.8530335205588613
+      ],
+      [
+        0.5,
+        2.875
+      ],
+      [
+        2.4235832226586345,
+        1.334140904141392
+      ],
+      [
+        2.401336855958975,
+        1.093449009840006
+      ],
+      [
+        3.662866997559404,
+        2.0524207429648302
+      ],
+      [
+        0.006103969549603044,
+        5.622396121839087
+      ],
+      [
+        4.923138804524363,
+        5.592742892961627
+      ],
+      [
+        -0.125,
+        -0.5
+      ],
+      [
+        1.375,
+        -0.125
+      ],
+      [
+        0.5427366074070339,
+        2.613658057894363
+      ],
+      [
+        1.6935662408201733,
+        2.890449700902289
+      ],
+      [
+        -2.375,
+        -1.25
+      ],
+      [
+        4.19304684861598,
+        3.4528822929181437
+      ],
+      [
+        2.059637892428312,
+        3.9978188674407034
+      ],
+      [
+        1.8620537620589361,
+        2.1381325191139267
+      ],
+      [
+        2.1760158502637346,
+        0.22783959267693724
+      ],
+      [
+        4.6741826694106345,
+        3.3367127324026122
+      ],
+      [
+        -1.3584109249318463,
+        3.748370967086159
+      ],
+      [
+        -0.47875324999853963,
+        2.0893281519228313
+      ],
+      [
+        1.5,
+        -0.625
+      ],
+      [
+        3.948438730537966,
+        3.1294004375828695
+      ],
+      [
+        1.875,
+        3.875
+      ],
+      [
+        1.0842499112532742,
+        -2.1660716429914393
+      ],
+      [
+        4.864142323614461,
+        1.8191522709190906
+      ],
+      [
+        3.057936402363761,
+        4.732880140970989
+      ],
+      [
+        1.8578748880517078,
+        5.240883355232212
+      ],
+      [
+        3.375,
+        2.75
+      ],
+      [
+        0.2167862540225725,
+        4.409487202332045
+      ],
+      [
+        3.5723935853722986,
+        1.0509456345112724
+      ],
+      [
+        3.762641777761613,
+        3.369583534288437
+      ],
+      [
+        4.5,
+        1.0
+      ],
+      [
+        3.9835310660649195,
+        2.612788442333348
+      ],
+      [
+        3.4100401640093265,
+        3.3381771177559663
+      ],
+      [
+        3.075217592993193,
+        5.238998984816565
+      ],
+      [
+        -1.8181374533976848,
+        0.81657636523067
+      ],
+      [
+        7.127637327228827,
+        5.517931027166779
+      ],
+      [
+        2.452267395790144,
+        -0.9542648859029033
+      ],
+      [
+        2.4442241691188626,
+        -2.477167845811135
+      ],
+      [
+        1.8797968049289726,
+        2.1168525590599923
+      ],
+      [
+        3.5593666237672097,
+        0.4502305962355529
+      ],
+      [
+        3.375,
+        2.625
+      ],
+      [
+        1.7705254260706953,
+        -0.569496826814538
+      ],
+      [
+        3.1649325082701973,
+        0.11713846957228419
+      ],
+      [
+        4.720271494541225,
+        -0.2767648884852292
+      ],
+      [
+        0.035581735220720445,
+        4.0893400407660945
+      ],
+      [
+        -0.7533935632714492,
+        2.588898522483369
+      ],
+      [
+        4.732669386507521,
+        -0.42699432630255096
+      ],
+      [
+        1.6350492739935658,
+        2.949361514456031
+      ],
+      [
+        5.062456346339706,
+        1.4115052686859868
+      ],
+      [
+        3.670677613987983,
+        3.4418837461242164
+      ],
+      [
+        3.6629727161581336,
+        -1.2316628248773802
+      ],
+      [
+        -0.7996888000460332,
+        3.6495695828581716
+      ],
+      [
+        -2.665641033564142,
+        0.2283731985893972
+      ],
+      [
+        -1.0553464943871478,
+        0.09920006737646767
+      ],
+      [
+        1.25,
+        2.625
+      ],
+      [
+        2.3747505627899277,
+        4.825883126812743
+      ],
+      [
+        2.375,
+        -1.25
+      ],
+      [
+        0.40407332733863716,
+        1.5650058856001818
+      ],
+      [
+        -2.6353882780332123,
+        4.134339338391749
+      ],
+      [
+        -0.4306746609646309,
+        0.8603109933642893
+      ],
+      [
+        0.5897322098327129,
+        0.5182800725368536
+      ],
+      [
+        3.5716888153234008,
+        2.1781104662156583
+      ],
+      [
+        1.3527298293179046,
+        5.473220265008129
+      ],
+      [
+        1.7251643369365737,
+        -0.5577673226929472
+      ],
+      [
+        1.1466356339589308,
+        5.706818009838255
+      ],
+      [
+        1.625,
+        3.0
+      ],
+      [
+        -0.6848380976627482,
+        2.745316265981678
+      ],
+      [
+        3.696310267688376,
+        4.433311544189659
+      ],
+      [
+        -0.388456692276097,
+        2.9165399733809187
+      ],
+      [
+        1.375,
+        -1.625
+      ],
+      [
+        1.875,
+        0.375
+      ],
+      [
+        1.375,
+        2.25
+      ],
+      [
+        3.4092718676762654,
+        2.462195311733564
+      ],
+      [
+        3.869829731445782,
+        3.314568865755773
+      ],
+      [
+        0.25,
+        -0.75
+      ],
+      [
+        -3.1007830569278205,
+        2.7415734655366877
+      ],
+      [
+        -0.125,
+        2.875
+      ],
+      [
+        -0.2949435052675764,
+        1.8103808169177087
+      ],
+      [
+        3.1191121651127816,
+        0.5065890458233229
+      ],
+      [
+        -1.1390377577514328,
+        -1.966607924712217
+      ],
+      [
+        2.25,
+        0.625
+      ],
+      [
+        5.625,
+        0.875
+      ],
+      [
+        -0.5,
+        1.25
+      ],
+      [
+        4.975812277830626,
+        10.17998541306083
+      ],
+      [
+        1.75,
+        2.625
+      ],
+      [
+        -0.625,
+        1.875
+      ],
+      [
+        -0.75,
+        -0.875
+      ],
+      [
+        -0.25,
+        3.375
+      ],
+      [
+        1.6424428419723758,
+        4.51631072863823
+      ],
+      [
+        4.201051711576797,
+        -1.9653564930470044
+      ],
+      [
+        1.25,
+        2.125
+      ],
+      [
+        1.0,
+        1.125
+      ],
+      [
+        0.25,
+        1.375
+      ],
+      [
+        1.9309003726457878,
+        4.809230037201871
+      ],
+      [
+        -0.5,
+        -1.625
+      ],
+      [
+        -1.375,
+        4.625
+      ],
+      [
+        3.769538656288147,
+        0.6761577861079171
+      ],
+      [
+        3.5912178712748797,
+        4.018841899005073
+      ],
+      [
+        2.465443343901763,
+        1.0696562324998944
+      ],
+      [
+        2.0,
+        1.0
+      ],
+      [
+        5.647826614668089,
+        2.403979256665787
+      ],
+      [
+        4.364066172604386,
+        1.743207578884434
+      ],
+      [
+        6.079508981249999,
+        2.660117380325161
+      ],
+      [
+        1.0936470845147697,
+        3.9972145368351057
+      ],
+      [
+        -0.75,
+        4.0
+      ],
+      [
+        5.172146409279208,
+        -0.8023340061469164
+      ],
+      [
+        -4.0,
+        -1.75
+      ],
+      [
+        -1.125,
+        3.5
+      ],
+      [
+        -0.6937521435451295,
+        2.124749754854073
+      ],
+      [
+        3.65881400554969,
+        -0.933211938367324
+      ],
+      [
+        1.560791133983035,
+        4.776122128992426
+      ],
+      [
+        0.8024484709799133,
+        4.1646380619222505
+      ],
+      [
+        2.8134770143018235,
+        2.5228009175875172
+      ],
+      [
+        2.375,
+        -1.0
+      ],
+      [
+        0.5348894397598264,
+        -0.20248438715992423
+      ],
+      [
+        3.711556747702498,
+        0.756292778183701
+      ],
+      [
+        1.0,
+        1.375
+      ],
+      [
+        2.375,
+        -1.0
+      ],
+      [
+        -1.184567333146262,
+        4.188256693974541
+      ],
+      [
+        2.6633081106681313,
+        0.054312664389344595
+      ],
+      [
+        1.625,
+        -0.75
+      ],
+      [
+        -2.875,
+        1.25
+      ],
+      [
+        0.8785420189696983,
+        1.0933660904176912
+      ],
+      [
+        2.8449979590968173,
+        2.0679636547217286
+      ],
+      [
+        1.8582537405538597,
+        5.023379263080379
+      ],
+      [
+        -3.3994213357337504,
+        0.07902573418712155
+      ],
+      [
+        2.036030028578497,
+        5.553230754676756
+      ],
+      [
+        2.1502230458343896,
+        3.920836868627042
+      ],
+      [
+        3.394519739760834,
+        4.653951576928124
+      ],
+      [
+        -0.13597172677566133,
+        5.074516668082683
+      ],
+      [
+        2.2131489936318,
+        4.594553001282054
+      ],
+      [
+        4.965080630991645,
+        7.238199586597905
+      ],
+      [
+        2.625,
+        0.5
+      ],
+      [
+        3.0,
+        3.125
+      ],
+      [
+        -0.375,
+        -0.375
+      ],
+      [
+        2.893811202831043,
+        1.8423752157534339
+      ],
+      [
+        3.0,
+        3.0
+      ],
+      [
+        1.0,
+        -0.375
+      ],
+      [
+        6.032005591306267,
+        3.749137920981511
+      ],
+      [
+        2.875,
+        -0.625
+      ],
+      [
+        5.347270295676292,
+        1.1383985098011704
+      ],
+      [
+        -0.25,
+        1.75
+      ],
+      [
+        2.4421393344350744,
+        1.8507490397202606
+      ],
+      [
+        1.625,
+        1.375
+      ],
+      [
+        4.7446479833847235,
+        6.227027596703368
+      ],
+      [
+        4.520771042020591,
+        -0.93942325239289
+      ],
+      [
+        -1.281793488956627,
+        -1.016069677338162
+      ],
+      [
+        3.0657379614095057,
+        1.0232266192909922
+      ],
+      [
+        1.5,
+        2.5
+      ],
+      [
+        -0.625,
+        -0.875
+      ],
+      [
+        2.125,
+        1.75
+      ],
+      [
+        3.821446427565245,
+        4.530781665892322
+      ],
+      [
+        2.5553200869603168,
+        2.5098605518551893
+      ],
+      [
+        -0.875,
+        -1.375
+      ],
+      [
+        0.9001963859172253,
+        -0.29799497528771596
+      ],
+      [
+        3.5473542792874557,
+        2.5106498381443876
+      ],
+      [
+        4.886156678512933,
+        2.1962955487038918
+      ]
+    ],
+    "anchored": [
+      [
+        2.231346027501767,
+        0.7440620288188616
+      ],
+      [
+        -1.7182785456905156,
+        2.1235254561427124
+      ],
+      [
+        2.095854588422905,
+        1.159135821681709
+      ],
+      [
+        1.0555907898950412,
+        4.680377870932531
+      ],
+      [
+        0.09960403008642685,
+        3.548289706461868
+      ],
+      [
+        -0.026692850635947396,
+        3.7964635813462664
+      ],
+      [
+        -1.7967681518877705,
+        3.230420120050075
+      ],
+      [
+        3.607141405686731,
+        3.26749718073579
+      ],
+      [
+        0.7742235511408229,
+        1.8506280846820589
+      ],
+      [
+        3.6326739071067538,
+        5.5270365402227855
+      ],
+      [
+        -0.20115971534634902,
+        0.27748648825497807
+      ],
+      [
+        1.1526046692425593,
+        2.8743618654744485
+      ],
+      [
+        0.25,
+        1.5
+      ],
+      [
+        2.390789951409167,
+        1.4380630304157747
+      ],
+      [
+        7.001429150559553,
+        -0.24383031888562562
+      ],
+      [
+        1.5630000061780285,
+        3.095497100982906
+      ],
+      [
+        4.570775697725399,
+        2.8373374769625137
+      ],
+      [
+        4.842298029060908,
+        3.8469484956502193
+      ],
+      [
+        3.5496213431538837,
+        0.3238714610296419
+      ],
+      [
+        1.1363994718780734,
+        -3.468080013074843
+      ],
+      [
+        0.875,
+        0.75
+      ],
+      [
+        3.75,
+        2.125
+      ],
+      [
+        2.790036216095313,
+        2.416808657333018
+      ],
+      [
+        -1.9172843705518399,
+        0.1803238647604256
+      ],
+      [
+        1.5973927839122612,
+        -0.112109722772885
+      ],
+      [
+        3.0484550203095395,
+        1.5065976174099713
+      ],
+      [
+        -0.26148156704590375,
+        2.99419422281364
+      ],
+      [
+        3.6338001020331836,
+        4.359343835577901
+      ],
+      [
+        5.048676655220675,
+        3.5949032030612527
+      ],
+      [
+        3.375,
+        2.875
+      ],
+      [
+        -0.4630810731179791,
+        -1.2761561199869156
+      ],
+      [
+        2.7576056557803135,
+        4.14875812421088
+      ],
+      [
+        0.42698353108325354,
+        3.5086855241917045
+      ],
+      [
+        3.2022911171068134,
+        2.4770823397381987
+      ],
+      [
+        2.75,
+        -1.0
+      ],
+      [
+        3.0455429488484347,
+        1.7011397051174204
+      ],
+      [
+        2.57966085225649,
+        -1.8656279736034111
+      ],
+      [
+        1.0,
+        0.375
+      ],
+      [
+        2.0,
+        0.875
+      ],
+      [
+        4.076371887338912,
+        3.7717666912906314
+      ],
+      [
+        0.625,
+        2.25
+      ],
+      [
+        -0.4807395619556143,
+        3.499475140959217
+      ],
+      [
+        -0.4327388710227257,
+        1.2214923519510803
+      ],
+      [
+        4.205132773094092,
+        1.8530335205588613
+      ],
+      [
+        0.5,
+        2.875
+      ],
+      [
+        2.4235832226586345,
+        1.334140904141392
+      ],
+      [
+        2.401336855958975,
+        1.093449009840006
+      ],
+      [
+        3.662866997559404,
+        2.0524207429648302
+      ],
+      [
+        0.006103969549603044,
+        5.622396121839087
+      ],
+      [
+        4.923138804524363,
+        5.592742892961627
+      ],
+      [
+        -0.125,
+        -0.5
+      ],
+      [
+        1.375,
+        -0.125
+      ],
+      [
+        0.5427366074070339,
+        2.613658057894363
+      ],
+      [
+        1.6935662408201733,
+        2.890449700902289
+      ],
+      [
+        -2.375,
+        -1.25
+      ],
+      [
+        4.19304684861598,
+        3.4528822929181437
+      ],
+      [
+        2.059637892428312,
+        3.9978188674407034
+      ],
+      [
+        1.8620537620589361,
+        2.1381325191139267
+      ],
+      [
+        2.1760158502637346,
+        0.22783959267693724
+      ],
+      [
+        4.6741826694106345,
+        3.3367127324026122
+      ],
+      [
+        -1.3584109249318463,
+        3.748370967086159
+      ],
+      [
+        -0.47875324999853963,
+        2.0893281519228313
+      ],
+      [
+        1.5,
+        -0.625
+      ],
+      [
+        3.948438730537966,
+        3.1294004375828695
+      ],
+      [
+        1.875,
+        3.875
+      ],
+      [
+        1.0842499112532742,
+        -2.1660716429914393
+      ],
+      [
+        4.864142323614461,
+        1.8191522709190906
+      ],
+      [
+        3.057936402363761,
+        4.732880140970989
+      ],
+      [
+        1.8578748880517078,
+        5.240883355232212
+      ],
+      [
+        3.375,
+        2.75
+      ],
+      [
+        0.2167862540225725,
+        4.409487202332045
+      ],
+      [
+        3.5723935853722986,
+        1.0509456345112724
+      ],
+      [
+        3.762641777761613,
+        3.369583534288437
+      ],
+      [
+        4.5,
+        1.0
+      ],
+      [
+        3.9835310660649195,
+        2.612788442333348
+      ],
+      [
+        3.4100401640093265,
+        3.3381771177559663
+      ],
+      [
+        3.075217592993193,
+        5.238998984816565
+      ],
+      [
+        -1.8181374533976848,
+        0.81657636523067
+      ],
+      [
+        7.127637327228827,
+        5.517931027166779
+      ],
+      [
+        2.452267395790144,
+        -0.9542648859029033
+      ],
+      [
+        2.4442241691188626,
+        -2.477167845811135
+      ],
+      [
+        1.8797968049289726,
+        2.1168525590599923
+      ],
+      [
+        3.5593666237672097,
+        0.4502305962355529
+      ],
+      [
+        3.375,
+        2.625
+      ],
+      [
+        1.7705254260706953,
+        -0.569496826814538
+      ],
+      [
+        3.1649325082701973,
+        0.11713846957228419
+      ],
+      [
+        4.720271494541225,
+        -0.2767648884852292
+      ],
+      [
+        0.035581735220720445,
+        4.0893400407660945
+      ],
+      [
+        -0.7533935632714492,
+        2.588898522483369
+      ],
+      [
+        4.732669386507521,
+        -0.42699432630255096
+      ],
+      [
+        1.6350492739935658,
+        2.949361514456031
+      ],
+      [
+        5.062456346339706,
+        1.4115052686859868
+      ],
+      [
+        3.670677613987983,
+        3.4418837461242164
+      ],
+      [
+        3.6629727161581336,
+        -1.2316628248773802
+      ],
+      [
+        -0.7996888000460332,
+        3.6495695828581716
+      ],
+      [
+        -2.665641033564142,
+        0.2283731985893972
+      ],
+      [
+        -1.0553464943871478,
+        0.09920006737646767
+      ],
+      [
+        1.25,
+        2.625
+      ],
+      [
+        2.3747505627899277,
+        4.825883126812743
+      ],
+      [
+        2.375,
+        -1.25
+      ],
+      [
+        0.40407332733863716,
+        1.5650058856001818
+      ],
+      [
+        -2.6353882780332123,
+        4.134339338391749
+      ],
+      [
+        -0.4306746609646309,
+        0.8603109933642893
+      ],
+      [
+        0.5897322098327129,
+        0.5182800725368536
+      ],
+      [
+        3.5716888153234008,
+        2.1781104662156583
+      ],
+      [
+        1.3527298293179046,
+        5.473220265008129
+      ],
+      [
+        1.7251643369365737,
+        -0.5577673226929472
+      ],
+      [
+        1.1466356339589308,
+        5.706818009838255
+      ],
+      [
+        1.625,
+        3.0
+      ],
+      [
+        -0.6848380976627482,
+        2.745316265981678
+      ],
+      [
+        3.696310267688376,
+        4.433311544189659
+      ],
+      [
+        -0.388456692276097,
+        2.9165399733809187
+      ],
+      [
+        1.375,
+        -1.625
+      ],
+      [
+        1.875,
+        0.375
+      ],
+      [
+        1.375,
+        2.25
+      ],
+      [
+        3.4092718676762654,
+        2.462195311733564
+      ],
+      [
+        3.869829731445782,
+        3.314568865755773
+      ],
+      [
+        0.25,
+        -0.75
+      ],
+      [
+        -3.1007830569278205,
+        2.7415734655366877
+      ],
+      [
+        -0.125,
+        2.875
+      ],
+      [
+        -0.2949435052675764,
+        1.8103808169177087
+      ],
+      [
+        3.1191121651127816,
+        0.5065890458233229
+      ],
+      [
+        -1.1390377577514328,
+        -1.966607924712217
+      ],
+      [
+        2.25,
+        0.625
+      ],
+      [
+        5.625,
+        0.875
+      ],
+      [
+        -0.5,
+        1.25
+      ],
+      [
+        4.975812277830626,
+        10.17998541306083
+      ],
+      [
+        1.75,
+        2.625
+      ],
+      [
+        -0.625,
+        1.875
+      ],
+      [
+        -0.75,
+        -0.875
+      ],
+      [
+        -0.25,
+        3.375
+      ],
+      [
+        1.6424428419723758,
+        4.51631072863823
+      ],
+      [
+        4.201051711576797,
+        -1.9653564930470044
+      ],
+      [
+        1.25,
+        2.125
+      ],
+      [
+        1.0,
+        1.125
+      ],
+      [
+        0.25,
+        1.375
+      ],
+      [
+        1.9309003726457878,
+        4.809230037201871
+      ],
+      [
+        -0.5,
+        -1.625
+      ],
+      [
+        -1.375,
+        4.625
+      ],
+      [
+        3.769538656288147,
+        0.6761577861079171
+      ],
+      [
+        3.5912178712748797,
+        4.018841899005073
+      ],
+      [
+        2.465443343901763,
+        1.0696562324998944
+      ],
+      [
+        2.0,
+        1.0
+      ],
+      [
+        5.647826614668089,
+        2.403979256665787
+      ],
+      [
+        4.364066172604386,
+        1.743207578884434
+      ],
+      [
+        6.079508981249999,
+        2.660117380325161
+      ],
+      [
+        1.0936470845147697,
+        3.9972145368351057
+      ],
+      [
+        -0.75,
+        4.0
+      ],
+      [
+        5.172146409279208,
+        -0.8023340061469164
+      ],
+      [
+        -4.0,
+        -1.75
+      ],
+      [
+        -1.125,
+        3.5
+      ],
+      [
+        -0.6937521435451295,
+        2.124749754854073
+      ],
+      [
+        3.65881400554969,
+        -0.933211938367324
+      ],
+      [
+        1.560791133983035,
+        4.776122128992426
+      ],
+      [
+        0.8024484709799133,
+        4.1646380619222505
+      ],
+      [
+        2.8134770143018235,
+        2.5228009175875172
+      ],
+      [
+        2.375,
+        -1.0
+      ],
+      [
+        0.5348894397598264,
+        -0.20248438715992423
+      ],
+      [
+        3.711556747702498,
+        0.756292778183701
+      ],
+      [
+        1.0,
+        1.375
+      ],
+      [
+        2.375,
+        -1.0
+      ],
+      [
+        -1.184567333146262,
+        4.188256693974541
+      ],
+      [
+        2.6633081106681313,
+        0.054312664389344595
+      ],
+      [
+        1.625,
+        -0.75
+      ],
+      [
+        -2.875,
+        1.25
+      ],
+      [
+        0.8785420189696983,
+        1.0933660904176912
+      ],
+      [
+        2.8449979590968173,
+        2.0679636547217286
+      ],
+      [
+        1.8582537405538597,
+        5.023379263080379
+      ],
+      [
+        -3.3994213357337504,
+        0.07902573418712155
+      ],
+      [
+        2.036030028578497,
+        5.553230754676756
+      ],
+      [
+        2.1502230458343896,
+        3.920836868627042
+      ],
+      [
+        3.394519739760834,
+        4.653951576928124
+      ],
+      [
+        -0.13597172677566133,
+        5.074516668082683
+      ],
+      [
+        2.2131489936318,
+        4.594553001282054
+      ],
+      [
+        4.965080630991645,
+        7.238199586597905
+      ],
+      [
+        2.625,
+        0.5
+      ],
+      [
+        3.0,
+        3.125
+      ],
+      [
+        -0.375,
+        -0.375
+      ],
+      [
+        2.893811202831043,
+        1.8423752157534339
+      ],
+      [
+        3.0,
+        3.0
+      ],
+      [
+        1.0,
+        -0.375
+      ],
+      [
+        6.032005591306267,
+        3.749137920981511
+      ],
+      [
+        2.875,
+        -0.625
+      ],
+      [
+        5.304274442326726,
+        1.1629091830484481
+      ],
+      [
+        -0.25,
+        1.75
+      ],
+      [
+        2.4421393344350744,
+        1.8507490397202606
+      ],
+      [
+        1.625,
+        1.375
+      ],
+      [
+        4.7446479833847235,
+        6.227027596703368
+      ],
+      [
+        4.520771042020591,
+        -0.93942325239289
+      ],
+      [
+        -1.281793488956627,
+        -1.016069677338162
+      ],
+      [
+        3.0657379614095057,
+        1.0232266192909922
+      ],
+      [
+        1.5,
+        2.5
+      ],
+      [
+        -0.625,
+        -0.875
+      ],
+      [
+        2.125,
+        1.75
+      ],
+      [
+        3.821446427565245,
+        4.530781665892322
+      ],
+      [
+        2.5553200869603168,
+        2.5098605518551893
+      ],
+      [
+        -0.875,
+        -1.375
+      ],
+      [
+        0.9001963859172253,
+        -0.29799497528771596
+      ],
+      [
+        3.5473542792874557,
+        2.5106498381443876
+      ],
+      [
+        4.886156678512933,
+        2.1962955487038918
+      ]
+    ],
+    "named_only": [
+      [
+        2.247082603671496,
+        0.7212962116981904
+      ],
+      [
+        -1.7975910564789563,
+        1.6895242189887054
+      ],
+      [
+        2.095854588422905,
+        1.159135821681709
+      ],
+      [
+        0.523682506884916,
+        3.6888476015481473
+      ],
+      [
+        0.13063297881069671,
+        3.4868588126234625
+      ],
+      [
+        -0.22427706991285246,
+        3.269743258677714
+      ],
+      [
+        -1.422889421426769,
+        3.2086193580076716
+      ],
+      [
+        3.264140682172025,
+        3.002144620062881
+      ],
+      [
+        0.516154829399385,
+        1.6879793770538087
+      ],
+      [
+        3.245421747690078,
+        4.95280848444762
+      ],
+      [
+        -0.20115971534634902,
+        0.27748648825497807
+      ],
+      [
+        0.8736507337572262,
+        2.657239385666863
+      ],
+      [
+        0.25,
+        1.5
+      ],
+      [
+        2.378203294451302,
+        1.3991012436389936
+      ],
+      [
+        5.476819972254881,
+        -0.38541310592252137
+      ],
+      [
+        1.3495302177459072,
+        2.5015302732550517
+      ],
+      [
+        3.72528913875161,
+        2.6709717678067157
+      ],
+      [
+        4.737108422513552,
+        3.450838378214764
+      ],
+      [
+        3.0179653647424476,
+        0.14443845796167165
+      ],
+      [
+        0.6795201280405737,
+        -3.4998895963811556
+      ],
+      [
+        0.875,
+        0.75
+      ],
+      [
+        3.75,
+        2.125
+      ],
+      [
+        2.1921777685137833,
+        1.5691549479810014
+      ],
+      [
+        -2.055175581167475,
+        -0.368567225096199
+      ],
+      [
+        1.4811375378094513,
+        0.08316381069059309
+      ],
+      [
+        3.0484550203095395,
+        1.5065976174099713
+      ],
+      [
+        -0.6122908645702964,
+        2.7026686363054253
+      ],
+      [
+        3.6047968916674114,
+        4.085113090888198
+      ],
+      [
+        4.779542405682492,
+        3.2408754549533425
+      ],
+      [
+        3.375,
+        2.875
+      ],
+      [
+        -0.5772433486856299,
+        -1.3619261141712904
+      ],
+      [
+        2.639515303736804,
+        3.816209338256166
+      ],
+      [
+        0.42698353108325354,
+        3.5086855241917045
+      ],
+      [
+        2.977731428166169,
+        2.4410294924571003
+      ],
+      [
+        2.75,
+        -1.0
+      ],
+      [
+        2.6711598792736018,
+        1.0355164574939768
+      ],
+      [
+        2.2653622075945865,
+        -1.881674289035006
+      ],
+      [
+        1.0,
+        0.375
+      ],
+      [
+        2.0,
+        0.875
+      ],
+      [
+        3.374351696682726,
+        3.088119529940977
+      ],
+      [
+        0.625,
+        2.25
+      ],
+      [
+        -0.645107584188862,
+        3.167965170830681
+      ],
+      [
+        -0.5404319331866151,
+        1.327727475190538
+      ],
+      [
+        3.672004839353476,
+        1.6506254042480264
+      ],
+      [
+        0.5,
+        2.875
+      ],
+      [
+        2.4235832226586345,
+        1.334140904141392
+      ],
+      [
+        2.379519535001195,
+        1.1674582998050396
+      ],
+      [
+        3.6940262057155726,
+        2.0044841567673646
+      ],
+      [
+        -0.0681766798739962,
+        5.406920637110274
+      ],
+      [
+        4.382570720999659,
+        4.631004310261136
+      ],
+      [
+        -0.125,
+        -0.5
+      ],
+      [
+        1.375,
+        -0.125
+      ],
+      [
+        0.03007968402355954,
+        1.609559627618446
+      ],
+      [
+        1.543228984328989,
+        2.1173234973354993
+      ],
+      [
+        -2.375,
+        -1.25
+      ],
+      [
+        4.188601999869919,
+        3.161009420878468
+      ],
+      [
+        1.472804199341211,
+        3.8763292159395246
+      ],
+      [
+        1.6262895361140595,
+        1.9181510815649314
+      ],
+      [
+        2.028922613817354,
+        0.21617583913761343
+      ],
+      [
+        4.535292820224691,
+        3.2937710689883724
+      ],
+      [
+        -1.3532966973985059,
+        3.4792827435096134
+      ],
+      [
+        -0.5217568091110885,
+        1.4218047757448349
+      ],
+      [
+        1.5,
+        -0.625
+      ],
+      [
+        3.3651973907650263,
+        2.520942682285447
+      ],
+      [
+        1.875,
+        3.875
+      ],
+      [
+        1.0842499112532742,
+        -2.1660716429914393
+      ],
+      [
+        4.864142323614461,
+        1.8191522709190906
+      ],
+      [
+        2.073760005040153,
+        3.7674182982552487
+      ],
+      [
+        1.4336597463678908,
+        4.8385509226641386
+      ],
+      [
+        3.375,
+        2.75
+      ],
+      [
+        0.22481716034219074,
+        4.1998007814741385
+      ],
+      [
+        2.8989137377623018,
+        0.6057015829952165
+      ],
+      [
+        2.852435228892003,
+        2.4622347673654863
+      ],
+      [
+        4.5,
+        1.0
+      ],
+      [
+        3.871922188286866,
+        2.485890153606541
+      ],
+      [
+        2.88859639839887,
+        3.1072778787970115
+      ],
+      [
+        2.564859816336446,
+        4.756089258837594
+      ],
+      [
+        -1.835779124399596,
+        0.5212105818447376
+      ],
+      [
+        6.353045166050238,
+        4.398074267260964
+      ],
+      [
+        2.258671788956448,
+        -1.0036994881634929
+      ],
+      [
+        2.3084867350892835,
+        -2.502231002892739
+      ],
+      [
+        1.3176104520203613,
+        1.7112400456370263
+      ],
+      [
+        3.2614887700309283,
+        0.18042528687284337
+      ],
+      [
+        3.375,
+        2.625
+      ],
+      [
+        0.9779335934925131,
+        -0.863073506938344
+      ],
+      [
+        2.996555794279032,
+        0.26775562575004336
+      ],
+      [
+        4.6641771069950435,
+        -0.2968088501890065
+      ],
+      [
+        -0.006493998433480586,
+        4.0578629070226295
+      ],
+      [
+        -0.7604231674381954,
+        2.441382093059083
+      ],
+      [
+        4.544542417356322,
+        -0.46225714195682877
+      ],
+      [
+        1.5317962549512527,
+        2.8665163900399775
+      ],
+      [
+        4.905929184741501,
+        1.0406764613320134
+      ],
+      [
+        3.3640886159235843,
+        2.9654444396117414
+      ],
+      [
+        3.0475453524942218,
+        -1.2650449649773825
+      ],
+      [
+        -0.9299299407692616,
+        3.3947104222262765
+      ],
+      [
+        -2.7400667457919634,
+        -0.41955067328541207
+      ],
+      [
+        -1.2141420690671185,
+        0.032764190142724
+      ],
+      [
+        1.25,
+        2.625
+      ],
+      [
+        2.5146006986825573,
+        4.474050319748686
+      ],
+      [
+        2.375,
+        -1.25
+      ],
+      [
+        0.06291012421840553,
+        0.9149737043074095
+      ],
+      [
+        -2.7863799842108046,
+        3.646882793158022
+      ],
+      [
+        -0.5464168181780208,
+        0.7495426388664393
+      ],
+      [
+        0.726628749312207,
+        0.4431419171659029
+      ],
+      [
+        3.255536745605755,
+        2.0756339513397695
+      ],
+      [
+        1.0744954499518644,
+        5.09657408157698
+      ],
+      [
+        1.369250520916681,
+        -0.49834118451543313
+      ],
+      [
+        0.7298054705098818,
+        5.078978817090185
+      ],
+      [
+        1.625,
+        3.0
+      ],
+      [
+        -0.8657156099836243,
+        2.412922675620798
+      ],
+      [
+        3.423335113467318,
+        4.289981582032946
+      ],
+      [
+        -0.6079720308161742,
+        2.6018050227192595
+      ],
+      [
+        1.375,
+        -1.625
+      ],
+      [
+        1.875,
+        0.375
+      ],
+      [
+        1.375,
+        2.25
+      ],
+      [
+        3.1001760938303544,
+        2.116879378506025
+      ],
+      [
+        3.761496762197487,
+        3.342281337538934
+      ],
+      [
+        0.25,
+        -0.75
+      ],
+      [
+        -3.1007830569278205,
+        2.7415734655366877
+      ],
+      [
+        -0.125,
+        2.875
+      ],
+      [
+        -0.2949435052675764,
+        1.8103808169177087
+      ],
+      [
+        2.439977308203268,
+        0.16370695184986506
+      ],
+      [
+        -1.1390377577514328,
+        -1.966607924712217
+      ],
+      [
+        2.25,
+        0.625
+      ],
+      [
+        5.625,
+        0.875
+      ],
+      [
+        -0.5,
+        1.25
+      ],
+      [
+        3.880510992444541,
+        8.410906443105386
+      ],
+      [
+        1.75,
+        2.625
+      ],
+      [
+        -0.625,
+        1.875
+      ],
+      [
+        -0.75,
+        -0.875
+      ],
+      [
+        -0.25,
+        3.375
+      ],
+      [
+        1.6897811861291179,
+        4.435240360460041
+      ],
+      [
+        3.515453308361389,
+        -2.243939140489822
+      ],
+      [
+        1.25,
+        2.125
+      ],
+      [
+        1.0,
+        1.125
+      ],
+      [
+        0.25,
+        1.375
+      ],
+      [
+        1.6869526618038937,
+        4.150694359262218
+      ],
+      [
+        -0.5,
+        -1.625
+      ],
+      [
+        -1.375,
+        4.625
+      ],
+      [
+        3.772005170994759,
+        0.630103176988025
+      ],
+      [
+        3.00660517763727,
+        3.218530352232355
+      ],
+      [
+        2.465443343901763,
+        1.0696562324998944
+      ],
+      [
+        2.0,
+        1.0
+      ],
+      [
+        4.416780202527958,
+        1.2767359166503758
+      ],
+      [
+        4.103866957341258,
+        1.631617178546261
+      ],
+      [
+        5.495876709513139,
+        2.1546612381976473
+      ],
+      [
+        0.9730199075668781,
+        3.683641131688507
+      ],
+      [
+        -0.75,
+        4.0
+      ],
+      [
+        4.89189698779444,
+        -0.7064810574216929
+      ],
+      [
+        -4.0,
+        -1.75
+      ],
+      [
+        -1.125,
+        3.5
+      ],
+      [
+        -1.1735950987916972,
+        1.3142913927515647
+      ],
+      [
+        3.3767901398201197,
+        -0.9180618998418618
+      ],
+      [
+        1.1148241153787564,
+        4.323249074100601
+      ],
+      [
+        0.8363679096996628,
+        3.8270879806095945
+      ],
+      [
+        2.831177862704279,
+        2.5003415754430875
+      ],
+      [
+        2.375,
+        -1.0
+      ],
+      [
+        0.055691350890373914,
+        -0.5173235248780057
+      ],
+      [
+        3.477676130978007,
+        0.28695312060880895
+      ],
+      [
+        1.0,
+        1.375
+      ],
+      [
+        2.375,
+        -1.0
+      ],
+      [
+        -0.8969502234303236,
+        4.410549385443733
+      ],
+      [
+        2.519509539588162,
+        -0.08439147441860781
+      ],
+      [
+        1.625,
+        -0.75
+      ],
+      [
+        -2.875,
+        1.25
+      ],
+      [
+        0.8365524326536492,
+        0.9594826495506249
+      ],
+      [
+        2.7983793689654153,
+        2.0817840440074122
+      ],
+      [
+        1.7265900977301636,
+        4.778052691913864
+      ],
+      [
+        -3.3256696216531783,
+        -0.539364315598254
+      ],
+      [
+        2.0262459633915197,
+        4.942615516129431
+      ],
+      [
+        2.082693740018693,
+        3.804813559098214
+      ],
+      [
+        3.340878849942054,
+        4.638472802488581
+      ],
+      [
+        -0.18228496417452417,
+        4.87199586174032
+      ],
+      [
+        2.007005864014824,
+        4.35427404480173
+      ],
+      [
+        4.171706198740788,
+        6.657989208204374
+      ],
+      [
+        2.625,
+        0.5
+      ],
+      [
+        3.0,
+        3.125
+      ],
+      [
+        -0.375,
+        -0.375
+      ],
+      [
+        2.893811202831043,
+        1.8423752157534339
+      ],
+      [
+        3.0,
+        3.0
+      ],
+      [
+        1.0,
+        -0.375
+      ],
+      [
+        5.481260415154872,
+        3.5995462254642097
+      ],
+      [
+        2.875,
+        -0.625
+      ],
+      [
+        5.304274442326726,
+        1.1629091830484481
+      ],
+      [
+        -0.25,
+        1.75
+      ],
+      [
+        2.4069278905340123,
+        1.8788463246780271
+      ],
+      [
+        1.625,
+        1.375
+      ],
+      [
+        4.421593286020155,
+        5.817164024135667
+      ],
+      [
+        4.105832264335426,
+        -1.0064463285099288
+      ],
+      [
+        -1.4487239742405829,
+        -1.3640206387789635
+      ],
+      [
+        2.608269919259366,
+        0.5735354279753413
+      ],
+      [
+        1.5,
+        2.5
+      ],
+      [
+        -0.625,
+        -0.875
+      ],
+      [
+        2.125,
+        1.75
+      ],
+      [
+        3.458618547257213,
+        3.8343954552719186
+      ],
+      [
+        2.480827814272241,
+        2.4575590406867094
+      ],
+      [
+        -0.875,
+        -1.375
+      ],
+      [
+        0.7746004027994065,
+        -0.36107741138736443
+      ],
+      [
+        3.5473542792874557,
+        2.5106498381443876
+      ],
+      [
+        4.7498839202674645,
+        2.2620076579119988
+      ]
+    ],
+    "wrong_side": [
+      [
+        2.231346027501767,
+        0.7440620288188616
+      ],
+      [
+        -1.7182785456905156,
+        2.1235254561427124
+      ],
+      [
+        2.095854588422905,
+        1.159135821681709
+      ],
+      [
+        1.0555907898950412,
+        4.680377870932531
+      ],
+      [
+        0.09960403008642685,
+        3.548289706461868
+      ],
+      [
+        -0.026692850635947396,
+        3.7964635813462664
+      ],
+      [
+        -1.7967681518877705,
+        3.230420120050075
+      ],
+      [
+        3.607141405686731,
+        3.26749718073579
+      ],
+      [
+        0.7742235511408229,
+        1.8506280846820589
+      ],
+      [
+        3.6326739071067538,
+        5.5270365402227855
+      ],
+      [
+        -0.20115971534634902,
+        0.27748648825497807
+      ],
+      [
+        1.1526046692425593,
+        2.8743618654744485
+      ],
+      [
+        0.25,
+        1.5
+      ],
+      [
+        2.390789951409167,
+        1.4380630304157747
+      ],
+      [
+        7.001429150559553,
+        -0.24383031888562562
+      ],
+      [
+        1.5630000061780285,
+        3.095497100982906
+      ],
+      [
+        4.570775697725399,
+        2.8373374769625137
+      ],
+      [
+        4.842298029060908,
+        3.8469484956502193
+      ],
+      [
+        3.5496213431538837,
+        0.3238714610296419
+      ],
+      [
+        1.1363994718780734,
+        -3.468080013074843
+      ],
+      [
+        0.875,
+        0.75
+      ],
+      [
+        3.75,
+        2.125
+      ],
+      [
+        2.790036216095313,
+        2.416808657333018
+      ],
+      [
+        -1.9172843705518399,
+        0.1803238647604256
+      ],
+      [
+        1.5973927839122612,
+        -0.112109722772885
+      ],
+      [
+        3.0484550203095395,
+        1.5065976174099713
+      ],
+      [
+        -0.26148156704590375,
+        2.99419422281364
+      ],
+      [
+        3.6338001020331836,
+        4.359343835577901
+      ],
+      [
+        5.048676655220675,
+        3.5949032030612527
+      ],
+      [
+        3.375,
+        2.875
+      ],
+      [
+        -0.4630810731179791,
+        -1.2761561199869156
+      ],
+      [
+        2.7576056557803135,
+        4.14875812421088
+      ],
+      [
+        0.42698353108325354,
+        3.5086855241917045
+      ],
+      [
+        3.2022911171068134,
+        2.4770823397381987
+      ],
+      [
+        2.75,
+        -1.0
+      ],
+      [
+        3.0455429488484347,
+        1.7011397051174204
+      ],
+      [
+        2.57966085225649,
+        -1.8656279736034111
+      ],
+      [
+        1.0,
+        0.375
+      ],
+      [
+        2.0,
+        0.875
+      ],
+      [
+        4.076371887338912,
+        3.7717666912906314
+      ],
+      [
+        0.625,
+        2.25
+      ],
+      [
+        -0.4807395619556143,
+        3.499475140959217
+      ],
+      [
+        -0.4327388710227257,
+        1.2214923519510803
+      ],
+      [
+        4.205132773094092,
+        1.8530335205588613
+      ],
+      [
+        0.5,
+        2.875
+      ],
+      [
+        2.4235832226586345,
+        1.334140904141392
+      ],
+      [
+        2.401336855958975,
+        1.093449009840006
+      ],
+      [
+        3.662866997559404,
+        2.0524207429648302
+      ],
+      [
+        0.006103969549603044,
+        5.622396121839087
+      ],
+      [
+        4.923138804524363,
+        5.592742892961627
+      ],
+      [
+        -0.125,
+        -0.5
+      ],
+      [
+        1.375,
+        -0.125
+      ],
+      [
+        0.5427366074070339,
+        2.613658057894363
+      ],
+      [
+        1.6935662408201733,
+        2.890449700902289
+      ],
+      [
+        -2.375,
+        -1.25
+      ],
+      [
+        4.19304684861598,
+        3.4528822929181437
+      ],
+      [
+        2.059637892428312,
+        3.9978188674407034
+      ],
+      [
+        1.8620537620589361,
+        2.1381325191139267
+      ],
+      [
+        2.1760158502637346,
+        0.22783959267693724
+      ],
+      [
+        4.6741826694106345,
+        3.3367127324026122
+      ],
+      [
+        -1.3584109249318463,
+        3.748370967086159
+      ],
+      [
+        -0.47875324999853963,
+        2.0893281519228313
+      ],
+      [
+        1.5,
+        -0.625
+      ],
+      [
+        3.948438730537966,
+        3.1294004375828695
+      ],
+      [
+        1.875,
+        3.875
+      ],
+      [
+        1.0842499112532742,
+        -2.1660716429914393
+      ],
+      [
+        4.864142323614461,
+        1.8191522709190906
+      ],
+      [
+        3.057936402363761,
+        4.732880140970989
+      ],
+      [
+        1.8578748880517078,
+        5.240883355232212
+      ],
+      [
+        3.375,
+        2.75
+      ],
+      [
+        0.2167862540225725,
+        4.409487202332045
+      ],
+      [
+        3.5723935853722986,
+        1.0509456345112724
+      ],
+      [
+        3.762641777761613,
+        3.369583534288437
+      ],
+      [
+        4.5,
+        1.0
+      ],
+      [
+        3.9835310660649195,
+        2.612788442333348
+      ],
+      [
+        3.4100401640093265,
+        3.3381771177559663
+      ],
+      [
+        3.075217592993193,
+        5.238998984816565
+      ],
+      [
+        -1.8181374533976848,
+        0.81657636523067
+      ],
+      [
+        7.127637327228827,
+        5.517931027166779
+      ],
+      [
+        2.452267395790144,
+        -0.9542648859029033
+      ],
+      [
+        2.4442241691188626,
+        -2.477167845811135
+      ],
+      [
+        1.8797968049289726,
+        2.1168525590599923
+      ],
+      [
+        3.5593666237672097,
+        0.4502305962355529
+      ],
+      [
+        3.375,
+        2.625
+      ],
+      [
+        1.7705254260706953,
+        -0.569496826814538
+      ],
+      [
+        3.1649325082701973,
+        0.11713846957228419
+      ],
+      [
+        4.720271494541225,
+        -0.2767648884852292
+      ],
+      [
+        0.035581735220720445,
+        4.0893400407660945
+      ],
+      [
+        -0.7533935632714492,
+        2.588898522483369
+      ],
+      [
+        4.732669386507521,
+        -0.42699432630255096
+      ],
+      [
+        1.6350492739935658,
+        2.949361514456031
+      ],
+      [
+        5.062456346339706,
+        1.4115052686859868
+      ],
+      [
+        3.670677613987983,
+        3.4418837461242164
+      ],
+      [
+        3.6629727161581336,
+        -1.2316628248773802
+      ],
+      [
+        -0.7996888000460332,
+        3.6495695828581716
+      ],
+      [
+        -2.665641033564142,
+        0.2283731985893972
+      ],
+      [
+        -1.0553464943871478,
+        0.09920006737646767
+      ],
+      [
+        1.25,
+        2.625
+      ],
+      [
+        2.3747505627899277,
+        4.825883126812743
+      ],
+      [
+        2.375,
+        -1.25
+      ],
+      [
+        0.40407332733863716,
+        1.5650058856001818
+      ],
+      [
+        -2.6353882780332123,
+        4.134339338391749
+      ],
+      [
+        -0.4306746609646309,
+        0.8603109933642893
+      ],
+      [
+        0.5897322098327129,
+        0.5182800725368536
+      ],
+      [
+        3.5716888153234008,
+        2.1781104662156583
+      ],
+      [
+        1.3527298293179046,
+        5.473220265008129
+      ],
+      [
+        1.7251643369365737,
+        -0.5577673226929472
+      ],
+      [
+        1.1466356339589308,
+        5.706818009838255
+      ],
+      [
+        1.625,
+        3.0
+      ],
+      [
+        -0.6848380976627482,
+        2.745316265981678
+      ],
+      [
+        3.696310267688376,
+        4.433311544189659
+      ],
+      [
+        -0.388456692276097,
+        2.9165399733809187
+      ],
+      [
+        1.375,
+        -1.625
+      ],
+      [
+        1.875,
+        0.375
+      ],
+      [
+        1.375,
+        2.25
+      ],
+      [
+        3.4092718676762654,
+        2.462195311733564
+      ],
+      [
+        3.869829731445782,
+        3.314568865755773
+      ],
+      [
+        0.25,
+        -0.75
+      ],
+      [
+        -3.1007830569278205,
+        2.7415734655366877
+      ],
+      [
+        -0.125,
+        2.875
+      ],
+      [
+        -0.2949435052675764,
+        1.8103808169177087
+      ],
+      [
+        3.1191121651127816,
+        0.5065890458233229
+      ],
+      [
+        -1.1390377577514328,
+        -1.966607924712217
+      ],
+      [
+        2.25,
+        0.625
+      ],
+      [
+        5.625,
+        0.875
+      ],
+      [
+        -0.5,
+        1.25
+      ],
+      [
+        4.975812277830626,
+        10.17998541306083
+      ],
+      [
+        1.75,
+        2.625
+      ],
+      [
+        -0.625,
+        1.875
+      ],
+      [
+        -0.75,
+        -0.875
+      ],
+      [
+        -0.25,
+        3.375
+      ],
+      [
+        1.6424428419723758,
+        4.51631072863823
+      ],
+      [
+        4.201051711576797,
+        -1.9653564930470044
+      ],
+      [
+        1.25,
+        2.125
+      ],
+      [
+        1.0,
+        1.125
+      ],
+      [
+        0.25,
+        1.375
+      ],
+      [
+        1.9309003726457878,
+        4.809230037201871
+      ],
+      [
+        -0.5,
+        -1.625
+      ],
+      [
+        -1.375,
+        4.625
+      ],
+      [
+        3.769538656288147,
+        0.6761577861079171
+      ],
+      [
+        3.5912178712748797,
+        4.018841899005073
+      ],
+      [
+        2.465443343901763,
+        1.0696562324998944
+      ],
+      [
+        2.0,
+        1.0
+      ],
+      [
+        5.647826614668089,
+        2.403979256665787
+      ],
+      [
+        4.364066172604386,
+        1.743207578884434
+      ],
+      [
+        6.079508981249999,
+        2.660117380325161
+      ],
+      [
+        1.0936470845147697,
+        3.9972145368351057
+      ],
+      [
+        -0.75,
+        4.0
+      ],
+      [
+        5.172146409279208,
+        -0.8023340061469164
+      ],
+      [
+        -4.0,
+        -1.75
+      ],
+      [
+        -1.125,
+        3.5
+      ],
+      [
+        -0.6937521435451295,
+        2.124749754854073
+      ],
+      [
+        3.65881400554969,
+        -0.933211938367324
+      ],
+      [
+        1.560791133983035,
+        4.776122128992426
+      ],
+      [
+        0.8024484709799133,
+        4.1646380619222505
+      ],
+      [
+        2.8134770143018235,
+        2.5228009175875172
+      ],
+      [
+        2.375,
+        -1.0
+      ],
+      [
+        0.5348894397598264,
+        -0.20248438715992423
+      ],
+      [
+        3.711556747702498,
+        0.756292778183701
+      ],
+      [
+        1.0,
+        1.375
+      ],
+      [
+        2.375,
+        -1.0
+      ],
+      [
+        -1.184567333146262,
+        4.188256693974541
+      ],
+      [
+        2.6633081106681313,
+        0.054312664389344595
+      ],
+      [
+        1.625,
+        -0.75
+      ],
+      [
+        -2.875,
+        1.25
+      ],
+      [
+        0.8785420189696983,
+        1.0933660904176912
+      ],
+      [
+        2.8449979590968173,
+        2.0679636547217286
+      ],
+      [
+        1.8582537405538597,
+        5.023379263080379
+      ],
+      [
+        -3.3994213357337504,
+        0.07902573418712155
+      ],
+      [
+        2.036030028578497,
+        5.553230754676756
+      ],
+      [
+        2.1502230458343896,
+        3.920836868627042
+      ],
+      [
+        3.394519739760834,
+        4.653951576928124
+      ],
+      [
+        -0.13597172677566133,
+        5.074516668082683
+      ],
+      [
+        2.2131489936318,
+        4.594553001282054
+      ],
+      [
+        4.965080630991645,
+        7.238199586597905
+      ],
+      [
+        2.625,
+        0.5
+      ],
+      [
+        3.0,
+        3.125
+      ],
+      [
+        -0.375,
+        -0.375
+      ],
+      [
+        2.893811202831043,
+        1.8423752157534339
+      ],
+      [
+        3.0,
+        3.0
+      ],
+      [
+        1.0,
+        -0.375
+      ],
+      [
+        6.032005591306267,
+        3.749137920981511
+      ],
+      [
+        2.875,
+        -0.625
+      ],
+      [
+        5.400568539929093,
+        1.134125152000031
+      ],
+      [
+        -0.25,
+        1.75
+      ],
+      [
+        2.4421393344350744,
+        1.8507490397202606
+      ],
+      [
+        1.625,
+        1.375
+      ],
+      [
+        4.7446479833847235,
+        6.227027596703368
+      ],
+      [
+        4.520771042020591,
+        -0.93942325239289
+      ],
+      [
+        -1.281793488956627,
+        -1.016069677338162
+      ],
+      [
+        3.0657379614095057,
+        1.0232266192909922
+      ],
+      [
+        1.5,
+        2.5
+      ],
+      [
+        -0.625,
+        -0.875
+      ],
+      [
+        2.125,
+        1.75
+      ],
+      [
+        3.821446427565245,
+        4.530781665892322
+      ],
+      [
+        2.5553200869603168,
+        2.5098605518551893
+      ],
+      [
+        -0.875,
+        -1.375
+      ],
+      [
+        0.9001963859172253,
+        -0.29799497528771596
+      ],
+      [
+        3.5473542792874557,
+        2.5106498381443876
+      ],
+      [
+        4.886156678512933,
+        2.1962955487038918
+      ]
+    ]
+  }
+}

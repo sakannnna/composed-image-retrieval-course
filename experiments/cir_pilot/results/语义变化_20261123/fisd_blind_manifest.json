@@ -1,0 +1,1804 @@
+{
+  "rows": [
+    {
+      "query_id": 1,
+      "relative_caption": "Change the bunches of parsley to bunches of cilantro.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\001\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\001\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\001\\b.png"
+      ]
+    },
+    {
+      "query_id": 2,
+      "relative_caption": "Change the color of the jay from red to blue.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\002\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\002\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\002\\b.png"
+      ]
+    },
+    {
+      "query_id": 3,
+      "relative_caption": "Remove the cake entirely and replace it with a series of large, flat rocks arranged in a stair-like formation, still outdoors, with the human figures now sitting on the rocks.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\003\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\003\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\003\\b.png"
+      ]
+    },
+    {
+      "query_id": 4,
+      "relative_caption": "Replace the vintage car with an army tank.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\004\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\004\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\004\\b.png"
+      ]
+    },
+    {
+      "query_id": 5,
+      "relative_caption": "Change the color of the limousine from white to black.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\005\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\005\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\005\\b.png"
+      ]
+    },
+    {
+      "query_id": 6,
+      "relative_caption": "Change the color of the models dress from pink to blue.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\006\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\006\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\006\\b.png"
+      ]
+    },
+    {
+      "query_id": 7,
+      "relative_caption": "Change the scene to a grassy field.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\007\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\007\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\007\\b.png"
+      ]
+    },
+    {
+      "query_id": 8,
+      "relative_caption": "Change the color of the beverage to pink.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\008\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\008\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\008\\b.png"
+      ]
+    },
+    {
+      "query_id": 9,
+      "relative_caption": "Change the color of the stove from white to red.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\009\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\009\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\009\\b.png"
+      ]
+    },
+    {
+      "query_id": 10,
+      "relative_caption": "Change the outdoor parking spot to an indoor garage.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\010\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\010\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\010\\b.png"
+      ]
+    },
+    {
+      "query_id": 11,
+      "relative_caption": "Remove the butterfly from the image and replace it with a centipede.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\011\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\011\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\011\\b.png"
+      ]
+    },
+    {
+      "query_id": 12,
+      "relative_caption": "Change the womans clothing to a black shirt.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\012\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\012\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\012\\b.png"
+      ]
+    },
+    {
+      "query_id": 13,
+      "relative_caption": "Edit the image to change the metallic face into a skull made of transparent material, while maintaining the human skeleton face shape.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\013\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\013\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\013\\b.png"
+      ]
+    },
+    {
+      "query_id": 14,
+      "relative_caption": "Change the guys clothes to casual attire.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\014\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\014\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\014\\b.png"
+      ]
+    },
+    {
+      "query_id": 15,
+      "relative_caption": "Replace the roast chicken with a vegetable stir-fry.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\015\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\015\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\015\\b.png"
+      ]
+    },
+    {
+      "query_id": 16,
+      "relative_caption": "Change the color of the robes from purple and red to blue and green.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\016\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\016\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\016\\b.png"
+      ]
+    },
+    {
+      "query_id": 17,
+      "relative_caption": "Replace the bowling ball with a soccer ball.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\017\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\017\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\017\\b.png"
+      ]
+    },
+    {
+      "query_id": 18,
+      "relative_caption": "Change the setting from dessert to grass and bushes environment.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\018\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\018\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\018\\b.png"
+      ]
+    },
+    {
+      "query_id": 19,
+      "relative_caption": "Change the color of the moth from white to black.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\019\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\019\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\019\\b.png"
+      ]
+    },
+    {
+      "query_id": 20,
+      "relative_caption": "Change the grassy lawn to a sandy beach.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\020\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\020\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\020\\b.png"
+      ]
+    },
+    {
+      "query_id": 21,
+      "relative_caption": "Edit the image to change the mans cowboy hat into a hard hat.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\021\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\021\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\021\\b.png"
+      ]
+    },
+    {
+      "query_id": 22,
+      "relative_caption": "Change a girl into a boy.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\022\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\022\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\022\\b.png"
+      ]
+    },
+    {
+      "query_id": 23,
+      "relative_caption": "Change the tool room background to a park setting.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\023\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\023\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\023\\b.png"
+      ]
+    },
+    {
+      "query_id": 24,
+      "relative_caption": "Change the type of couch from a tan one to a white wicker couch.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\024\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\024\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\024\\b.png"
+      ]
+    },
+    {
+      "query_id": 25,
+      "relative_caption": "Change the boat to a wooden structure.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\025\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\025\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\025\\b.png"
+      ]
+    },
+    {
+      "query_id": 26,
+      "relative_caption": "Remove the oysters from the plates and replace them with a selection of colorful fruits.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\026\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\026\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\026\\b.png"
+      ]
+    },
+    {
+      "query_id": 27,
+      "relative_caption": "Change the color of the leaf that the caterpillars are crawling on to pink and green.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\027\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\027\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\027\\b.png"
+      ]
+    },
+    {
+      "query_id": 28,
+      "relative_caption": "Change the colors of the seahorse to blue.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\028\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\028\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\028\\b.png"
+      ]
+    },
+    {
+      "query_id": 29,
+      "relative_caption": "Change the street setting to a park environment.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\029\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\029\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\029\\b.png"
+      ]
+    },
+    {
+      "query_id": 30,
+      "relative_caption": "Edit the image to replace the rack of clothes with a matching set of shelves containing cloth bins, maintaining a consistent theme.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\030\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\030\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\030\\b.png"
+      ]
+    },
+    {
+      "query_id": 31,
+      "relative_caption": "Change the color of the womans dress from tan to blue.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\031\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\031\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\031\\b.png"
+      ]
+    },
+    {
+      "query_id": 32,
+      "relative_caption": "Change the black cat to a white cat.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\032\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\032\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\032\\b.png"
+      ]
+    },
+    {
+      "query_id": 33,
+      "relative_caption": "Remove some of the existing blue flowers and replace them with green icing leaves to create a more balanced and natural look.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\033\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\033\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\033\\b.png"
+      ]
+    },
+    {
+      "query_id": 34,
+      "relative_caption": "Change the gender of the performers on the ice to create an image of a woman and woman performing a routine.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\034\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\034\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\034\\b.png"
+      ]
+    },
+    {
+      "query_id": 35,
+      "relative_caption": "Edit the image to change the mans surroundings from a walkway to a beach.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\035\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\035\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\035\\b.png"
+      ]
+    },
+    {
+      "query_id": 36,
+      "relative_caption": "Change the color of the jeep from green to red.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\036\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\036\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\036\\b.png"
+      ]
+    },
+    {
+      "query_id": 37,
+      "relative_caption": "Change the color of the lizard from red to green.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\037\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\037\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\037\\b.png"
+      ]
+    },
+    {
+      "query_id": 38,
+      "relative_caption": "Edit the image to change the color of the bowls from copper to silver.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\038\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\038\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\038\\b.png"
+      ]
+    },
+    {
+      "query_id": 39,
+      "relative_caption": "Edit the image to change the mans outfit to a doctors coat and stethoscope, with medical equipment in the background.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\039\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\039\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\039\\b.png"
+      ]
+    },
+    {
+      "query_id": 40,
+      "relative_caption": "Change the man and womans attire from wedding attire to casual clothes.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\040\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\040\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\040\\b.png"
+      ]
+    },
+    {
+      "query_id": 41,
+      "relative_caption": "Edit the image to change the color of the mans fedora and suit to red.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\041\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\041\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\041\\b.png"
+      ]
+    },
+    {
+      "query_id": 42,
+      "relative_caption": "Change the pattern of the womans shirt from solid to striped.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\042\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\042\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\042\\b.png"
+      ]
+    },
+    {
+      "query_id": 43,
+      "relative_caption": "Change the color and style of the brides outfit to match the grooms traditional attire.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\043\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\043\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\043\\b.png"
+      ]
+    },
+    {
+      "query_id": 44,
+      "relative_caption": "Change the girl to a toddler.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\044\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\044\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\044\\b.png"
+      ]
+    },
+    {
+      "query_id": 45,
+      "relative_caption": "Edit the image to change the sand turtle into a sand sculpture of a different animal, such as a sand crab.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\045\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\045\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\045\\b.png"
+      ]
+    },
+    {
+      "query_id": 46,
+      "relative_caption": "Remove the helmet and replace the bike shirt and shorts with regular clothing.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\046\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\046\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\046\\b.png"
+      ]
+    },
+    {
+      "query_id": 47,
+      "relative_caption": "Change the girls footwear from sneakers to sandals.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\047\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\047\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\047\\b.png"
+      ]
+    },
+    {
+      "query_id": 48,
+      "relative_caption": "Change the dog's color from black to brown, and adjust the room's color to better match the dog's color.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\048\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\048\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\048\\b.png"
+      ]
+    },
+    {
+      "query_id": 49,
+      "relative_caption": "Change the setting of the image from snowy landscape to rock.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\049\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\049\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\049\\b.png"
+      ]
+    },
+    {
+      "query_id": 50,
+      "relative_caption": "Change the basketball to a soccer ball.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\050\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\050\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\050\\b.png"
+      ]
+    },
+    {
+      "query_id": 51,
+      "relative_caption": "Change the blow up water float into a small rowboat.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\051\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\051\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\051\\b.png"
+      ]
+    },
+    {
+      "query_id": 52,
+      "relative_caption": "Edit the image to change the floor from wooden to a polished marble.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\052\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\052\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\052\\b.png"
+      ]
+    },
+    {
+      "query_id": 53,
+      "relative_caption": "Change the white flowers to red roses.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\053\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\053\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\053\\b.png"
+      ]
+    },
+    {
+      "query_id": 54,
+      "relative_caption": "Replace the watermelon juice with pineapple juice.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\054\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\054\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\054\\b.png"
+      ]
+    },
+    {
+      "query_id": 55,
+      "relative_caption": "Change the lion into a tiger.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\055\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\055\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\055\\b.png"
+      ]
+    },
+    {
+      "query_id": 56,
+      "relative_caption": "Change the color of mans jacket to orange.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\056\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\056\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\056\\b.png"
+      ]
+    },
+    {
+      "query_id": 57,
+      "relative_caption": "Change the color of the flowers surrounding the SUV to red.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\057\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\057\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\057\\b.png"
+      ]
+    },
+    {
+      "query_id": 58,
+      "relative_caption": "Change the woman to a man.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\058\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\058\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\058\\b.png"
+      ]
+    },
+    {
+      "query_id": 59,
+      "relative_caption": "Replace the second sheep with a goat.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\059\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\059\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\059\\b.png"
+      ]
+    },
+    {
+      "query_id": 60,
+      "relative_caption": "Change the color of the parrot to blue.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\060\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\060\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\060\\b.png"
+      ]
+    },
+    {
+      "query_id": 61,
+      "relative_caption": "Change the color of the ladybug from black and red to yellow and black.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\061\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\061\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\061\\b.png"
+      ]
+    },
+    {
+      "query_id": 62,
+      "relative_caption": "Change the color of the balloons from purple and pink to blue and green.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\062\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\062\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\062\\b.png"
+      ]
+    },
+    {
+      "query_id": 63,
+      "relative_caption": "Edit the image to change the color of the ceiling to blue.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\063\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\063\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\063\\b.png"
+      ]
+    },
+    {
+      "query_id": 64,
+      "relative_caption": "Change the surface of the street to a dirt trail.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\064\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\064\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\064\\b.png"
+      ]
+    },
+    {
+      "query_id": 65,
+      "relative_caption": "Edit the image to replace the flower candies with different candies that complement the chocolate theme, such as chocolate chips.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\065\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\065\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\065\\b.png"
+      ]
+    },
+    {
+      "query_id": 66,
+      "relative_caption": "Change the image to show a large white rabbit instead of a small brown hamster.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\066\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\066\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\066\\b.png"
+      ]
+    },
+    {
+      "query_id": 67,
+      "relative_caption": "Change the object that the man is riding from a bicycle to a skateboard.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\067\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\067\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\067\\b.png"
+      ]
+    },
+    {
+      "query_id": 68,
+      "relative_caption": "Change the mans relaxation location from a hammock to a jacuzzi.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\068\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\068\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\068\\b.png"
+      ]
+    },
+    {
+      "query_id": 69,
+      "relative_caption": "Change the color of the womans dress from mint to lavender.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\069\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\069\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\069\\b.png"
+      ]
+    },
+    {
+      "query_id": 70,
+      "relative_caption": "Modify the image to replace the dog with a different animal, such as a cat.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\070\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\070\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\070\\b.png"
+      ]
+    },
+    {
+      "query_id": 71,
+      "relative_caption": "Change the object near the koala from a tree to a pole.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\071\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\071\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\071\\b.png"
+      ]
+    },
+    {
+      "query_id": 72,
+      "relative_caption": "Replace the didgeridoo with a saxophone.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\072\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\072\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\072\\b.png"
+      ]
+    },
+    {
+      "query_id": 73,
+      "relative_caption": "Replace the statue of a giraffe with a statue of a hippo.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\073\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\073\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\073\\b.png"
+      ]
+    },
+    {
+      "query_id": 74,
+      "relative_caption": "Change the group of young men into a group of young women.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\074\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\074\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\074\\b.png"
+      ]
+    },
+    {
+      "query_id": 75,
+      "relative_caption": "Change the color of the carriage from white to black.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\075\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\075\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\075\\b.png"
+      ]
+    },
+    {
+      "query_id": 76,
+      "relative_caption": "Change the setting of the image to a racing track.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\076\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\076\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\076\\b.png"
+      ]
+    },
+    {
+      "query_id": 77,
+      "relative_caption": "Change the womans surroundings to a traditional library setting.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\077\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\077\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\077\\b.png"
+      ]
+    },
+    {
+      "query_id": 78,
+      "relative_caption": "Change the eagle to a falcon.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\078\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\078\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\078\\b.png"
+      ]
+    },
+    {
+      "query_id": 79,
+      "relative_caption": "Change the setting of the man from sitting in a rickshaw to sitting on a park bench.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\079\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\079\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\079\\b.png"
+      ]
+    },
+    {
+      "query_id": 80,
+      "relative_caption": "Change the color of the flower in the bottom left corner of the image to red.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\080\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\080\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\080\\b.png"
+      ]
+    },
+    {
+      "query_id": 81,
+      "relative_caption": "Change the location of the printer from table to the floor.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\081\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\081\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\081\\b.png"
+      ]
+    },
+    {
+      "query_id": 82,
+      "relative_caption": "Change the type of flooring to a grass surface.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\082\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\082\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\082\\b.png"
+      ]
+    },
+    {
+      "query_id": 83,
+      "relative_caption": "Change the color of the wall from yellow to blue.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\083\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\083\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\083\\b.png"
+      ]
+    },
+    {
+      "query_id": 84,
+      "relative_caption": "Edit the image to change the costumes color scheme.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\084\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\084\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\084\\b.png"
+      ]
+    },
+    {
+      "query_id": 85,
+      "relative_caption": "Change the artichoke to a purple eggplant.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\085\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\085\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\085\\b.png"
+      ]
+    },
+    {
+      "query_id": 86,
+      "relative_caption": "Change the scene to a tower light house beside a sandy beach.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\086\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\086\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\086\\b.png"
+      ]
+    },
+    {
+      "query_id": 87,
+      "relative_caption": "Change the color of the pot from blue to green.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\087\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\087\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\087\\b.png"
+      ]
+    },
+    {
+      "query_id": 88,
+      "relative_caption": "Change the color of the limousine to black.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\088\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\088\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\088\\b.png"
+      ]
+    },
+    {
+      "query_id": 89,
+      "relative_caption": "Change the color of the house from white to blue.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\089\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\089\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\089\\b.png"
+      ]
+    },
+    {
+      "query_id": 90,
+      "relative_caption": "Change the color of the car from red to green.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\090\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\090\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\090\\b.png"
+      ]
+    },
+    {
+      "query_id": 91,
+      "relative_caption": "Replace the brick wall with a mental wall.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\091\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\091\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\091\\b.png"
+      ]
+    },
+    {
+      "query_id": 92,
+      "relative_caption": "Change the scene to take place in a garden with the man and woman sitting on a bench, while softly illuminated by twinkling string lights strung between trees.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\092\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\092\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\092\\b.png"
+      ]
+    },
+    {
+      "query_id": 93,
+      "relative_caption": "Change the color of the tree leaves to red.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\093\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\093\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\093\\b.png"
+      ]
+    },
+    {
+      "query_id": 94,
+      "relative_caption": "Change the material of the bag from leather to denim.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\094\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\094\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\094\\b.png"
+      ]
+    },
+    {
+      "query_id": 95,
+      "relative_caption": "Change the womans hair color to blonde.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\095\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\095\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\095\\b.png"
+      ]
+    },
+    {
+      "query_id": 96,
+      "relative_caption": "Change the color of the meat from red to green.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\096\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\096\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\096\\b.png"
+      ]
+    },
+    {
+      "query_id": 97,
+      "relative_caption": "Change the color of the SUV to red and replace the building with a park.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\097\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\097\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\097\\b.png"
+      ]
+    },
+    {
+      "query_id": 98,
+      "relative_caption": "Modify the image so that the bee is now sitting on a purple flower instead of a red one.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\098\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\098\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\098\\b.png"
+      ]
+    },
+    {
+      "query_id": 99,
+      "relative_caption": "Change the drink from coffee to juice.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\099\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\099\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\099\\b.png"
+      ]
+    },
+    {
+      "query_id": 100,
+      "relative_caption": "Change the bird into a reptile.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\100\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\100\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\100\\b.png"
+      ]
+    },
+    {
+      "query_id": 101,
+      "relative_caption": "Change the color of the lilies from pink to blue.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\101\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\101\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\101\\b.png"
+      ]
+    },
+    {
+      "query_id": 102,
+      "relative_caption": "Change the models outfit to a red dress and swap high heels with comfortable sneakers.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\102\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\102\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\102\\b.png"
+      ]
+    },
+    {
+      "query_id": 103,
+      "relative_caption": "Change the color of the tree leaves to green.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\103\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\103\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\103\\b.png"
+      ]
+    },
+    {
+      "query_id": 104,
+      "relative_caption": "Change the mans pose to be leaning against the car with his hands still in his pockets.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\104\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\104\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\104\\b.png"
+      ]
+    },
+    {
+      "query_id": 105,
+      "relative_caption": "Change the corner of the room to a professional music studio setting.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\105\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\105\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\105\\b.png"
+      ]
+    },
+    {
+      "query_id": 106,
+      "relative_caption": "Change the color of the jellyfish to pink.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\106\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\106\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\106\\b.png"
+      ]
+    },
+    {
+      "query_id": 107,
+      "relative_caption": "Change the ice cream serving container to a waffle bowl.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\107\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\107\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\107\\b.png"
+      ]
+    },
+    {
+      "query_id": 108,
+      "relative_caption": "Change the color of the dress from white and black to red.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\108\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\108\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\108\\b.png"
+      ]
+    },
+    {
+      "query_id": 109,
+      "relative_caption": "Edit the image so that the jukebox is replaced with a vintage radio.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\109\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\109\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\109\\b.png"
+      ]
+    },
+    {
+      "query_id": 110,
+      "relative_caption": "Change the boat to a kayak.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\110\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\110\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\110\\b.png"
+      ]
+    },
+    {
+      "query_id": 111,
+      "relative_caption": "Change the animal from a mule to a horse.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\111\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\111\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\111\\b.png"
+      ]
+    },
+    {
+      "query_id": 112,
+      "relative_caption": "Change the color of the dragonfly to purple.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\112\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\112\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\112\\b.png"
+      ]
+    },
+    {
+      "query_id": 113,
+      "relative_caption": "Change the large jeep style limousine into a classic red convertible sports car.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\113\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\113\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\113\\b.png"
+      ]
+    },
+    {
+      "query_id": 114,
+      "relative_caption": "Modify the image to change the floor tiles from tile to hardwood.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\114\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\114\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\114\\b.png"
+      ]
+    },
+    {
+      "query_id": 115,
+      "relative_caption": "Edit the image to replace the metal lamp with a vintage table lamp.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\115\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\115\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\115\\b.png"
+      ]
+    },
+    {
+      "query_id": 116,
+      "relative_caption": "Change the moths habitat from a flower to a fern leaf.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\116\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\116\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\116\\b.png"
+      ]
+    },
+    {
+      "query_id": 117,
+      "relative_caption": "Change the color of the candles to match the cake.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\117\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\117\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\117\\b.png"
+      ]
+    },
+    {
+      "query_id": 118,
+      "relative_caption": "Modify the image to show soccer players wearing casual clothes, rather than uniforms.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\118\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\118\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\118\\b.png"
+      ]
+    },
+    {
+      "query_id": 119,
+      "relative_caption": "Change the image to show a leopard instead of a lion.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\119\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\119\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\119\\b.png"
+      ]
+    },
+    {
+      "query_id": 120,
+      "relative_caption": "Edit the image to change the setting of the piano from a close-up view of the keys to a piano in a concert hall with stage lighting.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\120\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\120\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\120\\b.png"
+      ]
+    },
+    {
+      "query_id": 121,
+      "relative_caption": "Remove the raw meat and replace it with a variety of colorful fruits and vegetables.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\121\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\121\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\121\\b.png"
+      ]
+    },
+    {
+      "query_id": 122,
+      "relative_caption": "Replace the grapefruit with a sliced watermelon on the plate.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\122\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\122\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\122\\b.png"
+      ]
+    },
+    {
+      "query_id": 123,
+      "relative_caption": "Remove the hats from the men and have them reaching up to catch the frisbee instead of just standing.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\123\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\123\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\123\\b.png"
+      ]
+    },
+    {
+      "query_id": 124,
+      "relative_caption": "Edit the image to change the boys knit cap to a beret.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\124\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\124\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\124\\b.png"
+      ]
+    },
+    {
+      "query_id": 125,
+      "relative_caption": "Change the plain white background for a more interesting setting, such as a rustic wooden table.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\125\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\125\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\125\\b.png"
+      ]
+    },
+    {
+      "query_id": 126,
+      "relative_caption": "Change the flying eagle into a soaring hawk.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\126\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\126\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\126\\b.png"
+      ]
+    },
+    {
+      "query_id": 127,
+      "relative_caption": "Change the animal from a sea otter in a marine environment to a fox in a forest.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\127\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\127\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\127\\b.png"
+      ]
+    },
+    {
+      "query_id": 128,
+      "relative_caption": "Edit the image to change the color of the boys sports uniform.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\128\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\128\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\128\\b.png"
+      ]
+    },
+    {
+      "query_id": 129,
+      "relative_caption": "Edit the image to highlight a different type of impressive tableware, such as a glass or metal bowl, instead of chinaware.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\129\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\129\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\129\\b.png"
+      ]
+    },
+    {
+      "query_id": 130,
+      "relative_caption": "Modify the image to show a stack of croissants instead of pancakes.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\130\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\130\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\130\\b.png"
+      ]
+    },
+    {
+      "query_id": 131,
+      "relative_caption": "Edit the image to replace the Leffe beer with a soft drink, such as Coca-Cola.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\131\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\131\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\131\\b.png"
+      ]
+    },
+    {
+      "query_id": 132,
+      "relative_caption": "Change the setting of the image to a modern, upscale hotel room.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\132\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\132\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\132\\b.png"
+      ]
+    },
+    {
+      "query_id": 133,
+      "relative_caption": "Change the scene to a group of young women playing musical instruments in a modern music studio.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\133\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\133\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\133\\b.png"
+      ]
+    },
+    {
+      "query_id": 134,
+      "relative_caption": "Edit the image to replace the red cherries with blueberries.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\134\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\134\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\134\\b.png"
+      ]
+    },
+    {
+      "query_id": 135,
+      "relative_caption": "Edit the image to change the hat the man is wearing to a New York Yankees hat.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\135\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\135\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\135\\b.png"
+      ]
+    },
+    {
+      "query_id": 136,
+      "relative_caption": "Edit the image to change the helmet held by the bronze person to a sword.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\136\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\136\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\136\\b.png"
+      ]
+    },
+    {
+      "query_id": 137,
+      "relative_caption": "Replace the bottle in the mans hand with a cup of coffee.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\137\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\137\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\137\\b.png"
+      ]
+    },
+    {
+      "query_id": 138,
+      "relative_caption": "Show a smaller group of women, without helmets, rollerblading in a park instead of skating.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\138\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\138\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\138\\b.png"
+      ]
+    },
+    {
+      "query_id": 139,
+      "relative_caption": "Edit the image to change the setting of the car from a building on display to a scenic outdoor environment.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\139\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\139\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\139\\b.png"
+      ]
+    },
+    {
+      "query_id": 140,
+      "relative_caption": "Change the color of the helicopter from gray to blue.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\140\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\140\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\140\\b.png"
+      ]
+    },
+    {
+      "query_id": 141,
+      "relative_caption": "Change the yellow tram to a single-decker green bus.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\141\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\141\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\141\\b.png"
+      ]
+    },
+    {
+      "query_id": 142,
+      "relative_caption": "Remove the vehicles from the scene and replace them with large boulders.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\142\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\142\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\142\\b.png"
+      ]
+    },
+    {
+      "query_id": 143,
+      "relative_caption": "Edit the image to show the motorcycle riding on a scenic mountain road instead of a regular road.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\143\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\143\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\143\\b.png"
+      ]
+    },
+    {
+      "query_id": 144,
+      "relative_caption": "Change the colors of the tents from red and white to blue and yellow.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\144\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\144\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\144\\b.png"
+      ]
+    },
+    {
+      "query_id": 145,
+      "relative_caption": "Change the color of the car that is currently gray to blue.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\145\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\145\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\145\\b.png"
+      ]
+    },
+    {
+      "query_id": 146,
+      "relative_caption": "Change the location of the cat to a cozy armchair inside a house.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\146\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\146\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\146\\b.png"
+      ]
+    },
+    {
+      "query_id": 147,
+      "relative_caption": "Change the mans outfit to a red shirt and blue jeans.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\147\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\147\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\147\\b.png"
+      ]
+    },
+    {
+      "query_id": 148,
+      "relative_caption": "Edit the image to replace the seafood with a selection of different types of pastries.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\148\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\148\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\148\\b.png"
+      ]
+    },
+    {
+      "query_id": 149,
+      "relative_caption": "Change the image from color to black and white.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\149\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\149\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\149\\b.png"
+      ]
+    },
+    {
+      "query_id": 150,
+      "relative_caption": "Change the monkey into a large, colorful parrot.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\150\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\150\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\150\\b.png"
+      ]
+    },
+    {
+      "query_id": 151,
+      "relative_caption": "Modify the image to change the spiders surroundings to a colorful, blooming meadow.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\151\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\151\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\151\\b.png"
+      ]
+    },
+    {
+      "query_id": 152,
+      "relative_caption": "Change the white vehicle to a red fire truck.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\152\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\152\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\152\\b.png"
+      ]
+    },
+    {
+      "query_id": 153,
+      "relative_caption": "Replace the garnishes with pumpkins instead of cherries.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\153\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\153\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\153\\b.png"
+      ]
+    },
+    {
+      "query_id": 154,
+      "relative_caption": "Change the wooden bench to a picnic table.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\154\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\154\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\154\\b.png"
+      ]
+    },
+    {
+      "query_id": 155,
+      "relative_caption": "Change the woman in the image to a man.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\155\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\155\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\155\\b.png"
+      ]
+    },
+    {
+      "query_id": 156,
+      "relative_caption": "Change the scene to a more scenic location, such as a beach at sunset.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\156\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\156\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\156\\b.png"
+      ]
+    },
+    {
+      "query_id": 157,
+      "relative_caption": "Edit the image to change the mans clothing to a traditional dress from a different culture, such as a Japanese kimono.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\157\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\157\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\157\\b.png"
+      ]
+    },
+    {
+      "query_id": 158,
+      "relative_caption": "Change the black tiled floor to white marble tiles.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\158\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\158\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\158\\b.png"
+      ]
+    },
+    {
+      "query_id": 159,
+      "relative_caption": "Change the color of the grapes from green to purple.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\159\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\159\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\159\\b.png"
+      ]
+    },
+    {
+      "query_id": 160,
+      "relative_caption": "Edit the image so that the bottle of milk is replaced with a bottle of orange juice.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\160\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\160\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\160\\b.png"
+      ]
+    },
+    {
+      "query_id": 161,
+      "relative_caption": "Change the image so that the leopard is lying down in a savannah instead of standing in a forest.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\161\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\161\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\161\\b.png"
+      ]
+    },
+    {
+      "query_id": 162,
+      "relative_caption": "Change womans sunglasses color to blue and shirt color to grey.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\162\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\162\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\162\\b.png"
+      ]
+    },
+    {
+      "query_id": 163,
+      "relative_caption": "Change the color of the car from maroon to blue.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\163\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\163\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\163\\b.png"
+      ]
+    },
+    {
+      "query_id": 164,
+      "relative_caption": "Make the womans jacket green and change the background behind her to a scene of a lush forest.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\164\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\164\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\164\\b.png"
+      ]
+    },
+    {
+      "query_id": 165,
+      "relative_caption": "Edit the image to add a moss-covered tree trunk instead of the rock.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\165\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\165\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\165\\b.png"
+      ]
+    },
+    {
+      "query_id": 166,
+      "relative_caption": "Change the color of the persons shoes to black.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\166\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\166\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\166\\b.png"
+      ]
+    },
+    {
+      "query_id": 167,
+      "relative_caption": "Replace the civilian car with a military jeep.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\167\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\167\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\167\\b.png"
+      ]
+    },
+    {
+      "query_id": 168,
+      "relative_caption": "Change the skateboarder from male to female.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\168\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\168\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\168\\b.png"
+      ]
+    },
+    {
+      "query_id": 169,
+      "relative_caption": "Change the red panda to giant panda.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\169\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\169\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\169\\b.png"
+      ]
+    },
+    {
+      "query_id": 170,
+      "relative_caption": "Replace the steak in the sandwich with chicken.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\170\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\170\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\170\\b.png"
+      ]
+    },
+    {
+      "query_id": 171,
+      "relative_caption": "Change the womans shirt color to blue.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\171\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\171\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\171\\b.png"
+      ]
+    },
+    {
+      "query_id": 172,
+      "relative_caption": "Change the guys hair color to blonde.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\172\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\172\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\172\\b.png"
+      ]
+    },
+    {
+      "query_id": 173,
+      "relative_caption": "Change the parking lot to a park.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\173\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\173\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\173\\b.png"
+      ]
+    },
+    {
+      "query_id": 174,
+      "relative_caption": "Change the ethnicity of the women to Asian.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\174\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\174\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\174\\b.png"
+      ]
+    },
+    {
+      "query_id": 175,
+      "relative_caption": "Change the scene from a stadium to an open countryside.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\175\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\175\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\175\\b.png"
+      ]
+    },
+    {
+      "query_id": 176,
+      "relative_caption": "Edit the image to show a cup on a table with juice in it instead of milk.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\176\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\176\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\176\\b.png"
+      ]
+    },
+    {
+      "query_id": 177,
+      "relative_caption": "Edit the image to replace all the red straws with yellow ones to make them more harmonious with the color of the lemons.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\177\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\177\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\177\\b.png"
+      ]
+    },
+    {
+      "query_id": 178,
+      "relative_caption": "Edit the image to change the shape of the toilet from elongated to round.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\178\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\178\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\178\\b.png"
+      ]
+    },
+    {
+      "query_id": 179,
+      "relative_caption": "Edit the image to replace the bread on top of the casserole with croutons.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\179\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\179\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\179\\b.png"
+      ]
+    },
+    {
+      "query_id": 180,
+      "relative_caption": "Change the cow into a different animal, such as a deer.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\180\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\180\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\180\\b.png"
+      ]
+    },
+    {
+      "query_id": 181,
+      "relative_caption": "Edit the image to show a bathrobe hanging over the raised sink in the bathroom instead of a towel.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\181\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\181\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\181\\b.png"
+      ]
+    },
+    {
+      "query_id": 182,
+      "relative_caption": "Replace the Ham sausage topping on the pizza with fruit.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\182\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\182\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\182\\b.png"
+      ]
+    },
+    {
+      "query_id": 183,
+      "relative_caption": "Edit the image to change the sculpture of a lion sitting down to a sculpture of a tiger sitting down.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\183\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\183\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\183\\b.png"
+      ]
+    },
+    {
+      "query_id": 184,
+      "relative_caption": "Change the womans top color to red.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\184\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\184\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\184\\b.png"
+      ]
+    },
+    {
+      "query_id": 185,
+      "relative_caption": "Change the image so that the cheetah is now lying near a fence.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\185\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\185\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\185\\b.png"
+      ]
+    },
+    {
+      "query_id": 186,
+      "relative_caption": "Change the decoration in the room to include a clock instead of a picture.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\186\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\186\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\186\\b.png"
+      ]
+    },
+    {
+      "query_id": 187,
+      "relative_caption": "Edit the image to change the gender of the character from male to female.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\187\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\187\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\187\\b.png"
+      ]
+    },
+    {
+      "query_id": 188,
+      "relative_caption": "Change the young boy to a young girl.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\188\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\188\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\188\\b.png"
+      ]
+    },
+    {
+      "query_id": 189,
+      "relative_caption": "Replace the avocado in the salad with cheese.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\189\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\189\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\189\\b.png"
+      ]
+    },
+    {
+      "query_id": 190,
+      "relative_caption": "Change the color of the girls hair to silver and the skirt to green.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\190\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\190\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\190\\b.png"
+      ]
+    },
+    {
+      "query_id": 191,
+      "relative_caption": "Change the color of the sherbet from red to blue.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\191\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\191\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\191\\b.png"
+      ]
+    },
+    {
+      "query_id": 192,
+      "relative_caption": "Change the girls clothes into christmas outfits.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\192\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\192\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\192\\b.png"
+      ]
+    },
+    {
+      "query_id": 193,
+      "relative_caption": "Edit the image to show a firework instead of a missile.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\193\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\193\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\193\\b.png"
+      ]
+    },
+    {
+      "query_id": 194,
+      "relative_caption": "Modify the image so that the girl is now standing on a sandy beach instead of grass.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\194\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\194\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\194\\b.png"
+      ]
+    },
+    {
+      "query_id": 195,
+      "relative_caption": "Replace the plush cat with a stuffed panda.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\195\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\195\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\195\\b.png"
+      ]
+    },
+    {
+      "query_id": 196,
+      "relative_caption": "Change the mood of the boy to be more serious.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\196\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\196\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\196\\b.png"
+      ]
+    },
+    {
+      "query_id": 197,
+      "relative_caption": "Modify the image to change the color of the tractor to light green.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\197\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\197\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\197\\b.png"
+      ]
+    },
+    {
+      "query_id": 198,
+      "relative_caption": "Replace the orange juice with a different type of juice, such as lemon juice.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\198\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\198\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\198\\b.png"
+      ]
+    },
+    {
+      "query_id": 199,
+      "relative_caption": "Change the object that the woman is using to take a picture.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\199\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\199\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\199\\b.png"
+      ]
+    },
+    {
+      "query_id": 200,
+      "relative_caption": "Change the color of the cake to blue and the flowers to yellow.",
+      "reference_path": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\200\\ref.png",
+      "candidate_paths": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\200\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\200\\b.png"
+      ]
+    }
+  ]
+}

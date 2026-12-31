@@ -1,0 +1,12 @@
+{
+  "status": "Exploratory follow-up, designed after observing the first five-way results and direction-state experiment. Same controlled images, new paired instructions. No new independent scene claim.",
+  "population": "All 14 verified COCO-cutout compositions and three verified generated scenes, reported separately. Use the original ref0 and the three known valid states replace0, replace1 and add. Remove explicit spatial selection from every query. Compare each of the two replacement photographs separately with the same addition photograph.",
+  "language": {
+    "verb_replace": "Replace one of the two {old_plural} with {article_new}.",
+    "verb_add": "Add {article_new} to the two {old_plural}.",
+    "number_one": "The result must contain exactly one {old} and one {new}.",
+    "number_two": "The result must contain exactly two {old_plural} and one {new}."
+  },
+  "measurement": "For each phrasing pair record strict target-vs-addition comparisons for all 2*N replacement alternatives and count a scene only if both alternatives outrank addition under the replacement/one-old query and addition outranks both under the addition/two-old query. Report ties. No gallery retrieval. The noun/number contrast is a test of final scene-state description, not a direct estimate of counting ability in all tasks.",
+  "intervention": "Run Qwen's unchanged direct verification prompt. For verb_replace versus verb_add only, read the same final vocabulary head at each depth. Swap the final prompt-position state with the opposite operation on identical pixels after blocks 8, 16, 24 and 28, then execute the remaining network. Block 28 is a numerical replay control. Report operational preference switching separately from closeness of Yes-minus-No scores. Alternative wording changes more than a single token; bound interpretation to these templates."
+}

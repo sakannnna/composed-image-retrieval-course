@@ -1,0 +1,12 @@
+{
+  "model": "Qwen3-VL-2B-Instruct",
+  "prompt": "Classify a user's requested changes to a reference image. Answer with one letter.\nA = Exactly one independently changeable visual property or edit is requested.\nB = Two or more independently changeable visual properties or edits are requested.\nC = The number of edits cannot reasonably be determined from the words.\nCount independent requested changes, not sentences or occurrences of 'and'. Ignore anything the user asks to keep unchanged. Restatements and synonyms count once. Replacing one object with another is one edit. A compound instruction to change a color and a pattern is two edits. Different colors within one color description can describe just one property. Use C for genuinely unclear requests.",
+  "labels": {
+    "A": "single",
+    "B": "multi",
+    "C": "unclear"
+  },
+  "batch_size": 20,
+  "selection": "argmax of first-token logits restricted to A, B, C; single chooses addition; otherwise official",
+  "consulted_inputs": "raw English instruction only"
+}

@@ -1,0 +1,24 @@
+{
+  "unique_texts": 192,
+  "total_inputs": 288,
+  "counts": {
+    "broad_replication": {
+      "single": 112,
+      "multi": 32
+    },
+    "broad_fresh": {
+      "single": 121,
+      "multi": 23
+    }
+  },
+  "model_load_seconds": 4.48486789999879,
+  "elapsed_seconds": 10.192110099989804,
+  "peak_memory_bytes": 4453277696,
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "token_ids": {
+    "A": 32,
+    "B": 33,
+    "C": 34
+  },
+  "routes_sha256": "a76f90a72093ba276c28dc89c2676bcdcc0ba94ef33e1b983b3a7bb7ac31d303"
+}

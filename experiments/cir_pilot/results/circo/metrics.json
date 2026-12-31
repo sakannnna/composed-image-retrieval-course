@@ -1,0 +1,112 @@
+{
+  "image_only": {
+    "mAP@5": 1.6618686868686865,
+    "mAP@10": 2.20053360990861,
+    "mAP@25": 3.1163660413306684,
+    "mAP@50": 3.5434643567869823,
+    "single_target_R@5": 5.909090909090909,
+    "single_target_R@10": 9.090909090909092,
+    "single_target_R@25": 21.818181818181817,
+    "single_target_R@50": 32.27272727272727,
+    "any_annotated_positive_top1_percent": 0.0,
+    "semantic_mAP@10": {
+      "cardinality": 2.82979407979408,
+      "addition": 1.2202794312169312,
+      "negation": 1.1656746031746033,
+      "direct_addressing": 1.2961434573829531,
+      "compare_change": 2.33135305155654,
+      "comparative_statement": 1.7401455026455026,
+      "statement_with_conjunction": 1.8817649858046201,
+      "spatial_relations_background": 1.9501984126984129,
+      "viewpoint": 3.3438418577307463
+    }
+  },
+  "text_only": {
+    "mAP@5": 2.4550505050505054,
+    "mAP@10": 2.7915083373416705,
+    "mAP@25": 3.483308070373624,
+    "mAP@50": 3.701957928259278,
+    "single_target_R@5": 5.454545454545454,
+    "single_target_R@10": 8.636363636363637,
+    "single_target_R@25": 15.909090909090908,
+    "single_target_R@50": 19.090909090909093,
+    "any_annotated_positive_top1_percent": 3.1818181818181817,
+    "semantic_mAP@10": {
+      "cardinality": 2.1113971113971117,
+      "addition": 2.813541666666667,
+      "negation": 1.8764172335600908,
+      "direct_addressing": 3.157703822269649,
+      "compare_change": 1.9874953857511997,
+      "comparative_statement": 2.651190476190476,
+      "statement_with_conjunction": 2.7609584032348264,
+      "spatial_relations_background": 3.0224603174603177,
+      "viewpoint": 1.954732510288066
+    }
+  },
+  "equal_image_text": {
+    "mAP@5": 4.814393939393939,
+    "mAP@10": 6.0739668510501845,
+    "mAP@25": 7.351039320630626,
+    "mAP@50": 7.951001894562014,
+    "single_target_R@5": 13.18181818181818,
+    "single_target_R@10": 25.454545454545453,
+    "single_target_R@25": 40.909090909090914,
+    "single_target_R@50": 51.81818181818182,
+    "any_annotated_positive_top1_percent": 0.0,
+    "semantic_mAP@10": {
+      "cardinality": 7.195838695838695,
+      "addition": 5.081845238095237,
+      "negation": 2.905801209372638,
+      "direct_addressing": 5.60243171342611,
+      "compare_change": 5.3070321151716495,
+      "comparative_statement": 4.770238095238095,
+      "statement_with_conjunction": 5.47002570224115,
+      "spatial_relations_background": 5.750515873015873,
+      "viewpoint": 6.27872085048011
+    }
+  },
+  "lincir": {
+    "mAP@5": 10.593055555555557,
+    "mAP@10": 12.266743326118327,
+    "mAP@25": 13.81772337201177,
+    "mAP@50": 14.516974938503505,
+    "single_target_R@5": 21.818181818181817,
+    "single_target_R@10": 35.90909090909091,
+    "single_target_R@25": 51.81818181818182,
+    "single_target_R@50": 62.727272727272734,
+    "any_annotated_positive_top1_percent": 14.545454545454545,
+    "semantic_mAP@10": {
+      "cardinality": 15.533390533390534,
+      "addition": 11.381820436507937,
+      "negation": 4.917091836734693,
+      "direct_addressing": 13.4875033346672,
+      "compare_change": 10.466092961732496,
+      "comparative_statement": 8.215892857142856,
+      "statement_with_conjunction": 11.098274777390632,
+      "spatial_relations_background": 14.034460978835977,
+      "viewpoint": 8.157793209876543
+    }
+  },
+  "searle_xl": {
+    "mAP@5": 9.680176767676766,
+    "mAP@10": 10.838547893905037,
+    "mAP@25": 12.63562068221606,
+    "mAP@50": 13.353443674490501,
+    "single_target_R@5": 21.818181818181817,
+    "single_target_R@10": 31.363636363636367,
+    "single_target_R@25": 46.36363636363636,
+    "single_target_R@50": 54.090909090909086,
+    "any_annotated_positive_top1_percent": 8.636363636363637,
+    "semantic_mAP@10": {
+      "cardinality": 13.744806030520317,
+      "addition": 10.672159627739983,
+      "negation": 4.987244897959183,
+      "direct_addressing": 11.540351855027724,
+      "compare_change": 9.356336462233473,
+      "comparative_statement": 7.529128873771731,
+      "statement_with_conjunction": 9.080770790701106,
+      "spatial_relations_background": 11.765300453514739,
+      "viewpoint": 7.03743071302595
+    }
+  }
+}

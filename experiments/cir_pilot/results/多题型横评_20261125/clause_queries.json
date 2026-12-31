@@ -1,0 +1,962 @@
+[
+  {
+    "qid": "q003-0",
+    "reference": "e7c3a844b35144817f68.png",
+    "instruction": "Make the teapot yellow. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "edd331ac21b13df43a82.png",
+      "8b6ab9e678b1b6746fb6.png",
+      "f9df63f7ac4991e42e5d.png"
+    ]
+  },
+  {
+    "qid": "q003-1",
+    "reference": "e7c3a844b35144817f68.png",
+    "instruction": "Give the teapot black polka dots. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "edd331ac21b13df43a82.png",
+      "8b6ab9e678b1b6746fb6.png",
+      "f9df63f7ac4991e42e5d.png"
+    ]
+  },
+  {
+    "qid": "q006-0",
+    "reference": "f9df63f7ac4991e42e5d.png",
+    "instruction": "Give the teapot black polka dots. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "e7c3a844b35144817f68.png",
+      "8b6ab9e678b1b6746fb6.png",
+      "edd331ac21b13df43a82.png"
+    ]
+  },
+  {
+    "qid": "q006-1",
+    "reference": "f9df63f7ac4991e42e5d.png",
+    "instruction": "Make the teapot blue. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "e7c3a844b35144817f68.png",
+      "8b6ab9e678b1b6746fb6.png",
+      "edd331ac21b13df43a82.png"
+    ]
+  },
+  {
+    "qid": "q009-0",
+    "reference": "8b6ab9e678b1b6746fb6.png",
+    "instruction": "Make the teapot yellow. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "edd331ac21b13df43a82.png",
+      "f9df63f7ac4991e42e5d.png",
+      "e7c3a844b35144817f68.png"
+    ]
+  },
+  {
+    "qid": "q009-1",
+    "reference": "8b6ab9e678b1b6746fb6.png",
+    "instruction": "Make the teapot plain. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "edd331ac21b13df43a82.png",
+      "f9df63f7ac4991e42e5d.png",
+      "e7c3a844b35144817f68.png"
+    ]
+  },
+  {
+    "qid": "q012-0",
+    "reference": "edd331ac21b13df43a82.png",
+    "instruction": "Make the teapot plain. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "8b6ab9e678b1b6746fb6.png",
+      "f9df63f7ac4991e42e5d.png",
+      "e7c3a844b35144817f68.png"
+    ]
+  },
+  {
+    "qid": "q012-1",
+    "reference": "edd331ac21b13df43a82.png",
+    "instruction": "Make the teapot blue. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "8b6ab9e678b1b6746fb6.png",
+      "f9df63f7ac4991e42e5d.png",
+      "e7c3a844b35144817f68.png"
+    ]
+  },
+  {
+    "qid": "q015-0",
+    "reference": "0c3a12c08c11e1d9e825.png",
+    "instruction": "Make the scarf green. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "d0e2dfe0ec87ad471c0c.png",
+      "6e6dc4465bdde9dc95ed.png",
+      "393da148d37339b7dc15.png"
+    ]
+  },
+  {
+    "qid": "q015-1",
+    "reference": "0c3a12c08c11e1d9e825.png",
+    "instruction": "Give the scarf broad white stripes. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "d0e2dfe0ec87ad471c0c.png",
+      "6e6dc4465bdde9dc95ed.png",
+      "393da148d37339b7dc15.png"
+    ]
+  },
+  {
+    "qid": "q018-0",
+    "reference": "d0e2dfe0ec87ad471c0c.png",
+    "instruction": "Give the scarf broad white stripes. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "0c3a12c08c11e1d9e825.png",
+      "393da148d37339b7dc15.png",
+      "6e6dc4465bdde9dc95ed.png"
+    ]
+  },
+  {
+    "qid": "q018-1",
+    "reference": "d0e2dfe0ec87ad471c0c.png",
+    "instruction": "Make the scarf violet. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "0c3a12c08c11e1d9e825.png",
+      "393da148d37339b7dc15.png",
+      "6e6dc4465bdde9dc95ed.png"
+    ]
+  },
+  {
+    "qid": "q021-0",
+    "reference": "393da148d37339b7dc15.png",
+    "instruction": "Make the scarf green. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "d0e2dfe0ec87ad471c0c.png",
+      "6e6dc4465bdde9dc95ed.png",
+      "0c3a12c08c11e1d9e825.png"
+    ]
+  },
+  {
+    "qid": "q021-1",
+    "reference": "393da148d37339b7dc15.png",
+    "instruction": "Make the scarf plain. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "d0e2dfe0ec87ad471c0c.png",
+      "6e6dc4465bdde9dc95ed.png",
+      "0c3a12c08c11e1d9e825.png"
+    ]
+  },
+  {
+    "qid": "q024-0",
+    "reference": "6e6dc4465bdde9dc95ed.png",
+    "instruction": "Make the scarf plain. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "d0e2dfe0ec87ad471c0c.png",
+      "393da148d37339b7dc15.png",
+      "0c3a12c08c11e1d9e825.png"
+    ]
+  },
+  {
+    "qid": "q024-1",
+    "reference": "6e6dc4465bdde9dc95ed.png",
+    "instruction": "Make the scarf violet. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "d0e2dfe0ec87ad471c0c.png",
+      "393da148d37339b7dc15.png",
+      "0c3a12c08c11e1d9e825.png"
+    ]
+  },
+  {
+    "qid": "q027-0",
+    "reference": "ae76dc6d3a1dfa3b7012.png",
+    "instruction": "Have exactly three apples in the bowl. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "4800a8a825bf7a1fbb9c.png",
+      "2e72cdd53e50303c7bfe.png",
+      "7b444595a15e2918db63.png"
+    ]
+  },
+  {
+    "qid": "q027-1",
+    "reference": "ae76dc6d3a1dfa3b7012.png",
+    "instruction": "Add a spoon beside the bowl. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "4800a8a825bf7a1fbb9c.png",
+      "2e72cdd53e50303c7bfe.png",
+      "7b444595a15e2918db63.png"
+    ]
+  },
+  {
+    "qid": "q030-0",
+    "reference": "7b444595a15e2918db63.png",
+    "instruction": "Add a spoon beside the bowl. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "ae76dc6d3a1dfa3b7012.png",
+      "2e72cdd53e50303c7bfe.png",
+      "4800a8a825bf7a1fbb9c.png"
+    ]
+  },
+  {
+    "qid": "q030-1",
+    "reference": "7b444595a15e2918db63.png",
+    "instruction": "Leave exactly one apple in the bowl. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "ae76dc6d3a1dfa3b7012.png",
+      "2e72cdd53e50303c7bfe.png",
+      "4800a8a825bf7a1fbb9c.png"
+    ]
+  },
+  {
+    "qid": "q033-0",
+    "reference": "2e72cdd53e50303c7bfe.png",
+    "instruction": "Have exactly three apples in the bowl. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "7b444595a15e2918db63.png",
+      "4800a8a825bf7a1fbb9c.png",
+      "ae76dc6d3a1dfa3b7012.png"
+    ]
+  },
+  {
+    "qid": "q033-1",
+    "reference": "2e72cdd53e50303c7bfe.png",
+    "instruction": "Remove the spoon beside the bowl. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "7b444595a15e2918db63.png",
+      "4800a8a825bf7a1fbb9c.png",
+      "ae76dc6d3a1dfa3b7012.png"
+    ]
+  },
+  {
+    "qid": "q036-0",
+    "reference": "4800a8a825bf7a1fbb9c.png",
+    "instruction": "Remove the spoon beside the bowl. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "ae76dc6d3a1dfa3b7012.png",
+      "2e72cdd53e50303c7bfe.png",
+      "7b444595a15e2918db63.png"
+    ]
+  },
+  {
+    "qid": "q036-1",
+    "reference": "4800a8a825bf7a1fbb9c.png",
+    "instruction": "Leave exactly one apple in the bowl. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "ae76dc6d3a1dfa3b7012.png",
+      "2e72cdd53e50303c7bfe.png",
+      "7b444595a15e2918db63.png"
+    ]
+  },
+  {
+    "qid": "q039-0",
+    "reference": "9c8268ce49f53f778d40.png",
+    "instruction": "Have exactly three tulip flowers in the pot. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "4aed1baf30fb9c6ef605.png",
+      "455a757e88c909a9ebf6.png",
+      "f16c39b44b07a3eb7d9c.png"
+    ]
+  },
+  {
+    "qid": "q039-1",
+    "reference": "9c8268ce49f53f778d40.png",
+    "instruction": "Add a hand trowel beside the pot. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "4aed1baf30fb9c6ef605.png",
+      "455a757e88c909a9ebf6.png",
+      "f16c39b44b07a3eb7d9c.png"
+    ]
+  },
+  {
+    "qid": "q042-0",
+    "reference": "f16c39b44b07a3eb7d9c.png",
+    "instruction": "Add a hand trowel beside the pot. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "4aed1baf30fb9c6ef605.png",
+      "9c8268ce49f53f778d40.png",
+      "455a757e88c909a9ebf6.png"
+    ]
+  },
+  {
+    "qid": "q042-1",
+    "reference": "f16c39b44b07a3eb7d9c.png",
+    "instruction": "Leave exactly one tulip flower in the pot. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "4aed1baf30fb9c6ef605.png",
+      "9c8268ce49f53f778d40.png",
+      "455a757e88c909a9ebf6.png"
+    ]
+  },
+  {
+    "qid": "q045-0",
+    "reference": "4aed1baf30fb9c6ef605.png",
+    "instruction": "Have exactly three tulip flowers in the pot. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "f16c39b44b07a3eb7d9c.png",
+      "9c8268ce49f53f778d40.png",
+      "455a757e88c909a9ebf6.png"
+    ]
+  },
+  {
+    "qid": "q045-1",
+    "reference": "4aed1baf30fb9c6ef605.png",
+    "instruction": "Remove the hand trowel beside the pot. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "f16c39b44b07a3eb7d9c.png",
+      "9c8268ce49f53f778d40.png",
+      "455a757e88c909a9ebf6.png"
+    ]
+  },
+  {
+    "qid": "q048-0",
+    "reference": "455a757e88c909a9ebf6.png",
+    "instruction": "Remove the hand trowel beside the pot. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "f16c39b44b07a3eb7d9c.png",
+      "4aed1baf30fb9c6ef605.png",
+      "9c8268ce49f53f778d40.png"
+    ]
+  },
+  {
+    "qid": "q048-1",
+    "reference": "455a757e88c909a9ebf6.png",
+    "instruction": "Leave exactly one tulip flower in the pot. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "f16c39b44b07a3eb7d9c.png",
+      "4aed1baf30fb9c6ef605.png",
+      "9c8268ce49f53f778d40.png"
+    ]
+  },
+  {
+    "qid": "q051-0",
+    "reference": "f2f0aab139787191cd3f.png",
+    "instruction": "Replace the small object with a red eraser. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "0e332472431852040930.png",
+      "582c8232cab1cd77d2ff.png",
+      "c2384a2030d9a9c03014.png"
+    ]
+  },
+  {
+    "qid": "q051-1",
+    "reference": "f2f0aab139787191cd3f.png",
+    "instruction": "Place the small object to the right of the notebook. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "0e332472431852040930.png",
+      "582c8232cab1cd77d2ff.png",
+      "c2384a2030d9a9c03014.png"
+    ]
+  },
+  {
+    "qid": "q054-0",
+    "reference": "c2384a2030d9a9c03014.png",
+    "instruction": "Place the small object to the right of the notebook. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "582c8232cab1cd77d2ff.png",
+      "0e332472431852040930.png",
+      "f2f0aab139787191cd3f.png"
+    ]
+  },
+  {
+    "qid": "q054-1",
+    "reference": "c2384a2030d9a9c03014.png",
+    "instruction": "Replace the small object with a brass key. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "582c8232cab1cd77d2ff.png",
+      "0e332472431852040930.png",
+      "f2f0aab139787191cd3f.png"
+    ]
+  },
+  {
+    "qid": "q057-0",
+    "reference": "582c8232cab1cd77d2ff.png",
+    "instruction": "Replace the small object with a red eraser. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "c2384a2030d9a9c03014.png",
+      "0e332472431852040930.png",
+      "f2f0aab139787191cd3f.png"
+    ]
+  },
+  {
+    "qid": "q057-1",
+    "reference": "582c8232cab1cd77d2ff.png",
+    "instruction": "Place the small object to the left of the notebook. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "c2384a2030d9a9c03014.png",
+      "0e332472431852040930.png",
+      "f2f0aab139787191cd3f.png"
+    ]
+  },
+  {
+    "qid": "q060-0",
+    "reference": "0e332472431852040930.png",
+    "instruction": "Place the small object to the left of the notebook. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "f2f0aab139787191cd3f.png",
+      "c2384a2030d9a9c03014.png",
+      "582c8232cab1cd77d2ff.png"
+    ]
+  },
+  {
+    "qid": "q060-1",
+    "reference": "0e332472431852040930.png",
+    "instruction": "Replace the small object with a brass key. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "f2f0aab139787191cd3f.png",
+      "c2384a2030d9a9c03014.png",
+      "582c8232cab1cd77d2ff.png"
+    ]
+  },
+  {
+    "qid": "q063-0",
+    "reference": "582b8ca9cd152529361c.png",
+    "instruction": "Replace the object beside the bench with an orange traffic cone. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "de3637fc80e3b9f02147.png",
+      "a98e18cbff9f85577e99.png",
+      "b9ac20091e3a16175b00.png"
+    ]
+  },
+  {
+    "qid": "q063-1",
+    "reference": "582b8ca9cd152529361c.png",
+    "instruction": "Place the object to the right of the bench. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "de3637fc80e3b9f02147.png",
+      "a98e18cbff9f85577e99.png",
+      "b9ac20091e3a16175b00.png"
+    ]
+  },
+  {
+    "qid": "q066-0",
+    "reference": "b9ac20091e3a16175b00.png",
+    "instruction": "Place the object to the right of the bench. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "a98e18cbff9f85577e99.png",
+      "de3637fc80e3b9f02147.png",
+      "582b8ca9cd152529361c.png"
+    ]
+  },
+  {
+    "qid": "q066-1",
+    "reference": "b9ac20091e3a16175b00.png",
+    "instruction": "Replace the object beside the bench with a soccer ball. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "a98e18cbff9f85577e99.png",
+      "de3637fc80e3b9f02147.png",
+      "582b8ca9cd152529361c.png"
+    ]
+  },
+  {
+    "qid": "q069-0",
+    "reference": "de3637fc80e3b9f02147.png",
+    "instruction": "Replace the object beside the bench with an orange traffic cone. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "582b8ca9cd152529361c.png",
+      "b9ac20091e3a16175b00.png",
+      "a98e18cbff9f85577e99.png"
+    ]
+  },
+  {
+    "qid": "q069-1",
+    "reference": "de3637fc80e3b9f02147.png",
+    "instruction": "Place the object to the left of the bench. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "582b8ca9cd152529361c.png",
+      "b9ac20091e3a16175b00.png",
+      "a98e18cbff9f85577e99.png"
+    ]
+  },
+  {
+    "qid": "q072-0",
+    "reference": "a98e18cbff9f85577e99.png",
+    "instruction": "Place the object to the left of the bench. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "de3637fc80e3b9f02147.png",
+      "582b8ca9cd152529361c.png",
+      "b9ac20091e3a16175b00.png"
+    ]
+  },
+  {
+    "qid": "q072-1",
+    "reference": "a98e18cbff9f85577e99.png",
+    "instruction": "Replace the object beside the bench with a soccer ball. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "de3637fc80e3b9f02147.png",
+      "582b8ca9cd152529361c.png",
+      "b9ac20091e3a16175b00.png"
+    ]
+  },
+  {
+    "qid": "q075-0",
+    "reference": "c1783d0e87881b3ba928.png",
+    "instruction": "Use a blue upholstered armchair. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "17c78cfa94e5a91cd6b7.png",
+      "d830195fcb4ea34085e1.png",
+      "9f58a10e82fea66806ca.png"
+    ]
+  },
+  {
+    "qid": "q075-1",
+    "reference": "c1783d0e87881b3ba928.png",
+    "instruction": "Change the wall to pale wood planks. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "17c78cfa94e5a91cd6b7.png",
+      "d830195fcb4ea34085e1.png",
+      "9f58a10e82fea66806ca.png"
+    ]
+  },
+  {
+    "qid": "q078-0",
+    "reference": "d830195fcb4ea34085e1.png",
+    "instruction": "Change the wall to pale wood planks. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "c1783d0e87881b3ba928.png",
+      "9f58a10e82fea66806ca.png",
+      "17c78cfa94e5a91cd6b7.png"
+    ]
+  },
+  {
+    "qid": "q078-1",
+    "reference": "d830195fcb4ea34085e1.png",
+    "instruction": "Use a black metal folding chair. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "c1783d0e87881b3ba928.png",
+      "9f58a10e82fea66806ca.png",
+      "17c78cfa94e5a91cd6b7.png"
+    ]
+  },
+  {
+    "qid": "q081-0",
+    "reference": "17c78cfa94e5a91cd6b7.png",
+    "instruction": "Use a blue upholstered armchair. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "c1783d0e87881b3ba928.png",
+      "d830195fcb4ea34085e1.png",
+      "9f58a10e82fea66806ca.png"
+    ]
+  },
+  {
+    "qid": "q081-1",
+    "reference": "17c78cfa94e5a91cd6b7.png",
+    "instruction": "Change the wall to red brick. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "c1783d0e87881b3ba928.png",
+      "d830195fcb4ea34085e1.png",
+      "9f58a10e82fea66806ca.png"
+    ]
+  },
+  {
+    "qid": "q084-0",
+    "reference": "9f58a10e82fea66806ca.png",
+    "instruction": "Change the wall to red brick. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "d830195fcb4ea34085e1.png",
+      "17c78cfa94e5a91cd6b7.png",
+      "c1783d0e87881b3ba928.png"
+    ]
+  },
+  {
+    "qid": "q084-1",
+    "reference": "9f58a10e82fea66806ca.png",
+    "instruction": "Use a black metal folding chair. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "d830195fcb4ea34085e1.png",
+      "17c78cfa94e5a91cd6b7.png",
+      "c1783d0e87881b3ba928.png"
+    ]
+  },
+  {
+    "qid": "q087-0",
+    "reference": "bf0534d07a14695c7d15.png",
+    "instruction": "Use a red cone lampshade. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "4f861c2d5d2008fd6f71.png",
+      "1e2e05ae20194735ad6d.png",
+      "532e6ea4357933c60647.png"
+    ]
+  },
+  {
+    "qid": "q087-1",
+    "reference": "bf0534d07a14695c7d15.png",
+    "instruction": "Change the wall to blue floral wallpaper. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "4f861c2d5d2008fd6f71.png",
+      "1e2e05ae20194735ad6d.png",
+      "532e6ea4357933c60647.png"
+    ]
+  },
+  {
+    "qid": "q090-0",
+    "reference": "4f861c2d5d2008fd6f71.png",
+    "instruction": "Change the wall to blue floral wallpaper. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "bf0534d07a14695c7d15.png",
+      "1e2e05ae20194735ad6d.png",
+      "532e6ea4357933c60647.png"
+    ]
+  },
+  {
+    "qid": "q090-1",
+    "reference": "4f861c2d5d2008fd6f71.png",
+    "instruction": "Use a white drum lampshade. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "bf0534d07a14695c7d15.png",
+      "1e2e05ae20194735ad6d.png",
+      "532e6ea4357933c60647.png"
+    ]
+  },
+  {
+    "qid": "q093-0",
+    "reference": "1e2e05ae20194735ad6d.png",
+    "instruction": "Use a red cone lampshade. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "532e6ea4357933c60647.png",
+      "bf0534d07a14695c7d15.png",
+      "4f861c2d5d2008fd6f71.png"
+    ]
+  },
+  {
+    "qid": "q093-1",
+    "reference": "1e2e05ae20194735ad6d.png",
+    "instruction": "Change the wall to gray exposed stone. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "532e6ea4357933c60647.png",
+      "bf0534d07a14695c7d15.png",
+      "4f861c2d5d2008fd6f71.png"
+    ]
+  },
+  {
+    "qid": "q096-0",
+    "reference": "532e6ea4357933c60647.png",
+    "instruction": "Change the wall to gray exposed stone. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "4f861c2d5d2008fd6f71.png",
+      "bf0534d07a14695c7d15.png",
+      "1e2e05ae20194735ad6d.png"
+    ]
+  },
+  {
+    "qid": "q096-1",
+    "reference": "532e6ea4357933c60647.png",
+    "instruction": "Use a white drum lampshade. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "4f861c2d5d2008fd6f71.png",
+      "bf0534d07a14695c7d15.png",
+      "1e2e05ae20194735ad6d.png"
+    ]
+  },
+  {
+    "qid": "q099-0",
+    "reference": "1d29a2c6ee47487c0448.png",
+    "instruction": "Make the suitcase orange. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "8259b858773381920e72.png",
+      "f46b57b5f53c9b556728.png",
+      "8a6a612d75ba56419ea9.png"
+    ]
+  },
+  {
+    "qid": "q099-1",
+    "reference": "1d29a2c6ee47487c0448.png",
+    "instruction": "Open the suitcase. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "8259b858773381920e72.png",
+      "f46b57b5f53c9b556728.png",
+      "8a6a612d75ba56419ea9.png"
+    ]
+  },
+  {
+    "qid": "q102-0",
+    "reference": "8a6a612d75ba56419ea9.png",
+    "instruction": "Open the suitcase. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "1d29a2c6ee47487c0448.png",
+      "f46b57b5f53c9b556728.png",
+      "8259b858773381920e72.png"
+    ]
+  },
+  {
+    "qid": "q102-1",
+    "reference": "8a6a612d75ba56419ea9.png",
+    "instruction": "Make the suitcase green. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "1d29a2c6ee47487c0448.png",
+      "f46b57b5f53c9b556728.png",
+      "8259b858773381920e72.png"
+    ]
+  },
+  {
+    "qid": "q105-0",
+    "reference": "f46b57b5f53c9b556728.png",
+    "instruction": "Make the suitcase orange. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "8a6a612d75ba56419ea9.png",
+      "1d29a2c6ee47487c0448.png",
+      "8259b858773381920e72.png"
+    ]
+  },
+  {
+    "qid": "q105-1",
+    "reference": "f46b57b5f53c9b556728.png",
+    "instruction": "Close the suitcase. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "8a6a612d75ba56419ea9.png",
+      "1d29a2c6ee47487c0448.png",
+      "8259b858773381920e72.png"
+    ]
+  },
+  {
+    "qid": "q108-0",
+    "reference": "8259b858773381920e72.png",
+    "instruction": "Close the suitcase. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "1d29a2c6ee47487c0448.png",
+      "f46b57b5f53c9b556728.png",
+      "8a6a612d75ba56419ea9.png"
+    ]
+  },
+  {
+    "qid": "q108-1",
+    "reference": "8259b858773381920e72.png",
+    "instruction": "Make the suitcase green. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "1d29a2c6ee47487c0448.png",
+      "f46b57b5f53c9b556728.png",
+      "8a6a612d75ba56419ea9.png"
+    ]
+  },
+  {
+    "qid": "q111-0",
+    "reference": "32dec61d323456d14d43.png",
+    "instruction": "Make the umbrella red. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "f6404ce97dad589b6ffc.png",
+      "33f3280361c6dc29aff5.png",
+      "04f6166f8d49f02ef5d1.png"
+    ]
+  },
+  {
+    "qid": "q111-1",
+    "reference": "32dec61d323456d14d43.png",
+    "instruction": "Open the umbrella. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "f6404ce97dad589b6ffc.png",
+      "33f3280361c6dc29aff5.png",
+      "04f6166f8d49f02ef5d1.png"
+    ]
+  },
+  {
+    "qid": "q114-0",
+    "reference": "f6404ce97dad589b6ffc.png",
+    "instruction": "Open the umbrella. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "32dec61d323456d14d43.png",
+      "33f3280361c6dc29aff5.png",
+      "04f6166f8d49f02ef5d1.png"
+    ]
+  },
+  {
+    "qid": "q114-1",
+    "reference": "f6404ce97dad589b6ffc.png",
+    "instruction": "Make the umbrella yellow. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "32dec61d323456d14d43.png",
+      "33f3280361c6dc29aff5.png",
+      "04f6166f8d49f02ef5d1.png"
+    ]
+  },
+  {
+    "qid": "q117-0",
+    "reference": "33f3280361c6dc29aff5.png",
+    "instruction": "Make the umbrella red. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "f6404ce97dad589b6ffc.png",
+      "04f6166f8d49f02ef5d1.png",
+      "32dec61d323456d14d43.png"
+    ]
+  },
+  {
+    "qid": "q117-1",
+    "reference": "33f3280361c6dc29aff5.png",
+    "instruction": "Fold up the umbrella. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "f6404ce97dad589b6ffc.png",
+      "04f6166f8d49f02ef5d1.png",
+      "32dec61d323456d14d43.png"
+    ]
+  },
+  {
+    "qid": "q120-0",
+    "reference": "04f6166f8d49f02ef5d1.png",
+    "instruction": "Fold up the umbrella. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "33f3280361c6dc29aff5.png",
+      "f6404ce97dad589b6ffc.png",
+      "32dec61d323456d14d43.png"
+    ]
+  },
+  {
+    "qid": "q120-1",
+    "reference": "04f6166f8d49f02ef5d1.png",
+    "instruction": "Make the umbrella yellow. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "33f3280361c6dc29aff5.png",
+      "f6404ce97dad589b6ffc.png",
+      "32dec61d323456d14d43.png"
+    ]
+  },
+  {
+    "qid": "q123-0",
+    "reference": "f6bec1ee4ff1c61d6718.png",
+    "instruction": "Turn the bicycle to face right. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "ad3c05d3207be96bde13.png",
+      "7ccca9679e2ef7504e54.png",
+      "e31527b8e1700dabb8ff.png"
+    ]
+  },
+  {
+    "qid": "q123-1",
+    "reference": "f6bec1ee4ff1c61d6718.png",
+    "instruction": "Show the scene at dusk. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "ad3c05d3207be96bde13.png",
+      "7ccca9679e2ef7504e54.png",
+      "e31527b8e1700dabb8ff.png"
+    ]
+  },
+  {
+    "qid": "q126-0",
+    "reference": "ad3c05d3207be96bde13.png",
+    "instruction": "Show the scene at dusk. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "7ccca9679e2ef7504e54.png",
+      "e31527b8e1700dabb8ff.png",
+      "f6bec1ee4ff1c61d6718.png"
+    ]
+  },
+  {
+    "qid": "q126-1",
+    "reference": "ad3c05d3207be96bde13.png",
+    "instruction": "Turn the bicycle to face left. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "7ccca9679e2ef7504e54.png",
+      "e31527b8e1700dabb8ff.png",
+      "f6bec1ee4ff1c61d6718.png"
+    ]
+  },
+  {
+    "qid": "q129-0",
+    "reference": "e31527b8e1700dabb8ff.png",
+    "instruction": "Turn the bicycle to face right. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "7ccca9679e2ef7504e54.png",
+      "f6bec1ee4ff1c61d6718.png",
+      "ad3c05d3207be96bde13.png"
+    ]
+  },
+  {
+    "qid": "q129-1",
+    "reference": "e31527b8e1700dabb8ff.png",
+    "instruction": "Show the scene in bright midday light. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "7ccca9679e2ef7504e54.png",
+      "f6bec1ee4ff1c61d6718.png",
+      "ad3c05d3207be96bde13.png"
+    ]
+  },
+  {
+    "qid": "q132-0",
+    "reference": "7ccca9679e2ef7504e54.png",
+    "instruction": "Show the scene in bright midday light. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "e31527b8e1700dabb8ff.png",
+      "ad3c05d3207be96bde13.png",
+      "f6bec1ee4ff1c61d6718.png"
+    ]
+  },
+  {
+    "qid": "q132-1",
+    "reference": "7ccca9679e2ef7504e54.png",
+    "instruction": "Turn the bicycle to face left. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "e31527b8e1700dabb8ff.png",
+      "ad3c05d3207be96bde13.png",
+      "f6bec1ee4ff1c61d6718.png"
+    ]
+  },
+  {
+    "qid": "q135-0",
+    "reference": "96c38cb8ed144ab21a5b.png",
+    "instruction": "Turn the bow of the boat to the right. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "c3dcc4ebaf7df2c232c7.png",
+      "8e9a0bc67d89284d5088.png",
+      "8cb72be81026147f6057.png"
+    ]
+  },
+  {
+    "qid": "q135-1",
+    "reference": "96c38cb8ed144ab21a5b.png",
+    "instruction": "Show the scene at sunset. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "c3dcc4ebaf7df2c232c7.png",
+      "8e9a0bc67d89284d5088.png",
+      "8cb72be81026147f6057.png"
+    ]
+  },
+  {
+    "qid": "q138-0",
+    "reference": "8e9a0bc67d89284d5088.png",
+    "instruction": "Show the scene at sunset. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "c3dcc4ebaf7df2c232c7.png",
+      "8cb72be81026147f6057.png",
+      "96c38cb8ed144ab21a5b.png"
+    ]
+  },
+  {
+    "qid": "q138-1",
+    "reference": "8e9a0bc67d89284d5088.png",
+    "instruction": "Turn the bow of the boat to the left. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "c3dcc4ebaf7df2c232c7.png",
+      "8cb72be81026147f6057.png",
+      "96c38cb8ed144ab21a5b.png"
+    ]
+  },
+  {
+    "qid": "q141-0",
+    "reference": "8cb72be81026147f6057.png",
+    "instruction": "Turn the bow of the boat to the right. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "c3dcc4ebaf7df2c232c7.png",
+      "8e9a0bc67d89284d5088.png",
+      "96c38cb8ed144ab21a5b.png"
+    ]
+  },
+  {
+    "qid": "q141-1",
+    "reference": "8cb72be81026147f6057.png",
+    "instruction": "Show the scene in bright midday light. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "c3dcc4ebaf7df2c232c7.png",
+      "8e9a0bc67d89284d5088.png",
+      "96c38cb8ed144ab21a5b.png"
+    ]
+  },
+  {
+    "qid": "q144-0",
+    "reference": "c3dcc4ebaf7df2c232c7.png",
+    "instruction": "Show the scene in bright midday light. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "8e9a0bc67d89284d5088.png",
+      "96c38cb8ed144ab21a5b.png",
+      "8cb72be81026147f6057.png"
+    ]
+  },
+  {
+    "qid": "q144-1",
+    "reference": "c3dcc4ebaf7df2c232c7.png",
+    "instruction": "Turn the bow of the boat to the left. Judge only this requirement. Other changes are allowed.",
+    "candidates": [
+      "8e9a0bc67d89284d5088.png",
+      "96c38cb8ed144ab21a5b.png",
+      "8cb72be81026147f6057.png"
+    ]
+  }
+]

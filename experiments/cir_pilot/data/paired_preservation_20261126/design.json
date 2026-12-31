@@ -1,0 +1,512 @@
+[
+  {
+    "id": "train_a",
+    "rows": [
+      {
+        "id": "picnic",
+        "setting": "folding picnic stool on pale limestone",
+        "axes": [
+          "stool seat color",
+          "stool legs"
+        ],
+        "values": [
+          [
+            "a crimson red seat",
+            "a cobalt blue seat"
+          ],
+          [
+            "natural wood legs",
+            "black metal legs"
+          ]
+        ],
+        "order": [
+          0,
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "id": "raincoat",
+        "setting": "a child's raincoat hanging flat, full silhouette clearly visible on a plain pale green wall",
+        "axes": [
+          "coat color",
+          "coat closure"
+        ],
+        "values": [
+          [
+            "a yellow coat",
+            "a forest green coat"
+          ],
+          [
+            "three big black buttons",
+            "one exposed silver zipper"
+          ]
+        ],
+        "order": [
+          3,
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "id": "orchard",
+        "setting": "one full-sized fruit alongside a single container on a small orchard stand",
+        "axes": [
+          "fruit",
+          "container"
+        ],
+        "values": [
+          [
+            "a red apple",
+            "a yellow banana"
+          ],
+          [
+            "a shallow wicker basket",
+            "a blue ceramic bowl"
+          ]
+        ],
+        "order": [
+          1,
+          2,
+          3,
+          0
+        ]
+      },
+      {
+        "id": "teatowel",
+        "setting": "one rectangular tea towel laid flat on a wooden kitchen counter",
+        "axes": [
+          "towel color",
+          "towel pattern"
+        ],
+        "values": [
+          [
+            "a red towel",
+            "a blue towel"
+          ],
+          [
+            "large white polka dots",
+            "thick white horizontal stripes"
+          ]
+        ],
+        "order": [
+          2,
+          0,
+          1,
+          3
+        ]
+      }
+    ],
+    "prompt": "Create a SQUARE photography contact sheet, EXACTLY FOUR equal rows and FOUR equal columns, sixteen complete separate photos in a seamless regular grid. No labels, no text, no margins, no separators, no captions. Each square cell is a full photorealistic product photograph, with objects comfortably within its own cell. Each row is a different scene; across its four cells strictly repeat the same composition, camera scale, background, object pose and lighting. Apply only the two listed visual variables. Treat each cell independently. In each row the four states are in a deliberately scrambled order. Full grid fills image edge to edge. ROW 1: folding picnic stool on pale limestone. LEFT TO RIGHT: (1) a crimson red seat, natural wood legs; (2) a cobalt blue seat, black metal legs; (3) a cobalt blue seat, natural wood legs; (4) a crimson red seat, black metal legs.\nROW 2: a child's raincoat hanging flat, full silhouette clearly visible on a plain pale green wall. LEFT TO RIGHT: (1) a forest green coat, one exposed silver zipper; (2) a yellow coat, one exposed silver zipper; (3) a yellow coat, three big black buttons; (4) a forest green coat, three big black buttons.\nROW 3: one full-sized fruit alongside a single container on a small orchard stand. LEFT TO RIGHT: (1) a red apple, a blue ceramic bowl; (2) a yellow banana, a shallow wicker basket; (3) a yellow banana, a blue ceramic bowl; (4) a red apple, a shallow wicker basket.\nROW 4: one rectangular tea towel laid flat on a wooden kitchen counter. LEFT TO RIGHT: (1) a blue towel, large white polka dots; (2) a red towel, large white polka dots; (3) a red towel, thick white horizontal stripes; (4) a blue towel, thick white horizontal stripes."
+  },
+  {
+    "id": "train_b",
+    "rows": [
+      {
+        "id": "lantern",
+        "setting": "one table lantern in a dark campsite, with the entire lantern visible",
+        "axes": [
+          "lantern body color",
+          "lantern handle"
+        ],
+        "values": [
+          [
+            "a green lantern",
+            "an orange lantern"
+          ],
+          [
+            "a tall arch of dark metal over the top",
+            "no top handle, leaving the top unobstructed"
+          ]
+        ],
+        "order": [
+          1,
+          0,
+          3,
+          2
+        ]
+      },
+      {
+        "id": "skateboard",
+        "setting": "one complete skateboard viewed from below, deck horizontal, all wheels clearly visible, plain concrete",
+        "axes": [
+          "skateboard deck color",
+          "wheel color"
+        ],
+        "values": [
+          [
+            "a violet deck",
+            "a turquoise deck"
+          ],
+          [
+            "orange wheels",
+            "white wheels"
+          ]
+        ],
+        "order": [
+          2,
+          3,
+          0,
+          1
+        ]
+      },
+      {
+        "id": "deskset",
+        "setting": "two separate items on a work desk, one at left and one at right",
+        "axes": [
+          "left desk item",
+          "right desk item"
+        ],
+        "values": [
+          [
+            "a chunky yellow tape measure",
+            "a bright red stapler"
+          ],
+          [
+            "a white coffee mug",
+            "a green houseplant in a pot"
+          ]
+        ],
+        "order": [
+          0,
+          2,
+          1,
+          3
+        ]
+      },
+      {
+        "id": "footstool",
+        "setting": "one small upholstered square footstool on a neutral studio floor",
+        "axes": [
+          "upholstery color",
+          "footstool base"
+        ],
+        "values": [
+          [
+            "mustard yellow upholstery",
+            "deep purple upholstery"
+          ],
+          [
+            "four visible long timber legs",
+            "a single solid silver cylindrical pedestal"
+          ]
+        ],
+        "order": [
+          3,
+          1,
+          2,
+          0
+        ]
+      }
+    ],
+    "prompt": "Create a SQUARE photography contact sheet, EXACTLY FOUR equal rows and FOUR equal columns, sixteen complete separate photos in a seamless regular grid. No labels, no text, no margins, no separators, no captions. Each square cell is a full photorealistic product photograph, with objects comfortably within its own cell. Each row is a different scene; across its four cells strictly repeat the same composition, camera scale, background, object pose and lighting. Apply only the two listed visual variables. Treat each cell independently. In each row the four states are in a deliberately scrambled order. Full grid fills image edge to edge. ROW 1: one table lantern in a dark campsite, with the entire lantern visible. LEFT TO RIGHT: (1) a green lantern, no top handle, leaving the top unobstructed; (2) a green lantern, a tall arch of dark metal over the top; (3) an orange lantern, no top handle, leaving the top unobstructed; (4) an orange lantern, a tall arch of dark metal over the top.\nROW 2: one complete skateboard viewed from below, deck horizontal, all wheels clearly visible, plain concrete. LEFT TO RIGHT: (1) a turquoise deck, orange wheels; (2) a turquoise deck, white wheels; (3) a violet deck, orange wheels; (4) a violet deck, white wheels.\nROW 3: two separate items on a work desk, one at left and one at right. LEFT TO RIGHT: (1) a chunky yellow tape measure, a white coffee mug; (2) a bright red stapler, a white coffee mug; (3) a chunky yellow tape measure, a green houseplant in a pot; (4) a bright red stapler, a green houseplant in a pot.\nROW 4: one small upholstered square footstool on a neutral studio floor. LEFT TO RIGHT: (1) deep purple upholstery, a single solid silver cylindrical pedestal; (2) mustard yellow upholstery, a single solid silver cylindrical pedestal; (3) deep purple upholstery, four visible long timber legs; (4) mustard yellow upholstery, four visible long timber legs."
+  },
+  {
+    "id": "train_c",
+    "rows": [
+      {
+        "id": "backpack",
+        "setting": "one upright daypack on a grey entrance bench, facing camera",
+        "axes": [
+          "backpack color",
+          "front pocket"
+        ],
+        "values": [
+          [
+            "a bright orange backpack",
+            "a royal blue backpack"
+          ],
+          [
+            "a large square black exterior pocket",
+            "a smooth front panel with no exterior pocket"
+          ]
+        ],
+        "order": [
+          2,
+          1,
+          0,
+          3
+        ]
+      },
+      {
+        "id": "cakes",
+        "setting": "one plain little frosted cake centered on a pedestal under neutral light",
+        "axes": [
+          "frosting color",
+          "cake decoration"
+        ],
+        "values": [
+          [
+            "pink frosting",
+            "pale green frosting"
+          ],
+          [
+            "one lit candle on top",
+            "one whole strawberry on top"
+          ]
+        ],
+        "order": [
+          0,
+          3,
+          1,
+          2
+        ]
+      },
+      {
+        "id": "reading",
+        "setting": "two separate objects on a pale reading-room table, side by side",
+        "axes": [
+          "left item",
+          "right item"
+        ],
+        "values": [
+          [
+            "a closed red book",
+            "a folded pair of black eyeglasses"
+          ],
+          [
+            "a white candle in a holder",
+            "a yellow alarm clock"
+          ]
+        ],
+        "order": [
+          3,
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "id": "teapot",
+        "setting": "one fully visible lidded teapot in a neutral pottery studio, handle always on right",
+        "axes": [
+          "teapot body color",
+          "lid knob shape"
+        ],
+        "values": [
+          [
+            "a cream teapot",
+            "a teal teapot"
+          ],
+          [
+            "a large round sphere knob",
+            "a large triangular pyramid knob"
+          ]
+        ],
+        "order": [
+          1,
+          2,
+          3,
+          0
+        ]
+      }
+    ],
+    "prompt": "Create a SQUARE photography contact sheet, EXACTLY FOUR equal rows and FOUR equal columns, sixteen complete separate photos in a seamless regular grid. No labels, no text, no margins, no separators, no captions. Each square cell is a full photorealistic product photograph, with objects comfortably within its own cell. Each row is a different scene; across its four cells strictly repeat the same composition, camera scale, background, object pose and lighting. Apply only the two listed visual variables. Treat each cell independently. In each row the four states are in a deliberately scrambled order. Full grid fills image edge to edge. ROW 1: one upright daypack on a grey entrance bench, facing camera. LEFT TO RIGHT: (1) a royal blue backpack, a large square black exterior pocket; (2) a bright orange backpack, a smooth front panel with no exterior pocket; (3) a bright orange backpack, a large square black exterior pocket; (4) a royal blue backpack, a smooth front panel with no exterior pocket.\nROW 2: one plain little frosted cake centered on a pedestal under neutral light. LEFT TO RIGHT: (1) pink frosting, one lit candle on top; (2) pale green frosting, one whole strawberry on top; (3) pink frosting, one whole strawberry on top; (4) pale green frosting, one lit candle on top.\nROW 3: two separate objects on a pale reading-room table, side by side. LEFT TO RIGHT: (1) a folded pair of black eyeglasses, a yellow alarm clock; (2) a closed red book, a white candle in a holder; (3) a folded pair of black eyeglasses, a white candle in a holder; (4) a closed red book, a yellow alarm clock.\nROW 4: one fully visible lidded teapot in a neutral pottery studio, handle always on right. LEFT TO RIGHT: (1) a cream teapot, a large triangular pyramid knob; (2) a teal teapot, a large round sphere knob; (3) a teal teapot, a large triangular pyramid knob; (4) a cream teapot, a large round sphere knob."
+  },
+  {
+    "id": "test_a",
+    "rows": [
+      {
+        "id": "blouse",
+        "setting": "one short blouse laid flat front facing on a plain cream background, garment fully in frame",
+        "axes": [
+          "blouse color",
+          "sleeve length"
+        ],
+        "values": [
+          [
+            "a coral red blouse",
+            "a navy blue blouse"
+          ],
+          [
+            "short sleeves reaching above the elbow",
+            "long sleeves reaching the wrists"
+          ]
+        ],
+        "order": [
+          3,
+          2,
+          0,
+          1
+        ]
+      },
+      {
+        "id": "gramophone",
+        "setting": "a single vintage gramophone on an empty oak table, horn and turntable base prominent",
+        "axes": [
+          "horn color",
+          "base color"
+        ],
+        "values": [
+          [
+            "a golden brass horn",
+            "a bright green painted horn"
+          ],
+          [
+            "a black turntable base",
+            "a white turntable base"
+          ]
+        ],
+        "order": [
+          1,
+          3,
+          2,
+          0
+        ]
+      },
+      {
+        "id": "gardening",
+        "setting": "two separate items on a potting bench, side by side",
+        "axes": [
+          "left gardening item",
+          "right gardening item"
+        ],
+        "values": [
+          [
+            "a silver watering can",
+            "a terracotta flowerpot"
+          ],
+          [
+            "a green hand trowel",
+            "a yellow gardening glove"
+          ]
+        ],
+        "order": [
+          2,
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "id": "sofa",
+        "setting": "one straight two-seat sofa centered against a bare wall",
+        "axes": [
+          "sofa fabric color",
+          "loose cushions"
+        ],
+        "values": [
+          [
+            "a burnt orange sofa",
+            "a dark blue sofa"
+          ],
+          [
+            "two large white throw pillows",
+            "no throw pillows at all"
+          ]
+        ],
+        "order": [
+          0,
+          1,
+          3,
+          2
+        ]
+      }
+    ],
+    "prompt": "Create a SQUARE photography contact sheet, EXACTLY FOUR equal rows and FOUR equal columns, sixteen complete separate photos in a seamless regular grid. No labels, no text, no margins, no separators, no captions. Each square cell is a full photorealistic product photograph, with objects comfortably within its own cell. Each row is a different scene; across its four cells strictly repeat the same composition, camera scale, background, object pose and lighting. Apply only the two listed visual variables. Treat each cell independently. In each row the four states are in a deliberately scrambled order. Full grid fills image edge to edge. ROW 1: one short blouse laid flat front facing on a plain cream background, garment fully in frame. LEFT TO RIGHT: (1) a navy blue blouse, long sleeves reaching the wrists; (2) a navy blue blouse, short sleeves reaching above the elbow; (3) a coral red blouse, short sleeves reaching above the elbow; (4) a coral red blouse, long sleeves reaching the wrists.\nROW 2: a single vintage gramophone on an empty oak table, horn and turntable base prominent. LEFT TO RIGHT: (1) a golden brass horn, a white turntable base; (2) a bright green painted horn, a white turntable base; (3) a bright green painted horn, a black turntable base; (4) a golden brass horn, a black turntable base.\nROW 3: two separate items on a potting bench, side by side. LEFT TO RIGHT: (1) a terracotta flowerpot, a green hand trowel; (2) a silver watering can, a green hand trowel; (3) a silver watering can, a yellow gardening glove; (4) a terracotta flowerpot, a yellow gardening glove.\nROW 4: one straight two-seat sofa centered against a bare wall. LEFT TO RIGHT: (1) a burnt orange sofa, two large white throw pillows; (2) a burnt orange sofa, no throw pillows at all; (3) a dark blue sofa, no throw pillows at all; (4) a dark blue sofa, two large white throw pillows."
+  },
+  {
+    "id": "test_b",
+    "rows": [
+      {
+        "id": "sneaker",
+        "setting": "one single lateral-profile sneaker displayed against a pale peach studio wall",
+        "axes": [
+          "upper color",
+          "shoe fastening"
+        ],
+        "values": [
+          [
+            "a red sneaker upper",
+            "a dark green sneaker upper"
+          ],
+          [
+            "clearly visible white crisscross laces",
+            "two broad white hook-and-loop straps and no laces"
+          ]
+        ],
+        "order": [
+          1,
+          2,
+          0,
+          3
+        ]
+      },
+      {
+        "id": "service",
+        "setting": "one flared table lamp with its shade and base fully visible on a hotel console",
+        "axes": [
+          "lampshade color",
+          "base shape"
+        ],
+        "values": [
+          [
+            "a yellow lampshade",
+            "a blue lampshade"
+          ],
+          [
+            "a spherical white base",
+            "a cubical white base"
+          ]
+        ],
+        "order": [
+          3,
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "id": "beach",
+        "setting": "two separate seaside objects on smooth sand, left and right",
+        "axes": [
+          "left beach item",
+          "right beach item"
+        ],
+        "values": [
+          [
+            "a pink conch shell",
+            "a white starfish"
+          ],
+          [
+            "a small red pail",
+            "a blue toy spade"
+          ]
+        ],
+        "order": [
+          0,
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "id": "suitcase",
+        "setting": "one upright hard luggage case, centered on bare grey tile",
+        "axes": [
+          "suitcase color",
+          "case surface"
+        ],
+        "values": [
+          [
+            "a lime green suitcase",
+            "a purple suitcase"
+          ],
+          [
+            "bold deep vertical ridges",
+            "a completely smooth flat shell"
+          ]
+        ],
+        "order": [
+          2,
+          1,
+          3,
+          0
+        ]
+      }
+    ],
+    "prompt": "Create a SQUARE photography contact sheet, EXACTLY FOUR equal rows and FOUR equal columns, sixteen complete separate photos in a seamless regular grid. No labels, no text, no margins, no separators, no captions. Each square cell is a full photorealistic product photograph, with objects comfortably within its own cell. Each row is a different scene; across its four cells strictly repeat the same composition, camera scale, background, object pose and lighting. Apply only the two listed visual variables. Treat each cell independently. In each row the four states are in a deliberately scrambled order. Full grid fills image edge to edge. ROW 1: one single lateral-profile sneaker displayed against a pale peach studio wall. LEFT TO RIGHT: (1) a red sneaker upper, two broad white hook-and-loop straps and no laces; (2) a dark green sneaker upper, clearly visible white crisscross laces; (3) a red sneaker upper, clearly visible white crisscross laces; (4) a dark green sneaker upper, two broad white hook-and-loop straps and no laces.\nROW 2: one flared table lamp with its shade and base fully visible on a hotel console. LEFT TO RIGHT: (1) a blue lampshade, a cubical white base; (2) a yellow lampshade, a spherical white base; (3) a yellow lampshade, a cubical white base; (4) a blue lampshade, a spherical white base.\nROW 3: two separate seaside objects on smooth sand, left and right. LEFT TO RIGHT: (1) a pink conch shell, a small red pail; (2) a white starfish, a blue toy spade; (3) a white starfish, a small red pail; (4) a pink conch shell, a blue toy spade.\nROW 4: one upright hard luggage case, centered on bare grey tile. LEFT TO RIGHT: (1) a purple suitcase, bold deep vertical ridges; (2) a lime green suitcase, a completely smooth flat shell; (3) a purple suitcase, a completely smooth flat shell; (4) a lime green suitcase, bold deep vertical ridges."
+  }
+]

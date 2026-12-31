@@ -1,0 +1,722 @@
+{
+  "gallery": 5241,
+  "queries": 1851,
+  "recall_counts": {
+    "lincir": {
+      "1": 187,
+      "5": 407,
+      "10": 530
+    },
+    "old": {
+      "1": 199,
+      "5": 401,
+      "10": 530
+    },
+    "paired": {
+      "1": 219,
+      "5": 419,
+      "10": 530
+    },
+    "fixed": {
+      "1": 125,
+      "5": 306,
+      "10": 530
+    },
+    "trained": {
+      "1": 126,
+      "5": 302,
+      "10": 530
+    }
+  },
+  "rank_deltas": {
+    "trained minus fixed": {
+      "n": 1851,
+      "more": 23,
+      "less": 22,
+      "difference_percentage_points": 0.05402485143165856,
+      "paired_cluster_bootstrap_95_percentile_interval": [
+        -0.6735925977683659,
+        0.7829977628635347
+      ],
+      "clusters": 921,
+      "replicates": 10000,
+      "warning": null
+    },
+    "trained minus lincir": {
+      "n": 1851,
+      "more": 30,
+      "less": 91,
+      "difference_percentage_points": -3.2955159373311727,
+      "paired_cluster_bootstrap_95_percentile_interval": [
+        -4.488555355993872,
+        -2.111036036036037
+      ],
+      "clusters": 921,
+      "replicates": 10000,
+      "warning": null
+    },
+    "trained minus old": {
+      "n": 1851,
+      "more": 43,
+      "less": 116,
+      "difference_percentage_points": -3.943814154511075,
+      "paired_cluster_bootstrap_95_percentile_interval": [
+        -5.331918752266956,
+        -2.5572722429408627
+      ],
+      "clusters": 921,
+      "replicates": 10000,
+      "warning": null
+    },
+    "paired minus old": {
+      "n": 1851,
+      "more": 30,
+      "less": 10,
+      "difference_percentage_points": 1.0804970286331712,
+      "paired_cluster_bootstrap_95_percentile_interval": [
+        0.4388310669707731,
+        1.7534770773906068
+      ],
+      "clusters": 921,
+      "replicates": 10000,
+      "warning": null
+    },
+    "paired minus lincir": {
+      "n": 1851,
+      "more": 55,
+      "less": 23,
+      "difference_percentage_points": 1.728795245813074,
+      "paired_cluster_bootstrap_95_percentile_interval": [
+        0.7856341189674524,
+        2.6834706708549905
+      ],
+      "clusters": 921,
+      "replicates": 10000,
+      "warning": null
+    }
+  },
+  "audit": {
+    "random": {
+      "lincir": {
+        "over": {
+          "pass": 28,
+          "fail": 6
+        },
+        "omit": {
+          "fail": 13,
+          "pass": 27,
+          "unknown": 7
+        },
+        "two_omit": {
+          "fail": 10,
+          "pass": 12,
+          "unknown": 7
+        },
+        "one_guard": {
+          "pass": 12,
+          "fail": 2
+        }
+      },
+      "old": {
+        "over": {
+          "pass": 30,
+          "fail": 4
+        },
+        "omit": {
+          "fail": 14,
+          "pass": 25,
+          "unknown": 8
+        },
+        "two_omit": {
+          "fail": 11,
+          "pass": 12,
+          "unknown": 6
+        },
+        "one_guard": {
+          "pass": 12,
+          "fail": 2
+        }
+      },
+      "paired": {
+        "over": {
+          "pass": 30,
+          "fail": 4
+        },
+        "omit": {
+          "fail": 14,
+          "pass": 24,
+          "unknown": 9
+        },
+        "two_omit": {
+          "fail": 11,
+          "pass": 11,
+          "unknown": 7
+        },
+        "one_guard": {
+          "pass": 12,
+          "fail": 2
+        }
+      },
+      "fixed": {
+        "over": {
+          "pass": 28,
+          "fail": 6
+        },
+        "omit": {
+          "fail": 19,
+          "pass": 24,
+          "unknown": 4
+        },
+        "two_omit": {
+          "fail": 15,
+          "unknown": 4,
+          "pass": 10
+        },
+        "one_guard": {
+          "pass": 12,
+          "fail": 2
+        }
+      },
+      "trained": {
+        "over": {
+          "pass": 27,
+          "fail": 7
+        },
+        "omit": {
+          "fail": 18,
+          "pass": 27,
+          "unknown": 2
+        },
+        "two_omit": {
+          "fail": 14,
+          "pass": 14,
+          "unknown": 1
+        },
+        "one_guard": {
+          "pass": 12,
+          "fail": 2
+        }
+      }
+    },
+    "explicit": {
+      "lincir": {
+        "over": {
+          "pass": 10,
+          "fail": 1
+        },
+        "omit": {
+          "fail": 2,
+          "pass": 1
+        },
+        "two_omit": {
+          "pass": 1
+        },
+        "one_guard": {
+          "pass": 2
+        }
+      },
+      "old": {
+        "over": {
+          "pass": 9,
+          "fail": 2
+        },
+        "omit": {
+          "fail": 3
+        },
+        "two_omit": {
+          "fail": 1
+        },
+        "one_guard": {
+          "pass": 2
+        }
+      },
+      "paired": {
+        "over": {
+          "pass": 9,
+          "fail": 2
+        },
+        "omit": {
+          "fail": 3
+        },
+        "two_omit": {
+          "fail": 1
+        },
+        "one_guard": {
+          "pass": 2
+        }
+      },
+      "fixed": {
+        "over": {
+          "pass": 9,
+          "fail": 2
+        },
+        "omit": {
+          "fail": 2,
+          "pass": 1
+        },
+        "two_omit": {
+          "pass": 1
+        },
+        "one_guard": {
+          "pass": 2
+        }
+      },
+      "trained": {
+        "over": {
+          "pass": 8,
+          "fail": 3
+        },
+        "omit": {
+          "fail": 2,
+          "pass": 1
+        },
+        "two_omit": {
+          "pass": 1
+        },
+        "one_guard": {
+          "fail": 1,
+          "pass": 1
+        }
+      }
+    }
+  },
+  "audit_deltas": {
+    "trained minus fixed": {
+      "over": {
+        "n": 34,
+        "more": 1,
+        "less": 0,
+        "difference_percentage_points": 2.941176470588235,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          0.0,
+          8.823529411764707
+        ],
+        "clusters": 34,
+        "replicates": 10000,
+        "warning": null
+      },
+      "omit": {
+        "n": 42,
+        "more": 1,
+        "less": 4,
+        "difference_percentage_points": -7.142857142857142,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          -19.047619047619047,
+          2.380952380952381
+        ],
+        "clusters": 42,
+        "replicates": 10000,
+        "warning": null
+      },
+      "two_omit": {
+        "n": 25,
+        "more": 1,
+        "less": 4,
+        "difference_percentage_points": -12.0,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          -28.000000000000004,
+          4.0
+        ],
+        "clusters": 25,
+        "replicates": 10000,
+        "warning": null
+      },
+      "one_guard": {
+        "n": 14,
+        "more": 0,
+        "less": 0,
+        "difference_percentage_points": 0.0,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          0.0,
+          0.0
+        ],
+        "clusters": 14,
+        "replicates": 10000,
+        "warning": "Few independent annotation components; interval unstable"
+      }
+    },
+    "trained minus lincir": {
+      "over": {
+        "n": 34,
+        "more": 1,
+        "less": 0,
+        "difference_percentage_points": 2.941176470588235,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          0.0,
+          8.823529411764707
+        ],
+        "clusters": 34,
+        "replicates": 10000,
+        "warning": null
+      },
+      "omit": {
+        "n": 39,
+        "more": 5,
+        "less": 3,
+        "difference_percentage_points": 5.128205128205128,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          -7.6923076923076925,
+          17.94871794871795
+        ],
+        "clusters": 39,
+        "replicates": 10000,
+        "warning": null
+      },
+      "two_omit": {
+        "n": 22,
+        "more": 4,
+        "less": 3,
+        "difference_percentage_points": 4.545454545454546,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          -18.181818181818183,
+          27.27272727272727
+        ],
+        "clusters": 22,
+        "replicates": 10000,
+        "warning": null
+      },
+      "one_guard": {
+        "n": 14,
+        "more": 0,
+        "less": 0,
+        "difference_percentage_points": 0.0,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          0.0,
+          0.0
+        ],
+        "clusters": 14,
+        "replicates": 10000,
+        "warning": "Few independent annotation components; interval unstable"
+      }
+    },
+    "trained minus old": {
+      "over": {
+        "n": 34,
+        "more": 4,
+        "less": 1,
+        "difference_percentage_points": 8.823529411764707,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          -2.941176470588235,
+          20.588235294117645
+        ],
+        "clusters": 34,
+        "replicates": 10000,
+        "warning": null
+      },
+      "omit": {
+        "n": 37,
+        "more": 5,
+        "less": 3,
+        "difference_percentage_points": 5.405405405405405,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          -8.108108108108109,
+          21.62162162162162
+        ],
+        "clusters": 37,
+        "replicates": 10000,
+        "warning": null
+      },
+      "two_omit": {
+        "n": 22,
+        "more": 4,
+        "less": 3,
+        "difference_percentage_points": 4.545454545454546,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          -18.181818181818183,
+          27.27272727272727
+        ],
+        "clusters": 22,
+        "replicates": 10000,
+        "warning": null
+      },
+      "one_guard": {
+        "n": 14,
+        "more": 1,
+        "less": 1,
+        "difference_percentage_points": 0.0,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          -21.428571428571427,
+          21.428571428571427
+        ],
+        "clusters": 14,
+        "replicates": 10000,
+        "warning": "Few independent annotation components; interval unstable"
+      }
+    },
+    "paired minus old": {
+      "over": {
+        "n": 34,
+        "more": 1,
+        "less": 1,
+        "difference_percentage_points": 0.0,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          -8.823529411764707,
+          8.823529411764707
+        ],
+        "clusters": 34,
+        "replicates": 10000,
+        "warning": null
+      },
+      "omit": {
+        "n": 38,
+        "more": 1,
+        "less": 0,
+        "difference_percentage_points": 2.631578947368421,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          0.0,
+          7.894736842105263
+        ],
+        "clusters": 38,
+        "replicates": 10000,
+        "warning": null
+      },
+      "two_omit": {
+        "n": 22,
+        "more": 1,
+        "less": 0,
+        "difference_percentage_points": 4.545454545454546,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          0.0,
+          13.636363636363635
+        ],
+        "clusters": 22,
+        "replicates": 10000,
+        "warning": null
+      },
+      "one_guard": {
+        "n": 14,
+        "more": 0,
+        "less": 0,
+        "difference_percentage_points": 0.0,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          0.0,
+          0.0
+        ],
+        "clusters": 14,
+        "replicates": 10000,
+        "warning": "Few independent annotation components; interval unstable"
+      }
+    },
+    "paired minus lincir": {
+      "over": {
+        "n": 34,
+        "more": 1,
+        "less": 3,
+        "difference_percentage_points": -5.88235294117647,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          -17.647058823529413,
+          5.88235294117647
+        ],
+        "clusters": 34,
+        "replicates": 10000,
+        "warning": null
+      },
+      "omit": {
+        "n": 36,
+        "more": 1,
+        "less": 1,
+        "difference_percentage_points": 0.0,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          -8.333333333333332,
+          8.333333333333332
+        ],
+        "clusters": 36,
+        "replicates": 10000,
+        "warning": null
+      },
+      "two_omit": {
+        "n": 20,
+        "more": 1,
+        "less": 1,
+        "difference_percentage_points": 0.0,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          -15.0,
+          15.0
+        ],
+        "clusters": 20,
+        "replicates": 10000,
+        "warning": null
+      },
+      "one_guard": {
+        "n": 14,
+        "more": 1,
+        "less": 1,
+        "difference_percentage_points": 0.0,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          -21.428571428571427,
+          21.428571428571427
+        ],
+        "clusters": 14,
+        "replicates": 10000,
+        "warning": "Few independent annotation components; interval unstable"
+      }
+    }
+  },
+  "all_methods_judgable": {
+    "over": {
+      "qids": [
+        91,
+        161,
+        164,
+        241,
+        244,
+        307,
+        335,
+        399,
+        458,
+        499,
+        554,
+        584,
+        756,
+        797,
+        805,
+        881,
+        968,
+        976,
+        1063,
+        1091,
+        1111,
+        1151,
+        1205,
+        1403,
+        1404,
+        1425,
+        1591,
+        1778,
+        1780,
+        1813,
+        1853,
+        1913,
+        1923,
+        1944
+      ],
+      "failures": {
+        "lincir": 6,
+        "old": 4,
+        "paired": 4,
+        "fixed": 6,
+        "trained": 7
+      }
+    },
+    "omit": {
+      "qids": [
+        91,
+        161,
+        163,
+        164,
+        241,
+        289,
+        335,
+        451,
+        458,
+        499,
+        512,
+        554,
+        584,
+        788,
+        797,
+        801,
+        805,
+        881,
+        968,
+        976,
+        979,
+        1063,
+        1111,
+        1151,
+        1205,
+        1403,
+        1473,
+        1503,
+        1600,
+        1778,
+        1780,
+        1813,
+        1853,
+        1944
+      ],
+      "failures": {
+        "lincir": 13,
+        "old": 12,
+        "paired": 13,
+        "fixed": 17,
+        "trained": 14
+      }
+    },
+    "two_omit": {
+      "qids": [
+        91,
+        161,
+        163,
+        164,
+        289,
+        584,
+        788,
+        805,
+        968,
+        976,
+        979,
+        1111,
+        1151,
+        1403,
+        1473,
+        1503,
+        1778,
+        1780,
+        1853
+      ],
+      "failures": {
+        "lincir": 10,
+        "old": 9,
+        "paired": 10,
+        "fixed": 13,
+        "trained": 10
+      }
+    },
+    "one_guard": {
+      "qids": [
+        241,
+        335,
+        399,
+        458,
+        499,
+        554,
+        756,
+        797,
+        881,
+        1063,
+        1205,
+        1404,
+        1813,
+        1944
+      ],
+      "failures": {
+        "lincir": 2,
+        "old": 2,
+        "paired": 2,
+        "fixed": 2,
+        "trained": 2
+      }
+    }
+  },
+  "within_gallery_duplicates": {
+    "distinct_file_hashes": 5222,
+    "identical_reference_and_target": [
+      452,
+      459,
+      473,
+      717,
+      1330,
+      1606
+    ],
+    "r1_excluding_identical": {
+      "lincir": 185,
+      "old": 197,
+      "paired": 217,
+      "fixed": 123,
+      "trained": 124
+    }
+  },
+  "explicit_independent_sources": 9,
+  "clause_keep_branches": 10
+}

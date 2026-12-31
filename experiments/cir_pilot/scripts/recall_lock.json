@@ -1,0 +1,6 @@
+{
+"scope":"Same 5241 deduplicated Toptee IDs and 1851 original English queries as top20. Exclude reference. No target insertion. One official target. Fixed 20 distinct outputs.",
+"primary":"Compare LinCIR and MagicLens CLIP-Large. Fuse full ranks with equal reciprocal rank fusion k=60. Compare attribute increment on top of RRF: 0.85 z(RRF)+0.15 z(attribute cosine), excluding self from per-row statistics. No guard falls back exactly. No tuning.",
+"controls":"Alternate unique picks LinCIR first; equal standardized scores; Qwen21 preservation alone with Lin fallback, Lin + attribute, RRF + CLIP global image, RRF + next wrong attribute cyclically. Also test Lin + CLIP image. No fitting.",
+"downstream":"Recompute frozen paired_41 and 85/15 keep and 70/15/15 joint on natural Lin, Magic, RRF and RRF+attribute lists, retaining LinCIR as the scoring feature. Main downstream endpoint joint R5. Report R1/5/10/20. Compare initial R20 and R5 after rerank in paired 10000 reference-target component bootstrap. Exploratory diagnostics R50/100, union coverage, guard strata. Reused validation split."
+}

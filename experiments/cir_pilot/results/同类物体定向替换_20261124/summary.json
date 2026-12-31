@@ -1,0 +1,3033 @@
+{
+  "dev": {
+    "groups": {
+      "all": {
+        "n": 292,
+        "methods": {
+          "strong": {
+            "r1": 150,
+            "r5": 260,
+            "r10": 265,
+            "gains": 0,
+            "losses": 0,
+            "pp_interval": null
+          },
+          "global": {
+            "r1": 150,
+            "r5": 259,
+            "r10": 265,
+            "gains": 1,
+            "losses": 1,
+            "pp_interval": null
+          },
+          "halves": {
+            "r1": 151,
+            "r5": 260,
+            "r10": 265,
+            "gains": 2,
+            "losses": 1,
+            "pp_interval": null
+          },
+          "anchored": {
+            "r1": 152,
+            "r5": 260,
+            "r10": 265,
+            "gains": 3,
+            "losses": 1,
+            "pp_interval": {
+              "difference_percentage_points": 0.684931506849315,
+              "paired_cluster_bootstrap_95_percentile_interval": [
+                -0.6734006734006733,
+                2.0409904576164912
+              ],
+              "clusters": 49,
+              "replicates": 10000,
+              "warning": null
+            }
+          },
+          "named_only": {
+            "r1": 152,
+            "r5": 260,
+            "r10": 265,
+            "gains": 2,
+            "losses": 0,
+            "pp_interval": null
+          },
+          "wrong_side": {
+            "r1": 150,
+            "r5": 260,
+            "r10": 265,
+            "gains": 1,
+            "losses": 1,
+            "pp_interval": null
+          }
+        }
+      },
+      "eligible": {
+        "n": 84,
+        "methods": {
+          "strong": {
+            "r1": 35,
+            "r5": 80,
+            "r10": 81,
+            "gains": 0,
+            "losses": 0,
+            "pp_interval": null
+          },
+          "global": {
+            "r1": 35,
+            "r5": 79,
+            "r10": 81,
+            "gains": 1,
+            "losses": 1,
+            "pp_interval": null
+          },
+          "halves": {
+            "r1": 36,
+            "r5": 80,
+            "r10": 81,
+            "gains": 2,
+            "losses": 1,
+            "pp_interval": null
+          },
+          "anchored": {
+            "r1": 37,
+            "r5": 80,
+            "r10": 81,
+            "gains": 3,
+            "losses": 1,
+            "pp_interval": {
+              "difference_percentage_points": 2.380952380952381,
+              "paired_cluster_bootstrap_95_percentile_interval": [
+                -2.3255813953488373,
+                7.228915662650602
+              ],
+              "clusters": 36,
+              "replicates": 10000,
+              "warning": null
+            }
+          },
+          "named_only": {
+            "r1": 37,
+            "r5": 80,
+            "r10": 81,
+            "gains": 2,
+            "losses": 0,
+            "pp_interval": null
+          },
+          "wrong_side": {
+            "r1": 35,
+            "r5": 80,
+            "r10": 81,
+            "gains": 1,
+            "losses": 1,
+            "pp_interval": null
+          }
+        }
+      },
+      "positional": {
+        "n": 19,
+        "methods": {
+          "strong": {
+            "r1": 9,
+            "r5": 19,
+            "r10": 19,
+            "gains": 0,
+            "losses": 0,
+            "pp_interval": null
+          },
+          "global": {
+            "r1": 9,
+            "r5": 18,
+            "r10": 19,
+            "gains": 0,
+            "losses": 0,
+            "pp_interval": null
+          },
+          "halves": {
+            "r1": 10,
+            "r5": 19,
+            "r10": 19,
+            "gains": 1,
+            "losses": 0,
+            "pp_interval": null
+          },
+          "anchored": {
+            "r1": 11,
+            "r5": 19,
+            "r10": 19,
+            "gains": 2,
+            "losses": 0,
+            "pp_interval": {
+              "difference_percentage_points": 10.526315789473683,
+              "paired_cluster_bootstrap_95_percentile_interval": [
+                0.0,
+                25.0
+              ],
+              "clusters": 10,
+              "replicates": 10000,
+              "warning": "Few independent annotation components; interval unstable"
+            }
+          },
+          "named_only": {
+            "r1": 11,
+            "r5": 19,
+            "r10": 19,
+            "gains": 2,
+            "losses": 0,
+            "pp_interval": null
+          },
+          "wrong_side": {
+            "r1": 9,
+            "r5": 19,
+            "r10": 19,
+            "gains": 0,
+            "losses": 0,
+            "pp_interval": null
+          }
+        }
+      },
+      "other_parsed": {
+        "n": 65,
+        "methods": {
+          "strong": {
+            "r1": 26,
+            "r5": 61,
+            "r10": 62,
+            "gains": 0,
+            "losses": 0,
+            "pp_interval": null
+          },
+          "global": {
+            "r1": 26,
+            "r5": 61,
+            "r10": 62,
+            "gains": 1,
+            "losses": 1,
+            "pp_interval": null
+          },
+          "halves": {
+            "r1": 26,
+            "r5": 61,
+            "r10": 62,
+            "gains": 1,
+            "losses": 1,
+            "pp_interval": null
+          },
+          "anchored": {
+            "r1": 26,
+            "r5": 61,
+            "r10": 62,
+            "gains": 1,
+            "losses": 1,
+            "pp_interval": {
+              "difference_percentage_points": 0.0,
+              "paired_cluster_bootstrap_95_percentile_interval": [
+                -4.615384615384616,
+                4.285714285714286
+              ],
+              "clusters": 27,
+              "replicates": 10000,
+              "warning": null
+            }
+          },
+          "named_only": {
+            "r1": 26,
+            "r5": 61,
+            "r10": 62,
+            "gains": 0,
+            "losses": 0,
+            "pp_interval": null
+          },
+          "wrong_side": {
+            "r1": 26,
+            "r5": 61,
+            "r10": 62,
+            "gains": 1,
+            "losses": 1,
+            "pp_interval": null
+          }
+        }
+      }
+    },
+    "matched": {
+      "same_new_object": {
+        "n": 8,
+        "scenes": 2,
+        "methods": {
+          "strong": {
+            "both": 1,
+            "first": 2,
+            "second": 5
+          },
+          "global": {
+            "both": 1,
+            "first": 2,
+            "second": 5
+          },
+          "halves": {
+            "both": 1,
+            "first": 2,
+            "second": 5
+          },
+          "anchored": {
+            "both": 1,
+            "first": 2,
+            "second": 5
+          },
+          "named_only": {
+            "both": 1,
+            "first": 2,
+            "second": 5
+          },
+          "wrong_side": {
+            "both": 1,
+            "first": 2,
+            "second": 5
+          }
+        },
+        "ids": [
+          [
+            1036,
+            128
+          ],
+          [
+            1036,
+            204
+          ],
+          [
+            1036,
+            830
+          ],
+          [
+            1036,
+            1764
+          ],
+          [
+            367,
+            908
+          ],
+          [
+            367,
+            964
+          ],
+          [
+            367,
+            1065
+          ],
+          [
+            367,
+            1387
+          ]
+        ]
+      },
+      "opposite_word": {
+        "n": 1,
+        "scenes": 1,
+        "methods": {
+          "strong": {
+            "both": 1,
+            "first": 1,
+            "second": 1
+          },
+          "global": {
+            "both": 1,
+            "first": 1,
+            "second": 1
+          },
+          "halves": {
+            "both": 1,
+            "first": 1,
+            "second": 1
+          },
+          "anchored": {
+            "both": 1,
+            "first": 1,
+            "second": 1
+          },
+          "named_only": {
+            "both": 1,
+            "first": 1,
+            "second": 1
+          },
+          "wrong_side": {
+            "both": 1,
+            "first": 1,
+            "second": 1
+          }
+        },
+        "ids": [
+          [
+            978,
+            1477
+          ]
+        ]
+      }
+    },
+    "changed_first": {
+      "loss": 1,
+      "both_wrong": 3,
+      "gain": 3
+    }
+  },
+  "holdout": {
+    "groups": {
+      "all": {
+        "n": 1621,
+        "methods": {
+          "strong": {
+            "r1": 876,
+            "r5": 1408,
+            "r10": 1427,
+            "gains": 0,
+            "losses": 0,
+            "pp_interval": null
+          },
+          "global": {
+            "r1": 887,
+            "r5": 1410,
+            "r10": 1427,
+            "gains": 18,
+            "losses": 7,
+            "pp_interval": null
+          },
+          "halves": {
+            "r1": 889,
+            "r5": 1410,
+            "r10": 1427,
+            "gains": 20,
+            "losses": 7,
+            "pp_interval": null
+          },
+          "anchored": {
+            "r1": 888,
+            "r5": 1410,
+            "r10": 1427,
+            "gains": 19,
+            "losses": 7,
+            "pp_interval": {
+              "difference_percentage_points": 0.7402837754472548,
+              "paired_cluster_bootstrap_95_percentile_interval": [
+                0.0640163984020225,
+                1.4483627204030227
+              ],
+              "clusters": 237,
+              "replicates": 10000,
+              "warning": null
+            }
+          },
+          "named_only": {
+            "r1": 879,
+            "r5": 1408,
+            "r10": 1427,
+            "gains": 3,
+            "losses": 0,
+            "pp_interval": null
+          },
+          "wrong_side": {
+            "r1": 879,
+            "r5": 1410,
+            "r10": 1427,
+            "gains": 16,
+            "losses": 13,
+            "pp_interval": null
+          }
+        }
+      },
+      "eligible": {
+        "n": 495,
+        "methods": {
+          "strong": {
+            "r1": 239,
+            "r5": 475,
+            "r10": 477,
+            "gains": 0,
+            "losses": 0,
+            "pp_interval": null
+          },
+          "global": {
+            "r1": 250,
+            "r5": 477,
+            "r10": 477,
+            "gains": 18,
+            "losses": 7,
+            "pp_interval": null
+          },
+          "halves": {
+            "r1": 252,
+            "r5": 477,
+            "r10": 477,
+            "gains": 20,
+            "losses": 7,
+            "pp_interval": null
+          },
+          "anchored": {
+            "r1": 251,
+            "r5": 477,
+            "r10": 477,
+            "gains": 19,
+            "losses": 7,
+            "pp_interval": {
+              "difference_percentage_points": 2.4242424242424243,
+              "paired_cluster_bootstrap_95_percentile_interval": [
+                0.20325203252032523,
+                4.7713717693836974
+              ],
+              "clusters": 202,
+              "replicates": 10000,
+              "warning": null
+            }
+          },
+          "named_only": {
+            "r1": 242,
+            "r5": 475,
+            "r10": 477,
+            "gains": 3,
+            "losses": 0,
+            "pp_interval": null
+          },
+          "wrong_side": {
+            "r1": 242,
+            "r5": 477,
+            "r10": 477,
+            "gains": 16,
+            "losses": 13,
+            "pp_interval": null
+          }
+        }
+      },
+      "positional": {
+        "n": 101,
+        "methods": {
+          "strong": {
+            "r1": 72,
+            "r5": 100,
+            "r10": 100,
+            "gains": 0,
+            "losses": 0,
+            "pp_interval": null
+          },
+          "global": {
+            "r1": 74,
+            "r5": 100,
+            "r10": 100,
+            "gains": 2,
+            "losses": 0,
+            "pp_interval": null
+          },
+          "halves": {
+            "r1": 76,
+            "r5": 100,
+            "r10": 100,
+            "gains": 4,
+            "losses": 0,
+            "pp_interval": null
+          },
+          "anchored": {
+            "r1": 75,
+            "r5": 100,
+            "r10": 100,
+            "gains": 3,
+            "losses": 0,
+            "pp_interval": {
+              "difference_percentage_points": 2.9702970297029703,
+              "paired_cluster_bootstrap_95_percentile_interval": [
+                0.0,
+                6.796116504854369
+              ],
+              "clusters": 55,
+              "replicates": 10000,
+              "warning": null
+            }
+          },
+          "named_only": {
+            "r1": 75,
+            "r5": 100,
+            "r10": 100,
+            "gains": 3,
+            "losses": 0,
+            "pp_interval": null
+          },
+          "wrong_side": {
+            "r1": 66,
+            "r5": 100,
+            "r10": 100,
+            "gains": 0,
+            "losses": 6,
+            "pp_interval": null
+          }
+        }
+      },
+      "other_parsed": {
+        "n": 394,
+        "methods": {
+          "strong": {
+            "r1": 167,
+            "r5": 375,
+            "r10": 377,
+            "gains": 0,
+            "losses": 0,
+            "pp_interval": null
+          },
+          "global": {
+            "r1": 176,
+            "r5": 377,
+            "r10": 377,
+            "gains": 16,
+            "losses": 7,
+            "pp_interval": null
+          },
+          "halves": {
+            "r1": 176,
+            "r5": 377,
+            "r10": 377,
+            "gains": 16,
+            "losses": 7,
+            "pp_interval": null
+          },
+          "anchored": {
+            "r1": 176,
+            "r5": 377,
+            "r10": 377,
+            "gains": 16,
+            "losses": 7,
+            "pp_interval": {
+              "difference_percentage_points": 2.284263959390863,
+              "paired_cluster_bootstrap_95_percentile_interval": [
+                -0.2631578947368421,
+                5.109629062669179
+              ],
+              "clusters": 155,
+              "replicates": 10000,
+              "warning": null
+            }
+          },
+          "named_only": {
+            "r1": 167,
+            "r5": 375,
+            "r10": 377,
+            "gains": 0,
+            "losses": 0,
+            "pp_interval": null
+          },
+          "wrong_side": {
+            "r1": 176,
+            "r5": 377,
+            "r10": 377,
+            "gains": 16,
+            "losses": 7,
+            "pp_interval": null
+          }
+        }
+      }
+    },
+    "matched": {
+      "same_new_object": {
+        "n": 79,
+        "scenes": 22,
+        "methods": {
+          "strong": {
+            "both": 26,
+            "first": 50,
+            "second": 47
+          },
+          "global": {
+            "both": 32,
+            "first": 50,
+            "second": 57
+          },
+          "halves": {
+            "both": 32,
+            "first": 50,
+            "second": 57
+          },
+          "anchored": {
+            "both": 32,
+            "first": 50,
+            "second": 57
+          },
+          "named_only": {
+            "both": 26,
+            "first": 50,
+            "second": 47
+          },
+          "wrong_side": {
+            "both": 32,
+            "first": 50,
+            "second": 57
+          }
+        },
+        "ids": [
+          [
+            858,
+            3
+          ],
+          [
+            858,
+            1312
+          ],
+          [
+            858,
+            1368
+          ],
+          [
+            858,
+            1475
+          ],
+          [
+            16,
+            332
+          ],
+          [
+            16,
+            458
+          ],
+          [
+            16,
+            1145
+          ],
+          [
+            16,
+            1202
+          ],
+          [
+            704,
+            34
+          ],
+          [
+            704,
+            1262
+          ],
+          [
+            704,
+            1726
+          ],
+          [
+            683,
+            36
+          ],
+          [
+            683,
+            691
+          ],
+          [
+            683,
+            1003
+          ],
+          [
+            683,
+            1753
+          ],
+          [
+            218,
+            63
+          ],
+          [
+            218,
+            526
+          ],
+          [
+            218,
+            763
+          ],
+          [
+            218,
+            1211
+          ],
+          [
+            1737,
+            66
+          ],
+          [
+            1737,
+            216
+          ],
+          [
+            1737,
+            755
+          ],
+          [
+            1737,
+            1824
+          ],
+          [
+            1250,
+            67
+          ],
+          [
+            1250,
+            519
+          ],
+          [
+            1250,
+            1164
+          ],
+          [
+            1250,
+            1467
+          ],
+          [
+            84,
+            481
+          ],
+          [
+            84,
+            741
+          ],
+          [
+            84,
+            782
+          ],
+          [
+            84,
+            961
+          ],
+          [
+            687,
+            106
+          ],
+          [
+            687,
+            194
+          ],
+          [
+            687,
+            1326
+          ],
+          [
+            687,
+            1510
+          ],
+          [
+            895,
+            151
+          ],
+          [
+            895,
+            431
+          ],
+          [
+            895,
+            745
+          ],
+          [
+            180,
+            750
+          ],
+          [
+            180,
+            1018
+          ],
+          [
+            180,
+            1795
+          ],
+          [
+            180,
+            1887
+          ],
+          [
+            709,
+            206
+          ],
+          [
+            709,
+            1853
+          ],
+          [
+            318,
+            565
+          ],
+          [
+            318,
+            1032
+          ],
+          [
+            318,
+            1134
+          ],
+          [
+            950,
+            427
+          ],
+          [
+            950,
+            705
+          ],
+          [
+            950,
+            1208
+          ],
+          [
+            950,
+            1684
+          ],
+          [
+            665,
+            449
+          ],
+          [
+            665,
+            1025
+          ],
+          [
+            665,
+            1676
+          ],
+          [
+            665,
+            1807
+          ],
+          [
+            1562,
+            517
+          ],
+          [
+            1562,
+            573
+          ],
+          [
+            1562,
+            1374
+          ],
+          [
+            1562,
+            1881
+          ],
+          [
+            551,
+            839
+          ],
+          [
+            551,
+            1144
+          ],
+          [
+            551,
+            1188
+          ],
+          [
+            551,
+            1209
+          ],
+          [
+            759,
+            817
+          ],
+          [
+            759,
+            1537
+          ],
+          [
+            759,
+            1873
+          ],
+          [
+            801,
+            808
+          ],
+          [
+            801,
+            975
+          ],
+          [
+            801,
+            1263
+          ],
+          [
+            801,
+            1761
+          ],
+          [
+            904,
+            1747
+          ],
+          [
+            936,
+            1329
+          ],
+          [
+            936,
+            1719
+          ],
+          [
+            936,
+            1834
+          ],
+          [
+            936,
+            1880
+          ],
+          [
+            1631,
+            1056
+          ],
+          [
+            1631,
+            1381
+          ],
+          [
+            1631,
+            1568
+          ],
+          [
+            1621,
+            1469
+          ]
+        ]
+      },
+      "opposite_word": {
+        "n": 5,
+        "scenes": 5,
+        "methods": {
+          "strong": {
+            "both": 5,
+            "first": 5,
+            "second": 5
+          },
+          "global": {
+            "both": 5,
+            "first": 5,
+            "second": 5
+          },
+          "halves": {
+            "both": 5,
+            "first": 5,
+            "second": 5
+          },
+          "anchored": {
+            "both": 5,
+            "first": 5,
+            "second": 5
+          },
+          "named_only": {
+            "both": 5,
+            "first": 5,
+            "second": 5
+          },
+          "wrong_side": {
+            "both": 5,
+            "first": 5,
+            "second": 5
+          }
+        },
+        "ids": [
+          [
+            137,
+            168
+          ],
+          [
+            414,
+            1325
+          ],
+          [
+            959,
+            1654
+          ],
+          [
+            1132,
+            1890
+          ],
+          [
+            1291,
+            1691
+          ]
+        ]
+      }
+    },
+    "changed_first": {
+      "loss": 7,
+      "both_wrong": 8,
+      "gain": 19
+    }
+  },
+  "fisd": {
+    "n": 200,
+    "parsed": 129,
+    "directional": 1,
+    "methods": {
+      "strong": {
+        "correct": 181,
+        "ties": 2,
+        "gains": 0,
+        "losses": 0
+      },
+      "global": {
+        "correct": 180,
+        "ties": 2,
+        "gains": 0,
+        "losses": 1
+      },
+      "halves": {
+        "correct": 180,
+        "ties": 2,
+        "gains": 0,
+        "losses": 1
+      },
+      "anchored": {
+        "correct": 180,
+        "ties": 2,
+        "gains": 0,
+        "losses": 1
+      },
+      "named_only": {
+        "correct": 181,
+        "ties": 2,
+        "gains": 0,
+        "losses": 0
+      },
+      "wrong_side": {
+        "correct": 180,
+        "ties": 2,
+        "gains": 0,
+        "losses": 1
+      }
+    }
+  },
+  "new": {
+    "groups": {
+      "all": {
+        "scenes": 12,
+        "centres_separated": 7,
+        "methods": {
+          "strong": {
+            "correct": 18,
+            "both_top": 7,
+            "both_vs_swap": 12,
+            "ties": 0
+          },
+          "global": {
+            "correct": 19,
+            "both_top": 8,
+            "both_vs_swap": 12,
+            "ties": 0
+          },
+          "halves": {
+            "correct": 19,
+            "both_top": 8,
+            "both_vs_swap": 12,
+            "ties": 0
+          },
+          "anchored": {
+            "correct": 21,
+            "both_top": 9,
+            "both_vs_swap": 12,
+            "ties": 0
+          },
+          "named_only": {
+            "correct": 21,
+            "both_top": 9,
+            "both_vs_swap": 12,
+            "ties": 0
+          },
+          "wrong_side": {
+            "correct": 13,
+            "both_top": 2,
+            "both_vs_swap": 9,
+            "ties": 0
+          },
+          "qwen": {
+            "correct": 3,
+            "both_top": 0,
+            "both_vs_swap": 0,
+            "ties": 5
+          },
+          "word_only": {
+            "correct": 12,
+            "both_top": 0,
+            "both_vs_swap": 0,
+            "ties": 0
+          },
+          "half_only": {
+            "correct": 21,
+            "both_top": 10,
+            "both_vs_swap": 11,
+            "ties": 0
+          },
+          "anchor_only": {
+            "correct": 24,
+            "both_top": 12,
+            "both_vs_swap": 12,
+            "ties": 0
+          }
+        }
+      },
+      "straddling": {
+        "scenes": 8,
+        "centres_separated": 5,
+        "methods": {
+          "strong": {
+            "correct": 13,
+            "both_top": 5,
+            "both_vs_swap": 8,
+            "ties": 0
+          },
+          "global": {
+            "correct": 14,
+            "both_top": 6,
+            "both_vs_swap": 8,
+            "ties": 0
+          },
+          "halves": {
+            "correct": 14,
+            "both_top": 6,
+            "both_vs_swap": 8,
+            "ties": 0
+          },
+          "anchored": {
+            "correct": 14,
+            "both_top": 6,
+            "both_vs_swap": 8,
+            "ties": 0
+          },
+          "named_only": {
+            "correct": 14,
+            "both_top": 6,
+            "both_vs_swap": 8,
+            "ties": 0
+          },
+          "wrong_side": {
+            "correct": 10,
+            "both_top": 2,
+            "both_vs_swap": 7,
+            "ties": 0
+          },
+          "qwen": {
+            "correct": 1,
+            "both_top": 0,
+            "both_vs_swap": 0,
+            "ties": 4
+          },
+          "word_only": {
+            "correct": 8,
+            "both_top": 0,
+            "both_vs_swap": 0,
+            "ties": 0
+          },
+          "half_only": {
+            "correct": 16,
+            "both_top": 8,
+            "both_vs_swap": 8,
+            "ties": 0
+          },
+          "anchor_only": {
+            "correct": 16,
+            "both_top": 8,
+            "both_vs_swap": 8,
+            "ties": 0
+          }
+        }
+      },
+      "same_frame_half": {
+        "scenes": 4,
+        "centres_separated": 2,
+        "methods": {
+          "strong": {
+            "correct": 5,
+            "both_top": 2,
+            "both_vs_swap": 4,
+            "ties": 0
+          },
+          "global": {
+            "correct": 5,
+            "both_top": 2,
+            "both_vs_swap": 4,
+            "ties": 0
+          },
+          "halves": {
+            "correct": 5,
+            "both_top": 2,
+            "both_vs_swap": 4,
+            "ties": 0
+          },
+          "anchored": {
+            "correct": 7,
+            "both_top": 3,
+            "both_vs_swap": 4,
+            "ties": 0
+          },
+          "named_only": {
+            "correct": 7,
+            "both_top": 3,
+            "both_vs_swap": 4,
+            "ties": 0
+          },
+          "wrong_side": {
+            "correct": 3,
+            "both_top": 0,
+            "both_vs_swap": 2,
+            "ties": 0
+          },
+          "qwen": {
+            "correct": 2,
+            "both_top": 0,
+            "both_vs_swap": 0,
+            "ties": 1
+          },
+          "word_only": {
+            "correct": 4,
+            "both_top": 0,
+            "both_vs_swap": 0,
+            "ties": 0
+          },
+          "half_only": {
+            "correct": 5,
+            "both_top": 2,
+            "both_vs_swap": 3,
+            "ties": 0
+          },
+          "anchor_only": {
+            "correct": 8,
+            "both_top": 4,
+            "both_vs_swap": 4,
+            "ties": 0
+          }
+        }
+      }
+    },
+    "details": {
+      "I01": [
+        {
+          "qid": "I01-1",
+          "side": "left",
+          "answer": "I01_d3503561.jpg",
+          "boxes": [
+            [
+              0.144,
+              0.432,
+              0.424,
+              0.712
+            ],
+            [
+              0.576,
+              0.288,
+              0.856,
+              0.568
+            ]
+          ],
+          "methods": {
+            "strong": {
+              "winner": "I01_d3503561.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "global": {
+              "winner": "I01_d3503561.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "halves": {
+              "winner": "I01_d3503561.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "anchored": {
+              "winner": "I01_d3503561.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "named_only": {
+              "winner": "I01_d3503561.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "wrong_side": {
+              "winner": "I01_d3503561.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "qwen": {
+              "winner": "I01_5b62dcfe.jpg",
+              "correct": false,
+              "opposite_beaten": false
+            },
+            "word_only": {
+              "winner": "I01_d34a235f.jpg",
+              "correct": false,
+              "opposite_beaten": false
+            },
+            "half_only": {
+              "winner": "I01_d3503561.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "anchor_only": {
+              "winner": "I01_d3503561.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            }
+          }
+        },
+        {
+          "qid": "I01-2",
+          "side": "right",
+          "answer": "I01_d34a235f.jpg",
+          "boxes": [
+            [
+              0.576,
+              0.288,
+              0.856,
+              0.568
+            ],
+            [
+              0.144,
+              0.432,
+              0.424,
+              0.712
+            ]
+          ],
+          "methods": {
+            "strong": {
+              "winner": "I01_d34a235f.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "global": {
+              "winner": "I01_d34a235f.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "halves": {
+              "winner": "I01_d34a235f.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "anchored": {
+              "winner": "I01_d34a235f.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "named_only": {
+              "winner": "I01_d34a235f.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "wrong_side": {
+              "winner": "I01_d34a235f.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "qwen": {
+              "winner": "I01_5b62dcfe.jpg",
+              "correct": false,
+              "opposite_beaten": true
+            },
+            "word_only": {
+              "winner": "I01_d34a235f.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "half_only": {
+              "winner": "I01_d34a235f.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "anchor_only": {
+              "winner": "I01_d34a235f.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            }
+          }
+        }
+      ],
+      "I02": [
+        {
+          "qid": "I02-1",
+          "side": "left",
+          "answer": "I02_8053a77a.jpg",
+          "boxes": [
+            [
+              0.0,
+              0.208,
+              0.48,
+              0.688
+            ],
+            [
+              0.576,
+              0.432,
+              0.856,
+              0.712
+            ]
+          ],
+          "methods": {
+            "strong": {
+              "winner": "I02_8053a77a.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "global": {
+              "winner": "I02_8053a77a.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "halves": {
+              "winner": "I02_8053a77a.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "anchored": {
+              "winner": "I02_8053a77a.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "named_only": {
+              "winner": "I02_8053a77a.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "wrong_side": {
+              "winner": "I02_8053a77a.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "qwen": {
+              "winner": "I02_77af7446.jpg",
+              "correct": false,
+              "opposite_beaten": false
+            },
+            "word_only": {
+              "winner": "I02_c3b5a284.jpg",
+              "correct": false,
+              "opposite_beaten": false
+            },
+            "half_only": {
+              "winner": "I02_8053a77a.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "anchor_only": {
+              "winner": "I02_8053a77a.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            }
+          }
+        },
+        {
+          "qid": "I02-2",
+          "side": "right",
+          "answer": "I02_c3b5a284.jpg",
+          "boxes": [
+            [
+              0.576,
+              0.432,
+              0.856,
+              0.712
+            ],
+            [
+              0.0,
+              0.208,
+              0.48,
+              0.688
+            ]
+          ],
+          "methods": {
+            "strong": {
+              "winner": "I02_c3b5a284.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "global": {
+              "winner": "I02_c3b5a284.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "halves": {
+              "winner": "I02_c3b5a284.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "anchored": {
+              "winner": "I02_c3b5a284.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "named_only": {
+              "winner": "I02_c3b5a284.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "wrong_side": {
+              "winner": "I02_77af7446.jpg",
+              "correct": false,
+              "opposite_beaten": true
+            },
+            "qwen": {
+              "winner": "I02_77af7446.jpg",
+              "correct": false,
+              "opposite_beaten": true
+            },
+            "word_only": {
+              "winner": "I02_c3b5a284.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "half_only": {
+              "winner": "I02_c3b5a284.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "anchor_only": {
+              "winner": "I02_c3b5a284.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            }
+          }
+        }
+      ],
+      "I03": [
+        {
+          "qid": "I03-1",
+          "side": "left",
+          "answer": "I03_470d897c.jpg",
+          "boxes": [
+            [
+              0.0,
+              0.208,
+              0.48,
+              0.688
+            ],
+            [
+              0.576,
+              0.432,
+              0.856,
+              0.712
+            ]
+          ],
+          "methods": {
+            "strong": {
+              "winner": "I03_470d897c.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "global": {
+              "winner": "I03_470d897c.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "halves": {
+              "winner": "I03_470d897c.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "anchored": {
+              "winner": "I03_470d897c.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "named_only": {
+              "winner": "I03_470d897c.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "wrong_side": {
+              "winner": "I03_5dba42e7.jpg",
+              "correct": false,
+              "opposite_beaten": false
+            },
+            "qwen": {
+              "winner": "I03_5dba42e7.jpg",
+              "correct": false,
+              "opposite_beaten": false
+            },
+            "word_only": {
+              "winner": "I03_470d897c.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "half_only": {
+              "winner": "I03_470d897c.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "anchor_only": {
+              "winner": "I03_470d897c.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            }
+          }
+        },
+        {
+          "qid": "I03-2",
+          "side": "right",
+          "answer": "I03_5dba42e7.jpg",
+          "boxes": [
+            [
+              0.576,
+              0.432,
+              0.856,
+              0.712
+            ],
+            [
+              0.0,
+              0.208,
+              0.48,
+              0.688
+            ]
+          ],
+          "methods": {
+            "strong": {
+              "winner": "I03_5dba42e7.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "global": {
+              "winner": "I03_5dba42e7.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "halves": {
+              "winner": "I03_5dba42e7.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "anchored": {
+              "winner": "I03_5dba42e7.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "named_only": {
+              "winner": "I03_5dba42e7.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "wrong_side": {
+              "winner": "I03_5dba42e7.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "qwen": {
+              "winner": "I03_5dba42e7.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "word_only": {
+              "winner": "I03_470d897c.jpg",
+              "correct": false,
+              "opposite_beaten": false
+            },
+            "half_only": {
+              "winner": "I03_5dba42e7.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "anchor_only": {
+              "winner": "I03_5dba42e7.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            }
+          }
+        }
+      ],
+      "I04": [
+        {
+          "qid": "I04-1",
+          "side": "left",
+          "answer": "I04_e197628f.jpg",
+          "boxes": [
+            [
+              0.288,
+              0.144,
+              0.568,
+              0.424
+            ],
+            [
+              0.72,
+              0.288,
+              1.0,
+              0.568
+            ]
+          ],
+          "methods": {
+            "strong": {
+              "winner": "I04_d995175f.jpg",
+              "correct": false,
+              "opposite_beaten": true
+            },
+            "global": {
+              "winner": "I04_e197628f.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "halves": {
+              "winner": "I04_e197628f.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "anchored": {
+              "winner": "I04_e197628f.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "named_only": {
+              "winner": "I04_e197628f.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "wrong_side": {
+              "winner": "I04_d995175f.jpg",
+              "correct": false,
+              "opposite_beaten": true
+            },
+            "qwen": {
+              "winner": null,
+              "correct": false,
+              "opposite_beaten": false
+            },
+            "word_only": {
+              "winner": "I04_e197628f.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "half_only": {
+              "winner": "I04_e197628f.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "anchor_only": {
+              "winner": "I04_e197628f.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            }
+          }
+        },
+        {
+          "qid": "I04-2",
+          "side": "right",
+          "answer": "I04_cdb3c186.jpg",
+          "boxes": [
+            [
+              0.72,
+              0.288,
+              1.0,
+              0.568
+            ],
+            [
+              0.288,
+              0.144,
+              0.568,
+              0.424
+            ]
+          ],
+          "methods": {
+            "strong": {
+              "winner": "I04_cdb3c186.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "global": {
+              "winner": "I04_cdb3c186.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "halves": {
+              "winner": "I04_cdb3c186.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "anchored": {
+              "winner": "I04_cdb3c186.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "named_only": {
+              "winner": "I04_cdb3c186.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "wrong_side": {
+              "winner": "I04_cdb3c186.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "qwen": {
+              "winner": null,
+              "correct": false,
+              "opposite_beaten": false
+            },
+            "word_only": {
+              "winner": "I04_e197628f.jpg",
+              "correct": false,
+              "opposite_beaten": false
+            },
+            "half_only": {
+              "winner": "I04_cdb3c186.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "anchor_only": {
+              "winner": "I04_cdb3c186.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            }
+          }
+        }
+      ],
+      "I05": [
+        {
+          "qid": "I05-1",
+          "side": "left",
+          "answer": "I05_b094027b.jpg",
+          "boxes": [
+            [
+              0.144,
+              0.288,
+              0.424,
+              0.568
+            ],
+            [
+              0.576,
+              0.288,
+              0.856,
+              0.568
+            ]
+          ],
+          "methods": {
+            "strong": {
+              "winner": "I05_b094027b.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "global": {
+              "winner": "I05_b094027b.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "halves": {
+              "winner": "I05_b094027b.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "anchored": {
+              "winner": "I05_b094027b.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "named_only": {
+              "winner": "I05_b094027b.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "wrong_side": {
+              "winner": "I05_b094027b.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "qwen": {
+              "winner": null,
+              "correct": false,
+              "opposite_beaten": false
+            },
+            "word_only": {
+              "winner": "I05_b094027b.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "half_only": {
+              "winner": "I05_b094027b.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "anchor_only": {
+              "winner": "I05_b094027b.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            }
+          }
+        },
+        {
+          "qid": "I05-2",
+          "side": "right",
+          "answer": "I05_9c818687.jpg",
+          "boxes": [
+            [
+              0.576,
+              0.288,
+              0.856,
+              0.568
+            ],
+            [
+              0.144,
+              0.288,
+              0.424,
+              0.568
+            ]
+          ],
+          "methods": {
+            "strong": {
+              "winner": "I05_8fbaf3ed.jpg",
+              "correct": false,
+              "opposite_beaten": true
+            },
+            "global": {
+              "winner": "I05_8fbaf3ed.jpg",
+              "correct": false,
+              "opposite_beaten": true
+            },
+            "halves": {
+              "winner": "I05_8fbaf3ed.jpg",
+              "correct": false,
+              "opposite_beaten": true
+            },
+            "anchored": {
+              "winner": "I05_8fbaf3ed.jpg",
+              "correct": false,
+              "opposite_beaten": true
+            },
+            "named_only": {
+              "winner": "I05_8fbaf3ed.jpg",
+              "correct": false,
+              "opposite_beaten": true
+            },
+            "wrong_side": {
+              "winner": "I05_8fbaf3ed.jpg",
+              "correct": false,
+              "opposite_beaten": true
+            },
+            "qwen": {
+              "winner": "I05_8fbaf3ed.jpg",
+              "correct": false,
+              "opposite_beaten": true
+            },
+            "word_only": {
+              "winner": "I05_b094027b.jpg",
+              "correct": false,
+              "opposite_beaten": false
+            },
+            "half_only": {
+              "winner": "I05_9c818687.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "anchor_only": {
+              "winner": "I05_9c818687.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            }
+          }
+        }
+      ],
+      "I06": [
+        {
+          "qid": "I06-1",
+          "side": "left",
+          "answer": "I06_9ec219bd.jpg",
+          "boxes": [
+            [
+              0.0,
+              0.416,
+              0.48,
+              0.896
+            ],
+            [
+              0.72,
+              0.288,
+              1.0,
+              0.568
+            ]
+          ],
+          "methods": {
+            "strong": {
+              "winner": "I06_9ec219bd.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "global": {
+              "winner": "I06_9ec219bd.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "halves": {
+              "winner": "I06_9ec219bd.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "anchored": {
+              "winner": "I06_9ec219bd.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "named_only": {
+              "winner": "I06_9ec219bd.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "wrong_side": {
+              "winner": "I06_9ec219bd.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "qwen": {
+              "winner": "I06_bb0b89bf.jpg",
+              "correct": false,
+              "opposite_beaten": false
+            },
+            "word_only": {
+              "winner": "I06_9ec219bd.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "half_only": {
+              "winner": "I06_9ec219bd.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "anchor_only": {
+              "winner": "I06_9ec219bd.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            }
+          }
+        },
+        {
+          "qid": "I06-2",
+          "side": "right",
+          "answer": "I06_993364d4.jpg",
+          "boxes": [
+            [
+              0.72,
+              0.288,
+              1.0,
+              0.568
+            ],
+            [
+              0.0,
+              0.416,
+              0.48,
+              0.896
+            ]
+          ],
+          "methods": {
+            "strong": {
+              "winner": "I06_993364d4.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "global": {
+              "winner": "I06_993364d4.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "halves": {
+              "winner": "I06_993364d4.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "anchored": {
+              "winner": "I06_993364d4.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "named_only": {
+              "winner": "I06_993364d4.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "wrong_side": {
+              "winner": "I06_993364d4.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "qwen": {
+              "winner": "I06_bb0b89bf.jpg",
+              "correct": false,
+              "opposite_beaten": true
+            },
+            "word_only": {
+              "winner": "I06_9ec219bd.jpg",
+              "correct": false,
+              "opposite_beaten": false
+            },
+            "half_only": {
+              "winner": "I06_993364d4.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "anchor_only": {
+              "winner": "I06_993364d4.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            }
+          }
+        }
+      ],
+      "I07": [
+        {
+          "qid": "I07-1",
+          "side": "top",
+          "answer": "I07_8446528c.jpg",
+          "boxes": [
+            [
+              0.576,
+              0.144,
+              0.856,
+              0.424
+            ],
+            [
+              0.432,
+              0.576,
+              0.712,
+              0.856
+            ]
+          ],
+          "methods": {
+            "strong": {
+              "winner": "I07_95200c28.jpg",
+              "correct": false,
+              "opposite_beaten": true
+            },
+            "global": {
+              "winner": "I07_95200c28.jpg",
+              "correct": false,
+              "opposite_beaten": true
+            },
+            "halves": {
+              "winner": "I07_95200c28.jpg",
+              "correct": false,
+              "opposite_beaten": true
+            },
+            "anchored": {
+              "winner": "I07_95200c28.jpg",
+              "correct": false,
+              "opposite_beaten": true
+            },
+            "named_only": {
+              "winner": "I07_95200c28.jpg",
+              "correct": false,
+              "opposite_beaten": true
+            },
+            "wrong_side": {
+              "winner": "I07_95200c28.jpg",
+              "correct": false,
+              "opposite_beaten": true
+            },
+            "qwen": {
+              "winner": "I07_95200c28.jpg",
+              "correct": false,
+              "opposite_beaten": false
+            },
+            "word_only": {
+              "winner": "I07_d7022f83.jpg",
+              "correct": false,
+              "opposite_beaten": false
+            },
+            "half_only": {
+              "winner": "I07_8446528c.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "anchor_only": {
+              "winner": "I07_8446528c.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            }
+          }
+        },
+        {
+          "qid": "I07-2",
+          "side": "bottom",
+          "answer": "I07_d7022f83.jpg",
+          "boxes": [
+            [
+              0.432,
+              0.576,
+              0.712,
+              0.856
+            ],
+            [
+              0.576,
+              0.144,
+              0.856,
+              0.424
+            ]
+          ],
+          "methods": {
+            "strong": {
+              "winner": "I07_d7022f83.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "global": {
+              "winner": "I07_d7022f83.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "halves": {
+              "winner": "I07_d7022f83.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "anchored": {
+              "winner": "I07_d7022f83.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "named_only": {
+              "winner": "I07_d7022f83.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "wrong_side": {
+              "winner": "I07_d7022f83.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "qwen": {
+              "winner": "I07_95200c28.jpg",
+              "correct": false,
+              "opposite_beaten": true
+            },
+            "word_only": {
+              "winner": "I07_d7022f83.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "half_only": {
+              "winner": "I07_d7022f83.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "anchor_only": {
+              "winner": "I07_d7022f83.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            }
+          }
+        }
+      ],
+      "I08": [
+        {
+          "qid": "I08-1",
+          "side": "top",
+          "answer": "I08_61dd1c48.jpg",
+          "boxes": [
+            [
+              0.288,
+              0.144,
+              0.568,
+              0.424
+            ],
+            [
+              0.432,
+              0.576,
+              0.712,
+              0.856
+            ]
+          ],
+          "methods": {
+            "strong": {
+              "winner": "I08_61dd1c48.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "global": {
+              "winner": "I08_61dd1c48.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "halves": {
+              "winner": "I08_61dd1c48.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "anchored": {
+              "winner": "I08_61dd1c48.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "named_only": {
+              "winner": "I08_61dd1c48.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "wrong_side": {
+              "winner": "I08_61dd1c48.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "qwen": {
+              "winner": null,
+              "correct": false,
+              "opposite_beaten": false
+            },
+            "word_only": {
+              "winner": "I08_61dd1c48.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "half_only": {
+              "winner": "I08_61dd1c48.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "anchor_only": {
+              "winner": "I08_61dd1c48.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            }
+          }
+        },
+        {
+          "qid": "I08-2",
+          "side": "bottom",
+          "answer": "I08_d05ea1f8.jpg",
+          "boxes": [
+            [
+              0.432,
+              0.576,
+              0.712,
+              0.856
+            ],
+            [
+              0.288,
+              0.144,
+              0.568,
+              0.424
+            ]
+          ],
+          "methods": {
+            "strong": {
+              "winner": "I08_d05ea1f8.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "global": {
+              "winner": "I08_d05ea1f8.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "halves": {
+              "winner": "I08_d05ea1f8.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "anchored": {
+              "winner": "I08_d05ea1f8.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "named_only": {
+              "winner": "I08_d05ea1f8.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "wrong_side": {
+              "winner": "I08_82d8de73.jpg",
+              "correct": false,
+              "opposite_beaten": true
+            },
+            "qwen": {
+              "winner": "I08_82d8de73.jpg",
+              "correct": false,
+              "opposite_beaten": true
+            },
+            "word_only": {
+              "winner": "I08_61dd1c48.jpg",
+              "correct": false,
+              "opposite_beaten": false
+            },
+            "half_only": {
+              "winner": "I08_d05ea1f8.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "anchor_only": {
+              "winner": "I08_d05ea1f8.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            }
+          }
+        }
+      ],
+      "I09": [
+        {
+          "qid": "I09-1",
+          "side": "left",
+          "answer": "I09_1db72869.jpg",
+          "boxes": [
+            [
+              0.0,
+              0.576,
+              0.28,
+              0.856
+            ],
+            [
+              0.288,
+              0.576,
+              0.568,
+              0.856
+            ]
+          ],
+          "methods": {
+            "strong": {
+              "winner": "I09_1db72869.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "global": {
+              "winner": "I09_1db72869.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "halves": {
+              "winner": "I09_1db72869.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "anchored": {
+              "winner": "I09_1db72869.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "named_only": {
+              "winner": "I09_1db72869.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "wrong_side": {
+              "winner": "I09_1db72869.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "qwen": {
+              "winner": "I09_1db72869.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "word_only": {
+              "winner": "I09_1db72869.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "half_only": {
+              "winner": "I09_94abf390.jpg",
+              "correct": false,
+              "opposite_beaten": false
+            },
+            "anchor_only": {
+              "winner": "I09_1db72869.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            }
+          }
+        },
+        {
+          "qid": "I09-2",
+          "side": "right",
+          "answer": "I09_94abf390.jpg",
+          "boxes": [
+            [
+              0.288,
+              0.576,
+              0.568,
+              0.856
+            ],
+            [
+              0.0,
+              0.576,
+              0.28,
+              0.856
+            ]
+          ],
+          "methods": {
+            "strong": {
+              "winner": "I09_94abf390.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "global": {
+              "winner": "I09_94abf390.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "halves": {
+              "winner": "I09_94abf390.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "anchored": {
+              "winner": "I09_94abf390.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "named_only": {
+              "winner": "I09_94abf390.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "wrong_side": {
+              "winner": "I09_1db72869.jpg",
+              "correct": false,
+              "opposite_beaten": false
+            },
+            "qwen": {
+              "winner": "I09_1db72869.jpg",
+              "correct": false,
+              "opposite_beaten": false
+            },
+            "word_only": {
+              "winner": "I09_1db72869.jpg",
+              "correct": false,
+              "opposite_beaten": false
+            },
+            "half_only": {
+              "winner": "I09_63d2c751.jpg",
+              "correct": false,
+              "opposite_beaten": false
+            },
+            "anchor_only": {
+              "winner": "I09_94abf390.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            }
+          }
+        }
+      ],
+      "I10": [
+        {
+          "qid": "I10-1",
+          "side": "left",
+          "answer": "I10_af2e303f.jpg",
+          "boxes": [
+            [
+              0.288,
+              0.288,
+              0.568,
+              0.568
+            ],
+            [
+              0.72,
+              0.288,
+              1.0,
+              0.568
+            ]
+          ],
+          "methods": {
+            "strong": {
+              "winner": "I10_6bd9c3bc.jpg",
+              "correct": false,
+              "opposite_beaten": true
+            },
+            "global": {
+              "winner": "I10_6bd9c3bc.jpg",
+              "correct": false,
+              "opposite_beaten": true
+            },
+            "halves": {
+              "winner": "I10_6bd9c3bc.jpg",
+              "correct": false,
+              "opposite_beaten": true
+            },
+            "anchored": {
+              "winner": "I10_af2e303f.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "named_only": {
+              "winner": "I10_af2e303f.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "wrong_side": {
+              "winner": "I10_4669a59c.jpg",
+              "correct": false,
+              "opposite_beaten": false
+            },
+            "qwen": {
+              "winner": null,
+              "correct": false,
+              "opposite_beaten": false
+            },
+            "word_only": {
+              "winner": "I10_af2e303f.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "half_only": {
+              "winner": "I10_af2e303f.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "anchor_only": {
+              "winner": "I10_af2e303f.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            }
+          }
+        },
+        {
+          "qid": "I10-2",
+          "side": "right",
+          "answer": "I10_4669a59c.jpg",
+          "boxes": [
+            [
+              0.72,
+              0.288,
+              1.0,
+              0.568
+            ],
+            [
+              0.288,
+              0.288,
+              0.568,
+              0.568
+            ]
+          ],
+          "methods": {
+            "strong": {
+              "winner": "I10_6bd9c3bc.jpg",
+              "correct": false,
+              "opposite_beaten": true
+            },
+            "global": {
+              "winner": "I10_6bd9c3bc.jpg",
+              "correct": false,
+              "opposite_beaten": true
+            },
+            "halves": {
+              "winner": "I10_6bd9c3bc.jpg",
+              "correct": false,
+              "opposite_beaten": true
+            },
+            "anchored": {
+              "winner": "I10_4669a59c.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "named_only": {
+              "winner": "I10_4669a59c.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "wrong_side": {
+              "winner": "I10_6bd9c3bc.jpg",
+              "correct": false,
+              "opposite_beaten": true
+            },
+            "qwen": {
+              "winner": "I10_6bd9c3bc.jpg",
+              "correct": false,
+              "opposite_beaten": true
+            },
+            "word_only": {
+              "winner": "I10_af2e303f.jpg",
+              "correct": false,
+              "opposite_beaten": false
+            },
+            "half_only": {
+              "winner": "I10_4669a59c.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "anchor_only": {
+              "winner": "I10_4669a59c.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            }
+          }
+        }
+      ],
+      "I11": [
+        {
+          "qid": "I11-1",
+          "side": "top",
+          "answer": "I11_a301b1a9.jpg",
+          "boxes": [
+            [
+              0.432,
+              0.0,
+              0.712,
+              0.28
+            ],
+            [
+              0.432,
+              0.432,
+              0.712,
+              0.712
+            ]
+          ],
+          "methods": {
+            "strong": {
+              "winner": "I11_a301b1a9.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "global": {
+              "winner": "I11_a301b1a9.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "halves": {
+              "winner": "I11_a301b1a9.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "anchored": {
+              "winner": "I11_a301b1a9.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "named_only": {
+              "winner": "I11_a301b1a9.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "wrong_side": {
+              "winner": "I11_a301b1a9.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "qwen": {
+              "winner": "I11_758d6506.jpg",
+              "correct": false,
+              "opposite_beaten": false
+            },
+            "word_only": {
+              "winner": "I11_3b5586c7.jpg",
+              "correct": false,
+              "opposite_beaten": false
+            },
+            "half_only": {
+              "winner": "I11_a301b1a9.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "anchor_only": {
+              "winner": "I11_a301b1a9.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            }
+          }
+        },
+        {
+          "qid": "I11-2",
+          "side": "bottom",
+          "answer": "I11_3b5586c7.jpg",
+          "boxes": [
+            [
+              0.432,
+              0.432,
+              0.712,
+              0.712
+            ],
+            [
+              0.432,
+              0.0,
+              0.712,
+              0.28
+            ]
+          ],
+          "methods": {
+            "strong": {
+              "winner": "I11_758d6506.jpg",
+              "correct": false,
+              "opposite_beaten": true
+            },
+            "global": {
+              "winner": "I11_758d6506.jpg",
+              "correct": false,
+              "opposite_beaten": true
+            },
+            "halves": {
+              "winner": "I11_758d6506.jpg",
+              "correct": false,
+              "opposite_beaten": true
+            },
+            "anchored": {
+              "winner": "I11_758d6506.jpg",
+              "correct": false,
+              "opposite_beaten": true
+            },
+            "named_only": {
+              "winner": "I11_758d6506.jpg",
+              "correct": false,
+              "opposite_beaten": true
+            },
+            "wrong_side": {
+              "winner": "I11_758d6506.jpg",
+              "correct": false,
+              "opposite_beaten": true
+            },
+            "qwen": {
+              "winner": "I11_758d6506.jpg",
+              "correct": false,
+              "opposite_beaten": true
+            },
+            "word_only": {
+              "winner": "I11_3b5586c7.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "half_only": {
+              "winner": "I11_3b5586c7.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "anchor_only": {
+              "winner": "I11_3b5586c7.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            }
+          }
+        }
+      ],
+      "I12": [
+        {
+          "qid": "I12-1",
+          "side": "top",
+          "answer": "I12_32ec6f8e.jpg",
+          "boxes": [
+            [
+              0.288,
+              0.288,
+              0.568,
+              0.568
+            ],
+            [
+              0.432,
+              0.72,
+              0.712,
+              1.0
+            ]
+          ],
+          "methods": {
+            "strong": {
+              "winner": "I12_32ec6f8e.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "global": {
+              "winner": "I12_32ec6f8e.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "halves": {
+              "winner": "I12_32ec6f8e.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "anchored": {
+              "winner": "I12_32ec6f8e.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "named_only": {
+              "winner": "I12_32ec6f8e.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "wrong_side": {
+              "winner": "I12_08d24508.jpg",
+              "correct": false,
+              "opposite_beaten": true
+            },
+            "qwen": {
+              "winner": "I12_079d9b7f.jpg",
+              "correct": false,
+              "opposite_beaten": false
+            },
+            "word_only": {
+              "winner": "I12_32ec6f8e.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "half_only": {
+              "winner": "I12_08d24508.jpg",
+              "correct": false,
+              "opposite_beaten": true
+            },
+            "anchor_only": {
+              "winner": "I12_32ec6f8e.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            }
+          }
+        },
+        {
+          "qid": "I12-2",
+          "side": "bottom",
+          "answer": "I12_079d9b7f.jpg",
+          "boxes": [
+            [
+              0.432,
+              0.72,
+              0.712,
+              1.0
+            ],
+            [
+              0.288,
+              0.288,
+              0.568,
+              0.568
+            ]
+          ],
+          "methods": {
+            "strong": {
+              "winner": "I12_079d9b7f.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "global": {
+              "winner": "I12_079d9b7f.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "halves": {
+              "winner": "I12_079d9b7f.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "anchored": {
+              "winner": "I12_079d9b7f.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "named_only": {
+              "winner": "I12_079d9b7f.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "wrong_side": {
+              "winner": "I12_079d9b7f.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "qwen": {
+              "winner": "I12_079d9b7f.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "word_only": {
+              "winner": "I12_32ec6f8e.jpg",
+              "correct": false,
+              "opposite_beaten": false
+            },
+            "half_only": {
+              "winner": "I12_079d9b7f.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            },
+            "anchor_only": {
+              "winner": "I12_079d9b7f.jpg",
+              "correct": true,
+              "opposite_beaten": true
+            }
+          }
+        }
+      ]
+    },
+    "centres_separated": {
+      "I01": true,
+      "I02": true,
+      "I03": true,
+      "I04": false,
+      "I05": true,
+      "I06": false,
+      "I07": false,
+      "I08": true,
+      "I09": true,
+      "I10": true,
+      "I11": false,
+      "I12": false
+    }
+  }
+}

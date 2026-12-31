@@ -1,0 +1,578 @@
+{
+  "seed_order": [
+    "0",
+    "1",
+    "2"
+  ],
+  "metrics": {
+    "pairs": {
+      "n": 48,
+      "A": [
+        8,
+        12,
+        10
+      ],
+      "B": [
+        8,
+        12,
+        10
+      ],
+      "gained": [
+        0,
+        0,
+        0
+      ],
+      "lost": [
+        0,
+        0,
+        0
+      ],
+      "paired": {
+        "difference_percentage_points": 0.0,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          0.0,
+          0.0
+        ],
+        "clusters": 12,
+        "replicates": 10000,
+        "warning": "Few independent annotation components; interval unstable"
+      },
+      "seed0_paired": {
+        "difference_percentage_points": 0.0,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          0.0,
+          0.0
+        ],
+        "clusters": 12,
+        "replicates": 10000,
+        "warning": "Few independent annotation components; interval unstable"
+      }
+    },
+    "all": {
+      "n": 144,
+      "A": [
+        58,
+        62,
+        61
+      ],
+      "B": [
+        58,
+        61,
+        61
+      ],
+      "gained": [
+        0,
+        0,
+        0
+      ],
+      "lost": [
+        0,
+        1,
+        0
+      ],
+      "paired": {
+        "difference_percentage_points": -0.23148148148148145,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          -0.6944444444444444,
+          0.0
+        ],
+        "clusters": 12,
+        "replicates": 10000,
+        "warning": "Few independent annotation components; interval unstable"
+      },
+      "seed0_paired": {
+        "difference_percentage_points": 0.0,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          0.0,
+          0.0
+        ],
+        "clusters": 12,
+        "replicates": 10000,
+        "warning": "Few independent annotation components; interval unstable"
+      }
+    },
+    "single": {
+      "n": 96,
+      "A": [
+        55,
+        59,
+        57
+      ],
+      "B": [
+        55,
+        58,
+        57
+      ],
+      "gained": [
+        0,
+        0,
+        0
+      ],
+      "lost": [
+        0,
+        1,
+        0
+      ],
+      "paired": {
+        "difference_percentage_points": -0.3472222222222222,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          -1.0416666666666665,
+          0.0
+        ],
+        "clusters": 12,
+        "replicates": 10000,
+        "warning": "Few independent annotation components; interval unstable"
+      },
+      "seed0_paired": {
+        "difference_percentage_points": 0.0,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          0.0,
+          0.0
+        ],
+        "clusters": 12,
+        "replicates": 10000,
+        "warning": "Few independent annotation components; interval unstable"
+      }
+    },
+    "double": {
+      "n": 48,
+      "A": [
+        3,
+        3,
+        4
+      ],
+      "B": [
+        3,
+        3,
+        4
+      ],
+      "gained": [
+        0,
+        0,
+        0
+      ],
+      "lost": [
+        0,
+        0,
+        0
+      ],
+      "paired": {
+        "difference_percentage_points": 0.0,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          0.0,
+          0.0
+        ],
+        "clusters": 12,
+        "replicates": 10000,
+        "warning": "Few independent annotation components; interval unstable"
+      },
+      "seed0_paired": {
+        "difference_percentage_points": 0.0,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          0.0,
+          0.0
+        ],
+        "clusters": 12,
+        "replicates": 10000,
+        "warning": "Few independent annotation components; interval unstable"
+      }
+    },
+    "reference_switch": {
+      "n": 48,
+      "A": [
+        35,
+        36,
+        34
+      ],
+      "B": [
+        35,
+        36,
+        34
+      ],
+      "gained": [
+        0,
+        0,
+        0
+      ],
+      "lost": [
+        0,
+        0,
+        0
+      ],
+      "paired": {
+        "difference_percentage_points": 0.0,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          0.0,
+          0.0
+        ],
+        "clusters": 12,
+        "replicates": 10000,
+        "warning": "Few independent annotation components; interval unstable"
+      },
+      "seed0_paired": {
+        "difference_percentage_points": 0.0,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          0.0,
+          0.0
+        ],
+        "clusters": 12,
+        "replicates": 10000,
+        "warning": "Few independent annotation components; interval unstable"
+      }
+    }
+  },
+  "ties": {
+    "A": [
+      0,
+      0,
+      0
+    ],
+    "B": [
+      0,
+      0,
+      0
+    ]
+  },
+  "scene_pairs": {
+    "bakery": {
+      "A": [
+        0,
+        1,
+        0
+      ],
+      "B": [
+        0,
+        1,
+        0
+      ]
+    },
+    "birdhouse": {
+      "A": [
+        1,
+        1,
+        1
+      ],
+      "B": [
+        1,
+        1,
+        1
+      ]
+    },
+    "bus": {
+      "A": [
+        1,
+        1,
+        1
+      ],
+      "B": [
+        1,
+        1,
+        1
+      ]
+    },
+    "camera": {
+      "A": [
+        1,
+        1,
+        1
+      ],
+      "B": [
+        1,
+        1,
+        1
+      ]
+    },
+    "clock": {
+      "A": [
+        1,
+        1,
+        1
+      ],
+      "B": [
+        1,
+        1,
+        1
+      ]
+    },
+    "cushion": {
+      "A": [
+        1,
+        2,
+        0
+      ],
+      "B": [
+        1,
+        2,
+        0
+      ]
+    },
+    "fan": {
+      "A": [
+        0,
+        0,
+        0
+      ],
+      "B": [
+        0,
+        0,
+        0
+      ]
+    },
+    "helmet": {
+      "A": [
+        0,
+        1,
+        1
+      ],
+      "B": [
+        0,
+        1,
+        1
+      ]
+    },
+    "horse": {
+      "A": [
+        0,
+        0,
+        0
+      ],
+      "B": [
+        0,
+        0,
+        0
+      ]
+    },
+    "mirror": {
+      "A": [
+        2,
+        2,
+        2
+      ],
+      "B": [
+        2,
+        2,
+        2
+      ]
+    },
+    "music": {
+      "A": [
+        1,
+        2,
+        2
+      ],
+      "B": [
+        1,
+        2,
+        2
+      ]
+    },
+    "toolbox": {
+      "A": [
+        0,
+        0,
+        1
+      ],
+      "B": [
+        0,
+        0,
+        1
+      ]
+    }
+  },
+  "different_winners": {
+    "0": [
+      "q048"
+    ],
+    "1": [
+      "q014",
+      "q043",
+      "q048"
+    ],
+    "2": [
+      "q048"
+    ]
+  },
+  "shuffled": {
+    "pairs": [
+      8,
+      12,
+      9
+    ],
+    "all": [
+      58,
+      62,
+      60
+    ],
+    "single": [
+      55,
+      59,
+      56
+    ],
+    "double": [
+      3,
+      3,
+      4
+    ],
+    "reference_switch": [
+      35,
+      36,
+      34
+    ]
+  },
+  "single_edit_types": {
+    "颜色": {
+      "A": [
+        15,
+        15,
+        14
+      ],
+      "B": [
+        15,
+        15,
+        14
+      ],
+      "n": 16,
+      "scenes": 4
+    },
+    "花纹": {
+      "A": [
+        2,
+        4,
+        3
+      ],
+      "B": [
+        2,
+        4,
+        3
+      ],
+      "n": 8,
+      "scenes": 2
+    },
+    "数量": {
+      "A": [
+        3,
+        5,
+        4
+      ],
+      "B": [
+        3,
+        4,
+        4
+      ],
+      "n": 8,
+      "scenes": 2
+    },
+    "增删": {
+      "A": [
+        5,
+        5,
+        5
+      ],
+      "B": [
+        5,
+        5,
+        5
+      ],
+      "n": 8,
+      "scenes": 2
+    },
+    "对象替换": {
+      "A": [
+        3,
+        3,
+        3
+      ],
+      "B": [
+        3,
+        3,
+        3
+      ],
+      "n": 8,
+      "scenes": 2
+    },
+    "相对位置": {
+      "A": [
+        7,
+        7,
+        7
+      ],
+      "B": [
+        7,
+        7,
+        7
+      ],
+      "n": 8,
+      "scenes": 2
+    },
+    "主体款式": {
+      "A": [
+        3,
+        3,
+        4
+      ],
+      "B": [
+        3,
+        3,
+        4
+      ],
+      "n": 8,
+      "scenes": 2
+    },
+    "背景材质": {
+      "A": [
+        8,
+        8,
+        7
+      ],
+      "B": [
+        8,
+        8,
+        7
+      ],
+      "n": 8,
+      "scenes": 2
+    },
+    "开合状态": {
+      "A": [
+        0,
+        0,
+        1
+      ],
+      "B": [
+        0,
+        0,
+        1
+      ],
+      "n": 8,
+      "scenes": 2
+    },
+    "主体朝向": {
+      "A": [
+        7,
+        7,
+        7
+      ],
+      "B": [
+        7,
+        7,
+        7
+      ],
+      "n": 8,
+      "scenes": 2
+    },
+    "光照时间": {
+      "A": [
+        2,
+        2,
+        2
+      ],
+      "B": [
+        2,
+        2,
+        2
+      ],
+      "n": 8,
+      "scenes": 2
+    }
+  }
+}

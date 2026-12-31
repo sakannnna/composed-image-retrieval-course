@@ -1,0 +1,52 @@
+{
+  "query_id": 21,
+  "reference": "3564158884_899c5676e2_o.jpg",
+  "instruction": "Reassign the left giraffe to a monkey",
+  "selection": "Smallest development query ID containing lexical left/right and designated target in the ten; show that target and lexicographically smallest ten-candidate image from a different filename family. No VLM scores consulted.",
+  "examples": [
+    {
+      "image": "3564158884_899c5676e2_o_edit_4.jpg",
+      "mask_work_wh": [
+        548,
+        365
+      ],
+      "mask_nonzero_fraction_work": 0.11466853314668533,
+      "mask_half_max_fraction_work": 0.034321567843215675,
+      "mean_opacity_work": 0.015145642298515246,
+      "mean_abs_displacement_opacity_work": 0.030291284597030493,
+      "max_alpha_work": 96
+    },
+    {
+      "image": "4628372252_50b398a39e_o.jpg",
+      "mask_work_wh": [
+        548,
+        365
+      ],
+      "mask_nonzero_fraction_work": 0.99991500849915,
+      "mask_half_max_fraction_work": 0.34023097690230975,
+      "mean_opacity_work": 0.17002870301205172,
+      "mean_abs_displacement_opacity_work": 0.12420079560671385,
+      "max_alpha_work": 96
+    }
+  ],
+  "spec": {
+    "version": "rgb-difference-v1",
+    "work_pixel_limit": 200704,
+    "work_resample": "PIL BOX on downsample; BILINEAR otherwise",
+    "coordinates": "reference resized directly to candidate working width and height",
+    "difference": "mean absolute RGB channel difference, original 0..255 scale",
+    "smoothing": "GaussianBlur radius 1.5 working pixels on rounded difference",
+    "noise_floor_rgb": 8,
+    "saturation_rgb": 88,
+    "max_alpha_uint8": 96,
+    "color_rgb": [
+      255,
+      103,
+      32
+    ],
+    "mask_upsampling": "BILINEAR to original candidate dimensions",
+    "shifted": "roll the full-resolution alpha mask by floor(width/2) and floor(height/2)"
+  },
+  "module_sha256": "4c9c7e275c2377d61fb7c341106257671dc87a4d40fdbe8b3c55809f42ce82bb",
+  "checks": "Native output pixels match explicit alpha compositing; aligned/shifted full-resolution alpha histograms match; both candidate identity controls exact; source pixels unchanged."
+}

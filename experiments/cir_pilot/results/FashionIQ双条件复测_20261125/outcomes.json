@@ -1,0 +1,1644 @@
+[
+  {
+    "qid": "f0055",
+    "reference": "B00AOJVGYQ",
+    "target": "B00AAOD3LO",
+    "instruction": "is brighter in color and is a light floral pattern",
+    "kinds": [
+      "color",
+      "pattern"
+    ],
+    "top3": [
+      "B0051N2MOI",
+      "B007IAHLOS",
+      "B00BP0WWBY"
+    ],
+    "forced": [
+      "B00AAOD3LO",
+      "B0051N2MOI",
+      "B007IAHLOS"
+    ],
+    "target_rank": 110,
+    "hit": {
+      "top3_whole": false,
+      "top3_average": false,
+      "top3_weakest": false,
+      "forced_whole": true,
+      "forced_average": true,
+      "forced_weakest": true
+    },
+    "candidate_order": [
+      "B0051N2MOI",
+      "B00BP0WWBY",
+      "B00AAOD3LO",
+      "B007IAHLOS"
+    ],
+    "scores": {
+      "whole": [
+        1.5,
+        2.75,
+        3.375,
+        2.0
+      ],
+      "average": [
+        1.125,
+        2.3125,
+        2.75,
+        1.8125
+      ],
+      "weakest": [
+        0.25,
+        2.0,
+        2.25,
+        1.75
+      ]
+    }
+  },
+  {
+    "qid": "f0065",
+    "reference": "B008VIR88U",
+    "target": "B0052B66GY",
+    "instruction": "is solid black and is long",
+    "kinds": [
+      "color",
+      "length"
+    ],
+    "top3": [
+      "B0060Q8032",
+      "B00EKZYLS8",
+      "B00GDQSTG2"
+    ],
+    "forced": [
+      "B0052B66GY",
+      "B0060Q8032",
+      "B00EKZYLS8"
+    ],
+    "target_rank": 9,
+    "hit": {
+      "top3_whole": false,
+      "top3_average": false,
+      "top3_weakest": false,
+      "forced_whole": false,
+      "forced_average": false,
+      "forced_weakest": false
+    },
+    "candidate_order": [
+      "B0060Q8032",
+      "B0052B66GY",
+      "B00GDQSTG2",
+      "B00EKZYLS8"
+    ],
+    "scores": {
+      "whole": [
+        2.625,
+        3.125,
+        2.625,
+        3.75
+      ],
+      "average": [
+        2.5,
+        2.75,
+        2.125,
+        2.75
+      ],
+      "weakest": [
+        2.375,
+        2.25,
+        1.75,
+        2.5
+      ]
+    }
+  },
+  {
+    "qid": "f0121",
+    "reference": "B007XATMYA",
+    "target": "B00ABF01BM",
+    "instruction": "is a shorter wrap around dress and has longer sleeves",
+    "kinds": [
+      "length",
+      "sleeve"
+    ],
+    "top3": [
+      "B00D9SATFG",
+      "B00CGY7236",
+      "B004V7KUQ2"
+    ],
+    "forced": [
+      "B00ABF01BM",
+      "B00D9SATFG",
+      "B00CGY7236"
+    ],
+    "target_rank": 542,
+    "hit": {
+      "top3_whole": false,
+      "top3_average": false,
+      "top3_weakest": false,
+      "forced_whole": false,
+      "forced_average": false,
+      "forced_weakest": false
+    },
+    "candidate_order": [
+      "B00CGY7236",
+      "B004V7KUQ2",
+      "B00ABF01BM",
+      "B00D9SATFG"
+    ],
+    "scores": {
+      "whole": [
+        0.25,
+        0.375,
+        0.25,
+        -1.75
+      ],
+      "average": [
+        2.625,
+        2.125,
+        2.4375,
+        0.3125
+      ],
+      "weakest": [
+        2.5,
+        2.125,
+        2.375,
+        -0.625
+      ]
+    }
+  },
+  {
+    "qid": "f0270",
+    "reference": "B0095FP7VI",
+    "target": "B007C3MKYC",
+    "instruction": "Is a shimmery long sleeve short dress and sweetheart neckline",
+    "kinds": [
+      "sleeve",
+      "neck"
+    ],
+    "top3": [
+      "B0094S5ONM",
+      "B00FNZOKLW",
+      "B008U4K4T0"
+    ],
+    "forced": [
+      "B007C3MKYC",
+      "B0094S5ONM",
+      "B00FNZOKLW"
+    ],
+    "target_rank": 155,
+    "hit": {
+      "top3_whole": false,
+      "top3_average": false,
+      "top3_weakest": false,
+      "forced_whole": false,
+      "forced_average": false,
+      "forced_weakest": false
+    },
+    "candidate_order": [
+      "B007C3MKYC",
+      "B00FNZOKLW",
+      "B008U4K4T0",
+      "B0094S5ONM"
+    ],
+    "scores": {
+      "whole": [
+        -1.0,
+        -0.125,
+        -0.75,
+        1.125
+      ],
+      "average": [
+        0.625,
+        1.5625,
+        1.3125,
+        2.125
+      ],
+      "weakest": [
+        0.375,
+        1.375,
+        0.5,
+        1.875
+      ]
+    }
+  },
+  {
+    "qid": "f0285",
+    "reference": "B00405RUWC",
+    "target": "B0085JAH88",
+    "instruction": "has longer sleeves and white",
+    "kinds": [
+      "sleeve",
+      "color"
+    ],
+    "top3": [
+      "B00BM1IJ18",
+      "B006ZKN7UY",
+      "B00CF3TCRW"
+    ],
+    "forced": [
+      "B0085JAH88",
+      "B00BM1IJ18",
+      "B006ZKN7UY"
+    ],
+    "target_rank": 1750,
+    "hit": {
+      "top3_whole": false,
+      "top3_average": false,
+      "top3_weakest": false,
+      "forced_whole": false,
+      "forced_average": false,
+      "forced_weakest": false
+    },
+    "candidate_order": [
+      "B006ZKN7UY",
+      "B00BM1IJ18",
+      "B00CF3TCRW",
+      "B0085JAH88"
+    ],
+    "scores": {
+      "whole": [
+        -0.125,
+        1.25,
+        0.625,
+        -2.625
+      ],
+      "average": [
+        1.5,
+        2.6875,
+        2.1875,
+        0.5625
+      ],
+      "weakest": [
+        1.25,
+        2.625,
+        1.5,
+        -1.0
+      ]
+    }
+  },
+  {
+    "qid": "f0345",
+    "reference": "B0083QEJL4",
+    "target": "B0058BWBJY",
+    "instruction": "has slightly longer sleeves and is in solid black",
+    "kinds": [
+      "sleeve",
+      "color"
+    ],
+    "top3": [
+      "B0083Z1PAI",
+      "B009ERW1KW",
+      "B004EHON6W"
+    ],
+    "forced": [
+      "B0058BWBJY",
+      "B0083Z1PAI",
+      "B009ERW1KW"
+    ],
+    "target_rank": 15,
+    "hit": {
+      "top3_whole": false,
+      "top3_average": false,
+      "top3_weakest": false,
+      "forced_whole": false,
+      "forced_average": false,
+      "forced_weakest": true
+    },
+    "candidate_order": [
+      "B0083Z1PAI",
+      "B009ERW1KW",
+      "B0058BWBJY",
+      "B004EHON6W"
+    ],
+    "scores": {
+      "whole": [
+        2.0,
+        2.375,
+        1.625,
+        2.25
+      ],
+      "average": [
+        2.125,
+        2.75,
+        2.4375,
+        2.5
+      ],
+      "weakest": [
+        1.625,
+        2.0,
+        2.125,
+        1.875
+      ]
+    }
+  },
+  {
+    "qid": "f0435",
+    "reference": "B007ZPXMXA",
+    "target": "B0067IDDF8",
+    "instruction": "is shorter and is lime green",
+    "kinds": [
+      "length",
+      "color"
+    ],
+    "top3": [
+      "B00BI3W2JA",
+      "B007LARB36",
+      "B00CRH9V0Y"
+    ],
+    "forced": [
+      "B0067IDDF8",
+      "B00BI3W2JA",
+      "B007LARB36"
+    ],
+    "target_rank": 1457,
+    "hit": {
+      "top3_whole": false,
+      "top3_average": false,
+      "top3_weakest": false,
+      "forced_whole": false,
+      "forced_average": false,
+      "forced_weakest": false
+    },
+    "candidate_order": [
+      "B00CRH9V0Y",
+      "B00BI3W2JA",
+      "B007LARB36",
+      "B0067IDDF8"
+    ],
+    "scores": {
+      "whole": [
+        1.375,
+        1.625,
+        1.25,
+        -0.875
+      ],
+      "average": [
+        2.3125,
+        1.6875,
+        1.875,
+        1.1875
+      ],
+      "weakest": [
+        1.5,
+        1.625,
+        1.625,
+        0.125
+      ]
+    }
+  },
+  {
+    "qid": "f0444",
+    "reference": "B007GSG3U0",
+    "target": "B0038KR31I",
+    "instruction": "has smaller straps and is darker",
+    "kinds": [
+      "sleeve",
+      "color"
+    ],
+    "top3": [
+      "B0085VXTRC",
+      "B008BDJDE2",
+      "B00AJ1P6XQ"
+    ],
+    "forced": [
+      "B0038KR31I",
+      "B0085VXTRC",
+      "B008BDJDE2"
+    ],
+    "target_rank": 879,
+    "hit": {
+      "top3_whole": false,
+      "top3_average": false,
+      "top3_weakest": false,
+      "forced_whole": false,
+      "forced_average": false,
+      "forced_weakest": false
+    },
+    "candidate_order": [
+      "B008BDJDE2",
+      "B0038KR31I",
+      "B0085VXTRC",
+      "B00AJ1P6XQ"
+    ],
+    "scores": {
+      "whole": [
+        2.375,
+        1.375,
+        0.625,
+        0.875
+      ],
+      "average": [
+        2.3125,
+        1.4375,
+        0.8125,
+        1.625
+      ],
+      "weakest": [
+        2.125,
+        0.625,
+        0.75,
+        1.375
+      ]
+    }
+  },
+  {
+    "qid": "f0637",
+    "reference": "B007M8PCAQ",
+    "target": "B008QXCMWW",
+    "instruction": "is shorter and has black bordering lines around the sides",
+    "kinds": [
+      "length",
+      "color"
+    ],
+    "top3": [
+      "B0076ZYQ6G",
+      "B00B9D3JOG",
+      "B00DOYXMA4"
+    ],
+    "forced": [
+      "B008QXCMWW",
+      "B0076ZYQ6G",
+      "B00B9D3JOG"
+    ],
+    "target_rank": 479,
+    "hit": {
+      "top3_whole": false,
+      "top3_average": false,
+      "top3_weakest": false,
+      "forced_whole": true,
+      "forced_average": true,
+      "forced_weakest": true
+    },
+    "candidate_order": [
+      "B00B9D3JOG",
+      "B008QXCMWW",
+      "B00DOYXMA4",
+      "B0076ZYQ6G"
+    ],
+    "scores": {
+      "whole": [
+        0.5,
+        1.75,
+        0.0,
+        1.0
+      ],
+      "average": [
+        1.125,
+        2.4375,
+        0.75,
+        1.75
+      ],
+      "weakest": [
+        0.875,
+        2.125,
+        0.0,
+        1.5
+      ]
+    }
+  },
+  {
+    "qid": "f0657",
+    "reference": "B002Y2X7NE",
+    "target": "B002Y2RC8A",
+    "instruction": "has white buttons and has smaller straps",
+    "kinds": [
+      "color",
+      "sleeve"
+    ],
+    "top3": [
+      "B002Y2RC8A",
+      "B003BKNUVC",
+      "B0095JQU2E"
+    ],
+    "forced": [
+      "B002Y2RC8A",
+      "B003BKNUVC",
+      "B0095JQU2E"
+    ],
+    "target_rank": 1,
+    "hit": {
+      "top3_whole": false,
+      "top3_average": false,
+      "top3_weakest": false,
+      "forced_whole": false,
+      "forced_average": false,
+      "forced_weakest": false
+    },
+    "candidate_order": [
+      "B0095JQU2E",
+      "B003BKNUVC",
+      "B002Y2RC8A"
+    ],
+    "scores": {
+      "whole": [
+        2.5,
+        -0.625,
+        1.625
+      ],
+      "average": [
+        2.75,
+        1.875,
+        2.5
+      ],
+      "weakest": [
+        2.75,
+        0.5,
+        2.375
+      ]
+    }
+  },
+  {
+    "qid": "f0725",
+    "reference": "B004Z56IPC",
+    "target": "B009401NI0",
+    "instruction": "patterned and grey",
+    "kinds": [
+      "pattern",
+      "color"
+    ],
+    "top3": [
+      "B004CZ7WUU",
+      "B00CGY6SW2",
+      "B00CZ6G7SQ"
+    ],
+    "forced": [
+      "B009401NI0",
+      "B004CZ7WUU",
+      "B00CGY6SW2"
+    ],
+    "target_rank": 1529,
+    "hit": {
+      "top3_whole": false,
+      "top3_average": false,
+      "top3_weakest": false,
+      "forced_whole": false,
+      "forced_average": false,
+      "forced_weakest": false
+    },
+    "candidate_order": [
+      "B00CZ6G7SQ",
+      "B004CZ7WUU",
+      "B009401NI0",
+      "B00CGY6SW2"
+    ],
+    "scores": {
+      "whole": [
+        2.25,
+        3.25,
+        -0.125,
+        2.25
+      ],
+      "average": [
+        2.5625,
+        3.0,
+        2.5,
+        2.5625
+      ],
+      "weakest": [
+        1.875,
+        2.125,
+        1.125,
+        1.875
+      ]
+    }
+  },
+  {
+    "qid": "f0777",
+    "reference": "B0069TD8DW",
+    "target": "B002UD64NW",
+    "instruction": "has thinner straps and is darker",
+    "kinds": [
+      "sleeve",
+      "color"
+    ],
+    "top3": [
+      "B008ODSK5M",
+      "B002U82LUM",
+      "B0085VXTRC"
+    ],
+    "forced": [
+      "B002UD64NW",
+      "B008ODSK5M",
+      "B002U82LUM"
+    ],
+    "target_rank": 1186,
+    "hit": {
+      "top3_whole": false,
+      "top3_average": false,
+      "top3_weakest": false,
+      "forced_whole": false,
+      "forced_average": false,
+      "forced_weakest": true
+    },
+    "candidate_order": [
+      "B0085VXTRC",
+      "B002U82LUM",
+      "B002UD64NW",
+      "B008ODSK5M"
+    ],
+    "scores": {
+      "whole": [
+        0.5,
+        1.75,
+        2.875,
+        3.25
+      ],
+      "average": [
+        1.125,
+        2.0,
+        2.75,
+        2.8125
+      ],
+      "weakest": [
+        1.0,
+        1.5,
+        2.375,
+        2.0
+      ]
+    }
+  },
+  {
+    "qid": "f0830",
+    "reference": "B004U88SW0",
+    "target": "B00ALSDNIM",
+    "instruction": "has short sleeves and lighter colored",
+    "kinds": [
+      "sleeve",
+      "color"
+    ],
+    "top3": [
+      "B003KQ0GH8",
+      "B009JY5GIY",
+      "B00AEBAJU6"
+    ],
+    "forced": [
+      "B00ALSDNIM",
+      "B003KQ0GH8",
+      "B009JY5GIY"
+    ],
+    "target_rank": 693,
+    "hit": {
+      "top3_whole": false,
+      "top3_average": false,
+      "top3_weakest": false,
+      "forced_whole": true,
+      "forced_average": false,
+      "forced_weakest": false
+    },
+    "candidate_order": [
+      "B00AEBAJU6",
+      "B003KQ0GH8",
+      "B00ALSDNIM",
+      "B009JY5GIY"
+    ],
+    "scores": {
+      "whole": [
+        1.0,
+        0.5,
+        2.125,
+        1.75
+      ],
+      "average": [
+        1.9375,
+        1.75,
+        2.125,
+        2.5
+      ],
+      "weakest": [
+        1.875,
+        1.75,
+        1.75,
+        2.25
+      ]
+    }
+  },
+  {
+    "qid": "f0849",
+    "reference": "B00BXB7LRA",
+    "target": "B00CGYK1MU",
+    "instruction": "has a polka dot pattern and is white",
+    "kinds": [
+      "pattern",
+      "color"
+    ],
+    "top3": [
+      "B007GSFG76",
+      "B0094KQ1NC",
+      "B003ILRLJ6"
+    ],
+    "forced": [
+      "B00CGYK1MU",
+      "B007GSFG76",
+      "B0094KQ1NC"
+    ],
+    "target_rank": 11,
+    "hit": {
+      "top3_whole": false,
+      "top3_average": false,
+      "top3_weakest": false,
+      "forced_whole": false,
+      "forced_average": false,
+      "forced_weakest": true
+    },
+    "candidate_order": [
+      "B00CGYK1MU",
+      "B0094KQ1NC",
+      "B007GSFG76",
+      "B003ILRLJ6"
+    ],
+    "scores": {
+      "whole": [
+        3.75,
+        3.875,
+        3.5,
+        3.0
+      ],
+      "average": [
+        3.0,
+        3.0,
+        2.8125,
+        2.5
+      ],
+      "weakest": [
+        2.75,
+        2.25,
+        2.5,
+        2.125
+      ]
+    }
+  },
+  {
+    "qid": "f0870",
+    "reference": "B0090NZVZC",
+    "target": "B0065U2ZPW",
+    "instruction": "is brighter blue and is sleeveless",
+    "kinds": [
+      "color",
+      "sleeve"
+    ],
+    "top3": [
+      "B0070L9U6M",
+      "B00C1RFQA4",
+      "B008B5AU1A"
+    ],
+    "forced": [
+      "B0065U2ZPW",
+      "B0070L9U6M",
+      "B00C1RFQA4"
+    ],
+    "target_rank": 357,
+    "hit": {
+      "top3_whole": false,
+      "top3_average": false,
+      "top3_weakest": false,
+      "forced_whole": true,
+      "forced_average": false,
+      "forced_weakest": true
+    },
+    "candidate_order": [
+      "B0070L9U6M",
+      "B0065U2ZPW",
+      "B00C1RFQA4",
+      "B008B5AU1A"
+    ],
+    "scores": {
+      "whole": [
+        1.75,
+        3.25,
+        2.625,
+        2.5
+      ],
+      "average": [
+        2.8125,
+        3.4375,
+        3.4375,
+        3.1875
+      ],
+      "weakest": [
+        2.125,
+        3.125,
+        2.75,
+        2.625
+      ]
+    }
+  },
+  {
+    "qid": "f1020",
+    "reference": "B009S3GIV0",
+    "target": "B007WPH9BY",
+    "instruction": "colorful one shouldered maxi dress and is much brighter in color",
+    "kinds": [
+      "sleeve",
+      "color"
+    ],
+    "top3": [
+      "B007WPH9BY",
+      "B006ZUU7RU",
+      "B0099DC5Z2"
+    ],
+    "forced": [
+      "B007WPH9BY",
+      "B006ZUU7RU",
+      "B0099DC5Z2"
+    ],
+    "target_rank": 1,
+    "hit": {
+      "top3_whole": true,
+      "top3_average": true,
+      "top3_weakest": true,
+      "forced_whole": true,
+      "forced_average": true,
+      "forced_weakest": true
+    },
+    "candidate_order": [
+      "B007WPH9BY",
+      "B006ZUU7RU",
+      "B0099DC5Z2"
+    ],
+    "scores": {
+      "whole": [
+        3.75,
+        2.0,
+        2.625
+      ],
+      "average": [
+        3.5625,
+        2.0625,
+        2.5
+      ],
+      "weakest": [
+        2.5,
+        2.0,
+        2.125
+      ]
+    }
+  },
+  {
+    "qid": "f1152",
+    "reference": "B00C4Q2RPO",
+    "target": "B00D4K4IJC",
+    "instruction": "has longer sleeves and halter necked",
+    "kinds": [
+      "sleeve",
+      "neck"
+    ],
+    "top3": [
+      "B002RHPBO4",
+      "B009DI5YSS",
+      "B00A13GLG8"
+    ],
+    "forced": [
+      "B00D4K4IJC",
+      "B002RHPBO4",
+      "B009DI5YSS"
+    ],
+    "target_rank": 2877,
+    "hit": {
+      "top3_whole": false,
+      "top3_average": false,
+      "top3_weakest": false,
+      "forced_whole": false,
+      "forced_average": true,
+      "forced_weakest": false
+    },
+    "candidate_order": [
+      "B009DI5YSS",
+      "B002RHPBO4",
+      "B00D4K4IJC",
+      "B00A13GLG8"
+    ],
+    "scores": {
+      "whole": [
+        -0.125,
+        -0.625,
+        -0.25,
+        -0.75
+      ],
+      "average": [
+        0.375,
+        0.1875,
+        0.5,
+        0.3125
+      ],
+      "weakest": [
+        -1.25,
+        -0.5,
+        -0.75,
+        0.0
+      ]
+    }
+  },
+  {
+    "qid": "f1253",
+    "reference": "B00DJ7YYD0",
+    "target": "B00AW80GO0",
+    "instruction": "is solid black in color and is shorter",
+    "kinds": [
+      "color",
+      "length"
+    ],
+    "top3": [
+      "B00C1RQBBM",
+      "B00C97JLZ2",
+      "B00DH06JSW"
+    ],
+    "forced": [
+      "B00AW80GO0",
+      "B00C1RQBBM",
+      "B00C97JLZ2"
+    ],
+    "target_rank": 14,
+    "hit": {
+      "top3_whole": false,
+      "top3_average": false,
+      "top3_weakest": false,
+      "forced_whole": false,
+      "forced_average": false,
+      "forced_weakest": true
+    },
+    "candidate_order": [
+      "B00C1RQBBM",
+      "B00C97JLZ2",
+      "B00DH06JSW",
+      "B00AW80GO0"
+    ],
+    "scores": {
+      "whole": [
+        2.625,
+        2.0,
+        1.75,
+        2.25
+      ],
+      "average": [
+        2.375,
+        2.3125,
+        2.0,
+        2.25
+      ],
+      "weakest": [
+        2.0,
+        2.0,
+        1.75,
+        2.125
+      ]
+    }
+  },
+  {
+    "qid": "f1263",
+    "reference": "B00B59UOBU",
+    "target": "B004TM36ME",
+    "instruction": "A shorter length and is more yellow",
+    "kinds": [
+      "length",
+      "color"
+    ],
+    "top3": [
+      "B00CQSPPLS",
+      "B00COL2E4S",
+      "B001QCXH4W"
+    ],
+    "forced": [
+      "B004TM36ME",
+      "B00CQSPPLS",
+      "B00COL2E4S"
+    ],
+    "target_rank": 87,
+    "hit": {
+      "top3_whole": false,
+      "top3_average": false,
+      "top3_weakest": false,
+      "forced_whole": true,
+      "forced_average": true,
+      "forced_weakest": true
+    },
+    "candidate_order": [
+      "B001QCXH4W",
+      "B00COL2E4S",
+      "B004TM36ME",
+      "B00CQSPPLS"
+    ],
+    "scores": {
+      "whole": [
+        2.625,
+        2.25,
+        2.875,
+        2.5
+      ],
+      "average": [
+        2.375,
+        2.0,
+        2.625,
+        2.4375
+      ],
+      "weakest": [
+        2.0,
+        1.5,
+        2.625,
+        1.75
+      ]
+    }
+  },
+  {
+    "qid": "f1353",
+    "reference": "B005VTKJWO",
+    "target": "B00AWMNYG8",
+    "instruction": "is black in color and shows more neck",
+    "kinds": [
+      "color",
+      "neck"
+    ],
+    "top3": [
+      "B00FQARRJQ",
+      "B00A13GLG8",
+      "B00BM0R2K8"
+    ],
+    "forced": [
+      "B00AWMNYG8",
+      "B00FQARRJQ",
+      "B00A13GLG8"
+    ],
+    "target_rank": 17,
+    "hit": {
+      "top3_whole": false,
+      "top3_average": false,
+      "top3_weakest": false,
+      "forced_whole": false,
+      "forced_average": false,
+      "forced_weakest": false
+    },
+    "candidate_order": [
+      "B00AWMNYG8",
+      "B00FQARRJQ",
+      "B00BM0R2K8",
+      "B00A13GLG8"
+    ],
+    "scores": {
+      "whole": [
+        1.25,
+        2.125,
+        2.375,
+        0.25
+      ],
+      "average": [
+        2.9375,
+        3.25,
+        2.75,
+        2.875
+      ],
+      "weakest": [
+        2.25,
+        2.625,
+        2.25,
+        2.25
+      ]
+    }
+  },
+  {
+    "qid": "f1401",
+    "reference": "B00AIBYV1K",
+    "target": "B008UEW5RO",
+    "instruction": "has a white outline and ruffle bottom",
+    "kinds": [
+      "color",
+      "pattern"
+    ],
+    "top3": [
+      "B002YQ47SE",
+      "B006K2RASW",
+      "B00BUKL1IY"
+    ],
+    "forced": [
+      "B008UEW5RO",
+      "B002YQ47SE",
+      "B006K2RASW"
+    ],
+    "target_rank": 17,
+    "hit": {
+      "top3_whole": false,
+      "top3_average": false,
+      "top3_weakest": false,
+      "forced_whole": true,
+      "forced_average": true,
+      "forced_weakest": true
+    },
+    "candidate_order": [
+      "B00BUKL1IY",
+      "B006K2RASW",
+      "B002YQ47SE",
+      "B008UEW5RO"
+    ],
+    "scores": {
+      "whole": [
+        -0.375,
+        -0.5,
+        -0.125,
+        2.375
+      ],
+      "average": [
+        1.1875,
+        1.25,
+        1.75,
+        2.875
+      ],
+      "weakest": [
+        0.75,
+        0.75,
+        0.625,
+        2.5
+      ]
+    }
+  },
+  {
+    "qid": "f1418",
+    "reference": "B00530FEEY",
+    "target": "B0017LUFJM",
+    "instruction": "has spaghetti straps and is short",
+    "kinds": [
+      "sleeve",
+      "length"
+    ],
+    "top3": [
+      "B007FO27IW",
+      "B00AFDJ0HG",
+      "B00999JCXY"
+    ],
+    "forced": [
+      "B0017LUFJM",
+      "B007FO27IW",
+      "B00AFDJ0HG"
+    ],
+    "target_rank": 1497,
+    "hit": {
+      "top3_whole": false,
+      "top3_average": false,
+      "top3_weakest": false,
+      "forced_whole": true,
+      "forced_average": true,
+      "forced_weakest": true
+    },
+    "candidate_order": [
+      "B00999JCXY",
+      "B0017LUFJM",
+      "B00AFDJ0HG",
+      "B007FO27IW"
+    ],
+    "scores": {
+      "whole": [
+        -1.625,
+        3.0,
+        0.0,
+        0.125
+      ],
+      "average": [
+        0.8125,
+        3.4375,
+        1.0625,
+        1.4375
+      ],
+      "weakest": [
+        -0.25,
+        3.0,
+        0.25,
+        0.875
+      ]
+    }
+  },
+  {
+    "qid": "f1509",
+    "reference": "B009HIH1S0",
+    "target": "B001UHFV7O",
+    "instruction": "Is black and has longer sleeves",
+    "kinds": [
+      "color",
+      "sleeve"
+    ],
+    "top3": [
+      "B0083Z1PAI",
+      "B005D9IGMM",
+      "B008BFR8PQ"
+    ],
+    "forced": [
+      "B001UHFV7O",
+      "B0083Z1PAI",
+      "B005D9IGMM"
+    ],
+    "target_rank": 1006,
+    "hit": {
+      "top3_whole": false,
+      "top3_average": false,
+      "top3_weakest": false,
+      "forced_whole": false,
+      "forced_average": false,
+      "forced_weakest": false
+    },
+    "candidate_order": [
+      "B0083Z1PAI",
+      "B005D9IGMM",
+      "B001UHFV7O",
+      "B008BFR8PQ"
+    ],
+    "scores": {
+      "whole": [
+        1.25,
+        -1.25,
+        0.125,
+        -0.375
+      ],
+      "average": [
+        1.375,
+        0.5625,
+        0.5,
+        0.8125
+      ],
+      "weakest": [
+        1.125,
+        -0.625,
+        0.375,
+        -0.125
+      ]
+    }
+  },
+  {
+    "qid": "f1517",
+    "reference": "B009TM8IG8",
+    "target": "B008A4N1YK",
+    "instruction": "is sleeveless and longer",
+    "kinds": [
+      "sleeve",
+      "length"
+    ],
+    "top3": [
+      "B00FFDZT8K",
+      "B003KQ0GH8",
+      "B00AZE6UV4"
+    ],
+    "forced": [
+      "B008A4N1YK",
+      "B00FFDZT8K",
+      "B003KQ0GH8"
+    ],
+    "target_rank": 2296,
+    "hit": {
+      "top3_whole": false,
+      "top3_average": false,
+      "top3_weakest": false,
+      "forced_whole": false,
+      "forced_average": false,
+      "forced_weakest": false
+    },
+    "candidate_order": [
+      "B00AZE6UV4",
+      "B003KQ0GH8",
+      "B00FFDZT8K",
+      "B008A4N1YK"
+    ],
+    "scores": {
+      "whole": [
+        1.125,
+        0.625,
+        1.5,
+        1.5
+      ],
+      "average": [
+        2.4375,
+        2.3125,
+        2.75,
+        2.5
+      ],
+      "weakest": [
+        2.25,
+        2.125,
+        2.75,
+        2.5
+      ]
+    }
+  },
+  {
+    "qid": "f1537",
+    "reference": "B005644KAG",
+    "target": "B00BUC1QUA",
+    "instruction": "has lace at the top part and has no racerback straps",
+    "kinds": [
+      "pattern",
+      "sleeve"
+    ],
+    "top3": [
+      "B007U92OLM",
+      "B007WA3E8Q",
+      "B005ISVWM4"
+    ],
+    "forced": [
+      "B00BUC1QUA",
+      "B007U92OLM",
+      "B007WA3E8Q"
+    ],
+    "target_rank": 28,
+    "hit": {
+      "top3_whole": false,
+      "top3_average": false,
+      "top3_weakest": false,
+      "forced_whole": false,
+      "forced_average": false,
+      "forced_weakest": true
+    },
+    "candidate_order": [
+      "B00BUC1QUA",
+      "B007WA3E8Q",
+      "B007U92OLM",
+      "B005ISVWM4"
+    ],
+    "scores": {
+      "whole": [
+        2.125,
+        2.5,
+        2.375,
+        -0.5
+      ],
+      "average": [
+        2.625,
+        2.8125,
+        2.9375,
+        1.1875
+      ],
+      "weakest": [
+        1.75,
+        1.25,
+        1.25,
+        1.0
+      ]
+    }
+  },
+  {
+    "qid": "f1585",
+    "reference": "B0084Y6UQC",
+    "target": "B0076OEBY4",
+    "instruction": "has no straps and has more green",
+    "kinds": [
+      "sleeve",
+      "color"
+    ],
+    "top3": [
+      "B007PMC8AG",
+      "B00D3A3HRC",
+      "B007PMBZ00"
+    ],
+    "forced": [
+      "B0076OEBY4",
+      "B007PMC8AG",
+      "B00D3A3HRC"
+    ],
+    "target_rank": 30,
+    "hit": {
+      "top3_whole": false,
+      "top3_average": false,
+      "top3_weakest": false,
+      "forced_whole": false,
+      "forced_average": false,
+      "forced_weakest": true
+    },
+    "candidate_order": [
+      "B007PMBZ00",
+      "B007PMC8AG",
+      "B00D3A3HRC",
+      "B0076OEBY4"
+    ],
+    "scores": {
+      "whole": [
+        1.625,
+        1.875,
+        2.125,
+        1.75
+      ],
+      "average": [
+        2.625,
+        2.0,
+        2.375,
+        2.375
+      ],
+      "weakest": [
+        2.375,
+        1.75,
+        2.0,
+        2.125
+      ]
+    }
+  },
+  {
+    "qid": "f1812",
+    "reference": "B007904PDM",
+    "target": "B007RKKZPG",
+    "instruction": "The product has spaghetti straps and is less flowy",
+    "kinds": [
+      "sleeve",
+      "fit"
+    ],
+    "top3": [
+      "B007FO27IW",
+      "B004T7WY9A",
+      "B0070TYH1M"
+    ],
+    "forced": [
+      "B007RKKZPG",
+      "B007FO27IW",
+      "B004T7WY9A"
+    ],
+    "target_rank": 826,
+    "hit": {
+      "top3_whole": false,
+      "top3_average": false,
+      "top3_weakest": false,
+      "forced_whole": false,
+      "forced_average": false,
+      "forced_weakest": false
+    },
+    "candidate_order": [
+      "B004T7WY9A",
+      "B007FO27IW",
+      "B007RKKZPG",
+      "B0070TYH1M"
+    ],
+    "scores": {
+      "whole": [
+        0.875,
+        1.375,
+        1.125,
+        -1.0
+      ],
+      "average": [
+        1.25,
+        1.8125,
+        1.6875,
+        0.375
+      ],
+      "weakest": [
+        1.0,
+        1.5,
+        1.25,
+        -0.625
+      ]
+    }
+  },
+  {
+    "qid": "f1817",
+    "reference": "B009IFOBF8",
+    "target": "B008R8BFFG",
+    "instruction": "is tighter and is a darker color",
+    "kinds": [
+      "fit",
+      "color"
+    ],
+    "top3": [
+      "B00BGIFKM8",
+      "B008MZS5Y8",
+      "B00AEBAJU6"
+    ],
+    "forced": [
+      "B008R8BFFG",
+      "B00BGIFKM8",
+      "B008MZS5Y8"
+    ],
+    "target_rank": 508,
+    "hit": {
+      "top3_whole": false,
+      "top3_average": false,
+      "top3_weakest": false,
+      "forced_whole": false,
+      "forced_average": false,
+      "forced_weakest": false
+    },
+    "candidate_order": [
+      "B00BGIFKM8",
+      "B008R8BFFG",
+      "B008MZS5Y8",
+      "B00AEBAJU6"
+    ],
+    "scores": {
+      "whole": [
+        1.25,
+        0.875,
+        1.375,
+        0.625
+      ],
+      "average": [
+        2.3125,
+        2.0625,
+        2.4375,
+        1.8125
+      ],
+      "weakest": [
+        1.75,
+        1.75,
+        2.125,
+        1.75
+      ]
+    }
+  },
+  {
+    "qid": "f1839",
+    "reference": "B00CN46SMU",
+    "target": "B00387EZGM",
+    "instruction": "is strapless and has the colors red",
+    "kinds": [
+      "sleeve",
+      "color"
+    ],
+    "top3": [
+      "B008MVVUWQ",
+      "B0090S58UU",
+      "B008L0AOWU"
+    ],
+    "forced": [
+      "B00387EZGM",
+      "B008MVVUWQ",
+      "B0090S58UU"
+    ],
+    "target_rank": 165,
+    "hit": {
+      "top3_whole": false,
+      "top3_average": false,
+      "top3_weakest": false,
+      "forced_whole": false,
+      "forced_average": true,
+      "forced_weakest": true
+    },
+    "candidate_order": [
+      "B008MVVUWQ",
+      "B008L0AOWU",
+      "B0090S58UU",
+      "B00387EZGM"
+    ],
+    "scores": {
+      "whole": [
+        0.375,
+        0.25,
+        0.375,
+        0.375
+      ],
+      "average": [
+        2.3125,
+        1.8125,
+        2.0,
+        2.5
+      ],
+      "weakest": [
+        1.875,
+        1.25,
+        1.5,
+        2.125
+      ]
+    }
+  },
+  {
+    "qid": "f2000",
+    "reference": "B002M3TVJ4",
+    "target": "B00A8KYZSK",
+    "instruction": "has longer sleeves and sweater dress above the knee",
+    "kinds": [
+      "sleeve",
+      "length"
+    ],
+    "top3": [
+      "B00AW7ZRM2",
+      "B008OVO90Y",
+      "B009IE33SU"
+    ],
+    "forced": [
+      "B00A8KYZSK",
+      "B00AW7ZRM2",
+      "B008OVO90Y"
+    ],
+    "target_rank": 74,
+    "hit": {
+      "top3_whole": false,
+      "top3_average": false,
+      "top3_weakest": false,
+      "forced_whole": true,
+      "forced_average": true,
+      "forced_weakest": true
+    },
+    "candidate_order": [
+      "B009IE33SU",
+      "B00AW7ZRM2",
+      "B008OVO90Y",
+      "B00A8KYZSK"
+    ],
+    "scores": {
+      "whole": [
+        0.75,
+        0.5,
+        0.875,
+        1.875
+      ],
+      "average": [
+        2.625,
+        2.375,
+        2.8125,
+        3.5625
+      ],
+      "weakest": [
+        2.125,
+        1.5,
+        2.0,
+        3.125
+      ]
+    }
+  }
+]

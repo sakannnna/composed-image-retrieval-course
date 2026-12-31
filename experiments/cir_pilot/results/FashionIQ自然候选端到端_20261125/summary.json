@@ -1,0 +1,96 @@
+{
+  "3": {
+    "n": 200,
+    "covered": 23,
+    "top1": {
+      "initial": 12,
+      "whole": 14,
+      "average": 15,
+      "weakest": 14
+    },
+    "strict_top1": {
+      "whole": 14,
+      "average": 15,
+      "weakest": 14
+    },
+    "gained": 2,
+    "lost": 2,
+    "interval": {
+      "difference_percentage_points": 0.0,
+      "paired_cluster_bootstrap_95_percentile_interval": [
+        -2.0100502512562812,
+        2.0
+      ],
+      "clusters": 186,
+      "replicates": 10000,
+      "warning": null
+    },
+    "whole_vs_initial": {
+      "difference_percentage_points": 1.0,
+      "paired_cluster_bootstrap_95_percentile_interval": [
+        -1.9047619047619049,
+        3.9603960396039604
+      ],
+      "clusters": 186,
+      "replicates": 10000,
+      "warning": null
+    },
+    "weakest_vs_initial": {
+      "difference_percentage_points": 1.0,
+      "paired_cluster_bootstrap_95_percentile_interval": [
+        -1.5308084772370485,
+        3.9408866995073892
+      ],
+      "clusters": 186,
+      "replicates": 10000,
+      "warning": null
+    }
+  },
+  "10": {
+    "n": 200,
+    "covered": 45,
+    "top1": {
+      "initial": 12,
+      "whole": 18,
+      "average": 23,
+      "weakest": 17
+    },
+    "strict_top1": {
+      "whole": 17,
+      "average": 21,
+      "weakest": 16
+    },
+    "gained": 3,
+    "lost": 4,
+    "interval": {
+      "difference_percentage_points": -0.5,
+      "paired_cluster_bootstrap_95_percentile_interval": [
+        -3.0303030303030303,
+        2.020458391016763
+      ],
+      "clusters": 186,
+      "replicates": 10000,
+      "warning": null
+    },
+    "whole_vs_initial": {
+      "difference_percentage_points": 3.0,
+      "paired_cluster_bootstrap_95_percentile_interval": [
+        -0.9852216748768473,
+        7.000000000000001
+      ],
+      "clusters": 186,
+      "replicates": 10000,
+      "warning": null
+    },
+    "weakest_vs_initial": {
+      "difference_percentage_points": 2.5,
+      "paired_cluster_bootstrap_95_percentile_interval": [
+        -1.0050251256281406,
+        6.030150753768844
+      ],
+      "clusters": 186,
+      "replicates": 10000,
+      "warning": null
+    }
+  }
+}

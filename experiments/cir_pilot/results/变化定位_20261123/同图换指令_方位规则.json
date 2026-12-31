@@ -1,0 +1,232 @@
+{
+  "scope": "Post-hoc same-reference pairs with different instructions/targets, requiring both targets inside both unchanged original top tens. Both directions must strictly prefer the designated target. Ties fail.",
+  "distinct_instruction_target_pairs": 3213,
+  "all_eligible": {
+    "pairs": 1879,
+    "unique_queries": 1241,
+    "triggered_unique_queries": 320,
+    "references": 318,
+    "families": 233,
+    "number_triggered_per_pair": {
+      "0": 1580,
+      "1": 25,
+      "2": 274
+    },
+    "strict_both": {
+      "original": 897,
+      "position": 1006,
+      "reverse": 813
+    },
+    "pairs_with_raw_tie": {
+      "original": 183,
+      "position": 150,
+      "reverse": 150
+    },
+    "comparisons": {
+      "position_minus_original": {
+        "gains": 111,
+        "losses": 2,
+        "unchanged": 1766,
+        "difference_percentage_points": 5.800957956359766,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          4.179688736898768,
+          7.8534556775061235
+        ],
+        "clusters": 233,
+        "replicates": 10000,
+        "warning": null
+      },
+      "reverse_minus_original": {
+        "gains": 4,
+        "losses": 88,
+        "unchanged": 1787,
+        "difference_percentage_points": -4.470463012240553,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          -6.269044423130916,
+          -3.023658509382801
+        ],
+        "clusters": 233,
+        "replicates": 10000,
+        "warning": null
+      },
+      "position_minus_reverse": {
+        "gains": 199,
+        "losses": 6,
+        "unchanged": 1674,
+        "difference_percentage_points": 10.27142096860032,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          7.496304989193702,
+          13.745957624492695
+        ],
+        "clusters": 233,
+        "replicates": 10000,
+        "warning": null
+      }
+    }
+  },
+  "at_least_one_trigger": {
+    "pairs": 299,
+    "unique_queries": 340,
+    "triggered_unique_queries": 320,
+    "references": 109,
+    "families": 73,
+    "number_triggered_per_pair": {
+      "1": 25,
+      "2": 274
+    },
+    "strict_both": {
+      "original": 153,
+      "position": 262,
+      "reverse": 69
+    },
+    "pairs_with_raw_tie": {
+      "original": 35,
+      "position": 2,
+      "reverse": 2
+    },
+    "comparisons": {
+      "position_minus_original": {
+        "gains": 111,
+        "losses": 2,
+        "unchanged": 186,
+        "difference_percentage_points": 36.45484949832776,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          30.868067960779648,
+          42.32081911262799
+        ],
+        "clusters": 73,
+        "replicates": 10000,
+        "warning": null
+      },
+      "reverse_minus_original": {
+        "gains": 4,
+        "losses": 88,
+        "unchanged": 207,
+        "difference_percentage_points": -28.093645484949832,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          -33.33333333333333,
+          -22.887323943661972
+        ],
+        "clusters": 73,
+        "replicates": 10000,
+        "warning": null
+      },
+      "position_minus_reverse": {
+        "gains": 199,
+        "losses": 6,
+        "unchanged": 94,
+        "difference_percentage_points": 64.54849498327759,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          58.17594647922062,
+          70.41224877354011
+        ],
+        "clusters": 73,
+        "replicates": 10000,
+        "warning": null
+      }
+    }
+  },
+  "minimal_opposite_direction": {
+    "pairs": 19,
+    "unique_queries": 38,
+    "triggered_unique_queries": 38,
+    "references": 19,
+    "families": 18,
+    "number_triggered_per_pair": {
+      "2": 19
+    },
+    "strict_both": {
+      "original": 9,
+      "position": 19,
+      "reverse": 1
+    },
+    "pairs_with_raw_tie": {
+      "original": 3,
+      "position": 0,
+      "reverse": 0
+    },
+    "comparisons": {
+      "position_minus_original": {
+        "gains": 10,
+        "losses": 0,
+        "unchanged": 9,
+        "difference_percentage_points": 52.63157894736842,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          30.0,
+          77.77777777777779
+        ],
+        "clusters": 18,
+        "replicates": 10000,
+        "warning": "Few independent annotation components; interval unstable"
+      },
+      "reverse_minus_original": {
+        "gains": 0,
+        "losses": 8,
+        "unchanged": 11,
+        "difference_percentage_points": -42.10526315789473,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          -63.1578947368421,
+          -21.052631578947366
+        ],
+        "clusters": 18,
+        "replicates": 10000,
+        "warning": "Few independent annotation components; interval unstable"
+      },
+      "position_minus_reverse": {
+        "gains": 18,
+        "losses": 0,
+        "unchanged": 1,
+        "difference_percentage_points": 94.73684210526315,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          85.71428571428571,
+          100.0
+        ],
+        "clusters": 18,
+        "replicates": 10000,
+        "warning": "Few independent annotation components; interval unstable"
+      }
+    }
+  },
+  "source_sha256": {
+    "frozen_baseline": "9d99f950bf226e859fb34e65189ada9aa49d2b8f98456f765a42e178b9060ecd",
+    "directional_holdout": "5c2675c62483d7f8b0015de0eee7248019c3d67a66a40e16b898e8b24c424a06",
+    "directional_plan": "6e6883d4b00595db69eb09fa668f683dde0ea528ba09a41ad340d982996448e3",
+    "previous_pairs_audit": "0baf12222f9d14c354fa49bac6b9a2e03a1adae852981bfb800bf3c868e5f0ce",
+    "original_score_records": "800c0f4fb375c0e5447ce7be046158b8f7263996c06f83e155f90ec53539f07f"
+  },
+  "first_minimal_pair_by_query_ids": {
+    "qids": [
+      39,
+      555
+    ],
+    "family": "2199050997_70181841df_o",
+    "n_active": 2,
+    "both": {
+      "original": true,
+      "position": true,
+      "reverse": true
+    },
+    "tied": {
+      "original": false,
+      "position": false,
+      "reverse": false
+    },
+    "captions": [
+      "Incorporate the animal at the top part of the image",
+      "Incorporate the animal at the bottom part of the image"
+    ]
+  },
+  "first_left_right_example": {
+    "qids": [
+      137,
+      168
+    ],
+    "images": [
+      "215155186_5c4ce4fbfc_o.jpg",
+      "215155186_5c4ce4fbfc_o_edit_4.jpg",
+      "215155186_5c4ce4fbfc_o_edit_5.jpg"
+    ],
+    "file": "同图换指令_左右替换蜥蜴.jpg",
+    "selection": "Smallest sorted query-ID pair whose tokens differ only in opposing left/right direction words."
+  }
+}

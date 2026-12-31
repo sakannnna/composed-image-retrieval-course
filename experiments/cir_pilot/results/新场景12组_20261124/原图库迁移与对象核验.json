@@ -1,0 +1,2821 @@
+{
+  "transfer": {
+    "replay": {
+      "r1": 482,
+      "r10": 1556,
+      "n": 1621,
+      "both": 0,
+      "pairs": 79,
+      "both_by_pair": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "synthetic": {
+      "r1": 480,
+      "r10": 1556,
+      "n": 1621,
+      "both": 0,
+      "pairs": 79,
+      "both_by_pair": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    }
+  },
+  "new_object_rule": [
+    {
+      "scene": "S01",
+      "target": 0,
+      "presence": [
+        1.1595999002456665,
+        1.124375343322754,
+        1.115649938583374
+      ],
+      "disappearance": [
+        1.1595999002456665,
+        1.124375343322754,
+        1.115649938583374
+      ]
+    },
+    {
+      "scene": "S01",
+      "target": 1,
+      "presence": [
+        0.2226773500442505,
+        0.23142705857753754,
+        0.2254718840122223
+      ],
+      "disappearance": [
+        0.04978460073471069,
+        0.10002680122852325,
+        0.04703588783740997
+      ]
+    },
+    {
+      "scene": "S01",
+      "target": 2,
+      "presence": [
+        0.2226773500442505,
+        0.23142705857753754,
+        0.2254718840122223
+      ],
+      "disappearance": [
+        0.01949867606163025,
+        0.030010804533958435,
+        0.07742288708686829
+      ]
+    },
+    {
+      "scene": "S02",
+      "target": 0,
+      "presence": [
+        1.1717060804367065,
+        1.0984197854995728,
+        1.1216338872909546
+      ],
+      "disappearance": [
+        1.1717060804367065,
+        1.0984197854995728,
+        1.1216338872909546
+      ]
+    },
+    {
+      "scene": "S02",
+      "target": 1,
+      "presence": [
+        0.22627684473991394,
+        0.278339147567749,
+        0.2461843192577362
+      ],
+      "disappearance": [
+        -0.02091449499130249,
+        0.05796501040458679,
+        -0.010553985834121704
+      ]
+    },
+    {
+      "scene": "S02",
+      "target": 2,
+      "presence": [
+        0.22627684473991394,
+        0.278339147567749,
+        0.2461843192577362
+      ],
+      "disappearance": [
+        -0.004701852798461914,
+        0.028736695647239685,
+        0.05785803496837616
+      ]
+    },
+    {
+      "scene": "S03",
+      "target": 0,
+      "presence": [
+        1.1647553443908691,
+        1.1636713743209839,
+        1.1294504404067993
+      ],
+      "disappearance": [
+        1.1647553443908691,
+        1.1636713743209839,
+        1.1294504404067993
+      ]
+    },
+    {
+      "scene": "S03",
+      "target": 1,
+      "presence": [
+        0.24751494824886322,
+        0.23891067504882812,
+        0.26309728622436523
+      ],
+      "disappearance": [
+        0.030184701085090637,
+        0.06243203580379486,
+        0.044216305017471313
+      ]
+    },
+    {
+      "scene": "S03",
+      "target": 2,
+      "presence": [
+        0.24751494824886322,
+        0.23891067504882812,
+        0.26309728622436523
+      ],
+      "disappearance": [
+        0.05391018092632294,
+        0.03143821656703949,
+        0.09896223247051239
+      ]
+    },
+    {
+      "scene": "S04",
+      "target": 0,
+      "presence": [
+        1.122471570968628,
+        1.0337793827056885,
+        1.0653202533721924
+      ],
+      "disappearance": [
+        1.122471570968628,
+        1.0337793827056885,
+        1.0653202533721924
+      ]
+    },
+    {
+      "scene": "S04",
+      "target": 1,
+      "presence": [
+        0.21322180330753326,
+        0.25150173902511597,
+        0.24535459280014038
+      ],
+      "disappearance": [
+        0.0021918565034866333,
+        0.09303921461105347,
+        0.013353884220123291
+      ]
+    },
+    {
+      "scene": "S04",
+      "target": 2,
+      "presence": [
+        0.21322180330753326,
+        0.25150173902511597,
+        0.24535459280014038
+      ],
+      "disappearance": [
+        -0.04352031648159027,
+        -0.02545487880706787,
+        0.07467935979366302
+      ]
+    },
+    {
+      "scene": "S05",
+      "target": 0,
+      "presence": [
+        1.2078355550765991,
+        1.1658016443252563,
+        1.166751503944397
+      ],
+      "disappearance": [
+        1.2078355550765991,
+        1.1658016443252563,
+        1.166751503944397
+      ]
+    },
+    {
+      "scene": "S05",
+      "target": 1,
+      "presence": [
+        0.2672976553440094,
+        0.31180739402770996,
+        0.3149634897708893
+      ],
+      "disappearance": [
+        -0.023746460676193237,
+        0.044493645429611206,
+        0.002062499523162842
+      ]
+    },
+    {
+      "scene": "S05",
+      "target": 2,
+      "presence": [
+        0.2672976553440094,
+        0.31180739402770996,
+        0.3149634897708893
+      ],
+      "disappearance": [
+        0.051634252071380615,
+        0.05915665626525879,
+        0.14596551656723022
+      ]
+    },
+    {
+      "scene": "S06",
+      "target": 0,
+      "presence": [
+        1.121730089187622,
+        1.0762403011322021,
+        1.0812687873840332
+      ],
+      "disappearance": [
+        1.121730089187622,
+        1.0762403011322021,
+        1.0812687873840332
+      ]
+    },
+    {
+      "scene": "S06",
+      "target": 1,
+      "presence": [
+        0.16201934218406677,
+        0.18401873111724854,
+        0.206178218126297
+      ],
+      "disappearance": [
+        -0.04333660006523132,
+        0.046408623456954956,
+        -0.0300893634557724
+      ]
+    },
+    {
+      "scene": "S06",
+      "target": 2,
+      "presence": [
+        0.16201934218406677,
+        0.18401873111724854,
+        0.206178218126297
+      ],
+      "disappearance": [
+        -0.031402334570884705,
+        -0.026913315057754517,
+        0.003782927989959717
+      ]
+    },
+    {
+      "scene": "S07",
+      "target": 0,
+      "presence": [
+        1.1538947820663452,
+        1.1197428703308105,
+        1.107149600982666
+      ],
+      "disappearance": [
+        1.1538947820663452,
+        1.1197428703308105,
+        1.107149600982666
+      ]
+    },
+    {
+      "scene": "S07",
+      "target": 1,
+      "presence": [
+        0.23588207364082336,
+        0.2626263201236725,
+        0.22518986463546753
+      ],
+      "disappearance": [
+        -0.010724872350692749,
+        0.05898764729499817,
+        -0.024967044591903687
+      ]
+    },
+    {
+      "scene": "S07",
+      "target": 2,
+      "presence": [
+        0.23588207364082336,
+        0.2626263201236725,
+        0.22518986463546753
+      ],
+      "disappearance": [
+        0.03402991592884064,
+        0.03265435993671417,
+        0.04895174503326416
+      ]
+    },
+    {
+      "scene": "S08",
+      "target": 0,
+      "presence": [
+        1.1877409219741821,
+        1.0801901817321777,
+        1.1708214282989502
+      ],
+      "disappearance": [
+        1.1877409219741821,
+        1.0801901817321777,
+        1.1708214282989502
+      ]
+    },
+    {
+      "scene": "S08",
+      "target": 1,
+      "presence": [
+        0.22986583411693573,
+        0.24790531396865845,
+        0.2628103494644165
+      ],
+      "disappearance": [
+        0.015950754284858704,
+        0.11235791444778442,
+        0.034990713000297546
+      ]
+    },
+    {
+      "scene": "S08",
+      "target": 2,
+      "presence": [
+        0.22986583411693573,
+        0.24790531396865845,
+        0.2628103494644165
+      ],
+      "disappearance": [
+        0.04561761021614075,
+        0.029030010104179382,
+        0.11552387475967407
+      ]
+    },
+    {
+      "scene": "S09",
+      "target": 0,
+      "presence": [
+        1.19148850440979,
+        1.1565220355987549,
+        1.1779701709747314
+      ],
+      "disappearance": [
+        1.19148850440979,
+        1.1565220355987549,
+        1.1779701709747314
+      ]
+    },
+    {
+      "scene": "S09",
+      "target": 1,
+      "presence": [
+        0.22019971907138824,
+        0.24774982035160065,
+        0.22299045324325562
+      ],
+      "disappearance": [
+        0.03431658446788788,
+        0.08018451929092407,
+        0.04514703154563904
+      ]
+    },
+    {
+      "scene": "S09",
+      "target": 2,
+      "presence": [
+        0.22019971907138824,
+        0.24774982035160065,
+        0.22299045324325562
+      ],
+      "disappearance": [
+        -0.00856037437915802,
+        0.008573338389396667,
+        0.04121212661266327
+      ]
+    },
+    {
+      "scene": "S10",
+      "target": 0,
+      "presence": [
+        1.1433439254760742,
+        1.1703656911849976,
+        1.1301827430725098
+      ],
+      "disappearance": [
+        1.1433439254760742,
+        1.1703656911849976,
+        1.1301827430725098
+      ]
+    },
+    {
+      "scene": "S10",
+      "target": 1,
+      "presence": [
+        0.23561879992485046,
+        0.2569611072540283,
+        0.27312007546424866
+      ],
+      "disappearance": [
+        0.01708430051803589,
+        0.07214929163455963,
+        0.02998390793800354
+      ]
+    },
+    {
+      "scene": "S10",
+      "target": 2,
+      "presence": [
+        0.23561879992485046,
+        0.2569611072540283,
+        0.27312007546424866
+      ],
+      "disappearance": [
+        0.022830575704574585,
+        0.027744650840759277,
+        0.1283620148897171
+      ]
+    },
+    {
+      "scene": "S11",
+      "target": 0,
+      "presence": [
+        1.1577363014221191,
+        1.1255824565887451,
+        1.1181700229644775
+      ],
+      "disappearance": [
+        1.1577363014221191,
+        1.1255824565887451,
+        1.1181700229644775
+      ]
+    },
+    {
+      "scene": "S11",
+      "target": 1,
+      "presence": [
+        0.2501746118068695,
+        0.26634007692337036,
+        0.2531138062477112
+      ],
+      "disappearance": [
+        0.0029149651527404785,
+        0.07288801670074463,
+        0.00645175576210022
+      ]
+    },
+    {
+      "scene": "S11",
+      "target": 2,
+      "presence": [
+        0.2501746118068695,
+        0.26634007692337036,
+        0.2531138062477112
+      ],
+      "disappearance": [
+        0.045664459466934204,
+        0.05400317907333374,
+        0.08886194229125977
+      ]
+    },
+    {
+      "scene": "S12",
+      "target": 0,
+      "presence": [
+        1.1611826419830322,
+        1.1532915830612183,
+        1.1550592184066772
+      ],
+      "disappearance": [
+        1.1611826419830322,
+        1.1532915830612183,
+        1.1550592184066772
+      ]
+    },
+    {
+      "scene": "S12",
+      "target": 1,
+      "presence": [
+        0.2125578224658966,
+        0.25511959195137024,
+        0.27253809571266174
+      ],
+      "disappearance": [
+        -0.01748773455619812,
+        0.06852391362190247,
+        0.031263500452041626
+      ]
+    },
+    {
+      "scene": "S12",
+      "target": 2,
+      "presence": [
+        0.2125578224658966,
+        0.25511959195137024,
+        0.27253809571266174
+      ],
+      "disappearance": [
+        0.01910082995891571,
+        0.0032962262630462646,
+        0.1279316246509552
+      ]
+    }
+  ],
+  "macir_object_rule": [
+    {
+      "family": "2462285958_f2e4222296_o",
+      "add_id": 858,
+      "replace_id": 3,
+      "add": {
+        "presence": [
+          1.163831353187561,
+          1.1555992364883423
+        ],
+        "disappearance": [
+          1.163831353187561,
+          1.1555992364883423
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.1874682605266571,
+          0.18171176314353943
+        ],
+        "disappearance": [
+          0.0025717318058013916,
+          0.014346152544021606
+        ],
+        "parsed_old": "a photo of type of plant adapted to arid environments"
+      }
+    },
+    {
+      "family": "2462285958_f2e4222296_o",
+      "add_id": 858,
+      "replace_id": 1312,
+      "add": {
+        "presence": [
+          1.163831353187561,
+          1.04594087600708
+        ],
+        "disappearance": [
+          1.163831353187561,
+          1.04594087600708
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.1874682605266571,
+          0.27005448937416077
+        ],
+        "disappearance": [
+          0.01278868317604065,
+          0.09482203423976898
+        ],
+        "parsed_old": "a photo of cylindrical structure connected to water supply system"
+      }
+    },
+    {
+      "family": "2462285958_f2e4222296_o",
+      "add_id": 858,
+      "replace_id": 1368,
+      "add": {
+        "presence": [
+          1.163831353187561,
+          1.1555992364883423
+        ],
+        "disappearance": [
+          1.163831353187561,
+          1.1555992364883423
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.1874682605266571,
+          0.18171176314353943
+        ],
+        "disappearance": [
+          -0.004365742206573486,
+          0.020860955119132996
+        ],
+        "parsed_old": "a photo of cactus"
+      }
+    },
+    {
+      "family": "2462285958_f2e4222296_o",
+      "add_id": 858,
+      "replace_id": 1475,
+      "add": {
+        "presence": [
+          1.163831353187561,
+          1.04594087600708
+        ],
+        "disappearance": [
+          1.163831353187561,
+          1.04594087600708
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.1874682605266571,
+          0.27005448937416077
+        ],
+        "disappearance": [
+          -0.09831678867340088,
+          0.08678409457206726
+        ],
+        "parsed_old": "a photo of fire hydrant"
+      }
+    },
+    {
+      "family": "7731291642_414e0eaa78_o",
+      "add_id": 16,
+      "replace_id": 332,
+      "add": {
+        "presence": [
+          1.1121454238891602,
+          1.0930730104446411
+        ],
+        "disappearance": [
+          1.1121454238891602,
+          1.0930730104446411
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.1347239911556244,
+          0.18398849666118622
+        ],
+        "disappearance": [
+          -0.07315650582313538,
+          -0.019117817282676697
+        ],
+        "parsed_old": "a photo of small structure used for living and staying"
+      }
+    },
+    {
+      "family": "7731291642_414e0eaa78_o",
+      "add_id": 16,
+      "replace_id": 458,
+      "add": {
+        "presence": [
+          1.1121454238891602,
+          1.0112497806549072
+        ],
+        "disappearance": [
+          1.1121454238891602,
+          1.0112497806549072
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.1347239911556244,
+          0.14917325973510742
+        ],
+        "disappearance": [
+          -0.11927187442779541,
+          -0.003834158182144165
+        ],
+        "parsed_old": "a photo of telephone booth"
+      }
+    },
+    {
+      "family": "7731291642_414e0eaa78_o",
+      "add_id": 16,
+      "replace_id": 1145,
+      "add": {
+        "presence": [
+          1.1121454238891602,
+          1.0112497806549072
+        ],
+        "disappearance": [
+          1.1121454238891602,
+          1.0112497806549072
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.1347239911556244,
+          0.14917325973510742
+        ],
+        "disappearance": [
+          -0.1386079490184784,
+          -0.06872601807117462
+        ],
+        "parsed_old": "a photo of small structure designed to make phone calls"
+      }
+    },
+    {
+      "family": "7731291642_414e0eaa78_o",
+      "add_id": 16,
+      "replace_id": 1202,
+      "add": {
+        "presence": [
+          1.1121454238891602,
+          1.0930730104446411
+        ],
+        "disappearance": [
+          1.1121454238891602,
+          1.0930730104446411
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.1347239911556244,
+          0.18398849666118622
+        ],
+        "disappearance": [
+          -0.05128946900367737,
+          0.022211655974388123
+        ],
+        "parsed_old": "a photo of small cabin"
+      }
+    },
+    {
+      "family": "3800981842_20de82d3c4_o",
+      "add_id": 704,
+      "replace_id": 34,
+      "add": {
+        "presence": [
+          1.0417708158493042,
+          1.1182200908660889
+        ],
+        "disappearance": [
+          1.0417708158493042,
+          1.1182200908660889
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.1712767481803894,
+          0.18289583921432495
+        ],
+        "disappearance": [
+          -0.00238114595413208,
+          -0.035593971610069275
+        ],
+        "parsed_old": "a photo of paragliding"
+      }
+    },
+    {
+      "family": "3800981842_20de82d3c4_o",
+      "add_id": 704,
+      "replace_id": 1262,
+      "add": {
+        "presence": [
+          1.0417708158493042,
+          0.9998845458030701
+        ],
+        "disappearance": [
+          1.0417708158493042,
+          0.9998845458030701
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.1712767481803894,
+          0.1931910514831543
+        ],
+        "disappearance": [
+          -0.04290853440761566,
+          0.02201978862285614
+        ],
+        "parsed_old": "a photo of hot air ballon"
+      }
+    },
+    {
+      "family": "3800981842_20de82d3c4_o",
+      "add_id": 704,
+      "replace_id": 1726,
+      "add": {
+        "presence": [
+          1.0417708158493042,
+          1.1182200908660889
+        ],
+        "disappearance": [
+          1.0417708158493042,
+          1.1182200908660889
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.1712767481803894,
+          0.18289583921432495
+        ],
+        "disappearance": [
+          0.019632965326309204,
+          0.014627426862716675
+        ],
+        "parsed_old": "a photo of lightweight"
+      }
+    },
+    {
+      "family": "3175380_d0a684dfa1_o",
+      "add_id": 683,
+      "replace_id": 36,
+      "add": {
+        "presence": [
+          1.1517038345336914,
+          1.0957186222076416
+        ],
+        "disappearance": [
+          1.1517038345336914,
+          1.0957186222076416
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.17462819814682007,
+          0.2406901866197586
+        ],
+        "disappearance": [
+          -0.06627455353736877,
+          0.0673617571592331
+        ],
+        "parsed_old": "a photo of enclosed water feature"
+      }
+    },
+    {
+      "family": "3175380_d0a684dfa1_o",
+      "add_id": 683,
+      "replace_id": 691,
+      "add": {
+        "presence": [
+          1.1517038345336914,
+          1.0957186222076416
+        ],
+        "disappearance": [
+          1.1517038345336914,
+          1.0957186222076416
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.17462819814682007,
+          0.2406901866197586
+        ],
+        "disappearance": [
+          -0.06601586937904358,
+          0.0603024959564209
+        ],
+        "parsed_old": "a photo of pond"
+      }
+    },
+    {
+      "family": "3175380_d0a684dfa1_o",
+      "add_id": 683,
+      "replace_id": 1003,
+      "add": {
+        "presence": [
+          1.1517038345336914,
+          1.1509442329406738
+        ],
+        "disappearance": [
+          1.1517038345336914,
+          1.1509442329406738
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.17462819814682007,
+          0.19731548428535461
+        ],
+        "disappearance": [
+          0.02580881118774414,
+          0.04170998930931091
+        ],
+        "parsed_old": "a photo of chair"
+      }
+    },
+    {
+      "family": "3175380_d0a684dfa1_o",
+      "add_id": 683,
+      "replace_id": 1753,
+      "add": {
+        "presence": [
+          1.1517038345336914,
+          1.1509442329406738
+        ],
+        "disappearance": [
+          1.1517038345336914,
+          1.1509442329406738
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.17462819814682007,
+          0.19731548428535461
+        ],
+        "disappearance": [
+          0.00904199481010437,
+          0.040772944688797
+        ],
+        "parsed_old": "a photo of seating structure made of wooden slats"
+      }
+    },
+    {
+      "family": "7222841158_f12d8e39e9_o",
+      "add_id": 218,
+      "replace_id": 63,
+      "add": {
+        "presence": [
+          1.0615112781524658,
+          0.913286566734314
+        ],
+        "disappearance": [
+          1.0615112781524658,
+          0.913286566734314
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.2102784812450409,
+          0.2114177793264389
+        ],
+        "disappearance": [
+          0.08311678469181061,
+          0.11862765997648239
+        ],
+        "parsed_old": "a photo of rectangular piece of fabric with specific colors and patterns representing country"
+      }
+    },
+    {
+      "family": "7222841158_f12d8e39e9_o",
+      "add_id": 218,
+      "replace_id": 526,
+      "add": {
+        "presence": [
+          1.0615112781524658,
+          0.913286566734314
+        ],
+        "disappearance": [
+          1.0615112781524658,
+          0.913286566734314
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.2102784812450409,
+          0.2114177793264389
+        ],
+        "disappearance": [
+          0.05651557445526123,
+          0.09916922450065613
+        ],
+        "parsed_old": "a photo of us flag"
+      }
+    },
+    {
+      "family": "7222841158_f12d8e39e9_o",
+      "add_id": 218,
+      "replace_id": 763,
+      "add": {
+        "presence": [
+          1.0615112781524658,
+          1.0940347909927368
+        ],
+        "disappearance": [
+          1.0615112781524658,
+          1.0940347909927368
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.2102784812450409,
+          0.19716860353946686
+        ],
+        "disappearance": [
+          0.04532420635223389,
+          0.024725064635276794
+        ],
+        "parsed_old": "a photo of four wheeled vehicle typically pulled by horses"
+      }
+    },
+    {
+      "family": "7222841158_f12d8e39e9_o",
+      "add_id": 218,
+      "replace_id": 1211,
+      "add": {
+        "presence": [
+          1.0615112781524658,
+          1.0940347909927368
+        ],
+        "disappearance": [
+          1.0615112781524658,
+          1.0940347909927368
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.2102784812450409,
+          0.19716860353946686
+        ],
+        "disappearance": [
+          0.012521177530288696,
+          0.015972107648849487
+        ],
+        "parsed_old": "a photo of carriage"
+      }
+    },
+    {
+      "family": "2920027764_1cdced3057_o",
+      "add_id": 1737,
+      "replace_id": 66,
+      "add": {
+        "presence": [
+          1.0989634990692139,
+          1.0357463359832764
+        ],
+        "disappearance": [
+          1.0989634990692139,
+          1.0357463359832764
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.17445170879364014,
+          0.1743885576725006
+        ],
+        "disappearance": [
+          0.06461669504642487,
+          0.08169446885585785
+        ],
+        "parsed_old": "a photo of piece of fabric with specific colors"
+      }
+    },
+    {
+      "family": "2920027764_1cdced3057_o",
+      "add_id": 1737,
+      "replace_id": 216,
+      "add": {
+        "presence": [
+          1.0989634990692139,
+          1.0357463359832764
+        ],
+        "disappearance": [
+          1.0989634990692139,
+          1.0357463359832764
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.17445170879364014,
+          0.1743885576725006
+        ],
+        "disappearance": [
+          0.05662623792886734,
+          0.0719938799738884
+        ],
+        "parsed_old": "a photo of flag"
+      }
+    },
+    {
+      "family": "2920027764_1cdced3057_o",
+      "add_id": 1737,
+      "replace_id": 755,
+      "add": {
+        "presence": [
+          1.0989634990692139,
+          1.0888855457305908
+        ],
+        "disappearance": [
+          1.0989634990692139,
+          1.0888855457305908
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.17445170879364014,
+          0.12195539474487305
+        ],
+        "disappearance": [
+          0.020082667469978333,
+          -0.0647650957107544
+        ],
+        "parsed_old": "a photo of necktie"
+      }
+    },
+    {
+      "family": "2920027764_1cdced3057_o",
+      "add_id": 1737,
+      "replace_id": 1824,
+      "add": {
+        "presence": [
+          1.0989634990692139,
+          1.0888855457305908
+        ],
+        "disappearance": [
+          1.0989634990692139,
+          1.0888855457305908
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.17445170879364014,
+          0.12195539474487305
+        ],
+        "disappearance": [
+          0.04430544376373291,
+          -0.05078531801700592
+        ],
+        "parsed_old": "a photo of long piece of fabric worn around neck"
+      }
+    },
+    {
+      "family": "2399231874_78481a8e05_o",
+      "add_id": 1250,
+      "replace_id": 67,
+      "add": {
+        "presence": [
+          1.1567277908325195,
+          1.1106443405151367
+        ],
+        "disappearance": [
+          1.1567277908325195,
+          1.1106443405151367
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.23644639551639557,
+          0.25171947479248047
+        ],
+        "disappearance": [
+          0.015564769506454468,
+          0.053605735301971436
+        ],
+        "parsed_old": "a photo of crib"
+      }
+    },
+    {
+      "family": "2399231874_78481a8e05_o",
+      "add_id": 1250,
+      "replace_id": 519,
+      "add": {
+        "presence": [
+          1.1567277908325195,
+          1.1198309659957886
+        ],
+        "disappearance": [
+          1.1567277908325195,
+          1.1198309659957886
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.23644639551639557,
+          0.23253604769706726
+        ],
+        "disappearance": [
+          0.0829373449087143,
+          0.08098326623439789
+        ],
+        "parsed_old": "a photo of drawer"
+      }
+    },
+    {
+      "family": "2399231874_78481a8e05_o",
+      "add_id": 1250,
+      "replace_id": 1164,
+      "add": {
+        "presence": [
+          1.1567277908325195,
+          1.1198309659957886
+        ],
+        "disappearance": [
+          1.1567277908325195,
+          1.1198309659957886
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.23644639551639557,
+          0.23253604769706726
+        ],
+        "disappearance": [
+          0.07242555916309357,
+          0.07753181457519531
+        ],
+        "parsed_old": "a photo of box shaped storage compartment"
+      }
+    },
+    {
+      "family": "2399231874_78481a8e05_o",
+      "add_id": 1250,
+      "replace_id": 1467,
+      "add": {
+        "presence": [
+          1.1567277908325195,
+          1.1106443405151367
+        ],
+        "disappearance": [
+          1.1567277908325195,
+          1.1106443405151367
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.23644639551639557,
+          0.25171947479248047
+        ],
+        "disappearance": [
+          -0.007337749004364014,
+          0.01891466975212097
+        ],
+        "parsed_old": "a photo of small enclosed sleeping place for baby"
+      }
+    },
+    {
+      "family": "14396604522_d4e24271d3_o",
+      "add_id": 84,
+      "replace_id": 481,
+      "add": {
+        "presence": [
+          1.0671064853668213,
+          0.9973223209381104
+        ],
+        "disappearance": [
+          1.0671064853668213,
+          0.9973223209381104
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.22538450360298157,
+          0.23342806100845337
+        ],
+        "disappearance": [
+          0.021187439560890198,
+          0.06925469636917114
+        ],
+        "parsed_old": "a photo of cylindrical kitchen tool designed to flatten and shape substances by rolling it out on flat surface"
+      }
+    },
+    {
+      "family": "14396604522_d4e24271d3_o",
+      "add_id": 84,
+      "replace_id": 741,
+      "add": {
+        "presence": [
+          1.0671064853668213,
+          0.9973223209381104
+        ],
+        "disappearance": [
+          1.0671064853668213,
+          0.9973223209381104
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.22538450360298157,
+          0.23342806100845337
+        ],
+        "disappearance": [
+          -0.0036109983921051025,
+          0.04737144708633423
+        ],
+        "parsed_old": "a photo of rolling pin"
+      }
+    },
+    {
+      "family": "14396604522_d4e24271d3_o",
+      "add_id": 84,
+      "replace_id": 782,
+      "add": {
+        "presence": [
+          1.0671064853668213,
+          1.0777733325958252
+        ],
+        "disappearance": [
+          1.0671064853668213,
+          1.0777733325958252
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.22538450360298157,
+          0.21758943796157837
+        ],
+        "disappearance": [
+          -0.004403784871101379,
+          -0.013581633567810059
+        ],
+        "parsed_old": "a photo of dough"
+      }
+    },
+    {
+      "family": "14396604522_d4e24271d3_o",
+      "add_id": 84,
+      "replace_id": 961,
+      "add": {
+        "presence": [
+          1.0671064853668213,
+          1.0777733325958252
+        ],
+        "disappearance": [
+          1.0671064853668213,
+          1.0777733325958252
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.22538450360298157,
+          0.21758943796157837
+        ],
+        "disappearance": [
+          0.07540497183799744,
+          0.06732764840126038
+        ],
+        "parsed_old": "a photo of soft"
+      }
+    },
+    {
+      "family": "1429766138_c12e7c8e93_o",
+      "add_id": 687,
+      "replace_id": 106,
+      "add": {
+        "presence": [
+          1.1480326652526855,
+          1.1192479133605957
+        ],
+        "disappearance": [
+          1.1480326652526855,
+          1.1192479133605957
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.14972585439682007,
+          0.21835744380950928
+        ],
+        "disappearance": [
+          -0.04736137390136719,
+          0.08493590354919434
+        ],
+        "parsed_old": "a photo of piano"
+      }
+    },
+    {
+      "family": "1429766138_c12e7c8e93_o",
+      "add_id": 687,
+      "replace_id": 194,
+      "add": {
+        "presence": [
+          1.1480326652526855,
+          1.1192479133605957
+        ],
+        "disappearance": [
+          1.1480326652526855,
+          1.1192479133605957
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.14972585439682007,
+          0.21835744380950928
+        ],
+        "disappearance": [
+          -0.06838075816631317,
+          0.01806432008743286
+        ],
+        "parsed_old": "a photo of large musical instrument with keyboard"
+      }
+    },
+    {
+      "family": "1429766138_c12e7c8e93_o",
+      "add_id": 687,
+      "replace_id": 1326,
+      "add": {
+        "presence": [
+          1.1480326652526855,
+          1.1343919038772583
+        ],
+        "disappearance": [
+          1.1480326652526855,
+          1.1343919038772583
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.14972585439682007,
+          0.1661359965801239
+        ],
+        "disappearance": [
+          -0.054536372423172,
+          -0.033428579568862915
+        ],
+        "parsed_old": "a photo of sheet music"
+      }
+    },
+    {
+      "family": "1429766138_c12e7c8e93_o",
+      "add_id": 687,
+      "replace_id": 1510,
+      "add": {
+        "presence": [
+          1.1480326652526855,
+          1.1343919038772583
+        ],
+        "disappearance": [
+          1.1480326652526855,
+          1.1343919038772583
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.14972585439682007,
+          0.1661359965801239
+        ],
+        "disappearance": [
+          -0.040085822343826294,
+          -0.008917540311813354
+        ],
+        "parsed_old": "a photo of printed or written representation of musical notes and instructions used for guiding performances would be absent"
+      }
+    },
+    {
+      "family": "8173482551_e0dfbd7899_o",
+      "add_id": 895,
+      "replace_id": 151,
+      "add": {
+        "presence": [
+          1.110589861869812,
+          0.964431881904602
+        ],
+        "disappearance": [
+          1.110589861869812,
+          0.964431881904602
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.24078980088233948,
+          0.25828614830970764
+        ],
+        "disappearance": [
+          0.04544728994369507,
+          0.10614493489265442
+        ],
+        "parsed_old": "a photo of gun"
+      }
+    },
+    {
+      "family": "8173482551_e0dfbd7899_o",
+      "add_id": 895,
+      "replace_id": 431,
+      "add": {
+        "presence": [
+          1.110589861869812,
+          0.964431881904602
+        ],
+        "disappearance": [
+          1.110589861869812,
+          0.964431881904602
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.24078980088233948,
+          0.25828614830970764
+        ],
+        "disappearance": [
+          0.03952468931674957,
+          0.04605895280838013
+        ],
+        "parsed_old": "a photo of ranged weapon designed to fire projectiles"
+      }
+    },
+    {
+      "family": "8173482551_e0dfbd7899_o",
+      "add_id": 895,
+      "replace_id": 745,
+      "add": {
+        "presence": [
+          1.110589861869812,
+          1.1219266653060913
+        ],
+        "disappearance": [
+          1.110589861869812,
+          1.1219266653060913
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.24078980088233948,
+          0.19567814469337463
+        ],
+        "disappearance": [
+          0.028933435678482056,
+          0.016370728611946106
+        ],
+        "parsed_old": "a photo of knife"
+      }
+    },
+    {
+      "family": "18774225708_3937d9d417_o",
+      "add_id": 180,
+      "replace_id": 750,
+      "add": {
+        "presence": [
+          1.0831345319747925,
+          1.0698721408843994
+        ],
+        "disappearance": [
+          1.0831345319747925,
+          1.0698721408843994
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.2598191201686859,
+          0.26641350984573364
+        ],
+        "disappearance": [
+          0.09585142135620117,
+          0.09209024906158447
+        ],
+        "parsed_old": "a photo of handheld device for communication"
+      }
+    },
+    {
+      "family": "18774225708_3937d9d417_o",
+      "add_id": 180,
+      "replace_id": 1018,
+      "add": {
+        "presence": [
+          1.0831345319747925,
+          0.8985551595687866
+        ],
+        "disappearance": [
+          1.0831345319747925,
+          0.8985551595687866
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.2598191201686859,
+          0.24510672688484192
+        ],
+        "disappearance": [
+          0.018900394439697266,
+          0.08964546024799347
+        ],
+        "parsed_old": "a photo of mouse"
+      }
+    },
+    {
+      "family": "18774225708_3937d9d417_o",
+      "add_id": 180,
+      "replace_id": 1795,
+      "add": {
+        "presence": [
+          1.0831345319747925,
+          1.0698721408843994
+        ],
+        "disappearance": [
+          1.0831345319747925,
+          1.0698721408843994
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.2598191201686859,
+          0.26641350984573364
+        ],
+        "disappearance": [
+          0.060211166739463806,
+          0.062442585825920105
+        ],
+        "parsed_old": "a photo of smartphone"
+      }
+    },
+    {
+      "family": "18774225708_3937d9d417_o",
+      "add_id": 180,
+      "replace_id": 1887,
+      "add": {
+        "presence": [
+          1.0831345319747925,
+          0.8985551595687866
+        ],
+        "disappearance": [
+          1.0831345319747925,
+          0.8985551595687866
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.2598191201686859,
+          0.24510672688484192
+        ],
+        "disappearance": [
+          0.08149045705795288,
+          0.09888051450252533
+        ],
+        "parsed_old": "a photo of handheld input device with glowing scroll mechanism"
+      }
+    },
+    {
+      "family": "1825416129_7974fbccb1_o",
+      "add_id": 709,
+      "replace_id": 206,
+      "add": {
+        "presence": [
+          1.0653557777404785,
+          1.0663416385650635
+        ],
+        "disappearance": [
+          1.0653557777404785,
+          1.0663416385650635
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.10076068341732025,
+          0.13589173555374146
+        ],
+        "disappearance": [
+          -0.10795460641384125,
+          -0.061926379799842834
+        ],
+        "parsed_old": "a photo of bags"
+      }
+    },
+    {
+      "family": "1825416129_7974fbccb1_o",
+      "add_id": 709,
+      "replace_id": 1853,
+      "add": {
+        "presence": [
+          1.0653557777404785,
+          0.9781569242477417
+        ],
+        "disappearance": [
+          1.0653557777404785,
+          0.9781569242477417
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.10076068341732025,
+          0.20854452252388
+        ],
+        "disappearance": [
+          -0.09170860052108765,
+          0.03331172466278076
+        ],
+        "parsed_old": "a photo of laptop"
+      }
+    },
+    {
+      "family": "2213960208_73558aab70_o",
+      "add_id": 318,
+      "replace_id": 565,
+      "add": {
+        "presence": [
+          1.1599915027618408,
+          1.1540945768356323
+        ],
+        "disappearance": [
+          1.1599915027618408,
+          1.1540945768356323
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.20468035340309143,
+          0.22361060976982117
+        ],
+        "disappearance": [
+          0.040998563170433044,
+          0.05268222093582153
+        ],
+        "parsed_old": "a photo of soft"
+      }
+    },
+    {
+      "family": "2213960208_73558aab70_o",
+      "add_id": 318,
+      "replace_id": 1032,
+      "add": {
+        "presence": [
+          1.1599915027618408,
+          1.1531888246536255
+        ],
+        "disappearance": [
+          1.1599915027618408,
+          1.1531888246536255
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.20468035340309143,
+          0.16623185575008392
+        ],
+        "disappearance": [
+          0.038182854652404785,
+          -0.003906950354576111
+        ],
+        "parsed_old": "a photo of landline telephone"
+      }
+    },
+    {
+      "family": "2213960208_73558aab70_o",
+      "add_id": 318,
+      "replace_id": 1134,
+      "add": {
+        "presence": [
+          1.1599915027618408,
+          1.1540945768356323
+        ],
+        "disappearance": [
+          1.1599915027618408,
+          1.1540945768356323
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.20468035340309143,
+          0.22361060976982117
+        ],
+        "disappearance": [
+          0.019359737634658813,
+          0.0329015851020813
+        ],
+        "parsed_old": "a photo of pillow"
+      }
+    },
+    {
+      "family": "7018963371_269427c74b_o",
+      "add_id": 950,
+      "replace_id": 427,
+      "add": {
+        "presence": [
+          1.086518406867981,
+          1.0638856887817383
+        ],
+        "disappearance": [
+          1.086518406867981,
+          1.0638856887817383
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.11307086050510406,
+          0.25197815895080566
+        ],
+        "disappearance": [
+          -0.03994281589984894,
+          0.08895587921142578
+        ],
+        "parsed_old": "a photo of rectangular container with printed text and images"
+      }
+    },
+    {
+      "family": "7018963371_269427c74b_o",
+      "add_id": 950,
+      "replace_id": 705,
+      "add": {
+        "presence": [
+          1.086518406867981,
+          1.0638856887817383
+        ],
+        "disappearance": [
+          1.086518406867981,
+          1.0638856887817383
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.11307086050510406,
+          0.25197815895080566
+        ],
+        "disappearance": [
+          -0.08553756773471832,
+          0.08995744585990906
+        ],
+        "parsed_old": "a photo of packaging box"
+      }
+    },
+    {
+      "family": "7018963371_269427c74b_o",
+      "add_id": 950,
+      "replace_id": 1208,
+      "add": {
+        "presence": [
+          1.086518406867981,
+          1.1026471853256226
+        ],
+        "disappearance": [
+          1.086518406867981,
+          1.1026471853256226
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.11307086050510406,
+          0.17754030227661133
+        ],
+        "disappearance": [
+          -0.042925089597702026,
+          0.003473252058029175
+        ],
+        "parsed_old": "a photo of compact"
+      }
+    },
+    {
+      "family": "7018963371_269427c74b_o",
+      "add_id": 950,
+      "replace_id": 1684,
+      "add": {
+        "presence": [
+          1.086518406867981,
+          1.1026471853256226
+        ],
+        "disappearance": [
+          1.086518406867981,
+          1.1026471853256226
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.11307086050510406,
+          0.17754030227661133
+        ],
+        "disappearance": [
+          -0.14054714143276215,
+          -0.06005503237247467
+        ],
+        "parsed_old": "a photo of coffee maker"
+      }
+    },
+    {
+      "family": "3467338552_58dc427cd4_o",
+      "add_id": 665,
+      "replace_id": 449,
+      "add": {
+        "presence": [
+          1.154911756515503,
+          1.0621966123580933
+        ],
+        "disappearance": [
+          1.154911756515503,
+          1.0621966123580933
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.15521866083145142,
+          0.2464752048254013
+        ],
+        "disappearance": [
+          -0.10330438613891602,
+          0.02569153904914856
+        ],
+        "parsed_old": "a photo of fork"
+      }
+    },
+    {
+      "family": "3467338552_58dc427cd4_o",
+      "add_id": 665,
+      "replace_id": 1025,
+      "add": {
+        "presence": [
+          1.154911756515503,
+          1.0621966123580933
+        ],
+        "disappearance": [
+          1.154911756515503,
+          1.0621966123580933
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.15521866083145142,
+          0.2464752048254013
+        ],
+        "disappearance": [
+          -0.10935714840888977,
+          0.010543778538703918
+        ],
+        "parsed_old": "a photo of utensil with handle and several prongs"
+      }
+    },
+    {
+      "family": "3467338552_58dc427cd4_o",
+      "add_id": 665,
+      "replace_id": 1676,
+      "add": {
+        "presence": [
+          1.154911756515503,
+          1.0405362844467163
+        ],
+        "disappearance": [
+          1.154911756515503,
+          1.0405362844467163
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.15521866083145142,
+          0.2545800507068634
+        ],
+        "disappearance": [
+          -0.1059926450252533,
+          0.02517397701740265
+        ],
+        "parsed_old": "a photo of utensil with handle and round or oval bowl shaped end"
+      }
+    },
+    {
+      "family": "3467338552_58dc427cd4_o",
+      "add_id": 665,
+      "replace_id": 1807,
+      "add": {
+        "presence": [
+          1.154911756515503,
+          1.0405362844467163
+        ],
+        "disappearance": [
+          1.154911756515503,
+          1.0405362844467163
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.15521866083145142,
+          0.2545800507068634
+        ],
+        "disappearance": [
+          -0.09315428137779236,
+          0.07820430397987366
+        ],
+        "parsed_old": "a photo of spoons"
+      }
+    },
+    {
+      "family": "2102457195_0f0093a4f7_o",
+      "add_id": 1562,
+      "replace_id": 517,
+      "add": {
+        "presence": [
+          1.140252709388733,
+          1.105277419090271
+        ],
+        "disappearance": [
+          1.140252709388733,
+          1.105277419090271
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.15642531216144562,
+          0.13323955237865448
+        ],
+        "disappearance": [
+          -0.0037997812032699585,
+          -0.023139551281929016
+        ],
+        "parsed_old": "a photo of fedora"
+      }
+    },
+    {
+      "family": "2102457195_0f0093a4f7_o",
+      "add_id": 1562,
+      "replace_id": 573,
+      "add": {
+        "presence": [
+          1.140252709388733,
+          1.105277419090271
+        ],
+        "disappearance": [
+          1.140252709388733,
+          1.105277419090271
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.15642531216144562,
+          0.13323955237865448
+        ],
+        "disappearance": [
+          0.04432009160518646,
+          0.0185798779129982
+        ],
+        "parsed_old": "a photo of soft brimmed hat with indented crown"
+      }
+    },
+    {
+      "family": "2102457195_0f0093a4f7_o",
+      "add_id": 1562,
+      "replace_id": 1374,
+      "add": {
+        "presence": [
+          1.140252709388733,
+          1.1180118322372437
+        ],
+        "disappearance": [
+          1.140252709388733,
+          1.1180118322372437
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.15642531216144562,
+          0.13020949065685272
+        ],
+        "disappearance": [
+          -0.014527574181556702,
+          -0.03593797981739044
+        ],
+        "parsed_old": "a photo of long piece of fabric worn around neck for warmth or fashion"
+      }
+    },
+    {
+      "family": "2102457195_0f0093a4f7_o",
+      "add_id": 1562,
+      "replace_id": 1881,
+      "add": {
+        "presence": [
+          1.140252709388733,
+          1.1180118322372437
+        ],
+        "disappearance": [
+          1.140252709388733,
+          1.1180118322372437
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.15642531216144562,
+          0.13020949065685272
+        ],
+        "disappearance": [
+          -0.008712604641914368,
+          -0.027422800660133362
+        ],
+        "parsed_old": "a photo of scarf"
+      }
+    },
+    {
+      "family": "17257084598_5746730698_o",
+      "add_id": 551,
+      "replace_id": 839,
+      "add": {
+        "presence": [
+          1.1150673627853394,
+          1.0535225868225098
+        ],
+        "disappearance": [
+          1.1150673627853394,
+          1.0535225868225098
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.16217438876628876,
+          0.15769276022911072
+        ],
+        "disappearance": [
+          -0.007077381014823914,
+          0.05076661705970764
+        ],
+        "parsed_old": "a photo of dog"
+      }
+    },
+    {
+      "family": "17257084598_5746730698_o",
+      "add_id": 551,
+      "replace_id": 1144,
+      "add": {
+        "presence": [
+          1.1150673627853394,
+          1.0803037881851196
+        ],
+        "disappearance": [
+          1.1150673627853394,
+          1.0803037881851196
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.16217438876628876,
+          0.15971019864082336
+        ],
+        "disappearance": [
+          -0.026761218905448914,
+          -0.02219785749912262
+        ],
+        "parsed_old": "a photo of object carried by person"
+      }
+    },
+    {
+      "family": "17257084598_5746730698_o",
+      "add_id": 551,
+      "replace_id": 1188,
+      "add": {
+        "presence": [
+          1.1150673627853394,
+          1.0535225868225098
+        ],
+        "disappearance": [
+          1.1150673627853394,
+          1.0535225868225098
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.16217438876628876,
+          0.15769276022911072
+        ],
+        "disappearance": [
+          0.004752740263938904,
+          0.012671828269958496
+        ],
+        "parsed_old": "a photo of something"
+      }
+    },
+    {
+      "family": "17257084598_5746730698_o",
+      "add_id": 551,
+      "replace_id": 1209,
+      "add": {
+        "presence": [
+          1.1150673627853394,
+          1.0803037881851196
+        ],
+        "disappearance": [
+          1.1150673627853394,
+          1.0803037881851196
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.16217438876628876,
+          0.15971019864082336
+        ],
+        "disappearance": [
+          -0.012452125549316406,
+          0.0024831295013427734
+        ],
+        "parsed_old": "a photo of bag"
+      }
+    },
+    {
+      "family": "3221646257_35822a6e82_o",
+      "add_id": 759,
+      "replace_id": 817,
+      "add": {
+        "presence": [
+          1.0551122426986694,
+          1.112935185432434
+        ],
+        "disappearance": [
+          1.0551122426986694,
+          1.112935185432434
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.22734293341636658,
+          0.2214626520872116
+        ],
+        "disappearance": [
+          0.09270107746124268,
+          0.07648672163486481
+        ],
+        "parsed_old": "a photo of shallow"
+      }
+    },
+    {
+      "family": "3221646257_35822a6e82_o",
+      "add_id": 759,
+      "replace_id": 1537,
+      "add": {
+        "presence": [
+          1.0551122426986694,
+          0.9568191170692444
+        ],
+        "disappearance": [
+          1.0551122426986694,
+          0.9568191170692444
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.22734293341636658,
+          0.26326102018356323
+        ],
+        "disappearance": [
+          -0.002061203122138977,
+          0.05130821466445923
+        ],
+        "parsed_old": "a photo of metallic vessel with tall"
+      }
+    },
+    {
+      "family": "3221646257_35822a6e82_o",
+      "add_id": 759,
+      "replace_id": 1873,
+      "add": {
+        "presence": [
+          1.0551122426986694,
+          1.112935185432434
+        ],
+        "disappearance": [
+          1.0551122426986694,
+          1.112935185432434
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.22734293341636658,
+          0.2214626520872116
+        ],
+        "disappearance": [
+          0.046773284673690796,
+          0.01201145350933075
+        ],
+        "parsed_old": "a photo of metalic bowl"
+      }
+    },
+    {
+      "family": "3221956035_6668d5848f_o",
+      "add_id": 801,
+      "replace_id": 808,
+      "add": {
+        "presence": [
+          1.1694902181625366,
+          1.1697553396224976
+        ],
+        "disappearance": [
+          1.1694902181625366,
+          1.1697553396224976
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.1706707626581192,
+          0.20790791511535645
+        ],
+        "disappearance": [
+          0.011121809482574463,
+          0.03874596953392029
+        ],
+        "parsed_old": "a photo of device with screen"
+      }
+    },
+    {
+      "family": "3221956035_6668d5848f_o",
+      "add_id": 801,
+      "replace_id": 975,
+      "add": {
+        "presence": [
+          1.1694902181625366,
+          1.1733628511428833
+        ],
+        "disappearance": [
+          1.1694902181625366,
+          1.1733628511428833
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.1706707626581192,
+          0.18397805094718933
+        ],
+        "disappearance": [
+          -0.004661500453948975,
+          0.01666557788848877
+        ],
+        "parsed_old": "a photo of reflective surface"
+      }
+    },
+    {
+      "family": "3221956035_6668d5848f_o",
+      "add_id": 801,
+      "replace_id": 1263,
+      "add": {
+        "presence": [
+          1.1694902181625366,
+          1.1697553396224976
+        ],
+        "disappearance": [
+          1.1694902181625366,
+          1.1697553396224976
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.1706707626581192,
+          0.20790791511535645
+        ],
+        "disappearance": [
+          -0.018431559205055237,
+          0.016325294971466064
+        ],
+        "parsed_old": "a photo of tv"
+      }
+    },
+    {
+      "family": "3221956035_6668d5848f_o",
+      "add_id": 801,
+      "replace_id": 1761,
+      "add": {
+        "presence": [
+          1.1694902181625366,
+          1.1733628511428833
+        ],
+        "disappearance": [
+          1.1694902181625366,
+          1.1733628511428833
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.1706707626581192,
+          0.18397805094718933
+        ],
+        "disappearance": [
+          0.0034508854150772095,
+          0.02891877293586731
+        ],
+        "parsed_old": "a photo of mirror"
+      }
+    },
+    {
+      "family": "6832468225_4f00449d26_o",
+      "add_id": 904,
+      "replace_id": 1747,
+      "add": {
+        "presence": [
+          1.2427418231964111,
+          1.2361613512039185
+        ],
+        "disappearance": [
+          1.2427418231964111,
+          1.2361613512039185
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.27912360429763794,
+          0.29574882984161377
+        ],
+        "disappearance": [
+          0.005358964204788208,
+          0.059722498059272766
+        ],
+        "parsed_old": "a photo of blue dice"
+      }
+    },
+    {
+      "family": "8163424934_c31190ca1a_o",
+      "add_id": 936,
+      "replace_id": 1329,
+      "add": {
+        "presence": [
+          1.1121447086334229,
+          1.0754401683807373
+        ],
+        "disappearance": [
+          1.1121447086334229,
+          1.0754401683807373
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.2055809497833252,
+          0.2318892776966095
+        ],
+        "disappearance": [
+          -0.020542234182357788,
+          0.038866639137268066
+        ],
+        "parsed_old": "a photo of grapes"
+      }
+    },
+    {
+      "family": "8163424934_c31190ca1a_o",
+      "add_id": 936,
+      "replace_id": 1719,
+      "add": {
+        "presence": [
+          1.1121447086334229,
+          1.0733106136322021
+        ],
+        "disappearance": [
+          1.1121447086334229,
+          1.0733106136322021
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.2055809497833252,
+          0.21839874982833862
+        ],
+        "disappearance": [
+          -0.02079029381275177,
+          0.033995792269706726
+        ],
+        "parsed_old": "a photo of wine"
+      }
+    },
+    {
+      "family": "8163424934_c31190ca1a_o",
+      "add_id": 936,
+      "replace_id": 1834,
+      "add": {
+        "presence": [
+          1.1121447086334229,
+          1.0754401683807373
+        ],
+        "disappearance": [
+          1.1121447086334229,
+          1.0754401683807373
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.2055809497833252,
+          0.2318892776966095
+        ],
+        "disappearance": [
+          0.04820665717124939,
+          0.06881919503211975
+        ],
+        "parsed_old": "a photo of small"
+      }
+    },
+    {
+      "family": "8163424934_c31190ca1a_o",
+      "add_id": 936,
+      "replace_id": 1880,
+      "add": {
+        "presence": [
+          1.1121447086334229,
+          1.0733106136322021
+        ],
+        "disappearance": [
+          1.1121447086334229,
+          1.0733106136322021
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.2055809497833252,
+          0.21839874982833862
+        ],
+        "disappearance": [
+          -0.052018195390701294,
+          -0.007450997829437256
+        ],
+        "parsed_old": "a photo of beverage made by fermenting juice of grapes"
+      }
+    },
+    {
+      "family": "8113981728_48f9cf284b_o",
+      "add_id": 1631,
+      "replace_id": 1056,
+      "add": {
+        "presence": [
+          1.1266497373580933,
+          1.1263303756713867
+        ],
+        "disappearance": [
+          1.1266497373580933,
+          1.1263303756713867
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.1475832313299179,
+          0.1763407438993454
+        ],
+        "disappearance": [
+          -0.05366368591785431,
+          0.00285126268863678
+        ],
+        "parsed_old": "a photo of microphone"
+      }
+    },
+    {
+      "family": "8113981728_48f9cf284b_o",
+      "add_id": 1631,
+      "replace_id": 1381,
+      "add": {
+        "presence": [
+          1.1266497373580933,
+          1.1263303756713867
+        ],
+        "disappearance": [
+          1.1266497373580933,
+          1.1263303756713867
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.1475832313299179,
+          0.1763407438993454
+        ],
+        "disappearance": [
+          -0.05794607102870941,
+          -0.027300193905830383
+        ],
+        "parsed_old": "a photo of handheld device designed to capture sound and convert it into electrical signal for amplification or recording purposes"
+      }
+    },
+    {
+      "family": "8113981728_48f9cf284b_o",
+      "add_id": 1631,
+      "replace_id": 1568,
+      "add": {
+        "presence": [
+          1.1266497373580933,
+          0.8950977325439453
+        ],
+        "disappearance": [
+          1.1266497373580933,
+          0.8950977325439453
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.1475832313299179,
+          0.2664836645126343
+        ],
+        "disappearance": [
+          -0.12182904779911041,
+          0.12285514175891876
+        ],
+        "parsed_old": "a photo of electric piano"
+      }
+    },
+    {
+      "family": "6832468225_4f00449d26_o",
+      "add_id": 1621,
+      "replace_id": 1469,
+      "add": {
+        "presence": [
+          1.2136218547821045,
+          1.2510714530944824
+        ],
+        "disappearance": [
+          1.2136218547821045,
+          1.2510714530944824
+        ],
+        "parsed_old": null
+      },
+      "replace": {
+        "presence": [
+          0.248612642288208,
+          0.2847510576248169
+        ],
+        "disappearance": [
+          -0.017145991325378418,
+          0.03404325246810913
+        ],
+        "parsed_old": "a photo of red dice"
+      }
+    }
+  ]
+}

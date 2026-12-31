@@ -1,0 +1,38 @@
+{
+  "reference_off_template": "The image is a CANDIDATE retrieved from an existing gallery.\nUser modification: {instruction}\nJudge whether the candidate satisfies the user's change. Unspecified background, pose and lighting may vary. Do not require an attribute that the user wants changed to remain unchanged.\nDoes the candidate satisfy the modified retrieval request? Answer Yes or No only.",
+  "reference_on_template": "The first image is the REFERENCE. The second image is a CANDIDATE retrieved from an existing gallery.\nUser modification: {instruction}\nJudge whether the candidate satisfies the user's change while retaining the essential reference subject/context. Compare both images. Unspecified background, pose and lighting may vary. Do not require an attribute that the user wants changed to remain unchanged.\nDoes the candidate satisfy the modified retrieval request? Answer Yes or No only.",
+  "full_input_config_sha256": "3c454095c9448d7dfa38b0d192cb67493118cdf8d7e7f415682984886155bda0",
+  "model": {
+    "path": "./experiments\\cir_pilot\\weights\\Qwen3-VL-2B-Instruct",
+    "config.json_sha256": "bec4b3d446efa05807365c9e1cec03ac590836879d02f3a6da879971154bdd3b",
+    "download_manifest.json_sha256": "c6a1d03b84b5dbd52f83b3353be072ebb463ab738cbaf25d9ee56020591d43f0",
+    "weights": [
+      {
+        "name": "model.safetensors",
+        "bytes": 4255140312,
+        "mtime_ns": 1794940397558927100
+      }
+    ]
+  },
+  "prompt_change": "Use singular candidate role and remove retaining reference subject/context and comparing both images. Other scoring instructions unchanged.",
+  "model_inputs": [
+    "candidate RGB pixels",
+    "original instruction inserted in fixed template"
+  ],
+  "preprocessing": "single-image grid, direct PIL convert RGB, min 4096 max 200704 pixels",
+  "transformers": "4.57.3",
+  "torch": "2.6.0+cu124",
+  "cuda": "12.4",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "dtype": "bfloat16",
+  "attention": "sdpa",
+  "batch": 1,
+  "seed": 20261118,
+  "choice_tokens": [
+    9454,
+    2753
+  ],
+  "score": "next-token Yes logit minus No logit",
+  "cache_identity": "configuration file SHA256, rendered prompt, candidate image byte SHA256",
+  "manifest_sha256": "f6cf0fd9627c3ebd3cb43bb1515ba9c75d37ffece32e606b61043d64bfae7870"
+}

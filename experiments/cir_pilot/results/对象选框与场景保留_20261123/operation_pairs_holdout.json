@@ -1,0 +1,1849 @@
+{
+  "status": "Exploratory slice after scoring. Match exact reference and parsed new-object phrase, different official targets, both targets already in both original top tens. Repeated images and instructions are permitted; counts describe query pairs.",
+  "n_pairs": 79,
+  "n_references": 22,
+  "n_families": 22,
+  "n_image_triplets": 44,
+  "methods": {
+    "pixel": {
+      "both_strictly_correct": 26,
+      "only_add_correct": 24,
+      "only_replace_correct": 21,
+      "neither_correct": 8,
+      "any_tie": 0
+    },
+    "noun": {
+      "both_strictly_correct": 28,
+      "only_add_correct": 26,
+      "only_replace_correct": 19,
+      "neither_correct": 6,
+      "any_tie": 0
+    },
+    "outside": {
+      "both_strictly_correct": 21,
+      "only_add_correct": 31,
+      "only_replace_correct": 21,
+      "neither_correct": 6,
+      "any_tie": 0
+    }
+  },
+  "pairs": [
+    {
+      "reference": "2462285958_f2e4222296_o.jpg",
+      "family": "2462285958_f2e4222296_o",
+      "new_prompt": "a photo of trash can",
+      "add_id": 858,
+      "replace_id": 3,
+      "target_add": "2462285958_f2e4222296_o_edit_6.jpg",
+      "target_replace": "2462285958_f2e4222296_o_edit_5.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          -0.21625098726704195,
+          -0.6642843747676614
+        ],
+        "noun": [
+          0.2585310835714614,
+          -0.2953482535327039
+        ],
+        "outside": [
+          0.3012407917852675,
+          -0.2864470150912366
+        ]
+      }
+    },
+    {
+      "reference": "2462285958_f2e4222296_o.jpg",
+      "family": "2462285958_f2e4222296_o",
+      "new_prompt": "a photo of trash can",
+      "add_id": 858,
+      "replace_id": 1312,
+      "target_add": "2462285958_f2e4222296_o_edit_6.jpg",
+      "target_replace": "2462285958_f2e4222296_o_edit_4.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          0.4936848707625092,
+          -0.2004207356579779
+        ],
+        "noun": [
+          0.9684669416010125,
+          -0.3285860823725528
+        ],
+        "outside": [
+          1.1813833158075555,
+          -0.5415024565790958
+        ]
+      }
+    },
+    {
+      "reference": "2462285958_f2e4222296_o.jpg",
+      "family": "2462285958_f2e4222296_o",
+      "new_prompt": "a photo of trash can",
+      "add_id": 858,
+      "replace_id": 1368,
+      "target_add": "2462285958_f2e4222296_o_edit_6.jpg",
+      "target_replace": "2462285958_f2e4222296_o_edit_5.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          -0.21625098726704195,
+          -0.048073978247664684
+        ],
+        "noun": [
+          0.2585310835714614,
+          0.11970506366242084
+        ],
+        "outside": [
+          0.3012407917852675,
+          0.12860630210388813
+        ]
+      }
+    },
+    {
+      "reference": "2462285958_f2e4222296_o.jpg",
+      "family": "2462285958_f2e4222296_o",
+      "new_prompt": "a photo of trash can",
+      "add_id": 858,
+      "replace_id": 1475,
+      "target_add": "2462285958_f2e4222296_o_edit_6.jpg",
+      "target_replace": "2462285958_f2e4222296_o_edit_4.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          0.4936848707625092,
+          -0.5997710605209021
+        ],
+        "noun": [
+          0.9684669416010125,
+          -0.8477361887296055
+        ],
+        "outside": [
+          1.1813833158075555,
+          -1.0606525629361485
+        ]
+      }
+    },
+    {
+      "reference": "7731291642_414e0eaa78_o.jpg",
+      "family": "7731291642_414e0eaa78_o",
+      "new_prompt": "a photo of wall",
+      "add_id": 16,
+      "replace_id": 332,
+      "target_add": "7731291642_414e0eaa78_o_edit_6.jpg",
+      "target_replace": "7731291642_414e0eaa78_o_edit_5.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          -1.9209942759800742,
+          0.5375020399277636
+        ],
+        "noun": [
+          -2.192295938384857,
+          0.5285603019695584
+        ],
+        "outside": [
+          -2.1475968655470274,
+          0.43097903461268583
+        ]
+      }
+    },
+    {
+      "reference": "7731291642_414e0eaa78_o.jpg",
+      "family": "7731291642_414e0eaa78_o",
+      "new_prompt": "a photo of wall",
+      "add_id": 16,
+      "replace_id": 458,
+      "target_add": "7731291642_414e0eaa78_o_edit_6.jpg",
+      "target_replace": "7731291642_414e0eaa78_o_edit_4.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          -1.7347524018407063,
+          1.8991481130738608
+        ],
+        "noun": [
+          -1.7347524018407063,
+          1.7658848883486062
+        ],
+        "outside": [
+          -1.5170065016865926,
+          1.7056703688478738
+        ]
+      }
+    },
+    {
+      "reference": "7731291642_414e0eaa78_o.jpg",
+      "family": "7731291642_414e0eaa78_o",
+      "new_prompt": "a photo of wall",
+      "add_id": 16,
+      "replace_id": 1145,
+      "target_add": "7731291642_414e0eaa78_o_edit_6.jpg",
+      "target_replace": "7731291642_414e0eaa78_o_edit_4.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          -1.7347524018407063,
+          1.306291721595761
+        ],
+        "noun": [
+          -1.7347524018407063,
+          1.3289425578667282
+        ],
+        "outside": [
+          -1.5170065016865926,
+          1.2687280383659958
+        ]
+      }
+    },
+    {
+      "reference": "7731291642_414e0eaa78_o.jpg",
+      "family": "7731291642_414e0eaa78_o",
+      "new_prompt": "a photo of wall",
+      "add_id": 16,
+      "replace_id": 1202,
+      "target_add": "7731291642_414e0eaa78_o_edit_6.jpg",
+      "target_replace": "7731291642_414e0eaa78_o_edit_5.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          -1.9209942759800742,
+          2.2883173274388056
+        ],
+        "noun": [
+          -2.192295938384857,
+          2.2339804090730078
+        ],
+        "outside": [
+          -2.1475968655470274,
+          2.2441604055634863
+        ]
+      }
+    },
+    {
+      "reference": "3800981842_20de82d3c4_o.jpg",
+      "family": "3800981842_20de82d3c4_o",
+      "new_prompt": "a photo of rocket",
+      "add_id": 704,
+      "replace_id": 34,
+      "target_add": "3800981842_20de82d3c4_o_edit_6.jpg",
+      "target_replace": "3800981842_20de82d3c4_o_edit_5.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          -0.5366660114615218,
+          0.32255971498294045
+        ],
+        "noun": [
+          0.0083426562964668,
+          0.17749724823697655
+        ],
+        "outside": [
+          -0.21117540915610888,
+          0.39701531368955223
+        ]
+      }
+    },
+    {
+      "reference": "3800981842_20de82d3c4_o.jpg",
+      "family": "3800981842_20de82d3c4_o",
+      "new_prompt": "a photo of rocket",
+      "add_id": 704,
+      "replace_id": 1262,
+      "target_add": "3800981842_20de82d3c4_o_edit_6.jpg",
+      "target_replace": "3800981842_20de82d3c4_o_edit_4.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          2.5170784546327187,
+          -0.9268211872256948
+        ],
+        "noun": [
+          3.1300236336992,
+          -0.5754992943461077
+        ],
+        "outside": [
+          3.0486964337632867,
+          -0.4364435654337542
+        ]
+      }
+    },
+    {
+      "reference": "3800981842_20de82d3c4_o.jpg",
+      "family": "3800981842_20de82d3c4_o",
+      "new_prompt": "a photo of rocket",
+      "add_id": 704,
+      "replace_id": 1726,
+      "target_add": "3800981842_20de82d3c4_o_edit_6.jpg",
+      "target_replace": "3800981842_20de82d3c4_o_edit_5.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          -0.5366660114615218,
+          0.8693260086898258
+        ],
+        "noun": [
+          0.0083426562964668,
+          0.6419962491867386
+        ],
+        "outside": [
+          -0.21117540915610888,
+          0.6862504329559647
+        ]
+      }
+    },
+    {
+      "reference": "3175380_d0a684dfa1_o.jpg",
+      "family": "3175380_d0a684dfa1_o",
+      "new_prompt": "a photo of bicycle",
+      "add_id": 683,
+      "replace_id": 36,
+      "target_add": "3175380_d0a684dfa1_o_edit_6.jpg",
+      "target_replace": "3175380_d0a684dfa1_o_edit_4.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          1.135943712801784,
+          -1.5082037437929774
+        ],
+        "noun": [
+          0.9739916169586724,
+          -1.7559176928514741
+        ],
+        "outside": [
+          0.9888951623383111,
+          -1.9248864895815156
+        ]
+      }
+    },
+    {
+      "reference": "3175380_d0a684dfa1_o.jpg",
+      "family": "3175380_d0a684dfa1_o",
+      "new_prompt": "a photo of bicycle",
+      "add_id": 683,
+      "replace_id": 691,
+      "target_add": "3175380_d0a684dfa1_o_edit_6.jpg",
+      "target_replace": "3175380_d0a684dfa1_o_edit_4.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          1.135943712801784,
+          -0.7235671650300404
+        ],
+        "noun": [
+          0.9739916169586724,
+          -0.9598730454831559
+        ],
+        "outside": [
+          0.9888951623383111,
+          -0.9968133817105729
+        ]
+      }
+    },
+    {
+      "reference": "3175380_d0a684dfa1_o.jpg",
+      "family": "3175380_d0a684dfa1_o",
+      "new_prompt": "a photo of bicycle",
+      "add_id": 683,
+      "replace_id": 1003,
+      "target_add": "3175380_d0a684dfa1_o_edit_6.jpg",
+      "target_replace": "3175380_d0a684dfa1_o_edit_5.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          -0.03385600998349947,
+          -0.2985721145883544
+        ],
+        "noun": [
+          -0.224319156434019,
+          -0.19707800143342924
+        ],
+        "outside": [
+          -0.24540954473205367,
+          -0.17598761313539457
+        ]
+      }
+    },
+    {
+      "reference": "3175380_d0a684dfa1_o.jpg",
+      "family": "3175380_d0a684dfa1_o",
+      "new_prompt": "a photo of bicycle",
+      "add_id": 683,
+      "replace_id": 1753,
+      "target_add": "3175380_d0a684dfa1_o_edit_6.jpg",
+      "target_replace": "3175380_d0a684dfa1_o_edit_5.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          -0.03385600998349947,
+          -0.1160230974691312
+        ],
+        "noun": [
+          -0.224319156434019,
+          -0.04577400297531398
+        ],
+        "outside": [
+          -0.24540954473205367,
+          -0.02468361467727931
+        ]
+      }
+    },
+    {
+      "reference": "7222841158_f12d8e39e9_o.jpg",
+      "family": "7222841158_f12d8e39e9_o",
+      "new_prompt": "a photo of dragon",
+      "add_id": 218,
+      "replace_id": 63,
+      "target_add": "7222841158_f12d8e39e9_o_edit_6.jpg",
+      "target_replace": "7222841158_f12d8e39e9_o_edit_5.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          -0.8863006583887465,
+          -0.6448405800890411
+        ],
+        "noun": [
+          -0.48665622510466733,
+          -0.915927908633269
+        ],
+        "outside": [
+          -0.6131916407540814,
+          -0.7893924929838549
+        ]
+      }
+    },
+    {
+      "reference": "7222841158_f12d8e39e9_o.jpg",
+      "family": "7222841158_f12d8e39e9_o",
+      "new_prompt": "a photo of dragon",
+      "add_id": 218,
+      "replace_id": 526,
+      "target_add": "7222841158_f12d8e39e9_o_edit_6.jpg",
+      "target_replace": "7222841158_f12d8e39e9_o_edit_5.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          -0.8863006583887465,
+          0.4274373305507462
+        ],
+        "noun": [
+          -0.48665622510466733,
+          0.32576624902868545
+        ],
+        "outside": [
+          -0.6131916407540814,
+          0.4523016646780995
+        ]
+      }
+    },
+    {
+      "reference": "7222841158_f12d8e39e9_o.jpg",
+      "family": "7222841158_f12d8e39e9_o",
+      "new_prompt": "a photo of dragon",
+      "add_id": 218,
+      "replace_id": 763,
+      "target_add": "7222841158_f12d8e39e9_o_edit_6.jpg",
+      "target_replace": "7222841158_f12d8e39e9_o_edit_4.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          0.15503246047786945,
+          -0.6431774572027775
+        ],
+        "noun": [
+          0.5546768937619486,
+          -0.9283170748705132
+        ],
+        "outside": [
+          0.5017446313412943,
+          -0.8101470519060356
+        ]
+      }
+    },
+    {
+      "reference": "7222841158_f12d8e39e9_o.jpg",
+      "family": "7222841158_f12d8e39e9_o",
+      "new_prompt": "a photo of dragon",
+      "add_id": 218,
+      "replace_id": 1211,
+      "target_add": "7222841158_f12d8e39e9_o_edit_6.jpg",
+      "target_replace": "7222841158_f12d8e39e9_o_edit_4.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          0.15503246047786945,
+          -0.28682278623573687
+        ],
+        "noun": [
+          0.5546768937619486,
+          -0.4462345933190015
+        ],
+        "outside": [
+          0.5017446313412943,
+          -0.32806457035452397
+        ]
+      }
+    },
+    {
+      "reference": "2920027764_1cdced3057_o.jpg",
+      "family": "2920027764_1cdced3057_o",
+      "new_prompt": "a photo of butterfly",
+      "add_id": 1737,
+      "replace_id": 66,
+      "target_add": "2920027764_1cdced3057_o_edit_6.jpg",
+      "target_replace": "2920027764_1cdced3057_o_edit_5.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          0.053865436057821015,
+          0.9006538150076882
+        ],
+        "noun": [
+          0.053865436057821015,
+          0.9006538150076882
+        ],
+        "outside": [
+          0.07931328151680539,
+          0.8752059695487038
+        ]
+      }
+    },
+    {
+      "reference": "2920027764_1cdced3057_o.jpg",
+      "family": "2920027764_1cdced3057_o",
+      "new_prompt": "a photo of butterfly",
+      "add_id": 1737,
+      "replace_id": 216,
+      "target_add": "2920027764_1cdced3057_o_edit_6.jpg",
+      "target_replace": "2920027764_1cdced3057_o_edit_5.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          0.053865436057821015,
+          2.0531042036594136
+        ],
+        "noun": [
+          0.053865436057821015,
+          2.0531042036594136
+        ],
+        "outside": [
+          0.07931328151680539,
+          2.027656358200429
+        ]
+      }
+    },
+    {
+      "reference": "2920027764_1cdced3057_o.jpg",
+      "family": "2920027764_1cdced3057_o",
+      "new_prompt": "a photo of butterfly",
+      "add_id": 1737,
+      "replace_id": 755,
+      "target_add": "2920027764_1cdced3057_o_edit_6.jpg",
+      "target_replace": "2920027764_1cdced3057_o_edit_4.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          0.4448167926587958,
+          0.5084426402569235
+        ],
+        "noun": [
+          0.4448167926587958,
+          0.5084426402569235
+        ],
+        "outside": [
+          0.44440170591258,
+          0.5088577270031394
+        ]
+      }
+    },
+    {
+      "reference": "2920027764_1cdced3057_o.jpg",
+      "family": "2920027764_1cdced3057_o",
+      "new_prompt": "a photo of butterfly",
+      "add_id": 1737,
+      "replace_id": 1824,
+      "target_add": "2920027764_1cdced3057_o_edit_6.jpg",
+      "target_replace": "2920027764_1cdced3057_o_edit_4.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          0.4448167926587958,
+          1.840053258891683
+        ],
+        "noun": [
+          0.4448167926587958,
+          1.840053258891683
+        ],
+        "outside": [
+          0.44440170591258,
+          1.8404683456378987
+        ]
+      }
+    },
+    {
+      "reference": "2399231874_78481a8e05_o.jpg",
+      "family": "2399231874_78481a8e05_o",
+      "new_prompt": "a photo of air conditioner",
+      "add_id": 1250,
+      "replace_id": 67,
+      "target_add": "2399231874_78481a8e05_o_edit_6.jpg",
+      "target_replace": "2399231874_78481a8e05_o_edit_4.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          0.9995171076205462,
+          -0.1507392679401378
+        ],
+        "noun": [
+          0.9484303629377013,
+          -0.2308412546297931
+        ],
+        "outside": [
+          1.0702129042127257,
+          -0.33770284596890443
+        ]
+      }
+    },
+    {
+      "reference": "2399231874_78481a8e05_o.jpg",
+      "family": "2399231874_78481a8e05_o",
+      "new_prompt": "a photo of air conditioner",
+      "add_id": 1250,
+      "replace_id": 519,
+      "target_add": "2399231874_78481a8e05_o_edit_6.jpg",
+      "target_replace": "2399231874_78481a8e05_o_edit_5.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          -0.11117454231232315,
+          0.1373292042561709
+        ],
+        "noun": [
+          -0.11117454231232315,
+          0.2689300955502478
+        ],
+        "outside": [
+          -0.09875090778320939,
+          0.24739410292787234
+        ]
+      }
+    },
+    {
+      "reference": "2399231874_78481a8e05_o.jpg",
+      "family": "2399231874_78481a8e05_o",
+      "new_prompt": "a photo of air conditioner",
+      "add_id": 1250,
+      "replace_id": 1164,
+      "target_add": "2399231874_78481a8e05_o_edit_6.jpg",
+      "target_replace": "2399231874_78481a8e05_o_edit_5.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          -0.11117454231232315,
+          0.590348317553999
+        ],
+        "noun": [
+          -0.11117454231232315,
+          0.590348317553999
+        ],
+        "outside": [
+          -0.09875090778320939,
+          0.5779246830248852
+        ]
+      }
+    },
+    {
+      "reference": "2399231874_78481a8e05_o.jpg",
+      "family": "2399231874_78481a8e05_o",
+      "new_prompt": "a photo of air conditioner",
+      "add_id": 1250,
+      "replace_id": 1467,
+      "target_add": "2399231874_78481a8e05_o_edit_6.jpg",
+      "target_replace": "2399231874_78481a8e05_o_edit_4.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          0.9995171076205462,
+          0.0271596012136901
+        ],
+        "noun": [
+          0.9484303629377013,
+          0.07883115401682206
+        ],
+        "outside": [
+          1.0702129042127257,
+          -0.02803043732228927
+        ]
+      }
+    },
+    {
+      "reference": "14396604522_d4e24271d3_o.jpg",
+      "family": "14396604522_d4e24271d3_o",
+      "new_prompt": "a photo of pizza",
+      "add_id": 84,
+      "replace_id": 481,
+      "target_add": "14396604522_d4e24271d3_o_edit_6.jpg",
+      "target_replace": "14396604522_d4e24271d3_o_edit_4.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          -0.7711624154738415,
+          0.453392948887124
+        ],
+        "noun": [
+          -0.6707571036657427,
+          0.453392948887124
+        ],
+        "outside": [
+          -0.5945997721990679,
+          0.3714804313395166
+        ]
+      }
+    },
+    {
+      "reference": "14396604522_d4e24271d3_o.jpg",
+      "family": "14396604522_d4e24271d3_o",
+      "new_prompt": "a photo of pizza",
+      "add_id": 84,
+      "replace_id": 741,
+      "target_add": "14396604522_d4e24271d3_o_edit_6.jpg",
+      "target_replace": "14396604522_d4e24271d3_o_edit_4.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          -0.7711624154738415,
+          -0.25138227570240623
+        ],
+        "noun": [
+          -0.6707571036657427,
+          -0.25138227570240623
+        ],
+        "outside": [
+          -0.5945997721990679,
+          -0.33329479325001365
+        ]
+      }
+    },
+    {
+      "reference": "14396604522_d4e24271d3_o.jpg",
+      "family": "14396604522_d4e24271d3_o",
+      "new_prompt": "a photo of pizza",
+      "add_id": 84,
+      "replace_id": 782,
+      "target_add": "14396604522_d4e24271d3_o_edit_6.jpg",
+      "target_replace": "14396604522_d4e24271d3_o_edit_5.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          0.027256735631687512,
+          0.4761951571205625
+        ],
+        "noun": [
+          0.032780843837253215,
+          0.4761951571205625
+        ],
+        "outside": [
+          0.0513946591448704,
+          0.4320099955299863
+        ]
+      }
+    },
+    {
+      "reference": "14396604522_d4e24271d3_o.jpg",
+      "family": "14396604522_d4e24271d3_o",
+      "new_prompt": "a photo of pizza",
+      "add_id": 84,
+      "replace_id": 961,
+      "target_add": "14396604522_d4e24271d3_o_edit_6.jpg",
+      "target_replace": "14396604522_d4e24271d3_o_edit_5.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          0.027256735631687512,
+          -0.5800889302955898
+        ],
+        "noun": [
+          0.032780843837253215,
+          -0.5800889302955898
+        ],
+        "outside": [
+          0.0513946591448704,
+          -0.624274091886166
+        ]
+      }
+    },
+    {
+      "reference": "1429766138_c12e7c8e93_o.jpg",
+      "family": "1429766138_c12e7c8e93_o",
+      "new_prompt": "a photo of drum",
+      "add_id": 687,
+      "replace_id": 106,
+      "target_add": "1429766138_c12e7c8e93_o_edit_6.jpg",
+      "target_replace": "1429766138_c12e7c8e93_o_edit_5.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          -0.29090538486967166,
+          1.5832696561519262
+        ],
+        "noun": [
+          -0.3394217482433435,
+          1.6601390520459458
+        ],
+        "outside": [
+          -0.10922038467980588,
+          1.5475573221570298
+        ]
+      }
+    },
+    {
+      "reference": "1429766138_c12e7c8e93_o.jpg",
+      "family": "1429766138_c12e7c8e93_o",
+      "new_prompt": "a photo of drum",
+      "add_id": 687,
+      "replace_id": 194,
+      "target_add": "1429766138_c12e7c8e93_o_edit_6.jpg",
+      "target_replace": "1429766138_c12e7c8e93_o_edit_5.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          -0.29090538486967166,
+          1.3595680440375684
+        ],
+        "noun": [
+          -0.3394217482433435,
+          1.4679807781128154
+        ],
+        "outside": [
+          -0.10922038467980588,
+          1.3553990482238993
+        ]
+      }
+    },
+    {
+      "reference": "1429766138_c12e7c8e93_o.jpg",
+      "family": "1429766138_c12e7c8e93_o",
+      "new_prompt": "a photo of drum",
+      "add_id": 687,
+      "replace_id": 1326,
+      "target_add": "1429766138_c12e7c8e93_o_edit_6.jpg",
+      "target_replace": "1429766138_c12e7c8e93_o_edit_4.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          -1.0783562384524004,
+          1.1917550185367558
+        ],
+        "noun": [
+          -1.2134950702445666,
+          1.02076708235119
+        ],
+        "outside": [
+          -1.2271398847358386,
+          1.034411896842462
+        ]
+      }
+    },
+    {
+      "reference": "1429766138_c12e7c8e93_o.jpg",
+      "family": "1429766138_c12e7c8e93_o",
+      "new_prompt": "a photo of drum",
+      "add_id": 687,
+      "replace_id": 1510,
+      "target_add": "1429766138_c12e7c8e93_o_edit_6.jpg",
+      "target_replace": "1429766138_c12e7c8e93_o_edit_4.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          -1.0783562384524004,
+          1.717524486044364
+        ],
+        "noun": [
+          -1.2134950702445666,
+          1.5391766722862115
+        ],
+        "outside": [
+          -1.2271398847358386,
+          1.5528214867774834
+        ]
+      }
+    },
+    {
+      "reference": "8173482551_e0dfbd7899_o.jpg",
+      "family": "8173482551_e0dfbd7899_o",
+      "new_prompt": "a photo of racket",
+      "add_id": 895,
+      "replace_id": 151,
+      "target_add": "8173482551_e0dfbd7899_o_edit_6.jpg",
+      "target_replace": "8173482551_e0dfbd7899_o_edit_5.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          2.9845127612416342,
+          -1.724041657741949
+        ],
+        "noun": [
+          2.7846528917555227,
+          -1.6095922562125708
+        ],
+        "outside": [
+          3.1992639929060354,
+          -2.0761941048148658
+        ]
+      }
+    },
+    {
+      "reference": "8173482551_e0dfbd7899_o.jpg",
+      "family": "8173482551_e0dfbd7899_o",
+      "new_prompt": "a photo of racket",
+      "add_id": 895,
+      "replace_id": 431,
+      "target_add": "8173482551_e0dfbd7899_o_edit_6.jpg",
+      "target_replace": "8173482551_e0dfbd7899_o_edit_5.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          2.9845127612416342,
+          -1.1642804808939373
+        ],
+        "noun": [
+          2.7846528917555227,
+          -1.18130384694804
+        ],
+        "outside": [
+          3.1992639929060354,
+          -1.6309326769040946
+        ]
+      }
+    },
+    {
+      "reference": "8173482551_e0dfbd7899_o.jpg",
+      "family": "8173482551_e0dfbd7899_o",
+      "new_prompt": "a photo of racket",
+      "add_id": 895,
+      "replace_id": 745,
+      "target_add": "8173482551_e0dfbd7899_o_edit_6.jpg",
+      "target_replace": "8173482551_e0dfbd7899_o_edit_4.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          4.598350351476142,
+          -2.544639536929746
+        ],
+        "noun": [
+          4.778760267828756,
+          -2.626314273007618
+        ],
+        "outside": [
+          4.762211157416158,
+          -2.379490008481251
+        ]
+      }
+    },
+    {
+      "reference": "18774225708_3937d9d417_o.jpg",
+      "family": "18774225708_3937d9d417_o",
+      "new_prompt": "a photo of sunglass",
+      "add_id": 180,
+      "replace_id": 750,
+      "target_add": "18774225708_3937d9d417_o_edit_6.jpg",
+      "target_replace": "18774225708_3937d9d417_o_edit_5.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          0.35409218718434143,
+          0.8589256624691368
+        ],
+        "noun": [
+          0.7656755049974189,
+          0.4478569896740128
+        ],
+        "outside": [
+          0.8389105399400458,
+          0.3746219547313858
+        ]
+      }
+    },
+    {
+      "reference": "18774225708_3937d9d417_o.jpg",
+      "family": "18774225708_3937d9d417_o",
+      "new_prompt": "a photo of sunglass",
+      "add_id": 180,
+      "replace_id": 1018,
+      "target_add": "18774225708_3937d9d417_o_edit_6.jpg",
+      "target_replace": "18774225708_3937d9d417_o_edit_4.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          3.27451417865604,
+          -1.7889593090216895
+        ],
+        "noun": [
+          3.4409816035601866,
+          -1.9458001848660842
+        ],
+        "outside": [
+          3.688832021651007,
+          -2.1796369549237626
+        ]
+      }
+    },
+    {
+      "reference": "18774225708_3937d9d417_o.jpg",
+      "family": "18774225708_3937d9d417_o",
+      "new_prompt": "a photo of sunglass",
+      "add_id": 180,
+      "replace_id": 1795,
+      "target_add": "18774225708_3937d9d417_o_edit_6.jpg",
+      "target_replace": "18774225708_3937d9d417_o_edit_5.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          0.35409218718434143,
+          0.06388709925922598
+        ],
+        "noun": [
+          0.7656755049974189,
+          -0.24607675610841984
+        ],
+        "outside": [
+          0.8389105399400458,
+          -0.3193117910510468
+        ]
+      }
+    },
+    {
+      "reference": "18774225708_3937d9d417_o.jpg",
+      "family": "18774225708_3937d9d417_o",
+      "new_prompt": "a photo of sunglass",
+      "add_id": 180,
+      "replace_id": 1887,
+      "target_add": "18774225708_3937d9d417_o_edit_6.jpg",
+      "target_replace": "18774225708_3937d9d417_o_edit_4.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          3.27451417865604,
+          0.3072374700337299
+        ],
+        "noun": [
+          3.4409816035601866,
+          0.08553120242727141
+        ],
+        "outside": [
+          3.688832021651007,
+          -0.1452056492649283
+        ]
+      }
+    },
+    {
+      "reference": "1825416129_7974fbccb1_o.jpg",
+      "family": "1825416129_7974fbccb1_o",
+      "new_prompt": "a photo of household slippers",
+      "add_id": 709,
+      "replace_id": 206,
+      "target_add": "1825416129_7974fbccb1_o_edit_6.jpg",
+      "target_replace": "1825416129_7974fbccb1_o_edit_5.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          -1.0926144876212671,
+          0.717859985466899
+        ],
+        "noun": [
+          -1.0926144876212671,
+          0.717859985466899
+        ],
+        "outside": [
+          -1.0837773837775782,
+          0.70902288162321
+        ]
+      }
+    },
+    {
+      "reference": "1825416129_7974fbccb1_o.jpg",
+      "family": "1825416129_7974fbccb1_o",
+      "new_prompt": "a photo of household slippers",
+      "add_id": 709,
+      "replace_id": 1853,
+      "target_add": "1825416129_7974fbccb1_o_edit_6.jpg",
+      "target_replace": "1825416129_7974fbccb1_o_edit_4.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          -3.0913815516517333,
+          1.3816099066459437
+        ],
+        "noun": [
+          -3.0913815516517333,
+          1.5784308150870558
+        ],
+        "outside": [
+          -3.0885789412543945,
+          1.5576754048926589
+        ]
+      }
+    },
+    {
+      "reference": "2213960208_73558aab70_o.jpg",
+      "family": "2213960208_73558aab70_o",
+      "new_prompt": "a photo of teddy bear",
+      "add_id": 318,
+      "replace_id": 565,
+      "target_add": "2213960208_73558aab70_o_edit_6.jpg",
+      "target_replace": "2213960208_73558aab70_o_edit_4.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          -0.21326891000523496,
+          -0.016398237423772777
+        ],
+        "noun": [
+          -0.046221234956662194,
+          -0.11237803211258957
+        ],
+        "outside": [
+          -0.05351696268645956,
+          -0.1050823043827922
+        ]
+      }
+    },
+    {
+      "reference": "2213960208_73558aab70_o.jpg",
+      "family": "2213960208_73558aab70_o",
+      "new_prompt": "a photo of teddy bear",
+      "add_id": 318,
+      "replace_id": 1032,
+      "target_add": "2213960208_73558aab70_o_edit_6.jpg",
+      "target_replace": "2213960208_73558aab70_o_edit_5.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          -0.33192678060307035,
+          -0.22975997619955102
+        ],
+        "noun": [
+          -0.06683997773698724,
+          -0.4118678772814923
+        ],
+        "outside": [
+          -0.0741945948558227,
+          -0.4045132601626569
+        ]
+      }
+    },
+    {
+      "reference": "2213960208_73558aab70_o.jpg",
+      "family": "2213960208_73558aab70_o",
+      "new_prompt": "a photo of teddy bear",
+      "add_id": 318,
+      "replace_id": 1134,
+      "target_add": "2213960208_73558aab70_o_edit_6.jpg",
+      "target_replace": "2213960208_73558aab70_o_edit_4.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          -0.21326891000523496,
+          0.29589567797946614
+        ],
+        "noun": [
+          -0.046221234956662194,
+          0.18517435885641742
+        ],
+        "outside": [
+          -0.05351696268645956,
+          0.19247008658621478
+        ]
+      }
+    },
+    {
+      "reference": "7018963371_269427c74b_o.jpg",
+      "family": "7018963371_269427c74b_o",
+      "new_prompt": "a photo of magnifying glass",
+      "add_id": 950,
+      "replace_id": 427,
+      "target_add": "7018963371_269427c74b_o_edit_6.jpg",
+      "target_replace": "7018963371_269427c74b_o_edit_4.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          0.667542680842236,
+          -0.5634424743898752
+        ],
+        "noun": [
+          0.422705260441143,
+          -0.36714575299009544
+        ],
+        "outside": [
+          0.4952706968043632,
+          -0.4526265622018264
+        ]
+      }
+    },
+    {
+      "reference": "7018963371_269427c74b_o.jpg",
+      "family": "7018963371_269427c74b_o",
+      "new_prompt": "a photo of magnifying glass",
+      "add_id": 950,
+      "replace_id": 705,
+      "target_add": "7018963371_269427c74b_o_edit_6.jpg",
+      "target_replace": "7018963371_269427c74b_o_edit_4.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          0.667542680842236,
+          -1.4830344394286845
+        ],
+        "noun": [
+          0.422705260441143,
+          -1.8040218040057039
+        ],
+        "outside": [
+          0.4952706968043632,
+          -2.019781558186612
+        ]
+      }
+    },
+    {
+      "reference": "7018963371_269427c74b_o.jpg",
+      "family": "7018963371_269427c74b_o",
+      "new_prompt": "a photo of magnifying glass",
+      "add_id": 950,
+      "replace_id": 1208,
+      "target_add": "7018963371_269427c74b_o_edit_6.jpg",
+      "target_replace": "7018963371_269427c74b_o_edit_5.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          0.837133805564636,
+          -0.6900238852262137
+        ],
+        "noun": [
+          0.6721831164888279,
+          -0.7363368239821158
+        ],
+        "outside": [
+          0.7295822701982395,
+          -0.7937359776915274
+        ]
+      }
+    },
+    {
+      "reference": "7018963371_269427c74b_o.jpg",
+      "family": "7018963371_269427c74b_o",
+      "new_prompt": "a photo of magnifying glass",
+      "add_id": 950,
+      "replace_id": 1684,
+      "target_add": "7018963371_269427c74b_o_edit_6.jpg",
+      "target_replace": "7018963371_269427c74b_o_edit_5.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          0.837133805564636,
+          -0.5529022976628024
+        ],
+        "noun": [
+          0.6721831164888279,
+          -0.509784361264646
+        ],
+        "outside": [
+          0.7295822701982395,
+          -0.5671835149740576
+        ]
+      }
+    },
+    {
+      "reference": "3467338552_58dc427cd4_o.jpg",
+      "family": "3467338552_58dc427cd4_o",
+      "new_prompt": "a photo of lipstick",
+      "add_id": 665,
+      "replace_id": 449,
+      "target_add": "3467338552_58dc427cd4_o_edit_7.jpg",
+      "target_replace": "3467338552_58dc427cd4_o_edit_4.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          -0.005838698437667489,
+          0.8956196683507538
+        ],
+        "noun": [
+          -0.4944223201840918,
+          1.1745902415686782
+        ],
+        "outside": [
+          -0.4403495824903052,
+          1.1099331494742568
+        ]
+      }
+    },
+    {
+      "reference": "3467338552_58dc427cd4_o.jpg",
+      "family": "3467338552_58dc427cd4_o",
+      "new_prompt": "a photo of lipstick",
+      "add_id": 665,
+      "replace_id": 1025,
+      "target_add": "3467338552_58dc427cd4_o_edit_7.jpg",
+      "target_replace": "3467338552_58dc427cd4_o_edit_4.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          -0.005838698437667489,
+          0.6394523293226646
+        ],
+        "noun": [
+          -0.4944223201840918,
+          0.6394523293226646
+        ],
+        "outside": [
+          -0.4403495824903052,
+          0.6077321678846763
+        ]
+      }
+    },
+    {
+      "reference": "3467338552_58dc427cd4_o.jpg",
+      "family": "3467338552_58dc427cd4_o",
+      "new_prompt": "a photo of lipstick",
+      "add_id": 665,
+      "replace_id": 1676,
+      "target_add": "3467338552_58dc427cd4_o_edit_7.jpg",
+      "target_replace": "3467338552_58dc427cd4_o_edit_6.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          0.9570271281364624,
+          -0.13389834685291735
+        ],
+        "noun": [
+          1.1501863767607823,
+          -0.13389834685291735
+        ],
+        "outside": [
+          1.2178052236540928,
+          -0.23129686636890856
+        ]
+      }
+    },
+    {
+      "reference": "3467338552_58dc427cd4_o.jpg",
+      "family": "3467338552_58dc427cd4_o",
+      "new_prompt": "a photo of lipstick",
+      "add_id": 665,
+      "replace_id": 1807,
+      "target_add": "3467338552_58dc427cd4_o_edit_7.jpg",
+      "target_replace": "3467338552_58dc427cd4_o_edit_6.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          0.9570271281364624,
+          0.6579721778411245
+        ],
+        "noun": [
+          1.1501863767607823,
+          0.6579721778411245
+        ],
+        "outside": [
+          1.2178052236540928,
+          0.5605736583251333
+        ]
+      }
+    },
+    {
+      "reference": "2102457195_0f0093a4f7_o.jpg",
+      "family": "2102457195_0f0093a4f7_o",
+      "new_prompt": "a photo of grass decoration",
+      "add_id": 1562,
+      "replace_id": 517,
+      "target_add": "2102457195_0f0093a4f7_o_edit_6.jpg",
+      "target_replace": "2102457195_0f0093a4f7_o_edit_5.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          0.17623818656654056,
+          0.5782556357627762
+        ],
+        "noun": [
+          0.166475081540848,
+          0.6776576479060217
+        ],
+        "outside": [
+          0.1851607800500643,
+          0.6589719493968054
+        ]
+      }
+    },
+    {
+      "reference": "2102457195_0f0093a4f7_o.jpg",
+      "family": "2102457195_0f0093a4f7_o",
+      "new_prompt": "a photo of grass decoration",
+      "add_id": 1562,
+      "replace_id": 573,
+      "target_add": "2102457195_0f0093a4f7_o_edit_6.jpg",
+      "target_replace": "2102457195_0f0093a4f7_o_edit_5.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          0.17623818656654056,
+          1.0834422088535893
+        ],
+        "noun": [
+          0.166475081540848,
+          1.0802132793016077
+        ],
+        "outside": [
+          0.1851607800500643,
+          1.0428549953050257
+        ]
+      }
+    },
+    {
+      "reference": "2102457195_0f0093a4f7_o.jpg",
+      "family": "2102457195_0f0093a4f7_o",
+      "new_prompt": "a photo of grass decoration",
+      "add_id": 1562,
+      "replace_id": 1374,
+      "target_add": "2102457195_0f0093a4f7_o_edit_6.jpg",
+      "target_replace": "2102457195_0f0093a4f7_o_edit_4.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          0.9907452426785834,
+          1.7794695320349159
+        ],
+        "noun": [
+          0.9809821376528909,
+          1.8236932928288758
+        ],
+        "outside": [
+          0.9812672862734964,
+          1.8234081442082704
+        ]
+      }
+    },
+    {
+      "reference": "2102457195_0f0093a4f7_o.jpg",
+      "family": "2102457195_0f0093a4f7_o",
+      "new_prompt": "a photo of grass decoration",
+      "add_id": 1562,
+      "replace_id": 1881,
+      "target_add": "2102457195_0f0093a4f7_o_edit_6.jpg",
+      "target_replace": "2102457195_0f0093a4f7_o_edit_4.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          0.9907452426785834,
+          0.9545812245103558
+        ],
+        "noun": [
+          0.9809821376528909,
+          1.0066292264850558
+        ],
+        "outside": [
+          0.9812672862734964,
+          1.0063440778644503
+        ]
+      }
+    },
+    {
+      "reference": "17257084598_5746730698_o.jpg",
+      "family": "17257084598_5746730698_o",
+      "new_prompt": "a photo of baby",
+      "add_id": 551,
+      "replace_id": 839,
+      "target_add": "17257084598_5746730698_o_edit_6.jpg",
+      "target_replace": "17257084598_5746730698_o_edit_5.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          2.05083193316444,
+          0.44742357702548574
+        ],
+        "noun": [
+          2.0526915873158376,
+          0.38616179033984377
+        ],
+        "outside": [
+          2.1871583546269338,
+          0.3409627537416382
+        ]
+      }
+    },
+    {
+      "reference": "17257084598_5746730698_o.jpg",
+      "family": "17257084598_5746730698_o",
+      "new_prompt": "a photo of baby",
+      "add_id": 551,
+      "replace_id": 1144,
+      "target_add": "17257084598_5746730698_o_edit_6.jpg",
+      "target_replace": "17257084598_5746730698_o_edit_4.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          0.808316318546141,
+          0.8308109806780095
+        ],
+        "noun": [
+          0.33910766132165104,
+          0.9280528268624342
+        ],
+        "outside": [
+          0.3352647114544025,
+          0.9318957767296827
+        ]
+      }
+    },
+    {
+      "reference": "17257084598_5746730698_o.jpg",
+      "family": "17257084598_5746730698_o",
+      "new_prompt": "a photo of baby",
+      "add_id": 551,
+      "replace_id": 1188,
+      "target_add": "17257084598_5746730698_o_edit_6.jpg",
+      "target_replace": "17257084598_5746730698_o_edit_5.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          2.05083193316444,
+          0.12607170264655831
+        ],
+        "noun": [
+          2.0526915873158376,
+          0.09532204430662183
+        ],
+        "outside": [
+          2.1871583546269338,
+          -0.03914472300447436
+        ]
+      }
+    },
+    {
+      "reference": "17257084598_5746730698_o.jpg",
+      "family": "17257084598_5746730698_o",
+      "new_prompt": "a photo of baby",
+      "add_id": 551,
+      "replace_id": 1209,
+      "target_add": "17257084598_5746730698_o_edit_6.jpg",
+      "target_replace": "17257084598_5746730698_o_edit_4.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          0.808316318546141,
+          1.0222426488032128
+        ],
+        "noun": [
+          0.33910766132165104,
+          1.252891045759282
+        ],
+        "outside": [
+          0.3352647114544025,
+          1.2963523685437057
+        ]
+      }
+    },
+    {
+      "reference": "3221646257_35822a6e82_o.jpg",
+      "family": "3221646257_35822a6e82_o",
+      "new_prompt": "a photo of tripod",
+      "add_id": 759,
+      "replace_id": 817,
+      "target_add": "3221646257_35822a6e82_o_edit_6.jpg",
+      "target_replace": "3221646257_35822a6e82_o_edit_5.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          1.4379431672073855,
+          -0.7290886595932411
+        ],
+        "noun": [
+          1.6236167133537385,
+          -0.7570451828939102
+        ],
+        "outside": [
+          1.555199879476175,
+          -0.9330785605413101
+        ]
+      }
+    },
+    {
+      "reference": "3221646257_35822a6e82_o.jpg",
+      "family": "3221646257_35822a6e82_o",
+      "new_prompt": "a photo of tripod",
+      "add_id": 759,
+      "replace_id": 1537,
+      "target_add": "3221646257_35822a6e82_o_edit_6.jpg",
+      "target_replace": "3221646257_35822a6e82_o_edit_4.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          2.54109182865114,
+          -0.785734105599722
+        ],
+        "noun": [
+          1.69051550792395,
+          -0.10816046529249634
+        ],
+        "outside": [
+          1.8778949873322142,
+          -0.27051398091749634
+        ]
+      }
+    },
+    {
+      "reference": "3221646257_35822a6e82_o.jpg",
+      "family": "3221646257_35822a6e82_o",
+      "new_prompt": "a photo of tripod",
+      "add_id": 759,
+      "replace_id": 1873,
+      "target_add": "3221646257_35822a6e82_o_edit_6.jpg",
+      "target_replace": "3221646257_35822a6e82_o_edit_5.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          1.4379431672073855,
+          -1.0886782210385912
+        ],
+        "noun": [
+          1.6236167133537385,
+          -1.0217681064421975
+        ],
+        "outside": [
+          1.555199879476175,
+          -0.931137098294004
+        ]
+      }
+    },
+    {
+      "reference": "3221956035_6668d5848f_o.jpg",
+      "family": "3221956035_6668d5848f_o",
+      "new_prompt": "a photo of artwork",
+      "add_id": 801,
+      "replace_id": 808,
+      "target_add": "3221956035_6668d5848f_o_edit_6.jpg",
+      "target_replace": "3221956035_6668d5848f_o_edit_5.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          -0.6189378025828587,
+          0.6163745516811208
+        ],
+        "noun": [
+          -0.6505314717171027,
+          0.6163745516811208
+        ],
+        "outside": [
+          -0.6496139178154303,
+          0.6168242091213063
+        ]
+      }
+    },
+    {
+      "reference": "3221956035_6668d5848f_o.jpg",
+      "family": "3221956035_6668d5848f_o",
+      "new_prompt": "a photo of artwork",
+      "add_id": 801,
+      "replace_id": 975,
+      "target_add": "3221956035_6668d5848f_o_edit_6.jpg",
+      "target_replace": "3221956035_6668d5848f_o_edit_4.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          0.8192466572356607,
+          0.4957835494019531
+        ],
+        "noun": [
+          0.8192466572356607,
+          0.4957835494019531
+        ],
+        "outside": [
+          0.8189261034560587,
+          0.4961041031815552
+        ]
+      }
+    },
+    {
+      "reference": "3221956035_6668d5848f_o.jpg",
+      "family": "3221956035_6668d5848f_o",
+      "new_prompt": "a photo of artwork",
+      "add_id": 801,
+      "replace_id": 1263,
+      "target_add": "3221956035_6668d5848f_o_edit_6.jpg",
+      "target_replace": "3221956035_6668d5848f_o_edit_5.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          -0.6189378025828587,
+          0.6633664251088351
+        ],
+        "noun": [
+          -0.6505314717171027,
+          0.6633664251088351
+        ],
+        "outside": [
+          -0.6496139178154303,
+          0.6638160825490207
+        ]
+      }
+    },
+    {
+      "reference": "3221956035_6668d5848f_o.jpg",
+      "family": "3221956035_6668d5848f_o",
+      "new_prompt": "a photo of artwork",
+      "add_id": 801,
+      "replace_id": 1761,
+      "target_add": "3221956035_6668d5848f_o_edit_6.jpg",
+      "target_replace": "3221956035_6668d5848f_o_edit_4.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          0.8192466572356607,
+          1.0208500096979316
+        ],
+        "noun": [
+          0.8192466572356607,
+          1.0208500096979316
+        ],
+        "outside": [
+          0.8189261034560587,
+          1.0211705634775337
+        ]
+      }
+    },
+    {
+      "reference": "6832468225_4f00449d26_o.jpg",
+      "family": "6832468225_4f00449d26_o",
+      "new_prompt": "a photo of pink dice",
+      "add_id": 904,
+      "replace_id": 1747,
+      "target_add": "6832468225_4f00449d26_o_edit_6.jpg",
+      "target_replace": "6832468225_4f00449d26_o_edit_4.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          2.8963723755404125,
+          0.3509436716521961
+        ],
+        "noun": [
+          3.245192286474674,
+          0.297016014929846
+        ],
+        "outside": [
+          3.307016369802921,
+          0.26504742133243386
+        ]
+      }
+    },
+    {
+      "reference": "8163424934_c31190ca1a_o.jpg",
+      "family": "8163424934_c31190ca1a_o",
+      "new_prompt": "a photo of cheese",
+      "add_id": 936,
+      "replace_id": 1329,
+      "target_add": "8163424934_c31190ca1a_o_edit_6.jpg",
+      "target_replace": "8163424934_c31190ca1a_o_edit_5.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          3.903509918158829,
+          0.009514119353635664
+        ],
+        "noun": [
+          4.208302239616742,
+          0.014796258492828507
+        ],
+        "outside": [
+          4.457614402016034,
+          -0.23451590390646349
+        ]
+      }
+    },
+    {
+      "reference": "8163424934_c31190ca1a_o.jpg",
+      "family": "8163424934_c31190ca1a_o",
+      "new_prompt": "a photo of cheese",
+      "add_id": 936,
+      "replace_id": 1719,
+      "target_add": "8163424934_c31190ca1a_o_edit_6.jpg",
+      "target_replace": "8163424934_c31190ca1a_o_edit_4.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          3.927420452262441,
+          -0.36681446833779496
+        ],
+        "noun": [
+          3.752726237639858,
+          -0.7526467410342716
+        ],
+        "outside": [
+          3.98774019943185,
+          -0.9824351636188053
+        ]
+      }
+    },
+    {
+      "reference": "8163424934_c31190ca1a_o.jpg",
+      "family": "8163424934_c31190ca1a_o",
+      "new_prompt": "a photo of cheese",
+      "add_id": 936,
+      "replace_id": 1834,
+      "target_add": "8163424934_c31190ca1a_o_edit_6.jpg",
+      "target_replace": "8163424934_c31190ca1a_o_edit_5.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          3.903509918158829,
+          -0.22315812195824242
+        ],
+        "noun": [
+          4.208302239616742,
+          -0.28389684623355343
+        ],
+        "outside": [
+          4.457614402016034,
+          -0.5332090086328454
+        ]
+      }
+    },
+    {
+      "reference": "8163424934_c31190ca1a_o.jpg",
+      "family": "8163424934_c31190ca1a_o",
+      "new_prompt": "a photo of cheese",
+      "add_id": 936,
+      "replace_id": 1880,
+      "target_add": "8163424934_c31190ca1a_o_edit_6.jpg",
+      "target_replace": "8163424934_c31190ca1a_o_edit_4.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          3.927420452262441,
+          -0.1337413966031048
+        ],
+        "noun": [
+          3.752726237639858,
+          0.024259598047379094
+        ],
+        "outside": [
+          3.98774019943185,
+          -0.13955387374674932
+        ]
+      }
+    },
+    {
+      "reference": "8113981728_48f9cf284b_o.jpg",
+      "family": "8113981728_48f9cf284b_o",
+      "new_prompt": "a photo of pillow",
+      "add_id": 1631,
+      "replace_id": 1056,
+      "target_add": "8113981728_48f9cf284b_o_edit_6.jpg",
+      "target_replace": "8113981728_48f9cf284b_o_edit_4.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          0.8234951673217505,
+          0.00223569853672112
+        ],
+        "noun": [
+          0.8234951673217505,
+          -0.040834240393888166
+        ],
+        "outside": [
+          0.8047391353316993,
+          -0.04082279630209129
+        ]
+      }
+    },
+    {
+      "reference": "8113981728_48f9cf284b_o.jpg",
+      "family": "8113981728_48f9cf284b_o",
+      "new_prompt": "a photo of pillow",
+      "add_id": 1631,
+      "replace_id": 1381,
+      "target_add": "8113981728_48f9cf284b_o_edit_6.jpg",
+      "target_replace": "8113981728_48f9cf284b_o_edit_4.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          0.8234951673217505,
+          0.44231534875718825
+        ],
+        "noun": [
+          0.8234951673217505,
+          0.32503504291791363
+        ],
+        "outside": [
+          0.8047391353316993,
+          0.3250464870097105
+        ]
+      }
+    },
+    {
+      "reference": "8113981728_48f9cf284b_o.jpg",
+      "family": "8113981728_48f9cf284b_o",
+      "new_prompt": "a photo of pillow",
+      "add_id": 1631,
+      "replace_id": 1568,
+      "target_add": "8113981728_48f9cf284b_o_edit_6.jpg",
+      "target_replace": "8113981728_48f9cf284b_o_edit_5.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          3.425959422015687,
+          0.9153524719326896
+        ],
+        "noun": [
+          3.425959422015687,
+          1.2417998258852792
+        ],
+        "outside": [
+          4.018259121799012,
+          0.6293182317995858
+        ]
+      }
+    },
+    {
+      "reference": "6832468225_4f00449d26_o.jpg",
+      "family": "6832468225_4f00449d26_o",
+      "new_prompt": "a photo of green dice",
+      "add_id": 1621,
+      "replace_id": 1469,
+      "target_add": "6832468225_4f00449d26_o_edit_7.jpg",
+      "target_replace": "6832468225_4f00449d26_o_edit_5.jpg",
+      "margins_add_replace": {
+        "pixel": [
+          0.6791075985803525,
+          2.6995191547745407
+        ],
+        "noun": [
+          0.8716642431612387,
+          2.737289099190953
+        ],
+        "outside": [
+          0.9729530386324301,
+          2.647855548356297
+        ]
+      }
+    }
+  ]
+}

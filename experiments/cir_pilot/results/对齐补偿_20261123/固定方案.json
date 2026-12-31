@@ -1,0 +1,13 @@
+{
+  "inputs": "Estimator takes two image tensors of the visible overlap. It has no access to filenames, instructions, targets, shift levels or injected displacement. Only the simulator and diagnostic comparisons know these. Coordinate origin after cropping follows the existing stress protocol identically for both arms.",
+  "algorithm": "Hann-windowed whole-view gray phase correlation. Use the maximum wrapped correlation peak, compute peak-to-sidelobe ratio excluding a 7x7 square, validate small nonzero shift by local integer search around its estimate using capped grayscale absolute difference on identical center support. Reject uncertain proposals. No wrap/padding in difference masks; compensate only on the shared visible region, mapped into candidate coordinates.",
+  "coarse": 128,
+  "maximum_fraction": 0.09,
+  "minimum_psr": 7.0,
+  "cap": 32,
+  "required_absolute_MAE_gain": 2.0,
+  "maximum_accepted_MAE": 12.0,
+  "required_ratio": 0.75,
+  "evaluation": "Complete existing 96 development and previously observed 413 heldout lexical-direction queries, unchanged top ten and old frozen VLM margins. Evaluate 0%, 2%, 5% regardless of sign; paired 10000-family bootstrap over queries. Report accepted candidate occurrences and distinct image pairs; injected offsets are used only for synthetic accuracy diagnostics.",
+  "code_sha256": "bbcac1001fe865d41ecde58d715fd66f55cb5c818bd221782f4af6fa1009cc66"
+}

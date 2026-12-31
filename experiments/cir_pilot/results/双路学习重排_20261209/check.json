@@ -1,0 +1,43 @@
+{
+ "float64_order_differences": 0,
+ "bidirectional5": {
+  "direct": [
+   137,
+   51,
+   9
+  ],
+  "full": [
+   118,
+   60,
+   19
+  ]
+ },
+ "cohorts": {
+  "color": {
+   "n": 334,
+   "hits": [
+    66,
+    93
+   ],
+   "won": 28,
+   "lost": 1
+  },
+  "other": {
+   "n": 60,
+   "hits": [
+    3,
+    5
+   ],
+   "won": 3,
+   "lost": 1
+  }
+ },
+ "models_checked": [
+  "direct",
+  "full",
+  "no_attr",
+  "no_gap",
+  "scores"
+ ],
+ "queries_checked": 394
+}

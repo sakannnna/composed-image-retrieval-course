@@ -1,0 +1,4008 @@
+{
+  "rows": [
+    {
+      "query_id": 1,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\001\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\001\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\001\\b.png"
+      ],
+      "margins": [
+        2.25,
+        0.75
+      ],
+      "yes_logits": [
+        33.25,
+        32.0
+      ],
+      "no_logits": [
+        31.0,
+        31.25
+      ]
+    },
+    {
+      "query_id": 2,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\002\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\002\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\002\\b.png"
+      ],
+      "margins": [
+        -2.0,
+        1.0
+      ],
+      "yes_logits": [
+        30.75,
+        31.25
+      ],
+      "no_logits": [
+        32.75,
+        30.25
+      ]
+    },
+    {
+      "query_id": 3,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\003\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\003\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\003\\b.png"
+      ],
+      "margins": [
+        2.0,
+        0.625
+      ],
+      "yes_logits": [
+        32.75,
+        32.0
+      ],
+      "no_logits": [
+        30.75,
+        31.375
+      ]
+    },
+    {
+      "query_id": 4,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\004\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\004\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\004\\b.png"
+      ],
+      "margins": [
+        0.125,
+        2.125
+      ],
+      "yes_logits": [
+        30.875,
+        32.5
+      ],
+      "no_logits": [
+        30.75,
+        30.375
+      ]
+    },
+    {
+      "query_id": 5,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\005\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\005\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\005\\b.png"
+      ],
+      "margins": [
+        0.25,
+        3.25
+      ],
+      "yes_logits": [
+        31.0,
+        34.0
+      ],
+      "no_logits": [
+        30.75,
+        30.75
+      ]
+    },
+    {
+      "query_id": 6,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\006\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\006\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\006\\b.png"
+      ],
+      "margins": [
+        -0.375,
+        2.625
+      ],
+      "yes_logits": [
+        31.0,
+        33.25
+      ],
+      "no_logits": [
+        31.375,
+        30.625
+      ]
+    },
+    {
+      "query_id": 7,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\007\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\007\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\007\\b.png"
+      ],
+      "margins": [
+        -1.0,
+        3.125
+      ],
+      "yes_logits": [
+        30.125,
+        33.5
+      ],
+      "no_logits": [
+        31.125,
+        30.375
+      ]
+    },
+    {
+      "query_id": 8,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\008\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\008\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\008\\b.png"
+      ],
+      "margins": [
+        2.75,
+        2.625
+      ],
+      "yes_logits": [
+        33.0,
+        32.5
+      ],
+      "no_logits": [
+        30.25,
+        29.875
+      ]
+    },
+    {
+      "query_id": 9,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\009\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\009\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\009\\b.png"
+      ],
+      "margins": [
+        0.125,
+        1.25
+      ],
+      "yes_logits": [
+        30.875,
+        31.125
+      ],
+      "no_logits": [
+        30.75,
+        29.875
+      ]
+    },
+    {
+      "query_id": 10,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\010\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\010\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\010\\b.png"
+      ],
+      "margins": [
+        2.625,
+        4.125
+      ],
+      "yes_logits": [
+        33.0,
+        34.75
+      ],
+      "no_logits": [
+        30.375,
+        30.625
+      ]
+    },
+    {
+      "query_id": 11,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\011\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\011\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\011\\b.png"
+      ],
+      "margins": [
+        0.75,
+        0.125
+      ],
+      "yes_logits": [
+        32.25,
+        32.0
+      ],
+      "no_logits": [
+        31.5,
+        31.875
+      ]
+    },
+    {
+      "query_id": 12,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\012\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\012\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\012\\b.png"
+      ],
+      "margins": [
+        0.875,
+        2.375
+      ],
+      "yes_logits": [
+        30.75,
+        32.5
+      ],
+      "no_logits": [
+        29.875,
+        30.125
+      ]
+    },
+    {
+      "query_id": 13,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\013\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\013\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\013\\b.png"
+      ],
+      "margins": [
+        0.25,
+        1.5
+      ],
+      "yes_logits": [
+        31.875,
+        31.875
+      ],
+      "no_logits": [
+        31.625,
+        30.375
+      ]
+    },
+    {
+      "query_id": 14,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\014\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\014\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\014\\b.png"
+      ],
+      "margins": [
+        2.375,
+        1.375
+      ],
+      "yes_logits": [
+        32.5,
+        31.625
+      ],
+      "no_logits": [
+        30.125,
+        30.25
+      ]
+    },
+    {
+      "query_id": 15,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\015\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\015\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\015\\b.png"
+      ],
+      "margins": [
+        3.25,
+        -0.75
+      ],
+      "yes_logits": [
+        33.5,
+        30.625
+      ],
+      "no_logits": [
+        30.25,
+        31.375
+      ]
+    },
+    {
+      "query_id": 16,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\016\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\016\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\016\\b.png"
+      ],
+      "margins": [
+        1.0,
+        1.25
+      ],
+      "yes_logits": [
+        31.75,
+        31.875
+      ],
+      "no_logits": [
+        30.75,
+        30.625
+      ]
+    },
+    {
+      "query_id": 17,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\017\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\017\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\017\\b.png"
+      ],
+      "margins": [
+        2.5,
+        2.625
+      ],
+      "yes_logits": [
+        33.0,
+        33.0
+      ],
+      "no_logits": [
+        30.5,
+        30.375
+      ]
+    },
+    {
+      "query_id": 18,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\018\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\018\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\018\\b.png"
+      ],
+      "margins": [
+        4.5,
+        2.875
+      ],
+      "yes_logits": [
+        35.0,
+        33.75
+      ],
+      "no_logits": [
+        30.5,
+        30.875
+      ]
+    },
+    {
+      "query_id": 19,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\019\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\019\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\019\\b.png"
+      ],
+      "margins": [
+        2.25,
+        -0.125
+      ],
+      "yes_logits": [
+        32.5,
+        30.875
+      ],
+      "no_logits": [
+        30.25,
+        31.0
+      ]
+    },
+    {
+      "query_id": 20,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\020\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\020\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\020\\b.png"
+      ],
+      "margins": [
+        0.0,
+        -3.625
+      ],
+      "yes_logits": [
+        32.25,
+        31.875
+      ],
+      "no_logits": [
+        32.25,
+        35.5
+      ]
+    },
+    {
+      "query_id": 21,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\021\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\021\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\021\\b.png"
+      ],
+      "margins": [
+        0.875,
+        0.75
+      ],
+      "yes_logits": [
+        31.875,
+        31.875
+      ],
+      "no_logits": [
+        31.0,
+        31.125
+      ]
+    },
+    {
+      "query_id": 22,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\022\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\022\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\022\\b.png"
+      ],
+      "margins": [
+        3.75,
+        2.125
+      ],
+      "yes_logits": [
+        35.25,
+        33.25
+      ],
+      "no_logits": [
+        31.5,
+        31.125
+      ]
+    },
+    {
+      "query_id": 23,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\023\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\023\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\023\\b.png"
+      ],
+      "margins": [
+        1.25,
+        0.375
+      ],
+      "yes_logits": [
+        32.75,
+        31.875
+      ],
+      "no_logits": [
+        31.5,
+        31.5
+      ]
+    },
+    {
+      "query_id": 24,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\024\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\024\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\024\\b.png"
+      ],
+      "margins": [
+        -2.375,
+        -1.375
+      ],
+      "yes_logits": [
+        30.875,
+        30.875
+      ],
+      "no_logits": [
+        33.25,
+        32.25
+      ]
+    },
+    {
+      "query_id": 25,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\025\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\025\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\025\\b.png"
+      ],
+      "margins": [
+        1.5,
+        0.125
+      ],
+      "yes_logits": [
+        31.5,
+        31.125
+      ],
+      "no_logits": [
+        30.0,
+        31.0
+      ]
+    },
+    {
+      "query_id": 26,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\026\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\026\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\026\\b.png"
+      ],
+      "margins": [
+        2.5,
+        2.25
+      ],
+      "yes_logits": [
+        33.5,
+        33.5
+      ],
+      "no_logits": [
+        31.0,
+        31.25
+      ]
+    },
+    {
+      "query_id": 27,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\027\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\027\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\027\\b.png"
+      ],
+      "margins": [
+        -1.0,
+        2.375
+      ],
+      "yes_logits": [
+        30.75,
+        32.5
+      ],
+      "no_logits": [
+        31.75,
+        30.125
+      ]
+    },
+    {
+      "query_id": 28,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\028\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\028\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\028\\b.png"
+      ],
+      "margins": [
+        3.625,
+        3.625
+      ],
+      "yes_logits": [
+        34.25,
+        34.25
+      ],
+      "no_logits": [
+        30.625,
+        30.625
+      ]
+    },
+    {
+      "query_id": 29,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\029\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\029\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\029\\b.png"
+      ],
+      "margins": [
+        4.25,
+        2.625
+      ],
+      "yes_logits": [
+        34.75,
+        33.0
+      ],
+      "no_logits": [
+        30.5,
+        30.375
+      ]
+    },
+    {
+      "query_id": 30,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\030\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\030\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\030\\b.png"
+      ],
+      "margins": [
+        3.375,
+        2.875
+      ],
+      "yes_logits": [
+        35.0,
+        34.25
+      ],
+      "no_logits": [
+        31.625,
+        31.375
+      ]
+    },
+    {
+      "query_id": 31,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\031\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\031\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\031\\b.png"
+      ],
+      "margins": [
+        -0.875,
+        -1.375
+      ],
+      "yes_logits": [
+        30.375,
+        30.5
+      ],
+      "no_logits": [
+        31.25,
+        31.875
+      ]
+    },
+    {
+      "query_id": 32,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\032\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\032\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\032\\b.png"
+      ],
+      "margins": [
+        2.375,
+        3.375
+      ],
+      "yes_logits": [
+        33.0,
+        34.5
+      ],
+      "no_logits": [
+        30.625,
+        31.125
+      ]
+    },
+    {
+      "query_id": 33,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\033\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\033\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\033\\b.png"
+      ],
+      "margins": [
+        0.5,
+        3.375
+      ],
+      "yes_logits": [
+        32.25,
+        35.0
+      ],
+      "no_logits": [
+        31.75,
+        31.625
+      ]
+    },
+    {
+      "query_id": 34,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\034\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\034\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\034\\b.png"
+      ],
+      "margins": [
+        2.625,
+        2.25
+      ],
+      "yes_logits": [
+        33.5,
+        32.75
+      ],
+      "no_logits": [
+        30.875,
+        30.5
+      ]
+    },
+    {
+      "query_id": 35,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\035\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\035\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\035\\b.png"
+      ],
+      "margins": [
+        2.75,
+        -1.0
+      ],
+      "yes_logits": [
+        33.25,
+        31.5
+      ],
+      "no_logits": [
+        30.5,
+        32.5
+      ]
+    },
+    {
+      "query_id": 36,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\036\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\036\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\036\\b.png"
+      ],
+      "margins": [
+        2.25,
+        0.125
+      ],
+      "yes_logits": [
+        32.25,
+        30.875
+      ],
+      "no_logits": [
+        30.0,
+        30.75
+      ]
+    },
+    {
+      "query_id": 37,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\037\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\037\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\037\\b.png"
+      ],
+      "margins": [
+        1.875,
+        -1.875
+      ],
+      "yes_logits": [
+        32.5,
+        30.625
+      ],
+      "no_logits": [
+        30.625,
+        32.5
+      ]
+    },
+    {
+      "query_id": 38,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\038\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\038\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\038\\b.png"
+      ],
+      "margins": [
+        1.0,
+        0.375
+      ],
+      "yes_logits": [
+        32.5,
+        32.0
+      ],
+      "no_logits": [
+        31.5,
+        31.625
+      ]
+    },
+    {
+      "query_id": 39,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\039\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\039\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\039\\b.png"
+      ],
+      "margins": [
+        2.0,
+        0.875
+      ],
+      "yes_logits": [
+        33.25,
+        31.5
+      ],
+      "no_logits": [
+        31.25,
+        30.625
+      ]
+    },
+    {
+      "query_id": 40,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\040\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\040\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\040\\b.png"
+      ],
+      "margins": [
+        2.25,
+        2.375
+      ],
+      "yes_logits": [
+        33.25,
+        32.5
+      ],
+      "no_logits": [
+        31.0,
+        30.125
+      ]
+    },
+    {
+      "query_id": 41,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\041\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\041\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\041\\b.png"
+      ],
+      "margins": [
+        0.625,
+        2.25
+      ],
+      "yes_logits": [
+        31.75,
+        33.0
+      ],
+      "no_logits": [
+        31.125,
+        30.75
+      ]
+    },
+    {
+      "query_id": 42,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\042\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\042\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\042\\b.png"
+      ],
+      "margins": [
+        -1.0,
+        2.5
+      ],
+      "yes_logits": [
+        30.875,
+        32.75
+      ],
+      "no_logits": [
+        31.875,
+        30.25
+      ]
+    },
+    {
+      "query_id": 43,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\043\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\043\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\043\\b.png"
+      ],
+      "margins": [
+        -0.625,
+        1.5
+      ],
+      "yes_logits": [
+        30.75,
+        31.875
+      ],
+      "no_logits": [
+        31.375,
+        30.375
+      ]
+    },
+    {
+      "query_id": 44,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\044\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\044\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\044\\b.png"
+      ],
+      "margins": [
+        3.25,
+        1.375
+      ],
+      "yes_logits": [
+        34.5,
+        32.75
+      ],
+      "no_logits": [
+        31.25,
+        31.375
+      ]
+    },
+    {
+      "query_id": 45,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\045\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\045\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\045\\b.png"
+      ],
+      "margins": [
+        0.5,
+        2.875
+      ],
+      "yes_logits": [
+        31.625,
+        34.0
+      ],
+      "no_logits": [
+        31.125,
+        31.125
+      ]
+    },
+    {
+      "query_id": 46,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\046\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\046\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\046\\b.png"
+      ],
+      "margins": [
+        2.375,
+        1.125
+      ],
+      "yes_logits": [
+        33.0,
+        31.625
+      ],
+      "no_logits": [
+        30.625,
+        30.5
+      ]
+    },
+    {
+      "query_id": 47,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\047\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\047\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\047\\b.png"
+      ],
+      "margins": [
+        2.25,
+        1.625
+      ],
+      "yes_logits": [
+        33.5,
+        32.5
+      ],
+      "no_logits": [
+        31.25,
+        30.875
+      ]
+    },
+    {
+      "query_id": 48,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\048\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\048\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\048\\b.png"
+      ],
+      "margins": [
+        3.75,
+        2.0
+      ],
+      "yes_logits": [
+        35.75,
+        33.5
+      ],
+      "no_logits": [
+        32.0,
+        31.5
+      ]
+    },
+    {
+      "query_id": 49,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\049\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\049\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\049\\b.png"
+      ],
+      "margins": [
+        -0.25,
+        4.875
+      ],
+      "yes_logits": [
+        31.25,
+        36.0
+      ],
+      "no_logits": [
+        31.5,
+        31.125
+      ]
+    },
+    {
+      "query_id": 50,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\050\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\050\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\050\\b.png"
+      ],
+      "margins": [
+        3.625,
+        3.125
+      ],
+      "yes_logits": [
+        34.75,
+        33.75
+      ],
+      "no_logits": [
+        31.125,
+        30.625
+      ]
+    },
+    {
+      "query_id": 51,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\051\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\051\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\051\\b.png"
+      ],
+      "margins": [
+        -0.125,
+        -0.5
+      ],
+      "yes_logits": [
+        31.25,
+        31.375
+      ],
+      "no_logits": [
+        31.375,
+        31.875
+      ]
+    },
+    {
+      "query_id": 52,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\052\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\052\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\052\\b.png"
+      ],
+      "margins": [
+        1.375,
+        -0.125
+      ],
+      "yes_logits": [
+        32.0,
+        31.25
+      ],
+      "no_logits": [
+        30.625,
+        31.375
+      ]
+    },
+    {
+      "query_id": 53,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\053\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\053\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\053\\b.png"
+      ],
+      "margins": [
+        -0.875,
+        0.0
+      ],
+      "yes_logits": [
+        31.375,
+        31.875
+      ],
+      "no_logits": [
+        32.25,
+        31.875
+      ]
+    },
+    {
+      "query_id": 54,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\054\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\054\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\054\\b.png"
+      ],
+      "margins": [
+        1.125,
+        1.0
+      ],
+      "yes_logits": [
+        32.0,
+        32.5
+      ],
+      "no_logits": [
+        30.875,
+        31.5
+      ]
+    },
+    {
+      "query_id": 55,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\055\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\055\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\055\\b.png"
+      ],
+      "margins": [
+        -2.375,
+        -1.25
+      ],
+      "yes_logits": [
+        31.125,
+        30.75
+      ],
+      "no_logits": [
+        33.5,
+        32.0
+      ]
+    },
+    {
+      "query_id": 56,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\056\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\056\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\056\\b.png"
+      ],
+      "margins": [
+        4.125,
+        2.625
+      ],
+      "yes_logits": [
+        34.25,
+        32.25
+      ],
+      "no_logits": [
+        30.125,
+        29.625
+      ]
+    },
+    {
+      "query_id": 57,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\057\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\057\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\057\\b.png"
+      ],
+      "margins": [
+        0.625,
+        3.5
+      ],
+      "yes_logits": [
+        31.0,
+        34.5
+      ],
+      "no_logits": [
+        30.375,
+        31.0
+      ]
+    },
+    {
+      "query_id": 58,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\058\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\058\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\058\\b.png"
+      ],
+      "margins": [
+        1.125,
+        1.5
+      ],
+      "yes_logits": [
+        32.0,
+        32.5
+      ],
+      "no_logits": [
+        30.875,
+        31.0
+      ]
+    },
+    {
+      "query_id": 59,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\059\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\059\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\059\\b.png"
+      ],
+      "margins": [
+        1.875,
+        0.25
+      ],
+      "yes_logits": [
+        32.75,
+        32.25
+      ],
+      "no_logits": [
+        30.875,
+        32.0
+      ]
+    },
+    {
+      "query_id": 60,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\060\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\060\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\060\\b.png"
+      ],
+      "margins": [
+        4.25,
+        3.25
+      ],
+      "yes_logits": [
+        34.5,
+        33.75
+      ],
+      "no_logits": [
+        30.25,
+        30.5
+      ]
+    },
+    {
+      "query_id": 61,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\061\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\061\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\061\\b.png"
+      ],
+      "margins": [
+        -1.375,
+        3.0
+      ],
+      "yes_logits": [
+        31.625,
+        34.75
+      ],
+      "no_logits": [
+        33.0,
+        31.75
+      ]
+    },
+    {
+      "query_id": 62,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\062\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\062\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\062\\b.png"
+      ],
+      "margins": [
+        -0.75,
+        0.375
+      ],
+      "yes_logits": [
+        31.25,
+        31.625
+      ],
+      "no_logits": [
+        32.0,
+        31.25
+      ]
+    },
+    {
+      "query_id": 63,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\063\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\063\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\063\\b.png"
+      ],
+      "margins": [
+        1.5,
+        -0.625
+      ],
+      "yes_logits": [
+        31.125,
+        30.375
+      ],
+      "no_logits": [
+        29.625,
+        31.0
+      ]
+    },
+    {
+      "query_id": 64,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\064\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\064\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\064\\b.png"
+      ],
+      "margins": [
+        2.625,
+        1.875
+      ],
+      "yes_logits": [
+        32.5,
+        31.5
+      ],
+      "no_logits": [
+        29.875,
+        29.625
+      ]
+    },
+    {
+      "query_id": 65,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\065\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\065\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\065\\b.png"
+      ],
+      "margins": [
+        1.875,
+        3.875
+      ],
+      "yes_logits": [
+        33.0,
+        35.0
+      ],
+      "no_logits": [
+        31.125,
+        31.125
+      ]
+    },
+    {
+      "query_id": 66,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\066\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\066\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\066\\b.png"
+      ],
+      "margins": [
+        -0.125,
+        -2.75
+      ],
+      "yes_logits": [
+        31.875,
+        32.25
+      ],
+      "no_logits": [
+        32.0,
+        35.0
+      ]
+    },
+    {
+      "query_id": 67,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\067\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\067\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\067\\b.png"
+      ],
+      "margins": [
+        3.25,
+        0.125
+      ],
+      "yes_logits": [
+        34.25,
+        31.125
+      ],
+      "no_logits": [
+        31.0,
+        31.0
+      ]
+    },
+    {
+      "query_id": 68,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\068\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\068\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\068\\b.png"
+      ],
+      "margins": [
+        0.375,
+        2.5
+      ],
+      "yes_logits": [
+        31.875,
+        33.25
+      ],
+      "no_logits": [
+        31.5,
+        30.75
+      ]
+    },
+    {
+      "query_id": 69,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\069\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\069\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\069\\b.png"
+      ],
+      "margins": [
+        1.0,
+        4.25
+      ],
+      "yes_logits": [
+        31.0,
+        34.5
+      ],
+      "no_logits": [
+        30.0,
+        30.25
+      ]
+    },
+    {
+      "query_id": 70,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\070\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\070\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\070\\b.png"
+      ],
+      "margins": [
+        3.375,
+        2.75
+      ],
+      "yes_logits": [
+        33.75,
+        33.5
+      ],
+      "no_logits": [
+        30.375,
+        30.75
+      ]
+    },
+    {
+      "query_id": 71,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\071\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\071\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\071\\b.png"
+      ],
+      "margins": [
+        0.25,
+        4.0
+      ],
+      "yes_logits": [
+        31.75,
+        35.0
+      ],
+      "no_logits": [
+        31.5,
+        31.0
+      ]
+    },
+    {
+      "query_id": 72,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\072\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\072\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\072\\b.png"
+      ],
+      "margins": [
+        2.0,
+        0.0
+      ],
+      "yes_logits": [
+        32.25,
+        31.25
+      ],
+      "no_logits": [
+        30.25,
+        31.25
+      ]
+    },
+    {
+      "query_id": 73,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\073\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\073\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\073\\b.png"
+      ],
+      "margins": [
+        1.625,
+        1.125
+      ],
+      "yes_logits": [
+        32.25,
+        32.25
+      ],
+      "no_logits": [
+        30.625,
+        31.125
+      ]
+    },
+    {
+      "query_id": 74,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\074\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\074\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\074\\b.png"
+      ],
+      "margins": [
+        4.5,
+        1.0
+      ],
+      "yes_logits": [
+        36.5,
+        33.0
+      ],
+      "no_logits": [
+        32.0,
+        32.0
+      ]
+    },
+    {
+      "query_id": 75,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\075\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\075\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\075\\b.png"
+      ],
+      "margins": [
+        3.625,
+        2.125
+      ],
+      "yes_logits": [
+        34.25,
+        32.25
+      ],
+      "no_logits": [
+        30.625,
+        30.125
+      ]
+    },
+    {
+      "query_id": 76,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\076\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\076\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\076\\b.png"
+      ],
+      "margins": [
+        2.125,
+        2.75
+      ],
+      "yes_logits": [
+        31.625,
+        32.25
+      ],
+      "no_logits": [
+        29.5,
+        29.5
+      ]
+    },
+    {
+      "query_id": 77,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\077\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\077\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\077\\b.png"
+      ],
+      "margins": [
+        1.75,
+        4.0
+      ],
+      "yes_logits": [
+        32.0,
+        34.75
+      ],
+      "no_logits": [
+        30.25,
+        30.75
+      ]
+    },
+    {
+      "query_id": 78,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\078\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\078\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\078\\b.png"
+      ],
+      "margins": [
+        -1.875,
+        0.0
+      ],
+      "yes_logits": [
+        31.375,
+        31.625
+      ],
+      "no_logits": [
+        33.25,
+        31.625
+      ]
+    },
+    {
+      "query_id": 79,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\079\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\079\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\079\\b.png"
+      ],
+      "margins": [
+        5.0,
+        2.75
+      ],
+      "yes_logits": [
+        35.25,
+        33.0
+      ],
+      "no_logits": [
+        30.25,
+        30.25
+      ]
+    },
+    {
+      "query_id": 80,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\080\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\080\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\080\\b.png"
+      ],
+      "margins": [
+        2.0,
+        -1.0
+      ],
+      "yes_logits": [
+        32.25,
+        31.25
+      ],
+      "no_logits": [
+        30.25,
+        32.25
+      ]
+    },
+    {
+      "query_id": 81,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\081\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\081\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\081\\b.png"
+      ],
+      "margins": [
+        2.25,
+        -2.625
+      ],
+      "yes_logits": [
+        34.5,
+        31.875
+      ],
+      "no_logits": [
+        32.25,
+        34.5
+      ]
+    },
+    {
+      "query_id": 82,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\082\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\082\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\082\\b.png"
+      ],
+      "margins": [
+        0.5,
+        1.25
+      ],
+      "yes_logits": [
+        30.5,
+        30.875
+      ],
+      "no_logits": [
+        30.0,
+        29.625
+      ]
+    },
+    {
+      "query_id": 83,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\083\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\083\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\083\\b.png"
+      ],
+      "margins": [
+        2.875,
+        -0.25
+      ],
+      "yes_logits": [
+        33.75,
+        30.375
+      ],
+      "no_logits": [
+        30.875,
+        30.625
+      ]
+    },
+    {
+      "query_id": 84,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\084\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\084\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\084\\b.png"
+      ],
+      "margins": [
+        3.375,
+        2.625
+      ],
+      "yes_logits": [
+        33.75,
+        33.25
+      ],
+      "no_logits": [
+        30.375,
+        30.625
+      ]
+    },
+    {
+      "query_id": 85,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\085\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\085\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\085\\b.png"
+      ],
+      "margins": [
+        -0.125,
+        -1.0
+      ],
+      "yes_logits": [
+        31.5,
+        30.75
+      ],
+      "no_logits": [
+        31.625,
+        31.75
+      ]
+    },
+    {
+      "query_id": 86,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\086\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\086\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\086\\b.png"
+      ],
+      "margins": [
+        2.5,
+        0.125
+      ],
+      "yes_logits": [
+        33.25,
+        31.0
+      ],
+      "no_logits": [
+        30.75,
+        30.875
+      ]
+    },
+    {
+      "query_id": 87,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\087\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\087\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\087\\b.png"
+      ],
+      "margins": [
+        4.5,
+        -0.375
+      ],
+      "yes_logits": [
+        35.75,
+        31.875
+      ],
+      "no_logits": [
+        31.25,
+        32.25
+      ]
+    },
+    {
+      "query_id": 88,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\088\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\088\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\088\\b.png"
+      ],
+      "margins": [
+        -0.125,
+        4.0
+      ],
+      "yes_logits": [
+        30.125,
+        34.25
+      ],
+      "no_logits": [
+        30.25,
+        30.25
+      ]
+    },
+    {
+      "query_id": 89,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\089\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\089\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\089\\b.png"
+      ],
+      "margins": [
+        -0.875,
+        2.125
+      ],
+      "yes_logits": [
+        31.125,
+        32.75
+      ],
+      "no_logits": [
+        32.0,
+        30.625
+      ]
+    },
+    {
+      "query_id": 90,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\090\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\090\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\090\\b.png"
+      ],
+      "margins": [
+        4.25,
+        -0.625
+      ],
+      "yes_logits": [
+        35.0,
+        31.125
+      ],
+      "no_logits": [
+        30.75,
+        31.75
+      ]
+    },
+    {
+      "query_id": 91,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\091\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\091\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\091\\b.png"
+      ],
+      "margins": [
+        1.375,
+        2.625
+      ],
+      "yes_logits": [
+        31.875,
+        33.0
+      ],
+      "no_logits": [
+        30.5,
+        30.375
+      ]
+    },
+    {
+      "query_id": 92,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\092\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\092\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\092\\b.png"
+      ],
+      "margins": [
+        4.625,
+        0.5
+      ],
+      "yes_logits": [
+        35.75,
+        32.75
+      ],
+      "no_logits": [
+        31.125,
+        32.25
+      ]
+    },
+    {
+      "query_id": 93,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\093\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\093\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\093\\b.png"
+      ],
+      "margins": [
+        2.875,
+        2.25
+      ],
+      "yes_logits": [
+        33.0,
+        32.25
+      ],
+      "no_logits": [
+        30.125,
+        30.0
+      ]
+    },
+    {
+      "query_id": 94,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\094\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\094\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\094\\b.png"
+      ],
+      "margins": [
+        2.25,
+        -1.375
+      ],
+      "yes_logits": [
+        32.5,
+        30.875
+      ],
+      "no_logits": [
+        30.25,
+        32.25
+      ]
+    },
+    {
+      "query_id": 95,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\095\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\095\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\095\\b.png"
+      ],
+      "margins": [
+        -1.0,
+        3.0
+      ],
+      "yes_logits": [
+        30.625,
+        33.5
+      ],
+      "no_logits": [
+        31.625,
+        30.5
+      ]
+    },
+    {
+      "query_id": 96,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\096\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\096\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\096\\b.png"
+      ],
+      "margins": [
+        -2.875,
+        -1.375
+      ],
+      "yes_logits": [
+        31.125,
+        30.625
+      ],
+      "no_logits": [
+        34.0,
+        32.0
+      ]
+    },
+    {
+      "query_id": 97,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\097\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\097\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\097\\b.png"
+      ],
+      "margins": [
+        -1.375,
+        -0.125
+      ],
+      "yes_logits": [
+        30.25,
+        30.25
+      ],
+      "no_logits": [
+        31.625,
+        30.375
+      ]
+    },
+    {
+      "query_id": 98,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\098\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\098\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\098\\b.png"
+      ],
+      "margins": [
+        1.25,
+        2.625
+      ],
+      "yes_logits": [
+        32.5,
+        33.0
+      ],
+      "no_logits": [
+        31.25,
+        30.375
+      ]
+    },
+    {
+      "query_id": 99,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\099\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\099\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\099\\b.png"
+      ],
+      "margins": [
+        2.625,
+        3.875
+      ],
+      "yes_logits": [
+        33.0,
+        34.0
+      ],
+      "no_logits": [
+        30.375,
+        30.125
+      ]
+    },
+    {
+      "query_id": 100,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\100\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\100\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\100\\b.png"
+      ],
+      "margins": [
+        2.375,
+        -1.25
+      ],
+      "yes_logits": [
+        32.75,
+        32.0
+      ],
+      "no_logits": [
+        30.375,
+        33.25
+      ]
+    },
+    {
+      "query_id": 101,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\101\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\101\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\101\\b.png"
+      ],
+      "margins": [
+        -0.5,
+        -0.125
+      ],
+      "yes_logits": [
+        31.0,
+        31.375
+      ],
+      "no_logits": [
+        31.5,
+        31.5
+      ]
+    },
+    {
+      "query_id": 102,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\102\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\102\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\102\\b.png"
+      ],
+      "margins": [
+        -2.875,
+        3.0
+      ],
+      "yes_logits": [
+        31.125,
+        33.75
+      ],
+      "no_logits": [
+        34.0,
+        30.75
+      ]
+    },
+    {
+      "query_id": 103,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\103\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\103\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\103\\b.png"
+      ],
+      "margins": [
+        -0.75,
+        0.5
+      ],
+      "yes_logits": [
+        31.5,
+        31.0
+      ],
+      "no_logits": [
+        32.25,
+        30.5
+      ]
+    },
+    {
+      "query_id": 104,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\104\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\104\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\104\\b.png"
+      ],
+      "margins": [
+        0.875,
+        0.25
+      ],
+      "yes_logits": [
+        31.875,
+        32.0
+      ],
+      "no_logits": [
+        31.0,
+        31.75
+      ]
+    },
+    {
+      "query_id": 105,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\105\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\105\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\105\\b.png"
+      ],
+      "margins": [
+        2.875,
+        1.875
+      ],
+      "yes_logits": [
+        33.75,
+        32.25
+      ],
+      "no_logits": [
+        30.875,
+        30.375
+      ]
+    },
+    {
+      "query_id": 106,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\106\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\106\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\106\\b.png"
+      ],
+      "margins": [
+        0.625,
+        4.5
+      ],
+      "yes_logits": [
+        31.25,
+        35.25
+      ],
+      "no_logits": [
+        30.625,
+        30.75
+      ]
+    },
+    {
+      "query_id": 107,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\107\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\107\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\107\\b.png"
+      ],
+      "margins": [
+        0.875,
+        -0.375
+      ],
+      "yes_logits": [
+        31.25,
+        31.375
+      ],
+      "no_logits": [
+        30.375,
+        31.75
+      ]
+    },
+    {
+      "query_id": 108,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\108\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\108\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\108\\b.png"
+      ],
+      "margins": [
+        0.0,
+        4.0
+      ],
+      "yes_logits": [
+        31.125,
+        35.25
+      ],
+      "no_logits": [
+        31.125,
+        31.25
+      ]
+    },
+    {
+      "query_id": 109,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\109\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\109\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\109\\b.png"
+      ],
+      "margins": [
+        1.625,
+        3.0
+      ],
+      "yes_logits": [
+        32.25,
+        33.75
+      ],
+      "no_logits": [
+        30.625,
+        30.75
+      ]
+    },
+    {
+      "query_id": 110,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\110\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\110\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\110\\b.png"
+      ],
+      "margins": [
+        -1.125,
+        2.0
+      ],
+      "yes_logits": [
+        31.625,
+        32.75
+      ],
+      "no_logits": [
+        32.75,
+        30.75
+      ]
+    },
+    {
+      "query_id": 111,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\111\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\111\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\111\\b.png"
+      ],
+      "margins": [
+        3.0,
+        3.875
+      ],
+      "yes_logits": [
+        33.75,
+        34.75
+      ],
+      "no_logits": [
+        30.75,
+        30.875
+      ]
+    },
+    {
+      "query_id": 112,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\112\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\112\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\112\\b.png"
+      ],
+      "margins": [
+        -1.0,
+        2.125
+      ],
+      "yes_logits": [
+        30.375,
+        32.25
+      ],
+      "no_logits": [
+        31.375,
+        30.125
+      ]
+    },
+    {
+      "query_id": 113,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\113\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\113\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\113\\b.png"
+      ],
+      "margins": [
+        1.375,
+        -1.625
+      ],
+      "yes_logits": [
+        32.0,
+        30.625
+      ],
+      "no_logits": [
+        30.625,
+        32.25
+      ]
+    },
+    {
+      "query_id": 114,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\114\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\114\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\114\\b.png"
+      ],
+      "margins": [
+        1.875,
+        0.375
+      ],
+      "yes_logits": [
+        33.0,
+        32.25
+      ],
+      "no_logits": [
+        31.125,
+        31.875
+      ]
+    },
+    {
+      "query_id": 115,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\115\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\115\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\115\\b.png"
+      ],
+      "margins": [
+        1.375,
+        2.25
+      ],
+      "yes_logits": [
+        31.5,
+        32.75
+      ],
+      "no_logits": [
+        30.125,
+        30.5
+      ]
+    },
+    {
+      "query_id": 116,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\116\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\116\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\116\\b.png"
+      ],
+      "margins": [
+        3.0,
+        1.75
+      ],
+      "yes_logits": [
+        33.5,
+        31.75
+      ],
+      "no_logits": [
+        30.5,
+        30.0
+      ]
+    },
+    {
+      "query_id": 117,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\117\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\117\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\117\\b.png"
+      ],
+      "margins": [
+        3.625,
+        3.375
+      ],
+      "yes_logits": [
+        35.0,
+        34.5
+      ],
+      "no_logits": [
+        31.375,
+        31.125
+      ]
+    },
+    {
+      "query_id": 118,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\118\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\118\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\118\\b.png"
+      ],
+      "margins": [
+        0.25,
+        -0.75
+      ],
+      "yes_logits": [
+        32.25,
+        31.5
+      ],
+      "no_logits": [
+        32.0,
+        32.25
+      ]
+    },
+    {
+      "query_id": 119,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\119\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\119\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\119\\b.png"
+      ],
+      "margins": [
+        -2.375,
+        2.125
+      ],
+      "yes_logits": [
+        31.375,
+        32.75
+      ],
+      "no_logits": [
+        33.75,
+        30.625
+      ]
+    },
+    {
+      "query_id": 120,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\120\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\120\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\120\\b.png"
+      ],
+      "margins": [
+        -0.125,
+        2.875
+      ],
+      "yes_logits": [
+        31.5,
+        33.75
+      ],
+      "no_logits": [
+        31.625,
+        30.875
+      ]
+    },
+    {
+      "query_id": 121,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\121\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\121\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\121\\b.png"
+      ],
+      "margins": [
+        -0.75,
+        1.375
+      ],
+      "yes_logits": [
+        31.5,
+        32.75
+      ],
+      "no_logits": [
+        32.25,
+        31.375
+      ]
+    },
+    {
+      "query_id": 122,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\122\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\122\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\122\\b.png"
+      ],
+      "margins": [
+        1.375,
+        -0.25
+      ],
+      "yes_logits": [
+        32.5,
+        30.75
+      ],
+      "no_logits": [
+        31.125,
+        31.0
+      ]
+    },
+    {
+      "query_id": 123,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\123\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\123\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\123\\b.png"
+      ],
+      "margins": [
+        -0.125,
+        0.0
+      ],
+      "yes_logits": [
+        31.5,
+        31.75
+      ],
+      "no_logits": [
+        31.625,
+        31.75
+      ]
+    },
+    {
+      "query_id": 124,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\124\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\124\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\124\\b.png"
+      ],
+      "margins": [
+        2.25,
+        0.625
+      ],
+      "yes_logits": [
+        33.25,
+        32.25
+      ],
+      "no_logits": [
+        31.0,
+        31.625
+      ]
+    },
+    {
+      "query_id": 125,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\125\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\125\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\125\\b.png"
+      ],
+      "margins": [
+        5.625,
+        0.875
+      ],
+      "yes_logits": [
+        37.25,
+        32.75
+      ],
+      "no_logits": [
+        31.625,
+        31.875
+      ]
+    },
+    {
+      "query_id": 126,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\126\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\126\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\126\\b.png"
+      ],
+      "margins": [
+        -0.5,
+        1.25
+      ],
+      "yes_logits": [
+        32.0,
+        32.5
+      ],
+      "no_logits": [
+        32.5,
+        31.25
+      ]
+    },
+    {
+      "query_id": 127,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\127\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\127\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\127\\b.png"
+      ],
+      "margins": [
+        2.5,
+        5.625
+      ],
+      "yes_logits": [
+        32.75,
+        36.75
+      ],
+      "no_logits": [
+        30.25,
+        31.125
+      ]
+    },
+    {
+      "query_id": 128,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\128\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\128\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\128\\b.png"
+      ],
+      "margins": [
+        1.75,
+        2.625
+      ],
+      "yes_logits": [
+        32.25,
+        33.75
+      ],
+      "no_logits": [
+        30.5,
+        31.125
+      ]
+    },
+    {
+      "query_id": 129,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\129\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\129\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\129\\b.png"
+      ],
+      "margins": [
+        -0.625,
+        1.875
+      ],
+      "yes_logits": [
+        31.125,
+        32.25
+      ],
+      "no_logits": [
+        31.75,
+        30.375
+      ]
+    },
+    {
+      "query_id": 130,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\130\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\130\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\130\\b.png"
+      ],
+      "margins": [
+        -0.75,
+        -0.875
+      ],
+      "yes_logits": [
+        31.25,
+        31.625
+      ],
+      "no_logits": [
+        32.0,
+        32.5
+      ]
+    },
+    {
+      "query_id": 131,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\131\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\131\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\131\\b.png"
+      ],
+      "margins": [
+        -0.25,
+        3.375
+      ],
+      "yes_logits": [
+        32.0,
+        34.0
+      ],
+      "no_logits": [
+        32.25,
+        30.625
+      ]
+    },
+    {
+      "query_id": 132,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\132\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\132\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\132\\b.png"
+      ],
+      "margins": [
+        1.75,
+        4.25
+      ],
+      "yes_logits": [
+        32.5,
+        34.75
+      ],
+      "no_logits": [
+        30.75,
+        30.5
+      ]
+    },
+    {
+      "query_id": 133,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\133\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\133\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\133\\b.png"
+      ],
+      "margins": [
+        2.5,
+        -2.75
+      ],
+      "yes_logits": [
+        33.75,
+        32.0
+      ],
+      "no_logits": [
+        31.25,
+        34.75
+      ]
+    },
+    {
+      "query_id": 134,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\134\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\134\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\134\\b.png"
+      ],
+      "margins": [
+        1.25,
+        2.125
+      ],
+      "yes_logits": [
+        32.0,
+        32.75
+      ],
+      "no_logits": [
+        30.75,
+        30.625
+      ]
+    },
+    {
+      "query_id": 135,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\135\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\135\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\135\\b.png"
+      ],
+      "margins": [
+        1.0,
+        1.125
+      ],
+      "yes_logits": [
+        31.0,
+        31.5
+      ],
+      "no_logits": [
+        30.0,
+        30.375
+      ]
+    },
+    {
+      "query_id": 136,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\136\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\136\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\136\\b.png"
+      ],
+      "margins": [
+        0.25,
+        1.375
+      ],
+      "yes_logits": [
+        31.125,
+        32.25
+      ],
+      "no_logits": [
+        30.875,
+        30.875
+      ]
+    },
+    {
+      "query_id": 137,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\137\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\137\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\137\\b.png"
+      ],
+      "margins": [
+        1.75,
+        3.875
+      ],
+      "yes_logits": [
+        32.25,
+        34.5
+      ],
+      "no_logits": [
+        30.5,
+        30.625
+      ]
+    },
+    {
+      "query_id": 138,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\138\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\138\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\138\\b.png"
+      ],
+      "margins": [
+        -0.5,
+        -1.625
+      ],
+      "yes_logits": [
+        31.75,
+        31.625
+      ],
+      "no_logits": [
+        32.25,
+        33.25
+      ]
+    },
+    {
+      "query_id": 139,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\139\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\139\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\139\\b.png"
+      ],
+      "margins": [
+        -1.375,
+        4.625
+      ],
+      "yes_logits": [
+        31.125,
+        35.5
+      ],
+      "no_logits": [
+        32.5,
+        30.875
+      ]
+    },
+    {
+      "query_id": 140,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\140\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\140\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\140\\b.png"
+      ],
+      "margins": [
+        3.625,
+        0.5
+      ],
+      "yes_logits": [
+        34.0,
+        31.0
+      ],
+      "no_logits": [
+        30.375,
+        30.5
+      ]
+    },
+    {
+      "query_id": 141,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\141\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\141\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\141\\b.png"
+      ],
+      "margins": [
+        1.875,
+        2.25
+      ],
+      "yes_logits": [
+        32.5,
+        33.0
+      ],
+      "no_logits": [
+        30.625,
+        30.75
+      ]
+    },
+    {
+      "query_id": 142,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\142\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\142\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\142\\b.png"
+      ],
+      "margins": [
+        1.875,
+        0.0
+      ],
+      "yes_logits": [
+        33.0,
+        31.375
+      ],
+      "no_logits": [
+        31.125,
+        31.375
+      ]
+    },
+    {
+      "query_id": 143,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\143\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\143\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\143\\b.png"
+      ],
+      "margins": [
+        2.0,
+        1.0
+      ],
+      "yes_logits": [
+        32.25,
+        31.25
+      ],
+      "no_logits": [
+        30.25,
+        30.25
+      ]
+    },
+    {
+      "query_id": 144,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\144\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\144\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\144\\b.png"
+      ],
+      "margins": [
+        2.375,
+        -0.75
+      ],
+      "yes_logits": [
+        33.25,
+        30.75
+      ],
+      "no_logits": [
+        30.875,
+        31.5
+      ]
+    },
+    {
+      "query_id": 145,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\145\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\145\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\145\\b.png"
+      ],
+      "margins": [
+        3.75,
+        1.5
+      ],
+      "yes_logits": [
+        34.25,
+        31.75
+      ],
+      "no_logits": [
+        30.5,
+        30.25
+      ]
+    },
+    {
+      "query_id": 146,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\146\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\146\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\146\\b.png"
+      ],
+      "margins": [
+        4.5,
+        1.5
+      ],
+      "yes_logits": [
+        35.5,
+        32.5
+      ],
+      "no_logits": [
+        31.0,
+        31.0
+      ]
+    },
+    {
+      "query_id": 147,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\147\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\147\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\147\\b.png"
+      ],
+      "margins": [
+        0.75,
+        3.0
+      ],
+      "yes_logits": [
+        31.5,
+        33.0
+      ],
+      "no_logits": [
+        30.75,
+        30.0
+      ]
+    },
+    {
+      "query_id": 148,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\148\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\148\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\148\\b.png"
+      ],
+      "margins": [
+        -0.75,
+        4.0
+      ],
+      "yes_logits": [
+        32.25,
+        35.5
+      ],
+      "no_logits": [
+        33.0,
+        31.5
+      ]
+    },
+    {
+      "query_id": 149,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\149\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\149\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\149\\b.png"
+      ],
+      "margins": [
+        4.5,
+        -0.5
+      ],
+      "yes_logits": [
+        35.75,
+        31.5
+      ],
+      "no_logits": [
+        31.25,
+        32.0
+      ]
+    },
+    {
+      "query_id": 150,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\150\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\150\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\150\\b.png"
+      ],
+      "margins": [
+        -4.0,
+        -1.75
+      ],
+      "yes_logits": [
+        32.0,
+        31.0
+      ],
+      "no_logits": [
+        36.0,
+        32.75
+      ]
+    },
+    {
+      "query_id": 151,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\151\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\151\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\151\\b.png"
+      ],
+      "margins": [
+        -1.125,
+        3.5
+      ],
+      "yes_logits": [
+        31.875,
+        34.75
+      ],
+      "no_logits": [
+        33.0,
+        31.25
+      ]
+    },
+    {
+      "query_id": 152,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\152\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\152\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\152\\b.png"
+      ],
+      "margins": [
+        -1.875,
+        -0.125
+      ],
+      "yes_logits": [
+        30.875,
+        30.75
+      ],
+      "no_logits": [
+        32.75,
+        30.875
+      ]
+    },
+    {
+      "query_id": 153,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\153\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\153\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\153\\b.png"
+      ],
+      "margins": [
+        2.75,
+        -0.875
+      ],
+      "yes_logits": [
+        33.75,
+        31.875
+      ],
+      "no_logits": [
+        31.0,
+        32.75
+      ]
+    },
+    {
+      "query_id": 154,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\154\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\154\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\154\\b.png"
+      ],
+      "margins": [
+        0.375,
+        3.625
+      ],
+      "yes_logits": [
+        31.125,
+        34.25
+      ],
+      "no_logits": [
+        30.75,
+        30.625
+      ]
+    },
+    {
+      "query_id": 155,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\155\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\155\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\155\\b.png"
+      ],
+      "margins": [
+        0.875,
+        3.25
+      ],
+      "yes_logits": [
+        31.375,
+        34.0
+      ],
+      "no_logits": [
+        30.5,
+        30.75
+      ]
+    },
+    {
+      "query_id": 156,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\156\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\156\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\156\\b.png"
+      ],
+      "margins": [
+        2.75,
+        2.375
+      ],
+      "yes_logits": [
+        34.5,
+        34.25
+      ],
+      "no_logits": [
+        31.75,
+        31.875
+      ]
+    },
+    {
+      "query_id": 157,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\157\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\157\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\157\\b.png"
+      ],
+      "margins": [
+        2.375,
+        -1.0
+      ],
+      "yes_logits": [
+        32.5,
+        31.0
+      ],
+      "no_logits": [
+        30.125,
+        32.0
+      ]
+    },
+    {
+      "query_id": 158,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\158\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\158\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\158\\b.png"
+      ],
+      "margins": [
+        -0.875,
+        -1.125
+      ],
+      "yes_logits": [
+        30.5,
+        30.375
+      ],
+      "no_logits": [
+        31.375,
+        31.5
+      ]
+    },
+    {
+      "query_id": 159,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\159\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\159\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\159\\b.png"
+      ],
+      "margins": [
+        3.125,
+        -0.5
+      ],
+      "yes_logits": [
+        34.25,
+        31.5
+      ],
+      "no_logits": [
+        31.125,
+        32.0
+      ]
+    },
+    {
+      "query_id": 160,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\160\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\160\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\160\\b.png"
+      ],
+      "margins": [
+        1.0,
+        1.375
+      ],
+      "yes_logits": [
+        32.5,
+        32.25
+      ],
+      "no_logits": [
+        31.5,
+        30.875
+      ]
+    },
+    {
+      "query_id": 161,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\161\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\161\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\161\\b.png"
+      ],
+      "margins": [
+        2.375,
+        -1.0
+      ],
+      "yes_logits": [
+        33.25,
+        30.625
+      ],
+      "no_logits": [
+        30.875,
+        31.625
+      ]
+    },
+    {
+      "query_id": 162,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\162\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\162\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\162\\b.png"
+      ],
+      "margins": [
+        -0.75,
+        4.375
+      ],
+      "yes_logits": [
+        31.25,
+        35.25
+      ],
+      "no_logits": [
+        32.0,
+        30.875
+      ]
+    },
+    {
+      "query_id": 163,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\163\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\163\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\163\\b.png"
+      ],
+      "margins": [
+        2.375,
+        -0.25
+      ],
+      "yes_logits": [
+        32.25,
+        30.375
+      ],
+      "no_logits": [
+        29.875,
+        30.625
+      ]
+    },
+    {
+      "query_id": 164,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\164\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\164\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\164\\b.png"
+      ],
+      "margins": [
+        1.625,
+        -0.75
+      ],
+      "yes_logits": [
+        31.875,
+        30.625
+      ],
+      "no_logits": [
+        30.25,
+        31.375
+      ]
+    },
+    {
+      "query_id": 165,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\165\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\165\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\165\\b.png"
+      ],
+      "margins": [
+        -2.875,
+        1.25
+      ],
+      "yes_logits": [
+        31.375,
+        31.875
+      ],
+      "no_logits": [
+        34.25,
+        30.625
+      ]
+    },
+    {
+      "query_id": 166,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\166\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\166\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\166\\b.png"
+      ],
+      "margins": [
+        0.75,
+        0.875
+      ],
+      "yes_logits": [
+        31.375,
+        31.375
+      ],
+      "no_logits": [
+        30.625,
+        30.5
+      ]
+    },
+    {
+      "query_id": 167,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\167\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\167\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\167\\b.png"
+      ],
+      "margins": [
+        2.75,
+        2.0
+      ],
+      "yes_logits": [
+        32.5,
+        32.0
+      ],
+      "no_logits": [
+        29.75,
+        30.0
+      ]
+    },
+    {
+      "query_id": 168,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\168\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\168\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\168\\b.png"
+      ],
+      "margins": [
+        1.625,
+        4.375
+      ],
+      "yes_logits": [
+        33.0,
+        35.75
+      ],
+      "no_logits": [
+        31.375,
+        31.375
+      ]
+    },
+    {
+      "query_id": 169,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\169\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\169\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\169\\b.png"
+      ],
+      "margins": [
+        -3.25,
+        -1.5
+      ],
+      "yes_logits": [
+        31.25,
+        31.5
+      ],
+      "no_logits": [
+        34.5,
+        33.0
+      ]
+    },
+    {
+      "query_id": 170,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\170\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\170\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\170\\b.png"
+      ],
+      "margins": [
+        1.875,
+        4.0
+      ],
+      "yes_logits": [
+        32.75,
+        34.75
+      ],
+      "no_logits": [
+        30.875,
+        30.75
+      ]
+    },
+    {
+      "query_id": 171,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\171\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\171\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\171\\b.png"
+      ],
+      "margins": [
+        1.75,
+        3.375
+      ],
+      "yes_logits": [
+        32.0,
+        34.75
+      ],
+      "no_logits": [
+        30.25,
+        31.375
+      ]
+    },
+    {
+      "query_id": 172,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\172\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\172\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\172\\b.png"
+      ],
+      "margins": [
+        3.25,
+        4.625
+      ],
+      "yes_logits": [
+        33.0,
+        35.5
+      ],
+      "no_logits": [
+        29.75,
+        30.875
+      ]
+    },
+    {
+      "query_id": 173,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\173\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\173\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\173\\b.png"
+      ],
+      "margins": [
+        -0.125,
+        4.75
+      ],
+      "yes_logits": [
+        31.0,
+        35.0
+      ],
+      "no_logits": [
+        31.125,
+        30.25
+      ]
+    },
+    {
+      "query_id": 174,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\174\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\174\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\174\\b.png"
+      ],
+      "margins": [
+        1.75,
+        4.0
+      ],
+      "yes_logits": [
+        31.5,
+        34.25
+      ],
+      "no_logits": [
+        29.75,
+        30.25
+      ]
+    },
+    {
+      "query_id": 175,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\175\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\175\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\175\\b.png"
+      ],
+      "margins": [
+        3.25,
+        5.5
+      ],
+      "yes_logits": [
+        33.5,
+        36.25
+      ],
+      "no_logits": [
+        30.25,
+        30.75
+      ]
+    },
+    {
+      "query_id": 176,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\176\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\176\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\176\\b.png"
+      ],
+      "margins": [
+        2.625,
+        0.5
+      ],
+      "yes_logits": [
+        33.0,
+        31.75
+      ],
+      "no_logits": [
+        30.375,
+        31.25
+      ]
+    },
+    {
+      "query_id": 177,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\177\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\177\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\177\\b.png"
+      ],
+      "margins": [
+        3.0,
+        3.125
+      ],
+      "yes_logits": [
+        35.25,
+        35.0
+      ],
+      "no_logits": [
+        32.25,
+        31.875
+      ]
+    },
+    {
+      "query_id": 178,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\178\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\178\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\178\\b.png"
+      ],
+      "margins": [
+        -0.375,
+        -0.375
+      ],
+      "yes_logits": [
+        31.25,
+        31.25
+      ],
+      "no_logits": [
+        31.625,
+        31.625
+      ]
+    },
+    {
+      "query_id": 179,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\179\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\179\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\179\\b.png"
+      ],
+      "margins": [
+        2.75,
+        1.75
+      ],
+      "yes_logits": [
+        33.0,
+        32.5
+      ],
+      "no_logits": [
+        30.25,
+        30.75
+      ]
+    },
+    {
+      "query_id": 180,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\180\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\180\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\180\\b.png"
+      ],
+      "margins": [
+        3.0,
+        3.0
+      ],
+      "yes_logits": [
+        33.25,
+        32.75
+      ],
+      "no_logits": [
+        30.25,
+        29.75
+      ]
+    },
+    {
+      "query_id": 181,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\181\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\181\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\181\\b.png"
+      ],
+      "margins": [
+        1.0,
+        -0.375
+      ],
+      "yes_logits": [
+        31.75,
+        30.625
+      ],
+      "no_logits": [
+        30.75,
+        31.0
+      ]
+    },
+    {
+      "query_id": 182,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\182\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\182\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\182\\b.png"
+      ],
+      "margins": [
+        4.625,
+        3.375
+      ],
+      "yes_logits": [
+        35.5,
+        33.5
+      ],
+      "no_logits": [
+        30.875,
+        30.125
+      ]
+    },
+    {
+      "query_id": 183,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\183\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\183\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\183\\b.png"
+      ],
+      "margins": [
+        2.875,
+        -0.625
+      ],
+      "yes_logits": [
+        33.75,
+        31.375
+      ],
+      "no_logits": [
+        30.875,
+        32.0
+      ]
+    },
+    {
+      "query_id": 184,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\184\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\184\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\184\\b.png"
+      ],
+      "margins": [
+        5.125,
+        0.75
+      ],
+      "yes_logits": [
+        36.5,
+        31.25
+      ],
+      "no_logits": [
+        31.375,
+        30.5
+      ]
+    },
+    {
+      "query_id": 185,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\185\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\185\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\185\\b.png"
+      ],
+      "margins": [
+        -0.25,
+        1.75
+      ],
+      "yes_logits": [
+        32.0,
+        33.0
+      ],
+      "no_logits": [
+        32.25,
+        31.25
+      ]
+    },
+    {
+      "query_id": 186,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\186\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\186\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\186\\b.png"
+      ],
+      "margins": [
+        2.375,
+        1.875
+      ],
+      "yes_logits": [
+        32.5,
+        32.5
+      ],
+      "no_logits": [
+        30.125,
+        30.625
+      ]
+    },
+    {
+      "query_id": 187,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\187\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\187\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\187\\b.png"
+      ],
+      "margins": [
+        1.625,
+        1.375
+      ],
+      "yes_logits": [
+        32.75,
+        32.5
+      ],
+      "no_logits": [
+        31.125,
+        31.125
+      ]
+    },
+    {
+      "query_id": 188,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\188\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\188\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\188\\b.png"
+      ],
+      "margins": [
+        3.75,
+        5.125
+      ],
+      "yes_logits": [
+        34.75,
+        36.75
+      ],
+      "no_logits": [
+        31.0,
+        31.625
+      ]
+    },
+    {
+      "query_id": 189,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\189\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\189\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\189\\b.png"
+      ],
+      "margins": [
+        3.5,
+        -1.125
+      ],
+      "yes_logits": [
+        34.0,
+        31.125
+      ],
+      "no_logits": [
+        30.5,
+        32.25
+      ]
+    },
+    {
+      "query_id": 190,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\190\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\190\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\190\\b.png"
+      ],
+      "margins": [
+        -1.625,
+        -2.0
+      ],
+      "yes_logits": [
+        30.875,
+        30.5
+      ],
+      "no_logits": [
+        32.5,
+        32.5
+      ]
+    },
+    {
+      "query_id": 191,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\191\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\191\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\191\\b.png"
+      ],
+      "margins": [
+        1.75,
+        -0.25
+      ],
+      "yes_logits": [
+        32.25,
+        30.875
+      ],
+      "no_logits": [
+        30.5,
+        31.125
+      ]
+    },
+    {
+      "query_id": 192,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\192\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\192\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\192\\b.png"
+      ],
+      "margins": [
+        1.5,
+        2.5
+      ],
+      "yes_logits": [
+        32.0,
+        32.75
+      ],
+      "no_logits": [
+        30.5,
+        30.25
+      ]
+    },
+    {
+      "query_id": 193,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\193\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\193\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\193\\b.png"
+      ],
+      "margins": [
+        -0.625,
+        -0.875
+      ],
+      "yes_logits": [
+        31.375,
+        30.75
+      ],
+      "no_logits": [
+        32.0,
+        31.625
+      ]
+    },
+    {
+      "query_id": 194,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\194\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\194\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\194\\b.png"
+      ],
+      "margins": [
+        2.125,
+        1.75
+      ],
+      "yes_logits": [
+        33.25,
+        32.75
+      ],
+      "no_logits": [
+        31.125,
+        31.0
+      ]
+    },
+    {
+      "query_id": 195,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\195\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\195\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\195\\b.png"
+      ],
+      "margins": [
+        3.0,
+        2.75
+      ],
+      "yes_logits": [
+        33.75,
+        33.75
+      ],
+      "no_logits": [
+        30.75,
+        31.0
+      ]
+    },
+    {
+      "query_id": 196,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\196\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\196\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\196\\b.png"
+      ],
+      "margins": [
+        2.375,
+        2.625
+      ],
+      "yes_logits": [
+        33.5,
+        33.25
+      ],
+      "no_logits": [
+        31.125,
+        30.625
+      ]
+    },
+    {
+      "query_id": 197,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\197\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\197\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\197\\b.png"
+      ],
+      "margins": [
+        -0.875,
+        -1.375
+      ],
+      "yes_logits": [
+        30.75,
+        31.125
+      ],
+      "no_logits": [
+        31.625,
+        32.5
+      ]
+    },
+    {
+      "query_id": 198,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\198\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\198\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\198\\b.png"
+      ],
+      "margins": [
+        0.5,
+        -0.25
+      ],
+      "yes_logits": [
+        31.75,
+        31.125
+      ],
+      "no_logits": [
+        31.25,
+        31.375
+      ]
+    },
+    {
+      "query_id": 199,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\199\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\199\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\199\\b.png"
+      ],
+      "margins": [
+        3.125,
+        3.0
+      ],
+      "yes_logits": [
+        34.0,
+        33.5
+      ],
+      "no_logits": [
+        30.875,
+        30.5
+      ]
+    },
+    {
+      "query_id": 200,
+      "reference": "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\200\\ref.png",
+      "candidates": [
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\200\\a.png",
+        "./experiments\\cir_pilot\\data\\FISD\\change\\blind\\200\\b.png"
+      ],
+      "margins": [
+        4.5,
+        2.25
+      ],
+      "yes_logits": [
+        36.0,
+        32.75
+      ],
+      "no_logits": [
+        31.5,
+        30.5
+      ]
+    }
+  ],
+  "new_or_reused_scores": 400,
+  "manifest_sha256": "6cae2accb4bd35199d78a72778270a6a9c4c87434a06e6cba7758a16f056827f",
+  "original_config_hash": "c423d02baa3cd5a3",
+  "wall_seconds": 236.23286740000185
+}

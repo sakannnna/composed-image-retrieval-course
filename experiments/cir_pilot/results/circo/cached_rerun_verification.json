@@ -1,0 +1,18 @@
+{
+  "wall_seconds": 23.753714899998158,
+  "scope": "five methods, all 220 queries, full 123403 gallery; includes model loading and official scoring",
+  "metrics_exactly_equal": true,
+  "top100_rankings_exactly_equal": true,
+  "gallery_reencoded": false,
+  "command": [
+    "./experiments\\cir_pilot\\.venv\\Scripts\\python.exe",
+    "./experiments\\cir_pilot\\scripts\\run_circo.py"
+  ],
+  "ranking_hashes": {
+    "image_only": "e96aa04c2c3ffe983afa8fc427cf4738dcbdf8999b769db1bd787baa3723df9e",
+    "text_only": "dcdcd93a758141fce3e6150105b0edd98d2097aafa5640be48538c29cd1b71b9",
+    "equal_image_text": "37e8fdba3a15bca7bc9a44ca2c2d2284e238bf8a22a3de80f150fc9034050af0",
+    "lincir": "3d8a7a5637e2ba380b6cc9c416044a14ece6fe9fb2928957e920ce2567b8430b",
+    "searle_xl": "d1d3e9d5485be9d756ddc6f1e2b352cf4336d09b0de364f397766d080b39d6f7"
+  }
+}

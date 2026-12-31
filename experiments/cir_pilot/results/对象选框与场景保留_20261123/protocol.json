@@ -1,0 +1,83 @@
+{
+  "scope": "All 292 MA-CIR development queries, 1621 previously observed MA-CIR held-out queries, and all 200 previously observed FISD change pairs, including ties. The FISD bowling example motivated this follow-up. No new test set.",
+  "proposals": [
+    "the previously frozen pairwise maximum pixel-difference box",
+    [
+      0.0,
+      0.0,
+      0.5,
+      0.5
+    ],
+    [
+      0.25,
+      0.0,
+      0.75,
+      0.5
+    ],
+    [
+      0.5,
+      0.0,
+      1.0,
+      0.5
+    ],
+    [
+      0.0,
+      0.25,
+      0.5,
+      0.75
+    ],
+    [
+      0.25,
+      0.25,
+      0.75,
+      0.75
+    ],
+    [
+      0.5,
+      0.25,
+      1.0,
+      0.75
+    ],
+    [
+      0.0,
+      0.5,
+      0.5,
+      1.0
+    ],
+    [
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    [
+      0.5,
+      0.5,
+      1.0,
+      1.0
+    ]
+  ],
+  "selector": "Maximize the mean of reference crop / old word similarity and candidate crop / new word similarity over the available roles. Ties prefer the original box, then grid row and column. Apply the same normalized box before and after.",
+  "local_score": "At the selected box use the previous signed CLIP change: 10 * mean(candidate minus reference for the new word, reference minus candidate for the old word). Keep global score and previous family-out-of-fold or transfer coefficients.",
+  "preservation": "For each image, paste CLIP mean RGB (123,117,104) over the entire chosen box, flooring left/top and ceiling right/bottom. Resize the remaining full frame to 224x224 with bicubic interpolation, then use the same pretrained CLIP. Add 2 * (cos(masked reference, masked candidate) - 1) only for queries with parsed roles. No new parameter fitting.",
+  "controls": [
+    "use fixed center grid cell for the signed local term",
+    "select windows using cyclically displaced object prompts inside the same operation and role-availability group, then score with the real prompts",
+    "same preservation weight and full-frame resize, with no occlusion"
+  ],
+  "scoring": "Fixed previous candidate sets, Qwen, global embeddings, geometry and score weights. MA R@1/5/10, FISD strict wins and ties. Report pairwise correct-to-incorrect / incorrect-to-correct and per-source-family paired bootstrap intervals. Pair identities/labels are read by evaluation only. Report the bowling example regardless of outcome.",
+  "inputs_sha256": {
+    "embeddings_fisd_index.json": "041a9d748faebb52ff6133c20c136fc79963efd8a43ee4af61b5e39f116b8b7d",
+    "embeddings_index.json": "ed290bbb07f6e38e5a8b3553437fa3ba7f363d377057a8047dd5fd1bf07dc4a0",
+    "embeddings_holdout_index.json": "f9e48606ad6331c7c0179ca4a5a799e94a566ea25ebf2638cd061b624893f93c",
+    "text_fisd.npz": "fe1b4b4c18843e889b7c019f94ecaf61d22c74b9b109e1dc7317603f44ab1eb3",
+    "parsed_fisd.json": "ce6b668d81560ebc0dde6d2a8bcc28c540cf8ab6f25e985e2ec0ad0775f0cdbf",
+    "text_dev.npz": "74869673f666c8d5a570cac023debcdec582b5132c2f7b4c78c3ed71c0a40cbe",
+    "parsed_dev.json": "40e9e3514c84228512791ae9d457dbf6bf6da896b503d2a26fe2e745a6d12f4b",
+    "text_holdout.npz": "19da47f4d2aa56f2eaeceb19951c96cc8f1df35221dbe220de021dbf079bd908",
+    "parsed_holdout.json": "75a93620ee4686f786182eabffba4d600284ec5c776423b51951b829a3f16b72",
+    "dev_calibration.json": "185f04a7f33ab771978f65a781dfb727ecd0c14244b95b1444cc9810712847ff",
+    "clip_extraction_plan.json": "228bf194cc91dbdbb3a9f582c24270a07448cfa5983d7592c7e81eab3436d0cf"
+  },
+  "previous_model_sha256": "a2bf730a0c7debf160f7a6b50b3aaf3703e7e88ac73de7a314903141db026dcb"
+}

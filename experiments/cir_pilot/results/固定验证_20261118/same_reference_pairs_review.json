@@ -1,0 +1,281 @@
+{
+  "scope": "事后诊断。MA-CIR 已观察留出中取同参考、不同指令（忽略大小写及首尾空白）、不同指定目标的无序对。要求两个目标都已在两条查询各自的初检前十；仅比较这两张既有候选，无目标注入。其余八张候选不要求相同。",
+  "outcome": "A 指令下目标 A 严格胜过 B，且 B 指令下目标 B 严格胜过 A，算一次双向成功。一正一负表示两次均偏好同一图片；两负表示偏好顺序反了方向。任意原始打分相等均单计平局，双向严格成功分母包含所有平局。",
+  "scores": "LinCIR 采用冻结初检保存的归一化特征相似度。两种 VLM 使用 Yes logit 减 No logit，另查 float32 Yes 概率、平局还原及已保存前十名次。rank_both 使用现成名次，平局仍区分名次。分数只在同方法同查询内比较。",
+  "limits": "两条指令及指定目标自然共现，双方目标可能同时符合部分要求。查询、参考图与来源家族重复，结论仅针对双目标均已召回的子集；原图始终相同，无法由此识别重排对参考图的依赖。配对区间按来源家族抽样并按对数加权，等图权另列，无多重比较修正。",
+  "example_matrix": "两行分别为指令 A、B，两列均为候选目标 A、B。目标标记来自原数据，未对图片另作人工视觉标注。例子按代码中的顺序选择，仅示意相对偏好。",
+  "counts": {
+    "queries": 1621,
+    "reference_images": 413,
+    "repeated_reference_images": 399,
+    "distinct_instruction_target_pairs": 3213,
+    "eligible_pairs": 1879,
+    "eligible_query_ids": 1241,
+    "eligible_references": 318,
+    "eligible_source_families": 233,
+    "min_max_pairs_per_ref": [
+      1,
+      70
+    ]
+  },
+  "metrics": {
+    "LinCIR": {
+      "strict_both": 540,
+      "strict_both_reversed": 299,
+      "strict_same_candidate_wins_twice": 1040,
+      "pairs_with_tie": 0,
+      "tied_directions": 0,
+      "pairs_with_both_tied": 0,
+      "rank_both": 540,
+      "rank_both_raw_tied": 0,
+      "equal_pair_strict_both_pct": 28.738690792974985,
+      "equal_reference_strict_both_pct": 30.396400155003295
+    },
+    "direct": {
+      "strict_both": 897,
+      "strict_both_reversed": 80,
+      "strict_same_candidate_wins_twice": 719,
+      "pairs_with_tie": 183,
+      "tied_directions": 192,
+      "pairs_with_both_tied": 9,
+      "rank_both": 949,
+      "rank_both_raw_tied": 52,
+      "p_tied_directions": 192,
+      "p_raw_direction_disagreements": 0,
+      "strict_both_by_probability": 897,
+      "equal_pair_strict_both_pct": 47.73815859499734,
+      "equal_reference_strict_both_pct": 50.633896537503354
+    },
+    "direct-edit": {
+      "strict_both": 884,
+      "strict_both_reversed": 50,
+      "strict_same_candidate_wins_twice": 753,
+      "pairs_with_tie": 192,
+      "tied_directions": 197,
+      "pairs_with_both_tied": 5,
+      "rank_both": 968,
+      "rank_both_raw_tied": 84,
+      "p_tied_directions": 197,
+      "p_raw_direction_disagreements": 0,
+      "strict_both_by_probability": 884,
+      "equal_pair_strict_both_pct": 47.04630122405535,
+      "equal_reference_strict_both_pct": 49.915284848354865
+    }
+  },
+  "paired_strict_score_differences_pp": {
+    "direct_minus_LinCIR": {
+      "difference_percentage_points": 18.99946780202235,
+      "paired_cluster_bootstrap_95_percentile_interval": [
+        15.212002513615417,
+        22.78263238365958
+      ],
+      "clusters": 233,
+      "replicates": 10000,
+      "warning": null
+    },
+    "direct-edit_minus_direct": {
+      "difference_percentage_points": -0.6918573709419904,
+      "paired_cluster_bootstrap_95_percentile_interval": [
+        -3.155080213903743,
+        1.6650750897812598
+      ],
+      "clusters": 233,
+      "replicates": 10000,
+      "warning": null
+    }
+  },
+  "examples": {
+    "left_right_success_identified_during_review": {
+      "query_ids": [
+        0,
+        1728
+      ],
+      "reference_image": "215155186_5c4ce4fbfc_o_edit_3.jpg",
+      "instructions": [
+        "Include the dog in the left",
+        "Incorporate the dog in the right side"
+      ],
+      "targets": [
+        "215155186_5c4ce4fbfc_o_edit_2.jpg",
+        "215155186_5c4ce4fbfc_o_edit_1.jpg"
+      ],
+      "methods": {
+        "LinCIR": {
+          "raw_scores": [
+            [
+              0.2955567538738251,
+              0.3018154203891754
+            ],
+            [
+              0.311364084482193,
+              0.3150167465209961
+            ]
+          ],
+          "ranks": [
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "strict_both": false
+        },
+        "direct": {
+          "raw_scores": [
+            [
+              3.5,
+              2.875
+            ],
+            [
+              3.625,
+              4.125
+            ]
+          ],
+          "ranks": [
+            [
+              2,
+              5
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "strict_both": true
+        },
+        "direct-edit": {
+          "raw_scores": [
+            [
+              2.875,
+              2.25
+            ],
+            [
+              2.875,
+              3.375
+            ]
+          ],
+          "ranks": [
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "strict_both": true
+        }
+      }
+    },
+    "first_non_tied_left_right_direct_failure": {
+      "query_ids": [
+        2,
+        1073
+      ],
+      "reference_image": "8320708182_e2e5586a90_o.jpg",
+      "instructions": [
+        "Adjust the left donut to a pen",
+        "Alternate the right donut with a pen"
+      ],
+      "targets": [
+        "8320708182_e2e5586a90_o_edit_4.jpg",
+        "8320708182_e2e5586a90_o_edit_5.jpg"
+      ],
+      "methods": {
+        "LinCIR": {
+          "raw_scores": [
+            [
+              0.34464842081069946,
+              0.37349218130111694
+            ],
+            [
+              0.3502686321735382,
+              0.3840981721878052
+            ]
+          ],
+          "ranks": [
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "strict_both": false
+        },
+        "direct": {
+          "raw_scores": [
+            [
+              -0.375,
+              -0.125
+            ],
+            [
+              1.375,
+              1.25
+            ]
+          ],
+          "ranks": [
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "strict_both": false
+        },
+        "direct-edit": {
+          "raw_scores": [
+            [
+              -0.25,
+              -0.25
+            ],
+            [
+              1.125,
+              1.0
+            ]
+          ],
+          "ranks": [
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "strict_both": false
+        }
+      }
+    }
+  },
+  "provenance": {
+    "baseline_sha256": "9d99f950bf226e859fb34e65189ada9aa49d2b8f98456f765a42e178b9060ecd",
+    "manifest_sha256": "c491ad0d94fc6d999a0977aaf3f2b6361db007a11059c2f2f04a930a58c80e42",
+    "modes": {
+      "direct": {
+        "record_count": 16210,
+        "exact_p_0_or_1": 0,
+        "within_1e-6_of_0_or_1": 0,
+        "ranking_sha256": "fb973e332f59ae82cc4d9b582f37d39c89456b6c3f5096a257c7989ae07332bf",
+        "record_set_sha256": "800c0f4fb375c0e5447ce7be046158b8f7263996c06f83e155f90ec53539f07f"
+      },
+      "direct-edit": {
+        "record_count": 16210,
+        "exact_p_0_or_1": 0,
+        "within_1e-6_of_0_or_1": 0,
+        "ranking_sha256": "3d19cf30a11985ac0920d6b4730997a1df9d098db31167aa9e8db500eb87f9d9",
+        "record_set_sha256": "e276d9fa066a237167651f39af65fef150be99ac1435493e8c3bb61d5ba3b2f2"
+      }
+    }
+  }
+}

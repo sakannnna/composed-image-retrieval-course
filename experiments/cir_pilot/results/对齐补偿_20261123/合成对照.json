@@ -1,0 +1,73 @@
+[
+  {
+    "expected": [
+      0,
+      0
+    ],
+    "estimated": [
+      0,
+      0
+    ],
+    "decision": "zero_phase"
+  },
+  {
+    "expected": [
+      8,
+      -5
+    ],
+    "estimated": [
+      8,
+      -5
+    ],
+    "decision": "accepted"
+  },
+  {
+    "expected": [
+      -21,
+      14
+    ],
+    "estimated": [
+      -21,
+      14
+    ],
+    "decision": "accepted"
+  },
+  {
+    "expected": [
+      21,
+      14
+    ],
+    "estimated": [
+      21,
+      14
+    ],
+    "decision": "accepted"
+  },
+  {
+    "expected": [
+      -8,
+      -5
+    ],
+    "estimated": [
+      -8,
+      -5
+    ],
+    "decision": "accepted"
+  },
+  {
+    "control": "unrelated_textures",
+    "estimated": [
+      0,
+      0
+    ],
+    "decision": "weak_phase"
+  },
+  {
+    "control": "flat_field",
+    "estimated": [
+      0,
+      0
+    ],
+    "decision": "weak_phase"
+  }
+]

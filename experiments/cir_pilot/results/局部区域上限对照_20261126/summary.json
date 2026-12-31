@@ -1,0 +1,452 @@
+{
+  "composite": {
+    "n": 28,
+    "scenes": 14,
+    "views": {
+      "whole": {
+        "hits": 9,
+        "ties": 0,
+        "wins": 0,
+        "losses": 0,
+        "interval": {
+          "difference_percentage_points": 0.0,
+          "paired_cluster_bootstrap_95_percentile_interval": [
+            0.0,
+            0.0
+          ],
+          "clusters": 14,
+          "replicates": 10000,
+          "warning": "Few independent annotation components; interval unstable"
+        }
+      },
+      "crop": {
+        "hits": 6,
+        "ties": 20,
+        "wins": 4,
+        "losses": 7,
+        "interval": {
+          "difference_percentage_points": -10.714285714285714,
+          "paired_cluster_bootstrap_95_percentile_interval": [
+            -28.57142857142857,
+            7.142857142857142
+          ],
+          "clusters": 14,
+          "replicates": 10000,
+          "warning": "Few independent annotation components; interval unstable"
+        }
+      },
+      "control_crop": {
+        "hits": 0,
+        "ties": 19,
+        "wins": 0,
+        "losses": 9,
+        "interval": {
+          "difference_percentage_points": -32.142857142857146,
+          "paired_cluster_bootstrap_95_percentile_interval": [
+            -42.857142857142854,
+            -17.857142857142858
+          ],
+          "clusters": 14,
+          "replicates": 10000,
+          "warning": "Few independent annotation components; interval unstable"
+        }
+      },
+      "mask": {
+        "hits": 5,
+        "ties": 23,
+        "wins": 2,
+        "losses": 6,
+        "interval": {
+          "difference_percentage_points": -14.285714285714285,
+          "paired_cluster_bootstrap_95_percentile_interval": [
+            -32.142857142857146,
+            3.571428571428571
+          ],
+          "clusters": 14,
+          "replicates": 10000,
+          "warning": "Few independent annotation components; interval unstable"
+        }
+      },
+      "control_mask": {
+        "hits": 0,
+        "ties": 23,
+        "wins": 0,
+        "losses": 9,
+        "interval": {
+          "difference_percentage_points": -32.142857142857146,
+          "paired_cluster_bootstrap_95_percentile_interval": [
+            -42.857142857142854,
+            -17.857142857142858
+          ],
+          "clusters": 14,
+          "replicates": 10000,
+          "warning": "Few independent annotation components; interval unstable"
+        }
+      },
+      "candidate_crop_only": {
+        "hits": 10,
+        "ties": 16,
+        "wins": 5,
+        "losses": 4,
+        "interval": {
+          "difference_percentage_points": 3.571428571428571,
+          "paired_cluster_bootstrap_95_percentile_interval": [
+            -17.857142857142858,
+            25.0
+          ],
+          "clusters": 14,
+          "replicates": 10000,
+          "warning": "Few independent annotation components; interval unstable"
+        }
+      },
+      "reference_crop_only": {
+        "hits": 2,
+        "ties": 0,
+        "wins": 0,
+        "losses": 7,
+        "interval": {
+          "difference_percentage_points": -25.0,
+          "paired_cluster_bootstrap_95_percentile_interval": [
+            -39.285714285714285,
+            -10.714285714285714
+          ],
+          "clusters": 14,
+          "replicates": 10000,
+          "warning": "Few independent annotation components; interval unstable"
+        }
+      }
+    },
+    "by_scene": {
+      "P02": {
+        "whole": 1,
+        "crop": 0,
+        "control_crop": 0,
+        "mask": 0,
+        "control_mask": 0,
+        "candidate_crop_only": 2,
+        "reference_crop_only": 0
+      },
+      "P05": {
+        "whole": 0,
+        "crop": 0,
+        "control_crop": 0,
+        "mask": 0,
+        "control_mask": 0,
+        "candidate_crop_only": 0,
+        "reference_crop_only": 0
+      },
+      "P06": {
+        "whole": 1,
+        "crop": 1,
+        "control_crop": 0,
+        "mask": 0,
+        "control_mask": 0,
+        "candidate_crop_only": 2,
+        "reference_crop_only": 0
+      },
+      "P07": {
+        "whole": 1,
+        "crop": 0,
+        "control_crop": 0,
+        "mask": 0,
+        "control_mask": 0,
+        "candidate_crop_only": 0,
+        "reference_crop_only": 0
+      },
+      "P08": {
+        "whole": 0,
+        "crop": 0,
+        "control_crop": 0,
+        "mask": 0,
+        "control_mask": 0,
+        "candidate_crop_only": 0,
+        "reference_crop_only": 0
+      },
+      "P09": {
+        "whole": 0,
+        "crop": 0,
+        "control_crop": 0,
+        "mask": 0,
+        "control_mask": 0,
+        "candidate_crop_only": 0,
+        "reference_crop_only": 0
+      },
+      "P10": {
+        "whole": 1,
+        "crop": 1,
+        "control_crop": 0,
+        "mask": 0,
+        "control_mask": 0,
+        "candidate_crop_only": 2,
+        "reference_crop_only": 1
+      },
+      "P11": {
+        "whole": 1,
+        "crop": 2,
+        "control_crop": 0,
+        "mask": 2,
+        "control_mask": 0,
+        "candidate_crop_only": 2,
+        "reference_crop_only": 0
+      },
+      "P13": {
+        "whole": 1,
+        "crop": 0,
+        "control_crop": 0,
+        "mask": 1,
+        "control_mask": 0,
+        "candidate_crop_only": 0,
+        "reference_crop_only": 0
+      },
+      "P15": {
+        "whole": 1,
+        "crop": 0,
+        "control_crop": 0,
+        "mask": 0,
+        "control_mask": 0,
+        "candidate_crop_only": 0,
+        "reference_crop_only": 0
+      },
+      "P16": {
+        "whole": 1,
+        "crop": 0,
+        "control_crop": 0,
+        "mask": 0,
+        "control_mask": 0,
+        "candidate_crop_only": 0,
+        "reference_crop_only": 0
+      },
+      "P17": {
+        "whole": 1,
+        "crop": 2,
+        "control_crop": 0,
+        "mask": 2,
+        "control_mask": 0,
+        "candidate_crop_only": 2,
+        "reference_crop_only": 1
+      },
+      "P19": {
+        "whole": 0,
+        "crop": 0,
+        "control_crop": 0,
+        "mask": 0,
+        "control_mask": 0,
+        "candidate_crop_only": 0,
+        "reference_crop_only": 0
+      },
+      "P20": {
+        "whole": 0,
+        "crop": 0,
+        "control_crop": 0,
+        "mask": 0,
+        "control_mask": 0,
+        "candidate_crop_only": 0,
+        "reference_crop_only": 0
+      }
+    },
+    "local_pixel_audit": {
+      "gold_has_unique_local_pixels": 28,
+      "all_top_local_pixels_identical_to_reference": {
+        "whole": 17,
+        "crop": 20,
+        "control_crop": 9,
+        "mask": 23,
+        "control_mask": 5,
+        "candidate_crop_only": 16,
+        "reference_crop_only": 24
+      }
+    }
+  },
+  "multiedit": {
+    "n": 64,
+    "scenes": 8,
+    "views": {
+      "whole": {
+        "hits": 35,
+        "ties": 0,
+        "wins": 0,
+        "losses": 0,
+        "interval": {
+          "difference_percentage_points": 0.0,
+          "paired_cluster_bootstrap_95_percentile_interval": [
+            0.0,
+            0.0
+          ],
+          "clusters": 8,
+          "replicates": 10000,
+          "warning": "Few independent annotation components; interval unstable"
+        }
+      },
+      "crop": {
+        "hits": 34,
+        "ties": 0,
+        "wins": 7,
+        "losses": 8,
+        "interval": {
+          "difference_percentage_points": -1.5625,
+          "paired_cluster_bootstrap_95_percentile_interval": [
+            -12.5,
+            9.375
+          ],
+          "clusters": 8,
+          "replicates": 10000,
+          "warning": "Few independent annotation components; interval unstable"
+        }
+      },
+      "control_crop": {
+        "hits": 38,
+        "ties": 0,
+        "wins": 11,
+        "losses": 8,
+        "interval": {
+          "difference_percentage_points": 4.6875,
+          "paired_cluster_bootstrap_95_percentile_interval": [
+            -3.125,
+            15.625
+          ],
+          "clusters": 8,
+          "replicates": 10000,
+          "warning": "Few independent annotation components; interval unstable"
+        }
+      },
+      "mask": {
+        "hits": 32,
+        "ties": 0,
+        "wins": 9,
+        "losses": 12,
+        "interval": {
+          "difference_percentage_points": -4.6875,
+          "paired_cluster_bootstrap_95_percentile_interval": [
+            -12.5,
+            3.125
+          ],
+          "clusters": 8,
+          "replicates": 10000,
+          "warning": "Few independent annotation components; interval unstable"
+        }
+      },
+      "control_mask": {
+        "hits": 36,
+        "ties": 0,
+        "wins": 14,
+        "losses": 13,
+        "interval": {
+          "difference_percentage_points": 1.5625,
+          "paired_cluster_bootstrap_95_percentile_interval": [
+            -9.375,
+            10.9375
+          ],
+          "clusters": 8,
+          "replicates": 10000,
+          "warning": "Few independent annotation components; interval unstable"
+        }
+      },
+      "candidate_crop_only": {
+        "hits": 32,
+        "ties": 0,
+        "wins": 5,
+        "losses": 8,
+        "interval": {
+          "difference_percentage_points": -4.6875,
+          "paired_cluster_bootstrap_95_percentile_interval": [
+            -15.625,
+            7.8125
+          ],
+          "clusters": 8,
+          "replicates": 10000,
+          "warning": "Few independent annotation components; interval unstable"
+        }
+      },
+      "reference_crop_only": {
+        "hits": 32,
+        "ties": 0,
+        "wins": 2,
+        "losses": 5,
+        "interval": {
+          "difference_percentage_points": -4.6875,
+          "paired_cluster_bootstrap_95_percentile_interval": [
+            -12.5,
+            1.6015624999994316
+          ],
+          "clusters": 8,
+          "replicates": 10000,
+          "warning": "Few independent annotation components; interval unstable"
+        }
+      }
+    },
+    "by_scene": {
+      "bakery": {
+        "whole": 4,
+        "crop": 3,
+        "control_crop": 4,
+        "mask": 3,
+        "control_mask": 4,
+        "candidate_crop_only": 2,
+        "reference_crop_only": 2
+      },
+      "clock": {
+        "whole": 5,
+        "crop": 4,
+        "control_crop": 5,
+        "mask": 4,
+        "control_mask": 4,
+        "candidate_crop_only": 3,
+        "reference_crop_only": 4
+      },
+      "cushion": {
+        "whole": 5,
+        "crop": 4,
+        "control_crop": 6,
+        "mask": 4,
+        "control_mask": 3,
+        "candidate_crop_only": 5,
+        "reference_crop_only": 5
+      },
+      "fan": {
+        "whole": 4,
+        "crop": 4,
+        "control_crop": 3,
+        "mask": 4,
+        "control_mask": 4,
+        "candidate_crop_only": 4,
+        "reference_crop_only": 4
+      },
+      "helmet": {
+        "whole": 5,
+        "crop": 6,
+        "control_crop": 5,
+        "mask": 6,
+        "control_mask": 6,
+        "candidate_crop_only": 5,
+        "reference_crop_only": 6
+      },
+      "mirror": {
+        "whole": 5,
+        "crop": 6,
+        "control_crop": 5,
+        "mask": 5,
+        "control_mask": 5,
+        "candidate_crop_only": 6,
+        "reference_crop_only": 5
+      },
+      "music": {
+        "whole": 4,
+        "crop": 2,
+        "control_crop": 4,
+        "mask": 2,
+        "control_mask": 5,
+        "candidate_crop_only": 2,
+        "reference_crop_only": 3
+      },
+      "toolbox": {
+        "whole": 3,
+        "crop": 5,
+        "control_crop": 6,
+        "mask": 4,
+        "control_mask": 5,
+        "candidate_crop_only": 5,
+        "reference_crop_only": 3
+      }
+    }
+  }
+}

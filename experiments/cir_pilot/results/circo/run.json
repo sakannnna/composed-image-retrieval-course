@@ -1,0 +1,57 @@
+{
+  "config": {
+    "image_preprocessing": "shared standard CLIP center crop; not SEARLE targetpad",
+    "model": "openai/clip-vit-large-patch14",
+    "dtype": "float16",
+    "processor": {
+      "_processor_class": null,
+      "feature_extractor_type": "CLIPFeatureExtractor",
+      "do_resize": true,
+      "size": {
+        "shortest_edge": 224
+      },
+      "resample": 3,
+      "do_center_crop": true,
+      "crop_size": {
+        "height": 224,
+        "width": 224
+      },
+      "do_rescale": true,
+      "rescale_factor": 0.00392156862745098,
+      "do_normalize": true,
+      "image_mean": [
+        0.48145466,
+        0.4578275,
+        0.40821073
+      ],
+      "image_std": [
+        0.26862954,
+        0.26130258,
+        0.27577711
+      ],
+      "do_convert_rgb": true,
+      "image_processor_type": "CLIPImageProcessor"
+    },
+    "metadata_sha256": "659476821f469b90e8e47f44e95aee7afe7d59961bdb8d61418556a31ac5a11d",
+    "archive_md5": "7ebc562819fdb32847aab79530457326",
+    "weights_sha256": "a2bf730a0c7debf160f7a6b50b3aaf3703e7e88ac73de7a314903141db026dcb"
+  },
+  "cache_key": "c9a8b5e429af8721",
+  "queries": 220,
+  "gallery": 123403,
+  "scope": "CIRCO full public validation only; no tuning, no hidden test",
+  "reference_filtering": "none, matching upstream CIRCO and LinCIR",
+  "verification": "all four mAP values checked against unmodified official CIRCO scorer",
+  "gallery_encoding": {
+    "completed": 123403,
+    "total": 123403,
+    "gallery_wall_seconds": 2374.50705,
+    "batch_size": 32,
+    "workers": 4,
+    "peak_allocated_MiB": 1098.90673828125,
+    "peak_reserved_MiB": 1154.0
+  },
+  "truncated_prompts": 0,
+  "peak_allocated_MiB": 1266.10693359375,
+  "peak_reserved_MiB": 1298.0
+}

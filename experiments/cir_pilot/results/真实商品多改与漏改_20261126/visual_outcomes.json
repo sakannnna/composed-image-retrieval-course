@@ -1,0 +1,2480 @@
+{
+  "0": {
+    "lincir": {
+      "choice": "B008CG0NGU",
+      "code": "1",
+      "over": "pass",
+      "omit": null,
+      "two_omit": null,
+      "one_guard": null
+    },
+    "old": {
+      "choice": "B008CG0NGU",
+      "code": "1",
+      "over": "pass",
+      "omit": null,
+      "two_omit": null,
+      "one_guard": null
+    },
+    "paired": {
+      "choice": "B008CG0NGU",
+      "code": "1",
+      "over": "pass",
+      "omit": null,
+      "two_omit": null,
+      "one_guard": null
+    },
+    "fixed": {
+      "choice": "B008CG0NGU",
+      "code": "1",
+      "over": "pass",
+      "omit": null,
+      "two_omit": null,
+      "one_guard": null
+    },
+    "trained": {
+      "choice": "B008CG0NGU",
+      "code": "1",
+      "over": "pass",
+      "omit": null,
+      "two_omit": null,
+      "one_guard": null
+    }
+  },
+  "91": {
+    "lincir": {
+      "choice": "B004XH4W9Q",
+      "code": "101",
+      "over": "pass",
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    },
+    "old": {
+      "choice": "B003WLL8TQ",
+      "code": "101",
+      "over": "pass",
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    },
+    "paired": {
+      "choice": "B004XH4W9Q",
+      "code": "101",
+      "over": "pass",
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    },
+    "fixed": {
+      "choice": "B008RBA3YC",
+      "code": "?01",
+      "over": "pass",
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    },
+    "trained": {
+      "choice": "B003WLL8TQ",
+      "code": "101",
+      "over": "pass",
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    }
+  },
+  "161": {
+    "lincir": {
+      "choice": "B00AZE6ZGO",
+      "code": "001",
+      "over": "pass",
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    },
+    "old": {
+      "choice": "B00FK584U8",
+      "code": "001",
+      "over": "pass",
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    },
+    "paired": {
+      "choice": "B00FK584U8",
+      "code": "001",
+      "over": "pass",
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    },
+    "fixed": {
+      "choice": "B00AZE6ZGO",
+      "code": "001",
+      "over": "pass",
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    },
+    "trained": {
+      "choice": "B004JY0DGE",
+      "code": "001",
+      "over": "pass",
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    }
+  },
+  "163": {
+    "lincir": {
+      "choice": "B00AZ5BIAG",
+      "code": "10",
+      "over": null,
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    },
+    "old": {
+      "choice": "B003I4DOI0",
+      "code": "10",
+      "over": null,
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    },
+    "paired": {
+      "choice": "B003I4DOI0",
+      "code": "10",
+      "over": null,
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    },
+    "fixed": {
+      "choice": "B00AZ5BIAG",
+      "code": "10",
+      "over": null,
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    },
+    "trained": {
+      "choice": "B00AZ5BIAG",
+      "code": "10",
+      "over": null,
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    }
+  },
+  "164": {
+    "lincir": {
+      "choice": "B00CHJ1DHQ",
+      "code": "111",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    },
+    "old": {
+      "choice": "B00CHJ1DHQ",
+      "code": "111",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    },
+    "paired": {
+      "choice": "B00CHJ1DHQ",
+      "code": "111",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    },
+    "fixed": {
+      "choice": "B000P6EQCC",
+      "code": "101",
+      "over": "pass",
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    },
+    "trained": {
+      "choice": "B000P6EQCC",
+      "code": "101",
+      "over": "pass",
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    }
+  },
+  "241": {
+    "lincir": {
+      "choice": "B0028UGIWO",
+      "code": "11",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "old": {
+      "choice": "B0028UGIWO",
+      "code": "11",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "paired": {
+      "choice": "B0028UGIWO",
+      "code": "11",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "fixed": {
+      "choice": "B004JY0DGE",
+      "code": "11",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "trained": {
+      "choice": "B004JY0DGE",
+      "code": "11",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "pass"
+    }
+  },
+  "244": {
+    "lincir": {
+      "choice": "B0028UGIWO",
+      "code": "0",
+      "over": "fail",
+      "omit": null,
+      "two_omit": null,
+      "one_guard": null
+    },
+    "old": {
+      "choice": "B00D6X79MA",
+      "code": "1",
+      "over": "pass",
+      "omit": null,
+      "two_omit": null,
+      "one_guard": null
+    },
+    "paired": {
+      "choice": "B0028UGIWO",
+      "code": "0",
+      "over": "fail",
+      "omit": null,
+      "two_omit": null,
+      "one_guard": null
+    },
+    "fixed": {
+      "choice": "B0028UGIWO",
+      "code": "0",
+      "over": "fail",
+      "omit": null,
+      "two_omit": null,
+      "one_guard": null
+    },
+    "trained": {
+      "choice": "B0028UGIWO",
+      "code": "0",
+      "over": "fail",
+      "omit": null,
+      "two_omit": null,
+      "one_guard": null
+    }
+  },
+  "289": {
+    "lincir": {
+      "choice": "B00COMJHRO",
+      "code": "00",
+      "over": null,
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    },
+    "old": {
+      "choice": "B008AW6A5O",
+      "code": "11",
+      "over": null,
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    },
+    "paired": {
+      "choice": "B008AW5KDW",
+      "code": "11",
+      "over": null,
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    },
+    "fixed": {
+      "choice": "B00522PGV4",
+      "code": "10",
+      "over": null,
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    },
+    "trained": {
+      "choice": "B00C2G46RS",
+      "code": "11",
+      "over": null,
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    }
+  },
+  "307": {
+    "lincir": {
+      "choice": "B006YBVSKU",
+      "code": "111",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    },
+    "old": {
+      "choice": "B0077BSFCA",
+      "code": "111",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    },
+    "paired": {
+      "choice": "B003ICLHAO",
+      "code": "111",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    },
+    "fixed": {
+      "choice": "B0040ZKZVA",
+      "code": "?11",
+      "over": "pass",
+      "omit": "unknown",
+      "two_omit": "unknown",
+      "one_guard": null
+    },
+    "trained": {
+      "choice": "B000AS2OVA",
+      "code": "011",
+      "over": "pass",
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    }
+  },
+  "335": {
+    "lincir": {
+      "choice": "B00BBZVWNC",
+      "code": "01",
+      "over": "pass",
+      "omit": "fail",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "old": {
+      "choice": "B0085M32JQ",
+      "code": "01",
+      "over": "pass",
+      "omit": "fail",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "paired": {
+      "choice": "B0085M32JQ",
+      "code": "01",
+      "over": "pass",
+      "omit": "fail",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "fixed": {
+      "choice": "B00E5V11AS",
+      "code": "01",
+      "over": "pass",
+      "omit": "fail",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "trained": {
+      "choice": "B00E5V11AS",
+      "code": "01",
+      "over": "pass",
+      "omit": "fail",
+      "two_omit": null,
+      "one_guard": "pass"
+    }
+  },
+  "399": {
+    "lincir": {
+      "choice": "B008N03XMQ",
+      "code": "11",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "old": {
+      "choice": "B008N03XMQ",
+      "code": "11",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "paired": {
+      "choice": "B008N03XMQ",
+      "code": "11",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "fixed": {
+      "choice": "B008UBP5NI",
+      "code": "11",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "trained": {
+      "choice": "B007QJ3C08",
+      "code": "?1",
+      "over": "pass",
+      "omit": "unknown",
+      "two_omit": null,
+      "one_guard": "pass"
+    }
+  },
+  "451": {
+    "lincir": {
+      "choice": "B00BF61DR2",
+      "code": "1",
+      "over": null,
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": null
+    },
+    "old": {
+      "choice": "B00BF61DR2",
+      "code": "1",
+      "over": null,
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": null
+    },
+    "paired": {
+      "choice": "B00BF61DR2",
+      "code": "1",
+      "over": null,
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": null
+    },
+    "fixed": {
+      "choice": "B003NYEWPE",
+      "code": "1",
+      "over": null,
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": null
+    },
+    "trained": {
+      "choice": "B003NYEWPE",
+      "code": "1",
+      "over": null,
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": null
+    }
+  },
+  "452": {
+    "lincir": {
+      "choice": "B0061QILTE",
+      "code": "1",
+      "over": "pass",
+      "omit": null,
+      "two_omit": null,
+      "one_guard": null
+    },
+    "old": {
+      "choice": "B0061QILTE",
+      "code": "1",
+      "over": "pass",
+      "omit": null,
+      "two_omit": null,
+      "one_guard": null
+    },
+    "paired": {
+      "choice": "B0061QILTE",
+      "code": "1",
+      "over": "pass",
+      "omit": null,
+      "two_omit": null,
+      "one_guard": null
+    },
+    "fixed": {
+      "choice": "B0061QILTE",
+      "code": "1",
+      "over": "pass",
+      "omit": null,
+      "two_omit": null,
+      "one_guard": null
+    },
+    "trained": {
+      "choice": "B0061QILTE",
+      "code": "1",
+      "over": "pass",
+      "omit": null,
+      "two_omit": null,
+      "one_guard": null
+    }
+  },
+  "458": {
+    "lincir": {
+      "choice": "B006TAMS3W",
+      "code": "00",
+      "over": "fail",
+      "omit": "fail",
+      "two_omit": null,
+      "one_guard": "fail"
+    },
+    "old": {
+      "choice": "B006TAMS3W",
+      "code": "00",
+      "over": "fail",
+      "omit": "fail",
+      "two_omit": null,
+      "one_guard": "fail"
+    },
+    "paired": {
+      "choice": "B006TAMS3W",
+      "code": "00",
+      "over": "fail",
+      "omit": "fail",
+      "two_omit": null,
+      "one_guard": "fail"
+    },
+    "fixed": {
+      "choice": "B002YAEG7C",
+      "code": "00",
+      "over": "fail",
+      "omit": "fail",
+      "two_omit": null,
+      "one_guard": "fail"
+    },
+    "trained": {
+      "choice": "B002YAEG7C",
+      "code": "00",
+      "over": "fail",
+      "omit": "fail",
+      "two_omit": null,
+      "one_guard": "fail"
+    }
+  },
+  "459": {
+    "lincir": {
+      "choice": "B00AL1QEGM",
+      "code": "1",
+      "over": "pass",
+      "omit": null,
+      "two_omit": null,
+      "one_guard": null
+    },
+    "old": {
+      "choice": "B00AL1QEGM",
+      "code": "1",
+      "over": "pass",
+      "omit": null,
+      "two_omit": null,
+      "one_guard": null
+    },
+    "paired": {
+      "choice": "B00AL1QEGM",
+      "code": "1",
+      "over": "pass",
+      "omit": null,
+      "two_omit": null,
+      "one_guard": null
+    },
+    "fixed": {
+      "choice": "B00AL1QEGM",
+      "code": "1",
+      "over": "pass",
+      "omit": null,
+      "two_omit": null,
+      "one_guard": null
+    },
+    "trained": {
+      "choice": "B00AL1QEGM",
+      "code": "1",
+      "over": "pass",
+      "omit": null,
+      "two_omit": null,
+      "one_guard": null
+    }
+  },
+  "473": {
+    "lincir": {
+      "choice": "B00AL1QEGM",
+      "code": "1",
+      "over": "pass",
+      "omit": null,
+      "two_omit": null,
+      "one_guard": null
+    },
+    "old": {
+      "choice": "B00AL1QEGM",
+      "code": "1",
+      "over": "pass",
+      "omit": null,
+      "two_omit": null,
+      "one_guard": null
+    },
+    "paired": {
+      "choice": "B00AL1QEGM",
+      "code": "1",
+      "over": "pass",
+      "omit": null,
+      "two_omit": null,
+      "one_guard": null
+    },
+    "fixed": {
+      "choice": "B00AL1QEGM",
+      "code": "1",
+      "over": "pass",
+      "omit": null,
+      "two_omit": null,
+      "one_guard": null
+    },
+    "trained": {
+      "choice": "B00AL1QEGM",
+      "code": "1",
+      "over": "pass",
+      "omit": null,
+      "two_omit": null,
+      "one_guard": null
+    }
+  },
+  "499": {
+    "lincir": {
+      "choice": "B004PDY36A",
+      "code": "11",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "old": {
+      "choice": "B00AFH4LIK",
+      "code": "11",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "paired": {
+      "choice": "B00AFH4LIK",
+      "code": "11",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "fixed": {
+      "choice": "B0096Q9QZO",
+      "code": "11",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "trained": {
+      "choice": "B0096Q9QZO",
+      "code": "11",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "pass"
+    }
+  },
+  "512": {
+    "lincir": {
+      "choice": "B003XRJGQG",
+      "code": "1",
+      "over": null,
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": null
+    },
+    "old": {
+      "choice": "B003XRJGQG",
+      "code": "1",
+      "over": null,
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": null
+    },
+    "paired": {
+      "choice": "B003XRJGQG",
+      "code": "1",
+      "over": null,
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": null
+    },
+    "fixed": {
+      "choice": "B0021K4BPC",
+      "code": "1",
+      "over": null,
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": null
+    },
+    "trained": {
+      "choice": "B0021K4BPC",
+      "code": "1",
+      "over": null,
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": null
+    }
+  },
+  "554": {
+    "lincir": {
+      "choice": "B003CNLIT4",
+      "code": "11",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "old": {
+      "choice": "B003CNLIT4",
+      "code": "11",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "paired": {
+      "choice": "B003CNLIT4",
+      "code": "11",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "fixed": {
+      "choice": "B00B3M2ZZM",
+      "code": "11",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "trained": {
+      "choice": "B00B3M2ZZM",
+      "code": "11",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "pass"
+    }
+  },
+  "584": {
+    "lincir": {
+      "choice": "B007LWFW58",
+      "code": "111",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    },
+    "old": {
+      "choice": "B0043Y8L5K",
+      "code": "111",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    },
+    "paired": {
+      "choice": "B0043Y8L5K",
+      "code": "111",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    },
+    "fixed": {
+      "choice": "B0096Q9QZO",
+      "code": "101",
+      "over": "pass",
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    },
+    "trained": {
+      "choice": "B0096Q9QZO",
+      "code": "101",
+      "over": "pass",
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    }
+  },
+  "717": {
+    "lincir": {
+      "choice": "B00AL1QEGM",
+      "code": "1",
+      "over": "pass",
+      "omit": null,
+      "two_omit": null,
+      "one_guard": null
+    },
+    "old": {
+      "choice": "B00AL1QEGM",
+      "code": "1",
+      "over": "pass",
+      "omit": null,
+      "two_omit": null,
+      "one_guard": null
+    },
+    "paired": {
+      "choice": "B00AL1QEGM",
+      "code": "1",
+      "over": "pass",
+      "omit": null,
+      "two_omit": null,
+      "one_guard": null
+    },
+    "fixed": {
+      "choice": "B00AL1QEGM",
+      "code": "1",
+      "over": "pass",
+      "omit": null,
+      "two_omit": null,
+      "one_guard": null
+    },
+    "trained": {
+      "choice": "B00AL1QEGM",
+      "code": "1",
+      "over": "pass",
+      "omit": null,
+      "two_omit": null,
+      "one_guard": null
+    }
+  },
+  "756": {
+    "lincir": {
+      "choice": "B00EE49HMK",
+      "code": "10",
+      "over": "fail",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "fail"
+    },
+    "old": {
+      "choice": "B0092TLJ3C",
+      "code": "?1",
+      "over": "pass",
+      "omit": "unknown",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "paired": {
+      "choice": "B0092TLJ3C",
+      "code": "?1",
+      "over": "pass",
+      "omit": "unknown",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "fixed": {
+      "choice": "B00EE49HMK",
+      "code": "10",
+      "over": "fail",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "fail"
+    },
+    "trained": {
+      "choice": "B008SBWCJK",
+      "code": "10",
+      "over": "fail",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "fail"
+    }
+  },
+  "769": {
+    "lincir": {
+      "choice": "B00B0QP22Y",
+      "code": "1?",
+      "over": null,
+      "omit": "unknown",
+      "two_omit": "unknown",
+      "one_guard": null
+    },
+    "old": {
+      "choice": "B00B0QP22Y",
+      "code": "1?",
+      "over": null,
+      "omit": "unknown",
+      "two_omit": "unknown",
+      "one_guard": null
+    },
+    "paired": {
+      "choice": "B00B0QP22Y",
+      "code": "1?",
+      "over": null,
+      "omit": "unknown",
+      "two_omit": "unknown",
+      "one_guard": null
+    },
+    "fixed": {
+      "choice": "B006OO56AK",
+      "code": "11",
+      "over": null,
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    },
+    "trained": {
+      "choice": "B006OO56AK",
+      "code": "11",
+      "over": null,
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    }
+  },
+  "788": {
+    "lincir": {
+      "choice": "B00ATUGPDM",
+      "code": "11",
+      "over": null,
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    },
+    "old": {
+      "choice": "B00ATUGPDM",
+      "code": "11",
+      "over": null,
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    },
+    "paired": {
+      "choice": "B00ATUGPDM",
+      "code": "11",
+      "over": null,
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    },
+    "fixed": {
+      "choice": "B00B065FH6",
+      "code": "11",
+      "over": null,
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    },
+    "trained": {
+      "choice": "B00B065FH6",
+      "code": "11",
+      "over": null,
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    }
+  },
+  "797": {
+    "lincir": {
+      "choice": "B00B4WMM22",
+      "code": "11",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "old": {
+      "choice": "B00B4WMM22",
+      "code": "11",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "paired": {
+      "choice": "B00B4WMM22",
+      "code": "11",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "fixed": {
+      "choice": "B002N6V1G6",
+      "code": "01",
+      "over": "pass",
+      "omit": "fail",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "trained": {
+      "choice": "B002N6V1G6",
+      "code": "01",
+      "over": "pass",
+      "omit": "fail",
+      "two_omit": null,
+      "one_guard": "pass"
+    }
+  },
+  "801": {
+    "lincir": {
+      "choice": "B0026JOJQ4",
+      "code": "1",
+      "over": null,
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": null
+    },
+    "old": {
+      "choice": "B0097AH5DY",
+      "code": "1",
+      "over": null,
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": null
+    },
+    "paired": {
+      "choice": "B0097AH5DY",
+      "code": "1",
+      "over": null,
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": null
+    },
+    "fixed": {
+      "choice": "B000BTBPWW",
+      "code": "1",
+      "over": null,
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": null
+    },
+    "trained": {
+      "choice": "B000BTBPWW",
+      "code": "1",
+      "over": null,
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": null
+    }
+  },
+  "805": {
+    "lincir": {
+      "choice": "B0067EFMAQ",
+      "code": "111",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    },
+    "old": {
+      "choice": "B0067EFMAQ",
+      "code": "111",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    },
+    "paired": {
+      "choice": "B0067EFMAQ",
+      "code": "111",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    },
+    "fixed": {
+      "choice": "B0067EFMAQ",
+      "code": "111",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    },
+    "trained": {
+      "choice": "B0067EFMAQ",
+      "code": "111",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    }
+  },
+  "806": {
+    "lincir": {
+      "choice": "B004O54OXQ",
+      "code": "01",
+      "over": "pass",
+      "omit": "fail",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "old": {
+      "choice": "B004O54OXQ",
+      "code": "01",
+      "over": "pass",
+      "omit": "fail",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "paired": {
+      "choice": "B004O54OXQ",
+      "code": "01",
+      "over": "pass",
+      "omit": "fail",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "fixed": {
+      "choice": "B00C2G46RS",
+      "code": "01",
+      "over": "pass",
+      "omit": "fail",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "trained": {
+      "choice": "B00522PG0A",
+      "code": "00",
+      "over": "fail",
+      "omit": "fail",
+      "two_omit": null,
+      "one_guard": "fail"
+    }
+  },
+  "876": {
+    "lincir": {
+      "choice": "B008OVL5WE",
+      "code": "1",
+      "over": "pass",
+      "omit": null,
+      "two_omit": null,
+      "one_guard": null
+    },
+    "old": {
+      "choice": "B007EQ03VY",
+      "code": "0",
+      "over": "fail",
+      "omit": null,
+      "two_omit": null,
+      "one_guard": null
+    },
+    "paired": {
+      "choice": "B007EQ03VY",
+      "code": "0",
+      "over": "fail",
+      "omit": null,
+      "two_omit": null,
+      "one_guard": null
+    },
+    "fixed": {
+      "choice": "B007EQ03VY",
+      "code": "0",
+      "over": "fail",
+      "omit": null,
+      "two_omit": null,
+      "one_guard": null
+    },
+    "trained": {
+      "choice": "B007EQ03VY",
+      "code": "0",
+      "over": "fail",
+      "omit": null,
+      "two_omit": null,
+      "one_guard": null
+    }
+  },
+  "878": {
+    "lincir": {
+      "choice": "B00CJQGYNA",
+      "code": "?1",
+      "over": null,
+      "omit": "unknown",
+      "two_omit": "unknown",
+      "one_guard": null
+    },
+    "old": {
+      "choice": "B00AK0QVGW",
+      "code": "01",
+      "over": null,
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    },
+    "paired": {
+      "choice": "B00ADHI80Y",
+      "code": "01",
+      "over": null,
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    },
+    "fixed": {
+      "choice": "B007T4AUO6",
+      "code": "11",
+      "over": null,
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    },
+    "trained": {
+      "choice": "B0062X3CDG",
+      "code": "11",
+      "over": null,
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    }
+  },
+  "881": {
+    "lincir": {
+      "choice": "B004AZAGFU",
+      "code": "11",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "old": {
+      "choice": "B004AZAGFU",
+      "code": "11",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "paired": {
+      "choice": "B004AZAGFU",
+      "code": "11",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "fixed": {
+      "choice": "B0092SC112",
+      "code": "11",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "trained": {
+      "choice": "B004AZAGFU",
+      "code": "11",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "pass"
+    }
+  },
+  "968": {
+    "lincir": {
+      "choice": "B00A13D3WI",
+      "code": "111",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    },
+    "old": {
+      "choice": "B00A13D3WI",
+      "code": "111",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    },
+    "paired": {
+      "choice": "B00A13D3WI",
+      "code": "111",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    },
+    "fixed": {
+      "choice": "B004JY0DGE",
+      "code": "111",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    },
+    "trained": {
+      "choice": "B004JY0DGE",
+      "code": "111",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    }
+  },
+  "976": {
+    "lincir": {
+      "choice": "B0028UGIWO",
+      "code": "100",
+      "over": "fail",
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    },
+    "old": {
+      "choice": "B0028UGIWO",
+      "code": "100",
+      "over": "fail",
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    },
+    "paired": {
+      "choice": "B0035LBJRY",
+      "code": "101",
+      "over": "pass",
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    },
+    "fixed": {
+      "choice": "B003KYTQUI",
+      "code": "101",
+      "over": "pass",
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    },
+    "trained": {
+      "choice": "B0084DQYH8",
+      "code": "110",
+      "over": "fail",
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    }
+  },
+  "979": {
+    "lincir": {
+      "choice": "B004HHNMRK",
+      "code": "11",
+      "over": null,
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    },
+    "old": {
+      "choice": "B004HHNMRK",
+      "code": "11",
+      "over": null,
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    },
+    "paired": {
+      "choice": "B004HHNMRK",
+      "code": "11",
+      "over": null,
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    },
+    "fixed": {
+      "choice": "B009HU9HN0",
+      "code": "00",
+      "over": null,
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    },
+    "trained": {
+      "choice": "B009HU9HN0",
+      "code": "00",
+      "over": null,
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    }
+  },
+  "986": {
+    "lincir": {
+      "choice": "B0063YJ4LS",
+      "code": "01",
+      "over": "pass",
+      "omit": "fail",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "old": {
+      "choice": "B0063YJ4LS",
+      "code": "01",
+      "over": "pass",
+      "omit": "fail",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "paired": {
+      "choice": "B0063YJ4LS",
+      "code": "01",
+      "over": "pass",
+      "omit": "fail",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "fixed": {
+      "choice": "B0063YJ4LS",
+      "code": "01",
+      "over": "pass",
+      "omit": "fail",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "trained": {
+      "choice": "B0063YJ4LS",
+      "code": "01",
+      "over": "pass",
+      "omit": "fail",
+      "two_omit": null,
+      "one_guard": "pass"
+    }
+  },
+  "1063": {
+    "lincir": {
+      "choice": "B00BF61DR2",
+      "code": "11",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "old": {
+      "choice": "B00BF61DR2",
+      "code": "11",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "paired": {
+      "choice": "B00BF61DR2",
+      "code": "11",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "fixed": {
+      "choice": "B00BF61DR2",
+      "code": "11",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "trained": {
+      "choice": "B00BF61DR2",
+      "code": "11",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "pass"
+    }
+  },
+  "1091": {
+    "lincir": {
+      "choice": "B00DDYQOZA",
+      "code": "1?1",
+      "over": "pass",
+      "omit": "unknown",
+      "two_omit": "unknown",
+      "one_guard": null
+    },
+    "old": {
+      "choice": "B00DDYQOZA",
+      "code": "1?1",
+      "over": "pass",
+      "omit": "unknown",
+      "two_omit": "unknown",
+      "one_guard": null
+    },
+    "paired": {
+      "choice": "B00DDYQOZA",
+      "code": "1?1",
+      "over": "pass",
+      "omit": "unknown",
+      "two_omit": "unknown",
+      "one_guard": null
+    },
+    "fixed": {
+      "choice": "B00A182ZQS",
+      "code": "100",
+      "over": "fail",
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    },
+    "trained": {
+      "choice": "B00A182ZQS",
+      "code": "100",
+      "over": "fail",
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    }
+  },
+  "1111": {
+    "lincir": {
+      "choice": "B0028UGIWO",
+      "code": "111",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    },
+    "old": {
+      "choice": "B0028UGIWO",
+      "code": "111",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    },
+    "paired": {
+      "choice": "B0028UGIWO",
+      "code": "111",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    },
+    "fixed": {
+      "choice": "B004JY0DGE",
+      "code": "111",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    },
+    "trained": {
+      "choice": "B004JY0DGE",
+      "code": "111",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    }
+  },
+  "1151": {
+    "lincir": {
+      "choice": "B00B3M2ZZM",
+      "code": "100",
+      "over": "fail",
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    },
+    "old": {
+      "choice": "B00B3M2ZZM",
+      "code": "100",
+      "over": "fail",
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    },
+    "paired": {
+      "choice": "B00B3M2ZZM",
+      "code": "100",
+      "over": "fail",
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    },
+    "fixed": {
+      "choice": "B00D70X6WE",
+      "code": "110",
+      "over": "fail",
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    },
+    "trained": {
+      "choice": "B00B3M2ZZM",
+      "code": "100",
+      "over": "fail",
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    }
+  },
+  "1205": {
+    "lincir": {
+      "choice": "B0055POIVC",
+      "code": "11",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "old": {
+      "choice": "B0055POIVC",
+      "code": "11",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "paired": {
+      "choice": "B0055POIVC",
+      "code": "11",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "fixed": {
+      "choice": "B000P6EQCC",
+      "code": "11",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "trained": {
+      "choice": "B0055POIVC",
+      "code": "11",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "pass"
+    }
+  },
+  "1330": {
+    "lincir": {
+      "choice": "B008JDV50Y",
+      "code": "1",
+      "over": "pass",
+      "omit": null,
+      "two_omit": null,
+      "one_guard": null
+    },
+    "old": {
+      "choice": "B008JDV50Y",
+      "code": "1",
+      "over": "pass",
+      "omit": null,
+      "two_omit": null,
+      "one_guard": null
+    },
+    "paired": {
+      "choice": "B008JDV50Y",
+      "code": "1",
+      "over": "pass",
+      "omit": null,
+      "two_omit": null,
+      "one_guard": null
+    },
+    "fixed": {
+      "choice": "B008JDV50Y",
+      "code": "1",
+      "over": "pass",
+      "omit": null,
+      "two_omit": null,
+      "one_guard": null
+    },
+    "trained": {
+      "choice": "B008JDV50Y",
+      "code": "1",
+      "over": "pass",
+      "omit": null,
+      "two_omit": null,
+      "one_guard": null
+    }
+  },
+  "1395": {
+    "lincir": {
+      "choice": "B004CMPHN2",
+      "code": "110",
+      "over": "fail",
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    },
+    "old": {
+      "choice": "B00E4V2PJ0",
+      "code": "100",
+      "over": "fail",
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    },
+    "paired": {
+      "choice": "B00E4V2PJ0",
+      "code": "100",
+      "over": "fail",
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    },
+    "fixed": {
+      "choice": "B004CMPHN2",
+      "code": "110",
+      "over": "fail",
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    },
+    "trained": {
+      "choice": "B004CMPHN2",
+      "code": "110",
+      "over": "fail",
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    }
+  },
+  "1403": {
+    "lincir": {
+      "choice": "B00AU3Q8DK",
+      "code": "111",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    },
+    "old": {
+      "choice": "B00AU3Q8DK",
+      "code": "111",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    },
+    "paired": {
+      "choice": "B000P6EQCC",
+      "code": "011",
+      "over": "pass",
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    },
+    "fixed": {
+      "choice": "B0015O8JLC",
+      "code": "111",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    },
+    "trained": {
+      "choice": "B0015O8JLC",
+      "code": "111",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    }
+  },
+  "1404": {
+    "lincir": {
+      "choice": "B00G70XYNM",
+      "code": "11",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "old": {
+      "choice": "B008O2FHMW",
+      "code": "?1",
+      "over": "pass",
+      "omit": "unknown",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "paired": {
+      "choice": "B008O2FHMW",
+      "code": "?1",
+      "over": "pass",
+      "omit": "unknown",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "fixed": {
+      "choice": "B00G70XYNM",
+      "code": "11",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "trained": {
+      "choice": "B00G70XYNM",
+      "code": "11",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "pass"
+    }
+  },
+  "1425": {
+    "lincir": {
+      "choice": "B00774VDGW",
+      "code": "1?0",
+      "over": "fail",
+      "omit": "unknown",
+      "two_omit": "unknown",
+      "one_guard": null
+    },
+    "old": {
+      "choice": "B0089EELWM",
+      "code": "111",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    },
+    "paired": {
+      "choice": "B0089EELWM",
+      "code": "111",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    },
+    "fixed": {
+      "choice": "B00774VDGW",
+      "code": "1?0",
+      "over": "fail",
+      "omit": "unknown",
+      "two_omit": "unknown",
+      "one_guard": null
+    },
+    "trained": {
+      "choice": "B00774VDGW",
+      "code": "1?0",
+      "over": "fail",
+      "omit": "unknown",
+      "two_omit": "unknown",
+      "one_guard": null
+    }
+  },
+  "1473": {
+    "lincir": {
+      "choice": "B00AK0QVGW",
+      "code": "10",
+      "over": null,
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    },
+    "old": {
+      "choice": "B00AK0QVGW",
+      "code": "10",
+      "over": null,
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    },
+    "paired": {
+      "choice": "B00AK0QVGW",
+      "code": "10",
+      "over": null,
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    },
+    "fixed": {
+      "choice": "B0015O8JLC",
+      "code": "10",
+      "over": null,
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    },
+    "trained": {
+      "choice": "B000PAOV5A",
+      "code": "11",
+      "over": null,
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    }
+  },
+  "1503": {
+    "lincir": {
+      "choice": "B00AK0UWM6",
+      "code": "00",
+      "over": null,
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    },
+    "old": {
+      "choice": "B00AK0UWM6",
+      "code": "00",
+      "over": null,
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    },
+    "paired": {
+      "choice": "B00AK0UWM6",
+      "code": "00",
+      "over": null,
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    },
+    "fixed": {
+      "choice": "B002ZCXVFW",
+      "code": "01",
+      "over": null,
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    },
+    "trained": {
+      "choice": "B00AK0UWM6",
+      "code": "00",
+      "over": null,
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    }
+  },
+  "1591": {
+    "lincir": {
+      "choice": "B004N1PWSM",
+      "code": "1?1",
+      "over": "pass",
+      "omit": "unknown",
+      "two_omit": "unknown",
+      "one_guard": null
+    },
+    "old": {
+      "choice": "B004N1PWSM",
+      "code": "1?1",
+      "over": "pass",
+      "omit": "unknown",
+      "two_omit": "unknown",
+      "one_guard": null
+    },
+    "paired": {
+      "choice": "B004N1PWSM",
+      "code": "1?1",
+      "over": "pass",
+      "omit": "unknown",
+      "two_omit": "unknown",
+      "one_guard": null
+    },
+    "fixed": {
+      "choice": "B004N1PWSM",
+      "code": "1?1",
+      "over": "pass",
+      "omit": "unknown",
+      "two_omit": "unknown",
+      "one_guard": null
+    },
+    "trained": {
+      "choice": "B000P6EQCC",
+      "code": "101",
+      "over": "pass",
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    }
+  },
+  "1600": {
+    "lincir": {
+      "choice": "B0062X3CDG",
+      "code": "0",
+      "over": null,
+      "omit": "fail",
+      "two_omit": null,
+      "one_guard": null
+    },
+    "old": {
+      "choice": "B00CO8F69G",
+      "code": "0",
+      "over": null,
+      "omit": "fail",
+      "two_omit": null,
+      "one_guard": null
+    },
+    "paired": {
+      "choice": "B00B065FH6",
+      "code": "0",
+      "over": null,
+      "omit": "fail",
+      "two_omit": null,
+      "one_guard": null
+    },
+    "fixed": {
+      "choice": "B0062X3CDG",
+      "code": "0",
+      "over": null,
+      "omit": "fail",
+      "two_omit": null,
+      "one_guard": null
+    },
+    "trained": {
+      "choice": "B0062X3CDG",
+      "code": "0",
+      "over": null,
+      "omit": "fail",
+      "two_omit": null,
+      "one_guard": null
+    }
+  },
+  "1606": {
+    "lincir": {
+      "choice": "B00AL1QEGM",
+      "code": "1",
+      "over": "pass",
+      "omit": null,
+      "two_omit": null,
+      "one_guard": null
+    },
+    "old": {
+      "choice": "B00AL1QEGM",
+      "code": "1",
+      "over": "pass",
+      "omit": null,
+      "two_omit": null,
+      "one_guard": null
+    },
+    "paired": {
+      "choice": "B00AL1QEGM",
+      "code": "1",
+      "over": "pass",
+      "omit": null,
+      "two_omit": null,
+      "one_guard": null
+    },
+    "fixed": {
+      "choice": "B00AL1QEGM",
+      "code": "1",
+      "over": "pass",
+      "omit": null,
+      "two_omit": null,
+      "one_guard": null
+    },
+    "trained": {
+      "choice": "B00AL1QEGM",
+      "code": "1",
+      "over": "pass",
+      "omit": null,
+      "two_omit": null,
+      "one_guard": null
+    }
+  },
+  "1778": {
+    "lincir": {
+      "choice": "B005HFYGOO",
+      "code": "111",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    },
+    "old": {
+      "choice": "B005HFYGOO",
+      "code": "111",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    },
+    "paired": {
+      "choice": "B005HFYGOO",
+      "code": "111",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    },
+    "fixed": {
+      "choice": "B00EK930UY",
+      "code": "011",
+      "over": "pass",
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    },
+    "trained": {
+      "choice": "B005HFYGOO",
+      "code": "111",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    }
+  },
+  "1780": {
+    "lincir": {
+      "choice": "B003U0TTIQ",
+      "code": "001",
+      "over": "pass",
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    },
+    "old": {
+      "choice": "B003U0TTIQ",
+      "code": "001",
+      "over": "pass",
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    },
+    "paired": {
+      "choice": "B003U0TTIQ",
+      "code": "001",
+      "over": "pass",
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    },
+    "fixed": {
+      "choice": "B00B3M2ZZM",
+      "code": "011",
+      "over": "pass",
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    },
+    "trained": {
+      "choice": "B00B3M2ZZM",
+      "code": "011",
+      "over": "pass",
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    }
+  },
+  "1794": {
+    "lincir": {
+      "choice": "B007PY6GJ8",
+      "code": "1?",
+      "over": null,
+      "omit": "unknown",
+      "two_omit": "unknown",
+      "one_guard": null
+    },
+    "old": {
+      "choice": "B007PY6GJ8",
+      "code": "1?",
+      "over": null,
+      "omit": "unknown",
+      "two_omit": "unknown",
+      "one_guard": null
+    },
+    "paired": {
+      "choice": "B007PY6GJ8",
+      "code": "1?",
+      "over": null,
+      "omit": "unknown",
+      "two_omit": "unknown",
+      "one_guard": null
+    },
+    "fixed": {
+      "choice": "B007PY6GJ8",
+      "code": "1?",
+      "over": null,
+      "omit": "unknown",
+      "two_omit": "unknown",
+      "one_guard": null
+    },
+    "trained": {
+      "choice": "B005UVOSB6",
+      "code": "11",
+      "over": null,
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    }
+  },
+  "1813": {
+    "lincir": {
+      "choice": "B00D0GCYG4",
+      "code": "11",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "old": {
+      "choice": "B00D0GCYG4",
+      "code": "11",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "paired": {
+      "choice": "B00D0GCYG4",
+      "code": "11",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "fixed": {
+      "choice": "B006WANIVK",
+      "code": "11",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "trained": {
+      "choice": "B006WANIVK",
+      "code": "11",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "pass"
+    }
+  },
+  "1853": {
+    "lincir": {
+      "choice": "B008NDVTRO",
+      "code": "001",
+      "over": "pass",
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    },
+    "old": {
+      "choice": "B008NDVTRO",
+      "code": "001",
+      "over": "pass",
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    },
+    "paired": {
+      "choice": "B008VENGX0",
+      "code": "001",
+      "over": "pass",
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    },
+    "fixed": {
+      "choice": "B000N63OB8",
+      "code": "101",
+      "over": "pass",
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    },
+    "trained": {
+      "choice": "B008NDVTRO",
+      "code": "001",
+      "over": "pass",
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    }
+  },
+  "1913": {
+    "lincir": {
+      "choice": "B000N63OB8",
+      "code": "111",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    },
+    "old": {
+      "choice": "B003HIX6TE",
+      "code": "1?1",
+      "over": "pass",
+      "omit": "unknown",
+      "two_omit": "unknown",
+      "one_guard": null
+    },
+    "paired": {
+      "choice": "B003HIX6TE",
+      "code": "1?1",
+      "over": "pass",
+      "omit": "unknown",
+      "two_omit": "unknown",
+      "one_guard": null
+    },
+    "fixed": {
+      "choice": "B004ZT0ZCA",
+      "code": "111",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    },
+    "trained": {
+      "choice": "B000N63OB8",
+      "code": "111",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    }
+  },
+  "1923": {
+    "lincir": {
+      "choice": "B002K6A0UW",
+      "code": "111",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    },
+    "old": {
+      "choice": "B00BGVQFQ0",
+      "code": "1?1",
+      "over": "pass",
+      "omit": "unknown",
+      "two_omit": "unknown",
+      "one_guard": null
+    },
+    "paired": {
+      "choice": "B00BGVQFQ0",
+      "code": "1?1",
+      "over": "pass",
+      "omit": "unknown",
+      "two_omit": "unknown",
+      "one_guard": null
+    },
+    "fixed": {
+      "choice": "B002X8EMGA",
+      "code": "111",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    },
+    "trained": {
+      "choice": "B002X8EMGA",
+      "code": "111",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": "pass",
+      "one_guard": null
+    }
+  },
+  "1925": {
+    "lincir": {
+      "choice": "B00A04D1RU",
+      "code": "1?",
+      "over": null,
+      "omit": "unknown",
+      "two_omit": "unknown",
+      "one_guard": null
+    },
+    "old": {
+      "choice": "B008ADPLAI",
+      "code": "00",
+      "over": null,
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    },
+    "paired": {
+      "choice": "B00A04D1RU",
+      "code": "1?",
+      "over": null,
+      "omit": "unknown",
+      "two_omit": "unknown",
+      "one_guard": null
+    },
+    "fixed": {
+      "choice": "B005HFYGOO",
+      "code": "10",
+      "over": null,
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    },
+    "trained": {
+      "choice": "B005HFYGOO",
+      "code": "10",
+      "over": null,
+      "omit": "fail",
+      "two_omit": "fail",
+      "one_guard": null
+    }
+  },
+  "1944": {
+    "lincir": {
+      "choice": "B00B065FH6",
+      "code": "11",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "old": {
+      "choice": "B003L77ZZC",
+      "code": "10",
+      "over": "fail",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "fail"
+    },
+    "paired": {
+      "choice": "B003L77ZZC",
+      "code": "10",
+      "over": "fail",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "fail"
+    },
+    "fixed": {
+      "choice": "B00B065FH6",
+      "code": "11",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "pass"
+    },
+    "trained": {
+      "choice": "B00B065FH6",
+      "code": "11",
+      "over": "pass",
+      "omit": "pass",
+      "two_omit": null,
+      "one_guard": "pass"
+    }
+  }
+}

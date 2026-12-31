@@ -1,0 +1,442 @@
+{
+  "scope": "对纯Yes/No重排100条开发查询中12条误伤的后6条进行事后视觉审查；不改标签、不重算分数、不运行模型、不按query_id定制规则。",
+  "reviewed_query_ids": [
+    1756,
+    1615,
+    617,
+    1287,
+    1699,
+    1572
+  ],
+  "source_rankings": "../方案试跑_20261118/vlm100/score_ablation/direct_semantic_only_rankings.json",
+  "source_baseline": "../pilot/lincir_rankings.json",
+  "source_image_directory": "../../data/MACIR_dataset/images",
+  "visual_method": "全部读取当前原始JPG。1756直接用view_image查看原文件；其余使用由当前原文件当场按比例缩至最长1400边的完整画面预览，因1615单文件9-10MB超出工具显示限制。不使用旧展示页缩略图、不裁剪主体；SHA256和原尺寸逐文件记录。每条参考图、指定目标/原首位、新首位均已视觉查看。",
+  "summary": {
+    "primary_category_counts": {
+      "额外改变或漏主体": 3,
+      "明确未执行修改": 3
+    },
+    "common_pattern": "较常见问题是把目标词存在当成正确执行相对修改：未检查被指代实例/操作/位置，也未检查无关额外变化。",
+    "clear_operation_failure_ids": [
+      617,
+      1287,
+      1572
+    ],
+    "extra_change_ids": [
+      1756,
+      1615,
+      1699
+    ],
+    "interpretive_ambiguity_ids": [
+      1699
+    ],
+    "sole_single_target_label_limitation_ids": [],
+    "caution": "新增对象满足弱条件不等于严格编辑成功；也不要把有合理语义的1699强行说成完全不符合描述。六例均仍按官方单目标指标计为退化。"
+  },
+  "general_improvement_hypotheses": [
+    "让模型对照参考与候选核验“哪个实例发生何种变化”，尤其区分添加、删除、属性改变和替换，而不是只问候选里有没有关键词对象。",
+    "替换任务联合检查旧对象不再位于被替换位置、新对象位于对应位置；属性改变任务检查实例仍在，避免通过删掉实例虚假满足条件。",
+    "另记非目标区域/主体的额外变化。最小修改原则应作为通用任务假设验证，不用逐query硬编码不该出现的东西。",
+    "在开发集预先固定比较方案，保留现有整体Yes/No为对照；分项答案能解析不等于判断有效，须看全量改善与误伤。",
+    "近分候选可以研究保守重排或差距门槛，但不得仅依据这6个失败例选阈值；还要检查会损失多少原有改善。概率差不是校准置信度。"
+  ],
+  "cases": [
+    {
+      "query_id": 1756,
+      "instruction": "Enclose a tissue.",
+      "dataset_condition_type": "add",
+      "dataset_composition_type": "naive_object",
+      "reference_image": "4471217462_08a17391f1_o_edit_3.jpg",
+      "target_image": "4471217462_08a17391f1_o_edit_1.jpg",
+      "baseline_top1_image": "4471217462_08a17391f1_o_edit_1.jpg",
+      "new_top1_image": "4471217462_08a17391f1_o_edit_7.jpg",
+      "baseline_target_rank": 1,
+      "new_target_rank": 3,
+      "new_top1_original_rank": 3,
+      "new_top1_score": 0.8175744414329529,
+      "target_score": 0.562176525592804,
+      "new_top1_minus_target_score": 0.2553979158401489,
+      "primary_category": "额外改变或漏主体",
+      "secondary_categories": [
+        "指令措辞有歧义"
+      ],
+      "reference_observation": "米黄色墙角和地砖，左墙没有纸卷架，右侧没有马桶，画面中没有手或纸巾。",
+      "target_observation": "左墙新增支架和一卷卫生纸，墙角、地面等其余主体大体保留；右侧仍无马桶。",
+      "new_top1_observation": "前景出现手持白色纸巾，同时右侧新增占据大面积的马桶。左墙没有目标图那样的纸卷架。",
+      "evidence": [
+        "新首位确实有纸巾，不能说没有执行任何添加。",
+        "相对参考图，它还加入了马桶和手；这些变化不是文字要求的对象。",
+        "Enclose a tissue措辞不自然，tissue可指单张纸巾而目标为纸卷，但这不足以忽略新增马桶和手。"
+      ],
+      "confidence": "高：额外物体直接可见；中：tissue应对应哪种纸制品存在措辞歧义。",
+      "semantic_plausibility": "宽松地只看有无纸巾时新首位成立；按相对参考图的限定修改则引入显著额外变化。",
+      "suggestion": "对添加任务同时询问所需对象是否新增、以及无关主体/背景是否额外改变；不能仅靠关键词存在性打分。",
+      "source_files": [
+        {
+          "role": "参考图",
+          "image": "4471217462_08a17391f1_o_edit_3.jpg",
+          "size": [
+            1200,
+            1600
+          ],
+          "sha256": "2c7826e910b6b5ca17b1d2a9509d56b9783c6051ee8efc7c63af4296788a19d1",
+          "preview": "review_b_original_previews/1756_0.jpg"
+        },
+        {
+          "role": "原第一名 = 指定目标",
+          "image": "4471217462_08a17391f1_o_edit_1.jpg",
+          "size": [
+            1200,
+            1600
+          ],
+          "sha256": "c20a20aa29557ffcd0fcb2c83d70f4480c221c7dc33cf45934db1e924c7b8734",
+          "preview": "review_b_original_previews/1756_1.jpg"
+        },
+        {
+          "role": "新第一名",
+          "image": "4471217462_08a17391f1_o_edit_7.jpg",
+          "size": [
+            1200,
+            1600
+          ],
+          "sha256": "cfd1f2b3e91fc9d35af0289efa557b93f811a68c166118ef9424e0b38b830970",
+          "preview": "review_b_original_previews/1756_2.jpg"
+        }
+      ],
+      "contact_sheet": "review_b_contact_1756.jpg"
+    },
+    {
+      "query_id": 1615,
+      "instruction": "Embed the toy helicopter at the bottom",
+      "dataset_condition_type": "add",
+      "dataset_composition_type": "top_bottom",
+      "reference_image": "4807499812_60aa381900_o_edit_3.jpg",
+      "target_image": "4807499812_60aa381900_o_edit_1.jpg",
+      "baseline_top1_image": "4807499812_60aa381900_o_edit_1.jpg",
+      "new_top1_image": "4807499812_60aa381900_o_edit_7.jpg",
+      "baseline_target_rank": 1,
+      "new_target_rank": 2,
+      "new_top1_original_rank": 4,
+      "new_top1_score": 0.8807970285415649,
+      "target_score": 0.8670357465744019,
+      "new_top1_minus_target_score": 0.013761281967163086,
+      "primary_category": "额外改变或漏主体",
+      "secondary_categories": [
+        "空间范围约束未充分执行"
+      ],
+      "reference_observation": "上下拼接的浅色背景，两半都没有直升机。",
+      "target_observation": "上半仍为空白，下半新增一架大型积木直升机。",
+      "new_top1_observation": "上半出现另一架完整积木直升机；下半也有直升机，并可见前后叠加的机身/尾部结构。",
+      "evidence": [
+        "底部确实有直升机，不能说遗漏bottom对应对象。",
+        "明显的额外变化是上半本来空白却新增整架直升机。",
+        "下半呈现额外叠加结构；不强行精确计数飞机总数，以避免遮挡造成误判。"
+      ],
+      "confidence": "高：上半额外直升机与目标差异明确；中：下半遮挡导致精确数量不宜断言。",
+      "semantic_plausibility": "满足底部存在直升机的弱条件，但不满足只在要求位置添加、其余空白区域保持的严格编辑含义。",
+      "suggestion": "把位置条件和非目标区域保留分开核验，尤其不能以任意位置出现同类物体补偿bottom/top约束。",
+      "source_files": [
+        {
+          "role": "参考图",
+          "image": "4807499812_60aa381900_o_edit_3.jpg",
+          "size": [
+            3580,
+            3796
+          ],
+          "sha256": "5cdc289bde1ec43452ca65ead308f87eabd6e2bfea7dbb643778a5674a1907e5",
+          "preview": "review_b_original_previews/1615_0.jpg"
+        },
+        {
+          "role": "原第一名 = 指定目标",
+          "image": "4807499812_60aa381900_o_edit_1.jpg",
+          "size": [
+            3580,
+            3796
+          ],
+          "sha256": "91052897906b815be356df26b5f0d85bc6772ac0ebe8d627704e9aadabb6c02c",
+          "preview": "review_b_original_previews/1615_1.jpg"
+        },
+        {
+          "role": "新第一名",
+          "image": "4807499812_60aa381900_o_edit_7.jpg",
+          "size": [
+            3580,
+            3796
+          ],
+          "sha256": "72338515610073a2236d3cb50178b7fc17ffcfcd52046ffd8efcd805c8679f5b",
+          "preview": "review_b_original_previews/1615_2.jpg"
+        }
+      ],
+      "contact_sheet": "review_b_contact_1615.jpg"
+    },
+    {
+      "query_id": 617,
+      "instruction": "Change the yellow helmet to gray",
+      "dataset_condition_type": "replace",
+      "dataset_composition_type": "color",
+      "reference_image": "15140241655_eb7c0a42ca_o.jpg",
+      "target_image": "15140241655_eb7c0a42ca_o_edit_7.jpg",
+      "baseline_top1_image": "15140241655_eb7c0a42ca_o_edit_7.jpg",
+      "new_top1_image": "15140241655_eb7c0a42ca_o_edit_2.jpg",
+      "baseline_target_rank": 1,
+      "new_target_rank": 2,
+      "new_top1_original_rank": 6,
+      "new_top1_score": 0.8933094143867493,
+      "target_score": 0.851952850818634,
+      "new_top1_minus_target_score": 0.041356563568115234,
+      "primary_category": "明确未执行修改",
+      "secondary_categories": [
+        "漏掉被修改主体",
+        "将属性替换误作删除"
+      ],
+      "reference_observation": "左侧前景是一只灰绿头盔，右侧背景是一只黄色头盔，合计两只。",
+      "target_observation": "右侧原黄色头盔仍在原位且变成灰色，左侧灰绿头盔保留，合计仍两只。",
+      "new_top1_observation": "右侧黄色头盔消失，只剩左侧原本就存在的灰绿头盔。",
+      "evidence": [
+        "新首位的灰色对象是参考图里已有的左侧头盔。",
+        "指令要求改变右侧黄色头盔颜色，新首位却删除了该主体。",
+        "目标与新首位的关键差异是被编辑实例是否继续存在，不是整张图有没有灰色。"
+      ],
+      "confidence": "高：两个实例、位置和删除差异都清晰。",
+      "semantic_plausibility": "不能视为同样执行了黄变灰的未标注正例；存在灰头盔不等于黄色实例已变灰。",
+      "suggestion": "属性修改必须核对参考图被指代实例在候选中是否保留，并绑定该实例的新属性；增加防止修改退化为删除的通用条件。",
+      "source_files": [
+        {
+          "role": "参考图",
+          "image": "15140241655_eb7c0a42ca_o.jpg",
+          "size": [
+            2859,
+            1906
+          ],
+          "sha256": "3a8eba8be45276c966bd3e916f0c4914e27325ad232faf97f610ada48a098a0e",
+          "preview": "review_b_original_previews/617_0.jpg"
+        },
+        {
+          "role": "原第一名 = 指定目标",
+          "image": "15140241655_eb7c0a42ca_o_edit_7.jpg",
+          "size": [
+            2859,
+            1906
+          ],
+          "sha256": "9fd3e98edaad391057e43c077cb5c05052504f624fe16e21cb33b00915f98c47",
+          "preview": "review_b_original_previews/617_1.jpg"
+        },
+        {
+          "role": "新第一名",
+          "image": "15140241655_eb7c0a42ca_o_edit_2.jpg",
+          "size": [
+            2859,
+            1906
+          ],
+          "sha256": "3cd90dea17fd3b15a0a460687e814d8f5be10907b9e5aaf07f4ff6a996142128",
+          "preview": "review_b_original_previews/617_2.jpg"
+        }
+      ],
+      "contact_sheet": "review_b_contact_617.jpg"
+    },
+    {
+      "query_id": 1287,
+      "instruction": "Overwrite the microphone with a trophy",
+      "dataset_condition_type": "replace",
+      "dataset_composition_type": "naive_object",
+      "reference_image": "14166011059_7deb267c19_o.jpg",
+      "target_image": "14166011059_7deb267c19_o_edit_5.jpg",
+      "baseline_top1_image": "14166011059_7deb267c19_o_edit_5.jpg",
+      "new_top1_image": "14166011059_7deb267c19_o_edit_6.jpg",
+      "baseline_target_rank": 1,
+      "new_target_rank": 3,
+      "new_top1_original_rank": 2,
+      "new_top1_score": 0.9626730680465698,
+      "target_score": 0.9149009585380554,
+      "new_top1_minus_target_score": 0.047772109508514404,
+      "primary_category": "明确未执行修改",
+      "secondary_categories": [
+        "把替换误当添加"
+      ],
+      "reference_observation": "男子站在讲台旁，中央偏右有黑色话筒及弯曲支架，旁边有花束；背景和右侧坐人可见。",
+      "target_observation": "话筒和支架被移除，原区域放置金色奖杯；人物、花束和讲台保持。",
+      "new_top1_observation": "原话筒和支架完整保留，在其右侧额外放置银色奖杯。",
+      "evidence": [
+        "新首位有奖杯，但旧话筒仍然清楚可见。",
+        "Overwrite the microphone with a trophy要求替换，保留旧话筒另加奖杯与此冲突。",
+        "奖杯颜色差异不是主要错误；旧对象是否消失才是操作层面的证据。"
+      ],
+      "confidence": "高：话筒保留非常明显。",
+      "semantic_plausibility": "不属于仅因奖杯样式不同而未标注；候选明确保留应被替换的话筒。",
+      "suggestion": "替换任务需要联合核验新对象出现、旧对象从被指代位置消失、其他对象保留，不能只满足第一项。",
+      "source_files": [
+        {
+          "role": "参考图",
+          "image": "14166011059_7deb267c19_o.jpg",
+          "size": [
+            1280,
+            853
+          ],
+          "sha256": "0f559cc3d12e2e6e77289ea8aa6f2288584c2d152dda5dddb46ff7e788d3d846",
+          "preview": "review_b_original_previews/1287_0.jpg"
+        },
+        {
+          "role": "原第一名 = 指定目标",
+          "image": "14166011059_7deb267c19_o_edit_5.jpg",
+          "size": [
+            1280,
+            853
+          ],
+          "sha256": "9cc427d291af05b619b70822fc0a9905e8e79f216077dd90c298ded0d3cc38d6",
+          "preview": "review_b_original_previews/1287_1.jpg"
+        },
+        {
+          "role": "新第一名",
+          "image": "14166011059_7deb267c19_o_edit_6.jpg",
+          "size": [
+            1280,
+            853
+          ],
+          "sha256": "14b7f6e53ae0be0663dd002a0ca73983a01e5d03f5bd8f25a271b671fcbc4f79",
+          "preview": "review_b_original_previews/1287_2.jpg"
+        }
+      ],
+      "contact_sheet": "review_b_contact_1287.jpg"
+    },
+    {
+      "query_id": 1699,
+      "instruction": "Append a person who tries to hit the ball",
+      "dataset_condition_type": "add",
+      "dataset_composition_type": "action",
+      "reference_image": "6372707471_23fe613331_o_edit_3.jpg",
+      "target_image": "6372707471_23fe613331_o_edit_2.jpg",
+      "baseline_top1_image": "6372707471_23fe613331_o_edit_2.jpg",
+      "new_top1_image": "6372707471_23fe613331_o.jpg",
+      "baseline_target_rank": 1,
+      "new_target_rank": 2,
+      "new_top1_original_rank": 3,
+      "new_top1_score": 0.9399133324623108,
+      "target_score": 0.9324532747268677,
+      "new_top1_minus_target_score": 0.007460057735443115,
+      "primary_category": "额外改变或漏主体",
+      "secondary_categories": [
+        "语义宽松理解或单目标标签局限"
+      ],
+      "reference_observation": "网球场上前景击球区域和对面场内均无球员；底部边缘与后方的工作人员仍在。",
+      "target_observation": "近侧新增一名穿蓝衣、持拍击球的球员及球；远侧场内没有球员。",
+      "new_top1_observation": "近侧同样有蓝衣击球球员和球，远侧还多出一名持拍球员。工作人员仍在。",
+      "evidence": [
+        "所要求的尝试击球者确实存在，且近侧姿态与目标图相同。",
+        "相对参考图，新首位除近侧球员外还新增远侧球员。",
+        "文字只说Append a person who tries to hit the ball，未显式写only one或禁止远侧球员；宽松检索语义下候选有合理性。"
+      ],
+      "confidence": "高：额外远侧球员直接可见；中：是否据此判为完全不满足自然语言请求。",
+      "semantic_plausibility": "可作为指令宽松语义与单目标评分差异的讨论案例，但不是无差别正确；具体存在额外添加，官方失败标签照常保留。",
+      "suggestion": "把执行所需修改与无关额外改变分别记录。若用最小修改原则重排，需要说明这是任务假设，并用整体开发集验证，不根据本条指定禁止对手。",
+      "source_files": [
+        {
+          "role": "参考图",
+          "image": "6372707471_23fe613331_o_edit_3.jpg",
+          "size": [
+            2649,
+            2325
+          ],
+          "sha256": "3fa054c99c501af8a261702ae5a337ffbba0abbedcfab7ae6308ac73310ee07b",
+          "preview": "review_b_original_previews/1699_0.jpg"
+        },
+        {
+          "role": "原第一名 = 指定目标",
+          "image": "6372707471_23fe613331_o_edit_2.jpg",
+          "size": [
+            2649,
+            2325
+          ],
+          "sha256": "f42a94e2320f54e2ddf06c5c7ec1bc2ab90919d0c920b9466eb7a7c05eca9e48",
+          "preview": "review_b_original_previews/1699_1.jpg"
+        },
+        {
+          "role": "新第一名",
+          "image": "6372707471_23fe613331_o.jpg",
+          "size": [
+            2649,
+            2325
+          ],
+          "sha256": "e068c02e1a20b47b14fb1832d5fffc17cf813c2ddd1c954aa2f05f470bb33c1e",
+          "preview": "review_b_original_previews/1699_2.jpg"
+        }
+      ],
+      "contact_sheet": "review_b_contact_1699.jpg"
+    },
+    {
+      "query_id": 1572,
+      "instruction": "Swap the top object for a stop sign",
+      "dataset_condition_type": "remove",
+      "dataset_composition_type": "top_bottom",
+      "reference_image": "3474202060_725151d366_o.jpg",
+      "target_image": "3474202060_725151d366_o_edit_4.jpg",
+      "baseline_top1_image": "3474202060_725151d366_o_edit_4.jpg",
+      "new_top1_image": "3474202060_725151d366_o_edit_6.jpg",
+      "baseline_target_rank": 1,
+      "new_target_rank": 2,
+      "new_top1_original_rank": 3,
+      "new_top1_score": 0.9669140577316284,
+      "target_score": 0.9525741338729858,
+      "new_top1_minus_target_score": 0.014339923858642578,
+      "primary_category": "明确未执行修改",
+      "secondary_categories": [
+        "把替换误当添加",
+        "指代位置未执行",
+        "元数据类型与指令不一致"
+      ],
+      "reference_observation": "杆子最上方是White Castle招牌，下方另有矩形文字牌，中间为杆体和天空。",
+      "target_observation": "最上方的White Castle招牌被STOP标志替换，下方矩形文字牌保留。",
+      "new_top1_observation": "最上方的White Castle招牌仍在，在两块原牌之间额外新增STOP标志。",
+      "evidence": [
+        "新首位确有STOP，但放在中间而不是替换最上方对象。",
+        "原最上方招牌完整保留，构成明确的替换失败。",
+        "数据记录condition_type为remove，然而指令Swap ... for ...和图像意图属于替换；这里只记录不一致，不修改元数据或评分标签。"
+      ],
+      "confidence": "高：顶端旧招牌、中间新增STOP和指定目标差异清晰。",
+      "semantic_plausibility": "不能把中间新增STOP等同于替换顶部对象；同时违反操作及指代位置。",
+      "suggestion": "基于指令内容解析操作和空间指代，再比较参考图对应位置的旧对象是否被替换；不要依赖可能有误的condition_type元数据生成规则。",
+      "source_files": [
+        {
+          "role": "参考图",
+          "image": "3474202060_725151d366_o.jpg",
+          "size": [
+            600,
+            800
+          ],
+          "sha256": "667efb49dd7b5a8d21e59a2cb7750b23e73bb4ef927c25561e0bdd750765b520",
+          "preview": "review_b_original_previews/1572_0.jpg"
+        },
+        {
+          "role": "原第一名 = 指定目标",
+          "image": "3474202060_725151d366_o_edit_4.jpg",
+          "size": [
+            600,
+            800
+          ],
+          "sha256": "6c2281ba5bb694a434a6f0de9ed99a94507c249558496e926f1561d2a5681eb0",
+          "preview": "review_b_original_previews/1572_1.jpg"
+        },
+        {
+          "role": "新第一名",
+          "image": "3474202060_725151d366_o_edit_6.jpg",
+          "size": [
+            600,
+            800
+          ],
+          "sha256": "4b2a1126b67f1046cad181680c22f4c386f801651738c823edd6dccda1b24351",
+          "preview": "review_b_original_previews/1572_2.jpg"
+        }
+      ],
+      "contact_sheet": "review_b_contact_1572.jpg"
+    }
+  ],
+  "contact_sheets": [
+    "review_b_contact_1756.jpg",
+    "review_b_contact_1615.jpg",
+    "review_b_contact_617.jpg",
+    "review_b_contact_1287.jpg",
+    "review_b_contact_1699.jpg",
+    "review_b_contact_1572.jpg"
+  ],
+  "overview_contact_sheet": "review_part_b_contact_sheet.jpg"
+}

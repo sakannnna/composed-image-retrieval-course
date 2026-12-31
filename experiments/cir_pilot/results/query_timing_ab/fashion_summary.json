@@ -1,0 +1,76 @@
+{
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "n": 2017,
+  "metrics": {
+    "1": {
+      "A": [
+        66,
+        69,
+        69
+      ],
+      "B": [
+        64,
+        69,
+        70
+      ],
+      "interval": {
+        "difference_percentage_points": -0.016526194017517763,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          -0.10136847440446022,
+          0.06754560425932457
+        ],
+        "clusters": 655,
+        "replicates": 10000,
+        "warning": null
+      }
+    },
+    "10": {
+      "A": [
+        275,
+        282,
+        267
+      ],
+      "B": [
+        278,
+        282,
+        264
+      ],
+      "interval": {
+        "difference_percentage_points": 0.0,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          -0.13053020039748062,
+          0.1322095521401421
+        ],
+        "clusters": 655,
+        "replicates": 10000,
+        "warning": null
+      }
+    },
+    "50": {
+      "A": [
+        592,
+        625,
+        584
+      ],
+      "B": [
+        590,
+        624,
+        582
+      ],
+      "interval": {
+        "difference_percentage_points": -0.08263097008758884,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          -0.24606602096636002,
+          0.07880593939434657
+        ],
+        "clusters": 655,
+        "replicates": 10000,
+        "warning": null
+      }
+    }
+  }
+}

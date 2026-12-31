@@ -1,0 +1,400 @@
+{
+  "method": "Paired percentile cluster bootstrap of query-weighted means; fixed seed; descriptive uncertainty, not a guarantee of generalization or correction for multiple comparisons.",
+  "units": "MA-CIR connected filename families; CIRCO connected reference/annotated-positive image IDs. Unannotated semantic relationships are not observable.",
+  "oracle_note": "Candidate ceilings assume perfect reordering of the same ten candidates; these are bounds, not achieved model results.",
+  "datasets": {
+    "macir-heldout": {
+      "status": "complete for listed methods",
+      "n": 1621,
+      "cluster_count": 237,
+      "largest_cluster_queries": 20,
+      "methods": {
+        "lincir": {
+          "R@1": {
+            "score_percent": 25.046267735965454,
+            "difference_percentage_points": 0.0,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              0.0,
+              0.0
+            ],
+            "clusters": 237,
+            "replicates": 10000,
+            "warning": null
+          },
+          "R@5": {
+            "score_percent": 75.13880320789636,
+            "difference_percentage_points": 0.0,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              0.0,
+              0.0
+            ],
+            "clusters": 237,
+            "replicates": 10000,
+            "warning": null
+          },
+          "R@10": {
+            "score_percent": 88.03207896360271,
+            "difference_percentage_points": 0.0,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              0.0,
+              0.0
+            ],
+            "clusters": 237,
+            "replicates": 10000,
+            "warning": null
+          }
+        },
+        "direct_pure": {
+          "R@1": {
+            "score_percent": 38.30968537939544,
+            "difference_percentage_points": 13.263417643429982,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              10.477326533929816,
+              15.979151856015369
+            ],
+            "clusters": 237,
+            "replicates": 10000,
+            "warning": null
+          },
+          "R@5": {
+            "score_percent": 84.20727945712522,
+            "difference_percentage_points": 9.06847624922887,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              7.268170426065162,
+              10.821154680807254
+            ],
+            "clusters": 237,
+            "replicates": 10000,
+            "warning": null
+          },
+          "R@10": {
+            "score_percent": 88.03207896360271,
+            "difference_percentage_points": 0.0,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              0.0,
+              0.0
+            ],
+            "clusters": 237,
+            "replicates": 10000,
+            "warning": null
+          }
+        },
+        "gap0p50": {
+          "R@1": {
+            "score_percent": 37.13756940160395,
+            "difference_percentage_points": 12.091301665638495,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              9.71608832807571,
+              14.346511053957864
+            ],
+            "clusters": 237,
+            "replicates": 10000,
+            "warning": null
+          },
+          "R@5": {
+            "score_percent": 81.49290561381864,
+            "difference_percentage_points": 6.35410240592227,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              4.878011141222523,
+              7.86026846087935
+            ],
+            "clusters": 237,
+            "replicates": 10000,
+            "warning": null
+          },
+          "R@10": {
+            "score_percent": 88.03207896360271,
+            "difference_percentage_points": 0.0,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              0.0,
+              0.0
+            ],
+            "clusters": 237,
+            "replicates": 10000,
+            "warning": null
+          }
+        },
+        "edit_pure": {
+          "R@1": {
+            "score_percent": 37.38433066008637,
+            "difference_percentage_points": 12.338062924120912,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              9.455411234484767,
+              15.115676249753012
+            ],
+            "clusters": 237,
+            "replicates": 10000,
+            "warning": null
+          },
+          "R@5": {
+            "score_percent": 85.19432449105491,
+            "difference_percentage_points": 10.055521283158544,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              8.117834886100068,
+              11.975327123530716
+            ],
+            "clusters": 237,
+            "replicates": 10000,
+            "warning": null
+          },
+          "R@10": {
+            "score_percent": 88.03207896360271,
+            "difference_percentage_points": 0.0,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              0.0,
+              0.0
+            ],
+            "clusters": 237,
+            "replicates": 10000,
+            "warning": null
+          }
+        }
+      },
+      "candidate_ceiling": {
+        "R@1_oracle_top10_percent": 88.03207896360271,
+        "queries_without_target_in_top10": 194
+      }
+    },
+    "circo-val": {
+      "status": "complete for listed methods",
+      "n": 220,
+      "cluster_count": 208,
+      "largest_cluster_queries": 4,
+      "methods": {
+        "lincir": {
+          "mAP@5": {
+            "score_percent": 10.593055555555557,
+            "difference_percentage_points": 0.0,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              0.0,
+              0.0
+            ],
+            "clusters": 208,
+            "replicates": 10000,
+            "warning": null
+          },
+          "mAP@10": {
+            "score_percent": 12.266743326118327,
+            "difference_percentage_points": 0.0,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              0.0,
+              0.0
+            ],
+            "clusters": 208,
+            "replicates": 10000,
+            "warning": null
+          },
+          "mAP@25": {
+            "score_percent": 13.81772337201177,
+            "difference_percentage_points": 0.0,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              0.0,
+              0.0
+            ],
+            "clusters": 208,
+            "replicates": 10000,
+            "warning": null
+          },
+          "mAP@50": {
+            "score_percent": 14.516974938503505,
+            "difference_percentage_points": 0.0,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              0.0,
+              0.0
+            ],
+            "clusters": 208,
+            "replicates": 10000,
+            "warning": null
+          },
+          "positive_top1": {
+            "score_percent": 14.545454545454545,
+            "difference_percentage_points": 0.0,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              0.0,
+              0.0
+            ],
+            "clusters": 208,
+            "replicates": 10000,
+            "warning": null
+          }
+        },
+        "direct_pure": {
+          "mAP@5": {
+            "score_percent": 23.001010101010102,
+            "difference_percentage_points": 12.407954545454546,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              9.535384811416922,
+              15.588975156349004
+            ],
+            "clusters": 208,
+            "replicates": 10000,
+            "warning": null
+          },
+          "mAP@10": {
+            "score_percent": 22.21226851851852,
+            "difference_percentage_points": 9.945525192400192,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              7.465759817997537,
+              12.689893666289882
+            ],
+            "clusters": 208,
+            "replicates": 10000,
+            "warning": null
+          },
+          "mAP@25": {
+            "score_percent": 23.761922806836203,
+            "difference_percentage_points": 9.944199434824434,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              7.468154517705126,
+              12.68413719212546
+            ],
+            "clusters": 208,
+            "replicates": 10000,
+            "warning": null
+          },
+          "mAP@50": {
+            "score_percent": 24.46117437332794,
+            "difference_percentage_points": 9.944199434824434,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              7.468154517705126,
+              12.68413719212546
+            ],
+            "clusters": 208,
+            "replicates": 10000,
+            "warning": null
+          },
+          "positive_top1": {
+            "score_percent": 33.18181818181819,
+            "difference_percentage_points": 18.636363636363637,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              12.612612612612612,
+              25.0
+            ],
+            "clusters": 208,
+            "replicates": 10000,
+            "warning": null
+          }
+        },
+        "gap0p50": {
+          "mAP@5": {
+            "score_percent": 20.562878787878784,
+            "difference_percentage_points": 9.969823232323233,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              7.198286636675984,
+              13.033800159606612
+            ],
+            "clusters": 208,
+            "replicates": 10000,
+            "warning": null
+          },
+          "mAP@10": {
+            "score_percent": 20.4044221981722,
+            "difference_percentage_points": 8.137678872053872,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              5.739374124533172,
+              10.784577432527547
+            ],
+            "clusters": 208,
+            "replicates": 10000,
+            "warning": null
+          },
+          "mAP@25": {
+            "score_percent": 21.95597042588382,
+            "difference_percentage_points": 8.138247053872053,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              5.7365145730183,
+              10.792155585759053
+            ],
+            "clusters": 208,
+            "replicates": 10000,
+            "warning": null
+          },
+          "mAP@50": {
+            "score_percent": 22.65522199237556,
+            "difference_percentage_points": 8.138247053872053,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              5.7365145730183,
+              10.792155585759053
+            ],
+            "clusters": 208,
+            "replicates": 10000,
+            "warning": null
+          },
+          "positive_top1": {
+            "score_percent": 31.363636363636367,
+            "difference_percentage_points": 16.818181818181817,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              11.36338824930528,
+              22.46696035242291
+            ],
+            "clusters": 208,
+            "replicates": 10000,
+            "warning": null
+          }
+        },
+        "edit_pure": {
+          "mAP@5": {
+            "score_percent": 23.699494949494948,
+            "difference_percentage_points": 13.106439393939393,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              10.148989030210359,
+              16.34602543057919
+            ],
+            "clusters": 208,
+            "replicates": 10000,
+            "warning": null
+          },
+          "mAP@10": {
+            "score_percent": 22.689907006573677,
+            "difference_percentage_points": 10.423163680455346,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              7.934790665196722,
+              13.157156117047805
+            ],
+            "clusters": 208,
+            "replicates": 10000,
+            "warning": null
+          },
+          "mAP@25": {
+            "score_percent": 24.23703932191484,
+            "difference_percentage_points": 10.419315949903071,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              7.926526217050618,
+              13.158134664705198
+            ],
+            "clusters": 208,
+            "replicates": 10000,
+            "warning": null
+          },
+          "mAP@50": {
+            "score_percent": 24.936290888406575,
+            "difference_percentage_points": 10.419315949903071,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              7.926526217050618,
+              13.158134664705198
+            ],
+            "clusters": 208,
+            "replicates": 10000,
+            "warning": null
+          },
+          "positive_top1": {
+            "score_percent": 34.54545454545455,
+            "difference_percentage_points": 20.0,
+            "paired_cluster_bootstrap_95_percentile_interval": [
+              13.952184795077695,
+              26.22277526395173
+            ],
+            "clusters": 208,
+            "replicates": 10000,
+            "warning": null
+          }
+        }
+      },
+      "candidate_ceiling": {
+        "mAP@10_oracle_top10_percent": 28.251623376623375,
+        "positive_top1_oracle_top10_percent": 53.63636363636363,
+        "queries_without_annotated_positive_in_top10": 102
+      }
+    }
+  }
+}

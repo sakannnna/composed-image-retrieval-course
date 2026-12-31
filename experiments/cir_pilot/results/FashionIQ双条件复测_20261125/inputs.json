@@ -1,0 +1,986 @@
+[
+  {
+    "qid": "f0055-0",
+    "reference": "B00AOJVGYQ",
+    "candidates": [
+      "B0051N2MOI",
+      "B00BP0WWBY",
+      "B00AAOD3LO",
+      "B007IAHLOS"
+    ],
+    "instruction": "is brighter in color and is a light floral pattern"
+  },
+  {
+    "qid": "f0055-1",
+    "reference": "B00AOJVGYQ",
+    "candidates": [
+      "B0051N2MOI",
+      "B00BP0WWBY",
+      "B00AAOD3LO",
+      "B007IAHLOS"
+    ],
+    "instruction": "is brighter in color. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f0055-2",
+    "reference": "B00AOJVGYQ",
+    "candidates": [
+      "B0051N2MOI",
+      "B00BP0WWBY",
+      "B00AAOD3LO",
+      "B007IAHLOS"
+    ],
+    "instruction": "is a light floral pattern. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f0065-0",
+    "reference": "B008VIR88U",
+    "candidates": [
+      "B0060Q8032",
+      "B0052B66GY",
+      "B00GDQSTG2",
+      "B00EKZYLS8"
+    ],
+    "instruction": "is solid black and is long"
+  },
+  {
+    "qid": "f0065-1",
+    "reference": "B008VIR88U",
+    "candidates": [
+      "B0060Q8032",
+      "B0052B66GY",
+      "B00GDQSTG2",
+      "B00EKZYLS8"
+    ],
+    "instruction": "is solid black. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f0065-2",
+    "reference": "B008VIR88U",
+    "candidates": [
+      "B0060Q8032",
+      "B0052B66GY",
+      "B00GDQSTG2",
+      "B00EKZYLS8"
+    ],
+    "instruction": "is long. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f0121-0",
+    "reference": "B007XATMYA",
+    "candidates": [
+      "B00CGY7236",
+      "B004V7KUQ2",
+      "B00ABF01BM",
+      "B00D9SATFG"
+    ],
+    "instruction": "is a shorter wrap around dress and has longer sleeves"
+  },
+  {
+    "qid": "f0121-1",
+    "reference": "B007XATMYA",
+    "candidates": [
+      "B00CGY7236",
+      "B004V7KUQ2",
+      "B00ABF01BM",
+      "B00D9SATFG"
+    ],
+    "instruction": "is a shorter wrap around dress. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f0121-2",
+    "reference": "B007XATMYA",
+    "candidates": [
+      "B00CGY7236",
+      "B004V7KUQ2",
+      "B00ABF01BM",
+      "B00D9SATFG"
+    ],
+    "instruction": "has longer sleeves. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f0270-0",
+    "reference": "B0095FP7VI",
+    "candidates": [
+      "B007C3MKYC",
+      "B00FNZOKLW",
+      "B008U4K4T0",
+      "B0094S5ONM"
+    ],
+    "instruction": "Is a shimmery long sleeve short dress and sweetheart neckline"
+  },
+  {
+    "qid": "f0270-1",
+    "reference": "B0095FP7VI",
+    "candidates": [
+      "B007C3MKYC",
+      "B00FNZOKLW",
+      "B008U4K4T0",
+      "B0094S5ONM"
+    ],
+    "instruction": "Is a shimmery long sleeve short dress. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f0270-2",
+    "reference": "B0095FP7VI",
+    "candidates": [
+      "B007C3MKYC",
+      "B00FNZOKLW",
+      "B008U4K4T0",
+      "B0094S5ONM"
+    ],
+    "instruction": "sweetheart neckline. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f0285-0",
+    "reference": "B00405RUWC",
+    "candidates": [
+      "B006ZKN7UY",
+      "B00BM1IJ18",
+      "B00CF3TCRW",
+      "B0085JAH88"
+    ],
+    "instruction": "has longer sleeves and white"
+  },
+  {
+    "qid": "f0285-1",
+    "reference": "B00405RUWC",
+    "candidates": [
+      "B006ZKN7UY",
+      "B00BM1IJ18",
+      "B00CF3TCRW",
+      "B0085JAH88"
+    ],
+    "instruction": "has longer sleeves. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f0285-2",
+    "reference": "B00405RUWC",
+    "candidates": [
+      "B006ZKN7UY",
+      "B00BM1IJ18",
+      "B00CF3TCRW",
+      "B0085JAH88"
+    ],
+    "instruction": "white. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f0345-0",
+    "reference": "B0083QEJL4",
+    "candidates": [
+      "B0083Z1PAI",
+      "B009ERW1KW",
+      "B0058BWBJY",
+      "B004EHON6W"
+    ],
+    "instruction": "has slightly longer sleeves and is in solid black"
+  },
+  {
+    "qid": "f0345-1",
+    "reference": "B0083QEJL4",
+    "candidates": [
+      "B0083Z1PAI",
+      "B009ERW1KW",
+      "B0058BWBJY",
+      "B004EHON6W"
+    ],
+    "instruction": "has slightly longer sleeves. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f0345-2",
+    "reference": "B0083QEJL4",
+    "candidates": [
+      "B0083Z1PAI",
+      "B009ERW1KW",
+      "B0058BWBJY",
+      "B004EHON6W"
+    ],
+    "instruction": "is in solid black. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f0435-0",
+    "reference": "B007ZPXMXA",
+    "candidates": [
+      "B00CRH9V0Y",
+      "B00BI3W2JA",
+      "B007LARB36",
+      "B0067IDDF8"
+    ],
+    "instruction": "is shorter and is lime green"
+  },
+  {
+    "qid": "f0435-1",
+    "reference": "B007ZPXMXA",
+    "candidates": [
+      "B00CRH9V0Y",
+      "B00BI3W2JA",
+      "B007LARB36",
+      "B0067IDDF8"
+    ],
+    "instruction": "is shorter. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f0435-2",
+    "reference": "B007ZPXMXA",
+    "candidates": [
+      "B00CRH9V0Y",
+      "B00BI3W2JA",
+      "B007LARB36",
+      "B0067IDDF8"
+    ],
+    "instruction": "is lime green. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f0444-0",
+    "reference": "B007GSG3U0",
+    "candidates": [
+      "B008BDJDE2",
+      "B0038KR31I",
+      "B0085VXTRC",
+      "B00AJ1P6XQ"
+    ],
+    "instruction": "has smaller straps and is darker"
+  },
+  {
+    "qid": "f0444-1",
+    "reference": "B007GSG3U0",
+    "candidates": [
+      "B008BDJDE2",
+      "B0038KR31I",
+      "B0085VXTRC",
+      "B00AJ1P6XQ"
+    ],
+    "instruction": "has smaller straps. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f0444-2",
+    "reference": "B007GSG3U0",
+    "candidates": [
+      "B008BDJDE2",
+      "B0038KR31I",
+      "B0085VXTRC",
+      "B00AJ1P6XQ"
+    ],
+    "instruction": "is darker. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f0637-0",
+    "reference": "B007M8PCAQ",
+    "candidates": [
+      "B00B9D3JOG",
+      "B008QXCMWW",
+      "B00DOYXMA4",
+      "B0076ZYQ6G"
+    ],
+    "instruction": "is shorter and has black bordering lines around the sides"
+  },
+  {
+    "qid": "f0637-1",
+    "reference": "B007M8PCAQ",
+    "candidates": [
+      "B00B9D3JOG",
+      "B008QXCMWW",
+      "B00DOYXMA4",
+      "B0076ZYQ6G"
+    ],
+    "instruction": "is shorter. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f0637-2",
+    "reference": "B007M8PCAQ",
+    "candidates": [
+      "B00B9D3JOG",
+      "B008QXCMWW",
+      "B00DOYXMA4",
+      "B0076ZYQ6G"
+    ],
+    "instruction": "has black bordering lines around the sides. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f0657-0",
+    "reference": "B002Y2X7NE",
+    "candidates": [
+      "B0095JQU2E",
+      "B003BKNUVC",
+      "B002Y2RC8A"
+    ],
+    "instruction": "has white buttons and has smaller straps"
+  },
+  {
+    "qid": "f0657-1",
+    "reference": "B002Y2X7NE",
+    "candidates": [
+      "B0095JQU2E",
+      "B003BKNUVC",
+      "B002Y2RC8A"
+    ],
+    "instruction": "has white buttons. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f0657-2",
+    "reference": "B002Y2X7NE",
+    "candidates": [
+      "B0095JQU2E",
+      "B003BKNUVC",
+      "B002Y2RC8A"
+    ],
+    "instruction": "has smaller straps. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f0725-0",
+    "reference": "B004Z56IPC",
+    "candidates": [
+      "B00CZ6G7SQ",
+      "B004CZ7WUU",
+      "B009401NI0",
+      "B00CGY6SW2"
+    ],
+    "instruction": "patterned and grey"
+  },
+  {
+    "qid": "f0725-1",
+    "reference": "B004Z56IPC",
+    "candidates": [
+      "B00CZ6G7SQ",
+      "B004CZ7WUU",
+      "B009401NI0",
+      "B00CGY6SW2"
+    ],
+    "instruction": "patterned. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f0725-2",
+    "reference": "B004Z56IPC",
+    "candidates": [
+      "B00CZ6G7SQ",
+      "B004CZ7WUU",
+      "B009401NI0",
+      "B00CGY6SW2"
+    ],
+    "instruction": "grey. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f0777-0",
+    "reference": "B0069TD8DW",
+    "candidates": [
+      "B0085VXTRC",
+      "B002U82LUM",
+      "B002UD64NW",
+      "B008ODSK5M"
+    ],
+    "instruction": "has thinner straps and is darker"
+  },
+  {
+    "qid": "f0777-1",
+    "reference": "B0069TD8DW",
+    "candidates": [
+      "B0085VXTRC",
+      "B002U82LUM",
+      "B002UD64NW",
+      "B008ODSK5M"
+    ],
+    "instruction": "has thinner straps. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f0777-2",
+    "reference": "B0069TD8DW",
+    "candidates": [
+      "B0085VXTRC",
+      "B002U82LUM",
+      "B002UD64NW",
+      "B008ODSK5M"
+    ],
+    "instruction": "is darker. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f0830-0",
+    "reference": "B004U88SW0",
+    "candidates": [
+      "B00AEBAJU6",
+      "B003KQ0GH8",
+      "B00ALSDNIM",
+      "B009JY5GIY"
+    ],
+    "instruction": "has short sleeves and lighter colored"
+  },
+  {
+    "qid": "f0830-1",
+    "reference": "B004U88SW0",
+    "candidates": [
+      "B00AEBAJU6",
+      "B003KQ0GH8",
+      "B00ALSDNIM",
+      "B009JY5GIY"
+    ],
+    "instruction": "has short sleeves. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f0830-2",
+    "reference": "B004U88SW0",
+    "candidates": [
+      "B00AEBAJU6",
+      "B003KQ0GH8",
+      "B00ALSDNIM",
+      "B009JY5GIY"
+    ],
+    "instruction": "lighter colored. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f0849-0",
+    "reference": "B00BXB7LRA",
+    "candidates": [
+      "B00CGYK1MU",
+      "B0094KQ1NC",
+      "B007GSFG76",
+      "B003ILRLJ6"
+    ],
+    "instruction": "has a polka dot pattern and is white"
+  },
+  {
+    "qid": "f0849-1",
+    "reference": "B00BXB7LRA",
+    "candidates": [
+      "B00CGYK1MU",
+      "B0094KQ1NC",
+      "B007GSFG76",
+      "B003ILRLJ6"
+    ],
+    "instruction": "has a polka dot pattern. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f0849-2",
+    "reference": "B00BXB7LRA",
+    "candidates": [
+      "B00CGYK1MU",
+      "B0094KQ1NC",
+      "B007GSFG76",
+      "B003ILRLJ6"
+    ],
+    "instruction": "is white. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f0870-0",
+    "reference": "B0090NZVZC",
+    "candidates": [
+      "B0070L9U6M",
+      "B0065U2ZPW",
+      "B00C1RFQA4",
+      "B008B5AU1A"
+    ],
+    "instruction": "is brighter blue and is sleeveless"
+  },
+  {
+    "qid": "f0870-1",
+    "reference": "B0090NZVZC",
+    "candidates": [
+      "B0070L9U6M",
+      "B0065U2ZPW",
+      "B00C1RFQA4",
+      "B008B5AU1A"
+    ],
+    "instruction": "is brighter blue. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f0870-2",
+    "reference": "B0090NZVZC",
+    "candidates": [
+      "B0070L9U6M",
+      "B0065U2ZPW",
+      "B00C1RFQA4",
+      "B008B5AU1A"
+    ],
+    "instruction": "is sleeveless. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f1020-0",
+    "reference": "B009S3GIV0",
+    "candidates": [
+      "B007WPH9BY",
+      "B006ZUU7RU",
+      "B0099DC5Z2"
+    ],
+    "instruction": "colorful one shouldered maxi dress and is much brighter in color"
+  },
+  {
+    "qid": "f1020-1",
+    "reference": "B009S3GIV0",
+    "candidates": [
+      "B007WPH9BY",
+      "B006ZUU7RU",
+      "B0099DC5Z2"
+    ],
+    "instruction": "colorful one shouldered maxi dress. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f1020-2",
+    "reference": "B009S3GIV0",
+    "candidates": [
+      "B007WPH9BY",
+      "B006ZUU7RU",
+      "B0099DC5Z2"
+    ],
+    "instruction": "is much brighter in color. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f1152-0",
+    "reference": "B00C4Q2RPO",
+    "candidates": [
+      "B009DI5YSS",
+      "B002RHPBO4",
+      "B00D4K4IJC",
+      "B00A13GLG8"
+    ],
+    "instruction": "has longer sleeves and halter necked"
+  },
+  {
+    "qid": "f1152-1",
+    "reference": "B00C4Q2RPO",
+    "candidates": [
+      "B009DI5YSS",
+      "B002RHPBO4",
+      "B00D4K4IJC",
+      "B00A13GLG8"
+    ],
+    "instruction": "has longer sleeves. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f1152-2",
+    "reference": "B00C4Q2RPO",
+    "candidates": [
+      "B009DI5YSS",
+      "B002RHPBO4",
+      "B00D4K4IJC",
+      "B00A13GLG8"
+    ],
+    "instruction": "halter necked. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f1253-0",
+    "reference": "B00DJ7YYD0",
+    "candidates": [
+      "B00C1RQBBM",
+      "B00C97JLZ2",
+      "B00DH06JSW",
+      "B00AW80GO0"
+    ],
+    "instruction": "is solid black in color and is shorter"
+  },
+  {
+    "qid": "f1253-1",
+    "reference": "B00DJ7YYD0",
+    "candidates": [
+      "B00C1RQBBM",
+      "B00C97JLZ2",
+      "B00DH06JSW",
+      "B00AW80GO0"
+    ],
+    "instruction": "is solid black in color. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f1253-2",
+    "reference": "B00DJ7YYD0",
+    "candidates": [
+      "B00C1RQBBM",
+      "B00C97JLZ2",
+      "B00DH06JSW",
+      "B00AW80GO0"
+    ],
+    "instruction": "is shorter. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f1263-0",
+    "reference": "B00B59UOBU",
+    "candidates": [
+      "B001QCXH4W",
+      "B00COL2E4S",
+      "B004TM36ME",
+      "B00CQSPPLS"
+    ],
+    "instruction": "A shorter length and is more yellow"
+  },
+  {
+    "qid": "f1263-1",
+    "reference": "B00B59UOBU",
+    "candidates": [
+      "B001QCXH4W",
+      "B00COL2E4S",
+      "B004TM36ME",
+      "B00CQSPPLS"
+    ],
+    "instruction": "A shorter length. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f1263-2",
+    "reference": "B00B59UOBU",
+    "candidates": [
+      "B001QCXH4W",
+      "B00COL2E4S",
+      "B004TM36ME",
+      "B00CQSPPLS"
+    ],
+    "instruction": "is more yellow. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f1353-0",
+    "reference": "B005VTKJWO",
+    "candidates": [
+      "B00AWMNYG8",
+      "B00FQARRJQ",
+      "B00BM0R2K8",
+      "B00A13GLG8"
+    ],
+    "instruction": "is black in color and shows more neck"
+  },
+  {
+    "qid": "f1353-1",
+    "reference": "B005VTKJWO",
+    "candidates": [
+      "B00AWMNYG8",
+      "B00FQARRJQ",
+      "B00BM0R2K8",
+      "B00A13GLG8"
+    ],
+    "instruction": "is black in color. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f1353-2",
+    "reference": "B005VTKJWO",
+    "candidates": [
+      "B00AWMNYG8",
+      "B00FQARRJQ",
+      "B00BM0R2K8",
+      "B00A13GLG8"
+    ],
+    "instruction": "shows more neck. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f1401-0",
+    "reference": "B00AIBYV1K",
+    "candidates": [
+      "B00BUKL1IY",
+      "B006K2RASW",
+      "B002YQ47SE",
+      "B008UEW5RO"
+    ],
+    "instruction": "has a white outline and ruffle bottom"
+  },
+  {
+    "qid": "f1401-1",
+    "reference": "B00AIBYV1K",
+    "candidates": [
+      "B00BUKL1IY",
+      "B006K2RASW",
+      "B002YQ47SE",
+      "B008UEW5RO"
+    ],
+    "instruction": "has a white outline. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f1401-2",
+    "reference": "B00AIBYV1K",
+    "candidates": [
+      "B00BUKL1IY",
+      "B006K2RASW",
+      "B002YQ47SE",
+      "B008UEW5RO"
+    ],
+    "instruction": "ruffle bottom. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f1418-0",
+    "reference": "B00530FEEY",
+    "candidates": [
+      "B00999JCXY",
+      "B0017LUFJM",
+      "B00AFDJ0HG",
+      "B007FO27IW"
+    ],
+    "instruction": "has spaghetti straps and is short"
+  },
+  {
+    "qid": "f1418-1",
+    "reference": "B00530FEEY",
+    "candidates": [
+      "B00999JCXY",
+      "B0017LUFJM",
+      "B00AFDJ0HG",
+      "B007FO27IW"
+    ],
+    "instruction": "has spaghetti straps. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f1418-2",
+    "reference": "B00530FEEY",
+    "candidates": [
+      "B00999JCXY",
+      "B0017LUFJM",
+      "B00AFDJ0HG",
+      "B007FO27IW"
+    ],
+    "instruction": "is short. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f1509-0",
+    "reference": "B009HIH1S0",
+    "candidates": [
+      "B0083Z1PAI",
+      "B005D9IGMM",
+      "B001UHFV7O",
+      "B008BFR8PQ"
+    ],
+    "instruction": "Is black and has longer sleeves"
+  },
+  {
+    "qid": "f1509-1",
+    "reference": "B009HIH1S0",
+    "candidates": [
+      "B0083Z1PAI",
+      "B005D9IGMM",
+      "B001UHFV7O",
+      "B008BFR8PQ"
+    ],
+    "instruction": "Is black. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f1509-2",
+    "reference": "B009HIH1S0",
+    "candidates": [
+      "B0083Z1PAI",
+      "B005D9IGMM",
+      "B001UHFV7O",
+      "B008BFR8PQ"
+    ],
+    "instruction": "has longer sleeves. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f1517-0",
+    "reference": "B009TM8IG8",
+    "candidates": [
+      "B00AZE6UV4",
+      "B003KQ0GH8",
+      "B00FFDZT8K",
+      "B008A4N1YK"
+    ],
+    "instruction": "is sleeveless and longer"
+  },
+  {
+    "qid": "f1517-1",
+    "reference": "B009TM8IG8",
+    "candidates": [
+      "B00AZE6UV4",
+      "B003KQ0GH8",
+      "B00FFDZT8K",
+      "B008A4N1YK"
+    ],
+    "instruction": "is sleeveless. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f1517-2",
+    "reference": "B009TM8IG8",
+    "candidates": [
+      "B00AZE6UV4",
+      "B003KQ0GH8",
+      "B00FFDZT8K",
+      "B008A4N1YK"
+    ],
+    "instruction": "longer. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f1537-0",
+    "reference": "B005644KAG",
+    "candidates": [
+      "B00BUC1QUA",
+      "B007WA3E8Q",
+      "B007U92OLM",
+      "B005ISVWM4"
+    ],
+    "instruction": "has lace at the top part and has no racerback straps"
+  },
+  {
+    "qid": "f1537-1",
+    "reference": "B005644KAG",
+    "candidates": [
+      "B00BUC1QUA",
+      "B007WA3E8Q",
+      "B007U92OLM",
+      "B005ISVWM4"
+    ],
+    "instruction": "has lace at the top part. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f1537-2",
+    "reference": "B005644KAG",
+    "candidates": [
+      "B00BUC1QUA",
+      "B007WA3E8Q",
+      "B007U92OLM",
+      "B005ISVWM4"
+    ],
+    "instruction": "has no racerback straps. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f1585-0",
+    "reference": "B0084Y6UQC",
+    "candidates": [
+      "B007PMBZ00",
+      "B007PMC8AG",
+      "B00D3A3HRC",
+      "B0076OEBY4"
+    ],
+    "instruction": "has no straps and has more green"
+  },
+  {
+    "qid": "f1585-1",
+    "reference": "B0084Y6UQC",
+    "candidates": [
+      "B007PMBZ00",
+      "B007PMC8AG",
+      "B00D3A3HRC",
+      "B0076OEBY4"
+    ],
+    "instruction": "has no straps. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f1585-2",
+    "reference": "B0084Y6UQC",
+    "candidates": [
+      "B007PMBZ00",
+      "B007PMC8AG",
+      "B00D3A3HRC",
+      "B0076OEBY4"
+    ],
+    "instruction": "has more green. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f1812-0",
+    "reference": "B007904PDM",
+    "candidates": [
+      "B004T7WY9A",
+      "B007FO27IW",
+      "B007RKKZPG",
+      "B0070TYH1M"
+    ],
+    "instruction": "The product has spaghetti straps and is less flowy"
+  },
+  {
+    "qid": "f1812-1",
+    "reference": "B007904PDM",
+    "candidates": [
+      "B004T7WY9A",
+      "B007FO27IW",
+      "B007RKKZPG",
+      "B0070TYH1M"
+    ],
+    "instruction": "The product has spaghetti straps. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f1812-2",
+    "reference": "B007904PDM",
+    "candidates": [
+      "B004T7WY9A",
+      "B007FO27IW",
+      "B007RKKZPG",
+      "B0070TYH1M"
+    ],
+    "instruction": "is less flowy. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f1817-0",
+    "reference": "B009IFOBF8",
+    "candidates": [
+      "B00BGIFKM8",
+      "B008R8BFFG",
+      "B008MZS5Y8",
+      "B00AEBAJU6"
+    ],
+    "instruction": "is tighter and is a darker color"
+  },
+  {
+    "qid": "f1817-1",
+    "reference": "B009IFOBF8",
+    "candidates": [
+      "B00BGIFKM8",
+      "B008R8BFFG",
+      "B008MZS5Y8",
+      "B00AEBAJU6"
+    ],
+    "instruction": "is tighter. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f1817-2",
+    "reference": "B009IFOBF8",
+    "candidates": [
+      "B00BGIFKM8",
+      "B008R8BFFG",
+      "B008MZS5Y8",
+      "B00AEBAJU6"
+    ],
+    "instruction": "is a darker color. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f1839-0",
+    "reference": "B00CN46SMU",
+    "candidates": [
+      "B008MVVUWQ",
+      "B008L0AOWU",
+      "B0090S58UU",
+      "B00387EZGM"
+    ],
+    "instruction": "is strapless and has the colors red"
+  },
+  {
+    "qid": "f1839-1",
+    "reference": "B00CN46SMU",
+    "candidates": [
+      "B008MVVUWQ",
+      "B008L0AOWU",
+      "B0090S58UU",
+      "B00387EZGM"
+    ],
+    "instruction": "is strapless. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f1839-2",
+    "reference": "B00CN46SMU",
+    "candidates": [
+      "B008MVVUWQ",
+      "B008L0AOWU",
+      "B0090S58UU",
+      "B00387EZGM"
+    ],
+    "instruction": "has the colors red. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f2000-0",
+    "reference": "B002M3TVJ4",
+    "candidates": [
+      "B009IE33SU",
+      "B00AW7ZRM2",
+      "B008OVO90Y",
+      "B00A8KYZSK"
+    ],
+    "instruction": "has longer sleeves and sweater dress above the knee"
+  },
+  {
+    "qid": "f2000-1",
+    "reference": "B002M3TVJ4",
+    "candidates": [
+      "B009IE33SU",
+      "B00AW7ZRM2",
+      "B008OVO90Y",
+      "B00A8KYZSK"
+    ],
+    "instruction": "has longer sleeves. Judge only this requirement. Other changes are allowed."
+  },
+  {
+    "qid": "f2000-2",
+    "reference": "B002M3TVJ4",
+    "candidates": [
+      "B009IE33SU",
+      "B00AW7ZRM2",
+      "B008OVO90Y",
+      "B00A8KYZSK"
+    ],
+    "instruction": "sweater dress above the knee. Judge only this requirement. Other changes are allowed."
+  }
+]

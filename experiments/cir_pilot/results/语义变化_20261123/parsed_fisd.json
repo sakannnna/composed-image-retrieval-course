@@ -1,0 +1,1402 @@
+[
+  {
+    "qid": 1,
+    "operation": "replace",
+    "instruction": "Change the bunches of parsley to bunches of cilantro.",
+    "old": "a photo of bunches of parsley",
+    "new": "a photo of bunches of cilantro"
+  },
+  {
+    "qid": 2,
+    "operation": "replace",
+    "instruction": "Change the color of the jay from red to blue.",
+    "old": "a photo of jay from red",
+    "new": "a photo of blue"
+  },
+  {
+    "qid": 3,
+    "operation": "remove",
+    "instruction": "Remove the cake entirely and replace it with a series of large, flat rocks arranged in a stair-like formation, still outdoors, with the human figures now sitting on the rocks.",
+    "old": "a photo of cake entirely and replace it with series of large",
+    "new": null
+  },
+  {
+    "qid": 4,
+    "operation": "replace",
+    "instruction": "Replace the vintage car with an army tank.",
+    "old": "a photo of vintage car",
+    "new": "a photo of army tank"
+  },
+  {
+    "qid": 5,
+    "operation": "replace",
+    "instruction": "Change the color of the limousine from white to black.",
+    "old": "a photo of limousine from white",
+    "new": "a photo of black"
+  },
+  {
+    "qid": 6,
+    "operation": "replace",
+    "instruction": "Change the color of the models dress from pink to blue.",
+    "old": "a photo of models dress from pink",
+    "new": "a photo of blue"
+  },
+  {
+    "qid": 7,
+    "operation": "replace",
+    "instruction": "Change the scene to a grassy field.",
+    "old": "a photo of scene",
+    "new": "a photo of grassy field"
+  },
+  {
+    "qid": 8,
+    "operation": "replace",
+    "instruction": "Change the color of the beverage to pink.",
+    "old": "a photo of beverage",
+    "new": "a photo of pink beverage"
+  },
+  {
+    "qid": 9,
+    "operation": "replace",
+    "instruction": "Change the color of the stove from white to red.",
+    "old": "a photo of stove from white",
+    "new": "a photo of red"
+  },
+  {
+    "qid": 10,
+    "operation": "replace",
+    "instruction": "Change the outdoor parking spot to an indoor garage.",
+    "old": "a photo of outdoor parking spot",
+    "new": "a photo of indoor garage"
+  },
+  {
+    "qid": 11,
+    "operation": "remove",
+    "instruction": "Remove the butterfly from the image and replace it with a centipede.",
+    "old": "a photo of butterfly from image and replace it with centipede",
+    "new": null
+  },
+  {
+    "qid": 12,
+    "operation": "replace",
+    "instruction": "Change the womans clothing to a black shirt.",
+    "old": "a photo of womans clothing",
+    "new": "a photo of black shirt"
+  },
+  {
+    "qid": 13,
+    "operation": "unparsed",
+    "instruction": "Edit the image to change the metallic face into a skull made of transparent material, while maintaining the human skeleton face shape.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 14,
+    "operation": "replace",
+    "instruction": "Change the guys clothes to casual attire.",
+    "old": "a photo of guys clothes",
+    "new": "a photo of casual attire"
+  },
+  {
+    "qid": 15,
+    "operation": "replace",
+    "instruction": "Replace the roast chicken with a vegetable stir-fry.",
+    "old": "a photo of roast chicken",
+    "new": "a photo of vegetable stir fry"
+  },
+  {
+    "qid": 16,
+    "operation": "replace",
+    "instruction": "Change the color of the robes from purple and red to blue and green.",
+    "old": "a photo of robes from purple and red",
+    "new": "a photo of blue and green"
+  },
+  {
+    "qid": 17,
+    "operation": "replace",
+    "instruction": "Replace the bowling ball with a soccer ball.",
+    "old": "a photo of bowling ball",
+    "new": "a photo of soccer ball"
+  },
+  {
+    "qid": 18,
+    "operation": "replace",
+    "instruction": "Change the setting from dessert to grass and bushes environment.",
+    "old": "a photo of setting from dessert",
+    "new": "a photo of grass and bushes environment"
+  },
+  {
+    "qid": 19,
+    "operation": "replace",
+    "instruction": "Change the color of the moth from white to black.",
+    "old": "a photo of moth from white",
+    "new": "a photo of black"
+  },
+  {
+    "qid": 20,
+    "operation": "replace",
+    "instruction": "Change the grassy lawn to a sandy beach.",
+    "old": "a photo of grassy lawn",
+    "new": "a photo of sandy beach"
+  },
+  {
+    "qid": 21,
+    "operation": "unparsed",
+    "instruction": "Edit the image to change the mans cowboy hat into a hard hat.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 22,
+    "operation": "unparsed",
+    "instruction": "Change a girl into a boy.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 23,
+    "operation": "replace",
+    "instruction": "Change the tool room background to a park setting.",
+    "old": "a photo of tool room background",
+    "new": "a photo of park setting"
+  },
+  {
+    "qid": 24,
+    "operation": "replace",
+    "instruction": "Change the type of couch from a tan one to a white wicker couch.",
+    "old": "a photo of type of couch from tan object",
+    "new": "a photo of white wicker couch"
+  },
+  {
+    "qid": 25,
+    "operation": "replace",
+    "instruction": "Change the boat to a wooden structure.",
+    "old": "a photo of boat",
+    "new": "a photo of wooden structure"
+  },
+  {
+    "qid": 26,
+    "operation": "remove",
+    "instruction": "Remove the oysters from the plates and replace them with a selection of colorful fruits.",
+    "old": "a photo of oysters from plates and replace them with selection of colorful fruits",
+    "new": null
+  },
+  {
+    "qid": 27,
+    "operation": "replace",
+    "instruction": "Change the color of the leaf that the caterpillars are crawling on to pink and green.",
+    "old": "a photo of leaf",
+    "new": "a photo of pink and green"
+  },
+  {
+    "qid": 28,
+    "operation": "replace",
+    "instruction": "Change the colors of the seahorse to blue.",
+    "old": "a photo of colors of seahorse",
+    "new": "a photo of blue seahorse"
+  },
+  {
+    "qid": 29,
+    "operation": "replace",
+    "instruction": "Change the street setting to a park environment.",
+    "old": "a photo of street setting",
+    "new": "a photo of park environment"
+  },
+  {
+    "qid": 30,
+    "operation": "unparsed",
+    "instruction": "Edit the image to replace the rack of clothes with a matching set of shelves containing cloth bins, maintaining a consistent theme.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 31,
+    "operation": "replace",
+    "instruction": "Change the color of the womans dress from tan to blue.",
+    "old": "a photo of womans dress from tan",
+    "new": "a photo of blue tan"
+  },
+  {
+    "qid": 32,
+    "operation": "replace",
+    "instruction": "Change the black cat to a white cat.",
+    "old": "a photo of black cat",
+    "new": "a photo of white cat"
+  },
+  {
+    "qid": 33,
+    "operation": "remove",
+    "instruction": "Remove some of the existing blue flowers and replace them with green icing leaves to create a more balanced and natural look.",
+    "old": "a photo of some of existing blue flowers and replace them with green icing leaves to create more balanced and natural look",
+    "new": null
+  },
+  {
+    "qid": 34,
+    "operation": "replace",
+    "instruction": "Change the gender of the performers on the ice to create an image of a woman and woman performing a routine.",
+    "old": "a photo of gender of performers",
+    "new": "a photo of create image of woman and woman performing routine"
+  },
+  {
+    "qid": 35,
+    "operation": "unparsed",
+    "instruction": "Edit the image to change the mans surroundings from a walkway to a beach.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 36,
+    "operation": "replace",
+    "instruction": "Change the color of the jeep from green to red.",
+    "old": "a photo of jeep from green",
+    "new": "a photo of red"
+  },
+  {
+    "qid": 37,
+    "operation": "replace",
+    "instruction": "Change the color of the lizard from red to green.",
+    "old": "a photo of lizard from red",
+    "new": "a photo of green"
+  },
+  {
+    "qid": 38,
+    "operation": "unparsed",
+    "instruction": "Edit the image to change the color of the bowls from copper to silver.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 39,
+    "operation": "unparsed",
+    "instruction": "Edit the image to change the mans outfit to a doctors coat and stethoscope, with medical equipment in the background.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 40,
+    "operation": "replace",
+    "instruction": "Change the man and womans attire from wedding attire to casual clothes.",
+    "old": "a photo of man and womans attire from wedding attire",
+    "new": "a photo of casual clothes"
+  },
+  {
+    "qid": 41,
+    "operation": "unparsed",
+    "instruction": "Edit the image to change the color of the mans fedora and suit to red.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 42,
+    "operation": "replace",
+    "instruction": "Change the pattern of the womans shirt from solid to striped.",
+    "old": "a photo of pattern of womans shirt from solid",
+    "new": "a photo of striped"
+  },
+  {
+    "qid": 43,
+    "operation": "replace",
+    "instruction": "Change the color and style of the brides outfit to match the grooms traditional attire.",
+    "old": "a photo of color and style of brides outfit",
+    "new": "a photo of match grooms traditional attire"
+  },
+  {
+    "qid": 44,
+    "operation": "replace",
+    "instruction": "Change the girl to a toddler.",
+    "old": "a photo of girl",
+    "new": "a photo of toddler"
+  },
+  {
+    "qid": 45,
+    "operation": "unparsed",
+    "instruction": "Edit the image to change the sand turtle into a sand sculpture of a different animal, such as a sand crab.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 46,
+    "operation": "remove",
+    "instruction": "Remove the helmet and replace the bike shirt and shorts with regular clothing.",
+    "old": "a photo of helmet and replace bike shirt and shorts with regular clothing",
+    "new": null
+  },
+  {
+    "qid": 47,
+    "operation": "replace",
+    "instruction": "Change the girls footwear from sneakers to sandals.",
+    "old": "a photo of girls footwear from sneakers",
+    "new": "a photo of sandals"
+  },
+  {
+    "qid": 48,
+    "operation": "replace",
+    "instruction": "Change the dog's color from black to brown, and adjust the room's color to better match the dog's color.",
+    "old": "a photo of dog s color from black to brown",
+    "new": "a photo of better match dog s color"
+  },
+  {
+    "qid": 49,
+    "operation": "replace",
+    "instruction": "Change the setting of the image from snowy landscape to rock.",
+    "old": "a photo of setting of image from snowy landscape",
+    "new": "a photo of rock"
+  },
+  {
+    "qid": 50,
+    "operation": "replace",
+    "instruction": "Change the basketball to a soccer ball.",
+    "old": "a photo of basketball",
+    "new": "a photo of soccer ball"
+  },
+  {
+    "qid": 51,
+    "operation": "unparsed",
+    "instruction": "Change the blow up water float into a small rowboat.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 52,
+    "operation": "unparsed",
+    "instruction": "Edit the image to change the floor from wooden to a polished marble.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 53,
+    "operation": "replace",
+    "instruction": "Change the white flowers to red roses.",
+    "old": "a photo of white flowers",
+    "new": "a photo of red roses"
+  },
+  {
+    "qid": 54,
+    "operation": "replace",
+    "instruction": "Replace the watermelon juice with pineapple juice.",
+    "old": "a photo of watermelon juice",
+    "new": "a photo of pineapple juice"
+  },
+  {
+    "qid": 55,
+    "operation": "unparsed",
+    "instruction": "Change the lion into a tiger.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 56,
+    "operation": "replace",
+    "instruction": "Change the color of mans jacket to orange.",
+    "old": "a photo of mans jacket",
+    "new": "a photo of orange jacket"
+  },
+  {
+    "qid": 57,
+    "operation": "replace",
+    "instruction": "Change the color of the flowers surrounding the SUV to red.",
+    "old": "a photo of flowers surrounding suv",
+    "new": "a photo of red suv"
+  },
+  {
+    "qid": 58,
+    "operation": "replace",
+    "instruction": "Change the woman to a man.",
+    "old": "a photo of woman",
+    "new": "a photo of man"
+  },
+  {
+    "qid": 59,
+    "operation": "replace",
+    "instruction": "Replace the second sheep with a goat.",
+    "old": "a photo of second sheep",
+    "new": "a photo of goat"
+  },
+  {
+    "qid": 60,
+    "operation": "replace",
+    "instruction": "Change the color of the parrot to blue.",
+    "old": "a photo of parrot",
+    "new": "a photo of blue parrot"
+  },
+  {
+    "qid": 61,
+    "operation": "replace",
+    "instruction": "Change the color of the ladybug from black and red to yellow and black.",
+    "old": "a photo of ladybug from black and red",
+    "new": "a photo of yellow and black"
+  },
+  {
+    "qid": 62,
+    "operation": "replace",
+    "instruction": "Change the color of the balloons from purple and pink to blue and green.",
+    "old": "a photo of balloons from purple and pink",
+    "new": "a photo of blue and green"
+  },
+  {
+    "qid": 63,
+    "operation": "unparsed",
+    "instruction": "Edit the image to change the color of the ceiling to blue.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 64,
+    "operation": "replace",
+    "instruction": "Change the surface of the street to a dirt trail.",
+    "old": "a photo of surface of street",
+    "new": "a photo of dirt trail"
+  },
+  {
+    "qid": 65,
+    "operation": "unparsed",
+    "instruction": "Edit the image to replace the flower candies with different candies that complement the chocolate theme, such as chocolate chips.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 66,
+    "operation": "replace",
+    "instruction": "Change the image to show a large white rabbit instead of a small brown hamster.",
+    "old": null,
+    "new": "a photo of show large white rabbit instead of small brown hamster"
+  },
+  {
+    "qid": 67,
+    "operation": "replace",
+    "instruction": "Change the object that the man is riding from a bicycle to a skateboard.",
+    "old": null,
+    "new": "a photo of skateboard"
+  },
+  {
+    "qid": 68,
+    "operation": "replace",
+    "instruction": "Change the mans relaxation location from a hammock to a jacuzzi.",
+    "old": "a photo of mans relaxation location from hammock",
+    "new": "a photo of jacuzzi"
+  },
+  {
+    "qid": 69,
+    "operation": "replace",
+    "instruction": "Change the color of the womans dress from mint to lavender.",
+    "old": "a photo of womans dress from mint",
+    "new": "a photo of lavender"
+  },
+  {
+    "qid": 70,
+    "operation": "unparsed",
+    "instruction": "Modify the image to replace the dog with a different animal, such as a cat.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 71,
+    "operation": "replace",
+    "instruction": "Change the object near the koala from a tree to a pole.",
+    "old": "a photo of object near koala from tree",
+    "new": "a photo of pole"
+  },
+  {
+    "qid": 72,
+    "operation": "replace",
+    "instruction": "Replace the didgeridoo with a saxophone.",
+    "old": "a photo of didgeridoo",
+    "new": "a photo of saxophone"
+  },
+  {
+    "qid": 73,
+    "operation": "replace",
+    "instruction": "Replace the statue of a giraffe with a statue of a hippo.",
+    "old": "a photo of statue of giraffe",
+    "new": "a photo of statue of hippo"
+  },
+  {
+    "qid": 74,
+    "operation": "unparsed",
+    "instruction": "Change the group of young men into a group of young women.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 75,
+    "operation": "replace",
+    "instruction": "Change the color of the carriage from white to black.",
+    "old": "a photo of carriage from white",
+    "new": "a photo of black"
+  },
+  {
+    "qid": 76,
+    "operation": "replace",
+    "instruction": "Change the setting of the image to a racing track.",
+    "old": "a photo of setting of image",
+    "new": "a photo of racing track"
+  },
+  {
+    "qid": 77,
+    "operation": "replace",
+    "instruction": "Change the womans surroundings to a traditional library setting.",
+    "old": "a photo of womans surroundings",
+    "new": "a photo of traditional library setting"
+  },
+  {
+    "qid": 78,
+    "operation": "replace",
+    "instruction": "Change the eagle to a falcon.",
+    "old": "a photo of eagle",
+    "new": "a photo of falcon"
+  },
+  {
+    "qid": 79,
+    "operation": "replace",
+    "instruction": "Change the setting of the man from sitting in a rickshaw to sitting on a park bench.",
+    "old": "a photo of setting of man from sitting in rickshaw",
+    "new": "a photo of sitting on park bench"
+  },
+  {
+    "qid": 80,
+    "operation": "replace",
+    "instruction": "Change the color of the flower in the bottom left corner of the image to red.",
+    "old": "a photo of flower",
+    "new": "a photo of red flower"
+  },
+  {
+    "qid": 81,
+    "operation": "replace",
+    "instruction": "Change the location of the printer from table to the floor.",
+    "old": "a photo of location of printer from table",
+    "new": "a photo of floor"
+  },
+  {
+    "qid": 82,
+    "operation": "replace",
+    "instruction": "Change the type of flooring to a grass surface.",
+    "old": "a photo of type of flooring",
+    "new": "a photo of grass surface"
+  },
+  {
+    "qid": 83,
+    "operation": "replace",
+    "instruction": "Change the color of the wall from yellow to blue.",
+    "old": "a photo of wall from yellow",
+    "new": "a photo of blue"
+  },
+  {
+    "qid": 84,
+    "operation": "unparsed",
+    "instruction": "Edit the image to change the costumes color scheme.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 85,
+    "operation": "replace",
+    "instruction": "Change the artichoke to a purple eggplant.",
+    "old": "a photo of artichoke",
+    "new": "a photo of purple eggplant"
+  },
+  {
+    "qid": 86,
+    "operation": "replace",
+    "instruction": "Change the scene to a tower light house beside a sandy beach.",
+    "old": "a photo of scene",
+    "new": "a photo of tower light house beside sandy beach"
+  },
+  {
+    "qid": 87,
+    "operation": "replace",
+    "instruction": "Change the color of the pot from blue to green.",
+    "old": "a photo of pot from blue",
+    "new": "a photo of green"
+  },
+  {
+    "qid": 88,
+    "operation": "replace",
+    "instruction": "Change the color of the limousine to black.",
+    "old": "a photo of limousine",
+    "new": "a photo of black limousine"
+  },
+  {
+    "qid": 89,
+    "operation": "replace",
+    "instruction": "Change the color of the house from white to blue.",
+    "old": "a photo of house from white",
+    "new": "a photo of blue"
+  },
+  {
+    "qid": 90,
+    "operation": "replace",
+    "instruction": "Change the color of the car from red to green.",
+    "old": "a photo of car from red",
+    "new": "a photo of green"
+  },
+  {
+    "qid": 91,
+    "operation": "replace",
+    "instruction": "Replace the brick wall with a mental wall.",
+    "old": "a photo of brick wall",
+    "new": "a photo of mental wall"
+  },
+  {
+    "qid": 92,
+    "operation": "replace",
+    "instruction": "Change the scene to take place in a garden with the man and woman sitting on a bench, while softly illuminated by twinkling string lights strung between trees.",
+    "old": "a photo of scene",
+    "new": "a photo of take place in garden with man and woman sitting on bench"
+  },
+  {
+    "qid": 93,
+    "operation": "replace",
+    "instruction": "Change the color of the tree leaves to red.",
+    "old": "a photo of tree leaves",
+    "new": "a photo of red leaves"
+  },
+  {
+    "qid": 94,
+    "operation": "replace",
+    "instruction": "Change the material of the bag from leather to denim.",
+    "old": "a photo of material of bag from leather",
+    "new": "a photo of denim"
+  },
+  {
+    "qid": 95,
+    "operation": "replace",
+    "instruction": "Change the womans hair color to blonde.",
+    "old": "a photo of womans hair color",
+    "new": "a photo of blonde"
+  },
+  {
+    "qid": 96,
+    "operation": "replace",
+    "instruction": "Change the color of the meat from red to green.",
+    "old": "a photo of meat from red",
+    "new": "a photo of green"
+  },
+  {
+    "qid": 97,
+    "operation": "replace",
+    "instruction": "Change the color of the SUV to red and replace the building with a park.",
+    "old": "a photo of suv",
+    "new": "a photo of red and replace building with park"
+  },
+  {
+    "qid": 98,
+    "operation": "unparsed",
+    "instruction": "Modify the image so that the bee is now sitting on a purple flower instead of a red one.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 99,
+    "operation": "replace",
+    "instruction": "Change the drink from coffee to juice.",
+    "old": "a photo of drink from coffee",
+    "new": "a photo of juice"
+  },
+  {
+    "qid": 100,
+    "operation": "unparsed",
+    "instruction": "Change the bird into a reptile.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 101,
+    "operation": "replace",
+    "instruction": "Change the color of the lilies from pink to blue.",
+    "old": "a photo of lilies from pink",
+    "new": "a photo of blue"
+  },
+  {
+    "qid": 102,
+    "operation": "replace",
+    "instruction": "Change the models outfit to a red dress and swap high heels with comfortable sneakers.",
+    "old": "a photo of models outfit",
+    "new": "a photo of red dress and swap high heels with comfortable sneakers"
+  },
+  {
+    "qid": 103,
+    "operation": "replace",
+    "instruction": "Change the color of the tree leaves to green.",
+    "old": "a photo of tree leaves",
+    "new": "a photo of green leaves"
+  },
+  {
+    "qid": 104,
+    "operation": "replace",
+    "instruction": "Change the mans pose to be leaning against the car with his hands still in his pockets.",
+    "old": "a photo of mans pose",
+    "new": "a photo of be leaning against car with his hands still in his pockets"
+  },
+  {
+    "qid": 105,
+    "operation": "replace",
+    "instruction": "Change the corner of the room to a professional music studio setting.",
+    "old": "a photo of corner of room",
+    "new": "a photo of professional music studio setting"
+  },
+  {
+    "qid": 106,
+    "operation": "replace",
+    "instruction": "Change the color of the jellyfish to pink.",
+    "old": "a photo of jellyfish",
+    "new": "a photo of pink jellyfish"
+  },
+  {
+    "qid": 107,
+    "operation": "replace",
+    "instruction": "Change the ice cream serving container to a waffle bowl.",
+    "old": "a photo of ice cream serving container",
+    "new": "a photo of waffle bowl"
+  },
+  {
+    "qid": 108,
+    "operation": "replace",
+    "instruction": "Change the color of the dress from white and black to red.",
+    "old": "a photo of dress from white and black",
+    "new": "a photo of red"
+  },
+  {
+    "qid": 109,
+    "operation": "unparsed",
+    "instruction": "Edit the image so that the jukebox is replaced with a vintage radio.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 110,
+    "operation": "replace",
+    "instruction": "Change the boat to a kayak.",
+    "old": "a photo of boat",
+    "new": "a photo of kayak"
+  },
+  {
+    "qid": 111,
+    "operation": "replace",
+    "instruction": "Change the animal from a mule to a horse.",
+    "old": "a photo of animal from mule",
+    "new": "a photo of horse"
+  },
+  {
+    "qid": 112,
+    "operation": "replace",
+    "instruction": "Change the color of the dragonfly to purple.",
+    "old": "a photo of dragonfly",
+    "new": "a photo of purple dragonfly"
+  },
+  {
+    "qid": 113,
+    "operation": "unparsed",
+    "instruction": "Change the large jeep style limousine into a classic red convertible sports car.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 114,
+    "operation": "unparsed",
+    "instruction": "Modify the image to change the floor tiles from tile to hardwood.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 115,
+    "operation": "unparsed",
+    "instruction": "Edit the image to replace the metal lamp with a vintage table lamp.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 116,
+    "operation": "replace",
+    "instruction": "Change the moths habitat from a flower to a fern leaf.",
+    "old": "a photo of moths habitat from flower",
+    "new": "a photo of fern leaf"
+  },
+  {
+    "qid": 117,
+    "operation": "replace",
+    "instruction": "Change the color of the candles to match the cake.",
+    "old": "a photo of candles",
+    "new": "a photo of match cake"
+  },
+  {
+    "qid": 118,
+    "operation": "unparsed",
+    "instruction": "Modify the image to show soccer players wearing casual clothes, rather than uniforms.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 119,
+    "operation": "replace",
+    "instruction": "Change the image to show a leopard instead of a lion.",
+    "old": null,
+    "new": "a photo of show leopard instead of lion"
+  },
+  {
+    "qid": 120,
+    "operation": "unparsed",
+    "instruction": "Edit the image to change the setting of the piano from a close-up view of the keys to a piano in a concert hall with stage lighting.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 121,
+    "operation": "remove",
+    "instruction": "Remove the raw meat and replace it with a variety of colorful fruits and vegetables.",
+    "old": "a photo of raw meat and replace it with variety of colorful fruits and vegetables",
+    "new": null
+  },
+  {
+    "qid": 122,
+    "operation": "replace",
+    "instruction": "Replace the grapefruit with a sliced watermelon on the plate.",
+    "old": "a photo of grapefruit",
+    "new": "a photo of sliced watermelon"
+  },
+  {
+    "qid": 123,
+    "operation": "remove",
+    "instruction": "Remove the hats from the men and have them reaching up to catch the frisbee instead of just standing.",
+    "old": "a photo of hats from men and have them reaching up to catch frisbee instead of just standing",
+    "new": null
+  },
+  {
+    "qid": 124,
+    "operation": "unparsed",
+    "instruction": "Edit the image to change the boys knit cap to a beret.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 125,
+    "operation": "unparsed",
+    "instruction": "Change the plain white background for a more interesting setting, such as a rustic wooden table.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 126,
+    "operation": "unparsed",
+    "instruction": "Change the flying eagle into a soaring hawk.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 127,
+    "operation": "replace",
+    "instruction": "Change the animal from a sea otter in a marine environment to a fox in a forest.",
+    "old": "a photo of animal from sea otter in marine environment",
+    "new": "a photo of fox in forest"
+  },
+  {
+    "qid": 128,
+    "operation": "unparsed",
+    "instruction": "Edit the image to change the color of the boys sports uniform.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 129,
+    "operation": "unparsed",
+    "instruction": "Edit the image to highlight a different type of impressive tableware, such as a glass or metal bowl, instead of chinaware.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 130,
+    "operation": "unparsed",
+    "instruction": "Modify the image to show a stack of croissants instead of pancakes.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 131,
+    "operation": "unparsed",
+    "instruction": "Edit the image to replace the Leffe beer with a soft drink, such as Coca-Cola.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 132,
+    "operation": "replace",
+    "instruction": "Change the setting of the image to a modern, upscale hotel room.",
+    "old": "a photo of setting of image",
+    "new": "a photo of modern"
+  },
+  {
+    "qid": 133,
+    "operation": "replace",
+    "instruction": "Change the scene to a group of young women playing musical instruments in a modern music studio.",
+    "old": "a photo of scene",
+    "new": "a photo of group of young women playing musical instruments in modern music studio"
+  },
+  {
+    "qid": 134,
+    "operation": "unparsed",
+    "instruction": "Edit the image to replace the red cherries with blueberries.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 135,
+    "operation": "unparsed",
+    "instruction": "Edit the image to change the hat the man is wearing to a New York Yankees hat.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 136,
+    "operation": "unparsed",
+    "instruction": "Edit the image to change the helmet held by the bronze person to a sword.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 137,
+    "operation": "replace",
+    "instruction": "Replace the bottle in the mans hand with a cup of coffee.",
+    "old": "a photo of bottle",
+    "new": "a photo of cup of coffee"
+  },
+  {
+    "qid": 138,
+    "operation": "unparsed",
+    "instruction": "Show a smaller group of women, without helmets, rollerblading in a park instead of skating.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 139,
+    "operation": "unparsed",
+    "instruction": "Edit the image to change the setting of the car from a building on display to a scenic outdoor environment.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 140,
+    "operation": "replace",
+    "instruction": "Change the color of the helicopter from gray to blue.",
+    "old": "a photo of helicopter from gray",
+    "new": "a photo of blue"
+  },
+  {
+    "qid": 141,
+    "operation": "replace",
+    "instruction": "Change the yellow tram to a single-decker green bus.",
+    "old": "a photo of yellow tram",
+    "new": "a photo of single decker green bus"
+  },
+  {
+    "qid": 142,
+    "operation": "remove",
+    "instruction": "Remove the vehicles from the scene and replace them with large boulders.",
+    "old": "a photo of vehicles from scene and replace them with large boulders",
+    "new": null
+  },
+  {
+    "qid": 143,
+    "operation": "unparsed",
+    "instruction": "Edit the image to show the motorcycle riding on a scenic mountain road instead of a regular road.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 144,
+    "operation": "replace",
+    "instruction": "Change the colors of the tents from red and white to blue and yellow.",
+    "old": "a photo of colors of tents from red and white",
+    "new": "a photo of blue and yellow"
+  },
+  {
+    "qid": 145,
+    "operation": "replace",
+    "instruction": "Change the color of the car that is currently gray to blue.",
+    "old": "a photo of car",
+    "new": "a photo of blue car"
+  },
+  {
+    "qid": 146,
+    "operation": "replace",
+    "instruction": "Change the location of the cat to a cozy armchair inside a house.",
+    "old": "a photo of location of cat",
+    "new": "a photo of cozy armchair inside house"
+  },
+  {
+    "qid": 147,
+    "operation": "replace",
+    "instruction": "Change the mans outfit to a red shirt and blue jeans.",
+    "old": "a photo of mans outfit",
+    "new": "a photo of red shirt and blue jeans"
+  },
+  {
+    "qid": 148,
+    "operation": "unparsed",
+    "instruction": "Edit the image to replace the seafood with a selection of different types of pastries.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 149,
+    "operation": "replace",
+    "instruction": "Change the image from color to black and white.",
+    "old": "a photo of image from color",
+    "new": "a photo of black and white"
+  },
+  {
+    "qid": 150,
+    "operation": "unparsed",
+    "instruction": "Change the monkey into a large, colorful parrot.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 151,
+    "operation": "unparsed",
+    "instruction": "Modify the image to change the spiders surroundings to a colorful, blooming meadow.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 152,
+    "operation": "replace",
+    "instruction": "Change the white vehicle to a red fire truck.",
+    "old": "a photo of white vehicle",
+    "new": "a photo of red fire truck"
+  },
+  {
+    "qid": 153,
+    "operation": "replace",
+    "instruction": "Replace the garnishes with pumpkins instead of cherries.",
+    "old": "a photo of garnishes",
+    "new": "a photo of pumpkins instead of cherries"
+  },
+  {
+    "qid": 154,
+    "operation": "replace",
+    "instruction": "Change the wooden bench to a picnic table.",
+    "old": "a photo of wooden bench",
+    "new": "a photo of picnic table"
+  },
+  {
+    "qid": 155,
+    "operation": "replace",
+    "instruction": "Change the woman in the image to a man.",
+    "old": "a photo of woman",
+    "new": "a photo of man"
+  },
+  {
+    "qid": 156,
+    "operation": "replace",
+    "instruction": "Change the scene to a more scenic location, such as a beach at sunset.",
+    "old": "a photo of scene",
+    "new": "a photo of more scenic location"
+  },
+  {
+    "qid": 157,
+    "operation": "unparsed",
+    "instruction": "Edit the image to change the mans clothing to a traditional dress from a different culture, such as a Japanese kimono.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 158,
+    "operation": "replace",
+    "instruction": "Change the black tiled floor to white marble tiles.",
+    "old": "a photo of black tiled floor",
+    "new": "a photo of white marble tiles"
+  },
+  {
+    "qid": 159,
+    "operation": "replace",
+    "instruction": "Change the color of the grapes from green to purple.",
+    "old": "a photo of grapes from green",
+    "new": "a photo of purple"
+  },
+  {
+    "qid": 160,
+    "operation": "unparsed",
+    "instruction": "Edit the image so that the bottle of milk is replaced with a bottle of orange juice.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 161,
+    "operation": "unparsed",
+    "instruction": "Change the image so that the leopard is lying down in a savannah instead of standing in a forest.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 162,
+    "operation": "replace",
+    "instruction": "Change womans sunglasses color to blue and shirt color to grey.",
+    "old": "a photo of womans sunglasses color to blue and shirt color",
+    "new": "a photo of grey color"
+  },
+  {
+    "qid": 163,
+    "operation": "replace",
+    "instruction": "Change the color of the car from maroon to blue.",
+    "old": "a photo of car from maroon",
+    "new": "a photo of blue maroon"
+  },
+  {
+    "qid": 164,
+    "operation": "unparsed",
+    "instruction": "Make the womans jacket green and change the background behind her to a scene of a lush forest.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 165,
+    "operation": "unparsed",
+    "instruction": "Edit the image to add a moss-covered tree trunk instead of the rock.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 166,
+    "operation": "replace",
+    "instruction": "Change the color of the persons shoes to black.",
+    "old": "a photo of persons shoes",
+    "new": "a photo of black shoes"
+  },
+  {
+    "qid": 167,
+    "operation": "replace",
+    "instruction": "Replace the civilian car with a military jeep.",
+    "old": "a photo of civilian car",
+    "new": "a photo of military jeep"
+  },
+  {
+    "qid": 168,
+    "operation": "replace",
+    "instruction": "Change the skateboarder from male to female.",
+    "old": "a photo of skateboarder from male",
+    "new": "a photo of female"
+  },
+  {
+    "qid": 169,
+    "operation": "replace",
+    "instruction": "Change the red panda to giant panda.",
+    "old": "a photo of red panda",
+    "new": "a photo of giant panda"
+  },
+  {
+    "qid": 170,
+    "operation": "replace",
+    "instruction": "Replace the steak in the sandwich with chicken.",
+    "old": "a photo of steak",
+    "new": "a photo of chicken"
+  },
+  {
+    "qid": 171,
+    "operation": "replace",
+    "instruction": "Change the womans shirt color to blue.",
+    "old": "a photo of womans shirt color",
+    "new": "a photo of blue color"
+  },
+  {
+    "qid": 172,
+    "operation": "replace",
+    "instruction": "Change the guys hair color to blonde.",
+    "old": "a photo of guys hair color",
+    "new": "a photo of blonde"
+  },
+  {
+    "qid": 173,
+    "operation": "replace",
+    "instruction": "Change the parking lot to a park.",
+    "old": "a photo of parking lot",
+    "new": "a photo of park"
+  },
+  {
+    "qid": 174,
+    "operation": "replace",
+    "instruction": "Change the ethnicity of the women to Asian.",
+    "old": "a photo of ethnicity of women",
+    "new": "a photo of asian"
+  },
+  {
+    "qid": 175,
+    "operation": "replace",
+    "instruction": "Change the scene from a stadium to an open countryside.",
+    "old": "a photo of scene from stadium",
+    "new": "a photo of open countryside"
+  },
+  {
+    "qid": 176,
+    "operation": "unparsed",
+    "instruction": "Edit the image to show a cup on a table with juice in it instead of milk.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 177,
+    "operation": "unparsed",
+    "instruction": "Edit the image to replace all the red straws with yellow ones to make them more harmonious with the color of the lemons.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 178,
+    "operation": "unparsed",
+    "instruction": "Edit the image to change the shape of the toilet from elongated to round.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 179,
+    "operation": "unparsed",
+    "instruction": "Edit the image to replace the bread on top of the casserole with croutons.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 180,
+    "operation": "unparsed",
+    "instruction": "Change the cow into a different animal, such as a deer.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 181,
+    "operation": "unparsed",
+    "instruction": "Edit the image to show a bathrobe hanging over the raised sink in the bathroom instead of a towel.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 182,
+    "operation": "replace",
+    "instruction": "Replace the Ham sausage topping on the pizza with fruit.",
+    "old": "a photo of ham sausage topping",
+    "new": "a photo of fruit"
+  },
+  {
+    "qid": 183,
+    "operation": "unparsed",
+    "instruction": "Edit the image to change the sculpture of a lion sitting down to a sculpture of a tiger sitting down.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 184,
+    "operation": "replace",
+    "instruction": "Change the womans top color to red.",
+    "old": "a photo of womans color",
+    "new": "a photo of red color"
+  },
+  {
+    "qid": 185,
+    "operation": "unparsed",
+    "instruction": "Change the image so that the cheetah is now lying near a fence.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 186,
+    "operation": "replace",
+    "instruction": "Change the decoration in the room to include a clock instead of a picture.",
+    "old": "a photo of decoration",
+    "new": "a photo of include clock instead of picture"
+  },
+  {
+    "qid": 187,
+    "operation": "unparsed",
+    "instruction": "Edit the image to change the gender of the character from male to female.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 188,
+    "operation": "replace",
+    "instruction": "Change the young boy to a young girl.",
+    "old": "a photo of young boy",
+    "new": "a photo of young girl"
+  },
+  {
+    "qid": 189,
+    "operation": "replace",
+    "instruction": "Replace the avocado in the salad with cheese.",
+    "old": "a photo of avocado",
+    "new": "a photo of cheese"
+  },
+  {
+    "qid": 190,
+    "operation": "replace",
+    "instruction": "Change the color of the girls hair to silver and the skirt to green.",
+    "old": "a photo of girls hair to silver and skirt",
+    "new": "a photo of green skirt"
+  },
+  {
+    "qid": 191,
+    "operation": "replace",
+    "instruction": "Change the color of the sherbet from red to blue.",
+    "old": "a photo of sherbet from red",
+    "new": "a photo of blue"
+  },
+  {
+    "qid": 192,
+    "operation": "unparsed",
+    "instruction": "Change the girls clothes into christmas outfits.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 193,
+    "operation": "unparsed",
+    "instruction": "Edit the image to show a firework instead of a missile.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 194,
+    "operation": "unparsed",
+    "instruction": "Modify the image so that the girl is now standing on a sandy beach instead of grass.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 195,
+    "operation": "replace",
+    "instruction": "Replace the plush cat with a stuffed panda.",
+    "old": "a photo of plush cat",
+    "new": "a photo of stuffed panda"
+  },
+  {
+    "qid": 196,
+    "operation": "replace",
+    "instruction": "Change the mood of the boy to be more serious.",
+    "old": "a photo of mood of boy",
+    "new": "a photo of be more serious"
+  },
+  {
+    "qid": 197,
+    "operation": "unparsed",
+    "instruction": "Modify the image to change the color of the tractor to light green.",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 198,
+    "operation": "replace",
+    "instruction": "Replace the orange juice with a different type of juice, such as lemon juice.",
+    "old": "a photo of orange juice",
+    "new": "a photo of different type of juice"
+  },
+  {
+    "qid": 199,
+    "operation": "replace",
+    "instruction": "Change the object that the woman is using to take a picture.",
+    "old": null,
+    "new": "a photo of take picture"
+  },
+  {
+    "qid": 200,
+    "operation": "replace",
+    "instruction": "Change the color of the cake to blue and the flowers to yellow.",
+    "old": "a photo of cake to blue and flowers",
+    "new": "a photo of yellow flowers"
+  }
+]

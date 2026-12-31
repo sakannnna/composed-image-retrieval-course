@@ -1,0 +1,226 @@
+{
+  "全部": {
+    "n": 144,
+    "image": 48,
+    "lincir": 83,
+    "adapted": 80,
+    "qwen": 113
+  },
+  "场景/tea": {
+    "n": 12,
+    "image": 4,
+    "lincir": 9,
+    "adapted": 9,
+    "qwen": 10
+  },
+  "单条件": {
+    "n": 96,
+    "image": 48,
+    "lincir": 59,
+    "adapted": 66,
+    "qwen": 74
+  },
+  "颜色": {
+    "n": 16,
+    "image": 15,
+    "lincir": 11,
+    "adapted": 15,
+    "qwen": 15
+  },
+  "花纹": {
+    "n": 8,
+    "image": 1,
+    "lincir": 7,
+    "adapted": 7,
+    "qwen": 7
+  },
+  "双条件": {
+    "n": 48,
+    "image": 0,
+    "lincir": 24,
+    "adapted": 14,
+    "qwen": 39
+  },
+  "组合/颜色 + 花纹": {
+    "n": 8,
+    "image": 0,
+    "lincir": 7,
+    "adapted": 4,
+    "qwen": 8
+  },
+  "场景/scarf": {
+    "n": 12,
+    "image": 4,
+    "lincir": 10,
+    "adapted": 10,
+    "qwen": 12
+  },
+  "场景/fruit": {
+    "n": 12,
+    "image": 4,
+    "lincir": 4,
+    "adapted": 4,
+    "qwen": 7
+  },
+  "数量": {
+    "n": 8,
+    "image": 4,
+    "lincir": 4,
+    "adapted": 3,
+    "qwen": 5
+  },
+  "增删": {
+    "n": 8,
+    "image": 4,
+    "lincir": 2,
+    "adapted": 2,
+    "qwen": 6
+  },
+  "组合/数量 + 增删": {
+    "n": 8,
+    "image": 0,
+    "lincir": 2,
+    "adapted": 1,
+    "qwen": 5
+  },
+  "场景/plant": {
+    "n": 12,
+    "image": 4,
+    "lincir": 4,
+    "adapted": 2,
+    "qwen": 9
+  },
+  "场景/reading": {
+    "n": 12,
+    "image": 4,
+    "lincir": 6,
+    "adapted": 5,
+    "qwen": 8
+  },
+  "对象替换": {
+    "n": 8,
+    "image": 0,
+    "lincir": 3,
+    "adapted": 3,
+    "qwen": 4
+  },
+  "相对位置": {
+    "n": 8,
+    "image": 8,
+    "lincir": 4,
+    "adapted": 6,
+    "qwen": 3
+  },
+  "组合/对象替换 + 相对位置": {
+    "n": 8,
+    "image": 0,
+    "lincir": 3,
+    "adapted": 1,
+    "qwen": 8
+  },
+  "场景/bench": {
+    "n": 12,
+    "image": 4,
+    "lincir": 4,
+    "adapted": 5,
+    "qwen": 7
+  },
+  "场景/room": {
+    "n": 12,
+    "image": 4,
+    "lincir": 10,
+    "adapted": 9,
+    "qwen": 12
+  },
+  "主体款式": {
+    "n": 8,
+    "image": 4,
+    "lincir": 7,
+    "adapted": 8,
+    "qwen": 7
+  },
+  "背景材质": {
+    "n": 8,
+    "image": 4,
+    "lincir": 6,
+    "adapted": 7,
+    "qwen": 8
+  },
+  "组合/主体款式 + 背景材质": {
+    "n": 8,
+    "image": 0,
+    "lincir": 7,
+    "adapted": 5,
+    "qwen": 8
+  },
+  "场景/lamp": {
+    "n": 12,
+    "image": 4,
+    "lincir": 10,
+    "adapted": 11,
+    "qwen": 11
+  },
+  "场景/case": {
+    "n": 12,
+    "image": 4,
+    "lincir": 4,
+    "adapted": 4,
+    "qwen": 10
+  },
+  "开合状态": {
+    "n": 8,
+    "image": 0,
+    "lincir": 4,
+    "adapted": 4,
+    "qwen": 8
+  },
+  "组合/颜色 + 开合状态": {
+    "n": 8,
+    "image": 0,
+    "lincir": 2,
+    "adapted": 1,
+    "qwen": 6
+  },
+  "场景/umbrella": {
+    "n": 12,
+    "image": 4,
+    "lincir": 8,
+    "adapted": 8,
+    "qwen": 12
+  },
+  "场景/bicycle": {
+    "n": 12,
+    "image": 4,
+    "lincir": 8,
+    "adapted": 6,
+    "qwen": 8
+  },
+  "主体朝向": {
+    "n": 8,
+    "image": 8,
+    "lincir": 7,
+    "adapted": 7,
+    "qwen": 7
+  },
+  "光照时间": {
+    "n": 8,
+    "image": 0,
+    "lincir": 4,
+    "adapted": 4,
+    "qwen": 4
+  },
+  "组合/主体朝向 + 光照时间": {
+    "n": 8,
+    "image": 0,
+    "lincir": 3,
+    "adapted": 2,
+    "qwen": 4
+  },
+  "场景/boat": {
+    "n": 12,
+    "image": 4,
+    "lincir": 6,
+    "adapted": 7,
+    "qwen": 7
+  }
+}

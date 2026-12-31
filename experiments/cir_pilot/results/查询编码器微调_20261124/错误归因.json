@@ -1,0 +1,73 @@
+{
+  "eligible_same_family": 1621,
+  "same_reference_pairs": 1879,
+  "same_text_pairs": 248,
+  "methods": {
+    "original": {
+      "top1_correct_family": 1410,
+      "correct_among_same_source_images": 489,
+      "swap_instruction": {
+        "both": 540,
+        "same_choice": 1040,
+        "both_wrong": 299,
+        "tie": 0
+      },
+      "swap_reference": {
+        "both": 235,
+        "same_choice": 13,
+        "both_wrong": 0,
+        "tie": 0
+      }
+    },
+    "ordinary": {
+      "top1_correct_family": 1525,
+      "correct_among_same_source_images": 535,
+      "swap_instruction": {
+        "both": 589,
+        "same_choice": 1109,
+        "both_wrong": 181,
+        "tie": 0
+      },
+      "swap_reference": {
+        "both": 242,
+        "same_choice": 6,
+        "both_wrong": 0,
+        "tie": 0
+      }
+    },
+    "sibling": {
+      "top1_correct_family": 1520,
+      "correct_among_same_source_images": 543,
+      "swap_instruction": {
+        "both": 601,
+        "same_choice": 1073,
+        "both_wrong": 205,
+        "tie": 0
+      },
+      "swap_reference": {
+        "both": 242,
+        "same_choice": 6,
+        "both_wrong": 0,
+        "tie": 0
+      }
+    }
+  },
+  "examples": {
+    "gained": {
+      "qid": 0,
+      "caption": "Include the dog in the left",
+      "reference": "215155186_5c4ce4fbfc_o_edit_3.jpg",
+      "old": "215155186_5c4ce4fbfc_o_edit_1.jpg",
+      "new": "215155186_5c4ce4fbfc_o_edit_2.jpg",
+      "target": "215155186_5c4ce4fbfc_o_edit_2.jpg"
+    },
+    "lost": {
+      "qid": 9,
+      "caption": "Eliminate the left bread",
+      "reference": "3120458646_0585b01f3d_o.jpg",
+      "old": "3120458646_0585b01f3d_o_edit_1.jpg",
+      "new": "3120458646_0585b01f3d_o_edit_7.jpg",
+      "target": "3120458646_0585b01f3d_o_edit_1.jpg"
+    }
+  }
+}

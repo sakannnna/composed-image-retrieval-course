@@ -1,0 +1,27 @@
+{
+  "n": 30,
+  "coverage": 2,
+  "coverage10": 3,
+  "counts": {
+    "top3": {
+      "whole": 1,
+      "average": 1,
+      "weakest": 1
+    },
+    "forced": {
+      "whole": 9,
+      "average": 9,
+      "weakest": 15
+    }
+  },
+  "paired": {
+    "top3": {
+      "gained": 0,
+      "lost": 0
+    },
+    "forced": {
+      "gained": 7,
+      "lost": 1
+    }
+  }
+}

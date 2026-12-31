@@ -1,0 +1,152 @@
+{
+  "passed": true,
+  "known_ranking_checks": 2,
+  "comparison": {
+    "image_only": {
+      "official_full_metrics": {
+        "left_right": {
+          "recall_at1": 0.0
+        },
+        "top_bottom": {
+          "recall_at1": 0.0
+        },
+        "spatial_reasoning": {
+          "recall_at1": 0.0
+        },
+        "size": {
+          "recall_at1": 0.0
+        },
+        "action": {
+          "recall_at1": 33.33333432674408
+        },
+        "color": {
+          "recall_at1": 33.33333432674408
+        },
+        "object_reasoning": {
+          "recall_at1": 33.33333432674408
+        },
+        "naive_object": {
+          "recall_at1": 33.33333432674408
+        }
+      },
+      "max_difference_percentage_points": 9.934107438880346e-07
+    },
+    "text_only": {
+      "official_full_metrics": {
+        "left_right": {
+          "recall_at1": 0.0
+        },
+        "top_bottom": {
+          "recall_at1": 100.0
+        },
+        "spatial_reasoning": {
+          "recall_at1": 0.0
+        },
+        "size": {
+          "recall_at1": 0.0
+        },
+        "action": {
+          "recall_at1": 33.33333432674408
+        },
+        "color": {
+          "recall_at1": 0.0
+        },
+        "object_reasoning": {
+          "recall_at1": 0.0
+        },
+        "naive_object": {
+          "recall_at1": 0.0
+        }
+      },
+      "max_difference_percentage_points": 9.934107438880346e-07
+    },
+    "equal_image_text": {
+      "official_full_metrics": {
+        "left_right": {
+          "recall_at1": 0.0
+        },
+        "top_bottom": {
+          "recall_at1": 0.0
+        },
+        "spatial_reasoning": {
+          "recall_at1": 0.0
+        },
+        "size": {
+          "recall_at1": 0.0
+        },
+        "action": {
+          "recall_at1": 33.33333432674408
+        },
+        "color": {
+          "recall_at1": 66.66666865348816
+        },
+        "object_reasoning": {
+          "recall_at1": 66.66666865348816
+        },
+        "naive_object": {
+          "recall_at1": 33.33333432674408
+        }
+      },
+      "max_difference_percentage_points": 1.9868214877760693e-06
+    },
+    "lincir": {
+      "official_full_metrics": {
+        "left_right": {
+          "recall_at1": 0.0
+        },
+        "top_bottom": {
+          "recall_at1": 100.0
+        },
+        "spatial_reasoning": {
+          "recall_at1": 0.0
+        },
+        "size": {
+          "recall_at1": 0.0
+        },
+        "action": {
+          "recall_at1": 33.33333432674408
+        },
+        "color": {
+          "recall_at1": 33.33333432674408
+        },
+        "object_reasoning": {
+          "recall_at1": 33.33333432674408
+        },
+        "naive_object": {
+          "recall_at1": 33.33333432674408
+        }
+      },
+      "max_difference_percentage_points": 9.934107438880346e-07
+    },
+    "searle_xl": {
+      "official_full_metrics": {
+        "left_right": {
+          "recall_at1": 33.33333432674408
+        },
+        "top_bottom": {
+          "recall_at1": 50.0
+        },
+        "spatial_reasoning": {
+          "recall_at1": 0.0
+        },
+        "size": {
+          "recall_at1": 0.0
+        },
+        "action": {
+          "recall_at1": 33.33333432674408
+        },
+        "color": {
+          "recall_at1": 0.0
+        },
+        "object_reasoning": {
+          "recall_at1": 0.0
+        },
+        "naive_object": {
+          "recall_at1": 0.0
+        }
+      },
+      "max_difference_percentage_points": 9.934107438880346e-07
+    }
+  },
+  "scope": "official scorer on identical saved features and query metadata; not an independent model implementation"
+}

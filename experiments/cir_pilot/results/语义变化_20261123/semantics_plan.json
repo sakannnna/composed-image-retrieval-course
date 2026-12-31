@@ -1,0 +1,13 @@
+{
+  "input": "Only raw instruction parsed. No composition_type, official label, target ID or GT box provided to feature extraction.",
+  "application": "Same original top ten per query. If no valid phrase, leave the existing score and ordering intact.",
+  "primary_fixed": "Starting from previous Qwen+position+edge score, add 10 times mean over parsed roles of sign*(cos(candidate_crop,text)-cos(reference_crop,text)); desired object sign +1 and removed object sign -1. No normalization of visual differences, no tuning of 10.",
+  "controls": [
+    "same formula with full-image embeddings",
+    "same local term with sign reversed",
+    "same local area with only after-image vs text; before-image omitted"
+  ],
+  "lightweight_training": "Secondary. Learn nonnegative weights for full-frame and crop changes using only development (5-fold by source family for OOF; refit all development then fix for previously observed holdout). Loss: per-query ten-way softmax on queries with retrieved target and parsed instruction, plus 0.05 * sum(weights^2)/2. The original score always has weight one. Each change feature already times 10. Bounds [0,4].",
+  "endpoint": "All-query R@1 primary; R@5 and R@10; coverage, fixed-pool target rank and paired family-bootstrap comparison with existing fusion. All signed results retained, even if worse. Holdout is previously observed.",
+  "parser_sha256": "864015ba5b752320511c9c90700f37e73b8e93d96b7b457dbb2de59455cfde17"
+}

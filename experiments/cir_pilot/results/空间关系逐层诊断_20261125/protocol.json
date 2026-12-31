@@ -1,0 +1,17 @@
+{
+  "purpose": "Localize a failure to change rankings under matched references or instructions in frozen LinCIR ViT-L/14 demo weights. Run saved physical cases through first-stage scoring, and separately decompose their archived verifier scores.",
+  "fresh_data": "All 412 author-labeled What'sUp Controlled Images A photos. Each of 103 subject/furniture combinations has left/right/on/under photographs. Five object-name-held-out folds using sorted SHA256 of each subject and round-robin assignment. No model or hyperparameter selection.",
+  "queries": {
+    "explicit": "For left/right, one reference shows the object on the furniture and only the left/right word changes; for on/under, one reference shows the object on the left. Two same-object candidate photographs with opposite relations.",
+    "preserve": "Same instruction and same two candidates. Replace the source object with the target object keeping its position relative to the same furniture. Change the reference position to reverse the answer. Source is the next different object in the sorted circular list within the identical fold and furniture group.",
+    "gold_caption": "Additional diagnostic: encode the target photograph's author-supplied gold caption using plain CLIP, without a reference or a pseudo-token."
+  },
+  "tests": [
+    "Native cosine rank on both questions, strict both-correct count and geometrical decomposition of the two signed margins.",
+    "Where position can be read from frozen activations: one fixed dual ridge readout (lambda=1) per axis and representation. Unit-normalize each sample then center using training rows only. Train on four folds and apply to the fifth. Test visual patch half differences, vision CLS, projected visual features, Phi intermediates, and text EOS at every block on the preserve query.",
+    "Scoring intervention: freeze original final query and gallery embeddings. Replace the full cosine by the product of held-out scalar spatial readouts from the query and the candidate, fitted separately on training folds. This diagnostic knows the relation axis and is evaluated on these two candidates, not on the full retrieval gallery. Also test the achievable sorting of candidate vectors when the desired sign is supplied.",
+    "For each of the 24 visual blocks, equalize only the block's update to the candidate CLS over the two photographs, preserving their incoming states, mean update and patch states. For each of the 12 text blocks, analogously equalize only the block's EOS update for the two queries. Run all downstream blocks normally, score the unchanged opposite branch, and save results for every layer, axis and query type. These are single-site manipulations of paired records, not comparisons of raw distances from different latent spaces.",
+    "Negative controls: fixed-seed random per-family direction-label flips, controls with unchanged block updates and exact native path comparisons. Report both reference-change and instruction-change questions separately; the two axes and shared photographs are not independent experiments."
+  ],
+  "limits": "Local architecture and output readouts can be tested. Training-data causation and a uniquely faulty neuron or block cannot be inferred from probe accuracy. Holding out object names reuses only three furniture settings. Named physical reranker has a separate Qwen branch; its scores are analyzed as such."
+}

@@ -1,0 +1,513 @@
+{
+  "fashion": {
+    "n": 2017,
+    "gallery": 3817,
+    "metrics": {
+      "LinCIR": {
+        "top1": 115,
+        "top10": 424,
+        "top50": 852
+      },
+      "clip4cir": {
+        "top1": 272,
+        "top10": 812,
+        "top50": 1282
+      },
+      "magiclens": {
+        "top1": 152,
+        "top10": 518,
+        "top50": 916
+      },
+      "clip4cir_sum": {
+        "top1": 177,
+        "top10": 605,
+        "top50": 1072
+      },
+      "magiclens_sum": {
+        "top1": 156,
+        "top10": 507,
+        "top50": 885
+      },
+      "clip4cir_native": {
+        "top1": 239,
+        "top10": 765,
+        "top50": 1254
+      }
+    },
+    "paired": {
+      "clip4cir vs LinCIR": {
+        "gained": 480,
+        "lost": 92,
+        "difference_percentage_points": 19.23648983639068,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          16.97310365624604,
+          21.470370029938547
+        ],
+        "clusters": 655,
+        "replicates": 10000,
+        "warning": null
+      },
+      "magiclens vs LinCIR": {
+        "gained": 224,
+        "lost": 130,
+        "difference_percentage_points": 4.66038671294001,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          2.7627386830362393,
+          6.625907298920453
+        ],
+        "clusters": 655,
+        "replicates": 10000,
+        "warning": null
+      },
+      "clip4cir vs magiclens": {
+        "gained": 415,
+        "lost": 121,
+        "difference_percentage_points": 14.57610312345067,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          12.348130841121495,
+          16.761974789915968
+        ],
+        "clusters": 655,
+        "replicates": 10000,
+        "warning": null
+      },
+      "clip4cir vs clip4cir_sum": {
+        "gained": 272,
+        "lost": 65,
+        "difference_percentage_points": 10.262766484878533,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          8.5574039791174,
+          11.994259394956048
+        ],
+        "clusters": 655,
+        "replicates": 10000,
+        "warning": null
+      },
+      "magiclens vs magiclens_sum": {
+        "gained": 140,
+        "lost": 129,
+        "difference_percentage_points": 0.5453644025780863,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          -1.0304599585757583,
+          2.200664851045409
+        ],
+        "clusters": 655,
+        "replicates": 10000,
+        "warning": null
+      },
+      "clip4cir vs clip4cir_native": {
+        "gained": 98,
+        "lost": 51,
+        "difference_percentage_points": 2.330193356470005,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          1.1667372135517073,
+          3.5147182491651554
+        ],
+        "clusters": 655,
+        "replicates": 10000,
+        "warning": null
+      }
+    },
+    "examples": [
+      {
+        "query_index": 24,
+        "reference": "B006CR1XG0",
+        "target": "B0089CNC92",
+        "captions": [
+          "Is lighter with a floral pattern.",
+          "is blue with straps"
+        ],
+        "winner": "clip4cir",
+        "other": "magiclens",
+        "other_rank": 45,
+        "other_first": "B005PP424A"
+      },
+      {
+        "query_index": 47,
+        "reference": "B000S5FE7G",
+        "target": "B00AXDA432",
+        "captions": [
+          "Is black with higher sleeves.",
+          "has more above shoulder straps"
+        ],
+        "winner": "magiclens",
+        "other": "clip4cir",
+        "other_rank": 12,
+        "other_first": "B004KB5HQW"
+      }
+    ]
+  },
+  "scenes": {
+    "lincir": {
+      "single": 51,
+      "double": 18,
+      "total": 69,
+      "ties": 0,
+      "both": 10,
+      "single_by_type": {
+        "主体朝向": [
+          5,
+          8
+        ],
+        "主体款式": [
+          6,
+          8
+        ],
+        "光照时间": [
+          2,
+          8
+        ],
+        "增删": [
+          2,
+          8
+        ],
+        "对象替换": [
+          3,
+          8
+        ],
+        "开合状态": [
+          5,
+          8
+        ],
+        "数量": [
+          3,
+          8
+        ],
+        "相对位置": [
+          6,
+          8
+        ],
+        "背景材质": [
+          4,
+          8
+        ],
+        "花纹": [
+          2,
+          8
+        ],
+        "颜色": [
+          13,
+          16
+        ]
+      }
+    },
+    "qwen": {
+      "single": 75,
+      "double": 35,
+      "total": 110,
+      "ties": 15,
+      "both": 31,
+      "single_by_type": {
+        "主体朝向": [
+          5,
+          8
+        ],
+        "主体款式": [
+          7,
+          8
+        ],
+        "光照时间": [
+          4,
+          8
+        ],
+        "增删": [
+          5,
+          8
+        ],
+        "对象替换": [
+          4,
+          8
+        ],
+        "开合状态": [
+          8,
+          8
+        ],
+        "数量": [
+          7,
+          8
+        ],
+        "相对位置": [
+          5,
+          8
+        ],
+        "背景材质": [
+          7,
+          8
+        ],
+        "花纹": [
+          8,
+          8
+        ],
+        "颜色": [
+          15,
+          16
+        ]
+      }
+    },
+    "clip4cir": {
+      "single": 54,
+      "double": 19,
+      "total": 73,
+      "ties": 0,
+      "both": 13,
+      "single_by_type": {
+        "主体朝向": [
+          6,
+          8
+        ],
+        "主体款式": [
+          5,
+          8
+        ],
+        "光照时间": [
+          3,
+          8
+        ],
+        "增删": [
+          5,
+          8
+        ],
+        "对象替换": [
+          5,
+          8
+        ],
+        "开合状态": [
+          1,
+          8
+        ],
+        "数量": [
+          3,
+          8
+        ],
+        "相对位置": [
+          6,
+          8
+        ],
+        "背景材质": [
+          5,
+          8
+        ],
+        "花纹": [
+          3,
+          8
+        ],
+        "颜色": [
+          12,
+          16
+        ]
+      }
+    },
+    "magiclens": {
+      "single": 56,
+      "double": 31,
+      "total": 87,
+      "ties": 0,
+      "both": 13,
+      "single_by_type": {
+        "主体朝向": [
+          8,
+          8
+        ],
+        "主体款式": [
+          4,
+          8
+        ],
+        "光照时间": [
+          2,
+          8
+        ],
+        "增删": [
+          4,
+          8
+        ],
+        "对象替换": [
+          3,
+          8
+        ],
+        "开合状态": [
+          4,
+          8
+        ],
+        "数量": [
+          4,
+          8
+        ],
+        "相对位置": [
+          8,
+          8
+        ],
+        "背景材质": [
+          4,
+          8
+        ],
+        "花纹": [
+          4,
+          8
+        ],
+        "颜色": [
+          11,
+          16
+        ]
+      }
+    },
+    "clip4cir_sum": {
+      "single": 60,
+      "double": 2,
+      "total": 62,
+      "ties": 0,
+      "both": 14,
+      "single_by_type": {
+        "主体朝向": [
+          7,
+          8
+        ],
+        "主体款式": [
+          3,
+          8
+        ],
+        "光照时间": [
+          3,
+          8
+        ],
+        "增删": [
+          7,
+          8
+        ],
+        "对象替换": [
+          3,
+          8
+        ],
+        "开合状态": [
+          2,
+          8
+        ],
+        "数量": [
+          2,
+          8
+        ],
+        "相对位置": [
+          7,
+          8
+        ],
+        "背景材质": [
+          8,
+          8
+        ],
+        "花纹": [
+          4,
+          8
+        ],
+        "颜色": [
+          14,
+          16
+        ]
+      }
+    },
+    "magiclens_sum": {
+      "single": 73,
+      "double": 18,
+      "total": 91,
+      "ties": 0,
+      "both": 26,
+      "single_by_type": {
+        "主体朝向": [
+          8,
+          8
+        ],
+        "主体款式": [
+          7,
+          8
+        ],
+        "光照时间": [
+          2,
+          8
+        ],
+        "增删": [
+          5,
+          8
+        ],
+        "对象替换": [
+          4,
+          8
+        ],
+        "开合状态": [
+          6,
+          8
+        ],
+        "数量": [
+          5,
+          8
+        ],
+        "相对位置": [
+          8,
+          8
+        ],
+        "背景材质": [
+          6,
+          8
+        ],
+        "花纹": [
+          6,
+          8
+        ],
+        "颜色": [
+          16,
+          16
+        ]
+      }
+    },
+    "clip4cir_native": {
+      "single": 60,
+      "double": 8,
+      "total": 68,
+      "ties": 0,
+      "both": 16,
+      "single_by_type": {
+        "主体朝向": [
+          6,
+          8
+        ],
+        "主体款式": [
+          7,
+          8
+        ],
+        "光照时间": [
+          3,
+          8
+        ],
+        "增删": [
+          5,
+          8
+        ],
+        "对象替换": [
+          4,
+          8
+        ],
+        "开合状态": [
+          2,
+          8
+        ],
+        "数量": [
+          2,
+          8
+        ],
+        "相对位置": [
+          6,
+          8
+        ],
+        "背景材质": [
+          7,
+          8
+        ],
+        "花纹": [
+          4,
+          8
+        ],
+        "颜色": [
+          14,
+          16
+        ]
+      }
+    }
+  }
+}

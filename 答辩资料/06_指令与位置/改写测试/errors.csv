@@ -1,0 +1,13 @@
+method,kind,extra,miss,wrong_value,wrong_anchor,wrong_object,wrong_position
+base,object,42.4,16.2,8.2,6.0,24.4,40.2
+base,position,14.8,7.4,24.8,0.0,14.8,32.2
+base,both,0.0,23.2,25.6,0.0,19.8,33.2
+rule_local,object,42.8,15.6,9.0,6.6,24.6,40.2
+rule_local,position,17.0,7.2,25.6,0.0,17.0,32.8
+rule_local,both,0.0,22.6,25.8,0.0,18.2,34.2
+hybrid_learned,object,39.0,11.0,6.4,2.2,17.4,38.2
+hybrid_learned,position,12.8,6.8,22.6,0.0,12.8,29.4
+hybrid_learned,both,0.0,19.4,25.6,0.0,16.8,30.8
+hybrid_local,object,31.0,12.0,9.6,0.0,21.6,31.0
+hybrid_local,position,19.8,11.6,21.4,0.0,19.8,33.0
+hybrid_local,both,0.0,18.0,28.8,0.0,17.8,30.8

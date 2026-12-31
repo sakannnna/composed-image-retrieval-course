@@ -1,0 +1,1073 @@
+{
+  "manifest_id": "f6cf0fd9627c3ebd",
+  "status": "two_complete_packets",
+  "source_review_sha256": [
+    "e36a9a3acbcb3f3b350757309c50f0f8d090eaf00ff88b58570fefeeefb62a7b",
+    "9cdfcdaa9d4450d69517165f0e2beee6b5467bfd3462d14c8e65675ccde9762e"
+  ],
+  "reviewer_pair_categories": {
+    "clear_agrees_with_official": 33,
+    "disagreement": 16,
+    "clear_reversed": 1
+  },
+  "pairs_flagged_by_either_reviewer": {
+    "both": 11,
+    "neither": 0,
+    "uncertain": 0
+  },
+  "instruction_agreement": 80,
+  "clear_agrees_with_official": {
+    "pairs": 33,
+    "families": 31,
+    "methods": {
+      "lincir": {
+        "strict_pairs": 12,
+        "strict_instructions": 41,
+        "pairs_with_a_tie": 0,
+        "tied_instructions": 0
+      },
+      "full": {
+        "strict_pairs": 17,
+        "strict_instructions": 48,
+        "pairs_with_a_tie": 5,
+        "tied_instructions": 6
+      },
+      "no_reference": {
+        "strict_pairs": 12,
+        "strict_instructions": 43,
+        "pairs_with_a_tie": 1,
+        "tied_instructions": 1
+      }
+    },
+    "full_vs_no_reference": {
+      "transitions": {
+        "both": 9,
+        "only_full": 8,
+        "only_no_reference": 3,
+        "neither": 13
+      },
+      "pair_delta_pp": {
+        "difference_percentage_points": 15.151515151515152,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          -3.125,
+          34.375
+        ],
+        "clusters": 31,
+        "replicates": 10000,
+        "warning": null
+      },
+      "instruction_delta_pp": {
+        "difference_percentage_points": 7.575757575757576,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          -3.0303030303030303,
+          18.181818181818183
+        ],
+        "clusters": 31,
+        "replicates": 10000,
+        "warning": null
+      }
+    }
+  },
+  "pairs": [
+    {
+      "pair_id": "P001",
+      "category": "clear_agrees_with_official",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        }
+      }
+    },
+    {
+      "pair_id": "P002",
+      "category": "disagreement",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "both",
+            "target_B"
+          ],
+          "note": ""
+        }
+      }
+    },
+    {
+      "pair_id": "P003",
+      "category": "clear_agrees_with_official",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        }
+      }
+    },
+    {
+      "pair_id": "P004",
+      "category": "clear_agrees_with_official",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        }
+      }
+    },
+    {
+      "pair_id": "P005",
+      "category": "disagreement",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "both",
+            "target_B"
+          ],
+          "note": ""
+        }
+      }
+    },
+    {
+      "pair_id": "P006",
+      "category": "clear_agrees_with_official",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        }
+      }
+    },
+    {
+      "pair_id": "P007",
+      "category": "disagreement",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "both"
+          ],
+          "note": ""
+        }
+      }
+    },
+    {
+      "pair_id": "P008",
+      "category": "clear_agrees_with_official",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        }
+      }
+    },
+    {
+      "pair_id": "P009",
+      "category": "disagreement",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "both",
+            "target_B"
+          ],
+          "note": ""
+        }
+      }
+    },
+    {
+      "pair_id": "P010",
+      "category": "clear_agrees_with_official",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        }
+      }
+    },
+    {
+      "pair_id": "P011",
+      "category": "clear_agrees_with_official",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        }
+      }
+    },
+    {
+      "pair_id": "P012",
+      "category": "clear_agrees_with_official",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        }
+      }
+    },
+    {
+      "pair_id": "P013",
+      "category": "clear_agrees_with_official",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        }
+      }
+    },
+    {
+      "pair_id": "P014",
+      "category": "clear_agrees_with_official",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        }
+      }
+    },
+    {
+      "pair_id": "P015",
+      "category": "clear_agrees_with_official",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        }
+      }
+    },
+    {
+      "pair_id": "P016",
+      "category": "clear_agrees_with_official",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        }
+      }
+    },
+    {
+      "pair_id": "P017",
+      "category": "clear_agrees_with_official",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        }
+      }
+    },
+    {
+      "pair_id": "P018",
+      "category": "clear_agrees_with_official",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        }
+      }
+    },
+    {
+      "pair_id": "P019",
+      "category": "disagreement",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_A"
+          ],
+          "note": ""
+        }
+      }
+    },
+    {
+      "pair_id": "P020",
+      "category": "disagreement",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "both"
+          ],
+          "note": ""
+        }
+      }
+    },
+    {
+      "pair_id": "P021",
+      "category": "disagreement",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "both"
+          ],
+          "note": ""
+        }
+      }
+    },
+    {
+      "pair_id": "P022",
+      "category": "clear_agrees_with_official",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        }
+      }
+    },
+    {
+      "pair_id": "P023",
+      "category": "clear_agrees_with_official",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        }
+      }
+    },
+    {
+      "pair_id": "P024",
+      "category": "clear_agrees_with_official",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        }
+      }
+    },
+    {
+      "pair_id": "P025",
+      "category": "clear_agrees_with_official",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        }
+      }
+    },
+    {
+      "pair_id": "P026",
+      "category": "disagreement",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_A"
+          ],
+          "note": ""
+        }
+      }
+    },
+    {
+      "pair_id": "P027",
+      "category": "clear_reversed",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "target_B",
+            "target_A"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "target_B",
+            "target_A"
+          ],
+          "note": ""
+        }
+      }
+    },
+    {
+      "pair_id": "P028",
+      "category": "clear_agrees_with_official",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        }
+      }
+    },
+    {
+      "pair_id": "P029",
+      "category": "clear_agrees_with_official",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        }
+      }
+    },
+    {
+      "pair_id": "P030",
+      "category": "clear_agrees_with_official",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        }
+      }
+    },
+    {
+      "pair_id": "P031",
+      "category": "disagreement",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "both",
+            "both"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        }
+      }
+    },
+    {
+      "pair_id": "P032",
+      "category": "clear_agrees_with_official",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        }
+      }
+    },
+    {
+      "pair_id": "P033",
+      "category": "clear_agrees_with_official",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        }
+      }
+    },
+    {
+      "pair_id": "P034",
+      "category": "disagreement",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "both",
+            "both"
+          ],
+          "note": ""
+        }
+      }
+    },
+    {
+      "pair_id": "P035",
+      "category": "clear_agrees_with_official",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        }
+      }
+    },
+    {
+      "pair_id": "P036",
+      "category": "disagreement",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "both",
+            "target_B"
+          ],
+          "note": ""
+        }
+      }
+    },
+    {
+      "pair_id": "P037",
+      "category": "disagreement",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "target_B",
+            "target_A"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        }
+      }
+    },
+    {
+      "pair_id": "P038",
+      "category": "clear_agrees_with_official",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        }
+      }
+    },
+    {
+      "pair_id": "P039",
+      "category": "clear_agrees_with_official",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        }
+      }
+    },
+    {
+      "pair_id": "P040",
+      "category": "clear_agrees_with_official",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        }
+      }
+    },
+    {
+      "pair_id": "P041",
+      "category": "disagreement",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "both",
+            "target_B"
+          ],
+          "note": ""
+        }
+      }
+    },
+    {
+      "pair_id": "P042",
+      "category": "clear_agrees_with_official",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        }
+      }
+    },
+    {
+      "pair_id": "P043",
+      "category": "disagreement",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "target_B",
+            "target_A"
+          ],
+          "note": ""
+        }
+      }
+    },
+    {
+      "pair_id": "P044",
+      "category": "disagreement",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "both"
+          ],
+          "note": ""
+        }
+      }
+    },
+    {
+      "pair_id": "P045",
+      "category": "clear_agrees_with_official",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        }
+      }
+    },
+    {
+      "pair_id": "P046",
+      "category": "clear_agrees_with_official",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        }
+      }
+    },
+    {
+      "pair_id": "P047",
+      "category": "clear_agrees_with_official",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        }
+      }
+    },
+    {
+      "pair_id": "P048",
+      "category": "clear_agrees_with_official",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        }
+      }
+    },
+    {
+      "pair_id": "P049",
+      "category": "clear_agrees_with_official",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        }
+      }
+    },
+    {
+      "pair_id": "P050",
+      "category": "disagreement",
+      "reviews": {
+        "A": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_A"
+          ],
+          "note": ""
+        },
+        "B": {
+          "answers_in_manifest_order": [
+            "target_A",
+            "target_B"
+          ],
+          "note": ""
+        }
+      }
+    }
+  ]
+}

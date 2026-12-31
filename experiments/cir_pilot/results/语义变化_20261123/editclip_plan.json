@@ -1,0 +1,12 @@
+{
+  "weights_revision": "a3122661219f34b5427daea824a95b51b2e993c3",
+  "weight_lfs_sha256": "fcc8e3edb412a7f07a5e09c27532c3724c9f0bd7be167001eac22423a593a42e",
+  "authors_code_revision": "e956ec6d3b08d8c13e85624994c7a6c5b268505a",
+  "manifest_sha256": "6cae2accb4bd35199d78a72778270a6a9c4c87434a06e6cba7758a16f056827f",
+  "preprocessing_check_sha256": "5c3147586daded723b8d296e6fd00a9fea90cb59892be7c3c4371efc769fd3ea",
+  "protocol": "Comparison adapted to all 200 FISD change positive/hard-negative pairs. Blind fixed slots. Original instruction in full. Preprocess each image with author-equivalent CLIP-L/14 processor. Concatenate original RGB first and candidate RGB second. L2-normalize projected text and six-channel vision embeddings; score with their dot product, matching EC2T in paper Eq.(8). No threshold, tuning, test-time augmentation or retraining. Save 400 raw scores before opening answer key; equal scores do not count as strict successes.",
+  "precision": "float32 CPU",
+  "threads": 4,
+  "queries_per_batch": 4,
+  "implementation_sha256": "3a47b28312d4b51b260252a95e27b23276eda3080747dcbfb23cfcee53c93dd8"
+}

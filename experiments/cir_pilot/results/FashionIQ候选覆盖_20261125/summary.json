@@ -1,0 +1,197 @@
+{
+  "all": {
+    "whole": {
+      "n": 2017,
+      "hits": {
+        "3": 241,
+        "10": 424,
+        "20": 586,
+        "50": 852
+      },
+      "gained10": 0,
+      "lost10": 0,
+      "paired10": {
+        "difference_percentage_points": 0.0,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          0.0,
+          0.0
+        ],
+        "clusters": 655,
+        "replicates": 10000,
+        "warning": null
+      }
+    },
+    "parts": {
+      "n": 2017,
+      "hits": {
+        "3": 221,
+        "10": 388,
+        "20": 549,
+        "50": 809
+      },
+      "gained10": 59,
+      "lost10": 95,
+      "paired10": {
+        "difference_percentage_points": -1.7848289538919186,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          -2.965266973904365,
+          -0.6197947935161655
+        ],
+        "clusters": 655,
+        "replicates": 10000,
+        "warning": null
+      }
+    },
+    "blend": {
+      "n": 2017,
+      "hits": {
+        "3": 236,
+        "10": 425,
+        "20": 584,
+        "50": 865
+      },
+      "gained10": 33,
+      "lost10": 32,
+      "paired10": {
+        "difference_percentage_points": 0.04957858205255329,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          -0.6756756756756757,
+          0.8044243338360985
+        ],
+        "clusters": 655,
+        "replicates": 10000,
+        "warning": null
+      }
+    }
+  },
+  "other": {
+    "whole": {
+      "n": 1987,
+      "hits": {
+        "3": 239,
+        "10": 421,
+        "20": 578,
+        "50": 842
+      },
+      "gained10": 0,
+      "lost10": 0,
+      "paired10": {
+        "difference_percentage_points": 0.0,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          0.0,
+          0.0
+        ],
+        "clusters": 654,
+        "replicates": 10000,
+        "warning": null
+      }
+    },
+    "parts": {
+      "n": 1987,
+      "hits": {
+        "3": 219,
+        "10": 384,
+        "20": 542,
+        "50": 798
+      },
+      "gained10": 57,
+      "lost10": 94,
+      "paired10": {
+        "difference_percentage_points": -1.8621036738802215,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          -3.0485041480449837,
+          -0.6615523955812082
+        ],
+        "clusters": 654,
+        "replicates": 10000,
+        "warning": null
+      }
+    },
+    "blend": {
+      "n": 1987,
+      "hits": {
+        "3": 234,
+        "10": 421,
+        "20": 576,
+        "50": 855
+      },
+      "gained10": 31,
+      "lost10": 31,
+      "paired10": {
+        "difference_percentage_points": 0.0,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          -0.7418489392535647,
+          0.763368495514684
+        ],
+        "clusters": 654,
+        "replicates": 10000,
+        "warning": null
+      }
+    }
+  },
+  "previous30": {
+    "whole": {
+      "n": 30,
+      "hits": {
+        "3": 2,
+        "10": 3,
+        "20": 8,
+        "50": 10
+      },
+      "gained10": 0,
+      "lost10": 0,
+      "paired10": {
+        "difference_percentage_points": 0.0,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          0.0,
+          0.0
+        ],
+        "clusters": 30,
+        "replicates": 10000,
+        "warning": null
+      }
+    },
+    "parts": {
+      "n": 30,
+      "hits": {
+        "3": 2,
+        "10": 4,
+        "20": 7,
+        "50": 11
+      },
+      "gained10": 2,
+      "lost10": 1,
+      "paired10": {
+        "difference_percentage_points": 3.3333333333333335,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          -6.666666666666667,
+          13.333333333333334
+        ],
+        "clusters": 30,
+        "replicates": 10000,
+        "warning": null
+      }
+    },
+    "blend": {
+      "n": 30,
+      "hits": {
+        "3": 2,
+        "10": 4,
+        "20": 8,
+        "50": 10
+      },
+      "gained10": 2,
+      "lost10": 1,
+      "paired10": {
+        "difference_percentage_points": 3.3333333333333335,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          -6.666666666666667,
+          13.333333333333334
+        ],
+        "clusters": 30,
+        "replicates": 10000,
+        "warning": null
+      }
+    }
+  }
+}

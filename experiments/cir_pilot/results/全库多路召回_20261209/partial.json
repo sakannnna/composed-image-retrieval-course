@@ -1,0 +1,152 @@
+{
+ "n": 1851,
+ "groups": 921,
+ "overlap": {
+  "both": 540,
+  "lin_only": 150,
+  "magic_only": 256,
+  "neither": 905
+ },
+ "counts": {
+  "lin": [
+   187,
+   407,
+   530,
+   690,
+   909,
+   1115
+  ],
+  "magic": [
+   219,
+   480,
+   617,
+   796,
+   1055,
+   1240
+  ],
+  "alternate": [
+   187,
+   497,
+   640,
+   789,
+   1058,
+   1239
+  ],
+  "rrf": [
+   221,
+   496,
+   654,
+   835,
+   1072,
+   1259
+  ],
+  "equal": [
+   249,
+   517,
+   664,
+   835,
+   1072,
+   1261
+  ]
+ },
+ "changes": {
+  "lin->magic@20": {
+   "won": 256,
+   "lost": 150,
+   "pp": 5.727,
+   "ci": [
+    3.611,
+    7.833
+   ]
+  },
+  "lin->alternate@20": {
+   "won": 157,
+   "lost": 58,
+   "pp": 5.348,
+   "ci": [
+    3.76,
+    6.95
+   ]
+  },
+  "lin->rrf@20": {
+   "won": 188,
+   "lost": 43,
+   "pp": 7.834,
+   "ci": [
+    6.193,
+    9.497
+   ]
+  },
+  "lin->equal@20": {
+   "won": 183,
+   "lost": 38,
+   "pp": 7.834,
+   "ci": [
+    6.216,
+    9.493
+   ]
+  }
+ },
+ "strata": {
+  "0": {
+   "n": 864,
+   "hits": {
+    "lin": 357,
+    "magic": 415,
+    "alternate": 412,
+    "rrf": 435,
+    "equal": 432
+   }
+  },
+  "1": {
+   "n": 125,
+   "hits": {
+    "lin": 30,
+    "magic": 35,
+    "alternate": 36,
+    "rrf": 35,
+    "equal": 36
+   }
+  },
+  "2": {
+   "n": 578,
+   "hits": {
+    "lin": 195,
+    "magic": 226,
+    "alternate": 215,
+    "rrf": 232,
+    "equal": 232
+   }
+  },
+  "None": {
+   "n": 284,
+   "hits": {
+    "lin": 108,
+    "magic": 120,
+    "alternate": 126,
+    "rrf": 133,
+    "equal": 135
+   }
+  }
+ },
+ "origin": {
+  "rrf": {
+   "both": 540,
+   "lin_only": 107,
+   "magic_only": 167,
+   "neither": 21
+  },
+  "equal": {
+   "both": 540,
+   "lin_only": 112,
+   "magic_only": 164,
+   "neither": 19
+  },
+  "alternate": {
+   "both": 529,
+   "lin_only": 103,
+   "magic_only": 157,
+   "neither": 0
+  }
+ }
+}

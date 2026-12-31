@@ -1,0 +1,151 @@
+{
+ "lock": "712efa5dbb89afad4a065cef43ccd5057cdb4586ef8c2c0df38eee623f32ce8d",
+ "records": {
+  "whatsup": {
+   "input": "6f4124dde3aff438f9557781ba7d15af7ffccdf37f6679ff56ff179d0a2aa9c9",
+   "output": "f90108fd1027ed444efd76bbb3422bdb01277199faa2d6d2f0c38cdf213d61c9",
+   "queries": 1200,
+   "methods": [
+    "direct",
+    "image",
+    "base",
+    "flat_guard",
+    "fixed_text",
+    "list_only",
+    "generic",
+    "unconditional",
+    "shuffle",
+    "equal_fields",
+    "role_only",
+    "value_only",
+    "no_keep",
+    "no_change",
+    "no_clip",
+    "no_qa",
+    "learned",
+    "fixed",
+    "fields_only",
+    "list_fields"
+   ],
+   "qa": "20817fb619bde0e61c8a76112804a705b4496ba251371ce4c300ea8cc64ce61c"
+  },
+  "cirrval": {
+   "input": "b2097db045cb1e523c4762bc4fc0ac3a819384076dc820d319b8553d312a5cfb",
+   "output": "150341528d4e947011f0829b7fb23ec5dcea30c561bb44e1b389e95aa3bf8d18",
+   "queries": 4181,
+   "methods": [
+    "direct",
+    "image",
+    "base",
+    "flat_guard",
+    "fixed_text",
+    "list_only",
+    "generic",
+    "learned"
+   ]
+  },
+  "macir": {
+   "input": "85d60a3e17e92c08ca9373092deef83d2b45a025d2a32cdb2deed50dab58bb25",
+   "output": "e1eb137d822c7c675b277f5c8d7c2901deb6f9b4aaf30ac7e1c8da3c007e43b6",
+   "queries": 1913,
+   "methods": [
+    "direct",
+    "image",
+    "base",
+    "flat_guard",
+    "fixed_text",
+    "list_only",
+    "generic",
+    "learned"
+   ]
+  },
+  "mitval": {
+   "input": "be4311c0bcdc07ee1b1eb5d2c375500676f80ee3518829837af9dfbd78745966",
+   "output": "cbdfe2c1ebd6806912edbe6ba55579c47caba0b3cba18774f7061c99a40a8da1",
+   "queries": 468,
+   "methods": [
+    "direct",
+    "image",
+    "base",
+    "flat_guard",
+    "fixed_text",
+    "list_only",
+    "generic",
+    "learned"
+   ]
+  },
+  "zapval": {
+   "input": "701ac8ed5ba933c2e99a0d10616efc02655f1bbaeb20d35b09c84dd0eb38e491",
+   "output": "5b8213dc8078cfa7a7b5b7d25e862f17dcf5a4cec9d1bbe224beec3d134807bf",
+   "queries": 720,
+   "methods": [
+    "direct",
+    "image",
+    "base",
+    "flat_guard",
+    "fixed_text",
+    "list_only",
+    "generic",
+    "unconditional",
+    "shuffle",
+    "equal_fields",
+    "role_only",
+    "value_only",
+    "no_keep",
+    "no_change",
+    "no_clip",
+    "no_qa",
+    "learned",
+    "fixed",
+    "fields_only",
+    "list_fields"
+   ],
+   "qa": "9b875aee97789b070a367badf0cf930b861856aac2cf05ea0ff090d7e9c4679b"
+  },
+  "pants": {
+   "input": "d5eb71fc93729682a1f7d94535d5c115bb5f67b4bdb75d5e950f3cee58fae743",
+   "output": "8040e308902e04df1e69996834b04dfeebaf148bd8361dc8dc9164e7d7ae0f4e",
+   "queries": 394,
+   "methods": [
+    "direct",
+    "image",
+    "base",
+    "flat_guard",
+    "fixed_text",
+    "list_only",
+    "generic",
+    "learned"
+   ]
+  },
+  "skirts": {
+   "input": "34ad9da85d294a92f05787de4ec4ae0b722e71f501aeb6ef8255dce4eebbcf61",
+   "output": "3c3e73bb1b5242e653b4d094d977a5e99657b58fa90c9827067a3429f9bf1021",
+   "queries": 580,
+   "methods": [
+    "direct",
+    "image",
+    "base",
+    "flat_guard",
+    "fixed_text",
+    "list_only",
+    "generic",
+    "learned"
+   ]
+  },
+  "shirt": {
+   "input": "8b64f33a9e3dbd0ce0286edb2e0fb4518ab65eb0a7ff78434ce4b4ecaa44813c",
+   "output": "7d31ce86566c1bc3bd851534caa02151984c0f069f0d5dc4c79dbd5421fcb060",
+   "queries": 1817,
+   "methods": [
+    "direct",
+    "image",
+    "base",
+    "flat_guard",
+    "fixed_text",
+    "list_only",
+    "generic",
+    "learned"
+   ]
+  }
+ }
+}

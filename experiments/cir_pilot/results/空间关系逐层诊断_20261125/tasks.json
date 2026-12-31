@@ -1,0 +1,6186 @@
+{
+  "horizontal": [
+    {
+      "subject": "apple",
+      "anchor": "armchair",
+      "source_subject": "book",
+      "fold": 0,
+      "gallery": [
+        "apple_left_of_armchair.jpeg",
+        "apple_right_of_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A apple to the left of a armchair",
+        "A apple to the right of a armchair"
+      ],
+      "explicit_refs": [
+        "apple_on_armchair.jpeg",
+        "apple_on_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the apple to the left of the armchair",
+        "shows the apple to the right of the armchair"
+      ],
+      "preserve_refs": [
+        "book_left_of_armchair.jpeg",
+        "book_right_of_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the apple in place of the book, keeping its position relative to the armchair",
+        "shows the apple in place of the book, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "ball-of-yarn",
+      "anchor": "chair",
+      "source_subject": "blanket",
+      "fold": 0,
+      "gallery": [
+        "ball-of-yarn_left_of_chair.jpeg",
+        "ball-of-yarn_right_of_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A ball of yarn to the left of a chair",
+        "A ball of yarn to the right of a chair"
+      ],
+      "explicit_refs": [
+        "ball-of-yarn_on_chair.jpeg",
+        "ball-of-yarn_on_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the ball of yarn to the left of the chair",
+        "shows the ball of yarn to the right of the chair"
+      ],
+      "preserve_refs": [
+        "blanket_left_of_chair.jpeg",
+        "blanket_right_of_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the ball of yarn in place of the blanket, keeping its position relative to the chair",
+        "shows the ball of yarn in place of the blanket, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "ball-of-yarn",
+      "anchor": "table",
+      "source_subject": "book",
+      "fold": 0,
+      "gallery": [
+        "ball-of-yarn_left_of_table.jpeg",
+        "ball-of-yarn_right_of_table.jpeg"
+      ],
+      "gold_captions": [
+        "A ball of yarn to the left of a table",
+        "A ball of yarn to the right of a table"
+      ],
+      "explicit_refs": [
+        "ball-of-yarn_on_table.jpeg",
+        "ball-of-yarn_on_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the ball of yarn to the left of the table",
+        "shows the ball of yarn to the right of the table"
+      ],
+      "preserve_refs": [
+        "book_left_of_table.jpeg",
+        "book_right_of_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the ball of yarn in place of the book, keeping its position relative to the table",
+        "shows the ball of yarn in place of the book, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "banana",
+      "anchor": "chair",
+      "source_subject": "bottle",
+      "fold": 1,
+      "gallery": [
+        "banana_left_of_chair.jpeg",
+        "banana_right_of_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A banana to the left of a chair",
+        "A banana to the right of a chair"
+      ],
+      "explicit_refs": [
+        "banana_on_chair.jpeg",
+        "banana_on_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the banana to the left of the chair",
+        "shows the banana to the right of the chair"
+      ],
+      "preserve_refs": [
+        "bottle_left_of_chair.jpeg",
+        "bottle_right_of_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the banana in place of the bottle, keeping its position relative to the chair",
+        "shows the banana in place of the bottle, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "banana",
+      "anchor": "table",
+      "source_subject": "bottle",
+      "fold": 1,
+      "gallery": [
+        "banana_left_of_table.jpeg",
+        "banana_right_of_table.jpeg"
+      ],
+      "gold_captions": [
+        "A banana to the left of a table",
+        "A banana to the right of a table"
+      ],
+      "explicit_refs": [
+        "banana_on_table.jpeg",
+        "banana_on_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the banana to the left of the table",
+        "shows the banana to the right of the table"
+      ],
+      "preserve_refs": [
+        "bottle_left_of_table.jpeg",
+        "bottle_right_of_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the banana in place of the bottle, keeping its position relative to the table",
+        "shows the banana in place of the bottle, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "banjo",
+      "anchor": "armchair",
+      "source_subject": "beer-bottle",
+      "fold": 3,
+      "gallery": [
+        "banjo_left_of_armchair.jpeg",
+        "banjo_right_of_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A banjo to the left of a armchair",
+        "A banjo to the right of a armchair"
+      ],
+      "explicit_refs": [
+        "banjo_on_armchair.jpeg",
+        "banjo_on_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the banjo to the left of the armchair",
+        "shows the banjo to the right of the armchair"
+      ],
+      "preserve_refs": [
+        "beer-bottle_left_of_armchair.jpeg",
+        "beer-bottle_right_of_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the banjo in place of the beer bottle, keeping its position relative to the armchair",
+        "shows the banjo in place of the beer bottle, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "beer-bottle",
+      "anchor": "armchair",
+      "source_subject": "can",
+      "fold": 3,
+      "gallery": [
+        "beer-bottle_left_of_armchair.jpeg",
+        "beer-bottle_right_of_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A beer bottle to the left of a armchair",
+        "A beer bottle to the right of a armchair"
+      ],
+      "explicit_refs": [
+        "beer-bottle_on_armchair.jpeg",
+        "beer-bottle_on_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the beer bottle to the left of the armchair",
+        "shows the beer bottle to the right of the armchair"
+      ],
+      "preserve_refs": [
+        "can_left_of_armchair.jpeg",
+        "can_right_of_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the beer bottle in place of the can, keeping its position relative to the armchair",
+        "shows the beer bottle in place of the can, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "beer-bottle",
+      "anchor": "chair",
+      "source_subject": "can",
+      "fold": 3,
+      "gallery": [
+        "beer-bottle_left_of_chair.jpeg",
+        "beer-bottle_right_of_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A beer bottle to the left of a chair",
+        "A beer bottle to the right of a chair"
+      ],
+      "explicit_refs": [
+        "beer-bottle_on_chair.jpeg",
+        "beer-bottle_on_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the beer bottle to the left of the chair",
+        "shows the beer bottle to the right of the chair"
+      ],
+      "preserve_refs": [
+        "can_left_of_chair.jpeg",
+        "can_right_of_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the beer bottle in place of the can, keeping its position relative to the chair",
+        "shows the beer bottle in place of the can, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "blanket",
+      "anchor": "chair",
+      "source_subject": "book",
+      "fold": 0,
+      "gallery": [
+        "blanket_left_of_chair.jpeg",
+        "blanket_right_of_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A blanket to the left of a chair",
+        "A blanket to the right of a chair"
+      ],
+      "explicit_refs": [
+        "blanket_on_chair.jpeg",
+        "blanket_on_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the blanket to the left of the chair",
+        "shows the blanket to the right of the chair"
+      ],
+      "preserve_refs": [
+        "book_left_of_chair.jpeg",
+        "book_right_of_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the blanket in place of the book, keeping its position relative to the chair",
+        "shows the blanket in place of the book, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "book",
+      "anchor": "armchair",
+      "source_subject": "cap",
+      "fold": 0,
+      "gallery": [
+        "book_left_of_armchair.jpeg",
+        "book_right_of_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A book to the left of a armchair",
+        "A book to the right of a armchair"
+      ],
+      "explicit_refs": [
+        "book_on_armchair.jpeg",
+        "book_on_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the book to the left of the armchair",
+        "shows the book to the right of the armchair"
+      ],
+      "preserve_refs": [
+        "cap_left_of_armchair.jpeg",
+        "cap_right_of_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the book in place of the cap, keeping its position relative to the armchair",
+        "shows the book in place of the cap, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "book",
+      "anchor": "chair",
+      "source_subject": "cap",
+      "fold": 0,
+      "gallery": [
+        "book_left_of_chair.jpeg",
+        "book_right_of_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A book to the left of a chair",
+        "A book to the right of a chair"
+      ],
+      "explicit_refs": [
+        "book_on_chair.jpeg",
+        "book_on_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the book to the left of the chair",
+        "shows the book to the right of the chair"
+      ],
+      "preserve_refs": [
+        "cap_left_of_chair.jpeg",
+        "cap_right_of_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the book in place of the cap, keeping its position relative to the chair",
+        "shows the book in place of the cap, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "book",
+      "anchor": "table",
+      "source_subject": "cap",
+      "fold": 0,
+      "gallery": [
+        "book_left_of_table.jpeg",
+        "book_right_of_table.jpeg"
+      ],
+      "gold_captions": [
+        "A book to the left of a table",
+        "A book to the right of a table"
+      ],
+      "explicit_refs": [
+        "book_on_table.jpeg",
+        "book_on_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the book to the left of the table",
+        "shows the book to the right of the table"
+      ],
+      "preserve_refs": [
+        "cap_left_of_table.jpeg",
+        "cap_right_of_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the book in place of the cap, keeping its position relative to the table",
+        "shows the book in place of the cap, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "bottle",
+      "anchor": "armchair",
+      "source_subject": "bowl",
+      "fold": 1,
+      "gallery": [
+        "bottle_left_of_armchair.jpeg",
+        "bottle_right_of_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A bottle to the left of a armchair",
+        "A bottle to the right of a armchair"
+      ],
+      "explicit_refs": [
+        "bottle_on_armchair.jpeg",
+        "bottle_on_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the bottle to the left of the armchair",
+        "shows the bottle to the right of the armchair"
+      ],
+      "preserve_refs": [
+        "bowl_left_of_armchair.jpeg",
+        "bowl_right_of_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the bottle in place of the bowl, keeping its position relative to the armchair",
+        "shows the bottle in place of the bowl, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "bottle",
+      "anchor": "chair",
+      "source_subject": "bowl",
+      "fold": 1,
+      "gallery": [
+        "bottle_left_of_chair.jpeg",
+        "bottle_right_of_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A bottle to the left of a chair",
+        "A bottle to the right of a chair"
+      ],
+      "explicit_refs": [
+        "bottle_on_chair.jpeg",
+        "bottle_on_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the bottle to the left of the chair",
+        "shows the bottle to the right of the chair"
+      ],
+      "preserve_refs": [
+        "bowl_left_of_chair.jpeg",
+        "bowl_right_of_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the bottle in place of the bowl, keeping its position relative to the chair",
+        "shows the bottle in place of the bowl, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "bottle",
+      "anchor": "table",
+      "source_subject": "bowl",
+      "fold": 1,
+      "gallery": [
+        "bottle_left_of_table.jpeg",
+        "bottle_right_of_table.jpeg"
+      ],
+      "gold_captions": [
+        "A bottle to the left of a table",
+        "A bottle to the right of a table"
+      ],
+      "explicit_refs": [
+        "bottle_on_table.jpeg",
+        "bottle_on_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the bottle to the left of the table",
+        "shows the bottle to the right of the table"
+      ],
+      "preserve_refs": [
+        "bowl_left_of_table.jpeg",
+        "bowl_right_of_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the bottle in place of the bowl, keeping its position relative to the table",
+        "shows the bottle in place of the bowl, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "bottle-of-mustard",
+      "anchor": "chair",
+      "source_subject": "kettle",
+      "fold": 4,
+      "gallery": [
+        "bottle-of-mustard_left_of_chair.jpeg",
+        "bottle-of-mustard_right_of_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A bottle of mustard to the left of a chair",
+        "A bottle of mustard to the right of a chair"
+      ],
+      "explicit_refs": [
+        "bottle-of-mustard_on_chair.jpeg",
+        "bottle-of-mustard_on_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the bottle of mustard to the left of the chair",
+        "shows the bottle of mustard to the right of the chair"
+      ],
+      "preserve_refs": [
+        "kettle_left_of_chair.jpeg",
+        "kettle_right_of_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the bottle of mustard in place of the kettle, keeping its position relative to the chair",
+        "shows the bottle of mustard in place of the kettle, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "bottle-of-orange-juice",
+      "anchor": "chair",
+      "source_subject": "knife",
+      "fold": 2,
+      "gallery": [
+        "bottle-of-orange-juice_left_of_chair.jpeg",
+        "bottle-of-orange-juice_right_of_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A bottle of orange juice to the left of a chair",
+        "A bottle of orange juice to the right of a chair"
+      ],
+      "explicit_refs": [
+        "bottle-of-orange-juice_on_chair.jpeg",
+        "bottle-of-orange-juice_on_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the bottle of orange juice to the left of the chair",
+        "shows the bottle of orange juice to the right of the chair"
+      ],
+      "preserve_refs": [
+        "knife_left_of_chair.jpeg",
+        "knife_right_of_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the bottle of orange juice in place of the knife, keeping its position relative to the chair",
+        "shows the bottle of orange juice in place of the knife, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "bowl",
+      "anchor": "armchair",
+      "source_subject": "cup",
+      "fold": 1,
+      "gallery": [
+        "bowl_left_of_armchair.jpeg",
+        "bowl_right_of_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A bowl to the left of a armchair",
+        "A bowl to the right of a armchair"
+      ],
+      "explicit_refs": [
+        "bowl_on_armchair.jpeg",
+        "bowl_on_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the bowl to the left of the armchair",
+        "shows the bowl to the right of the armchair"
+      ],
+      "preserve_refs": [
+        "cup_left_of_armchair.jpeg",
+        "cup_right_of_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the bowl in place of the cup, keeping its position relative to the armchair",
+        "shows the bowl in place of the cup, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "bowl",
+      "anchor": "chair",
+      "source_subject": "box",
+      "fold": 1,
+      "gallery": [
+        "bowl_left_of_chair.jpeg",
+        "bowl_right_of_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A bowl to the left of a chair",
+        "A bowl to the right of a chair"
+      ],
+      "explicit_refs": [
+        "bowl_on_chair.jpeg",
+        "bowl_on_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the bowl to the left of the chair",
+        "shows the bowl to the right of the chair"
+      ],
+      "preserve_refs": [
+        "box_left_of_chair.jpeg",
+        "box_right_of_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the bowl in place of the box, keeping its position relative to the chair",
+        "shows the bowl in place of the box, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "bowl",
+      "anchor": "table",
+      "source_subject": "cup",
+      "fold": 1,
+      "gallery": [
+        "bowl_left_of_table.jpeg",
+        "bowl_right_of_table.jpeg"
+      ],
+      "gold_captions": [
+        "A bowl to the left of a table",
+        "A bowl to the right of a table"
+      ],
+      "explicit_refs": [
+        "bowl_on_table.jpeg",
+        "bowl_on_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the bowl to the left of the table",
+        "shows the bowl to the right of the table"
+      ],
+      "preserve_refs": [
+        "cup_left_of_table.jpeg",
+        "cup_right_of_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the bowl in place of the cup, keeping its position relative to the table",
+        "shows the bowl in place of the cup, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "box",
+      "anchor": "chair",
+      "source_subject": "cup",
+      "fold": 1,
+      "gallery": [
+        "box_left_of_chair.jpeg",
+        "box_right_of_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A box to the left of a chair",
+        "A box to the right of a chair"
+      ],
+      "explicit_refs": [
+        "box_on_chair.jpeg",
+        "box_on_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the box to the left of the chair",
+        "shows the box to the right of the chair"
+      ],
+      "preserve_refs": [
+        "cup_left_of_chair.jpeg",
+        "cup_right_of_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the box in place of the cup, keeping its position relative to the chair",
+        "shows the box in place of the cup, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "bread",
+      "anchor": "armchair",
+      "source_subject": "glove",
+      "fold": 2,
+      "gallery": [
+        "bread_left_of_armchair.jpeg",
+        "bread_right_of_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A bread to the left of a armchair",
+        "A bread to the right of a armchair"
+      ],
+      "explicit_refs": [
+        "bread_on_armchair.jpeg",
+        "bread_on_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the bread to the left of the armchair",
+        "shows the bread to the right of the armchair"
+      ],
+      "preserve_refs": [
+        "glove_left_of_armchair.jpeg",
+        "glove_right_of_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the bread in place of the glove, keeping its position relative to the armchair",
+        "shows the bread in place of the glove, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "can",
+      "anchor": "armchair",
+      "source_subject": "headphones",
+      "fold": 3,
+      "gallery": [
+        "can_left_of_armchair.jpeg",
+        "can_right_of_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A can to the left of a armchair",
+        "A can to the right of a armchair"
+      ],
+      "explicit_refs": [
+        "can_on_armchair.jpeg",
+        "can_on_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the can to the left of the armchair",
+        "shows the can to the right of the armchair"
+      ],
+      "preserve_refs": [
+        "headphones_left_of_armchair.jpeg",
+        "headphones_right_of_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the can in place of the headphones, keeping its position relative to the armchair",
+        "shows the can in place of the headphones, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "can",
+      "anchor": "chair",
+      "source_subject": "dragonfruit",
+      "fold": 3,
+      "gallery": [
+        "can_left_of_chair.jpeg",
+        "can_right_of_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A can to the left of a chair",
+        "A can to the right of a chair"
+      ],
+      "explicit_refs": [
+        "can_on_chair.jpeg",
+        "can_on_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the can to the left of the chair",
+        "shows the can to the right of the chair"
+      ],
+      "preserve_refs": [
+        "dragonfruit_left_of_chair.jpeg",
+        "dragonfruit_right_of_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the can in place of the dragonfruit, keeping its position relative to the chair",
+        "shows the can in place of the dragonfruit, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "cap",
+      "anchor": "armchair",
+      "source_subject": "glasses",
+      "fold": 0,
+      "gallery": [
+        "cap_left_of_armchair.jpeg",
+        "cap_right_of_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A cap to the left of a armchair",
+        "A cap to the right of a armchair"
+      ],
+      "explicit_refs": [
+        "cap_on_armchair.jpeg",
+        "cap_on_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the cap to the left of the armchair",
+        "shows the cap to the right of the armchair"
+      ],
+      "preserve_refs": [
+        "glasses_left_of_armchair.jpeg",
+        "glasses_right_of_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the cap in place of the glasses, keeping its position relative to the armchair",
+        "shows the cap in place of the glasses, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "cap",
+      "anchor": "chair",
+      "source_subject": "lemon",
+      "fold": 0,
+      "gallery": [
+        "cap_left_of_chair.jpeg",
+        "cap_right_of_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A cap to the left of a chair",
+        "A cap to the right of a chair"
+      ],
+      "explicit_refs": [
+        "cap_on_chair.jpeg",
+        "cap_on_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the cap to the left of the chair",
+        "shows the cap to the right of the chair"
+      ],
+      "preserve_refs": [
+        "lemon_left_of_chair.jpeg",
+        "lemon_right_of_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the cap in place of the lemon, keeping its position relative to the chair",
+        "shows the cap in place of the lemon, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "cap",
+      "anchor": "table",
+      "source_subject": "lemon",
+      "fold": 0,
+      "gallery": [
+        "cap_left_of_table.jpeg",
+        "cap_right_of_table.jpeg"
+      ],
+      "gold_captions": [
+        "A cap to the left of a table",
+        "A cap to the right of a table"
+      ],
+      "explicit_refs": [
+        "cap_on_table.jpeg",
+        "cap_on_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the cap to the left of the table",
+        "shows the cap to the right of the table"
+      ],
+      "preserve_refs": [
+        "lemon_left_of_table.jpeg",
+        "lemon_right_of_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the cap in place of the lemon, keeping its position relative to the table",
+        "shows the cap in place of the lemon, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "cup",
+      "anchor": "armchair",
+      "source_subject": "pillow",
+      "fold": 1,
+      "gallery": [
+        "cup_left_of_armchair.jpeg",
+        "cup_right_of_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A cup to the left of a armchair",
+        "A cup to the right of a armchair"
+      ],
+      "explicit_refs": [
+        "cup_on_armchair.jpeg",
+        "cup_on_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the cup to the left of the armchair",
+        "shows the cup to the right of the armchair"
+      ],
+      "preserve_refs": [
+        "pillow_left_of_armchair.jpeg",
+        "pillow_right_of_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the cup in place of the pillow, keeping its position relative to the armchair",
+        "shows the cup in place of the pillow, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "cup",
+      "anchor": "chair",
+      "source_subject": "hat",
+      "fold": 1,
+      "gallery": [
+        "cup_left_of_chair.jpeg",
+        "cup_right_of_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A cup to the left of a chair",
+        "A cup to the right of a chair"
+      ],
+      "explicit_refs": [
+        "cup_on_chair.jpeg",
+        "cup_on_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the cup to the left of the chair",
+        "shows the cup to the right of the chair"
+      ],
+      "preserve_refs": [
+        "hat_left_of_chair.jpeg",
+        "hat_right_of_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the cup in place of the hat, keeping its position relative to the chair",
+        "shows the cup in place of the hat, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "cup",
+      "anchor": "table",
+      "source_subject": "pillow",
+      "fold": 1,
+      "gallery": [
+        "cup_left_of_table.jpeg",
+        "cup_right_of_table.jpeg"
+      ],
+      "gold_captions": [
+        "A cup to the left of a table",
+        "A cup to the right of a table"
+      ],
+      "explicit_refs": [
+        "cup_on_table.jpeg",
+        "cup_on_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the cup to the left of the table",
+        "shows the cup to the right of the table"
+      ],
+      "preserve_refs": [
+        "pillow_left_of_table.jpeg",
+        "pillow_right_of_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the cup in place of the pillow, keeping its position relative to the table",
+        "shows the cup in place of the pillow, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "dog",
+      "anchor": "table",
+      "source_subject": "dragonfruit",
+      "fold": 3,
+      "gallery": [
+        "dog_left_of_table.jpeg",
+        "dog_right_of_table.jpeg"
+      ],
+      "gold_captions": [
+        "A dog to the left of a table",
+        "A dog to the right of a table"
+      ],
+      "explicit_refs": [
+        "dog_on_table.jpeg",
+        "dog_on_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the dog to the left of the table",
+        "shows the dog to the right of the table"
+      ],
+      "preserve_refs": [
+        "dragonfruit_left_of_table.jpeg",
+        "dragonfruit_right_of_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the dog in place of the dragonfruit, keeping its position relative to the table",
+        "shows the dog in place of the dragonfruit, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "dragonfruit",
+      "anchor": "chair",
+      "source_subject": "headphones",
+      "fold": 3,
+      "gallery": [
+        "dragonfruit_left_of_chair.jpeg",
+        "dragonfruit_right_of_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A dragonfruit to the left of a chair",
+        "A dragonfruit to the right of a chair"
+      ],
+      "explicit_refs": [
+        "dragonfruit_on_chair.jpeg",
+        "dragonfruit_on_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the dragonfruit to the left of the chair",
+        "shows the dragonfruit to the right of the chair"
+      ],
+      "preserve_refs": [
+        "headphones_left_of_chair.jpeg",
+        "headphones_right_of_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the dragonfruit in place of the headphones, keeping its position relative to the chair",
+        "shows the dragonfruit in place of the headphones, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "dragonfruit",
+      "anchor": "table",
+      "source_subject": "helmet",
+      "fold": 3,
+      "gallery": [
+        "dragonfruit_left_of_table.jpeg",
+        "dragonfruit_right_of_table.jpeg"
+      ],
+      "gold_captions": [
+        "A dragonfruit to the left of a table",
+        "A dragonfruit to the right of a table"
+      ],
+      "explicit_refs": [
+        "dragonfruit_on_table.jpeg",
+        "dragonfruit_on_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the dragonfruit to the left of the table",
+        "shows the dragonfruit to the right of the table"
+      ],
+      "preserve_refs": [
+        "helmet_left_of_table.jpeg",
+        "helmet_right_of_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the dragonfruit in place of the helmet, keeping its position relative to the table",
+        "shows the dragonfruit in place of the helmet, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "glass",
+      "anchor": "armchair",
+      "source_subject": "laptop",
+      "fold": 4,
+      "gallery": [
+        "glass_left_of_armchair.jpeg",
+        "glass_right_of_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A glass to the left of a armchair",
+        "A glass to the right of a armchair"
+      ],
+      "explicit_refs": [
+        "glass_on_armchair.jpeg",
+        "glass_on_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the glass to the left of the armchair",
+        "shows the glass to the right of the armchair"
+      ],
+      "preserve_refs": [
+        "laptop_left_of_armchair.jpeg",
+        "laptop_right_of_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the glass in place of the laptop, keeping its position relative to the armchair",
+        "shows the glass in place of the laptop, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "glasses",
+      "anchor": "armchair",
+      "source_subject": "pan",
+      "fold": 0,
+      "gallery": [
+        "glasses_left_of_armchair.jpeg",
+        "glasses_right_of_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A glasses to the left of a armchair",
+        "A glasses to the right of a armchair"
+      ],
+      "explicit_refs": [
+        "glasses_on_armchair.jpeg",
+        "glasses_on_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the glasses to the left of the armchair",
+        "shows the glasses to the right of the armchair"
+      ],
+      "preserve_refs": [
+        "pan_left_of_armchair.jpeg",
+        "pan_right_of_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the glasses in place of the pan, keeping its position relative to the armchair",
+        "shows the glasses in place of the pan, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "glove",
+      "anchor": "armchair",
+      "source_subject": "orange",
+      "fold": 2,
+      "gallery": [
+        "glove_left_of_armchair.jpeg",
+        "glove_right_of_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A glove to the left of a armchair",
+        "A glove to the right of a armchair"
+      ],
+      "explicit_refs": [
+        "glove_on_armchair.jpeg",
+        "glove_on_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the glove to the left of the armchair",
+        "shows the glove to the right of the armchair"
+      ],
+      "preserve_refs": [
+        "orange_left_of_armchair.jpeg",
+        "orange_right_of_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the glove in place of the orange, keeping its position relative to the armchair",
+        "shows the glove in place of the orange, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "hat",
+      "anchor": "chair",
+      "source_subject": "pillow",
+      "fold": 1,
+      "gallery": [
+        "hat_left_of_chair.jpeg",
+        "hat_right_of_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A hat to the left of a chair",
+        "A hat to the right of a chair"
+      ],
+      "explicit_refs": [
+        "hat_on_chair.jpeg",
+        "hat_on_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the hat to the left of the chair",
+        "shows the hat to the right of the chair"
+      ],
+      "preserve_refs": [
+        "pillow_left_of_chair.jpeg",
+        "pillow_right_of_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the hat in place of the pillow, keeping its position relative to the chair",
+        "shows the hat in place of the pillow, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "headphones",
+      "anchor": "armchair",
+      "source_subject": "remote",
+      "fold": 3,
+      "gallery": [
+        "headphones_left_of_armchair.jpeg",
+        "headphones_right_of_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A headphones to the left of a armchair",
+        "A headphones to the right of a armchair"
+      ],
+      "explicit_refs": [
+        "headphones_on_armchair.jpeg",
+        "headphones_on_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the headphones to the left of the armchair",
+        "shows the headphones to the right of the armchair"
+      ],
+      "preserve_refs": [
+        "remote_left_of_armchair.jpeg",
+        "remote_right_of_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the headphones in place of the remote, keeping its position relative to the armchair",
+        "shows the headphones in place of the remote, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "headphones",
+      "anchor": "chair",
+      "source_subject": "helmet",
+      "fold": 3,
+      "gallery": [
+        "headphones_left_of_chair.jpeg",
+        "headphones_right_of_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A headphones to the left of a chair",
+        "A headphones to the right of a chair"
+      ],
+      "explicit_refs": [
+        "headphones_on_chair.jpeg",
+        "headphones_on_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the headphones to the left of the chair",
+        "shows the headphones to the right of the chair"
+      ],
+      "preserve_refs": [
+        "helmet_left_of_chair.jpeg",
+        "helmet_right_of_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the headphones in place of the helmet, keeping its position relative to the chair",
+        "shows the headphones in place of the helmet, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "helmet",
+      "anchor": "chair",
+      "source_subject": "pot",
+      "fold": 3,
+      "gallery": [
+        "helmet_left_of_chair.jpeg",
+        "helmet_right_of_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A helmet to the left of a chair",
+        "A helmet to the right of a chair"
+      ],
+      "explicit_refs": [
+        "helmet_on_chair.jpeg",
+        "helmet_on_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the helmet to the left of the chair",
+        "shows the helmet to the right of the chair"
+      ],
+      "preserve_refs": [
+        "pot_left_of_chair.jpeg",
+        "pot_right_of_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the helmet in place of the pot, keeping its position relative to the chair",
+        "shows the helmet in place of the pot, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "helmet",
+      "anchor": "table",
+      "source_subject": "dog",
+      "fold": 3,
+      "gallery": [
+        "helmet_left_of_table.jpeg",
+        "helmet_right_of_table.jpeg"
+      ],
+      "gold_captions": [
+        "A helmet to the left of a table",
+        "A helmet to the right of a table"
+      ],
+      "explicit_refs": [
+        "helmet_on_table.jpeg",
+        "helmet_on_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the helmet to the left of the table",
+        "shows the helmet to the right of the table"
+      ],
+      "preserve_refs": [
+        "dog_left_of_table.jpeg",
+        "dog_right_of_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the helmet in place of the dog, keeping its position relative to the table",
+        "shows the helmet in place of the dog, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "kettle",
+      "anchor": "chair",
+      "source_subject": "laptop",
+      "fold": 4,
+      "gallery": [
+        "kettle_left_of_chair.jpeg",
+        "kettle_right_of_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A kettle to the left of a chair",
+        "A kettle to the right of a chair"
+      ],
+      "explicit_refs": [
+        "kettle_on_chair.jpeg",
+        "kettle_on_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the kettle to the left of the chair",
+        "shows the kettle to the right of the chair"
+      ],
+      "preserve_refs": [
+        "laptop_left_of_chair.jpeg",
+        "laptop_right_of_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the kettle in place of the laptop, keeping its position relative to the chair",
+        "shows the kettle in place of the laptop, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "kettle",
+      "anchor": "table",
+      "source_subject": "mug",
+      "fold": 4,
+      "gallery": [
+        "kettle_left_of_table.jpeg",
+        "kettle_right_of_table.jpeg"
+      ],
+      "gold_captions": [
+        "A kettle to the left of a table",
+        "A kettle to the right of a table"
+      ],
+      "explicit_refs": [
+        "kettle_on_table.jpeg",
+        "kettle_on_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the kettle to the left of the table",
+        "shows the kettle to the right of the table"
+      ],
+      "preserve_refs": [
+        "mug_left_of_table.jpeg",
+        "mug_right_of_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the kettle in place of the mug, keeping its position relative to the table",
+        "shows the kettle in place of the mug, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "knife",
+      "anchor": "chair",
+      "source_subject": "lamp",
+      "fold": 2,
+      "gallery": [
+        "knife_left_of_chair.jpeg",
+        "knife_right_of_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A knife to the left of a chair",
+        "A knife to the right of a chair"
+      ],
+      "explicit_refs": [
+        "knife_on_chair.jpeg",
+        "knife_on_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the knife to the left of the chair",
+        "shows the knife to the right of the chair"
+      ],
+      "preserve_refs": [
+        "lamp_left_of_chair.jpeg",
+        "lamp_right_of_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the knife in place of the lamp, keeping its position relative to the chair",
+        "shows the knife in place of the lamp, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "knife",
+      "anchor": "table",
+      "source_subject": "lamp",
+      "fold": 2,
+      "gallery": [
+        "knife_left_of_table.jpeg",
+        "knife_right_of_table.jpeg"
+      ],
+      "gold_captions": [
+        "A knife to the left of a table",
+        "A knife to the right of a table"
+      ],
+      "explicit_refs": [
+        "knife_on_table.jpeg",
+        "knife_on_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the knife to the left of the table",
+        "shows the knife to the right of the table"
+      ],
+      "preserve_refs": [
+        "lamp_left_of_table.jpeg",
+        "lamp_right_of_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the knife in place of the lamp, keeping its position relative to the table",
+        "shows the knife in place of the lamp, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "lamp",
+      "anchor": "chair",
+      "source_subject": "orange",
+      "fold": 2,
+      "gallery": [
+        "lamp_left_of_chair.jpeg",
+        "lamp_right_of_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A lamp to the left of a chair",
+        "A lamp to the right of a chair"
+      ],
+      "explicit_refs": [
+        "lamp_on_chair.jpeg",
+        "lamp_on_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the lamp to the left of the chair",
+        "shows the lamp to the right of the chair"
+      ],
+      "preserve_refs": [
+        "orange_left_of_chair.jpeg",
+        "orange_right_of_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the lamp in place of the orange, keeping its position relative to the chair",
+        "shows the lamp in place of the orange, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "lamp",
+      "anchor": "table",
+      "source_subject": "orange",
+      "fold": 2,
+      "gallery": [
+        "lamp_left_of_table.jpeg",
+        "lamp_right_of_table.jpeg"
+      ],
+      "gold_captions": [
+        "A lamp to the left of a table",
+        "A lamp to the right of a table"
+      ],
+      "explicit_refs": [
+        "lamp_on_table.jpeg",
+        "lamp_on_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the lamp to the left of the table",
+        "shows the lamp to the right of the table"
+      ],
+      "preserve_refs": [
+        "orange_left_of_table.jpeg",
+        "orange_right_of_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the lamp in place of the orange, keeping its position relative to the table",
+        "shows the lamp in place of the orange, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "laptop",
+      "anchor": "armchair",
+      "source_subject": "mug",
+      "fold": 4,
+      "gallery": [
+        "laptop_left_of_armchair.jpeg",
+        "laptop_right_of_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A laptop to the left of a armchair",
+        "A laptop to the right of a armchair"
+      ],
+      "explicit_refs": [
+        "laptop_on_armchair.jpeg",
+        "laptop_on_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the laptop to the left of the armchair",
+        "shows the laptop to the right of the armchair"
+      ],
+      "preserve_refs": [
+        "mug_left_of_armchair.jpeg",
+        "mug_right_of_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the laptop in place of the mug, keeping its position relative to the armchair",
+        "shows the laptop in place of the mug, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "laptop",
+      "anchor": "chair",
+      "source_subject": "mug",
+      "fold": 4,
+      "gallery": [
+        "laptop_left_of_chair.jpeg",
+        "laptop_right_of_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A laptop to the left of a chair",
+        "A laptop to the right of a chair"
+      ],
+      "explicit_refs": [
+        "laptop_on_chair.jpeg",
+        "laptop_on_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the laptop to the left of the chair",
+        "shows the laptop to the right of the chair"
+      ],
+      "preserve_refs": [
+        "mug_left_of_chair.jpeg",
+        "mug_right_of_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the laptop in place of the mug, keeping its position relative to the chair",
+        "shows the laptop in place of the mug, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "lemon",
+      "anchor": "chair",
+      "source_subject": "microphone",
+      "fold": 0,
+      "gallery": [
+        "lemon_left_of_chair.jpeg",
+        "lemon_right_of_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A lemon to the left of a chair",
+        "A lemon to the right of a chair"
+      ],
+      "explicit_refs": [
+        "lemon_on_chair.jpeg",
+        "lemon_on_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the lemon to the left of the chair",
+        "shows the lemon to the right of the chair"
+      ],
+      "preserve_refs": [
+        "microphone_left_of_chair.jpeg",
+        "microphone_right_of_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the lemon in place of the microphone, keeping its position relative to the chair",
+        "shows the lemon in place of the microphone, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "lemon",
+      "anchor": "table",
+      "source_subject": "painting",
+      "fold": 0,
+      "gallery": [
+        "lemon_left_of_table.jpeg",
+        "lemon_right_of_table.jpeg"
+      ],
+      "gold_captions": [
+        "A lemon to the left of a table",
+        "A lemon to the right of a table"
+      ],
+      "explicit_refs": [
+        "lemon_on_table.jpeg",
+        "lemon_on_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the lemon to the left of the table",
+        "shows the lemon to the right of the table"
+      ],
+      "preserve_refs": [
+        "painting_left_of_table.jpeg",
+        "painting_right_of_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the lemon in place of the painting, keeping its position relative to the table",
+        "shows the lemon in place of the painting, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "microphone",
+      "anchor": "chair",
+      "source_subject": "oven-mitt",
+      "fold": 0,
+      "gallery": [
+        "microphone_left_of_chair.jpeg",
+        "microphone_right_of_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A microphone to the left of a chair",
+        "A microphone to the right of a chair"
+      ],
+      "explicit_refs": [
+        "microphone_on_chair.jpeg",
+        "microphone_on_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the microphone to the left of the chair",
+        "shows the microphone to the right of the chair"
+      ],
+      "preserve_refs": [
+        "oven-mitt_left_of_chair.jpeg",
+        "oven-mitt_right_of_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the microphone in place of the oven mitt, keeping its position relative to the chair",
+        "shows the microphone in place of the oven mitt, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "mug",
+      "anchor": "armchair",
+      "source_subject": "notepad",
+      "fold": 4,
+      "gallery": [
+        "mug_left_of_armchair.jpeg",
+        "mug_right_of_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A mug to the left of a armchair",
+        "A mug to the right of a armchair"
+      ],
+      "explicit_refs": [
+        "mug_on_armchair.jpeg",
+        "mug_on_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the mug to the left of the armchair",
+        "shows the mug to the right of the armchair"
+      ],
+      "preserve_refs": [
+        "notepad_left_of_armchair.jpeg",
+        "notepad_right_of_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the mug in place of the notepad, keeping its position relative to the armchair",
+        "shows the mug in place of the notepad, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "mug",
+      "anchor": "chair",
+      "source_subject": "sunglasses",
+      "fold": 4,
+      "gallery": [
+        "mug_left_of_chair.jpeg",
+        "mug_right_of_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A mug to the left of a chair",
+        "A mug to the right of a chair"
+      ],
+      "explicit_refs": [
+        "mug_on_chair.jpeg",
+        "mug_on_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the mug to the left of the chair",
+        "shows the mug to the right of the chair"
+      ],
+      "preserve_refs": [
+        "sunglasses_left_of_chair.jpeg",
+        "sunglasses_right_of_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the mug in place of the sunglasses, keeping its position relative to the chair",
+        "shows the mug in place of the sunglasses, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "mug",
+      "anchor": "table",
+      "source_subject": "phone",
+      "fold": 4,
+      "gallery": [
+        "mug_left_of_table.jpeg",
+        "mug_right_of_table.jpeg"
+      ],
+      "gold_captions": [
+        "A mug to the left of a table",
+        "A mug to the right of a table"
+      ],
+      "explicit_refs": [
+        "mug_on_table.jpeg",
+        "mug_on_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the mug to the left of the table",
+        "shows the mug to the right of the table"
+      ],
+      "preserve_refs": [
+        "phone_left_of_table.jpeg",
+        "phone_right_of_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the mug in place of the phone, keeping its position relative to the table",
+        "shows the mug in place of the phone, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "notepad",
+      "anchor": "armchair",
+      "source_subject": "phone",
+      "fold": 4,
+      "gallery": [
+        "notepad_left_of_armchair.jpeg",
+        "notepad_right_of_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A notepad to the left of a armchair",
+        "A notepad to the right of a armchair"
+      ],
+      "explicit_refs": [
+        "notepad_on_armchair.jpeg",
+        "notepad_on_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the notepad to the left of the armchair",
+        "shows the notepad to the right of the armchair"
+      ],
+      "preserve_refs": [
+        "phone_left_of_armchair.jpeg",
+        "phone_right_of_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the notepad in place of the phone, keeping its position relative to the armchair",
+        "shows the notepad in place of the phone, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "orange",
+      "anchor": "armchair",
+      "source_subject": "scarf",
+      "fold": 2,
+      "gallery": [
+        "orange_left_of_armchair.jpeg",
+        "orange_right_of_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A orange to the left of a armchair",
+        "A orange to the right of a armchair"
+      ],
+      "explicit_refs": [
+        "orange_on_armchair.jpeg",
+        "orange_on_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the orange to the left of the armchair",
+        "shows the orange to the right of the armchair"
+      ],
+      "preserve_refs": [
+        "scarf_left_of_armchair.jpeg",
+        "scarf_right_of_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the orange in place of the scarf, keeping its position relative to the armchair",
+        "shows the orange in place of the scarf, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "orange",
+      "anchor": "chair",
+      "source_subject": "photograph",
+      "fold": 2,
+      "gallery": [
+        "orange_left_of_chair.jpeg",
+        "orange_right_of_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A orange to the left of a chair",
+        "A orange to the right of a chair"
+      ],
+      "explicit_refs": [
+        "orange_on_chair.jpeg",
+        "orange_on_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the orange to the left of the chair",
+        "shows the orange to the right of the chair"
+      ],
+      "preserve_refs": [
+        "photograph_left_of_chair.jpeg",
+        "photograph_right_of_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the orange in place of the photograph, keeping its position relative to the chair",
+        "shows the orange in place of the photograph, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "orange",
+      "anchor": "table",
+      "source_subject": "scarf",
+      "fold": 2,
+      "gallery": [
+        "orange_left_of_table.jpeg",
+        "orange_right_of_table.jpeg"
+      ],
+      "gold_captions": [
+        "A orange to the left of a table",
+        "A orange to the right of a table"
+      ],
+      "explicit_refs": [
+        "orange_on_table.jpeg",
+        "orange_on_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the orange to the left of the table",
+        "shows the orange to the right of the table"
+      ],
+      "preserve_refs": [
+        "scarf_left_of_table.jpeg",
+        "scarf_right_of_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the orange in place of the scarf, keeping its position relative to the table",
+        "shows the orange in place of the scarf, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "oven-mitt",
+      "anchor": "chair",
+      "source_subject": "painting",
+      "fold": 0,
+      "gallery": [
+        "oven-mitt_left_of_chair.jpeg",
+        "oven-mitt_right_of_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A oven mitt to the left of a chair",
+        "A oven mitt to the right of a chair"
+      ],
+      "explicit_refs": [
+        "oven-mitt_on_chair.jpeg",
+        "oven-mitt_on_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the oven mitt to the left of the chair",
+        "shows the oven mitt to the right of the chair"
+      ],
+      "preserve_refs": [
+        "painting_left_of_chair.jpeg",
+        "painting_right_of_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the oven mitt in place of the painting, keeping its position relative to the chair",
+        "shows the oven mitt in place of the painting, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "painting",
+      "anchor": "chair",
+      "source_subject": "pan",
+      "fold": 0,
+      "gallery": [
+        "painting_left_of_chair.jpeg",
+        "painting_right_of_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A painting to the left of a chair",
+        "A painting to the right of a chair"
+      ],
+      "explicit_refs": [
+        "painting_on_chair.jpeg",
+        "painting_on_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the painting to the left of the chair",
+        "shows the painting to the right of the chair"
+      ],
+      "preserve_refs": [
+        "pan_left_of_chair.jpeg",
+        "pan_right_of_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the painting in place of the pan, keeping its position relative to the chair",
+        "shows the painting in place of the pan, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "painting",
+      "anchor": "table",
+      "source_subject": "spatula",
+      "fold": 0,
+      "gallery": [
+        "painting_left_of_table.jpeg",
+        "painting_right_of_table.jpeg"
+      ],
+      "gold_captions": [
+        "A painting to the left of a table",
+        "A painting to the right of a table"
+      ],
+      "explicit_refs": [
+        "painting_on_table.jpeg",
+        "painting_on_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the painting to the left of the table",
+        "shows the painting to the right of the table"
+      ],
+      "preserve_refs": [
+        "spatula_left_of_table.jpeg",
+        "spatula_right_of_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the painting in place of the spatula, keeping its position relative to the table",
+        "shows the painting in place of the spatula, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "pan",
+      "anchor": "armchair",
+      "source_subject": "apple",
+      "fold": 0,
+      "gallery": [
+        "pan_left_of_armchair.jpeg",
+        "pan_right_of_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A pan to the left of a armchair",
+        "A pan to the right of a armchair"
+      ],
+      "explicit_refs": [
+        "pan_on_armchair.jpeg",
+        "pan_on_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the pan to the left of the armchair",
+        "shows the pan to the right of the armchair"
+      ],
+      "preserve_refs": [
+        "apple_left_of_armchair.jpeg",
+        "apple_right_of_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the pan in place of the apple, keeping its position relative to the armchair",
+        "shows the pan in place of the apple, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "pan",
+      "anchor": "chair",
+      "source_subject": "spatula",
+      "fold": 0,
+      "gallery": [
+        "pan_left_of_chair.jpeg",
+        "pan_right_of_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A pan to the left of a chair",
+        "A pan to the right of a chair"
+      ],
+      "explicit_refs": [
+        "pan_on_chair.jpeg",
+        "pan_on_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the pan to the left of the chair",
+        "shows the pan to the right of the chair"
+      ],
+      "preserve_refs": [
+        "spatula_left_of_chair.jpeg",
+        "spatula_right_of_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the pan in place of the spatula, keeping its position relative to the chair",
+        "shows the pan in place of the spatula, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "phone",
+      "anchor": "armchair",
+      "source_subject": "soda-can",
+      "fold": 4,
+      "gallery": [
+        "phone_left_of_armchair.jpeg",
+        "phone_right_of_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A phone to the left of a armchair",
+        "A phone to the right of a armchair"
+      ],
+      "explicit_refs": [
+        "phone_on_armchair.jpeg",
+        "phone_on_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the phone to the left of the armchair",
+        "shows the phone to the right of the armchair"
+      ],
+      "preserve_refs": [
+        "soda-can_left_of_armchair.jpeg",
+        "soda-can_right_of_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the phone in place of the soda can, keeping its position relative to the armchair",
+        "shows the phone in place of the soda can, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "phone",
+      "anchor": "table",
+      "source_subject": "sunglasses",
+      "fold": 4,
+      "gallery": [
+        "phone_left_of_table.jpeg",
+        "phone_right_of_table.jpeg"
+      ],
+      "gold_captions": [
+        "A phone to the left of a table",
+        "A phone to the right of a table"
+      ],
+      "explicit_refs": [
+        "phone_on_table.jpeg",
+        "phone_on_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the phone to the left of the table",
+        "shows the phone to the right of the table"
+      ],
+      "preserve_refs": [
+        "sunglasses_left_of_table.jpeg",
+        "sunglasses_right_of_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the phone in place of the sunglasses, keeping its position relative to the table",
+        "shows the phone in place of the sunglasses, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "photograph",
+      "anchor": "chair",
+      "source_subject": "scarf",
+      "fold": 2,
+      "gallery": [
+        "photograph_left_of_chair.jpeg",
+        "photograph_right_of_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A photograph to the left of a chair",
+        "A photograph to the right of a chair"
+      ],
+      "explicit_refs": [
+        "photograph_on_chair.jpeg",
+        "photograph_on_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the photograph to the left of the chair",
+        "shows the photograph to the right of the chair"
+      ],
+      "preserve_refs": [
+        "scarf_left_of_chair.jpeg",
+        "scarf_right_of_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the photograph in place of the scarf, keeping its position relative to the chair",
+        "shows the photograph in place of the scarf, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "pillow",
+      "anchor": "armchair",
+      "source_subject": "plate",
+      "fold": 1,
+      "gallery": [
+        "pillow_left_of_armchair.jpeg",
+        "pillow_right_of_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A pillow to the left of a armchair",
+        "A pillow to the right of a armchair"
+      ],
+      "explicit_refs": [
+        "pillow_on_armchair.jpeg",
+        "pillow_on_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the pillow to the left of the armchair",
+        "shows the pillow to the right of the armchair"
+      ],
+      "preserve_refs": [
+        "plate_left_of_armchair.jpeg",
+        "plate_right_of_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the pillow in place of the plate, keeping its position relative to the armchair",
+        "shows the pillow in place of the plate, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "pillow",
+      "anchor": "chair",
+      "source_subject": "plant",
+      "fold": 1,
+      "gallery": [
+        "pillow_left_of_chair.jpeg",
+        "pillow_right_of_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A pillow to the left of a chair",
+        "A pillow to the right of a chair"
+      ],
+      "explicit_refs": [
+        "pillow_on_chair.jpeg",
+        "pillow_on_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the pillow to the left of the chair",
+        "shows the pillow to the right of the chair"
+      ],
+      "preserve_refs": [
+        "plant_left_of_chair.jpeg",
+        "plant_right_of_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the pillow in place of the plant, keeping its position relative to the chair",
+        "shows the pillow in place of the plant, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "pillow",
+      "anchor": "table",
+      "source_subject": "plant",
+      "fold": 1,
+      "gallery": [
+        "pillow_left_of_table.jpeg",
+        "pillow_right_of_table.jpeg"
+      ],
+      "gold_captions": [
+        "A pillow to the left of a table",
+        "A pillow to the right of a table"
+      ],
+      "explicit_refs": [
+        "pillow_on_table.jpeg",
+        "pillow_on_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the pillow to the left of the table",
+        "shows the pillow to the right of the table"
+      ],
+      "preserve_refs": [
+        "plant_left_of_table.jpeg",
+        "plant_right_of_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the pillow in place of the plant, keeping its position relative to the table",
+        "shows the pillow in place of the plant, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "plant",
+      "anchor": "chair",
+      "source_subject": "plate",
+      "fold": 1,
+      "gallery": [
+        "plant_left_of_chair.jpeg",
+        "plant_right_of_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A plant to the left of a chair",
+        "A plant to the right of a chair"
+      ],
+      "explicit_refs": [
+        "plant_on_chair.jpeg",
+        "plant_on_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the plant to the left of the chair",
+        "shows the plant to the right of the chair"
+      ],
+      "preserve_refs": [
+        "plate_left_of_chair.jpeg",
+        "plate_right_of_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the plant in place of the plate, keeping its position relative to the chair",
+        "shows the plant in place of the plate, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "plant",
+      "anchor": "table",
+      "source_subject": "plate",
+      "fold": 1,
+      "gallery": [
+        "plant_left_of_table.jpeg",
+        "plant_right_of_table.jpeg"
+      ],
+      "gold_captions": [
+        "A plant to the left of a table",
+        "A plant to the right of a table"
+      ],
+      "explicit_refs": [
+        "plant_on_table.jpeg",
+        "plant_on_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the plant to the left of the table",
+        "shows the plant to the right of the table"
+      ],
+      "preserve_refs": [
+        "plate_left_of_table.jpeg",
+        "plate_right_of_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the plant in place of the plate, keeping its position relative to the table",
+        "shows the plant in place of the plate, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "plate",
+      "anchor": "armchair",
+      "source_subject": "rose",
+      "fold": 1,
+      "gallery": [
+        "plate_left_of_armchair.jpeg",
+        "plate_right_of_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A plate to the left of a armchair",
+        "A plate to the right of a armchair"
+      ],
+      "explicit_refs": [
+        "plate_on_armchair.jpeg",
+        "plate_on_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the plate to the left of the armchair",
+        "shows the plate to the right of the armchair"
+      ],
+      "preserve_refs": [
+        "rose_left_of_armchair.jpeg",
+        "rose_right_of_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the plate in place of the rose, keeping its position relative to the armchair",
+        "shows the plate in place of the rose, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "plate",
+      "anchor": "chair",
+      "source_subject": "scissors",
+      "fold": 1,
+      "gallery": [
+        "plate_left_of_chair.jpeg",
+        "plate_right_of_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A plate to the left of a chair",
+        "A plate to the right of a chair"
+      ],
+      "explicit_refs": [
+        "plate_on_chair.jpeg",
+        "plate_on_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the plate to the left of the chair",
+        "shows the plate to the right of the chair"
+      ],
+      "preserve_refs": [
+        "scissors_left_of_chair.jpeg",
+        "scissors_right_of_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the plate in place of the scissors, keeping its position relative to the chair",
+        "shows the plate in place of the scissors, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "plate",
+      "anchor": "table",
+      "source_subject": "scissors",
+      "fold": 1,
+      "gallery": [
+        "plate_left_of_table.jpeg",
+        "plate_right_of_table.jpeg"
+      ],
+      "gold_captions": [
+        "A plate to the left of a table",
+        "A plate to the right of a table"
+      ],
+      "explicit_refs": [
+        "plate_on_table.jpeg",
+        "plate_on_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the plate to the left of the table",
+        "shows the plate to the right of the table"
+      ],
+      "preserve_refs": [
+        "scissors_left_of_table.jpeg",
+        "scissors_right_of_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the plate in place of the scissors, keeping its position relative to the table",
+        "shows the plate in place of the scissors, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "pot",
+      "anchor": "chair",
+      "source_subject": "remote",
+      "fold": 3,
+      "gallery": [
+        "pot_left_of_chair.jpeg",
+        "pot_right_of_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A pot to the left of a chair",
+        "A pot to the right of a chair"
+      ],
+      "explicit_refs": [
+        "pot_on_chair.jpeg",
+        "pot_on_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the pot to the left of the chair",
+        "shows the pot to the right of the chair"
+      ],
+      "preserve_refs": [
+        "remote_left_of_chair.jpeg",
+        "remote_right_of_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the pot in place of the remote, keeping its position relative to the chair",
+        "shows the pot in place of the remote, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "remote",
+      "anchor": "armchair",
+      "source_subject": "yarn",
+      "fold": 3,
+      "gallery": [
+        "remote_left_of_armchair.jpeg",
+        "remote_right_of_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A remote to the left of a armchair",
+        "A remote to the right of a armchair"
+      ],
+      "explicit_refs": [
+        "remote_on_armchair.jpeg",
+        "remote_on_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the remote to the left of the armchair",
+        "shows the remote to the right of the armchair"
+      ],
+      "preserve_refs": [
+        "yarn_left_of_armchair.jpeg",
+        "yarn_right_of_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the remote in place of the yarn, keeping its position relative to the armchair",
+        "shows the remote in place of the yarn, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "remote",
+      "anchor": "chair",
+      "source_subject": "vase",
+      "fold": 3,
+      "gallery": [
+        "remote_left_of_chair.jpeg",
+        "remote_right_of_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A remote to the left of a chair",
+        "A remote to the right of a chair"
+      ],
+      "explicit_refs": [
+        "remote_on_chair.jpeg",
+        "remote_on_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the remote to the left of the chair",
+        "shows the remote to the right of the chair"
+      ],
+      "preserve_refs": [
+        "vase_left_of_chair.jpeg",
+        "vase_right_of_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the remote in place of the vase, keeping its position relative to the chair",
+        "shows the remote in place of the vase, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "rose",
+      "anchor": "armchair",
+      "source_subject": "bottle",
+      "fold": 1,
+      "gallery": [
+        "rose_left_of_armchair.jpeg",
+        "rose_right_of_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A rose to the left of a armchair",
+        "A rose to the right of a armchair"
+      ],
+      "explicit_refs": [
+        "rose_on_armchair.jpeg",
+        "rose_on_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the rose to the left of the armchair",
+        "shows the rose to the right of the armchair"
+      ],
+      "preserve_refs": [
+        "bottle_left_of_armchair.jpeg",
+        "bottle_right_of_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the rose in place of the bottle, keeping its position relative to the armchair",
+        "shows the rose in place of the bottle, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "scarf",
+      "anchor": "armchair",
+      "source_subject": "water-bottle",
+      "fold": 2,
+      "gallery": [
+        "scarf_left_of_armchair.jpeg",
+        "scarf_right_of_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A scarf to the left of a armchair",
+        "A scarf to the right of a armchair"
+      ],
+      "explicit_refs": [
+        "scarf_on_armchair.jpeg",
+        "scarf_on_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the scarf to the left of the armchair",
+        "shows the scarf to the right of the armchair"
+      ],
+      "preserve_refs": [
+        "water-bottle_left_of_armchair.jpeg",
+        "water-bottle_right_of_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the scarf in place of the water bottle, keeping its position relative to the armchair",
+        "shows the scarf in place of the water bottle, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "scarf",
+      "anchor": "chair",
+      "source_subject": "toilet-roll",
+      "fold": 2,
+      "gallery": [
+        "scarf_left_of_chair.jpeg",
+        "scarf_right_of_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A scarf to the left of a chair",
+        "A scarf to the right of a chair"
+      ],
+      "explicit_refs": [
+        "scarf_on_chair.jpeg",
+        "scarf_on_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the scarf to the left of the chair",
+        "shows the scarf to the right of the chair"
+      ],
+      "preserve_refs": [
+        "toilet-roll_left_of_chair.jpeg",
+        "toilet-roll_right_of_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the scarf in place of the toilet roll, keeping its position relative to the chair",
+        "shows the scarf in place of the toilet roll, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "scarf",
+      "anchor": "table",
+      "source_subject": "toilet-roll",
+      "fold": 2,
+      "gallery": [
+        "scarf_left_of_table.jpeg",
+        "scarf_right_of_table.jpeg"
+      ],
+      "gold_captions": [
+        "A scarf to the left of a table",
+        "A scarf to the right of a table"
+      ],
+      "explicit_refs": [
+        "scarf_on_table.jpeg",
+        "scarf_on_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the scarf to the left of the table",
+        "shows the scarf to the right of the table"
+      ],
+      "preserve_refs": [
+        "toilet-roll_left_of_table.jpeg",
+        "toilet-roll_right_of_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the scarf in place of the toilet roll, keeping its position relative to the table",
+        "shows the scarf in place of the toilet roll, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "scissors",
+      "anchor": "chair",
+      "source_subject": "shoes",
+      "fold": 1,
+      "gallery": [
+        "scissors_left_of_chair.jpeg",
+        "scissors_right_of_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A scissors to the left of a chair",
+        "A scissors to the right of a chair"
+      ],
+      "explicit_refs": [
+        "scissors_on_chair.jpeg",
+        "scissors_on_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the scissors to the left of the chair",
+        "shows the scissors to the right of the chair"
+      ],
+      "preserve_refs": [
+        "shoes_left_of_chair.jpeg",
+        "shoes_right_of_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the scissors in place of the shoes, keeping its position relative to the chair",
+        "shows the scissors in place of the shoes, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "scissors",
+      "anchor": "table",
+      "source_subject": "banana",
+      "fold": 1,
+      "gallery": [
+        "scissors_left_of_table.jpeg",
+        "scissors_right_of_table.jpeg"
+      ],
+      "gold_captions": [
+        "A scissors to the left of a table",
+        "A scissors to the right of a table"
+      ],
+      "explicit_refs": [
+        "scissors_on_table.jpeg",
+        "scissors_on_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the scissors to the left of the table",
+        "shows the scissors to the right of the table"
+      ],
+      "preserve_refs": [
+        "banana_left_of_table.jpeg",
+        "banana_right_of_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the scissors in place of the banana, keeping its position relative to the table",
+        "shows the scissors in place of the banana, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "shoes",
+      "anchor": "chair",
+      "source_subject": "banana",
+      "fold": 1,
+      "gallery": [
+        "shoes_left_of_chair.jpeg",
+        "shoes_right_of_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A shoes to the left of a chair",
+        "A shoes to the right of a chair"
+      ],
+      "explicit_refs": [
+        "shoes_on_chair.jpeg",
+        "shoes_on_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the shoes to the left of the chair",
+        "shows the shoes to the right of the chair"
+      ],
+      "preserve_refs": [
+        "banana_left_of_chair.jpeg",
+        "banana_right_of_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the shoes in place of the banana, keeping its position relative to the chair",
+        "shows the shoes in place of the banana, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "soda-can",
+      "anchor": "armchair",
+      "source_subject": "sunglasses",
+      "fold": 4,
+      "gallery": [
+        "soda-can_left_of_armchair.jpeg",
+        "soda-can_right_of_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A soda can to the left of a armchair",
+        "A soda can to the right of a armchair"
+      ],
+      "explicit_refs": [
+        "soda-can_on_armchair.jpeg",
+        "soda-can_on_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the soda can to the left of the armchair",
+        "shows the soda can to the right of the armchair"
+      ],
+      "preserve_refs": [
+        "sunglasses_left_of_armchair.jpeg",
+        "sunglasses_right_of_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the soda can in place of the sunglasses, keeping its position relative to the armchair",
+        "shows the soda can in place of the sunglasses, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "spatula",
+      "anchor": "chair",
+      "source_subject": "ball-of-yarn",
+      "fold": 0,
+      "gallery": [
+        "spatula_left_of_chair.jpeg",
+        "spatula_right_of_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A spatula to the left of a chair",
+        "A spatula to the right of a chair"
+      ],
+      "explicit_refs": [
+        "spatula_on_chair.jpeg",
+        "spatula_on_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the spatula to the left of the chair",
+        "shows the spatula to the right of the chair"
+      ],
+      "preserve_refs": [
+        "ball-of-yarn_left_of_chair.jpeg",
+        "ball-of-yarn_right_of_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the spatula in place of the ball of yarn, keeping its position relative to the chair",
+        "shows the spatula in place of the ball of yarn, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "spatula",
+      "anchor": "table",
+      "source_subject": "ball-of-yarn",
+      "fold": 0,
+      "gallery": [
+        "spatula_left_of_table.jpeg",
+        "spatula_right_of_table.jpeg"
+      ],
+      "gold_captions": [
+        "A spatula to the left of a table",
+        "A spatula to the right of a table"
+      ],
+      "explicit_refs": [
+        "spatula_on_table.jpeg",
+        "spatula_on_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the spatula to the left of the table",
+        "shows the spatula to the right of the table"
+      ],
+      "preserve_refs": [
+        "ball-of-yarn_left_of_table.jpeg",
+        "ball-of-yarn_right_of_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the spatula in place of the ball of yarn, keeping its position relative to the table",
+        "shows the spatula in place of the ball of yarn, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "sunglasses",
+      "anchor": "armchair",
+      "source_subject": "tape",
+      "fold": 4,
+      "gallery": [
+        "sunglasses_left_of_armchair.jpeg",
+        "sunglasses_right_of_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A sunglasses to the left of a armchair",
+        "A sunglasses to the right of a armchair"
+      ],
+      "explicit_refs": [
+        "sunglasses_on_armchair.jpeg",
+        "sunglasses_on_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the sunglasses to the left of the armchair",
+        "shows the sunglasses to the right of the armchair"
+      ],
+      "preserve_refs": [
+        "tape_left_of_armchair.jpeg",
+        "tape_right_of_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the sunglasses in place of the tape, keeping its position relative to the armchair",
+        "shows the sunglasses in place of the tape, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "sunglasses",
+      "anchor": "chair",
+      "source_subject": "toy-cactus",
+      "fold": 4,
+      "gallery": [
+        "sunglasses_left_of_chair.jpeg",
+        "sunglasses_right_of_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A sunglasses to the left of a chair",
+        "A sunglasses to the right of a chair"
+      ],
+      "explicit_refs": [
+        "sunglasses_on_chair.jpeg",
+        "sunglasses_on_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the sunglasses to the left of the chair",
+        "shows the sunglasses to the right of the chair"
+      ],
+      "preserve_refs": [
+        "toy-cactus_left_of_chair.jpeg",
+        "toy-cactus_right_of_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the sunglasses in place of the toy cactus, keeping its position relative to the chair",
+        "shows the sunglasses in place of the toy cactus, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "sunglasses",
+      "anchor": "table",
+      "source_subject": "kettle",
+      "fold": 4,
+      "gallery": [
+        "sunglasses_left_of_table.jpeg",
+        "sunglasses_right_of_table.jpeg"
+      ],
+      "gold_captions": [
+        "A sunglasses to the left of a table",
+        "A sunglasses to the right of a table"
+      ],
+      "explicit_refs": [
+        "sunglasses_on_table.jpeg",
+        "sunglasses_on_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the sunglasses to the left of the table",
+        "shows the sunglasses to the right of the table"
+      ],
+      "preserve_refs": [
+        "kettle_left_of_table.jpeg",
+        "kettle_right_of_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the sunglasses in place of the kettle, keeping its position relative to the table",
+        "shows the sunglasses in place of the kettle, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "tape",
+      "anchor": "armchair",
+      "source_subject": "glass",
+      "fold": 4,
+      "gallery": [
+        "tape_left_of_armchair.jpeg",
+        "tape_right_of_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A tape to the left of a armchair",
+        "A tape to the right of a armchair"
+      ],
+      "explicit_refs": [
+        "tape_on_armchair.jpeg",
+        "tape_on_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the tape to the left of the armchair",
+        "shows the tape to the right of the armchair"
+      ],
+      "preserve_refs": [
+        "glass_left_of_armchair.jpeg",
+        "glass_right_of_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the tape in place of the glass, keeping its position relative to the armchair",
+        "shows the tape in place of the glass, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "toilet-roll",
+      "anchor": "chair",
+      "source_subject": "water-bottle",
+      "fold": 2,
+      "gallery": [
+        "toilet-roll_left_of_chair.jpeg",
+        "toilet-roll_right_of_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A toilet roll to the left of a chair",
+        "A toilet roll to the right of a chair"
+      ],
+      "explicit_refs": [
+        "toilet-roll_on_chair.jpeg",
+        "toilet-roll_on_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the toilet roll to the left of the chair",
+        "shows the toilet roll to the right of the chair"
+      ],
+      "preserve_refs": [
+        "water-bottle_left_of_chair.jpeg",
+        "water-bottle_right_of_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the toilet roll in place of the water bottle, keeping its position relative to the chair",
+        "shows the toilet roll in place of the water bottle, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "toilet-roll",
+      "anchor": "table",
+      "source_subject": "wineglass",
+      "fold": 2,
+      "gallery": [
+        "toilet-roll_left_of_table.jpeg",
+        "toilet-roll_right_of_table.jpeg"
+      ],
+      "gold_captions": [
+        "A toilet roll to the left of a table",
+        "A toilet roll to the right of a table"
+      ],
+      "explicit_refs": [
+        "toilet-roll_on_table.jpeg",
+        "toilet-roll_on_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the toilet roll to the left of the table",
+        "shows the toilet roll to the right of the table"
+      ],
+      "preserve_refs": [
+        "wineglass_left_of_table.jpeg",
+        "wineglass_right_of_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the toilet roll in place of the wineglass, keeping its position relative to the table",
+        "shows the toilet roll in place of the wineglass, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "toy-cactus",
+      "anchor": "chair",
+      "source_subject": "bottle-of-mustard",
+      "fold": 4,
+      "gallery": [
+        "toy-cactus_left_of_chair.jpeg",
+        "toy-cactus_right_of_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A toy cactus to the left of a chair",
+        "A toy cactus to the right of a chair"
+      ],
+      "explicit_refs": [
+        "toy-cactus_on_chair.jpeg",
+        "toy-cactus_on_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the toy cactus to the left of the chair",
+        "shows the toy cactus to the right of the chair"
+      ],
+      "preserve_refs": [
+        "bottle-of-mustard_left_of_chair.jpeg",
+        "bottle-of-mustard_right_of_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the toy cactus in place of the bottle of mustard, keeping its position relative to the chair",
+        "shows the toy cactus in place of the bottle of mustard, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "vase",
+      "anchor": "chair",
+      "source_subject": "beer-bottle",
+      "fold": 3,
+      "gallery": [
+        "vase_left_of_chair.jpeg",
+        "vase_right_of_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A vase to the left of a chair",
+        "A vase to the right of a chair"
+      ],
+      "explicit_refs": [
+        "vase_on_chair.jpeg",
+        "vase_on_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the vase to the left of the chair",
+        "shows the vase to the right of the chair"
+      ],
+      "preserve_refs": [
+        "beer-bottle_left_of_chair.jpeg",
+        "beer-bottle_right_of_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the vase in place of the beer bottle, keeping its position relative to the chair",
+        "shows the vase in place of the beer bottle, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "water-bottle",
+      "anchor": "armchair",
+      "source_subject": "wineglass",
+      "fold": 2,
+      "gallery": [
+        "water-bottle_left_of_armchair.jpeg",
+        "water-bottle_right_of_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A water bottle to the left of a armchair",
+        "A water bottle to the right of a armchair"
+      ],
+      "explicit_refs": [
+        "water-bottle_on_armchair.jpeg",
+        "water-bottle_on_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the water bottle to the left of the armchair",
+        "shows the water bottle to the right of the armchair"
+      ],
+      "preserve_refs": [
+        "wineglass_left_of_armchair.jpeg",
+        "wineglass_right_of_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the water bottle in place of the wineglass, keeping its position relative to the armchair",
+        "shows the water bottle in place of the wineglass, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "water-bottle",
+      "anchor": "chair",
+      "source_subject": "water-filter",
+      "fold": 2,
+      "gallery": [
+        "water-bottle_left_of_chair.jpeg",
+        "water-bottle_right_of_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A water bottle to the left of a chair",
+        "A water bottle to the right of a chair"
+      ],
+      "explicit_refs": [
+        "water-bottle_on_chair.jpeg",
+        "water-bottle_on_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the water bottle to the left of the chair",
+        "shows the water bottle to the right of the chair"
+      ],
+      "preserve_refs": [
+        "water-filter_left_of_chair.jpeg",
+        "water-filter_right_of_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the water bottle in place of the water filter, keeping its position relative to the chair",
+        "shows the water bottle in place of the water filter, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "water-filter",
+      "anchor": "chair",
+      "source_subject": "wineglass",
+      "fold": 2,
+      "gallery": [
+        "water-filter_left_of_chair.jpeg",
+        "water-filter_right_of_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A water filter to the left of a chair",
+        "A water filter to the right of a chair"
+      ],
+      "explicit_refs": [
+        "water-filter_on_chair.jpeg",
+        "water-filter_on_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the water filter to the left of the chair",
+        "shows the water filter to the right of the chair"
+      ],
+      "preserve_refs": [
+        "wineglass_left_of_chair.jpeg",
+        "wineglass_right_of_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the water filter in place of the wineglass, keeping its position relative to the chair",
+        "shows the water filter in place of the wineglass, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "wineglass",
+      "anchor": "armchair",
+      "source_subject": "bread",
+      "fold": 2,
+      "gallery": [
+        "wineglass_left_of_armchair.jpeg",
+        "wineglass_right_of_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A wineglass to the left of a armchair",
+        "A wineglass to the right of a armchair"
+      ],
+      "explicit_refs": [
+        "wineglass_on_armchair.jpeg",
+        "wineglass_on_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the wineglass to the left of the armchair",
+        "shows the wineglass to the right of the armchair"
+      ],
+      "preserve_refs": [
+        "bread_left_of_armchair.jpeg",
+        "bread_right_of_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the wineglass in place of the bread, keeping its position relative to the armchair",
+        "shows the wineglass in place of the bread, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "wineglass",
+      "anchor": "chair",
+      "source_subject": "bottle-of-orange-juice",
+      "fold": 2,
+      "gallery": [
+        "wineglass_left_of_chair.jpeg",
+        "wineglass_right_of_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A wineglass to the left of a chair",
+        "A wineglass to the right of a chair"
+      ],
+      "explicit_refs": [
+        "wineglass_on_chair.jpeg",
+        "wineglass_on_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the wineglass to the left of the chair",
+        "shows the wineglass to the right of the chair"
+      ],
+      "preserve_refs": [
+        "bottle-of-orange-juice_left_of_chair.jpeg",
+        "bottle-of-orange-juice_right_of_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the wineglass in place of the bottle of orange juice, keeping its position relative to the chair",
+        "shows the wineglass in place of the bottle of orange juice, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "wineglass",
+      "anchor": "table",
+      "source_subject": "knife",
+      "fold": 2,
+      "gallery": [
+        "wineglass_left_of_table.jpeg",
+        "wineglass_right_of_table.jpeg"
+      ],
+      "gold_captions": [
+        "A wineglass to the left of a table",
+        "A wineglass to the right of a table"
+      ],
+      "explicit_refs": [
+        "wineglass_on_table.jpeg",
+        "wineglass_on_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the wineglass to the left of the table",
+        "shows the wineglass to the right of the table"
+      ],
+      "preserve_refs": [
+        "knife_left_of_table.jpeg",
+        "knife_right_of_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the wineglass in place of the knife, keeping its position relative to the table",
+        "shows the wineglass in place of the knife, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "yarn",
+      "anchor": "armchair",
+      "source_subject": "banjo",
+      "fold": 3,
+      "gallery": [
+        "yarn_left_of_armchair.jpeg",
+        "yarn_right_of_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A yarn to the left of a armchair",
+        "A yarn to the right of a armchair"
+      ],
+      "explicit_refs": [
+        "yarn_on_armchair.jpeg",
+        "yarn_on_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the yarn to the left of the armchair",
+        "shows the yarn to the right of the armchair"
+      ],
+      "preserve_refs": [
+        "banjo_left_of_armchair.jpeg",
+        "banjo_right_of_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the yarn in place of the banjo, keeping its position relative to the armchair",
+        "shows the yarn in place of the banjo, keeping its position relative to the armchair"
+      ]
+    }
+  ],
+  "support": [
+    {
+      "subject": "apple",
+      "anchor": "armchair",
+      "source_subject": "book",
+      "fold": 0,
+      "gallery": [
+        "apple_on_armchair.jpeg",
+        "apple_under_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A apple on a armchair",
+        "A apple under a armchair"
+      ],
+      "explicit_refs": [
+        "apple_left_of_armchair.jpeg",
+        "apple_left_of_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the apple on the armchair",
+        "shows the apple under the armchair"
+      ],
+      "preserve_refs": [
+        "book_on_armchair.jpeg",
+        "book_under_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the apple in place of the book, keeping its position relative to the armchair",
+        "shows the apple in place of the book, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "ball-of-yarn",
+      "anchor": "chair",
+      "source_subject": "blanket",
+      "fold": 0,
+      "gallery": [
+        "ball-of-yarn_on_chair.jpeg",
+        "ball-of-yarn_under_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A ball of yarn on a chair",
+        "A ball of yarn under a chair"
+      ],
+      "explicit_refs": [
+        "ball-of-yarn_left_of_chair.jpeg",
+        "ball-of-yarn_left_of_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the ball of yarn on the chair",
+        "shows the ball of yarn under the chair"
+      ],
+      "preserve_refs": [
+        "blanket_on_chair.jpeg",
+        "blanket_under_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the ball of yarn in place of the blanket, keeping its position relative to the chair",
+        "shows the ball of yarn in place of the blanket, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "ball-of-yarn",
+      "anchor": "table",
+      "source_subject": "book",
+      "fold": 0,
+      "gallery": [
+        "ball-of-yarn_on_table.jpeg",
+        "ball-of-yarn_under_table.jpeg"
+      ],
+      "gold_captions": [
+        "A ball of yarn on a table",
+        "A ball of yarn under a table"
+      ],
+      "explicit_refs": [
+        "ball-of-yarn_left_of_table.jpeg",
+        "ball-of-yarn_left_of_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the ball of yarn on the table",
+        "shows the ball of yarn under the table"
+      ],
+      "preserve_refs": [
+        "book_on_table.jpeg",
+        "book_under_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the ball of yarn in place of the book, keeping its position relative to the table",
+        "shows the ball of yarn in place of the book, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "banana",
+      "anchor": "chair",
+      "source_subject": "bottle",
+      "fold": 1,
+      "gallery": [
+        "banana_on_chair.jpeg",
+        "banana_under_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A banana on a chair",
+        "A banana under a chair"
+      ],
+      "explicit_refs": [
+        "banana_left_of_chair.jpeg",
+        "banana_left_of_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the banana on the chair",
+        "shows the banana under the chair"
+      ],
+      "preserve_refs": [
+        "bottle_on_chair.jpeg",
+        "bottle_under_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the banana in place of the bottle, keeping its position relative to the chair",
+        "shows the banana in place of the bottle, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "banana",
+      "anchor": "table",
+      "source_subject": "bottle",
+      "fold": 1,
+      "gallery": [
+        "banana_on_table.jpeg",
+        "banana_under_table.jpeg"
+      ],
+      "gold_captions": [
+        "A banana on a table",
+        "A banana under a table"
+      ],
+      "explicit_refs": [
+        "banana_left_of_table.jpeg",
+        "banana_left_of_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the banana on the table",
+        "shows the banana under the table"
+      ],
+      "preserve_refs": [
+        "bottle_on_table.jpeg",
+        "bottle_under_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the banana in place of the bottle, keeping its position relative to the table",
+        "shows the banana in place of the bottle, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "banjo",
+      "anchor": "armchair",
+      "source_subject": "beer-bottle",
+      "fold": 3,
+      "gallery": [
+        "banjo_on_armchair.jpeg",
+        "banjo_under_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A banjo on a armchair",
+        "A banjo under a armchair"
+      ],
+      "explicit_refs": [
+        "banjo_left_of_armchair.jpeg",
+        "banjo_left_of_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the banjo on the armchair",
+        "shows the banjo under the armchair"
+      ],
+      "preserve_refs": [
+        "beer-bottle_on_armchair.jpeg",
+        "beer-bottle_under_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the banjo in place of the beer bottle, keeping its position relative to the armchair",
+        "shows the banjo in place of the beer bottle, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "beer-bottle",
+      "anchor": "armchair",
+      "source_subject": "can",
+      "fold": 3,
+      "gallery": [
+        "beer-bottle_on_armchair.jpeg",
+        "beer-bottle_under_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A beer bottle on a armchair",
+        "A beer bottle under a armchair"
+      ],
+      "explicit_refs": [
+        "beer-bottle_left_of_armchair.jpeg",
+        "beer-bottle_left_of_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the beer bottle on the armchair",
+        "shows the beer bottle under the armchair"
+      ],
+      "preserve_refs": [
+        "can_on_armchair.jpeg",
+        "can_under_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the beer bottle in place of the can, keeping its position relative to the armchair",
+        "shows the beer bottle in place of the can, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "beer-bottle",
+      "anchor": "chair",
+      "source_subject": "can",
+      "fold": 3,
+      "gallery": [
+        "beer-bottle_on_chair.jpeg",
+        "beer-bottle_under_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A beer bottle on a chair",
+        "A beer bottle under a chair"
+      ],
+      "explicit_refs": [
+        "beer-bottle_left_of_chair.jpeg",
+        "beer-bottle_left_of_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the beer bottle on the chair",
+        "shows the beer bottle under the chair"
+      ],
+      "preserve_refs": [
+        "can_on_chair.jpeg",
+        "can_under_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the beer bottle in place of the can, keeping its position relative to the chair",
+        "shows the beer bottle in place of the can, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "blanket",
+      "anchor": "chair",
+      "source_subject": "book",
+      "fold": 0,
+      "gallery": [
+        "blanket_on_chair.jpeg",
+        "blanket_under_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A blanket on a chair",
+        "A blanket under a chair"
+      ],
+      "explicit_refs": [
+        "blanket_left_of_chair.jpeg",
+        "blanket_left_of_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the blanket on the chair",
+        "shows the blanket under the chair"
+      ],
+      "preserve_refs": [
+        "book_on_chair.jpeg",
+        "book_under_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the blanket in place of the book, keeping its position relative to the chair",
+        "shows the blanket in place of the book, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "book",
+      "anchor": "armchair",
+      "source_subject": "cap",
+      "fold": 0,
+      "gallery": [
+        "book_on_armchair.jpeg",
+        "book_under_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A book on a armchair",
+        "A book under a armchair"
+      ],
+      "explicit_refs": [
+        "book_left_of_armchair.jpeg",
+        "book_left_of_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the book on the armchair",
+        "shows the book under the armchair"
+      ],
+      "preserve_refs": [
+        "cap_on_armchair.jpeg",
+        "cap_under_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the book in place of the cap, keeping its position relative to the armchair",
+        "shows the book in place of the cap, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "book",
+      "anchor": "chair",
+      "source_subject": "cap",
+      "fold": 0,
+      "gallery": [
+        "book_on_chair.jpeg",
+        "book_under_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A book on a chair",
+        "A book under a chair"
+      ],
+      "explicit_refs": [
+        "book_left_of_chair.jpeg",
+        "book_left_of_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the book on the chair",
+        "shows the book under the chair"
+      ],
+      "preserve_refs": [
+        "cap_on_chair.jpeg",
+        "cap_under_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the book in place of the cap, keeping its position relative to the chair",
+        "shows the book in place of the cap, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "book",
+      "anchor": "table",
+      "source_subject": "cap",
+      "fold": 0,
+      "gallery": [
+        "book_on_table.jpeg",
+        "book_under_table.jpeg"
+      ],
+      "gold_captions": [
+        "A book on a table",
+        "A book under a table"
+      ],
+      "explicit_refs": [
+        "book_left_of_table.jpeg",
+        "book_left_of_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the book on the table",
+        "shows the book under the table"
+      ],
+      "preserve_refs": [
+        "cap_on_table.jpeg",
+        "cap_under_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the book in place of the cap, keeping its position relative to the table",
+        "shows the book in place of the cap, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "bottle",
+      "anchor": "armchair",
+      "source_subject": "bowl",
+      "fold": 1,
+      "gallery": [
+        "bottle_on_armchair.jpeg",
+        "bottle_under_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A bottle on a armchair",
+        "A bottle under a armchair"
+      ],
+      "explicit_refs": [
+        "bottle_left_of_armchair.jpeg",
+        "bottle_left_of_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the bottle on the armchair",
+        "shows the bottle under the armchair"
+      ],
+      "preserve_refs": [
+        "bowl_on_armchair.jpeg",
+        "bowl_under_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the bottle in place of the bowl, keeping its position relative to the armchair",
+        "shows the bottle in place of the bowl, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "bottle",
+      "anchor": "chair",
+      "source_subject": "bowl",
+      "fold": 1,
+      "gallery": [
+        "bottle_on_chair.jpeg",
+        "bottle_under_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A bottle on a chair",
+        "A bottle under a chair"
+      ],
+      "explicit_refs": [
+        "bottle_left_of_chair.jpeg",
+        "bottle_left_of_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the bottle on the chair",
+        "shows the bottle under the chair"
+      ],
+      "preserve_refs": [
+        "bowl_on_chair.jpeg",
+        "bowl_under_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the bottle in place of the bowl, keeping its position relative to the chair",
+        "shows the bottle in place of the bowl, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "bottle",
+      "anchor": "table",
+      "source_subject": "bowl",
+      "fold": 1,
+      "gallery": [
+        "bottle_on_table.jpeg",
+        "bottle_under_table.jpeg"
+      ],
+      "gold_captions": [
+        "A bottle on a table",
+        "A bottle under a table"
+      ],
+      "explicit_refs": [
+        "bottle_left_of_table.jpeg",
+        "bottle_left_of_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the bottle on the table",
+        "shows the bottle under the table"
+      ],
+      "preserve_refs": [
+        "bowl_on_table.jpeg",
+        "bowl_under_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the bottle in place of the bowl, keeping its position relative to the table",
+        "shows the bottle in place of the bowl, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "bottle-of-mustard",
+      "anchor": "chair",
+      "source_subject": "kettle",
+      "fold": 4,
+      "gallery": [
+        "bottle-of-mustard_on_chair.jpeg",
+        "bottle-of-mustard_under_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A bottle of mustard on a chair",
+        "A bottle of mustard under a chair"
+      ],
+      "explicit_refs": [
+        "bottle-of-mustard_left_of_chair.jpeg",
+        "bottle-of-mustard_left_of_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the bottle of mustard on the chair",
+        "shows the bottle of mustard under the chair"
+      ],
+      "preserve_refs": [
+        "kettle_on_chair.jpeg",
+        "kettle_under_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the bottle of mustard in place of the kettle, keeping its position relative to the chair",
+        "shows the bottle of mustard in place of the kettle, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "bottle-of-orange-juice",
+      "anchor": "chair",
+      "source_subject": "knife",
+      "fold": 2,
+      "gallery": [
+        "bottle-of-orange-juice_on_chair.jpeg",
+        "bottle-of-orange-juice_under_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A bottle of orange juice on a chair",
+        "A bottle of orange juice under a chair"
+      ],
+      "explicit_refs": [
+        "bottle-of-orange-juice_left_of_chair.jpeg",
+        "bottle-of-orange-juice_left_of_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the bottle of orange juice on the chair",
+        "shows the bottle of orange juice under the chair"
+      ],
+      "preserve_refs": [
+        "knife_on_chair.jpeg",
+        "knife_under_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the bottle of orange juice in place of the knife, keeping its position relative to the chair",
+        "shows the bottle of orange juice in place of the knife, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "bowl",
+      "anchor": "armchair",
+      "source_subject": "cup",
+      "fold": 1,
+      "gallery": [
+        "bowl_on_armchair.jpeg",
+        "bowl_under_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A bowl on a armchair",
+        "A bowl under a armchair"
+      ],
+      "explicit_refs": [
+        "bowl_left_of_armchair.jpeg",
+        "bowl_left_of_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the bowl on the armchair",
+        "shows the bowl under the armchair"
+      ],
+      "preserve_refs": [
+        "cup_on_armchair.jpeg",
+        "cup_under_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the bowl in place of the cup, keeping its position relative to the armchair",
+        "shows the bowl in place of the cup, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "bowl",
+      "anchor": "chair",
+      "source_subject": "box",
+      "fold": 1,
+      "gallery": [
+        "bowl_on_chair.jpeg",
+        "bowl_under_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A bowl on a chair",
+        "A bowl under a chair"
+      ],
+      "explicit_refs": [
+        "bowl_left_of_chair.jpeg",
+        "bowl_left_of_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the bowl on the chair",
+        "shows the bowl under the chair"
+      ],
+      "preserve_refs": [
+        "box_on_chair.jpeg",
+        "box_under_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the bowl in place of the box, keeping its position relative to the chair",
+        "shows the bowl in place of the box, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "bowl",
+      "anchor": "table",
+      "source_subject": "cup",
+      "fold": 1,
+      "gallery": [
+        "bowl_on_table.jpeg",
+        "bowl_under_table.jpeg"
+      ],
+      "gold_captions": [
+        "A bowl on a table",
+        "A bowl under a table"
+      ],
+      "explicit_refs": [
+        "bowl_left_of_table.jpeg",
+        "bowl_left_of_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the bowl on the table",
+        "shows the bowl under the table"
+      ],
+      "preserve_refs": [
+        "cup_on_table.jpeg",
+        "cup_under_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the bowl in place of the cup, keeping its position relative to the table",
+        "shows the bowl in place of the cup, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "box",
+      "anchor": "chair",
+      "source_subject": "cup",
+      "fold": 1,
+      "gallery": [
+        "box_on_chair.jpeg",
+        "box_under_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A box on a chair",
+        "A box under a chair"
+      ],
+      "explicit_refs": [
+        "box_left_of_chair.jpeg",
+        "box_left_of_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the box on the chair",
+        "shows the box under the chair"
+      ],
+      "preserve_refs": [
+        "cup_on_chair.jpeg",
+        "cup_under_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the box in place of the cup, keeping its position relative to the chair",
+        "shows the box in place of the cup, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "bread",
+      "anchor": "armchair",
+      "source_subject": "glove",
+      "fold": 2,
+      "gallery": [
+        "bread_on_armchair.jpeg",
+        "bread_under_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A bread on a armchair",
+        "A bread under a armchair"
+      ],
+      "explicit_refs": [
+        "bread_left_of_armchair.jpeg",
+        "bread_left_of_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the bread on the armchair",
+        "shows the bread under the armchair"
+      ],
+      "preserve_refs": [
+        "glove_on_armchair.jpeg",
+        "glove_under_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the bread in place of the glove, keeping its position relative to the armchair",
+        "shows the bread in place of the glove, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "can",
+      "anchor": "armchair",
+      "source_subject": "headphones",
+      "fold": 3,
+      "gallery": [
+        "can_on_armchair.jpeg",
+        "can_under_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A can on a armchair",
+        "A can under a armchair"
+      ],
+      "explicit_refs": [
+        "can_left_of_armchair.jpeg",
+        "can_left_of_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the can on the armchair",
+        "shows the can under the armchair"
+      ],
+      "preserve_refs": [
+        "headphones_on_armchair.jpeg",
+        "headphones_under_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the can in place of the headphones, keeping its position relative to the armchair",
+        "shows the can in place of the headphones, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "can",
+      "anchor": "chair",
+      "source_subject": "dragonfruit",
+      "fold": 3,
+      "gallery": [
+        "can_on_chair.jpeg",
+        "can_under_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A can on a chair",
+        "A can under a chair"
+      ],
+      "explicit_refs": [
+        "can_left_of_chair.jpeg",
+        "can_left_of_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the can on the chair",
+        "shows the can under the chair"
+      ],
+      "preserve_refs": [
+        "dragonfruit_on_chair.jpeg",
+        "dragonfruit_under_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the can in place of the dragonfruit, keeping its position relative to the chair",
+        "shows the can in place of the dragonfruit, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "cap",
+      "anchor": "armchair",
+      "source_subject": "glasses",
+      "fold": 0,
+      "gallery": [
+        "cap_on_armchair.jpeg",
+        "cap_under_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A cap on a armchair",
+        "A cap under a armchair"
+      ],
+      "explicit_refs": [
+        "cap_left_of_armchair.jpeg",
+        "cap_left_of_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the cap on the armchair",
+        "shows the cap under the armchair"
+      ],
+      "preserve_refs": [
+        "glasses_on_armchair.jpeg",
+        "glasses_under_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the cap in place of the glasses, keeping its position relative to the armchair",
+        "shows the cap in place of the glasses, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "cap",
+      "anchor": "chair",
+      "source_subject": "lemon",
+      "fold": 0,
+      "gallery": [
+        "cap_on_chair.jpeg",
+        "cap_under_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A cap on a chair",
+        "A cap under a chair"
+      ],
+      "explicit_refs": [
+        "cap_left_of_chair.jpeg",
+        "cap_left_of_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the cap on the chair",
+        "shows the cap under the chair"
+      ],
+      "preserve_refs": [
+        "lemon_on_chair.jpeg",
+        "lemon_under_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the cap in place of the lemon, keeping its position relative to the chair",
+        "shows the cap in place of the lemon, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "cap",
+      "anchor": "table",
+      "source_subject": "lemon",
+      "fold": 0,
+      "gallery": [
+        "cap_on_table.jpeg",
+        "cap_under_table.jpeg"
+      ],
+      "gold_captions": [
+        "A cap on a table",
+        "A cap under a table"
+      ],
+      "explicit_refs": [
+        "cap_left_of_table.jpeg",
+        "cap_left_of_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the cap on the table",
+        "shows the cap under the table"
+      ],
+      "preserve_refs": [
+        "lemon_on_table.jpeg",
+        "lemon_under_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the cap in place of the lemon, keeping its position relative to the table",
+        "shows the cap in place of the lemon, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "cup",
+      "anchor": "armchair",
+      "source_subject": "pillow",
+      "fold": 1,
+      "gallery": [
+        "cup_on_armchair.jpeg",
+        "cup_under_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A cup on a armchair",
+        "A cup under a armchair"
+      ],
+      "explicit_refs": [
+        "cup_left_of_armchair.jpeg",
+        "cup_left_of_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the cup on the armchair",
+        "shows the cup under the armchair"
+      ],
+      "preserve_refs": [
+        "pillow_on_armchair.jpeg",
+        "pillow_under_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the cup in place of the pillow, keeping its position relative to the armchair",
+        "shows the cup in place of the pillow, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "cup",
+      "anchor": "chair",
+      "source_subject": "hat",
+      "fold": 1,
+      "gallery": [
+        "cup_on_chair.jpeg",
+        "cup_under_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A cup on a chair",
+        "A cup under a chair"
+      ],
+      "explicit_refs": [
+        "cup_left_of_chair.jpeg",
+        "cup_left_of_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the cup on the chair",
+        "shows the cup under the chair"
+      ],
+      "preserve_refs": [
+        "hat_on_chair.jpeg",
+        "hat_under_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the cup in place of the hat, keeping its position relative to the chair",
+        "shows the cup in place of the hat, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "cup",
+      "anchor": "table",
+      "source_subject": "pillow",
+      "fold": 1,
+      "gallery": [
+        "cup_on_table.jpeg",
+        "cup_under_table.jpeg"
+      ],
+      "gold_captions": [
+        "A cup on a table",
+        "A cup under a table"
+      ],
+      "explicit_refs": [
+        "cup_left_of_table.jpeg",
+        "cup_left_of_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the cup on the table",
+        "shows the cup under the table"
+      ],
+      "preserve_refs": [
+        "pillow_on_table.jpeg",
+        "pillow_under_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the cup in place of the pillow, keeping its position relative to the table",
+        "shows the cup in place of the pillow, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "dog",
+      "anchor": "table",
+      "source_subject": "dragonfruit",
+      "fold": 3,
+      "gallery": [
+        "dog_on_table.jpeg",
+        "dog_under_table.jpeg"
+      ],
+      "gold_captions": [
+        "A dog on a table",
+        "A dog under a table"
+      ],
+      "explicit_refs": [
+        "dog_left_of_table.jpeg",
+        "dog_left_of_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the dog on the table",
+        "shows the dog under the table"
+      ],
+      "preserve_refs": [
+        "dragonfruit_on_table.jpeg",
+        "dragonfruit_under_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the dog in place of the dragonfruit, keeping its position relative to the table",
+        "shows the dog in place of the dragonfruit, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "dragonfruit",
+      "anchor": "chair",
+      "source_subject": "headphones",
+      "fold": 3,
+      "gallery": [
+        "dragonfruit_on_chair.jpeg",
+        "dragonfruit_under_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A dragonfruit on a chair",
+        "A dragonfruit under a chair"
+      ],
+      "explicit_refs": [
+        "dragonfruit_left_of_chair.jpeg",
+        "dragonfruit_left_of_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the dragonfruit on the chair",
+        "shows the dragonfruit under the chair"
+      ],
+      "preserve_refs": [
+        "headphones_on_chair.jpeg",
+        "headphones_under_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the dragonfruit in place of the headphones, keeping its position relative to the chair",
+        "shows the dragonfruit in place of the headphones, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "dragonfruit",
+      "anchor": "table",
+      "source_subject": "helmet",
+      "fold": 3,
+      "gallery": [
+        "dragonfruit_on_table.jpeg",
+        "dragonfruit_under_table.jpeg"
+      ],
+      "gold_captions": [
+        "A dragonfruit on a table",
+        "A dragonfruit under a table"
+      ],
+      "explicit_refs": [
+        "dragonfruit_left_of_table.jpeg",
+        "dragonfruit_left_of_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the dragonfruit on the table",
+        "shows the dragonfruit under the table"
+      ],
+      "preserve_refs": [
+        "helmet_on_table.jpeg",
+        "helmet_under_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the dragonfruit in place of the helmet, keeping its position relative to the table",
+        "shows the dragonfruit in place of the helmet, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "glass",
+      "anchor": "armchair",
+      "source_subject": "laptop",
+      "fold": 4,
+      "gallery": [
+        "glass_on_armchair.jpeg",
+        "glass_under_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A glass on a armchair",
+        "A glass under a armchair"
+      ],
+      "explicit_refs": [
+        "glass_left_of_armchair.jpeg",
+        "glass_left_of_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the glass on the armchair",
+        "shows the glass under the armchair"
+      ],
+      "preserve_refs": [
+        "laptop_on_armchair.jpeg",
+        "laptop_under_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the glass in place of the laptop, keeping its position relative to the armchair",
+        "shows the glass in place of the laptop, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "glasses",
+      "anchor": "armchair",
+      "source_subject": "pan",
+      "fold": 0,
+      "gallery": [
+        "glasses_on_armchair.jpeg",
+        "glasses_under_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A glasses on a armchair",
+        "A glasses under a armchair"
+      ],
+      "explicit_refs": [
+        "glasses_left_of_armchair.jpeg",
+        "glasses_left_of_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the glasses on the armchair",
+        "shows the glasses under the armchair"
+      ],
+      "preserve_refs": [
+        "pan_on_armchair.jpeg",
+        "pan_under_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the glasses in place of the pan, keeping its position relative to the armchair",
+        "shows the glasses in place of the pan, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "glove",
+      "anchor": "armchair",
+      "source_subject": "orange",
+      "fold": 2,
+      "gallery": [
+        "glove_on_armchair.jpeg",
+        "glove_under_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A glove on a armchair",
+        "A glove under a armchair"
+      ],
+      "explicit_refs": [
+        "glove_left_of_armchair.jpeg",
+        "glove_left_of_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the glove on the armchair",
+        "shows the glove under the armchair"
+      ],
+      "preserve_refs": [
+        "orange_on_armchair.jpeg",
+        "orange_under_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the glove in place of the orange, keeping its position relative to the armchair",
+        "shows the glove in place of the orange, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "hat",
+      "anchor": "chair",
+      "source_subject": "pillow",
+      "fold": 1,
+      "gallery": [
+        "hat_on_chair.jpeg",
+        "hat_under_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A hat on a chair",
+        "A hat under a chair"
+      ],
+      "explicit_refs": [
+        "hat_left_of_chair.jpeg",
+        "hat_left_of_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the hat on the chair",
+        "shows the hat under the chair"
+      ],
+      "preserve_refs": [
+        "pillow_on_chair.jpeg",
+        "pillow_under_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the hat in place of the pillow, keeping its position relative to the chair",
+        "shows the hat in place of the pillow, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "headphones",
+      "anchor": "armchair",
+      "source_subject": "remote",
+      "fold": 3,
+      "gallery": [
+        "headphones_on_armchair.jpeg",
+        "headphones_under_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A headphones on a armchair",
+        "A headphones under a armchair"
+      ],
+      "explicit_refs": [
+        "headphones_left_of_armchair.jpeg",
+        "headphones_left_of_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the headphones on the armchair",
+        "shows the headphones under the armchair"
+      ],
+      "preserve_refs": [
+        "remote_on_armchair.jpeg",
+        "remote_under_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the headphones in place of the remote, keeping its position relative to the armchair",
+        "shows the headphones in place of the remote, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "headphones",
+      "anchor": "chair",
+      "source_subject": "helmet",
+      "fold": 3,
+      "gallery": [
+        "headphones_on_chair.jpeg",
+        "headphones_under_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A headphones on a chair",
+        "A headphones under a chair"
+      ],
+      "explicit_refs": [
+        "headphones_left_of_chair.jpeg",
+        "headphones_left_of_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the headphones on the chair",
+        "shows the headphones under the chair"
+      ],
+      "preserve_refs": [
+        "helmet_on_chair.jpeg",
+        "helmet_under_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the headphones in place of the helmet, keeping its position relative to the chair",
+        "shows the headphones in place of the helmet, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "helmet",
+      "anchor": "chair",
+      "source_subject": "pot",
+      "fold": 3,
+      "gallery": [
+        "helmet_on_chair.jpeg",
+        "helmet_under_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A helmet on a chair",
+        "A helmet under a chair"
+      ],
+      "explicit_refs": [
+        "helmet_left_of_chair.jpeg",
+        "helmet_left_of_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the helmet on the chair",
+        "shows the helmet under the chair"
+      ],
+      "preserve_refs": [
+        "pot_on_chair.jpeg",
+        "pot_under_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the helmet in place of the pot, keeping its position relative to the chair",
+        "shows the helmet in place of the pot, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "helmet",
+      "anchor": "table",
+      "source_subject": "dog",
+      "fold": 3,
+      "gallery": [
+        "helmet_on_table.jpeg",
+        "helmet_under_table.jpeg"
+      ],
+      "gold_captions": [
+        "A helmet on a table",
+        "A helmet under a table"
+      ],
+      "explicit_refs": [
+        "helmet_left_of_table.jpeg",
+        "helmet_left_of_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the helmet on the table",
+        "shows the helmet under the table"
+      ],
+      "preserve_refs": [
+        "dog_on_table.jpeg",
+        "dog_under_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the helmet in place of the dog, keeping its position relative to the table",
+        "shows the helmet in place of the dog, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "kettle",
+      "anchor": "chair",
+      "source_subject": "laptop",
+      "fold": 4,
+      "gallery": [
+        "kettle_on_chair.jpeg",
+        "kettle_under_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A kettle on a chair",
+        "A kettle under a chair"
+      ],
+      "explicit_refs": [
+        "kettle_left_of_chair.jpeg",
+        "kettle_left_of_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the kettle on the chair",
+        "shows the kettle under the chair"
+      ],
+      "preserve_refs": [
+        "laptop_on_chair.jpeg",
+        "laptop_under_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the kettle in place of the laptop, keeping its position relative to the chair",
+        "shows the kettle in place of the laptop, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "kettle",
+      "anchor": "table",
+      "source_subject": "mug",
+      "fold": 4,
+      "gallery": [
+        "kettle_on_table.jpeg",
+        "kettle_under_table.jpeg"
+      ],
+      "gold_captions": [
+        "A kettle on a table",
+        "A kettle under a table"
+      ],
+      "explicit_refs": [
+        "kettle_left_of_table.jpeg",
+        "kettle_left_of_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the kettle on the table",
+        "shows the kettle under the table"
+      ],
+      "preserve_refs": [
+        "mug_on_table.jpeg",
+        "mug_under_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the kettle in place of the mug, keeping its position relative to the table",
+        "shows the kettle in place of the mug, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "knife",
+      "anchor": "chair",
+      "source_subject": "lamp",
+      "fold": 2,
+      "gallery": [
+        "knife_on_chair.jpeg",
+        "knife_under_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A knife on a chair",
+        "A knife under a chair"
+      ],
+      "explicit_refs": [
+        "knife_left_of_chair.jpeg",
+        "knife_left_of_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the knife on the chair",
+        "shows the knife under the chair"
+      ],
+      "preserve_refs": [
+        "lamp_on_chair.jpeg",
+        "lamp_under_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the knife in place of the lamp, keeping its position relative to the chair",
+        "shows the knife in place of the lamp, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "knife",
+      "anchor": "table",
+      "source_subject": "lamp",
+      "fold": 2,
+      "gallery": [
+        "knife_on_table.jpeg",
+        "knife_under_table.jpeg"
+      ],
+      "gold_captions": [
+        "A knife on a table",
+        "A knife under a table"
+      ],
+      "explicit_refs": [
+        "knife_left_of_table.jpeg",
+        "knife_left_of_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the knife on the table",
+        "shows the knife under the table"
+      ],
+      "preserve_refs": [
+        "lamp_on_table.jpeg",
+        "lamp_under_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the knife in place of the lamp, keeping its position relative to the table",
+        "shows the knife in place of the lamp, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "lamp",
+      "anchor": "chair",
+      "source_subject": "orange",
+      "fold": 2,
+      "gallery": [
+        "lamp_on_chair.jpeg",
+        "lamp_under_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A lamp on a chair",
+        "A lamp under a chair"
+      ],
+      "explicit_refs": [
+        "lamp_left_of_chair.jpeg",
+        "lamp_left_of_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the lamp on the chair",
+        "shows the lamp under the chair"
+      ],
+      "preserve_refs": [
+        "orange_on_chair.jpeg",
+        "orange_under_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the lamp in place of the orange, keeping its position relative to the chair",
+        "shows the lamp in place of the orange, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "lamp",
+      "anchor": "table",
+      "source_subject": "orange",
+      "fold": 2,
+      "gallery": [
+        "lamp_on_table.jpeg",
+        "lamp_under_table.jpeg"
+      ],
+      "gold_captions": [
+        "A lamp on a table",
+        "A lamp under a table"
+      ],
+      "explicit_refs": [
+        "lamp_left_of_table.jpeg",
+        "lamp_left_of_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the lamp on the table",
+        "shows the lamp under the table"
+      ],
+      "preserve_refs": [
+        "orange_on_table.jpeg",
+        "orange_under_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the lamp in place of the orange, keeping its position relative to the table",
+        "shows the lamp in place of the orange, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "laptop",
+      "anchor": "armchair",
+      "source_subject": "mug",
+      "fold": 4,
+      "gallery": [
+        "laptop_on_armchair.jpeg",
+        "laptop_under_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A laptop on a armchair",
+        "A laptop under a armchair"
+      ],
+      "explicit_refs": [
+        "laptop_left_of_armchair.jpeg",
+        "laptop_left_of_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the laptop on the armchair",
+        "shows the laptop under the armchair"
+      ],
+      "preserve_refs": [
+        "mug_on_armchair.jpeg",
+        "mug_under_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the laptop in place of the mug, keeping its position relative to the armchair",
+        "shows the laptop in place of the mug, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "laptop",
+      "anchor": "chair",
+      "source_subject": "mug",
+      "fold": 4,
+      "gallery": [
+        "laptop_on_chair.jpeg",
+        "laptop_under_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A laptop on a chair",
+        "A laptop under a chair"
+      ],
+      "explicit_refs": [
+        "laptop_left_of_chair.jpeg",
+        "laptop_left_of_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the laptop on the chair",
+        "shows the laptop under the chair"
+      ],
+      "preserve_refs": [
+        "mug_on_chair.jpeg",
+        "mug_under_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the laptop in place of the mug, keeping its position relative to the chair",
+        "shows the laptop in place of the mug, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "lemon",
+      "anchor": "chair",
+      "source_subject": "microphone",
+      "fold": 0,
+      "gallery": [
+        "lemon_on_chair.jpeg",
+        "lemon_under_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A lemon on a chair",
+        "A lemon under a chair"
+      ],
+      "explicit_refs": [
+        "lemon_left_of_chair.jpeg",
+        "lemon_left_of_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the lemon on the chair",
+        "shows the lemon under the chair"
+      ],
+      "preserve_refs": [
+        "microphone_on_chair.jpeg",
+        "microphone_under_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the lemon in place of the microphone, keeping its position relative to the chair",
+        "shows the lemon in place of the microphone, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "lemon",
+      "anchor": "table",
+      "source_subject": "painting",
+      "fold": 0,
+      "gallery": [
+        "lemon_on_table.jpeg",
+        "lemon_under_table.jpeg"
+      ],
+      "gold_captions": [
+        "A lemon on a table",
+        "A lemon under a table"
+      ],
+      "explicit_refs": [
+        "lemon_left_of_table.jpeg",
+        "lemon_left_of_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the lemon on the table",
+        "shows the lemon under the table"
+      ],
+      "preserve_refs": [
+        "painting_on_table.jpeg",
+        "painting_under_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the lemon in place of the painting, keeping its position relative to the table",
+        "shows the lemon in place of the painting, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "microphone",
+      "anchor": "chair",
+      "source_subject": "oven-mitt",
+      "fold": 0,
+      "gallery": [
+        "microphone_on_chair.jpeg",
+        "microphone_under_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A microphone on a chair",
+        "A microphone under a chair"
+      ],
+      "explicit_refs": [
+        "microphone_left_of_chair.jpeg",
+        "microphone_left_of_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the microphone on the chair",
+        "shows the microphone under the chair"
+      ],
+      "preserve_refs": [
+        "oven-mitt_on_chair.jpeg",
+        "oven-mitt_under_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the microphone in place of the oven mitt, keeping its position relative to the chair",
+        "shows the microphone in place of the oven mitt, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "mug",
+      "anchor": "armchair",
+      "source_subject": "notepad",
+      "fold": 4,
+      "gallery": [
+        "mug_on_armchair.jpeg",
+        "mug_under_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A mug on a armchair",
+        "A mug under a armchair"
+      ],
+      "explicit_refs": [
+        "mug_left_of_armchair.jpeg",
+        "mug_left_of_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the mug on the armchair",
+        "shows the mug under the armchair"
+      ],
+      "preserve_refs": [
+        "notepad_on_armchair.jpeg",
+        "notepad_under_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the mug in place of the notepad, keeping its position relative to the armchair",
+        "shows the mug in place of the notepad, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "mug",
+      "anchor": "chair",
+      "source_subject": "sunglasses",
+      "fold": 4,
+      "gallery": [
+        "mug_on_chair.jpeg",
+        "mug_under_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A mug on a chair",
+        "A mug under a chair"
+      ],
+      "explicit_refs": [
+        "mug_left_of_chair.jpeg",
+        "mug_left_of_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the mug on the chair",
+        "shows the mug under the chair"
+      ],
+      "preserve_refs": [
+        "sunglasses_on_chair.jpeg",
+        "sunglasses_under_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the mug in place of the sunglasses, keeping its position relative to the chair",
+        "shows the mug in place of the sunglasses, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "mug",
+      "anchor": "table",
+      "source_subject": "phone",
+      "fold": 4,
+      "gallery": [
+        "mug_on_table.jpeg",
+        "mug_under_table.jpeg"
+      ],
+      "gold_captions": [
+        "A mug on a table",
+        "A mug under a table"
+      ],
+      "explicit_refs": [
+        "mug_left_of_table.jpeg",
+        "mug_left_of_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the mug on the table",
+        "shows the mug under the table"
+      ],
+      "preserve_refs": [
+        "phone_on_table.jpeg",
+        "phone_under_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the mug in place of the phone, keeping its position relative to the table",
+        "shows the mug in place of the phone, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "notepad",
+      "anchor": "armchair",
+      "source_subject": "phone",
+      "fold": 4,
+      "gallery": [
+        "notepad_on_armchair.jpeg",
+        "notepad_under_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A notepad on a armchair",
+        "A notepad under a armchair"
+      ],
+      "explicit_refs": [
+        "notepad_left_of_armchair.jpeg",
+        "notepad_left_of_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the notepad on the armchair",
+        "shows the notepad under the armchair"
+      ],
+      "preserve_refs": [
+        "phone_on_armchair.jpeg",
+        "phone_under_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the notepad in place of the phone, keeping its position relative to the armchair",
+        "shows the notepad in place of the phone, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "orange",
+      "anchor": "armchair",
+      "source_subject": "scarf",
+      "fold": 2,
+      "gallery": [
+        "orange_on_armchair.jpeg",
+        "orange_under_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A orange on a armchair",
+        "A orange under a armchair"
+      ],
+      "explicit_refs": [
+        "orange_left_of_armchair.jpeg",
+        "orange_left_of_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the orange on the armchair",
+        "shows the orange under the armchair"
+      ],
+      "preserve_refs": [
+        "scarf_on_armchair.jpeg",
+        "scarf_under_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the orange in place of the scarf, keeping its position relative to the armchair",
+        "shows the orange in place of the scarf, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "orange",
+      "anchor": "chair",
+      "source_subject": "photograph",
+      "fold": 2,
+      "gallery": [
+        "orange_on_chair.jpeg",
+        "orange_under_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A orange on a chair",
+        "A orange under a chair"
+      ],
+      "explicit_refs": [
+        "orange_left_of_chair.jpeg",
+        "orange_left_of_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the orange on the chair",
+        "shows the orange under the chair"
+      ],
+      "preserve_refs": [
+        "photograph_on_chair.jpeg",
+        "photograph_under_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the orange in place of the photograph, keeping its position relative to the chair",
+        "shows the orange in place of the photograph, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "orange",
+      "anchor": "table",
+      "source_subject": "scarf",
+      "fold": 2,
+      "gallery": [
+        "orange_on_table.jpeg",
+        "orange_under_table.jpeg"
+      ],
+      "gold_captions": [
+        "A orange on a table",
+        "A orange under a table"
+      ],
+      "explicit_refs": [
+        "orange_left_of_table.jpeg",
+        "orange_left_of_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the orange on the table",
+        "shows the orange under the table"
+      ],
+      "preserve_refs": [
+        "scarf_on_table.jpeg",
+        "scarf_under_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the orange in place of the scarf, keeping its position relative to the table",
+        "shows the orange in place of the scarf, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "oven-mitt",
+      "anchor": "chair",
+      "source_subject": "painting",
+      "fold": 0,
+      "gallery": [
+        "oven-mitt_on_chair.jpeg",
+        "oven-mitt_under_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A oven mitt on a chair",
+        "A oven mitt under a chair"
+      ],
+      "explicit_refs": [
+        "oven-mitt_left_of_chair.jpeg",
+        "oven-mitt_left_of_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the oven mitt on the chair",
+        "shows the oven mitt under the chair"
+      ],
+      "preserve_refs": [
+        "painting_on_chair.jpeg",
+        "painting_under_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the oven mitt in place of the painting, keeping its position relative to the chair",
+        "shows the oven mitt in place of the painting, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "painting",
+      "anchor": "chair",
+      "source_subject": "pan",
+      "fold": 0,
+      "gallery": [
+        "painting_on_chair.jpeg",
+        "painting_under_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A painting on a chair",
+        "A painting under a chair"
+      ],
+      "explicit_refs": [
+        "painting_left_of_chair.jpeg",
+        "painting_left_of_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the painting on the chair",
+        "shows the painting under the chair"
+      ],
+      "preserve_refs": [
+        "pan_on_chair.jpeg",
+        "pan_under_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the painting in place of the pan, keeping its position relative to the chair",
+        "shows the painting in place of the pan, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "painting",
+      "anchor": "table",
+      "source_subject": "spatula",
+      "fold": 0,
+      "gallery": [
+        "painting_on_table.jpeg",
+        "painting_under_table.jpeg"
+      ],
+      "gold_captions": [
+        "A painting on a table",
+        "A painting under a table"
+      ],
+      "explicit_refs": [
+        "painting_left_of_table.jpeg",
+        "painting_left_of_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the painting on the table",
+        "shows the painting under the table"
+      ],
+      "preserve_refs": [
+        "spatula_on_table.jpeg",
+        "spatula_under_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the painting in place of the spatula, keeping its position relative to the table",
+        "shows the painting in place of the spatula, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "pan",
+      "anchor": "armchair",
+      "source_subject": "apple",
+      "fold": 0,
+      "gallery": [
+        "pan_on_armchair.jpeg",
+        "pan_under_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A pan on a armchair",
+        "A pan under a armchair"
+      ],
+      "explicit_refs": [
+        "pan_left_of_armchair.jpeg",
+        "pan_left_of_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the pan on the armchair",
+        "shows the pan under the armchair"
+      ],
+      "preserve_refs": [
+        "apple_on_armchair.jpeg",
+        "apple_under_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the pan in place of the apple, keeping its position relative to the armchair",
+        "shows the pan in place of the apple, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "pan",
+      "anchor": "chair",
+      "source_subject": "spatula",
+      "fold": 0,
+      "gallery": [
+        "pan_on_chair.jpeg",
+        "pan_under_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A pan on a chair",
+        "A pan under a chair"
+      ],
+      "explicit_refs": [
+        "pan_left_of_chair.jpeg",
+        "pan_left_of_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the pan on the chair",
+        "shows the pan under the chair"
+      ],
+      "preserve_refs": [
+        "spatula_on_chair.jpeg",
+        "spatula_under_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the pan in place of the spatula, keeping its position relative to the chair",
+        "shows the pan in place of the spatula, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "phone",
+      "anchor": "armchair",
+      "source_subject": "soda-can",
+      "fold": 4,
+      "gallery": [
+        "phone_on_armchair.jpeg",
+        "phone_under_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A phone on a armchair",
+        "A phone under a armchair"
+      ],
+      "explicit_refs": [
+        "phone_left_of_armchair.jpeg",
+        "phone_left_of_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the phone on the armchair",
+        "shows the phone under the armchair"
+      ],
+      "preserve_refs": [
+        "soda-can_on_armchair.jpeg",
+        "soda-can_under_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the phone in place of the soda can, keeping its position relative to the armchair",
+        "shows the phone in place of the soda can, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "phone",
+      "anchor": "table",
+      "source_subject": "sunglasses",
+      "fold": 4,
+      "gallery": [
+        "phone_on_table.jpeg",
+        "phone_under_table.jpeg"
+      ],
+      "gold_captions": [
+        "A phone on a table",
+        "A phone under a table"
+      ],
+      "explicit_refs": [
+        "phone_left_of_table.jpeg",
+        "phone_left_of_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the phone on the table",
+        "shows the phone under the table"
+      ],
+      "preserve_refs": [
+        "sunglasses_on_table.jpeg",
+        "sunglasses_under_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the phone in place of the sunglasses, keeping its position relative to the table",
+        "shows the phone in place of the sunglasses, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "photograph",
+      "anchor": "chair",
+      "source_subject": "scarf",
+      "fold": 2,
+      "gallery": [
+        "photograph_on_chair.jpeg",
+        "photograph_under_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A photograph on a chair",
+        "A photograph under a chair"
+      ],
+      "explicit_refs": [
+        "photograph_left_of_chair.jpeg",
+        "photograph_left_of_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the photograph on the chair",
+        "shows the photograph under the chair"
+      ],
+      "preserve_refs": [
+        "scarf_on_chair.jpeg",
+        "scarf_under_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the photograph in place of the scarf, keeping its position relative to the chair",
+        "shows the photograph in place of the scarf, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "pillow",
+      "anchor": "armchair",
+      "source_subject": "plate",
+      "fold": 1,
+      "gallery": [
+        "pillow_on_armchair.jpeg",
+        "pillow_under_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A pillow on a armchair",
+        "A pillow under a armchair"
+      ],
+      "explicit_refs": [
+        "pillow_left_of_armchair.jpeg",
+        "pillow_left_of_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the pillow on the armchair",
+        "shows the pillow under the armchair"
+      ],
+      "preserve_refs": [
+        "plate_on_armchair.jpeg",
+        "plate_under_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the pillow in place of the plate, keeping its position relative to the armchair",
+        "shows the pillow in place of the plate, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "pillow",
+      "anchor": "chair",
+      "source_subject": "plant",
+      "fold": 1,
+      "gallery": [
+        "pillow_on_chair.jpeg",
+        "pillow_under_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A pillow on a chair",
+        "A pillow under a chair"
+      ],
+      "explicit_refs": [
+        "pillow_left_of_chair.jpeg",
+        "pillow_left_of_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the pillow on the chair",
+        "shows the pillow under the chair"
+      ],
+      "preserve_refs": [
+        "plant_on_chair.jpeg",
+        "plant_under_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the pillow in place of the plant, keeping its position relative to the chair",
+        "shows the pillow in place of the plant, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "pillow",
+      "anchor": "table",
+      "source_subject": "plant",
+      "fold": 1,
+      "gallery": [
+        "pillow_on_table.jpeg",
+        "pillow_under_table.jpeg"
+      ],
+      "gold_captions": [
+        "A pillow on a table",
+        "A pillow under a table"
+      ],
+      "explicit_refs": [
+        "pillow_left_of_table.jpeg",
+        "pillow_left_of_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the pillow on the table",
+        "shows the pillow under the table"
+      ],
+      "preserve_refs": [
+        "plant_on_table.jpeg",
+        "plant_under_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the pillow in place of the plant, keeping its position relative to the table",
+        "shows the pillow in place of the plant, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "plant",
+      "anchor": "chair",
+      "source_subject": "plate",
+      "fold": 1,
+      "gallery": [
+        "plant_on_chair.jpeg",
+        "plant_under_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A plant on a chair",
+        "A plant under a chair"
+      ],
+      "explicit_refs": [
+        "plant_left_of_chair.jpeg",
+        "plant_left_of_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the plant on the chair",
+        "shows the plant under the chair"
+      ],
+      "preserve_refs": [
+        "plate_on_chair.jpeg",
+        "plate_under_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the plant in place of the plate, keeping its position relative to the chair",
+        "shows the plant in place of the plate, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "plant",
+      "anchor": "table",
+      "source_subject": "plate",
+      "fold": 1,
+      "gallery": [
+        "plant_on_table.jpeg",
+        "plant_under_table.jpeg"
+      ],
+      "gold_captions": [
+        "A plant on a table",
+        "A plant under a table"
+      ],
+      "explicit_refs": [
+        "plant_left_of_table.jpeg",
+        "plant_left_of_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the plant on the table",
+        "shows the plant under the table"
+      ],
+      "preserve_refs": [
+        "plate_on_table.jpeg",
+        "plate_under_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the plant in place of the plate, keeping its position relative to the table",
+        "shows the plant in place of the plate, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "plate",
+      "anchor": "armchair",
+      "source_subject": "rose",
+      "fold": 1,
+      "gallery": [
+        "plate_on_armchair.jpeg",
+        "plate_under_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A plate on a armchair",
+        "A plate under a armchair"
+      ],
+      "explicit_refs": [
+        "plate_left_of_armchair.jpeg",
+        "plate_left_of_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the plate on the armchair",
+        "shows the plate under the armchair"
+      ],
+      "preserve_refs": [
+        "rose_on_armchair.jpeg",
+        "rose_under_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the plate in place of the rose, keeping its position relative to the armchair",
+        "shows the plate in place of the rose, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "plate",
+      "anchor": "chair",
+      "source_subject": "scissors",
+      "fold": 1,
+      "gallery": [
+        "plate_on_chair.jpeg",
+        "plate_under_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A plate on a chair",
+        "A plate under a chair"
+      ],
+      "explicit_refs": [
+        "plate_left_of_chair.jpeg",
+        "plate_left_of_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the plate on the chair",
+        "shows the plate under the chair"
+      ],
+      "preserve_refs": [
+        "scissors_on_chair.jpeg",
+        "scissors_under_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the plate in place of the scissors, keeping its position relative to the chair",
+        "shows the plate in place of the scissors, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "plate",
+      "anchor": "table",
+      "source_subject": "scissors",
+      "fold": 1,
+      "gallery": [
+        "plate_on_table.jpeg",
+        "plate_under_table.jpeg"
+      ],
+      "gold_captions": [
+        "A plate on a table",
+        "A plate under a table"
+      ],
+      "explicit_refs": [
+        "plate_left_of_table.jpeg",
+        "plate_left_of_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the plate on the table",
+        "shows the plate under the table"
+      ],
+      "preserve_refs": [
+        "scissors_on_table.jpeg",
+        "scissors_under_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the plate in place of the scissors, keeping its position relative to the table",
+        "shows the plate in place of the scissors, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "pot",
+      "anchor": "chair",
+      "source_subject": "remote",
+      "fold": 3,
+      "gallery": [
+        "pot_on_chair.jpeg",
+        "pot_under_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A pot on a chair",
+        "A pot under a chair"
+      ],
+      "explicit_refs": [
+        "pot_left_of_chair.jpeg",
+        "pot_left_of_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the pot on the chair",
+        "shows the pot under the chair"
+      ],
+      "preserve_refs": [
+        "remote_on_chair.jpeg",
+        "remote_under_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the pot in place of the remote, keeping its position relative to the chair",
+        "shows the pot in place of the remote, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "remote",
+      "anchor": "armchair",
+      "source_subject": "yarn",
+      "fold": 3,
+      "gallery": [
+        "remote_on_armchair.jpeg",
+        "remote_under_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A remote on a armchair",
+        "A remote under a armchair"
+      ],
+      "explicit_refs": [
+        "remote_left_of_armchair.jpeg",
+        "remote_left_of_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the remote on the armchair",
+        "shows the remote under the armchair"
+      ],
+      "preserve_refs": [
+        "yarn_on_armchair.jpeg",
+        "yarn_under_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the remote in place of the yarn, keeping its position relative to the armchair",
+        "shows the remote in place of the yarn, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "remote",
+      "anchor": "chair",
+      "source_subject": "vase",
+      "fold": 3,
+      "gallery": [
+        "remote_on_chair.jpeg",
+        "remote_under_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A remote on a chair",
+        "A remote under a chair"
+      ],
+      "explicit_refs": [
+        "remote_left_of_chair.jpeg",
+        "remote_left_of_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the remote on the chair",
+        "shows the remote under the chair"
+      ],
+      "preserve_refs": [
+        "vase_on_chair.jpeg",
+        "vase_under_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the remote in place of the vase, keeping its position relative to the chair",
+        "shows the remote in place of the vase, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "rose",
+      "anchor": "armchair",
+      "source_subject": "bottle",
+      "fold": 1,
+      "gallery": [
+        "rose_on_armchair.jpeg",
+        "rose_under_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A rose on a armchair",
+        "A rose under a armchair"
+      ],
+      "explicit_refs": [
+        "rose_left_of_armchair.jpeg",
+        "rose_left_of_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the rose on the armchair",
+        "shows the rose under the armchair"
+      ],
+      "preserve_refs": [
+        "bottle_on_armchair.jpeg",
+        "bottle_under_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the rose in place of the bottle, keeping its position relative to the armchair",
+        "shows the rose in place of the bottle, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "scarf",
+      "anchor": "armchair",
+      "source_subject": "water-bottle",
+      "fold": 2,
+      "gallery": [
+        "scarf_on_armchair.jpeg",
+        "scarf_under_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A scarf on a armchair",
+        "A scarf under a armchair"
+      ],
+      "explicit_refs": [
+        "scarf_left_of_armchair.jpeg",
+        "scarf_left_of_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the scarf on the armchair",
+        "shows the scarf under the armchair"
+      ],
+      "preserve_refs": [
+        "water-bottle_on_armchair.jpeg",
+        "water-bottle_under_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the scarf in place of the water bottle, keeping its position relative to the armchair",
+        "shows the scarf in place of the water bottle, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "scarf",
+      "anchor": "chair",
+      "source_subject": "toilet-roll",
+      "fold": 2,
+      "gallery": [
+        "scarf_on_chair.jpeg",
+        "scarf_under_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A scarf on a chair",
+        "A scarf under a chair"
+      ],
+      "explicit_refs": [
+        "scarf_left_of_chair.jpeg",
+        "scarf_left_of_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the scarf on the chair",
+        "shows the scarf under the chair"
+      ],
+      "preserve_refs": [
+        "toilet-roll_on_chair.jpeg",
+        "toilet-roll_under_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the scarf in place of the toilet roll, keeping its position relative to the chair",
+        "shows the scarf in place of the toilet roll, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "scarf",
+      "anchor": "table",
+      "source_subject": "toilet-roll",
+      "fold": 2,
+      "gallery": [
+        "scarf_on_table.jpeg",
+        "scarf_under_table.jpeg"
+      ],
+      "gold_captions": [
+        "A scarf on a table",
+        "A scarf under a table"
+      ],
+      "explicit_refs": [
+        "scarf_left_of_table.jpeg",
+        "scarf_left_of_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the scarf on the table",
+        "shows the scarf under the table"
+      ],
+      "preserve_refs": [
+        "toilet-roll_on_table.jpeg",
+        "toilet-roll_under_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the scarf in place of the toilet roll, keeping its position relative to the table",
+        "shows the scarf in place of the toilet roll, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "scissors",
+      "anchor": "chair",
+      "source_subject": "shoes",
+      "fold": 1,
+      "gallery": [
+        "scissors_on_chair.jpeg",
+        "scissors_under_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A scissors on a chair",
+        "A scissors under a chair"
+      ],
+      "explicit_refs": [
+        "scissors_left_of_chair.jpeg",
+        "scissors_left_of_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the scissors on the chair",
+        "shows the scissors under the chair"
+      ],
+      "preserve_refs": [
+        "shoes_on_chair.jpeg",
+        "shoes_under_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the scissors in place of the shoes, keeping its position relative to the chair",
+        "shows the scissors in place of the shoes, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "scissors",
+      "anchor": "table",
+      "source_subject": "banana",
+      "fold": 1,
+      "gallery": [
+        "scissors_on_table.jpeg",
+        "scissors_under_table.jpeg"
+      ],
+      "gold_captions": [
+        "A scissors on a table",
+        "A scissors under a table"
+      ],
+      "explicit_refs": [
+        "scissors_left_of_table.jpeg",
+        "scissors_left_of_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the scissors on the table",
+        "shows the scissors under the table"
+      ],
+      "preserve_refs": [
+        "banana_on_table.jpeg",
+        "banana_under_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the scissors in place of the banana, keeping its position relative to the table",
+        "shows the scissors in place of the banana, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "shoes",
+      "anchor": "chair",
+      "source_subject": "banana",
+      "fold": 1,
+      "gallery": [
+        "shoes_on_chair.jpeg",
+        "shoes_under_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A shoes on a chair",
+        "A shoes under a chair"
+      ],
+      "explicit_refs": [
+        "shoes_left_of_chair.jpeg",
+        "shoes_left_of_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the shoes on the chair",
+        "shows the shoes under the chair"
+      ],
+      "preserve_refs": [
+        "banana_on_chair.jpeg",
+        "banana_under_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the shoes in place of the banana, keeping its position relative to the chair",
+        "shows the shoes in place of the banana, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "soda-can",
+      "anchor": "armchair",
+      "source_subject": "sunglasses",
+      "fold": 4,
+      "gallery": [
+        "soda-can_on_armchair.jpeg",
+        "soda-can_under_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A soda can on a armchair",
+        "A soda can under a armchair"
+      ],
+      "explicit_refs": [
+        "soda-can_left_of_armchair.jpeg",
+        "soda-can_left_of_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the soda can on the armchair",
+        "shows the soda can under the armchair"
+      ],
+      "preserve_refs": [
+        "sunglasses_on_armchair.jpeg",
+        "sunglasses_under_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the soda can in place of the sunglasses, keeping its position relative to the armchair",
+        "shows the soda can in place of the sunglasses, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "spatula",
+      "anchor": "chair",
+      "source_subject": "ball-of-yarn",
+      "fold": 0,
+      "gallery": [
+        "spatula_on_chair.jpeg",
+        "spatula_under_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A spatula on a chair",
+        "A spatula under a chair"
+      ],
+      "explicit_refs": [
+        "spatula_left_of_chair.jpeg",
+        "spatula_left_of_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the spatula on the chair",
+        "shows the spatula under the chair"
+      ],
+      "preserve_refs": [
+        "ball-of-yarn_on_chair.jpeg",
+        "ball-of-yarn_under_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the spatula in place of the ball of yarn, keeping its position relative to the chair",
+        "shows the spatula in place of the ball of yarn, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "spatula",
+      "anchor": "table",
+      "source_subject": "ball-of-yarn",
+      "fold": 0,
+      "gallery": [
+        "spatula_on_table.jpeg",
+        "spatula_under_table.jpeg"
+      ],
+      "gold_captions": [
+        "A spatula on a table",
+        "A spatula under a table"
+      ],
+      "explicit_refs": [
+        "spatula_left_of_table.jpeg",
+        "spatula_left_of_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the spatula on the table",
+        "shows the spatula under the table"
+      ],
+      "preserve_refs": [
+        "ball-of-yarn_on_table.jpeg",
+        "ball-of-yarn_under_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the spatula in place of the ball of yarn, keeping its position relative to the table",
+        "shows the spatula in place of the ball of yarn, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "sunglasses",
+      "anchor": "armchair",
+      "source_subject": "tape",
+      "fold": 4,
+      "gallery": [
+        "sunglasses_on_armchair.jpeg",
+        "sunglasses_under_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A sunglasses on a armchair",
+        "A sunglasses under a armchair"
+      ],
+      "explicit_refs": [
+        "sunglasses_left_of_armchair.jpeg",
+        "sunglasses_left_of_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the sunglasses on the armchair",
+        "shows the sunglasses under the armchair"
+      ],
+      "preserve_refs": [
+        "tape_on_armchair.jpeg",
+        "tape_under_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the sunglasses in place of the tape, keeping its position relative to the armchair",
+        "shows the sunglasses in place of the tape, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "sunglasses",
+      "anchor": "chair",
+      "source_subject": "toy-cactus",
+      "fold": 4,
+      "gallery": [
+        "sunglasses_on_chair.jpeg",
+        "sunglasses_under_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A sunglasses on a chair",
+        "A sunglasses under a chair"
+      ],
+      "explicit_refs": [
+        "sunglasses_left_of_chair.jpeg",
+        "sunglasses_left_of_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the sunglasses on the chair",
+        "shows the sunglasses under the chair"
+      ],
+      "preserve_refs": [
+        "toy-cactus_on_chair.jpeg",
+        "toy-cactus_under_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the sunglasses in place of the toy cactus, keeping its position relative to the chair",
+        "shows the sunglasses in place of the toy cactus, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "sunglasses",
+      "anchor": "table",
+      "source_subject": "kettle",
+      "fold": 4,
+      "gallery": [
+        "sunglasses_on_table.jpeg",
+        "sunglasses_under_table.jpeg"
+      ],
+      "gold_captions": [
+        "A sunglasses on a table",
+        "A sunglasses under a table"
+      ],
+      "explicit_refs": [
+        "sunglasses_left_of_table.jpeg",
+        "sunglasses_left_of_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the sunglasses on the table",
+        "shows the sunglasses under the table"
+      ],
+      "preserve_refs": [
+        "kettle_on_table.jpeg",
+        "kettle_under_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the sunglasses in place of the kettle, keeping its position relative to the table",
+        "shows the sunglasses in place of the kettle, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "tape",
+      "anchor": "armchair",
+      "source_subject": "glass",
+      "fold": 4,
+      "gallery": [
+        "tape_on_armchair.jpeg",
+        "tape_under_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A tape on a armchair",
+        "A tape under a armchair"
+      ],
+      "explicit_refs": [
+        "tape_left_of_armchair.jpeg",
+        "tape_left_of_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the tape on the armchair",
+        "shows the tape under the armchair"
+      ],
+      "preserve_refs": [
+        "glass_on_armchair.jpeg",
+        "glass_under_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the tape in place of the glass, keeping its position relative to the armchair",
+        "shows the tape in place of the glass, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "toilet-roll",
+      "anchor": "chair",
+      "source_subject": "water-bottle",
+      "fold": 2,
+      "gallery": [
+        "toilet-roll_on_chair.jpeg",
+        "toilet-roll_under_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A toilet roll on a chair",
+        "A toilet roll under a chair"
+      ],
+      "explicit_refs": [
+        "toilet-roll_left_of_chair.jpeg",
+        "toilet-roll_left_of_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the toilet roll on the chair",
+        "shows the toilet roll under the chair"
+      ],
+      "preserve_refs": [
+        "water-bottle_on_chair.jpeg",
+        "water-bottle_under_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the toilet roll in place of the water bottle, keeping its position relative to the chair",
+        "shows the toilet roll in place of the water bottle, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "toilet-roll",
+      "anchor": "table",
+      "source_subject": "wineglass",
+      "fold": 2,
+      "gallery": [
+        "toilet-roll_on_table.jpeg",
+        "toilet-roll_under_table.jpeg"
+      ],
+      "gold_captions": [
+        "A toilet roll on a table",
+        "A toilet roll under a table"
+      ],
+      "explicit_refs": [
+        "toilet-roll_left_of_table.jpeg",
+        "toilet-roll_left_of_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the toilet roll on the table",
+        "shows the toilet roll under the table"
+      ],
+      "preserve_refs": [
+        "wineglass_on_table.jpeg",
+        "wineglass_under_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the toilet roll in place of the wineglass, keeping its position relative to the table",
+        "shows the toilet roll in place of the wineglass, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "toy-cactus",
+      "anchor": "chair",
+      "source_subject": "bottle-of-mustard",
+      "fold": 4,
+      "gallery": [
+        "toy-cactus_on_chair.jpeg",
+        "toy-cactus_under_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A toy cactus on a chair",
+        "A toy cactus under a chair"
+      ],
+      "explicit_refs": [
+        "toy-cactus_left_of_chair.jpeg",
+        "toy-cactus_left_of_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the toy cactus on the chair",
+        "shows the toy cactus under the chair"
+      ],
+      "preserve_refs": [
+        "bottle-of-mustard_on_chair.jpeg",
+        "bottle-of-mustard_under_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the toy cactus in place of the bottle of mustard, keeping its position relative to the chair",
+        "shows the toy cactus in place of the bottle of mustard, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "vase",
+      "anchor": "chair",
+      "source_subject": "beer-bottle",
+      "fold": 3,
+      "gallery": [
+        "vase_on_chair.jpeg",
+        "vase_under_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A vase on a chair",
+        "A vase under a chair"
+      ],
+      "explicit_refs": [
+        "vase_left_of_chair.jpeg",
+        "vase_left_of_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the vase on the chair",
+        "shows the vase under the chair"
+      ],
+      "preserve_refs": [
+        "beer-bottle_on_chair.jpeg",
+        "beer-bottle_under_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the vase in place of the beer bottle, keeping its position relative to the chair",
+        "shows the vase in place of the beer bottle, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "water-bottle",
+      "anchor": "armchair",
+      "source_subject": "wineglass",
+      "fold": 2,
+      "gallery": [
+        "water-bottle_on_armchair.jpeg",
+        "water-bottle_under_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A water bottle on a armchair",
+        "A water bottle under a armchair"
+      ],
+      "explicit_refs": [
+        "water-bottle_left_of_armchair.jpeg",
+        "water-bottle_left_of_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the water bottle on the armchair",
+        "shows the water bottle under the armchair"
+      ],
+      "preserve_refs": [
+        "wineglass_on_armchair.jpeg",
+        "wineglass_under_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the water bottle in place of the wineglass, keeping its position relative to the armchair",
+        "shows the water bottle in place of the wineglass, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "water-bottle",
+      "anchor": "chair",
+      "source_subject": "water-filter",
+      "fold": 2,
+      "gallery": [
+        "water-bottle_on_chair.jpeg",
+        "water-bottle_under_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A water bottle on a chair",
+        "A water bottle under a chair"
+      ],
+      "explicit_refs": [
+        "water-bottle_left_of_chair.jpeg",
+        "water-bottle_left_of_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the water bottle on the chair",
+        "shows the water bottle under the chair"
+      ],
+      "preserve_refs": [
+        "water-filter_on_chair.jpeg",
+        "water-filter_under_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the water bottle in place of the water filter, keeping its position relative to the chair",
+        "shows the water bottle in place of the water filter, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "water-filter",
+      "anchor": "chair",
+      "source_subject": "wineglass",
+      "fold": 2,
+      "gallery": [
+        "water-filter_on_chair.jpeg",
+        "water-filter_under_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A water filter on a chair",
+        "A water filter under a chair"
+      ],
+      "explicit_refs": [
+        "water-filter_left_of_chair.jpeg",
+        "water-filter_left_of_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the water filter on the chair",
+        "shows the water filter under the chair"
+      ],
+      "preserve_refs": [
+        "wineglass_on_chair.jpeg",
+        "wineglass_under_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the water filter in place of the wineglass, keeping its position relative to the chair",
+        "shows the water filter in place of the wineglass, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "wineglass",
+      "anchor": "armchair",
+      "source_subject": "bread",
+      "fold": 2,
+      "gallery": [
+        "wineglass_on_armchair.jpeg",
+        "wineglass_under_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A wineglass on a armchair",
+        "A wineglass under a armchair"
+      ],
+      "explicit_refs": [
+        "wineglass_left_of_armchair.jpeg",
+        "wineglass_left_of_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the wineglass on the armchair",
+        "shows the wineglass under the armchair"
+      ],
+      "preserve_refs": [
+        "bread_on_armchair.jpeg",
+        "bread_under_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the wineglass in place of the bread, keeping its position relative to the armchair",
+        "shows the wineglass in place of the bread, keeping its position relative to the armchair"
+      ]
+    },
+    {
+      "subject": "wineglass",
+      "anchor": "chair",
+      "source_subject": "bottle-of-orange-juice",
+      "fold": 2,
+      "gallery": [
+        "wineglass_on_chair.jpeg",
+        "wineglass_under_chair.jpeg"
+      ],
+      "gold_captions": [
+        "A wineglass on a chair",
+        "A wineglass under a chair"
+      ],
+      "explicit_refs": [
+        "wineglass_left_of_chair.jpeg",
+        "wineglass_left_of_chair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the wineglass on the chair",
+        "shows the wineglass under the chair"
+      ],
+      "preserve_refs": [
+        "bottle-of-orange-juice_on_chair.jpeg",
+        "bottle-of-orange-juice_under_chair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the wineglass in place of the bottle of orange juice, keeping its position relative to the chair",
+        "shows the wineglass in place of the bottle of orange juice, keeping its position relative to the chair"
+      ]
+    },
+    {
+      "subject": "wineglass",
+      "anchor": "table",
+      "source_subject": "knife",
+      "fold": 2,
+      "gallery": [
+        "wineglass_on_table.jpeg",
+        "wineglass_under_table.jpeg"
+      ],
+      "gold_captions": [
+        "A wineglass on a table",
+        "A wineglass under a table"
+      ],
+      "explicit_refs": [
+        "wineglass_left_of_table.jpeg",
+        "wineglass_left_of_table.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the wineglass on the table",
+        "shows the wineglass under the table"
+      ],
+      "preserve_refs": [
+        "knife_on_table.jpeg",
+        "knife_under_table.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the wineglass in place of the knife, keeping its position relative to the table",
+        "shows the wineglass in place of the knife, keeping its position relative to the table"
+      ]
+    },
+    {
+      "subject": "yarn",
+      "anchor": "armchair",
+      "source_subject": "banjo",
+      "fold": 3,
+      "gallery": [
+        "yarn_on_armchair.jpeg",
+        "yarn_under_armchair.jpeg"
+      ],
+      "gold_captions": [
+        "A yarn on a armchair",
+        "A yarn under a armchair"
+      ],
+      "explicit_refs": [
+        "yarn_left_of_armchair.jpeg",
+        "yarn_left_of_armchair.jpeg"
+      ],
+      "explicit_texts": [
+        "shows the yarn on the armchair",
+        "shows the yarn under the armchair"
+      ],
+      "preserve_refs": [
+        "banjo_on_armchair.jpeg",
+        "banjo_under_armchair.jpeg"
+      ],
+      "preserve_texts": [
+        "shows the yarn in place of the banjo, keeping its position relative to the armchair",
+        "shows the yarn in place of the banjo, keeping its position relative to the armchair"
+      ]
+    }
+  ]
+}

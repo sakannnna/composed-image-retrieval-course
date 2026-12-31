@@ -1,0 +1,30 @@
+{
+  "split_order": [
+    "development292",
+    "previously_observed_holdout1621"
+  ],
+  "run_both_regardless_of_sign": true,
+  "scope": "Each query having exactly one distinct whole-word left/right/top/bottom activates a signed centroid. No direction or conflicting directions retain the exact original ranking. No annotation fields used in prediction.",
+  "rule": "Original Yes-No logit margin plus coefficient times normalized signed centroid of the RGB change mask. Also report subtracting the same term as a reverse-direction control. No threshold or weight search.",
+  "coefficient": 2.0,
+  "mask": {
+    "version": "rgb-difference-v1",
+    "work_pixel_limit": 200704,
+    "work_resample": "PIL BOX on downsample; BILINEAR otherwise",
+    "coordinates": "reference resized directly to candidate working width and height",
+    "difference": "mean absolute RGB channel difference, original 0..255 scale",
+    "smoothing": "GaussianBlur radius 1.5 working pixels on rounded difference",
+    "noise_floor_rgb": 8,
+    "saturation_rgb": 88,
+    "max_alpha_uint8": 96,
+    "color_rgb": [
+      255,
+      103,
+      32
+    ],
+    "mask_upsampling": "BILINEAR to original candidate dimensions",
+    "shifted": "roll the full-resolution alpha mask by floor(width/2) and floor(height/2)"
+  },
+  "endpoints": "R@1 primary on triggered and full queries; R@5/10 secondary, stable ties in original LinCIR order; paired source-family bootstrap.",
+  "prior_code_sha256": "818238029eec1f6bf7b70a537dfd2e8a640633687a17d5cc4598faba8448fe9c"
+}

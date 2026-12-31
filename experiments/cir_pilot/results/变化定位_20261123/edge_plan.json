@@ -1,0 +1,50 @@
+{
+  "protocol": "Exploratory after inspecting original direction-rule errors, including q647. Freeze once for dev and already observed holdout, report both signs unconditionally. No coefficient or rule search.",
+  "operation": "First word belongs to additive/removal sets, also match leading get rid of. Unmatched rows keep existing position score.",
+  "add": [
+    "add",
+    "append",
+    "attach",
+    "embed",
+    "enclose",
+    "include",
+    "incorporate",
+    "insert",
+    "put",
+    "supplement"
+  ],
+  "remove": [
+    "clear",
+    "delete",
+    "detach",
+    "discard",
+    "eliminate",
+    "erase",
+    "exclude",
+    "extract",
+    "omit",
+    "remove",
+    "withdraw"
+  ],
+  "alpha": {
+    "version": "rgb-difference-v1",
+    "work_pixel_limit": 200704,
+    "work_resample": "PIL BOX on downsample; BILINEAR otherwise",
+    "coordinates": "reference resized directly to candidate working width and height",
+    "difference": "mean absolute RGB channel difference, original 0..255 scale",
+    "smoothing": "GaussianBlur radius 1.5 working pixels on rounded difference",
+    "noise_floor_rgb": 8,
+    "saturation_rgb": 88,
+    "max_alpha_uint8": 96,
+    "color_rgb": [
+      255,
+      103,
+      32
+    ],
+    "mask_upsampling": "BILINEAR to original candidate dimensions",
+    "shifted": "roll the full-resolution alpha mask by floor(width/2) and floor(height/2)"
+  },
+  "weight": 2.0,
+  "signal": "Use the same spatial-difference alpha as weights. Luminance to the working size (bilinear), mean-gradient magnitude from centered finite differences. e=(weighted candidate edge energy minus weighted reference energy)/(sum of energies+1e-12). Score = existing directional VLM result plus 2*e for add, minus 2*e for remove. Reverse is a negative control. Original top ten only.",
+  "sha256": "74344cbd4bbccf3122b697bf920bc5038dea0b5545f585fcc05bdf83db1c55c9"
+}

@@ -1,0 +1,25 @@
+{
+  "n": 96,
+  "median_fraction_attention_moved": 0.05555737763643265,
+  "max_patch_changes": 32,
+  "seeds": {
+    "0": {
+      "preferred_candidate_changes": 1,
+      "correct_hits": 55,
+      "swapped_hits": 55,
+      "median_query_cosine": 0.999937117099762
+    },
+    "1": {
+      "preferred_candidate_changes": 1,
+      "correct_hits": 58,
+      "swapped_hits": 59,
+      "median_query_cosine": 0.9999417662620544
+    },
+    "2": {
+      "preferred_candidate_changes": 1,
+      "correct_hits": 57,
+      "swapped_hits": 56,
+      "median_query_cosine": 0.9999416470527649
+    }
+  }
+}

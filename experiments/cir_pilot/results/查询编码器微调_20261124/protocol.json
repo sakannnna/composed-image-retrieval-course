@@ -1,0 +1,13 @@
+{
+  "rank": 4,
+  "alpha": 4,
+  "lr": 0.0006,
+  "epochs": 6,
+  "batch_max": 24,
+  "seed": 20261124,
+  "temperature": 0.04,
+  "insert": "LinCIR shared CLIP text encoder final two attention blocks, Q and V projections. Frozen original weights and Phi.",
+  "ordinary": "Cross entropy over images appearing as references or annotated targets within the training fold only; exact reference masked.",
+  "sibling": "Ordinary loss plus unit-weight CE on other annotated targets of the same training reference (only for rows with alternatives).",
+  "evaluation": "Prespecified same epochs and one seed for both arms, no heldout selection. Five family-fold dev OOF, full supervised development fit for previously observed MA-CIR heldout and CIRCO untouched by this training. No reranker."
+}

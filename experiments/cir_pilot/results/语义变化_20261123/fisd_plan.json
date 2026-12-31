@@ -1,0 +1,8 @@
+{
+  "source_revision": "71bc5c6407f5f4cf5100520b369dd2e6d2675f37",
+  "category": "change, all 200 official pairs",
+  "annotation_sha256": "9f6dbb5977b6089d6c6de08bf44fa4607e897d87173b1c4d5a41177e4b5b204d",
+  "labels": "Reference plus official positive and hard negative, randomized and balanced across two slots, inputs use neutral aliases. No 600-image gallery ranking.",
+  "primary": "Count strict positive logit advantage, ties retained separately; also half credit for whole pairs with tie. Compare fixed local semantic term vs previous two-cue score.",
+  "controls": "Raw VLM, previous fusion, full-frame delta, reversed local direction, local after only, development-calibrated two features; unchanged parser, weights and image crop."
+}

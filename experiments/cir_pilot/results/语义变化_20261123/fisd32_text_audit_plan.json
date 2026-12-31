@@ -1,0 +1,262 @@
+{
+  "scope": "Uniform 32/200 fixed without viewing benchmark images, scores, positives or negatives. Deliberately normalized by Codex from the instructions alone before running external inference. This is an assisted diagnostic, not the automatic method or a human gold standard.",
+  "protocol": "Same crop, model, cosine change, and 10x coefficient, replace only the parsed text roles in these 32. Leave source empty when old appearance is unspecified. No search over prompts.",
+  "rows": [
+    {
+      "qid": 3,
+      "instruction": "Remove the cake entirely and replace it with a series of large, flat rocks arranged in a stair-like formation, still outdoors, with the human figures now sitting on the rocks.",
+      "before": "a photo of a cake outdoors",
+      "after": "a photo of people sitting on large flat stone steps outdoors",
+      "parser_before": "a photo of cake entirely and replace it with series of large",
+      "parser_after": null
+    },
+    {
+      "qid": 8,
+      "instruction": "Change the color of the beverage to pink.",
+      "before": null,
+      "after": "a photo of a pink beverage",
+      "parser_before": "a photo of beverage",
+      "parser_after": "a photo of pink beverage"
+    },
+    {
+      "qid": 10,
+      "instruction": "Change the outdoor parking spot to an indoor garage.",
+      "before": "a photo of an outdoor parking spot",
+      "after": "a photo of an indoor garage",
+      "parser_before": "a photo of outdoor parking spot",
+      "parser_after": "a photo of indoor garage"
+    },
+    {
+      "qid": 12,
+      "instruction": "Change the womans clothing to a black shirt.",
+      "before": null,
+      "after": "a photo of a woman wearing a black shirt",
+      "parser_before": "a photo of womans clothing",
+      "parser_after": "a photo of black shirt"
+    },
+    {
+      "qid": 15,
+      "instruction": "Replace the roast chicken with a vegetable stir-fry.",
+      "before": "a photo of roast chicken",
+      "after": "a photo of vegetable stir-fry",
+      "parser_before": "a photo of roast chicken",
+      "parser_after": "a photo of vegetable stir fry"
+    },
+    {
+      "qid": 17,
+      "instruction": "Replace the bowling ball with a soccer ball.",
+      "before": "a photo of a bowling ball",
+      "after": "a photo of a soccer ball",
+      "parser_before": "a photo of bowling ball",
+      "parser_after": "a photo of soccer ball"
+    },
+    {
+      "qid": 38,
+      "instruction": "Edit the image to change the color of the bowls from copper to silver.",
+      "before": "a photo of copper bowls",
+      "after": "a photo of silver bowls",
+      "parser_before": null,
+      "parser_after": null
+    },
+    {
+      "qid": 41,
+      "instruction": "Edit the image to change the color of the mans fedora and suit to red.",
+      "before": null,
+      "after": "a photo of a man wearing a red fedora and red suit",
+      "parser_before": null,
+      "parser_after": null
+    },
+    {
+      "qid": 77,
+      "instruction": "Change the womans surroundings to a traditional library setting.",
+      "before": null,
+      "after": "a photo of a woman in a traditional library",
+      "parser_before": "a photo of womans surroundings",
+      "parser_after": "a photo of traditional library setting"
+    },
+    {
+      "qid": 79,
+      "instruction": "Change the setting of the man from sitting in a rickshaw to sitting on a park bench.",
+      "before": "a photo of a man sitting in a rickshaw",
+      "after": "a photo of a man sitting on a park bench",
+      "parser_before": "a photo of setting of man from sitting in rickshaw",
+      "parser_after": "a photo of sitting on park bench"
+    },
+    {
+      "qid": 92,
+      "instruction": "Change the scene to take place in a garden with the man and woman sitting on a bench, while softly illuminated by twinkling string lights strung between trees.",
+      "before": null,
+      "after": "a photo of a man and woman sitting on a garden bench with string lights in the trees",
+      "parser_before": "a photo of scene",
+      "parser_after": "a photo of take place in garden with man and woman sitting on bench"
+    },
+    {
+      "qid": 93,
+      "instruction": "Change the color of the tree leaves to red.",
+      "before": null,
+      "after": "a photo of red tree leaves",
+      "parser_before": "a photo of tree leaves",
+      "parser_after": "a photo of red leaves"
+    },
+    {
+      "qid": 94,
+      "instruction": "Change the material of the bag from leather to denim.",
+      "before": "a photo of a leather bag",
+      "after": "a photo of a denim bag",
+      "parser_before": "a photo of material of bag from leather",
+      "parser_after": "a photo of denim"
+    },
+    {
+      "qid": 97,
+      "instruction": "Change the color of the SUV to red and replace the building with a park.",
+      "before": "a photo of a building",
+      "after": "a photo of a red SUV in a park",
+      "parser_before": "a photo of suv",
+      "parser_after": "a photo of red and replace building with park"
+    },
+    {
+      "qid": 98,
+      "instruction": "Modify the image so that the bee is now sitting on a purple flower instead of a red one.",
+      "before": "a photo of a bee on a red flower",
+      "after": "a photo of a bee on a purple flower",
+      "parser_before": null,
+      "parser_after": null
+    },
+    {
+      "qid": 99,
+      "instruction": "Change the drink from coffee to juice.",
+      "before": "a photo of coffee",
+      "after": "a photo of juice",
+      "parser_before": "a photo of drink from coffee",
+      "parser_after": "a photo of juice"
+    },
+    {
+      "qid": 124,
+      "instruction": "Edit the image to change the boys knit cap to a beret.",
+      "before": "a photo of a boy wearing a knit cap",
+      "after": "a photo of a boy wearing a beret",
+      "parser_before": null,
+      "parser_after": null
+    },
+    {
+      "qid": 126,
+      "instruction": "Change the flying eagle into a soaring hawk.",
+      "before": "a photo of a flying eagle",
+      "after": "a photo of a soaring hawk",
+      "parser_before": null,
+      "parser_after": null
+    },
+    {
+      "qid": 131,
+      "instruction": "Edit the image to replace the Leffe beer with a soft drink, such as Coca-Cola.",
+      "before": "a photo of Leffe beer",
+      "after": "a photo of a soft drink",
+      "parser_before": null,
+      "parser_after": null
+    },
+    {
+      "qid": 154,
+      "instruction": "Change the wooden bench to a picnic table.",
+      "before": "a photo of a wooden bench",
+      "after": "a photo of a picnic table",
+      "parser_before": "a photo of wooden bench",
+      "parser_after": "a photo of picnic table"
+    },
+    {
+      "qid": 156,
+      "instruction": "Change the scene to a more scenic location, such as a beach at sunset.",
+      "before": null,
+      "after": "a photo of a scenic beach at sunset",
+      "parser_before": "a photo of scene",
+      "parser_after": "a photo of more scenic location"
+    },
+    {
+      "qid": 157,
+      "instruction": "Edit the image to change the mans clothing to a traditional dress from a different culture, such as a Japanese kimono.",
+      "before": null,
+      "after": "a photo of a man wearing traditional clothing such as a Japanese kimono",
+      "parser_before": null,
+      "parser_after": null
+    },
+    {
+      "qid": 158,
+      "instruction": "Change the black tiled floor to white marble tiles.",
+      "before": "a photo of a black tiled floor",
+      "after": "a photo of a white marble tile floor",
+      "parser_before": "a photo of black tiled floor",
+      "parser_after": "a photo of white marble tiles"
+    },
+    {
+      "qid": 159,
+      "instruction": "Change the color of the grapes from green to purple.",
+      "before": "a photo of green grapes",
+      "after": "a photo of purple grapes",
+      "parser_before": "a photo of grapes from green",
+      "parser_after": "a photo of purple"
+    },
+    {
+      "qid": 168,
+      "instruction": "Change the skateboarder from male to female.",
+      "before": "a photo of a male skateboarder",
+      "after": "a photo of a female skateboarder",
+      "parser_before": "a photo of skateboarder from male",
+      "parser_after": "a photo of female"
+    },
+    {
+      "qid": 169,
+      "instruction": "Change the red panda to giant panda.",
+      "before": "a photo of a red panda",
+      "after": "a photo of a giant panda",
+      "parser_before": "a photo of red panda",
+      "parser_after": "a photo of giant panda"
+    },
+    {
+      "qid": 171,
+      "instruction": "Change the womans shirt color to blue.",
+      "before": null,
+      "after": "a photo of a woman wearing a blue shirt",
+      "parser_before": "a photo of womans shirt color",
+      "parser_after": "a photo of blue color"
+    },
+    {
+      "qid": 181,
+      "instruction": "Edit the image to show a bathrobe hanging over the raised sink in the bathroom instead of a towel.",
+      "before": "a photo of a towel hanging over a bathroom sink",
+      "after": "a photo of a bathrobe hanging over a bathroom sink",
+      "parser_before": null,
+      "parser_after": null
+    },
+    {
+      "qid": 182,
+      "instruction": "Replace the Ham sausage topping on the pizza with fruit.",
+      "before": "a photo of pizza with ham sausage",
+      "after": "a photo of pizza with fruit toppings",
+      "parser_before": "a photo of ham sausage topping",
+      "parser_after": "a photo of fruit"
+    },
+    {
+      "qid": 183,
+      "instruction": "Edit the image to change the sculpture of a lion sitting down to a sculpture of a tiger sitting down.",
+      "before": "a photo of a sculpture of a seated lion",
+      "after": "a photo of a sculpture of a seated tiger",
+      "parser_before": null,
+      "parser_after": null
+    },
+    {
+      "qid": 184,
+      "instruction": "Change the womans top color to red.",
+      "before": null,
+      "after": "a photo of a woman wearing a red top",
+      "parser_before": "a photo of womans color",
+      "parser_after": "a photo of red color"
+    },
+    {
+      "qid": 195,
+      "instruction": "Replace the plush cat with a stuffed panda.",
+      "before": "a photo of a plush cat",
+      "after": "a photo of a stuffed panda",
+      "parser_before": "a photo of plush cat",
+      "parser_after": "a photo of stuffed panda"
+    }
+  ]
+}

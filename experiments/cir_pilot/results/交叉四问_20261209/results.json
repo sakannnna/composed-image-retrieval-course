@@ -1,0 +1,3625 @@
+{
+  "groups": [
+    {
+      "scene": "picnic",
+      "zh": [
+        "折叠凳",
+        "凳面颜色",
+        "凳腿"
+      ],
+      "texts": [
+        "Keep the stool seat color the same and change the stool legs.",
+        "Keep the stool legs the same and change the stool seat color."
+      ],
+      "values": [
+        [
+          "a crimson red seat",
+          "a cobalt blue seat"
+        ],
+        [
+          "natural wood legs",
+          "black metal legs"
+        ]
+      ],
+      "refs": [
+        "aacd55727b69b4dc8b799979.png",
+        "9bb066d27984df6a992f90be.png"
+      ],
+      "opts": [
+        "c06ddecec9b1e0cd7725bb7b.png",
+        "79a2d33a2ca1ca8cd9c71f9b.png"
+      ],
+      "gold": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "pred": {
+        "sum": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "learned": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "visual": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "lincir": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "axis": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "static": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "clip4cir": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "magiclens": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "scene": "picnic",
+      "zh": [
+        "折叠凳",
+        "凳面颜色",
+        "凳腿"
+      ],
+      "texts": [
+        "Keep the stool seat color the same and change the stool legs.",
+        "Keep the stool legs the same and change the stool seat color."
+      ],
+      "values": [
+        [
+          "a crimson red seat",
+          "a cobalt blue seat"
+        ],
+        [
+          "natural wood legs",
+          "black metal legs"
+        ]
+      ],
+      "refs": [
+        "c06ddecec9b1e0cd7725bb7b.png",
+        "79a2d33a2ca1ca8cd9c71f9b.png"
+      ],
+      "opts": [
+        "aacd55727b69b4dc8b799979.png",
+        "9bb066d27984df6a992f90be.png"
+      ],
+      "gold": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "pred": {
+        "sum": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "learned": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "visual": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "lincir": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "axis": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "static": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "clip4cir": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "magiclens": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "scene": "raincoat",
+      "zh": [
+        "雨衣",
+        "衣服颜色",
+        "门襟"
+      ],
+      "texts": [
+        "Keep the coat color the same and change the coat closure.",
+        "Keep the coat closure the same and change the coat color."
+      ],
+      "values": [
+        [
+          "a yellow coat",
+          "a forest green coat"
+        ],
+        [
+          "large black buttons",
+          "an exposed silver zipper"
+        ]
+      ],
+      "refs": [
+        "9cfbd017a7cf17b9a105f03f.png",
+        "2c80eeb6445f25de00c58fe4.png"
+      ],
+      "opts": [
+        "5e2d47c15321f86ab49b4697.png",
+        "ab6b88d157a348b1948dd6b8.png"
+      ],
+      "gold": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "pred": {
+        "sum": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "learned": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "visual": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "lincir": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "axis": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "static": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "clip4cir": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "magiclens": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "scene": "raincoat",
+      "zh": [
+        "雨衣",
+        "衣服颜色",
+        "门襟"
+      ],
+      "texts": [
+        "Keep the coat color the same and change the coat closure.",
+        "Keep the coat closure the same and change the coat color."
+      ],
+      "values": [
+        [
+          "a yellow coat",
+          "a forest green coat"
+        ],
+        [
+          "large black buttons",
+          "an exposed silver zipper"
+        ]
+      ],
+      "refs": [
+        "5e2d47c15321f86ab49b4697.png",
+        "ab6b88d157a348b1948dd6b8.png"
+      ],
+      "opts": [
+        "2c80eeb6445f25de00c58fe4.png",
+        "9cfbd017a7cf17b9a105f03f.png"
+      ],
+      "gold": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "pred": {
+        "sum": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "learned": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "visual": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "lincir": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "axis": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "static": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "clip4cir": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "magiclens": [
+          1,
+          0,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "scene": "orchard",
+      "zh": [
+        "水果",
+        "水果种类",
+        "容器"
+      ],
+      "texts": [
+        "Keep the fruit the same and change the container.",
+        "Keep the container the same and change the fruit."
+      ],
+      "values": [
+        [
+          "a red apple",
+          "a yellow banana"
+        ],
+        [
+          "a shallow wicker basket",
+          "a blue ceramic bowl"
+        ]
+      ],
+      "refs": [
+        "17c1762d835d4357e8741c4c.png",
+        "81e094c7589d737e83b727b1.png"
+      ],
+      "opts": [
+        "76020903162e68a81aa97733.png",
+        "1c5877f99471069814e1e589.png"
+      ],
+      "gold": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "pred": {
+        "sum": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "learned": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "visual": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "lincir": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "static": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "clip4cir": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "magiclens": [
+          0,
+          1,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "scene": "orchard",
+      "zh": [
+        "水果",
+        "水果种类",
+        "容器"
+      ],
+      "texts": [
+        "Keep the fruit the same and change the container.",
+        "Keep the container the same and change the fruit."
+      ],
+      "values": [
+        [
+          "a red apple",
+          "a yellow banana"
+        ],
+        [
+          "a shallow wicker basket",
+          "a blue ceramic bowl"
+        ]
+      ],
+      "refs": [
+        "76020903162e68a81aa97733.png",
+        "1c5877f99471069814e1e589.png"
+      ],
+      "opts": [
+        "17c1762d835d4357e8741c4c.png",
+        "81e094c7589d737e83b727b1.png"
+      ],
+      "gold": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "pred": {
+        "sum": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "learned": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "visual": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "lincir": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "static": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "clip4cir": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "magiclens": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "scene": "teatowel",
+      "zh": [
+        "毛巾",
+        "底色",
+        "图案"
+      ],
+      "texts": [
+        "Keep the towel color the same and change the towel pattern.",
+        "Keep the towel pattern the same and change the towel color."
+      ],
+      "values": [
+        [
+          "a red towel",
+          "a blue towel"
+        ],
+        [
+          "large white polka dots",
+          "thick white horizontal stripes"
+        ]
+      ],
+      "refs": [
+        "4ea4cab1acaea189186ee9fb.png",
+        "7cc5436fd258baed9d2f1b3f.png"
+      ],
+      "opts": [
+        "768aa1dafd9cf20bf4f22ba5.png",
+        "c2e4bca93d05d7978c64eb9a.png"
+      ],
+      "gold": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "pred": {
+        "sum": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "learned": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "visual": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "lincir": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "axis": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "static": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "clip4cir": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "magiclens": [
+          0,
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "scene": "teatowel",
+      "zh": [
+        "毛巾",
+        "底色",
+        "图案"
+      ],
+      "texts": [
+        "Keep the towel color the same and change the towel pattern.",
+        "Keep the towel pattern the same and change the towel color."
+      ],
+      "values": [
+        [
+          "a red towel",
+          "a blue towel"
+        ],
+        [
+          "large white polka dots",
+          "thick white horizontal stripes"
+        ]
+      ],
+      "refs": [
+        "c2e4bca93d05d7978c64eb9a.png",
+        "768aa1dafd9cf20bf4f22ba5.png"
+      ],
+      "opts": [
+        "7cc5436fd258baed9d2f1b3f.png",
+        "4ea4cab1acaea189186ee9fb.png"
+      ],
+      "gold": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "pred": {
+        "sum": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "learned": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "visual": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "lincir": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "axis": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "static": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "clip4cir": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "magiclens": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "scene": "lantern",
+      "zh": [
+        "提灯",
+        "灯身颜色",
+        "提手"
+      ],
+      "texts": [
+        "Keep the lantern body color the same and change the lantern handle.",
+        "Keep the lantern handle the same and change the lantern body color."
+      ],
+      "values": [
+        [
+          "a green lantern",
+          "an orange lantern"
+        ],
+        [
+          "a tall arch of dark metal over the top",
+          "no top handle, leaving the top unobstructed"
+        ]
+      ],
+      "refs": [
+        "dcd083d9e9d5740262edfb85.png",
+        "f984e28e732aab2e603f4c67.png"
+      ],
+      "opts": [
+        "88fc6e1ea3a6c47d743a6d32.png",
+        "62d8b6f38e87e255a44e157d.png"
+      ],
+      "gold": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "pred": {
+        "sum": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "learned": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "visual": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "lincir": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "axis": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "static": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "clip4cir": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "magiclens": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "scene": "lantern",
+      "zh": [
+        "提灯",
+        "灯身颜色",
+        "提手"
+      ],
+      "texts": [
+        "Keep the lantern body color the same and change the lantern handle.",
+        "Keep the lantern handle the same and change the lantern body color."
+      ],
+      "values": [
+        [
+          "a green lantern",
+          "an orange lantern"
+        ],
+        [
+          "a tall arch of dark metal over the top",
+          "no top handle, leaving the top unobstructed"
+        ]
+      ],
+      "refs": [
+        "88fc6e1ea3a6c47d743a6d32.png",
+        "62d8b6f38e87e255a44e157d.png"
+      ],
+      "opts": [
+        "dcd083d9e9d5740262edfb85.png",
+        "f984e28e732aab2e603f4c67.png"
+      ],
+      "gold": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "pred": {
+        "sum": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "learned": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "visual": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "lincir": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "static": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "clip4cir": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "magiclens": [
+          0,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "scene": "skateboard",
+      "zh": [
+        "滑板",
+        "板面颜色",
+        "轮子颜色"
+      ],
+      "texts": [
+        "Keep the skateboard deck color the same and change the wheel color.",
+        "Keep the wheel color the same and change the skateboard deck color."
+      ],
+      "values": [
+        [
+          "a violet deck",
+          "a turquoise deck"
+        ],
+        [
+          "orange wheels",
+          "white wheels"
+        ]
+      ],
+      "refs": [
+        "af483a6aa34d08ec8f50daa7.png",
+        "677f0991ff4d350a8fb22a4b.png"
+      ],
+      "opts": [
+        "98594b42ff6b930c9ebfcb9e.png",
+        "f568ceb6b4062282b8363885.png"
+      ],
+      "gold": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "pred": {
+        "sum": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "learned": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "visual": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "lincir": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "static": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "clip4cir": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "magiclens": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "scene": "skateboard",
+      "zh": [
+        "滑板",
+        "板面颜色",
+        "轮子颜色"
+      ],
+      "texts": [
+        "Keep the skateboard deck color the same and change the wheel color.",
+        "Keep the wheel color the same and change the skateboard deck color."
+      ],
+      "values": [
+        [
+          "a violet deck",
+          "a turquoise deck"
+        ],
+        [
+          "orange wheels",
+          "white wheels"
+        ]
+      ],
+      "refs": [
+        "f568ceb6b4062282b8363885.png",
+        "98594b42ff6b930c9ebfcb9e.png"
+      ],
+      "opts": [
+        "af483a6aa34d08ec8f50daa7.png",
+        "677f0991ff4d350a8fb22a4b.png"
+      ],
+      "gold": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "pred": {
+        "sum": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "learned": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "visual": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "lincir": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "axis": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "static": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "clip4cir": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "magiclens": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "scene": "deskset",
+      "zh": [
+        "书桌",
+        "左侧物品",
+        "右侧物品"
+      ],
+      "texts": [
+        "Keep the left desk item the same and change the right desk item.",
+        "Keep the right desk item the same and change the left desk item."
+      ],
+      "values": [
+        [
+          "a chunky yellow tape measure",
+          "a bright red stapler"
+        ],
+        [
+          "a white coffee mug",
+          "a green houseplant in a pot"
+        ]
+      ],
+      "refs": [
+        "9353147a1fc72a9c054467e7.png",
+        "ac11b84d210d49ff65e6616c.png"
+      ],
+      "opts": [
+        "c9cd26426ccbafd47a4a9062.png",
+        "13c4cc24b5091fd10f7e1b90.png"
+      ],
+      "gold": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "pred": {
+        "sum": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "learned": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "visual": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "lincir": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "axis": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "static": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "clip4cir": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "magiclens": [
+          1,
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "scene": "deskset",
+      "zh": [
+        "书桌",
+        "左侧物品",
+        "右侧物品"
+      ],
+      "texts": [
+        "Keep the left desk item the same and change the right desk item.",
+        "Keep the right desk item the same and change the left desk item."
+      ],
+      "values": [
+        [
+          "a chunky yellow tape measure",
+          "a bright red stapler"
+        ],
+        [
+          "a white coffee mug",
+          "a green houseplant in a pot"
+        ]
+      ],
+      "refs": [
+        "13c4cc24b5091fd10f7e1b90.png",
+        "c9cd26426ccbafd47a4a9062.png"
+      ],
+      "opts": [
+        "9353147a1fc72a9c054467e7.png",
+        "ac11b84d210d49ff65e6616c.png"
+      ],
+      "gold": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "pred": {
+        "sum": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "learned": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "visual": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "lincir": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "axis": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "static": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "clip4cir": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "magiclens": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "scene": "footstool",
+      "zh": [
+        "脚凳",
+        "坐垫颜色",
+        "底座"
+      ],
+      "texts": [
+        "Keep the upholstery color the same and change the footstool base.",
+        "Keep the footstool base the same and change the upholstery color."
+      ],
+      "values": [
+        [
+          "mustard yellow upholstery",
+          "deep purple upholstery"
+        ],
+        [
+          "visible timber legs",
+          "a single silver pedestal"
+        ]
+      ],
+      "refs": [
+        "7f749635486013174422fa54.png",
+        "bf24cb8e6de8048565d5799b.png"
+      ],
+      "opts": [
+        "c7f8b93b9647417fd7e9aece.png",
+        "629a7dd099528c1616c11769.png"
+      ],
+      "gold": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "pred": {
+        "sum": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "learned": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "visual": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "lincir": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "axis": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "static": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "clip4cir": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "magiclens": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "scene": "footstool",
+      "zh": [
+        "脚凳",
+        "坐垫颜色",
+        "底座"
+      ],
+      "texts": [
+        "Keep the upholstery color the same and change the footstool base.",
+        "Keep the footstool base the same and change the upholstery color."
+      ],
+      "values": [
+        [
+          "mustard yellow upholstery",
+          "deep purple upholstery"
+        ],
+        [
+          "visible timber legs",
+          "a single silver pedestal"
+        ]
+      ],
+      "refs": [
+        "c7f8b93b9647417fd7e9aece.png",
+        "629a7dd099528c1616c11769.png"
+      ],
+      "opts": [
+        "7f749635486013174422fa54.png",
+        "bf24cb8e6de8048565d5799b.png"
+      ],
+      "gold": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "pred": {
+        "sum": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "learned": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "visual": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "lincir": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "axis": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "static": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "clip4cir": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "magiclens": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "scene": "backpack",
+      "zh": [
+        "背包",
+        "包身颜色",
+        "前袋"
+      ],
+      "texts": [
+        "Keep the backpack color the same and change the front pocket.",
+        "Keep the front pocket the same and change the backpack color."
+      ],
+      "values": [
+        [
+          "a bright orange backpack",
+          "a royal blue backpack"
+        ],
+        [
+          "a large square black exterior pocket",
+          "a smooth front panel with no exterior pocket"
+        ]
+      ],
+      "refs": [
+        "a69a44dfae0f9f25705b7171.png",
+        "537924789d4e19981dd1f951.png"
+      ],
+      "opts": [
+        "72e42cd2d1bd59c9edfd1dc7.png",
+        "f74cb01209db12a1736d5b79.png"
+      ],
+      "gold": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "pred": {
+        "sum": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "learned": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "visual": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "lincir": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "axis": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "static": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "clip4cir": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "magiclens": [
+          1,
+          0,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "scene": "backpack",
+      "zh": [
+        "背包",
+        "包身颜色",
+        "前袋"
+      ],
+      "texts": [
+        "Keep the backpack color the same and change the front pocket.",
+        "Keep the front pocket the same and change the backpack color."
+      ],
+      "values": [
+        [
+          "a bright orange backpack",
+          "a royal blue backpack"
+        ],
+        [
+          "a large square black exterior pocket",
+          "a smooth front panel with no exterior pocket"
+        ]
+      ],
+      "refs": [
+        "72e42cd2d1bd59c9edfd1dc7.png",
+        "f74cb01209db12a1736d5b79.png"
+      ],
+      "opts": [
+        "a69a44dfae0f9f25705b7171.png",
+        "537924789d4e19981dd1f951.png"
+      ],
+      "gold": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "pred": {
+        "sum": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "learned": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "visual": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "lincir": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "axis": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "static": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "clip4cir": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "magiclens": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "scene": "cakes",
+      "zh": [
+        "蛋糕",
+        "糖霜颜色",
+        "顶部装饰"
+      ],
+      "texts": [
+        "Keep the frosting color the same and change the cake decoration.",
+        "Keep the cake decoration the same and change the frosting color."
+      ],
+      "values": [
+        [
+          "pink frosting",
+          "pale green frosting"
+        ],
+        [
+          "one lit candle on top",
+          "one whole strawberry on top"
+        ]
+      ],
+      "refs": [
+        "f5ed8a8655ba4cae423ec06a.png",
+        "17f27691e8bc55b04fb7af31.png"
+      ],
+      "opts": [
+        "f5c6afab03a4992d422f5847.png",
+        "a25650c95112aac270870453.png"
+      ],
+      "gold": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "pred": {
+        "sum": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "learned": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "visual": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "lincir": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "axis": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "static": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "clip4cir": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "magiclens": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "scene": "cakes",
+      "zh": [
+        "蛋糕",
+        "糖霜颜色",
+        "顶部装饰"
+      ],
+      "texts": [
+        "Keep the frosting color the same and change the cake decoration.",
+        "Keep the cake decoration the same and change the frosting color."
+      ],
+      "values": [
+        [
+          "pink frosting",
+          "pale green frosting"
+        ],
+        [
+          "one lit candle on top",
+          "one whole strawberry on top"
+        ]
+      ],
+      "refs": [
+        "a25650c95112aac270870453.png",
+        "f5c6afab03a4992d422f5847.png"
+      ],
+      "opts": [
+        "17f27691e8bc55b04fb7af31.png",
+        "f5ed8a8655ba4cae423ec06a.png"
+      ],
+      "gold": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "pred": {
+        "sum": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "learned": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "visual": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "lincir": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "axis": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "static": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "clip4cir": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "magiclens": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "scene": "reading",
+      "zh": [
+        "阅读桌",
+        "左侧物品",
+        "右侧物品"
+      ],
+      "texts": [
+        "Keep the left item the same and change the right item.",
+        "Keep the right item the same and change the left item."
+      ],
+      "values": [
+        [
+          "a closed red book",
+          "a folded pair of black eyeglasses"
+        ],
+        [
+          "a white candle in a holder",
+          "a yellow alarm clock"
+        ]
+      ],
+      "refs": [
+        "020b9012f5793428bb3466ba.png",
+        "31c0e4d35752ccc34463f1ab.png"
+      ],
+      "opts": [
+        "667cd0e2dc26068fd1212e4e.png",
+        "8e9726de405f82dd9bfd5b80.png"
+      ],
+      "gold": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "pred": {
+        "sum": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "learned": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "visual": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "lincir": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "axis": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "static": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "clip4cir": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "magiclens": [
+          1,
+          0,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "scene": "reading",
+      "zh": [
+        "阅读桌",
+        "左侧物品",
+        "右侧物品"
+      ],
+      "texts": [
+        "Keep the left item the same and change the right item.",
+        "Keep the right item the same and change the left item."
+      ],
+      "values": [
+        [
+          "a closed red book",
+          "a folded pair of black eyeglasses"
+        ],
+        [
+          "a white candle in a holder",
+          "a yellow alarm clock"
+        ]
+      ],
+      "refs": [
+        "667cd0e2dc26068fd1212e4e.png",
+        "8e9726de405f82dd9bfd5b80.png"
+      ],
+      "opts": [
+        "020b9012f5793428bb3466ba.png",
+        "31c0e4d35752ccc34463f1ab.png"
+      ],
+      "gold": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "pred": {
+        "sum": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "learned": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "visual": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "lincir": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "axis": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "static": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "clip4cir": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "magiclens": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "scene": "teapot",
+      "zh": [
+        "茶壶",
+        "壶身颜色",
+        "壶盖提钮形状"
+      ],
+      "texts": [
+        "Keep the teapot body color the same and change the lid knob shape.",
+        "Keep the lid knob shape the same and change the teapot body color."
+      ],
+      "values": [
+        [
+          "a cream teapot",
+          "a teal teapot"
+        ],
+        [
+          "a large round sphere knob",
+          "a large triangular pyramid knob"
+        ]
+      ],
+      "refs": [
+        "f73315705810a903ef4dd9e7.png",
+        "48ba294c0a12a5ab36052e66.png"
+      ],
+      "opts": [
+        "a9551904144f431bad0487f4.png",
+        "341b84f13f5e6afb281932eb.png"
+      ],
+      "gold": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "pred": {
+        "sum": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "learned": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "visual": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "lincir": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "axis": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "static": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "clip4cir": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "magiclens": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "scene": "teapot",
+      "zh": [
+        "茶壶",
+        "壶身颜色",
+        "壶盖提钮形状"
+      ],
+      "texts": [
+        "Keep the teapot body color the same and change the lid knob shape.",
+        "Keep the lid knob shape the same and change the teapot body color."
+      ],
+      "values": [
+        [
+          "a cream teapot",
+          "a teal teapot"
+        ],
+        [
+          "a large round sphere knob",
+          "a large triangular pyramid knob"
+        ]
+      ],
+      "refs": [
+        "a9551904144f431bad0487f4.png",
+        "341b84f13f5e6afb281932eb.png"
+      ],
+      "opts": [
+        "f73315705810a903ef4dd9e7.png",
+        "48ba294c0a12a5ab36052e66.png"
+      ],
+      "gold": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "pred": {
+        "sum": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "learned": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "visual": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "lincir": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "axis": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "static": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "clip4cir": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "magiclens": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "scene": "blouse",
+      "zh": [
+        "上衣",
+        "颜色",
+        "袖长"
+      ],
+      "texts": [
+        "Keep the blouse color the same and change the sleeve length.",
+        "Keep the sleeve length the same and change the blouse color."
+      ],
+      "values": [
+        [
+          "a coral red blouse",
+          "a navy blue blouse"
+        ],
+        [
+          "short sleeves reaching above the elbow",
+          "long sleeves reaching the wrists"
+        ]
+      ],
+      "refs": [
+        "8921b4c93dd4f03e5120974d.png",
+        "21b2d09097a7cc0a08dd1e21.png"
+      ],
+      "opts": [
+        "e08990e2cd16ca152646d926.png",
+        "275caa933c3a64b3eb0fccfc.png"
+      ],
+      "gold": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "pred": {
+        "sum": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "learned": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "visual": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "lincir": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "axis": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "static": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "clip4cir": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "magiclens": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "scene": "blouse",
+      "zh": [
+        "上衣",
+        "颜色",
+        "袖长"
+      ],
+      "texts": [
+        "Keep the blouse color the same and change the sleeve length.",
+        "Keep the sleeve length the same and change the blouse color."
+      ],
+      "values": [
+        [
+          "a coral red blouse",
+          "a navy blue blouse"
+        ],
+        [
+          "short sleeves reaching above the elbow",
+          "long sleeves reaching the wrists"
+        ]
+      ],
+      "refs": [
+        "e08990e2cd16ca152646d926.png",
+        "275caa933c3a64b3eb0fccfc.png"
+      ],
+      "opts": [
+        "8921b4c93dd4f03e5120974d.png",
+        "21b2d09097a7cc0a08dd1e21.png"
+      ],
+      "gold": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "pred": {
+        "sum": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "learned": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "visual": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "lincir": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "axis": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "static": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "clip4cir": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "magiclens": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "scene": "gramophone",
+      "zh": [
+        "留声机",
+        "喇叭颜色",
+        "底座颜色"
+      ],
+      "texts": [
+        "Keep the horn color the same and change the base color.",
+        "Keep the base color the same and change the horn color."
+      ],
+      "values": [
+        [
+          "a golden brass horn",
+          "a bright green painted horn"
+        ],
+        [
+          "a black turntable base",
+          "a white turntable base"
+        ]
+      ],
+      "refs": [
+        "7a2667403981a3b521e0c459.png",
+        "fd67d39a479f64c5cfd64260.png"
+      ],
+      "opts": [
+        "ac0efe366d290aa68cfdb82e.png",
+        "78a7e486b78bcae03a1e795d.png"
+      ],
+      "gold": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "pred": {
+        "sum": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "learned": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "visual": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "lincir": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "axis": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "static": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "clip4cir": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "magiclens": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "scene": "gramophone",
+      "zh": [
+        "留声机",
+        "喇叭颜色",
+        "底座颜色"
+      ],
+      "texts": [
+        "Keep the horn color the same and change the base color.",
+        "Keep the base color the same and change the horn color."
+      ],
+      "values": [
+        [
+          "a golden brass horn",
+          "a bright green painted horn"
+        ],
+        [
+          "a black turntable base",
+          "a white turntable base"
+        ]
+      ],
+      "refs": [
+        "78a7e486b78bcae03a1e795d.png",
+        "ac0efe366d290aa68cfdb82e.png"
+      ],
+      "opts": [
+        "fd67d39a479f64c5cfd64260.png",
+        "7a2667403981a3b521e0c459.png"
+      ],
+      "gold": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "pred": {
+        "sum": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "learned": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "visual": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "lincir": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "axis": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "static": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "clip4cir": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "magiclens": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "scene": "gardening",
+      "zh": [
+        "园艺工具",
+        "左侧物品",
+        "右侧物品"
+      ],
+      "texts": [
+        "Keep the left gardening item the same and change the right gardening item.",
+        "Keep the right gardening item the same and change the left gardening item."
+      ],
+      "values": [
+        [
+          "a silver watering can",
+          "a terracotta flowerpot"
+        ],
+        [
+          "a green hand trowel",
+          "a yellow gardening glove"
+        ]
+      ],
+      "refs": [
+        "003531d06f53f14a31c93e54.png",
+        "96b2778dd2a3c256eb0d5fb2.png"
+      ],
+      "opts": [
+        "2e8baf1e4bb338997357b4cb.png",
+        "6a5d2e2df10aa13de1eb1413.png"
+      ],
+      "gold": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "pred": {
+        "sum": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "learned": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "visual": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "lincir": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "axis": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "static": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "clip4cir": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "magiclens": [
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "scene": "gardening",
+      "zh": [
+        "园艺工具",
+        "左侧物品",
+        "右侧物品"
+      ],
+      "texts": [
+        "Keep the left gardening item the same and change the right gardening item.",
+        "Keep the right gardening item the same and change the left gardening item."
+      ],
+      "values": [
+        [
+          "a silver watering can",
+          "a terracotta flowerpot"
+        ],
+        [
+          "a green hand trowel",
+          "a yellow gardening glove"
+        ]
+      ],
+      "refs": [
+        "6a5d2e2df10aa13de1eb1413.png",
+        "2e8baf1e4bb338997357b4cb.png"
+      ],
+      "opts": [
+        "96b2778dd2a3c256eb0d5fb2.png",
+        "003531d06f53f14a31c93e54.png"
+      ],
+      "gold": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "pred": {
+        "sum": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "learned": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "visual": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "lincir": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "axis": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "static": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "clip4cir": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "magiclens": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "scene": "sofa",
+      "zh": [
+        "沙发",
+        "面料颜色",
+        "靠枕"
+      ],
+      "texts": [
+        "Keep the sofa fabric color the same and change the loose cushions.",
+        "Keep the loose cushions the same and change the sofa fabric color."
+      ],
+      "values": [
+        [
+          "a burnt orange sofa",
+          "a dark blue sofa"
+        ],
+        [
+          "two large white throw pillows",
+          "no throw pillows at all"
+        ]
+      ],
+      "refs": [
+        "affecd8d31bea39b6dfd9806.png",
+        "ebeddab4d2a2c13b8e647c83.png"
+      ],
+      "opts": [
+        "e5e30d7302bf99a75efb8408.png",
+        "2b542677ffbabb7029849697.png"
+      ],
+      "gold": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "pred": {
+        "sum": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "learned": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "visual": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "lincir": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "axis": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "static": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "clip4cir": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "magiclens": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "scene": "sofa",
+      "zh": [
+        "沙发",
+        "面料颜色",
+        "靠枕"
+      ],
+      "texts": [
+        "Keep the sofa fabric color the same and change the loose cushions.",
+        "Keep the loose cushions the same and change the sofa fabric color."
+      ],
+      "values": [
+        [
+          "a burnt orange sofa",
+          "a dark blue sofa"
+        ],
+        [
+          "two large white throw pillows",
+          "no throw pillows at all"
+        ]
+      ],
+      "refs": [
+        "e5e30d7302bf99a75efb8408.png",
+        "2b542677ffbabb7029849697.png"
+      ],
+      "opts": [
+        "affecd8d31bea39b6dfd9806.png",
+        "ebeddab4d2a2c13b8e647c83.png"
+      ],
+      "gold": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "pred": {
+        "sum": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "learned": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "visual": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "lincir": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "axis": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "static": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "clip4cir": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "magiclens": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "scene": "sneaker",
+      "zh": [
+        "运动鞋",
+        "鞋面颜色",
+        "固定方式"
+      ],
+      "texts": [
+        "Keep the upper color the same and change the shoe fastening.",
+        "Keep the shoe fastening the same and change the upper color."
+      ],
+      "values": [
+        [
+          "a red sneaker upper",
+          "a dark green sneaker upper"
+        ],
+        [
+          "white crisscross laces",
+          "broad white hook-and-loop straps"
+        ]
+      ],
+      "refs": [
+        "809f35d5a1d09aaefa45acf8.png",
+        "b636b744b11bd0f5f956d67b.png"
+      ],
+      "opts": [
+        "933b1f2f5273627e8fbb2f8a.png",
+        "f5bf28ad1d13a41a6d1860cb.png"
+      ],
+      "gold": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "pred": {
+        "sum": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "learned": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "visual": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "lincir": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "axis": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "static": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "clip4cir": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "magiclens": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "scene": "sneaker",
+      "zh": [
+        "运动鞋",
+        "鞋面颜色",
+        "固定方式"
+      ],
+      "texts": [
+        "Keep the upper color the same and change the shoe fastening.",
+        "Keep the shoe fastening the same and change the upper color."
+      ],
+      "values": [
+        [
+          "a red sneaker upper",
+          "a dark green sneaker upper"
+        ],
+        [
+          "white crisscross laces",
+          "broad white hook-and-loop straps"
+        ]
+      ],
+      "refs": [
+        "f5bf28ad1d13a41a6d1860cb.png",
+        "933b1f2f5273627e8fbb2f8a.png"
+      ],
+      "opts": [
+        "b636b744b11bd0f5f956d67b.png",
+        "809f35d5a1d09aaefa45acf8.png"
+      ],
+      "gold": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "pred": {
+        "sum": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "learned": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "visual": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "lincir": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "axis": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "static": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "clip4cir": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "magiclens": [
+          1,
+          1,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "scene": "service",
+      "zh": [
+        "台灯",
+        "灯罩颜色",
+        "底座形状"
+      ],
+      "texts": [
+        "Keep the lampshade color the same and change the base shape.",
+        "Keep the base shape the same and change the lampshade color."
+      ],
+      "values": [
+        [
+          "a yellow lampshade",
+          "a blue lampshade"
+        ],
+        [
+          "a spherical white base",
+          "a cubical white base"
+        ]
+      ],
+      "refs": [
+        "05b0a4d86ae6aab1e6f971b0.png",
+        "94db66db00dfa31fafe4cf77.png"
+      ],
+      "opts": [
+        "67567b8887c650ac5e5b29d8.png",
+        "2748ffcb16b47f75a8696cb2.png"
+      ],
+      "gold": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "pred": {
+        "sum": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "learned": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "visual": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "lincir": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "static": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "clip4cir": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "magiclens": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "scene": "service",
+      "zh": [
+        "台灯",
+        "灯罩颜色",
+        "底座形状"
+      ],
+      "texts": [
+        "Keep the lampshade color the same and change the base shape.",
+        "Keep the base shape the same and change the lampshade color."
+      ],
+      "values": [
+        [
+          "a yellow lampshade",
+          "a blue lampshade"
+        ],
+        [
+          "a spherical white base",
+          "a cubical white base"
+        ]
+      ],
+      "refs": [
+        "67567b8887c650ac5e5b29d8.png",
+        "2748ffcb16b47f75a8696cb2.png"
+      ],
+      "opts": [
+        "05b0a4d86ae6aab1e6f971b0.png",
+        "94db66db00dfa31fafe4cf77.png"
+      ],
+      "gold": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "pred": {
+        "sum": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "learned": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "visual": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "lincir": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "static": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "clip4cir": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "magiclens": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "scene": "beach",
+      "zh": [
+        "沙滩玩具",
+        "左侧物品",
+        "右侧物品"
+      ],
+      "texts": [
+        "Keep the left beach item the same and change the right beach item.",
+        "Keep the right beach item the same and change the left beach item."
+      ],
+      "values": [
+        [
+          "a pink conch shell",
+          "a white starfish"
+        ],
+        [
+          "a small red pail",
+          "a blue toy spade"
+        ]
+      ],
+      "refs": [
+        "e20b721edaa49b595d333085.png",
+        "db1610510686a0f7da9c65f5.png"
+      ],
+      "opts": [
+        "98116f017670e798cff3248b.png",
+        "b7179ac8e915fa7311b9c05d.png"
+      ],
+      "gold": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "pred": {
+        "sum": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "learned": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "visual": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "lincir": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "axis": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "static": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "clip4cir": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "magiclens": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "scene": "beach",
+      "zh": [
+        "沙滩玩具",
+        "左侧物品",
+        "右侧物品"
+      ],
+      "texts": [
+        "Keep the left beach item the same and change the right beach item.",
+        "Keep the right beach item the same and change the left beach item."
+      ],
+      "values": [
+        [
+          "a pink conch shell",
+          "a white starfish"
+        ],
+        [
+          "a small red pail",
+          "a blue toy spade"
+        ]
+      ],
+      "refs": [
+        "b7179ac8e915fa7311b9c05d.png",
+        "98116f017670e798cff3248b.png"
+      ],
+      "opts": [
+        "e20b721edaa49b595d333085.png",
+        "db1610510686a0f7da9c65f5.png"
+      ],
+      "gold": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "pred": {
+        "sum": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "learned": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "visual": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "lincir": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "axis": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "static": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "clip4cir": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "magiclens": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "scene": "suitcase",
+      "zh": [
+        "行李箱",
+        "箱体颜色",
+        "表面纹理"
+      ],
+      "texts": [
+        "Keep the suitcase color the same and change the case surface.",
+        "Keep the case surface the same and change the suitcase color."
+      ],
+      "values": [
+        [
+          "a lime green suitcase",
+          "a purple suitcase"
+        ],
+        [
+          "bold deep vertical ridges",
+          "a completely smooth flat shell"
+        ]
+      ],
+      "refs": [
+        "89f1c9b1b98a271d06236d07.png",
+        "862fa1903126969d8408d219.png"
+      ],
+      "opts": [
+        "05956bce79010c55ce7af702.png",
+        "aeb6d164c203e3326fae9fda.png"
+      ],
+      "gold": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "pred": {
+        "sum": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "learned": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "visual": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "lincir": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "axis": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "static": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "clip4cir": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "magiclens": [
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "scene": "suitcase",
+      "zh": [
+        "行李箱",
+        "箱体颜色",
+        "表面纹理"
+      ],
+      "texts": [
+        "Keep the suitcase color the same and change the case surface.",
+        "Keep the case surface the same and change the suitcase color."
+      ],
+      "values": [
+        [
+          "a lime green suitcase",
+          "a purple suitcase"
+        ],
+        [
+          "bold deep vertical ridges",
+          "a completely smooth flat shell"
+        ]
+      ],
+      "refs": [
+        "aeb6d164c203e3326fae9fda.png",
+        "05956bce79010c55ce7af702.png"
+      ],
+      "opts": [
+        "89f1c9b1b98a271d06236d07.png",
+        "862fa1903126969d8408d219.png"
+      ],
+      "gold": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "pred": {
+        "sum": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "learned": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "visual": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "lincir": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "axis": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "static": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "clip4cir": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "magiclens": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "sum": {
+      "correct": 77,
+      "passed": 0,
+      "hist": [
+        0,
+        3,
+        37,
+        0,
+        0
+      ],
+      "both": 0
+    },
+    "learned": {
+      "correct": 87,
+      "passed": 4,
+      "hist": [
+        0,
+        5,
+        27,
+        4,
+        4
+      ],
+      "both": 2
+    },
+    "visual": {
+      "correct": 0,
+      "passed": 0,
+      "hist": [
+        40,
+        0,
+        0,
+        0,
+        0
+      ],
+      "both": 0
+    },
+    "lincir": {
+      "correct": 85,
+      "passed": 0,
+      "hist": [
+        0,
+        2,
+        31,
+        7,
+        0
+      ],
+      "both": 0
+    },
+    "axis": {
+      "correct": 160,
+      "passed": 40,
+      "hist": [
+        0,
+        0,
+        0,
+        0,
+        40
+      ],
+      "both": 20
+    },
+    "static": {
+      "correct": 80,
+      "passed": 0,
+      "hist": [
+        0,
+        0,
+        40,
+        0,
+        0
+      ],
+      "both": 0
+    },
+    "clip4cir": {
+      "correct": 87,
+      "passed": 0,
+      "hist": [
+        0,
+        1,
+        31,
+        8,
+        0
+      ],
+      "both": 0
+    },
+    "magiclens": {
+      "correct": 80,
+      "passed": 0,
+      "hist": [
+        0,
+        4,
+        32,
+        4,
+        0
+      ],
+      "both": 0
+    }
+  },
+  "signature": "db9b2ccbb46639336e19f0d87320da5162b7cdb51128badab6119b1b6c900230",
+  "hashes": {
+    "003531d06f53f14a31c93e54.png": "ef43ae96102204534012b272a0e59e2004524fccbd96b7aa122fe000b7ab1c29",
+    "020b9012f5793428bb3466ba.png": "efd3a2362f7798bbb3525e50ee59b0695c5c7406cba18ef9fa0028d102a61d68",
+    "05956bce79010c55ce7af702.png": "04dec35e06bd621b2f542351eab207943c757333d7a6dcd641b2d18e840348ce",
+    "05b0a4d86ae6aab1e6f971b0.png": "be0a6810588ae855b1b10daf20b9825daa0e5b0ad45153fdf574c7781e10961a",
+    "13c4cc24b5091fd10f7e1b90.png": "d7f7621d25aee7c096a743a075d7a7a323d340f1e04b227a39e7e37cf518e892",
+    "17c1762d835d4357e8741c4c.png": "efb49a51dc895149ca019c8df5fceaefa7d5f914af6962ef75094e5c305b9a46",
+    "17f27691e8bc55b04fb7af31.png": "f57c4814599c2d63a31ad44f4ea52a677bcdb4a97d78a2c105ec2343bac88318",
+    "1c5877f99471069814e1e589.png": "f2067ab6e9e6b5b983df0a13d542707a2314195e08130a08a1260b002742bc14",
+    "21b2d09097a7cc0a08dd1e21.png": "b926b9018cac1c1aa9e64e5ea7f8e0585723ccad965b0b65a9b5b1fb45af78a2",
+    "2748ffcb16b47f75a8696cb2.png": "690bbecb632daee1ced66b8e1bf9c75fa5e6888ab33ef87bbcf871dac1dcfe2a",
+    "275caa933c3a64b3eb0fccfc.png": "bf06437550a7a26cca2d770dda3a398ef0f0f9dc475f798a234e7b9ec847297e",
+    "2b542677ffbabb7029849697.png": "1c91f40025ee336f1419da5f18e6b39392e0d50f29d7317b7e97fcdc7e02855a",
+    "2c80eeb6445f25de00c58fe4.png": "881603560629bc027919753b3eb1981f29cfe24de8c0376567b30941fce6323e",
+    "2e8baf1e4bb338997357b4cb.png": "cc0bafdce7f7b81f7c53fcebd48db246182d39d4b0084a1f11a8c75eb39f1f68",
+    "31c0e4d35752ccc34463f1ab.png": "6cdd43d7e2d7d5b9396950cd8ea7652a8925a303bdf0e85c74ad4c7524105a59",
+    "341b84f13f5e6afb281932eb.png": "cb3c891da7ef61e8798ae7482e75adc8d4364aa7a3c023e95836fa692b8c18e3",
+    "48ba294c0a12a5ab36052e66.png": "d6e261100e7b050cf2cd5f977cacbc8f0d280bda0afed3bb3d6990f47686b5b0",
+    "4ea4cab1acaea189186ee9fb.png": "a1b126b2c3e0e3fa6902d6512f0259e53c030b045c8409714a29c1e0cc74bea0",
+    "537924789d4e19981dd1f951.png": "1f396ac26888000d162487de9ade0d05fdbead9c1c46c92638fb041643b2381a",
+    "5e2d47c15321f86ab49b4697.png": "714f3e0931d108d1e850564faa73e252ff24ffd570fba1ef7f2226bfa18390ae",
+    "629a7dd099528c1616c11769.png": "c647c3997c442217d853f60a861de2ddc68c5dc5d4d7fbcd20213664fe112d58",
+    "62d8b6f38e87e255a44e157d.png": "76e2269d50df8c93e27b9c5297ba03107edf33fd420413850804897c97da6672",
+    "667cd0e2dc26068fd1212e4e.png": "1de181009f4bea5a4d91998c17b908ba0d27214069a86e7ebc073cae622faa09",
+    "67567b8887c650ac5e5b29d8.png": "d0c4b052c20e2ab830326333ae308bf754324b628515ad6e20a902445df07c8e",
+    "677f0991ff4d350a8fb22a4b.png": "9c8ecc246125b7459bbdc8eba5727bd7e094ba2691741f13311a40d1694933fe",
+    "6a5d2e2df10aa13de1eb1413.png": "687a21a124624213a1a4d04d4232de247db23df4eea7af0644d672af81e31c5f",
+    "72e42cd2d1bd59c9edfd1dc7.png": "ede7be5c9fbbe8d3e875490a77f2a6f56ed9c143ace719e4d25b319b09b3cee3",
+    "76020903162e68a81aa97733.png": "38df6afdb3bbfac3df4c25e4d604e75fc05f11504e57f0cdfd86fa0c17e645ca",
+    "768aa1dafd9cf20bf4f22ba5.png": "1774e991393a0ba2fca1fc19c4b00e6aba2166b729f5b77092d9ebcfe15f10d9",
+    "78a7e486b78bcae03a1e795d.png": "2f2c5372a67af9fd69d74ba974cf9d0007d79389604223f76959602bd993d3c3",
+    "79a2d33a2ca1ca8cd9c71f9b.png": "5dcaa30bc74795940c893663a2e9b0f6a39e4a853cee344c3b8382b5a7e23bb8",
+    "7a2667403981a3b521e0c459.png": "f3c1e17047e24a6838f7969bc10fd370420a9545a895f5235fb16d4ed3c0e8e6",
+    "7cc5436fd258baed9d2f1b3f.png": "0bdb738cca7d9d4b0e3ff3a7a6a7aa3cdc498130746d1636150f7b9831c305e5",
+    "7f749635486013174422fa54.png": "bf77df5d8bb07004ccdca08714365fda564bf6dde700457945aab9877d7f0033",
+    "809f35d5a1d09aaefa45acf8.png": "36f034b82898218917b4130a221e288cdc38d9e0c5171ce2dd4eb2fed9625770",
+    "81e094c7589d737e83b727b1.png": "ff4f1c7b43d7fd059ba6ac479b2bfdb9b65273eaa90715256ab1e161b824962a",
+    "862fa1903126969d8408d219.png": "8dcc3cf62ea02bdf20b4d52dbf74593935ddebc91ce53863f6edb2e22f18f088",
+    "88fc6e1ea3a6c47d743a6d32.png": "47ee4136a4bce204d1a740b5f5fdff82be5ded162ed7a963de2b57c9b151f3ea",
+    "8921b4c93dd4f03e5120974d.png": "1fa4b6cee18826abb3b63d43757ac2cbea2073d24851a5dd55a55d9ba49a2cb7",
+    "89f1c9b1b98a271d06236d07.png": "7c4068e3f9e4ee612a5b0bb8f04ce6ded6211f2f4ae113a03cdfc3f3c88f8ae7",
+    "8e9726de405f82dd9bfd5b80.png": "84cc3f02b1464c2de925bf3ae1003464ec6340a58c910ab31703830219b6786a",
+    "933b1f2f5273627e8fbb2f8a.png": "faf4b8947b7ec1616b9af9e5d9ca6ef1d681830ff5767a3bc391034f25ca933e",
+    "9353147a1fc72a9c054467e7.png": "1eeb71c8071e8562d01b3c118120eda890a3df7890c1e3b59486e14d0b36cc71",
+    "94db66db00dfa31fafe4cf77.png": "79a51c4e50da5eb727975ce367dafc8c0623018f2cda5c1a42ca95d1d695667d",
+    "96b2778dd2a3c256eb0d5fb2.png": "1928a50e0a6cd040d853dfcd1671190a49932cea4ab8c429e495ca215243e5e4",
+    "98116f017670e798cff3248b.png": "2c706ba24ec89e11f006781c0d1282d954a6fc0c420d8f5efabf4696458e423d",
+    "98594b42ff6b930c9ebfcb9e.png": "57d1479de440f18be254e55ecb1b912d2a9b1cdfd4fadc1a479c301737194bdc",
+    "9bb066d27984df6a992f90be.png": "b7a8c9ee6d6db31a18559b2cb35a048811e0b3ab753cb4a913be0d3aa78120a5",
+    "9cfbd017a7cf17b9a105f03f.png": "69936ecf9cb81225868b86d392ebb3dfca5568c79993ecfe4c40dc093454aea0",
+    "a25650c95112aac270870453.png": "918292dccc94a20411eed2679fbb7bb322f09a6d93cbc806c96cbe4c385a921e",
+    "a69a44dfae0f9f25705b7171.png": "b83675cab87ab7486d6ae8186351e7e8312c6af48e7b4f47b0851f28a61f02ca",
+    "a9551904144f431bad0487f4.png": "e8cf7ccdc34e5389a37cf64959bc4f8566e7c6d230f02e8990600eb1e8452cf9",
+    "aacd55727b69b4dc8b799979.png": "7517ea9b43207f4b1e35206525677a97837285ae750bf0e63004e06c58b654a0",
+    "ab6b88d157a348b1948dd6b8.png": "e590662ea3e0622b168fae3e608737e46ce5cff40cfc989072fac41c866740a4",
+    "ac0efe366d290aa68cfdb82e.png": "5bd96b10ed357d69444fdee3f31b3b958e378e3dcebdee0bc85e852b6083aa51",
+    "ac11b84d210d49ff65e6616c.png": "d1a3c1559c01a6016169e1917ce842c94b3d129e188da657268449a63d5d3370",
+    "aeb6d164c203e3326fae9fda.png": "118d556d11901b6642d0f83f8921f19ced415a3459b55e86e8bdfc1dfd71c402",
+    "af483a6aa34d08ec8f50daa7.png": "12e6231b2946feaf0fe8d7954af97d2e0bf4e016304956cbc39d407506d504f6",
+    "affecd8d31bea39b6dfd9806.png": "5bb214fb5a3fb528b209d1a40f9eaab14242a24ec246f9c18506ae10f2e669a9",
+    "b636b744b11bd0f5f956d67b.png": "1b5d50415450f21baeabaa50e6ca7c076525ea42ddf1189877251f38c2aa0785",
+    "b7179ac8e915fa7311b9c05d.png": "90152a3b0e131cd6702046f11a8e2a5543ed6b4c062e25934ad84b8726ef6445",
+    "bf24cb8e6de8048565d5799b.png": "81b064d22a923d2ce08dcc5e14a1a3365fc6b870da5a48b6b297558aec29fd11",
+    "c06ddecec9b1e0cd7725bb7b.png": "ad7c7023e1c10288b1e202bd79fd7404614495bd363abe188c1223107be595d9",
+    "c2e4bca93d05d7978c64eb9a.png": "1f8024361a328f371894819bf091837eeb4595c90c4b3b1b2062743bc1d5c4b3",
+    "c7f8b93b9647417fd7e9aece.png": "bf615a190ed1a31301b83a85a81c1ad8d7bfd83f339096f23088d13998f06d42",
+    "c9cd26426ccbafd47a4a9062.png": "59d81c6699494d861d9f68b35ab6a0ab64904409f347f6f2e8f27bc71c4f3cdd",
+    "db1610510686a0f7da9c65f5.png": "9183caefe021841a1290e3a892190d30f3f1950cf45d1ac6887a0d8e52688359",
+    "dcd083d9e9d5740262edfb85.png": "f439c40dbdfea2b0e2746e66d98713b7933d9a3005f46f18ab0069acbd0fcd55",
+    "e08990e2cd16ca152646d926.png": "20296d0c67c55d30e51c196dc00ac050db9c9dddde89f0d2845af6d14f86b2f1",
+    "e20b721edaa49b595d333085.png": "9586b2b241a3a7ae3ec1f1e1205370d416a7572cc7f435ac352ab04b70a93f4f",
+    "e5e30d7302bf99a75efb8408.png": "ca9e07525e1470d97deca61ea4f001f9ebde75f2b116d75c84a24831f9cc1aa1",
+    "ebeddab4d2a2c13b8e647c83.png": "08cb8ecab0c5ab66d01861ea294f5f847faf4c53826eaa09fb89edb7b038ee9a",
+    "f568ceb6b4062282b8363885.png": "768aaf69587da29b50cd5640147c63f1e6a0bb93367b49c9d55f62b4464ba41e",
+    "f5bf28ad1d13a41a6d1860cb.png": "956e322d93c292a5627cd5c18cd9d638647de845db4a6470b9a911f0acc85717",
+    "f5c6afab03a4992d422f5847.png": "fbf437210997cdc144d296bb9d95382dd6d482361b470da656cdda3dbaaea1a0",
+    "f5ed8a8655ba4cae423ec06a.png": "e7cc3227957113105753234b144d7ad61f1ef94cd55804552c51b4cbe38d7438",
+    "f73315705810a903ef4dd9e7.png": "38044fc75d478352ae2f0616d87e86cfa923fe586e6cf0d6d66284bafc1e1fa6",
+    "f74cb01209db12a1736d5b79.png": "9cd5e5a77ffaa59396ea0448d542a478d62d1f48532a2eeae3eb8c94c3a9070f",
+    "f984e28e732aab2e603f4c67.png": "6a05629cc39b04eceb9c69243180b9f498ab8f6757fda90d59b4fcebb7854f86",
+    "fd67d39a479f64c5cfd64260.png": "ca4896159243f8cd400b17644a88e4b3e0cf89cb9e28496828fa64df8055396d"
+  }
+}

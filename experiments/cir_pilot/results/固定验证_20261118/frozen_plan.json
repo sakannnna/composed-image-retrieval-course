@@ -1,0 +1,50 @@
+{
+  "frozen_at_utc": "2026-11-17T20:11:52.117241+00:00",
+  "purpose": "Apply selected development configurations without tuning to MA-CIR heldout and existing CIRCO public validation.",
+  "datasets": {
+    "macir-heldout": {
+      "queries": 1621,
+      "gallery": 2298,
+      "reference_filtering": "remove reference, as existing MA-CIR protocol",
+      "split_sha256": "98abbcbc34070e00fdbe0b03bb41297b057d52a3fbad132812a0ad4d85c30f64",
+      "main_metric": "R@1",
+      "secondary_metrics": [
+        "R@5",
+        "R@10",
+        "gained and lost top1 queries"
+      ]
+    },
+    "circo-val": {
+      "queries": 220,
+      "gallery": 123403,
+      "reference_filtering": "none, matching existing official CIRCO/LinCIR evaluation",
+      "main_metric": "mAP@10",
+      "secondary_metrics": [
+        "mAP@5",
+        "mAP@25",
+        "mAP@50",
+        "any annotated positive at top1"
+      ],
+      "caution": "Previously inspected public validation; transfer check, not new blind test."
+    }
+  },
+  "methods": [
+    "unchanged LinCIR baseline",
+    "direct prompt: pure conditional Yes/No ordering",
+    "direct prompt: gap0.5 whole-query fallback",
+    "direct-edit prompt: pure conditional Yes/No ordering"
+  ],
+  "top_k": 10,
+  "gap_threshold": 0.5,
+  "threshold_units": "winner minus original-top1 difference in raw Yes-minus-No logits; accept at least threshold with 1e-6 tolerance",
+  "fallback": "retain entire original ranking when gate rejects or any inference record invalid",
+  "unchanged": "Qwen3-VL-2B-Instruct local weights; exact existing direct and direct-edit prompts; BF16 SDPA; processor size longest_edge 200704 shortest_edge 4096; deterministic batch1; no target injection; no prompt or threshold adaptation to these results",
+  "inference_inputs": "reference image, original user modification, candidate image only; no target labels or condition metadata",
+  "inference_modes": [
+    "direct",
+    "direct-edit"
+  ],
+  "comparison": "direct-edit pure only; do not search new thresholds, rank priors, or prompt variants on heldout",
+  "sequence": "Validate both datasets first, then research related work/data using observed outcomes.",
+  "status": "plan frozen before new validation inference; results can be resumed from exact caches"
+}

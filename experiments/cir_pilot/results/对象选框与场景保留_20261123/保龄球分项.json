@@ -1,0 +1,37 @@
+{
+  "qid": 17,
+  "candidates": {
+    "target": {
+      "choice": 9,
+      "normalized_box": [
+        0.5,
+        0.5,
+        1.0,
+        1.0
+      ],
+      "disappearance_times10": 0.11548995971679688,
+      "appearance_times10": 0.18788665533065796,
+      "mean_local": 0.15168827027082443,
+      "outside_cosine": 0.9142138957977295
+    },
+    "distractor": {
+      "choice": 5,
+      "normalized_box": [
+        0.25,
+        0.25,
+        0.75,
+        0.75
+      ],
+      "disappearance_times10": 0.4929928481578827,
+      "appearance_times10": 1.2447158992290497,
+      "mean_local": 0.8688544854521751,
+      "outside_cosine": 0.752819836139679
+    }
+  },
+  "target_minus_distractor": {
+    "pixel": -1.054317370944894,
+    "noun": -0.9902483616065472,
+    "outside": -0.6674602422904461,
+    "full_context": -0.5994770918082684
+  }
+}

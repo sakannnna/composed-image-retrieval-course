@@ -1,0 +1,4802 @@
+[
+  {
+    "qid": "picnic-0-scope0-0",
+    "split": "train",
+    "reference": "aacd55727b69b4dc8b799979.png",
+    "instruction": "Show a cobalt blue seat. Keep the stool legs as in the reference.",
+    "candidates": [
+      "79a2d33a2ca1ca8cd9c71f9b.png",
+      "9bb066d27984df6a992f90be.png"
+    ]
+  },
+  {
+    "qid": "picnic-0-scope0-1",
+    "split": "train",
+    "reference": "aacd55727b69b4dc8b799979.png",
+    "instruction": "Show a cobalt blue seat. Also show black metal legs.",
+    "candidates": [
+      "79a2d33a2ca1ca8cd9c71f9b.png",
+      "9bb066d27984df6a992f90be.png"
+    ]
+  },
+  {
+    "qid": "picnic-0-scope1-0",
+    "split": "train",
+    "reference": "aacd55727b69b4dc8b799979.png",
+    "instruction": "Show black metal legs. Keep the stool seat color as in the reference.",
+    "candidates": [
+      "c06ddecec9b1e0cd7725bb7b.png",
+      "9bb066d27984df6a992f90be.png"
+    ]
+  },
+  {
+    "qid": "picnic-0-scope1-1",
+    "split": "train",
+    "reference": "aacd55727b69b4dc8b799979.png",
+    "instruction": "Show black metal legs. Also show a cobalt blue seat.",
+    "candidates": [
+      "c06ddecec9b1e0cd7725bb7b.png",
+      "9bb066d27984df6a992f90be.png"
+    ]
+  },
+  {
+    "qid": "picnic-0-which-0",
+    "split": "train",
+    "reference": "aacd55727b69b4dc8b799979.png",
+    "instruction": "Show a cobalt blue seat. Keep the stool legs as in the reference.",
+    "candidates": [
+      "79a2d33a2ca1ca8cd9c71f9b.png",
+      "c06ddecec9b1e0cd7725bb7b.png"
+    ]
+  },
+  {
+    "qid": "picnic-0-which-1",
+    "split": "train",
+    "reference": "aacd55727b69b4dc8b799979.png",
+    "instruction": "Show black metal legs. Keep the stool seat color as in the reference.",
+    "candidates": [
+      "79a2d33a2ca1ca8cd9c71f9b.png",
+      "c06ddecec9b1e0cd7725bb7b.png"
+    ]
+  },
+  {
+    "qid": "picnic-1-scope0-0",
+    "split": "train",
+    "reference": "c06ddecec9b1e0cd7725bb7b.png",
+    "instruction": "Show a cobalt blue seat. Keep the stool legs as in the reference.",
+    "candidates": [
+      "79a2d33a2ca1ca8cd9c71f9b.png",
+      "9bb066d27984df6a992f90be.png"
+    ]
+  },
+  {
+    "qid": "picnic-1-scope0-1",
+    "split": "train",
+    "reference": "c06ddecec9b1e0cd7725bb7b.png",
+    "instruction": "Show a cobalt blue seat. Also show natural wood legs.",
+    "candidates": [
+      "79a2d33a2ca1ca8cd9c71f9b.png",
+      "9bb066d27984df6a992f90be.png"
+    ]
+  },
+  {
+    "qid": "picnic-1-scope1-0",
+    "split": "train",
+    "reference": "c06ddecec9b1e0cd7725bb7b.png",
+    "instruction": "Show natural wood legs. Keep the stool seat color as in the reference.",
+    "candidates": [
+      "aacd55727b69b4dc8b799979.png",
+      "79a2d33a2ca1ca8cd9c71f9b.png"
+    ]
+  },
+  {
+    "qid": "picnic-1-scope1-1",
+    "split": "train",
+    "reference": "c06ddecec9b1e0cd7725bb7b.png",
+    "instruction": "Show natural wood legs. Also show a cobalt blue seat.",
+    "candidates": [
+      "aacd55727b69b4dc8b799979.png",
+      "79a2d33a2ca1ca8cd9c71f9b.png"
+    ]
+  },
+  {
+    "qid": "picnic-1-which-0",
+    "split": "train",
+    "reference": "c06ddecec9b1e0cd7725bb7b.png",
+    "instruction": "Show a cobalt blue seat. Keep the stool legs as in the reference.",
+    "candidates": [
+      "aacd55727b69b4dc8b799979.png",
+      "9bb066d27984df6a992f90be.png"
+    ]
+  },
+  {
+    "qid": "picnic-1-which-1",
+    "split": "train",
+    "reference": "c06ddecec9b1e0cd7725bb7b.png",
+    "instruction": "Show natural wood legs. Keep the stool seat color as in the reference.",
+    "candidates": [
+      "aacd55727b69b4dc8b799979.png",
+      "9bb066d27984df6a992f90be.png"
+    ]
+  },
+  {
+    "qid": "picnic-2-scope0-0",
+    "split": "train",
+    "reference": "79a2d33a2ca1ca8cd9c71f9b.png",
+    "instruction": "Show a crimson red seat. Keep the stool legs as in the reference.",
+    "candidates": [
+      "aacd55727b69b4dc8b799979.png",
+      "c06ddecec9b1e0cd7725bb7b.png"
+    ]
+  },
+  {
+    "qid": "picnic-2-scope0-1",
+    "split": "train",
+    "reference": "79a2d33a2ca1ca8cd9c71f9b.png",
+    "instruction": "Show a crimson red seat. Also show black metal legs.",
+    "candidates": [
+      "aacd55727b69b4dc8b799979.png",
+      "c06ddecec9b1e0cd7725bb7b.png"
+    ]
+  },
+  {
+    "qid": "picnic-2-scope1-0",
+    "split": "train",
+    "reference": "79a2d33a2ca1ca8cd9c71f9b.png",
+    "instruction": "Show black metal legs. Keep the stool seat color as in the reference.",
+    "candidates": [
+      "9bb066d27984df6a992f90be.png",
+      "c06ddecec9b1e0cd7725bb7b.png"
+    ]
+  },
+  {
+    "qid": "picnic-2-scope1-1",
+    "split": "train",
+    "reference": "79a2d33a2ca1ca8cd9c71f9b.png",
+    "instruction": "Show black metal legs. Also show a crimson red seat.",
+    "candidates": [
+      "9bb066d27984df6a992f90be.png",
+      "c06ddecec9b1e0cd7725bb7b.png"
+    ]
+  },
+  {
+    "qid": "picnic-2-which-0",
+    "split": "train",
+    "reference": "79a2d33a2ca1ca8cd9c71f9b.png",
+    "instruction": "Show a crimson red seat. Keep the stool legs as in the reference.",
+    "candidates": [
+      "aacd55727b69b4dc8b799979.png",
+      "9bb066d27984df6a992f90be.png"
+    ]
+  },
+  {
+    "qid": "picnic-2-which-1",
+    "split": "train",
+    "reference": "79a2d33a2ca1ca8cd9c71f9b.png",
+    "instruction": "Show black metal legs. Keep the stool seat color as in the reference.",
+    "candidates": [
+      "aacd55727b69b4dc8b799979.png",
+      "9bb066d27984df6a992f90be.png"
+    ]
+  },
+  {
+    "qid": "picnic-3-scope0-0",
+    "split": "train",
+    "reference": "9bb066d27984df6a992f90be.png",
+    "instruction": "Show a crimson red seat. Keep the stool legs as in the reference.",
+    "candidates": [
+      "c06ddecec9b1e0cd7725bb7b.png",
+      "aacd55727b69b4dc8b799979.png"
+    ]
+  },
+  {
+    "qid": "picnic-3-scope0-1",
+    "split": "train",
+    "reference": "9bb066d27984df6a992f90be.png",
+    "instruction": "Show a crimson red seat. Also show natural wood legs.",
+    "candidates": [
+      "c06ddecec9b1e0cd7725bb7b.png",
+      "aacd55727b69b4dc8b799979.png"
+    ]
+  },
+  {
+    "qid": "picnic-3-scope1-0",
+    "split": "train",
+    "reference": "9bb066d27984df6a992f90be.png",
+    "instruction": "Show natural wood legs. Keep the stool seat color as in the reference.",
+    "candidates": [
+      "aacd55727b69b4dc8b799979.png",
+      "79a2d33a2ca1ca8cd9c71f9b.png"
+    ]
+  },
+  {
+    "qid": "picnic-3-scope1-1",
+    "split": "train",
+    "reference": "9bb066d27984df6a992f90be.png",
+    "instruction": "Show natural wood legs. Also show a crimson red seat.",
+    "candidates": [
+      "aacd55727b69b4dc8b799979.png",
+      "79a2d33a2ca1ca8cd9c71f9b.png"
+    ]
+  },
+  {
+    "qid": "picnic-3-which-0",
+    "split": "train",
+    "reference": "9bb066d27984df6a992f90be.png",
+    "instruction": "Show a crimson red seat. Keep the stool legs as in the reference.",
+    "candidates": [
+      "c06ddecec9b1e0cd7725bb7b.png",
+      "79a2d33a2ca1ca8cd9c71f9b.png"
+    ]
+  },
+  {
+    "qid": "picnic-3-which-1",
+    "split": "train",
+    "reference": "9bb066d27984df6a992f90be.png",
+    "instruction": "Show natural wood legs. Keep the stool seat color as in the reference.",
+    "candidates": [
+      "c06ddecec9b1e0cd7725bb7b.png",
+      "79a2d33a2ca1ca8cd9c71f9b.png"
+    ]
+  },
+  {
+    "qid": "raincoat-0-scope0-0",
+    "split": "train",
+    "reference": "9cfbd017a7cf17b9a105f03f.png",
+    "instruction": "Show a forest green coat. Keep the coat closure as in the reference.",
+    "candidates": [
+      "5e2d47c15321f86ab49b4697.png",
+      "2c80eeb6445f25de00c58fe4.png"
+    ]
+  },
+  {
+    "qid": "raincoat-0-scope0-1",
+    "split": "train",
+    "reference": "9cfbd017a7cf17b9a105f03f.png",
+    "instruction": "Show a forest green coat. Also show an exposed silver zipper.",
+    "candidates": [
+      "5e2d47c15321f86ab49b4697.png",
+      "2c80eeb6445f25de00c58fe4.png"
+    ]
+  },
+  {
+    "qid": "raincoat-0-scope1-0",
+    "split": "train",
+    "reference": "9cfbd017a7cf17b9a105f03f.png",
+    "instruction": "Show an exposed silver zipper. Keep the coat color as in the reference.",
+    "candidates": [
+      "ab6b88d157a348b1948dd6b8.png",
+      "2c80eeb6445f25de00c58fe4.png"
+    ]
+  },
+  {
+    "qid": "raincoat-0-scope1-1",
+    "split": "train",
+    "reference": "9cfbd017a7cf17b9a105f03f.png",
+    "instruction": "Show an exposed silver zipper. Also show a forest green coat.",
+    "candidates": [
+      "ab6b88d157a348b1948dd6b8.png",
+      "2c80eeb6445f25de00c58fe4.png"
+    ]
+  },
+  {
+    "qid": "raincoat-0-which-0",
+    "split": "train",
+    "reference": "9cfbd017a7cf17b9a105f03f.png",
+    "instruction": "Show a forest green coat. Keep the coat closure as in the reference.",
+    "candidates": [
+      "5e2d47c15321f86ab49b4697.png",
+      "ab6b88d157a348b1948dd6b8.png"
+    ]
+  },
+  {
+    "qid": "raincoat-0-which-1",
+    "split": "train",
+    "reference": "9cfbd017a7cf17b9a105f03f.png",
+    "instruction": "Show an exposed silver zipper. Keep the coat color as in the reference.",
+    "candidates": [
+      "5e2d47c15321f86ab49b4697.png",
+      "ab6b88d157a348b1948dd6b8.png"
+    ]
+  },
+  {
+    "qid": "raincoat-1-scope0-0",
+    "split": "train",
+    "reference": "ab6b88d157a348b1948dd6b8.png",
+    "instruction": "Show a forest green coat. Keep the coat closure as in the reference.",
+    "candidates": [
+      "5e2d47c15321f86ab49b4697.png",
+      "2c80eeb6445f25de00c58fe4.png"
+    ]
+  },
+  {
+    "qid": "raincoat-1-scope0-1",
+    "split": "train",
+    "reference": "ab6b88d157a348b1948dd6b8.png",
+    "instruction": "Show a forest green coat. Also show large black buttons.",
+    "candidates": [
+      "5e2d47c15321f86ab49b4697.png",
+      "2c80eeb6445f25de00c58fe4.png"
+    ]
+  },
+  {
+    "qid": "raincoat-1-scope1-0",
+    "split": "train",
+    "reference": "ab6b88d157a348b1948dd6b8.png",
+    "instruction": "Show large black buttons. Keep the coat color as in the reference.",
+    "candidates": [
+      "9cfbd017a7cf17b9a105f03f.png",
+      "5e2d47c15321f86ab49b4697.png"
+    ]
+  },
+  {
+    "qid": "raincoat-1-scope1-1",
+    "split": "train",
+    "reference": "ab6b88d157a348b1948dd6b8.png",
+    "instruction": "Show large black buttons. Also show a forest green coat.",
+    "candidates": [
+      "9cfbd017a7cf17b9a105f03f.png",
+      "5e2d47c15321f86ab49b4697.png"
+    ]
+  },
+  {
+    "qid": "raincoat-1-which-0",
+    "split": "train",
+    "reference": "ab6b88d157a348b1948dd6b8.png",
+    "instruction": "Show a forest green coat. Keep the coat closure as in the reference.",
+    "candidates": [
+      "2c80eeb6445f25de00c58fe4.png",
+      "9cfbd017a7cf17b9a105f03f.png"
+    ]
+  },
+  {
+    "qid": "raincoat-1-which-1",
+    "split": "train",
+    "reference": "ab6b88d157a348b1948dd6b8.png",
+    "instruction": "Show large black buttons. Keep the coat color as in the reference.",
+    "candidates": [
+      "2c80eeb6445f25de00c58fe4.png",
+      "9cfbd017a7cf17b9a105f03f.png"
+    ]
+  },
+  {
+    "qid": "raincoat-2-scope0-0",
+    "split": "train",
+    "reference": "5e2d47c15321f86ab49b4697.png",
+    "instruction": "Show a yellow coat. Keep the coat closure as in the reference.",
+    "candidates": [
+      "9cfbd017a7cf17b9a105f03f.png",
+      "ab6b88d157a348b1948dd6b8.png"
+    ]
+  },
+  {
+    "qid": "raincoat-2-scope0-1",
+    "split": "train",
+    "reference": "5e2d47c15321f86ab49b4697.png",
+    "instruction": "Show a yellow coat. Also show an exposed silver zipper.",
+    "candidates": [
+      "9cfbd017a7cf17b9a105f03f.png",
+      "ab6b88d157a348b1948dd6b8.png"
+    ]
+  },
+  {
+    "qid": "raincoat-2-scope1-0",
+    "split": "train",
+    "reference": "5e2d47c15321f86ab49b4697.png",
+    "instruction": "Show an exposed silver zipper. Keep the coat color as in the reference.",
+    "candidates": [
+      "ab6b88d157a348b1948dd6b8.png",
+      "2c80eeb6445f25de00c58fe4.png"
+    ]
+  },
+  {
+    "qid": "raincoat-2-scope1-1",
+    "split": "train",
+    "reference": "5e2d47c15321f86ab49b4697.png",
+    "instruction": "Show an exposed silver zipper. Also show a yellow coat.",
+    "candidates": [
+      "ab6b88d157a348b1948dd6b8.png",
+      "2c80eeb6445f25de00c58fe4.png"
+    ]
+  },
+  {
+    "qid": "raincoat-2-which-0",
+    "split": "train",
+    "reference": "5e2d47c15321f86ab49b4697.png",
+    "instruction": "Show a yellow coat. Keep the coat closure as in the reference.",
+    "candidates": [
+      "9cfbd017a7cf17b9a105f03f.png",
+      "2c80eeb6445f25de00c58fe4.png"
+    ]
+  },
+  {
+    "qid": "raincoat-2-which-1",
+    "split": "train",
+    "reference": "5e2d47c15321f86ab49b4697.png",
+    "instruction": "Show an exposed silver zipper. Keep the coat color as in the reference.",
+    "candidates": [
+      "9cfbd017a7cf17b9a105f03f.png",
+      "2c80eeb6445f25de00c58fe4.png"
+    ]
+  },
+  {
+    "qid": "raincoat-3-scope0-0",
+    "split": "train",
+    "reference": "2c80eeb6445f25de00c58fe4.png",
+    "instruction": "Show a yellow coat. Keep the coat closure as in the reference.",
+    "candidates": [
+      "ab6b88d157a348b1948dd6b8.png",
+      "9cfbd017a7cf17b9a105f03f.png"
+    ]
+  },
+  {
+    "qid": "raincoat-3-scope0-1",
+    "split": "train",
+    "reference": "2c80eeb6445f25de00c58fe4.png",
+    "instruction": "Show a yellow coat. Also show large black buttons.",
+    "candidates": [
+      "ab6b88d157a348b1948dd6b8.png",
+      "9cfbd017a7cf17b9a105f03f.png"
+    ]
+  },
+  {
+    "qid": "raincoat-3-scope1-0",
+    "split": "train",
+    "reference": "2c80eeb6445f25de00c58fe4.png",
+    "instruction": "Show large black buttons. Keep the coat color as in the reference.",
+    "candidates": [
+      "5e2d47c15321f86ab49b4697.png",
+      "9cfbd017a7cf17b9a105f03f.png"
+    ]
+  },
+  {
+    "qid": "raincoat-3-scope1-1",
+    "split": "train",
+    "reference": "2c80eeb6445f25de00c58fe4.png",
+    "instruction": "Show large black buttons. Also show a yellow coat.",
+    "candidates": [
+      "5e2d47c15321f86ab49b4697.png",
+      "9cfbd017a7cf17b9a105f03f.png"
+    ]
+  },
+  {
+    "qid": "raincoat-3-which-0",
+    "split": "train",
+    "reference": "2c80eeb6445f25de00c58fe4.png",
+    "instruction": "Show a yellow coat. Keep the coat closure as in the reference.",
+    "candidates": [
+      "ab6b88d157a348b1948dd6b8.png",
+      "5e2d47c15321f86ab49b4697.png"
+    ]
+  },
+  {
+    "qid": "raincoat-3-which-1",
+    "split": "train",
+    "reference": "2c80eeb6445f25de00c58fe4.png",
+    "instruction": "Show large black buttons. Keep the coat color as in the reference.",
+    "candidates": [
+      "ab6b88d157a348b1948dd6b8.png",
+      "5e2d47c15321f86ab49b4697.png"
+    ]
+  },
+  {
+    "qid": "orchard-0-scope0-0",
+    "split": "train",
+    "reference": "81e094c7589d737e83b727b1.png",
+    "instruction": "Show a yellow banana. Keep the container as in the reference.",
+    "candidates": [
+      "17c1762d835d4357e8741c4c.png",
+      "76020903162e68a81aa97733.png"
+    ]
+  },
+  {
+    "qid": "orchard-0-scope0-1",
+    "split": "train",
+    "reference": "81e094c7589d737e83b727b1.png",
+    "instruction": "Show a yellow banana. Also show a blue ceramic bowl.",
+    "candidates": [
+      "17c1762d835d4357e8741c4c.png",
+      "76020903162e68a81aa97733.png"
+    ]
+  },
+  {
+    "qid": "orchard-0-scope1-0",
+    "split": "train",
+    "reference": "81e094c7589d737e83b727b1.png",
+    "instruction": "Show a blue ceramic bowl. Keep the fruit as in the reference.",
+    "candidates": [
+      "17c1762d835d4357e8741c4c.png",
+      "1c5877f99471069814e1e589.png"
+    ]
+  },
+  {
+    "qid": "orchard-0-scope1-1",
+    "split": "train",
+    "reference": "81e094c7589d737e83b727b1.png",
+    "instruction": "Show a blue ceramic bowl. Also show a yellow banana.",
+    "candidates": [
+      "17c1762d835d4357e8741c4c.png",
+      "1c5877f99471069814e1e589.png"
+    ]
+  },
+  {
+    "qid": "orchard-0-which-0",
+    "split": "train",
+    "reference": "81e094c7589d737e83b727b1.png",
+    "instruction": "Show a yellow banana. Keep the container as in the reference.",
+    "candidates": [
+      "76020903162e68a81aa97733.png",
+      "1c5877f99471069814e1e589.png"
+    ]
+  },
+  {
+    "qid": "orchard-0-which-1",
+    "split": "train",
+    "reference": "81e094c7589d737e83b727b1.png",
+    "instruction": "Show a blue ceramic bowl. Keep the fruit as in the reference.",
+    "candidates": [
+      "76020903162e68a81aa97733.png",
+      "1c5877f99471069814e1e589.png"
+    ]
+  },
+  {
+    "qid": "orchard-1-scope0-0",
+    "split": "train",
+    "reference": "1c5877f99471069814e1e589.png",
+    "instruction": "Show a yellow banana. Keep the container as in the reference.",
+    "candidates": [
+      "76020903162e68a81aa97733.png",
+      "17c1762d835d4357e8741c4c.png"
+    ]
+  },
+  {
+    "qid": "orchard-1-scope0-1",
+    "split": "train",
+    "reference": "1c5877f99471069814e1e589.png",
+    "instruction": "Show a yellow banana. Also show a shallow wicker basket.",
+    "candidates": [
+      "76020903162e68a81aa97733.png",
+      "17c1762d835d4357e8741c4c.png"
+    ]
+  },
+  {
+    "qid": "orchard-1-scope1-0",
+    "split": "train",
+    "reference": "1c5877f99471069814e1e589.png",
+    "instruction": "Show a shallow wicker basket. Keep the fruit as in the reference.",
+    "candidates": [
+      "76020903162e68a81aa97733.png",
+      "81e094c7589d737e83b727b1.png"
+    ]
+  },
+  {
+    "qid": "orchard-1-scope1-1",
+    "split": "train",
+    "reference": "1c5877f99471069814e1e589.png",
+    "instruction": "Show a shallow wicker basket. Also show a yellow banana.",
+    "candidates": [
+      "76020903162e68a81aa97733.png",
+      "81e094c7589d737e83b727b1.png"
+    ]
+  },
+  {
+    "qid": "orchard-1-which-0",
+    "split": "train",
+    "reference": "1c5877f99471069814e1e589.png",
+    "instruction": "Show a yellow banana. Keep the container as in the reference.",
+    "candidates": [
+      "81e094c7589d737e83b727b1.png",
+      "17c1762d835d4357e8741c4c.png"
+    ]
+  },
+  {
+    "qid": "orchard-1-which-1",
+    "split": "train",
+    "reference": "1c5877f99471069814e1e589.png",
+    "instruction": "Show a shallow wicker basket. Keep the fruit as in the reference.",
+    "candidates": [
+      "81e094c7589d737e83b727b1.png",
+      "17c1762d835d4357e8741c4c.png"
+    ]
+  },
+  {
+    "qid": "orchard-2-scope0-0",
+    "split": "train",
+    "reference": "76020903162e68a81aa97733.png",
+    "instruction": "Show a red apple. Keep the container as in the reference.",
+    "candidates": [
+      "81e094c7589d737e83b727b1.png",
+      "1c5877f99471069814e1e589.png"
+    ]
+  },
+  {
+    "qid": "orchard-2-scope0-1",
+    "split": "train",
+    "reference": "76020903162e68a81aa97733.png",
+    "instruction": "Show a red apple. Also show a blue ceramic bowl.",
+    "candidates": [
+      "81e094c7589d737e83b727b1.png",
+      "1c5877f99471069814e1e589.png"
+    ]
+  },
+  {
+    "qid": "orchard-2-scope1-0",
+    "split": "train",
+    "reference": "76020903162e68a81aa97733.png",
+    "instruction": "Show a blue ceramic bowl. Keep the fruit as in the reference.",
+    "candidates": [
+      "1c5877f99471069814e1e589.png",
+      "17c1762d835d4357e8741c4c.png"
+    ]
+  },
+  {
+    "qid": "orchard-2-scope1-1",
+    "split": "train",
+    "reference": "76020903162e68a81aa97733.png",
+    "instruction": "Show a blue ceramic bowl. Also show a red apple.",
+    "candidates": [
+      "1c5877f99471069814e1e589.png",
+      "17c1762d835d4357e8741c4c.png"
+    ]
+  },
+  {
+    "qid": "orchard-2-which-0",
+    "split": "train",
+    "reference": "76020903162e68a81aa97733.png",
+    "instruction": "Show a red apple. Keep the container as in the reference.",
+    "candidates": [
+      "17c1762d835d4357e8741c4c.png",
+      "81e094c7589d737e83b727b1.png"
+    ]
+  },
+  {
+    "qid": "orchard-2-which-1",
+    "split": "train",
+    "reference": "76020903162e68a81aa97733.png",
+    "instruction": "Show a blue ceramic bowl. Keep the fruit as in the reference.",
+    "candidates": [
+      "17c1762d835d4357e8741c4c.png",
+      "81e094c7589d737e83b727b1.png"
+    ]
+  },
+  {
+    "qid": "orchard-3-scope0-0",
+    "split": "train",
+    "reference": "17c1762d835d4357e8741c4c.png",
+    "instruction": "Show a red apple. Keep the container as in the reference.",
+    "candidates": [
+      "1c5877f99471069814e1e589.png",
+      "81e094c7589d737e83b727b1.png"
+    ]
+  },
+  {
+    "qid": "orchard-3-scope0-1",
+    "split": "train",
+    "reference": "17c1762d835d4357e8741c4c.png",
+    "instruction": "Show a red apple. Also show a shallow wicker basket.",
+    "candidates": [
+      "1c5877f99471069814e1e589.png",
+      "81e094c7589d737e83b727b1.png"
+    ]
+  },
+  {
+    "qid": "orchard-3-scope1-0",
+    "split": "train",
+    "reference": "17c1762d835d4357e8741c4c.png",
+    "instruction": "Show a shallow wicker basket. Keep the fruit as in the reference.",
+    "candidates": [
+      "81e094c7589d737e83b727b1.png",
+      "76020903162e68a81aa97733.png"
+    ]
+  },
+  {
+    "qid": "orchard-3-scope1-1",
+    "split": "train",
+    "reference": "17c1762d835d4357e8741c4c.png",
+    "instruction": "Show a shallow wicker basket. Also show a red apple.",
+    "candidates": [
+      "81e094c7589d737e83b727b1.png",
+      "76020903162e68a81aa97733.png"
+    ]
+  },
+  {
+    "qid": "orchard-3-which-0",
+    "split": "train",
+    "reference": "17c1762d835d4357e8741c4c.png",
+    "instruction": "Show a red apple. Keep the container as in the reference.",
+    "candidates": [
+      "1c5877f99471069814e1e589.png",
+      "76020903162e68a81aa97733.png"
+    ]
+  },
+  {
+    "qid": "orchard-3-which-1",
+    "split": "train",
+    "reference": "17c1762d835d4357e8741c4c.png",
+    "instruction": "Show a shallow wicker basket. Keep the fruit as in the reference.",
+    "candidates": [
+      "1c5877f99471069814e1e589.png",
+      "76020903162e68a81aa97733.png"
+    ]
+  },
+  {
+    "qid": "teatowel-0-scope0-0",
+    "split": "train",
+    "reference": "4ea4cab1acaea189186ee9fb.png",
+    "instruction": "Show a blue towel. Keep the towel pattern as in the reference.",
+    "candidates": [
+      "7cc5436fd258baed9d2f1b3f.png",
+      "768aa1dafd9cf20bf4f22ba5.png"
+    ]
+  },
+  {
+    "qid": "teatowel-0-scope0-1",
+    "split": "train",
+    "reference": "4ea4cab1acaea189186ee9fb.png",
+    "instruction": "Show a blue towel. Also show thick white horizontal stripes.",
+    "candidates": [
+      "7cc5436fd258baed9d2f1b3f.png",
+      "768aa1dafd9cf20bf4f22ba5.png"
+    ]
+  },
+  {
+    "qid": "teatowel-0-scope1-0",
+    "split": "train",
+    "reference": "4ea4cab1acaea189186ee9fb.png",
+    "instruction": "Show thick white horizontal stripes. Keep the towel color as in the reference.",
+    "candidates": [
+      "c2e4bca93d05d7978c64eb9a.png",
+      "7cc5436fd258baed9d2f1b3f.png"
+    ]
+  },
+  {
+    "qid": "teatowel-0-scope1-1",
+    "split": "train",
+    "reference": "4ea4cab1acaea189186ee9fb.png",
+    "instruction": "Show thick white horizontal stripes. Also show a blue towel.",
+    "candidates": [
+      "c2e4bca93d05d7978c64eb9a.png",
+      "7cc5436fd258baed9d2f1b3f.png"
+    ]
+  },
+  {
+    "qid": "teatowel-0-which-0",
+    "split": "train",
+    "reference": "4ea4cab1acaea189186ee9fb.png",
+    "instruction": "Show a blue towel. Keep the towel pattern as in the reference.",
+    "candidates": [
+      "c2e4bca93d05d7978c64eb9a.png",
+      "768aa1dafd9cf20bf4f22ba5.png"
+    ]
+  },
+  {
+    "qid": "teatowel-0-which-1",
+    "split": "train",
+    "reference": "4ea4cab1acaea189186ee9fb.png",
+    "instruction": "Show thick white horizontal stripes. Keep the towel color as in the reference.",
+    "candidates": [
+      "c2e4bca93d05d7978c64eb9a.png",
+      "768aa1dafd9cf20bf4f22ba5.png"
+    ]
+  },
+  {
+    "qid": "teatowel-1-scope0-0",
+    "split": "train",
+    "reference": "c2e4bca93d05d7978c64eb9a.png",
+    "instruction": "Show a blue towel. Keep the towel pattern as in the reference.",
+    "candidates": [
+      "7cc5436fd258baed9d2f1b3f.png",
+      "768aa1dafd9cf20bf4f22ba5.png"
+    ]
+  },
+  {
+    "qid": "teatowel-1-scope0-1",
+    "split": "train",
+    "reference": "c2e4bca93d05d7978c64eb9a.png",
+    "instruction": "Show a blue towel. Also show large white polka dots.",
+    "candidates": [
+      "7cc5436fd258baed9d2f1b3f.png",
+      "768aa1dafd9cf20bf4f22ba5.png"
+    ]
+  },
+  {
+    "qid": "teatowel-1-scope1-0",
+    "split": "train",
+    "reference": "c2e4bca93d05d7978c64eb9a.png",
+    "instruction": "Show large white polka dots. Keep the towel color as in the reference.",
+    "candidates": [
+      "4ea4cab1acaea189186ee9fb.png",
+      "768aa1dafd9cf20bf4f22ba5.png"
+    ]
+  },
+  {
+    "qid": "teatowel-1-scope1-1",
+    "split": "train",
+    "reference": "c2e4bca93d05d7978c64eb9a.png",
+    "instruction": "Show large white polka dots. Also show a blue towel.",
+    "candidates": [
+      "4ea4cab1acaea189186ee9fb.png",
+      "768aa1dafd9cf20bf4f22ba5.png"
+    ]
+  },
+  {
+    "qid": "teatowel-1-which-0",
+    "split": "train",
+    "reference": "c2e4bca93d05d7978c64eb9a.png",
+    "instruction": "Show a blue towel. Keep the towel pattern as in the reference.",
+    "candidates": [
+      "4ea4cab1acaea189186ee9fb.png",
+      "7cc5436fd258baed9d2f1b3f.png"
+    ]
+  },
+  {
+    "qid": "teatowel-1-which-1",
+    "split": "train",
+    "reference": "c2e4bca93d05d7978c64eb9a.png",
+    "instruction": "Show large white polka dots. Keep the towel color as in the reference.",
+    "candidates": [
+      "4ea4cab1acaea189186ee9fb.png",
+      "7cc5436fd258baed9d2f1b3f.png"
+    ]
+  },
+  {
+    "qid": "teatowel-2-scope0-0",
+    "split": "train",
+    "reference": "768aa1dafd9cf20bf4f22ba5.png",
+    "instruction": "Show a red towel. Keep the towel pattern as in the reference.",
+    "candidates": [
+      "4ea4cab1acaea189186ee9fb.png",
+      "c2e4bca93d05d7978c64eb9a.png"
+    ]
+  },
+  {
+    "qid": "teatowel-2-scope0-1",
+    "split": "train",
+    "reference": "768aa1dafd9cf20bf4f22ba5.png",
+    "instruction": "Show a red towel. Also show thick white horizontal stripes.",
+    "candidates": [
+      "4ea4cab1acaea189186ee9fb.png",
+      "c2e4bca93d05d7978c64eb9a.png"
+    ]
+  },
+  {
+    "qid": "teatowel-2-scope1-0",
+    "split": "train",
+    "reference": "768aa1dafd9cf20bf4f22ba5.png",
+    "instruction": "Show thick white horizontal stripes. Keep the towel color as in the reference.",
+    "candidates": [
+      "7cc5436fd258baed9d2f1b3f.png",
+      "c2e4bca93d05d7978c64eb9a.png"
+    ]
+  },
+  {
+    "qid": "teatowel-2-scope1-1",
+    "split": "train",
+    "reference": "768aa1dafd9cf20bf4f22ba5.png",
+    "instruction": "Show thick white horizontal stripes. Also show a red towel.",
+    "candidates": [
+      "7cc5436fd258baed9d2f1b3f.png",
+      "c2e4bca93d05d7978c64eb9a.png"
+    ]
+  },
+  {
+    "qid": "teatowel-2-which-0",
+    "split": "train",
+    "reference": "768aa1dafd9cf20bf4f22ba5.png",
+    "instruction": "Show a red towel. Keep the towel pattern as in the reference.",
+    "candidates": [
+      "4ea4cab1acaea189186ee9fb.png",
+      "7cc5436fd258baed9d2f1b3f.png"
+    ]
+  },
+  {
+    "qid": "teatowel-2-which-1",
+    "split": "train",
+    "reference": "768aa1dafd9cf20bf4f22ba5.png",
+    "instruction": "Show thick white horizontal stripes. Keep the towel color as in the reference.",
+    "candidates": [
+      "4ea4cab1acaea189186ee9fb.png",
+      "7cc5436fd258baed9d2f1b3f.png"
+    ]
+  },
+  {
+    "qid": "teatowel-3-scope0-0",
+    "split": "train",
+    "reference": "7cc5436fd258baed9d2f1b3f.png",
+    "instruction": "Show a red towel. Keep the towel pattern as in the reference.",
+    "candidates": [
+      "4ea4cab1acaea189186ee9fb.png",
+      "c2e4bca93d05d7978c64eb9a.png"
+    ]
+  },
+  {
+    "qid": "teatowel-3-scope0-1",
+    "split": "train",
+    "reference": "7cc5436fd258baed9d2f1b3f.png",
+    "instruction": "Show a red towel. Also show large white polka dots.",
+    "candidates": [
+      "4ea4cab1acaea189186ee9fb.png",
+      "c2e4bca93d05d7978c64eb9a.png"
+    ]
+  },
+  {
+    "qid": "teatowel-3-scope1-0",
+    "split": "train",
+    "reference": "7cc5436fd258baed9d2f1b3f.png",
+    "instruction": "Show large white polka dots. Keep the towel color as in the reference.",
+    "candidates": [
+      "768aa1dafd9cf20bf4f22ba5.png",
+      "4ea4cab1acaea189186ee9fb.png"
+    ]
+  },
+  {
+    "qid": "teatowel-3-scope1-1",
+    "split": "train",
+    "reference": "7cc5436fd258baed9d2f1b3f.png",
+    "instruction": "Show large white polka dots. Also show a red towel.",
+    "candidates": [
+      "768aa1dafd9cf20bf4f22ba5.png",
+      "4ea4cab1acaea189186ee9fb.png"
+    ]
+  },
+  {
+    "qid": "teatowel-3-which-0",
+    "split": "train",
+    "reference": "7cc5436fd258baed9d2f1b3f.png",
+    "instruction": "Show a red towel. Keep the towel pattern as in the reference.",
+    "candidates": [
+      "768aa1dafd9cf20bf4f22ba5.png",
+      "c2e4bca93d05d7978c64eb9a.png"
+    ]
+  },
+  {
+    "qid": "teatowel-3-which-1",
+    "split": "train",
+    "reference": "7cc5436fd258baed9d2f1b3f.png",
+    "instruction": "Show large white polka dots. Keep the towel color as in the reference.",
+    "candidates": [
+      "768aa1dafd9cf20bf4f22ba5.png",
+      "c2e4bca93d05d7978c64eb9a.png"
+    ]
+  },
+  {
+    "qid": "lantern-0-scope0-0",
+    "split": "train",
+    "reference": "dcd083d9e9d5740262edfb85.png",
+    "instruction": "Show an orange lantern. Keep the lantern handle as in the reference.",
+    "candidates": [
+      "62d8b6f38e87e255a44e157d.png",
+      "f984e28e732aab2e603f4c67.png"
+    ]
+  },
+  {
+    "qid": "lantern-0-scope0-1",
+    "split": "train",
+    "reference": "dcd083d9e9d5740262edfb85.png",
+    "instruction": "Show an orange lantern. Also show no top handle, leaving the top unobstructed.",
+    "candidates": [
+      "62d8b6f38e87e255a44e157d.png",
+      "f984e28e732aab2e603f4c67.png"
+    ]
+  },
+  {
+    "qid": "lantern-0-scope1-0",
+    "split": "train",
+    "reference": "dcd083d9e9d5740262edfb85.png",
+    "instruction": "Show no top handle, leaving the top unobstructed. Keep the lantern body color as in the reference.",
+    "candidates": [
+      "88fc6e1ea3a6c47d743a6d32.png",
+      "f984e28e732aab2e603f4c67.png"
+    ]
+  },
+  {
+    "qid": "lantern-0-scope1-1",
+    "split": "train",
+    "reference": "dcd083d9e9d5740262edfb85.png",
+    "instruction": "Show no top handle, leaving the top unobstructed. Also show an orange lantern.",
+    "candidates": [
+      "88fc6e1ea3a6c47d743a6d32.png",
+      "f984e28e732aab2e603f4c67.png"
+    ]
+  },
+  {
+    "qid": "lantern-0-which-0",
+    "split": "train",
+    "reference": "dcd083d9e9d5740262edfb85.png",
+    "instruction": "Show an orange lantern. Keep the lantern handle as in the reference.",
+    "candidates": [
+      "88fc6e1ea3a6c47d743a6d32.png",
+      "62d8b6f38e87e255a44e157d.png"
+    ]
+  },
+  {
+    "qid": "lantern-0-which-1",
+    "split": "train",
+    "reference": "dcd083d9e9d5740262edfb85.png",
+    "instruction": "Show no top handle, leaving the top unobstructed. Keep the lantern body color as in the reference.",
+    "candidates": [
+      "88fc6e1ea3a6c47d743a6d32.png",
+      "62d8b6f38e87e255a44e157d.png"
+    ]
+  },
+  {
+    "qid": "lantern-1-scope0-0",
+    "split": "train",
+    "reference": "88fc6e1ea3a6c47d743a6d32.png",
+    "instruction": "Show an orange lantern. Keep the lantern handle as in the reference.",
+    "candidates": [
+      "f984e28e732aab2e603f4c67.png",
+      "62d8b6f38e87e255a44e157d.png"
+    ]
+  },
+  {
+    "qid": "lantern-1-scope0-1",
+    "split": "train",
+    "reference": "88fc6e1ea3a6c47d743a6d32.png",
+    "instruction": "Show an orange lantern. Also show a tall arch of dark metal over the top.",
+    "candidates": [
+      "f984e28e732aab2e603f4c67.png",
+      "62d8b6f38e87e255a44e157d.png"
+    ]
+  },
+  {
+    "qid": "lantern-1-scope1-0",
+    "split": "train",
+    "reference": "88fc6e1ea3a6c47d743a6d32.png",
+    "instruction": "Show a tall arch of dark metal over the top. Keep the lantern body color as in the reference.",
+    "candidates": [
+      "dcd083d9e9d5740262edfb85.png",
+      "62d8b6f38e87e255a44e157d.png"
+    ]
+  },
+  {
+    "qid": "lantern-1-scope1-1",
+    "split": "train",
+    "reference": "88fc6e1ea3a6c47d743a6d32.png",
+    "instruction": "Show a tall arch of dark metal over the top. Also show an orange lantern.",
+    "candidates": [
+      "dcd083d9e9d5740262edfb85.png",
+      "62d8b6f38e87e255a44e157d.png"
+    ]
+  },
+  {
+    "qid": "lantern-1-which-0",
+    "split": "train",
+    "reference": "88fc6e1ea3a6c47d743a6d32.png",
+    "instruction": "Show an orange lantern. Keep the lantern handle as in the reference.",
+    "candidates": [
+      "f984e28e732aab2e603f4c67.png",
+      "dcd083d9e9d5740262edfb85.png"
+    ]
+  },
+  {
+    "qid": "lantern-1-which-1",
+    "split": "train",
+    "reference": "88fc6e1ea3a6c47d743a6d32.png",
+    "instruction": "Show a tall arch of dark metal over the top. Keep the lantern body color as in the reference.",
+    "candidates": [
+      "f984e28e732aab2e603f4c67.png",
+      "dcd083d9e9d5740262edfb85.png"
+    ]
+  },
+  {
+    "qid": "lantern-2-scope0-0",
+    "split": "train",
+    "reference": "62d8b6f38e87e255a44e157d.png",
+    "instruction": "Show a green lantern. Keep the lantern handle as in the reference.",
+    "candidates": [
+      "88fc6e1ea3a6c47d743a6d32.png",
+      "dcd083d9e9d5740262edfb85.png"
+    ]
+  },
+  {
+    "qid": "lantern-2-scope0-1",
+    "split": "train",
+    "reference": "62d8b6f38e87e255a44e157d.png",
+    "instruction": "Show a green lantern. Also show no top handle, leaving the top unobstructed.",
+    "candidates": [
+      "88fc6e1ea3a6c47d743a6d32.png",
+      "dcd083d9e9d5740262edfb85.png"
+    ]
+  },
+  {
+    "qid": "lantern-2-scope1-0",
+    "split": "train",
+    "reference": "62d8b6f38e87e255a44e157d.png",
+    "instruction": "Show no top handle, leaving the top unobstructed. Keep the lantern body color as in the reference.",
+    "candidates": [
+      "f984e28e732aab2e603f4c67.png",
+      "88fc6e1ea3a6c47d743a6d32.png"
+    ]
+  },
+  {
+    "qid": "lantern-2-scope1-1",
+    "split": "train",
+    "reference": "62d8b6f38e87e255a44e157d.png",
+    "instruction": "Show no top handle, leaving the top unobstructed. Also show a green lantern.",
+    "candidates": [
+      "f984e28e732aab2e603f4c67.png",
+      "88fc6e1ea3a6c47d743a6d32.png"
+    ]
+  },
+  {
+    "qid": "lantern-2-which-0",
+    "split": "train",
+    "reference": "62d8b6f38e87e255a44e157d.png",
+    "instruction": "Show a green lantern. Keep the lantern handle as in the reference.",
+    "candidates": [
+      "f984e28e732aab2e603f4c67.png",
+      "dcd083d9e9d5740262edfb85.png"
+    ]
+  },
+  {
+    "qid": "lantern-2-which-1",
+    "split": "train",
+    "reference": "62d8b6f38e87e255a44e157d.png",
+    "instruction": "Show no top handle, leaving the top unobstructed. Keep the lantern body color as in the reference.",
+    "candidates": [
+      "f984e28e732aab2e603f4c67.png",
+      "dcd083d9e9d5740262edfb85.png"
+    ]
+  },
+  {
+    "qid": "lantern-3-scope0-0",
+    "split": "train",
+    "reference": "f984e28e732aab2e603f4c67.png",
+    "instruction": "Show a green lantern. Keep the lantern handle as in the reference.",
+    "candidates": [
+      "88fc6e1ea3a6c47d743a6d32.png",
+      "dcd083d9e9d5740262edfb85.png"
+    ]
+  },
+  {
+    "qid": "lantern-3-scope0-1",
+    "split": "train",
+    "reference": "f984e28e732aab2e603f4c67.png",
+    "instruction": "Show a green lantern. Also show a tall arch of dark metal over the top.",
+    "candidates": [
+      "88fc6e1ea3a6c47d743a6d32.png",
+      "dcd083d9e9d5740262edfb85.png"
+    ]
+  },
+  {
+    "qid": "lantern-3-scope1-0",
+    "split": "train",
+    "reference": "f984e28e732aab2e603f4c67.png",
+    "instruction": "Show a tall arch of dark metal over the top. Keep the lantern body color as in the reference.",
+    "candidates": [
+      "dcd083d9e9d5740262edfb85.png",
+      "62d8b6f38e87e255a44e157d.png"
+    ]
+  },
+  {
+    "qid": "lantern-3-scope1-1",
+    "split": "train",
+    "reference": "f984e28e732aab2e603f4c67.png",
+    "instruction": "Show a tall arch of dark metal over the top. Also show a green lantern.",
+    "candidates": [
+      "dcd083d9e9d5740262edfb85.png",
+      "62d8b6f38e87e255a44e157d.png"
+    ]
+  },
+  {
+    "qid": "lantern-3-which-0",
+    "split": "train",
+    "reference": "f984e28e732aab2e603f4c67.png",
+    "instruction": "Show a green lantern. Keep the lantern handle as in the reference.",
+    "candidates": [
+      "62d8b6f38e87e255a44e157d.png",
+      "88fc6e1ea3a6c47d743a6d32.png"
+    ]
+  },
+  {
+    "qid": "lantern-3-which-1",
+    "split": "train",
+    "reference": "f984e28e732aab2e603f4c67.png",
+    "instruction": "Show a tall arch of dark metal over the top. Keep the lantern body color as in the reference.",
+    "candidates": [
+      "62d8b6f38e87e255a44e157d.png",
+      "88fc6e1ea3a6c47d743a6d32.png"
+    ]
+  },
+  {
+    "qid": "skateboard-0-scope0-0",
+    "split": "train",
+    "reference": "af483a6aa34d08ec8f50daa7.png",
+    "instruction": "Show a turquoise deck. Keep the wheel color as in the reference.",
+    "candidates": [
+      "677f0991ff4d350a8fb22a4b.png",
+      "f568ceb6b4062282b8363885.png"
+    ]
+  },
+  {
+    "qid": "skateboard-0-scope0-1",
+    "split": "train",
+    "reference": "af483a6aa34d08ec8f50daa7.png",
+    "instruction": "Show a turquoise deck. Also show white wheels.",
+    "candidates": [
+      "677f0991ff4d350a8fb22a4b.png",
+      "f568ceb6b4062282b8363885.png"
+    ]
+  },
+  {
+    "qid": "skateboard-0-scope1-0",
+    "split": "train",
+    "reference": "af483a6aa34d08ec8f50daa7.png",
+    "instruction": "Show white wheels. Keep the skateboard deck color as in the reference.",
+    "candidates": [
+      "677f0991ff4d350a8fb22a4b.png",
+      "98594b42ff6b930c9ebfcb9e.png"
+    ]
+  },
+  {
+    "qid": "skateboard-0-scope1-1",
+    "split": "train",
+    "reference": "af483a6aa34d08ec8f50daa7.png",
+    "instruction": "Show white wheels. Also show a turquoise deck.",
+    "candidates": [
+      "677f0991ff4d350a8fb22a4b.png",
+      "98594b42ff6b930c9ebfcb9e.png"
+    ]
+  },
+  {
+    "qid": "skateboard-0-which-0",
+    "split": "train",
+    "reference": "af483a6aa34d08ec8f50daa7.png",
+    "instruction": "Show a turquoise deck. Keep the wheel color as in the reference.",
+    "candidates": [
+      "f568ceb6b4062282b8363885.png",
+      "98594b42ff6b930c9ebfcb9e.png"
+    ]
+  },
+  {
+    "qid": "skateboard-0-which-1",
+    "split": "train",
+    "reference": "af483a6aa34d08ec8f50daa7.png",
+    "instruction": "Show white wheels. Keep the skateboard deck color as in the reference.",
+    "candidates": [
+      "f568ceb6b4062282b8363885.png",
+      "98594b42ff6b930c9ebfcb9e.png"
+    ]
+  },
+  {
+    "qid": "skateboard-1-scope0-0",
+    "split": "train",
+    "reference": "98594b42ff6b930c9ebfcb9e.png",
+    "instruction": "Show a turquoise deck. Keep the wheel color as in the reference.",
+    "candidates": [
+      "f568ceb6b4062282b8363885.png",
+      "677f0991ff4d350a8fb22a4b.png"
+    ]
+  },
+  {
+    "qid": "skateboard-1-scope0-1",
+    "split": "train",
+    "reference": "98594b42ff6b930c9ebfcb9e.png",
+    "instruction": "Show a turquoise deck. Also show orange wheels.",
+    "candidates": [
+      "f568ceb6b4062282b8363885.png",
+      "677f0991ff4d350a8fb22a4b.png"
+    ]
+  },
+  {
+    "qid": "skateboard-1-scope1-0",
+    "split": "train",
+    "reference": "98594b42ff6b930c9ebfcb9e.png",
+    "instruction": "Show orange wheels. Keep the skateboard deck color as in the reference.",
+    "candidates": [
+      "f568ceb6b4062282b8363885.png",
+      "af483a6aa34d08ec8f50daa7.png"
+    ]
+  },
+  {
+    "qid": "skateboard-1-scope1-1",
+    "split": "train",
+    "reference": "98594b42ff6b930c9ebfcb9e.png",
+    "instruction": "Show orange wheels. Also show a turquoise deck.",
+    "candidates": [
+      "f568ceb6b4062282b8363885.png",
+      "af483a6aa34d08ec8f50daa7.png"
+    ]
+  },
+  {
+    "qid": "skateboard-1-which-0",
+    "split": "train",
+    "reference": "98594b42ff6b930c9ebfcb9e.png",
+    "instruction": "Show a turquoise deck. Keep the wheel color as in the reference.",
+    "candidates": [
+      "677f0991ff4d350a8fb22a4b.png",
+      "af483a6aa34d08ec8f50daa7.png"
+    ]
+  },
+  {
+    "qid": "skateboard-1-which-1",
+    "split": "train",
+    "reference": "98594b42ff6b930c9ebfcb9e.png",
+    "instruction": "Show orange wheels. Keep the skateboard deck color as in the reference.",
+    "candidates": [
+      "677f0991ff4d350a8fb22a4b.png",
+      "af483a6aa34d08ec8f50daa7.png"
+    ]
+  },
+  {
+    "qid": "skateboard-2-scope0-0",
+    "split": "train",
+    "reference": "f568ceb6b4062282b8363885.png",
+    "instruction": "Show a violet deck. Keep the wheel color as in the reference.",
+    "candidates": [
+      "98594b42ff6b930c9ebfcb9e.png",
+      "af483a6aa34d08ec8f50daa7.png"
+    ]
+  },
+  {
+    "qid": "skateboard-2-scope0-1",
+    "split": "train",
+    "reference": "f568ceb6b4062282b8363885.png",
+    "instruction": "Show a violet deck. Also show white wheels.",
+    "candidates": [
+      "98594b42ff6b930c9ebfcb9e.png",
+      "af483a6aa34d08ec8f50daa7.png"
+    ]
+  },
+  {
+    "qid": "skateboard-2-scope1-0",
+    "split": "train",
+    "reference": "f568ceb6b4062282b8363885.png",
+    "instruction": "Show white wheels. Keep the skateboard deck color as in the reference.",
+    "candidates": [
+      "98594b42ff6b930c9ebfcb9e.png",
+      "677f0991ff4d350a8fb22a4b.png"
+    ]
+  },
+  {
+    "qid": "skateboard-2-scope1-1",
+    "split": "train",
+    "reference": "f568ceb6b4062282b8363885.png",
+    "instruction": "Show white wheels. Also show a violet deck.",
+    "candidates": [
+      "98594b42ff6b930c9ebfcb9e.png",
+      "677f0991ff4d350a8fb22a4b.png"
+    ]
+  },
+  {
+    "qid": "skateboard-2-which-0",
+    "split": "train",
+    "reference": "f568ceb6b4062282b8363885.png",
+    "instruction": "Show a violet deck. Keep the wheel color as in the reference.",
+    "candidates": [
+      "af483a6aa34d08ec8f50daa7.png",
+      "677f0991ff4d350a8fb22a4b.png"
+    ]
+  },
+  {
+    "qid": "skateboard-2-which-1",
+    "split": "train",
+    "reference": "f568ceb6b4062282b8363885.png",
+    "instruction": "Show white wheels. Keep the skateboard deck color as in the reference.",
+    "candidates": [
+      "af483a6aa34d08ec8f50daa7.png",
+      "677f0991ff4d350a8fb22a4b.png"
+    ]
+  },
+  {
+    "qid": "skateboard-3-scope0-0",
+    "split": "train",
+    "reference": "677f0991ff4d350a8fb22a4b.png",
+    "instruction": "Show a violet deck. Keep the wheel color as in the reference.",
+    "candidates": [
+      "98594b42ff6b930c9ebfcb9e.png",
+      "af483a6aa34d08ec8f50daa7.png"
+    ]
+  },
+  {
+    "qid": "skateboard-3-scope0-1",
+    "split": "train",
+    "reference": "677f0991ff4d350a8fb22a4b.png",
+    "instruction": "Show a violet deck. Also show orange wheels.",
+    "candidates": [
+      "98594b42ff6b930c9ebfcb9e.png",
+      "af483a6aa34d08ec8f50daa7.png"
+    ]
+  },
+  {
+    "qid": "skateboard-3-scope1-0",
+    "split": "train",
+    "reference": "677f0991ff4d350a8fb22a4b.png",
+    "instruction": "Show orange wheels. Keep the skateboard deck color as in the reference.",
+    "candidates": [
+      "f568ceb6b4062282b8363885.png",
+      "af483a6aa34d08ec8f50daa7.png"
+    ]
+  },
+  {
+    "qid": "skateboard-3-scope1-1",
+    "split": "train",
+    "reference": "677f0991ff4d350a8fb22a4b.png",
+    "instruction": "Show orange wheels. Also show a violet deck.",
+    "candidates": [
+      "f568ceb6b4062282b8363885.png",
+      "af483a6aa34d08ec8f50daa7.png"
+    ]
+  },
+  {
+    "qid": "skateboard-3-which-0",
+    "split": "train",
+    "reference": "677f0991ff4d350a8fb22a4b.png",
+    "instruction": "Show a violet deck. Keep the wheel color as in the reference.",
+    "candidates": [
+      "98594b42ff6b930c9ebfcb9e.png",
+      "f568ceb6b4062282b8363885.png"
+    ]
+  },
+  {
+    "qid": "skateboard-3-which-1",
+    "split": "train",
+    "reference": "677f0991ff4d350a8fb22a4b.png",
+    "instruction": "Show orange wheels. Keep the skateboard deck color as in the reference.",
+    "candidates": [
+      "98594b42ff6b930c9ebfcb9e.png",
+      "f568ceb6b4062282b8363885.png"
+    ]
+  },
+  {
+    "qid": "deskset-0-scope0-0",
+    "split": "train",
+    "reference": "ac11b84d210d49ff65e6616c.png",
+    "instruction": "Show a bright red stapler. Keep the right desk item as in the reference.",
+    "candidates": [
+      "13c4cc24b5091fd10f7e1b90.png",
+      "9353147a1fc72a9c054467e7.png"
+    ]
+  },
+  {
+    "qid": "deskset-0-scope0-1",
+    "split": "train",
+    "reference": "ac11b84d210d49ff65e6616c.png",
+    "instruction": "Show a bright red stapler. Also show a green houseplant in a pot.",
+    "candidates": [
+      "13c4cc24b5091fd10f7e1b90.png",
+      "9353147a1fc72a9c054467e7.png"
+    ]
+  },
+  {
+    "qid": "deskset-0-scope1-0",
+    "split": "train",
+    "reference": "ac11b84d210d49ff65e6616c.png",
+    "instruction": "Show a green houseplant in a pot. Keep the left desk item as in the reference.",
+    "candidates": [
+      "9353147a1fc72a9c054467e7.png",
+      "c9cd26426ccbafd47a4a9062.png"
+    ]
+  },
+  {
+    "qid": "deskset-0-scope1-1",
+    "split": "train",
+    "reference": "ac11b84d210d49ff65e6616c.png",
+    "instruction": "Show a green houseplant in a pot. Also show a bright red stapler.",
+    "candidates": [
+      "9353147a1fc72a9c054467e7.png",
+      "c9cd26426ccbafd47a4a9062.png"
+    ]
+  },
+  {
+    "qid": "deskset-0-which-0",
+    "split": "train",
+    "reference": "ac11b84d210d49ff65e6616c.png",
+    "instruction": "Show a bright red stapler. Keep the right desk item as in the reference.",
+    "candidates": [
+      "c9cd26426ccbafd47a4a9062.png",
+      "13c4cc24b5091fd10f7e1b90.png"
+    ]
+  },
+  {
+    "qid": "deskset-0-which-1",
+    "split": "train",
+    "reference": "ac11b84d210d49ff65e6616c.png",
+    "instruction": "Show a green houseplant in a pot. Keep the left desk item as in the reference.",
+    "candidates": [
+      "c9cd26426ccbafd47a4a9062.png",
+      "13c4cc24b5091fd10f7e1b90.png"
+    ]
+  },
+  {
+    "qid": "deskset-1-scope0-0",
+    "split": "train",
+    "reference": "c9cd26426ccbafd47a4a9062.png",
+    "instruction": "Show a bright red stapler. Keep the right desk item as in the reference.",
+    "candidates": [
+      "13c4cc24b5091fd10f7e1b90.png",
+      "9353147a1fc72a9c054467e7.png"
+    ]
+  },
+  {
+    "qid": "deskset-1-scope0-1",
+    "split": "train",
+    "reference": "c9cd26426ccbafd47a4a9062.png",
+    "instruction": "Show a bright red stapler. Also show a white coffee mug.",
+    "candidates": [
+      "13c4cc24b5091fd10f7e1b90.png",
+      "9353147a1fc72a9c054467e7.png"
+    ]
+  },
+  {
+    "qid": "deskset-1-scope1-0",
+    "split": "train",
+    "reference": "c9cd26426ccbafd47a4a9062.png",
+    "instruction": "Show a white coffee mug. Keep the left desk item as in the reference.",
+    "candidates": [
+      "ac11b84d210d49ff65e6616c.png",
+      "13c4cc24b5091fd10f7e1b90.png"
+    ]
+  },
+  {
+    "qid": "deskset-1-scope1-1",
+    "split": "train",
+    "reference": "c9cd26426ccbafd47a4a9062.png",
+    "instruction": "Show a white coffee mug. Also show a bright red stapler.",
+    "candidates": [
+      "ac11b84d210d49ff65e6616c.png",
+      "13c4cc24b5091fd10f7e1b90.png"
+    ]
+  },
+  {
+    "qid": "deskset-1-which-0",
+    "split": "train",
+    "reference": "c9cd26426ccbafd47a4a9062.png",
+    "instruction": "Show a bright red stapler. Keep the right desk item as in the reference.",
+    "candidates": [
+      "9353147a1fc72a9c054467e7.png",
+      "ac11b84d210d49ff65e6616c.png"
+    ]
+  },
+  {
+    "qid": "deskset-1-which-1",
+    "split": "train",
+    "reference": "c9cd26426ccbafd47a4a9062.png",
+    "instruction": "Show a white coffee mug. Keep the left desk item as in the reference.",
+    "candidates": [
+      "9353147a1fc72a9c054467e7.png",
+      "ac11b84d210d49ff65e6616c.png"
+    ]
+  },
+  {
+    "qid": "deskset-2-scope0-0",
+    "split": "train",
+    "reference": "13c4cc24b5091fd10f7e1b90.png",
+    "instruction": "Show a chunky yellow tape measure. Keep the right desk item as in the reference.",
+    "candidates": [
+      "c9cd26426ccbafd47a4a9062.png",
+      "ac11b84d210d49ff65e6616c.png"
+    ]
+  },
+  {
+    "qid": "deskset-2-scope0-1",
+    "split": "train",
+    "reference": "13c4cc24b5091fd10f7e1b90.png",
+    "instruction": "Show a chunky yellow tape measure. Also show a green houseplant in a pot.",
+    "candidates": [
+      "c9cd26426ccbafd47a4a9062.png",
+      "ac11b84d210d49ff65e6616c.png"
+    ]
+  },
+  {
+    "qid": "deskset-2-scope1-0",
+    "split": "train",
+    "reference": "13c4cc24b5091fd10f7e1b90.png",
+    "instruction": "Show a green houseplant in a pot. Keep the left desk item as in the reference.",
+    "candidates": [
+      "9353147a1fc72a9c054467e7.png",
+      "c9cd26426ccbafd47a4a9062.png"
+    ]
+  },
+  {
+    "qid": "deskset-2-scope1-1",
+    "split": "train",
+    "reference": "13c4cc24b5091fd10f7e1b90.png",
+    "instruction": "Show a green houseplant in a pot. Also show a chunky yellow tape measure.",
+    "candidates": [
+      "9353147a1fc72a9c054467e7.png",
+      "c9cd26426ccbafd47a4a9062.png"
+    ]
+  },
+  {
+    "qid": "deskset-2-which-0",
+    "split": "train",
+    "reference": "13c4cc24b5091fd10f7e1b90.png",
+    "instruction": "Show a chunky yellow tape measure. Keep the right desk item as in the reference.",
+    "candidates": [
+      "ac11b84d210d49ff65e6616c.png",
+      "9353147a1fc72a9c054467e7.png"
+    ]
+  },
+  {
+    "qid": "deskset-2-which-1",
+    "split": "train",
+    "reference": "13c4cc24b5091fd10f7e1b90.png",
+    "instruction": "Show a green houseplant in a pot. Keep the left desk item as in the reference.",
+    "candidates": [
+      "ac11b84d210d49ff65e6616c.png",
+      "9353147a1fc72a9c054467e7.png"
+    ]
+  },
+  {
+    "qid": "deskset-3-scope0-0",
+    "split": "train",
+    "reference": "9353147a1fc72a9c054467e7.png",
+    "instruction": "Show a chunky yellow tape measure. Keep the right desk item as in the reference.",
+    "candidates": [
+      "ac11b84d210d49ff65e6616c.png",
+      "c9cd26426ccbafd47a4a9062.png"
+    ]
+  },
+  {
+    "qid": "deskset-3-scope0-1",
+    "split": "train",
+    "reference": "9353147a1fc72a9c054467e7.png",
+    "instruction": "Show a chunky yellow tape measure. Also show a white coffee mug.",
+    "candidates": [
+      "ac11b84d210d49ff65e6616c.png",
+      "c9cd26426ccbafd47a4a9062.png"
+    ]
+  },
+  {
+    "qid": "deskset-3-scope1-0",
+    "split": "train",
+    "reference": "9353147a1fc72a9c054467e7.png",
+    "instruction": "Show a white coffee mug. Keep the left desk item as in the reference.",
+    "candidates": [
+      "ac11b84d210d49ff65e6616c.png",
+      "13c4cc24b5091fd10f7e1b90.png"
+    ]
+  },
+  {
+    "qid": "deskset-3-scope1-1",
+    "split": "train",
+    "reference": "9353147a1fc72a9c054467e7.png",
+    "instruction": "Show a white coffee mug. Also show a chunky yellow tape measure.",
+    "candidates": [
+      "ac11b84d210d49ff65e6616c.png",
+      "13c4cc24b5091fd10f7e1b90.png"
+    ]
+  },
+  {
+    "qid": "deskset-3-which-0",
+    "split": "train",
+    "reference": "9353147a1fc72a9c054467e7.png",
+    "instruction": "Show a chunky yellow tape measure. Keep the right desk item as in the reference.",
+    "candidates": [
+      "c9cd26426ccbafd47a4a9062.png",
+      "13c4cc24b5091fd10f7e1b90.png"
+    ]
+  },
+  {
+    "qid": "deskset-3-which-1",
+    "split": "train",
+    "reference": "9353147a1fc72a9c054467e7.png",
+    "instruction": "Show a white coffee mug. Keep the left desk item as in the reference.",
+    "candidates": [
+      "c9cd26426ccbafd47a4a9062.png",
+      "13c4cc24b5091fd10f7e1b90.png"
+    ]
+  },
+  {
+    "qid": "footstool-0-scope0-0",
+    "split": "train",
+    "reference": "bf24cb8e6de8048565d5799b.png",
+    "instruction": "Show deep purple upholstery. Keep the footstool base as in the reference.",
+    "candidates": [
+      "629a7dd099528c1616c11769.png",
+      "7f749635486013174422fa54.png"
+    ]
+  },
+  {
+    "qid": "footstool-0-scope0-1",
+    "split": "train",
+    "reference": "bf24cb8e6de8048565d5799b.png",
+    "instruction": "Show deep purple upholstery. Also show a single silver pedestal.",
+    "candidates": [
+      "629a7dd099528c1616c11769.png",
+      "7f749635486013174422fa54.png"
+    ]
+  },
+  {
+    "qid": "footstool-0-scope1-0",
+    "split": "train",
+    "reference": "bf24cb8e6de8048565d5799b.png",
+    "instruction": "Show a single silver pedestal. Keep the upholstery color as in the reference.",
+    "candidates": [
+      "c7f8b93b9647417fd7e9aece.png",
+      "7f749635486013174422fa54.png"
+    ]
+  },
+  {
+    "qid": "footstool-0-scope1-1",
+    "split": "train",
+    "reference": "bf24cb8e6de8048565d5799b.png",
+    "instruction": "Show a single silver pedestal. Also show deep purple upholstery.",
+    "candidates": [
+      "c7f8b93b9647417fd7e9aece.png",
+      "7f749635486013174422fa54.png"
+    ]
+  },
+  {
+    "qid": "footstool-0-which-0",
+    "split": "train",
+    "reference": "bf24cb8e6de8048565d5799b.png",
+    "instruction": "Show deep purple upholstery. Keep the footstool base as in the reference.",
+    "candidates": [
+      "c7f8b93b9647417fd7e9aece.png",
+      "629a7dd099528c1616c11769.png"
+    ]
+  },
+  {
+    "qid": "footstool-0-which-1",
+    "split": "train",
+    "reference": "bf24cb8e6de8048565d5799b.png",
+    "instruction": "Show a single silver pedestal. Keep the upholstery color as in the reference.",
+    "candidates": [
+      "c7f8b93b9647417fd7e9aece.png",
+      "629a7dd099528c1616c11769.png"
+    ]
+  },
+  {
+    "qid": "footstool-1-scope0-0",
+    "split": "train",
+    "reference": "c7f8b93b9647417fd7e9aece.png",
+    "instruction": "Show deep purple upholstery. Keep the footstool base as in the reference.",
+    "candidates": [
+      "629a7dd099528c1616c11769.png",
+      "7f749635486013174422fa54.png"
+    ]
+  },
+  {
+    "qid": "footstool-1-scope0-1",
+    "split": "train",
+    "reference": "c7f8b93b9647417fd7e9aece.png",
+    "instruction": "Show deep purple upholstery. Also show visible timber legs.",
+    "candidates": [
+      "629a7dd099528c1616c11769.png",
+      "7f749635486013174422fa54.png"
+    ]
+  },
+  {
+    "qid": "footstool-1-scope1-0",
+    "split": "train",
+    "reference": "c7f8b93b9647417fd7e9aece.png",
+    "instruction": "Show visible timber legs. Keep the upholstery color as in the reference.",
+    "candidates": [
+      "bf24cb8e6de8048565d5799b.png",
+      "629a7dd099528c1616c11769.png"
+    ]
+  },
+  {
+    "qid": "footstool-1-scope1-1",
+    "split": "train",
+    "reference": "c7f8b93b9647417fd7e9aece.png",
+    "instruction": "Show visible timber legs. Also show deep purple upholstery.",
+    "candidates": [
+      "bf24cb8e6de8048565d5799b.png",
+      "629a7dd099528c1616c11769.png"
+    ]
+  },
+  {
+    "qid": "footstool-1-which-0",
+    "split": "train",
+    "reference": "c7f8b93b9647417fd7e9aece.png",
+    "instruction": "Show deep purple upholstery. Keep the footstool base as in the reference.",
+    "candidates": [
+      "7f749635486013174422fa54.png",
+      "bf24cb8e6de8048565d5799b.png"
+    ]
+  },
+  {
+    "qid": "footstool-1-which-1",
+    "split": "train",
+    "reference": "c7f8b93b9647417fd7e9aece.png",
+    "instruction": "Show visible timber legs. Keep the upholstery color as in the reference.",
+    "candidates": [
+      "7f749635486013174422fa54.png",
+      "bf24cb8e6de8048565d5799b.png"
+    ]
+  },
+  {
+    "qid": "footstool-2-scope0-0",
+    "split": "train",
+    "reference": "629a7dd099528c1616c11769.png",
+    "instruction": "Show mustard yellow upholstery. Keep the footstool base as in the reference.",
+    "candidates": [
+      "c7f8b93b9647417fd7e9aece.png",
+      "bf24cb8e6de8048565d5799b.png"
+    ]
+  },
+  {
+    "qid": "footstool-2-scope0-1",
+    "split": "train",
+    "reference": "629a7dd099528c1616c11769.png",
+    "instruction": "Show mustard yellow upholstery. Also show a single silver pedestal.",
+    "candidates": [
+      "c7f8b93b9647417fd7e9aece.png",
+      "bf24cb8e6de8048565d5799b.png"
+    ]
+  },
+  {
+    "qid": "footstool-2-scope1-0",
+    "split": "train",
+    "reference": "629a7dd099528c1616c11769.png",
+    "instruction": "Show a single silver pedestal. Keep the upholstery color as in the reference.",
+    "candidates": [
+      "7f749635486013174422fa54.png",
+      "c7f8b93b9647417fd7e9aece.png"
+    ]
+  },
+  {
+    "qid": "footstool-2-scope1-1",
+    "split": "train",
+    "reference": "629a7dd099528c1616c11769.png",
+    "instruction": "Show a single silver pedestal. Also show mustard yellow upholstery.",
+    "candidates": [
+      "7f749635486013174422fa54.png",
+      "c7f8b93b9647417fd7e9aece.png"
+    ]
+  },
+  {
+    "qid": "footstool-2-which-0",
+    "split": "train",
+    "reference": "629a7dd099528c1616c11769.png",
+    "instruction": "Show mustard yellow upholstery. Keep the footstool base as in the reference.",
+    "candidates": [
+      "bf24cb8e6de8048565d5799b.png",
+      "7f749635486013174422fa54.png"
+    ]
+  },
+  {
+    "qid": "footstool-2-which-1",
+    "split": "train",
+    "reference": "629a7dd099528c1616c11769.png",
+    "instruction": "Show a single silver pedestal. Keep the upholstery color as in the reference.",
+    "candidates": [
+      "bf24cb8e6de8048565d5799b.png",
+      "7f749635486013174422fa54.png"
+    ]
+  },
+  {
+    "qid": "footstool-3-scope0-0",
+    "split": "train",
+    "reference": "7f749635486013174422fa54.png",
+    "instruction": "Show mustard yellow upholstery. Keep the footstool base as in the reference.",
+    "candidates": [
+      "bf24cb8e6de8048565d5799b.png",
+      "c7f8b93b9647417fd7e9aece.png"
+    ]
+  },
+  {
+    "qid": "footstool-3-scope0-1",
+    "split": "train",
+    "reference": "7f749635486013174422fa54.png",
+    "instruction": "Show mustard yellow upholstery. Also show visible timber legs.",
+    "candidates": [
+      "bf24cb8e6de8048565d5799b.png",
+      "c7f8b93b9647417fd7e9aece.png"
+    ]
+  },
+  {
+    "qid": "footstool-3-scope1-0",
+    "split": "train",
+    "reference": "7f749635486013174422fa54.png",
+    "instruction": "Show visible timber legs. Keep the upholstery color as in the reference.",
+    "candidates": [
+      "629a7dd099528c1616c11769.png",
+      "bf24cb8e6de8048565d5799b.png"
+    ]
+  },
+  {
+    "qid": "footstool-3-scope1-1",
+    "split": "train",
+    "reference": "7f749635486013174422fa54.png",
+    "instruction": "Show visible timber legs. Also show mustard yellow upholstery.",
+    "candidates": [
+      "629a7dd099528c1616c11769.png",
+      "bf24cb8e6de8048565d5799b.png"
+    ]
+  },
+  {
+    "qid": "footstool-3-which-0",
+    "split": "train",
+    "reference": "7f749635486013174422fa54.png",
+    "instruction": "Show mustard yellow upholstery. Keep the footstool base as in the reference.",
+    "candidates": [
+      "629a7dd099528c1616c11769.png",
+      "c7f8b93b9647417fd7e9aece.png"
+    ]
+  },
+  {
+    "qid": "footstool-3-which-1",
+    "split": "train",
+    "reference": "7f749635486013174422fa54.png",
+    "instruction": "Show visible timber legs. Keep the upholstery color as in the reference.",
+    "candidates": [
+      "629a7dd099528c1616c11769.png",
+      "c7f8b93b9647417fd7e9aece.png"
+    ]
+  },
+  {
+    "qid": "backpack-0-scope0-0",
+    "split": "train",
+    "reference": "537924789d4e19981dd1f951.png",
+    "instruction": "Show a royal blue backpack. Keep the front pocket as in the reference.",
+    "candidates": [
+      "72e42cd2d1bd59c9edfd1dc7.png",
+      "a69a44dfae0f9f25705b7171.png"
+    ]
+  },
+  {
+    "qid": "backpack-0-scope0-1",
+    "split": "train",
+    "reference": "537924789d4e19981dd1f951.png",
+    "instruction": "Show a royal blue backpack. Also show a smooth front panel with no exterior pocket.",
+    "candidates": [
+      "72e42cd2d1bd59c9edfd1dc7.png",
+      "a69a44dfae0f9f25705b7171.png"
+    ]
+  },
+  {
+    "qid": "backpack-0-scope1-0",
+    "split": "train",
+    "reference": "537924789d4e19981dd1f951.png",
+    "instruction": "Show a smooth front panel with no exterior pocket. Keep the backpack color as in the reference.",
+    "candidates": [
+      "a69a44dfae0f9f25705b7171.png",
+      "f74cb01209db12a1736d5b79.png"
+    ]
+  },
+  {
+    "qid": "backpack-0-scope1-1",
+    "split": "train",
+    "reference": "537924789d4e19981dd1f951.png",
+    "instruction": "Show a smooth front panel with no exterior pocket. Also show a royal blue backpack.",
+    "candidates": [
+      "a69a44dfae0f9f25705b7171.png",
+      "f74cb01209db12a1736d5b79.png"
+    ]
+  },
+  {
+    "qid": "backpack-0-which-0",
+    "split": "train",
+    "reference": "537924789d4e19981dd1f951.png",
+    "instruction": "Show a royal blue backpack. Keep the front pocket as in the reference.",
+    "candidates": [
+      "72e42cd2d1bd59c9edfd1dc7.png",
+      "f74cb01209db12a1736d5b79.png"
+    ]
+  },
+  {
+    "qid": "backpack-0-which-1",
+    "split": "train",
+    "reference": "537924789d4e19981dd1f951.png",
+    "instruction": "Show a smooth front panel with no exterior pocket. Keep the backpack color as in the reference.",
+    "candidates": [
+      "72e42cd2d1bd59c9edfd1dc7.png",
+      "f74cb01209db12a1736d5b79.png"
+    ]
+  },
+  {
+    "qid": "backpack-1-scope0-0",
+    "split": "train",
+    "reference": "f74cb01209db12a1736d5b79.png",
+    "instruction": "Show a royal blue backpack. Keep the front pocket as in the reference.",
+    "candidates": [
+      "a69a44dfae0f9f25705b7171.png",
+      "72e42cd2d1bd59c9edfd1dc7.png"
+    ]
+  },
+  {
+    "qid": "backpack-1-scope0-1",
+    "split": "train",
+    "reference": "f74cb01209db12a1736d5b79.png",
+    "instruction": "Show a royal blue backpack. Also show a large square black exterior pocket.",
+    "candidates": [
+      "a69a44dfae0f9f25705b7171.png",
+      "72e42cd2d1bd59c9edfd1dc7.png"
+    ]
+  },
+  {
+    "qid": "backpack-1-scope1-0",
+    "split": "train",
+    "reference": "f74cb01209db12a1736d5b79.png",
+    "instruction": "Show a large square black exterior pocket. Keep the backpack color as in the reference.",
+    "candidates": [
+      "72e42cd2d1bd59c9edfd1dc7.png",
+      "537924789d4e19981dd1f951.png"
+    ]
+  },
+  {
+    "qid": "backpack-1-scope1-1",
+    "split": "train",
+    "reference": "f74cb01209db12a1736d5b79.png",
+    "instruction": "Show a large square black exterior pocket. Also show a royal blue backpack.",
+    "candidates": [
+      "72e42cd2d1bd59c9edfd1dc7.png",
+      "537924789d4e19981dd1f951.png"
+    ]
+  },
+  {
+    "qid": "backpack-1-which-0",
+    "split": "train",
+    "reference": "f74cb01209db12a1736d5b79.png",
+    "instruction": "Show a royal blue backpack. Keep the front pocket as in the reference.",
+    "candidates": [
+      "a69a44dfae0f9f25705b7171.png",
+      "537924789d4e19981dd1f951.png"
+    ]
+  },
+  {
+    "qid": "backpack-1-which-1",
+    "split": "train",
+    "reference": "f74cb01209db12a1736d5b79.png",
+    "instruction": "Show a large square black exterior pocket. Keep the backpack color as in the reference.",
+    "candidates": [
+      "a69a44dfae0f9f25705b7171.png",
+      "537924789d4e19981dd1f951.png"
+    ]
+  },
+  {
+    "qid": "backpack-2-scope0-0",
+    "split": "train",
+    "reference": "72e42cd2d1bd59c9edfd1dc7.png",
+    "instruction": "Show a bright orange backpack. Keep the front pocket as in the reference.",
+    "candidates": [
+      "f74cb01209db12a1736d5b79.png",
+      "537924789d4e19981dd1f951.png"
+    ]
+  },
+  {
+    "qid": "backpack-2-scope0-1",
+    "split": "train",
+    "reference": "72e42cd2d1bd59c9edfd1dc7.png",
+    "instruction": "Show a bright orange backpack. Also show a smooth front panel with no exterior pocket.",
+    "candidates": [
+      "f74cb01209db12a1736d5b79.png",
+      "537924789d4e19981dd1f951.png"
+    ]
+  },
+  {
+    "qid": "backpack-2-scope1-0",
+    "split": "train",
+    "reference": "72e42cd2d1bd59c9edfd1dc7.png",
+    "instruction": "Show a smooth front panel with no exterior pocket. Keep the backpack color as in the reference.",
+    "candidates": [
+      "a69a44dfae0f9f25705b7171.png",
+      "f74cb01209db12a1736d5b79.png"
+    ]
+  },
+  {
+    "qid": "backpack-2-scope1-1",
+    "split": "train",
+    "reference": "72e42cd2d1bd59c9edfd1dc7.png",
+    "instruction": "Show a smooth front panel with no exterior pocket. Also show a bright orange backpack.",
+    "candidates": [
+      "a69a44dfae0f9f25705b7171.png",
+      "f74cb01209db12a1736d5b79.png"
+    ]
+  },
+  {
+    "qid": "backpack-2-which-0",
+    "split": "train",
+    "reference": "72e42cd2d1bd59c9edfd1dc7.png",
+    "instruction": "Show a bright orange backpack. Keep the front pocket as in the reference.",
+    "candidates": [
+      "a69a44dfae0f9f25705b7171.png",
+      "537924789d4e19981dd1f951.png"
+    ]
+  },
+  {
+    "qid": "backpack-2-which-1",
+    "split": "train",
+    "reference": "72e42cd2d1bd59c9edfd1dc7.png",
+    "instruction": "Show a smooth front panel with no exterior pocket. Keep the backpack color as in the reference.",
+    "candidates": [
+      "a69a44dfae0f9f25705b7171.png",
+      "537924789d4e19981dd1f951.png"
+    ]
+  },
+  {
+    "qid": "backpack-3-scope0-0",
+    "split": "train",
+    "reference": "a69a44dfae0f9f25705b7171.png",
+    "instruction": "Show a bright orange backpack. Keep the front pocket as in the reference.",
+    "candidates": [
+      "f74cb01209db12a1736d5b79.png",
+      "537924789d4e19981dd1f951.png"
+    ]
+  },
+  {
+    "qid": "backpack-3-scope0-1",
+    "split": "train",
+    "reference": "a69a44dfae0f9f25705b7171.png",
+    "instruction": "Show a bright orange backpack. Also show a large square black exterior pocket.",
+    "candidates": [
+      "f74cb01209db12a1736d5b79.png",
+      "537924789d4e19981dd1f951.png"
+    ]
+  },
+  {
+    "qid": "backpack-3-scope1-0",
+    "split": "train",
+    "reference": "a69a44dfae0f9f25705b7171.png",
+    "instruction": "Show a large square black exterior pocket. Keep the backpack color as in the reference.",
+    "candidates": [
+      "537924789d4e19981dd1f951.png",
+      "72e42cd2d1bd59c9edfd1dc7.png"
+    ]
+  },
+  {
+    "qid": "backpack-3-scope1-1",
+    "split": "train",
+    "reference": "a69a44dfae0f9f25705b7171.png",
+    "instruction": "Show a large square black exterior pocket. Also show a bright orange backpack.",
+    "candidates": [
+      "537924789d4e19981dd1f951.png",
+      "72e42cd2d1bd59c9edfd1dc7.png"
+    ]
+  },
+  {
+    "qid": "backpack-3-which-0",
+    "split": "train",
+    "reference": "a69a44dfae0f9f25705b7171.png",
+    "instruction": "Show a bright orange backpack. Keep the front pocket as in the reference.",
+    "candidates": [
+      "72e42cd2d1bd59c9edfd1dc7.png",
+      "f74cb01209db12a1736d5b79.png"
+    ]
+  },
+  {
+    "qid": "backpack-3-which-1",
+    "split": "train",
+    "reference": "a69a44dfae0f9f25705b7171.png",
+    "instruction": "Show a large square black exterior pocket. Keep the backpack color as in the reference.",
+    "candidates": [
+      "72e42cd2d1bd59c9edfd1dc7.png",
+      "f74cb01209db12a1736d5b79.png"
+    ]
+  },
+  {
+    "qid": "cakes-0-scope0-0",
+    "split": "train",
+    "reference": "17f27691e8bc55b04fb7af31.png",
+    "instruction": "Show pale green frosting. Keep the cake decoration as in the reference.",
+    "candidates": [
+      "a25650c95112aac270870453.png",
+      "f5ed8a8655ba4cae423ec06a.png"
+    ]
+  },
+  {
+    "qid": "cakes-0-scope0-1",
+    "split": "train",
+    "reference": "17f27691e8bc55b04fb7af31.png",
+    "instruction": "Show pale green frosting. Also show one whole strawberry on top.",
+    "candidates": [
+      "a25650c95112aac270870453.png",
+      "f5ed8a8655ba4cae423ec06a.png"
+    ]
+  },
+  {
+    "qid": "cakes-0-scope1-0",
+    "split": "train",
+    "reference": "17f27691e8bc55b04fb7af31.png",
+    "instruction": "Show one whole strawberry on top. Keep the frosting color as in the reference.",
+    "candidates": [
+      "f5c6afab03a4992d422f5847.png",
+      "f5ed8a8655ba4cae423ec06a.png"
+    ]
+  },
+  {
+    "qid": "cakes-0-scope1-1",
+    "split": "train",
+    "reference": "17f27691e8bc55b04fb7af31.png",
+    "instruction": "Show one whole strawberry on top. Also show pale green frosting.",
+    "candidates": [
+      "f5c6afab03a4992d422f5847.png",
+      "f5ed8a8655ba4cae423ec06a.png"
+    ]
+  },
+  {
+    "qid": "cakes-0-which-0",
+    "split": "train",
+    "reference": "17f27691e8bc55b04fb7af31.png",
+    "instruction": "Show pale green frosting. Keep the cake decoration as in the reference.",
+    "candidates": [
+      "f5c6afab03a4992d422f5847.png",
+      "a25650c95112aac270870453.png"
+    ]
+  },
+  {
+    "qid": "cakes-0-which-1",
+    "split": "train",
+    "reference": "17f27691e8bc55b04fb7af31.png",
+    "instruction": "Show one whole strawberry on top. Keep the frosting color as in the reference.",
+    "candidates": [
+      "f5c6afab03a4992d422f5847.png",
+      "a25650c95112aac270870453.png"
+    ]
+  },
+  {
+    "qid": "cakes-1-scope0-0",
+    "split": "train",
+    "reference": "f5c6afab03a4992d422f5847.png",
+    "instruction": "Show pale green frosting. Keep the cake decoration as in the reference.",
+    "candidates": [
+      "a25650c95112aac270870453.png",
+      "f5ed8a8655ba4cae423ec06a.png"
+    ]
+  },
+  {
+    "qid": "cakes-1-scope0-1",
+    "split": "train",
+    "reference": "f5c6afab03a4992d422f5847.png",
+    "instruction": "Show pale green frosting. Also show one lit candle on top.",
+    "candidates": [
+      "a25650c95112aac270870453.png",
+      "f5ed8a8655ba4cae423ec06a.png"
+    ]
+  },
+  {
+    "qid": "cakes-1-scope1-0",
+    "split": "train",
+    "reference": "f5c6afab03a4992d422f5847.png",
+    "instruction": "Show one lit candle on top. Keep the frosting color as in the reference.",
+    "candidates": [
+      "17f27691e8bc55b04fb7af31.png",
+      "a25650c95112aac270870453.png"
+    ]
+  },
+  {
+    "qid": "cakes-1-scope1-1",
+    "split": "train",
+    "reference": "f5c6afab03a4992d422f5847.png",
+    "instruction": "Show one lit candle on top. Also show pale green frosting.",
+    "candidates": [
+      "17f27691e8bc55b04fb7af31.png",
+      "a25650c95112aac270870453.png"
+    ]
+  },
+  {
+    "qid": "cakes-1-which-0",
+    "split": "train",
+    "reference": "f5c6afab03a4992d422f5847.png",
+    "instruction": "Show pale green frosting. Keep the cake decoration as in the reference.",
+    "candidates": [
+      "f5ed8a8655ba4cae423ec06a.png",
+      "17f27691e8bc55b04fb7af31.png"
+    ]
+  },
+  {
+    "qid": "cakes-1-which-1",
+    "split": "train",
+    "reference": "f5c6afab03a4992d422f5847.png",
+    "instruction": "Show one lit candle on top. Keep the frosting color as in the reference.",
+    "candidates": [
+      "f5ed8a8655ba4cae423ec06a.png",
+      "17f27691e8bc55b04fb7af31.png"
+    ]
+  },
+  {
+    "qid": "cakes-2-scope0-0",
+    "split": "train",
+    "reference": "a25650c95112aac270870453.png",
+    "instruction": "Show pink frosting. Keep the cake decoration as in the reference.",
+    "candidates": [
+      "f5c6afab03a4992d422f5847.png",
+      "17f27691e8bc55b04fb7af31.png"
+    ]
+  },
+  {
+    "qid": "cakes-2-scope0-1",
+    "split": "train",
+    "reference": "a25650c95112aac270870453.png",
+    "instruction": "Show pink frosting. Also show one whole strawberry on top.",
+    "candidates": [
+      "f5c6afab03a4992d422f5847.png",
+      "17f27691e8bc55b04fb7af31.png"
+    ]
+  },
+  {
+    "qid": "cakes-2-scope1-0",
+    "split": "train",
+    "reference": "a25650c95112aac270870453.png",
+    "instruction": "Show one whole strawberry on top. Keep the frosting color as in the reference.",
+    "candidates": [
+      "f5ed8a8655ba4cae423ec06a.png",
+      "f5c6afab03a4992d422f5847.png"
+    ]
+  },
+  {
+    "qid": "cakes-2-scope1-1",
+    "split": "train",
+    "reference": "a25650c95112aac270870453.png",
+    "instruction": "Show one whole strawberry on top. Also show pink frosting.",
+    "candidates": [
+      "f5ed8a8655ba4cae423ec06a.png",
+      "f5c6afab03a4992d422f5847.png"
+    ]
+  },
+  {
+    "qid": "cakes-2-which-0",
+    "split": "train",
+    "reference": "a25650c95112aac270870453.png",
+    "instruction": "Show pink frosting. Keep the cake decoration as in the reference.",
+    "candidates": [
+      "17f27691e8bc55b04fb7af31.png",
+      "f5ed8a8655ba4cae423ec06a.png"
+    ]
+  },
+  {
+    "qid": "cakes-2-which-1",
+    "split": "train",
+    "reference": "a25650c95112aac270870453.png",
+    "instruction": "Show one whole strawberry on top. Keep the frosting color as in the reference.",
+    "candidates": [
+      "17f27691e8bc55b04fb7af31.png",
+      "f5ed8a8655ba4cae423ec06a.png"
+    ]
+  },
+  {
+    "qid": "cakes-3-scope0-0",
+    "split": "train",
+    "reference": "f5ed8a8655ba4cae423ec06a.png",
+    "instruction": "Show pink frosting. Keep the cake decoration as in the reference.",
+    "candidates": [
+      "f5c6afab03a4992d422f5847.png",
+      "17f27691e8bc55b04fb7af31.png"
+    ]
+  },
+  {
+    "qid": "cakes-3-scope0-1",
+    "split": "train",
+    "reference": "f5ed8a8655ba4cae423ec06a.png",
+    "instruction": "Show pink frosting. Also show one lit candle on top.",
+    "candidates": [
+      "f5c6afab03a4992d422f5847.png",
+      "17f27691e8bc55b04fb7af31.png"
+    ]
+  },
+  {
+    "qid": "cakes-3-scope1-0",
+    "split": "train",
+    "reference": "f5ed8a8655ba4cae423ec06a.png",
+    "instruction": "Show one lit candle on top. Keep the frosting color as in the reference.",
+    "candidates": [
+      "a25650c95112aac270870453.png",
+      "17f27691e8bc55b04fb7af31.png"
+    ]
+  },
+  {
+    "qid": "cakes-3-scope1-1",
+    "split": "train",
+    "reference": "f5ed8a8655ba4cae423ec06a.png",
+    "instruction": "Show one lit candle on top. Also show pink frosting.",
+    "candidates": [
+      "a25650c95112aac270870453.png",
+      "17f27691e8bc55b04fb7af31.png"
+    ]
+  },
+  {
+    "qid": "cakes-3-which-0",
+    "split": "train",
+    "reference": "f5ed8a8655ba4cae423ec06a.png",
+    "instruction": "Show pink frosting. Keep the cake decoration as in the reference.",
+    "candidates": [
+      "a25650c95112aac270870453.png",
+      "f5c6afab03a4992d422f5847.png"
+    ]
+  },
+  {
+    "qid": "cakes-3-which-1",
+    "split": "train",
+    "reference": "f5ed8a8655ba4cae423ec06a.png",
+    "instruction": "Show one lit candle on top. Keep the frosting color as in the reference.",
+    "candidates": [
+      "a25650c95112aac270870453.png",
+      "f5c6afab03a4992d422f5847.png"
+    ]
+  },
+  {
+    "qid": "reading-0-scope0-0",
+    "split": "train",
+    "reference": "31c0e4d35752ccc34463f1ab.png",
+    "instruction": "Show a folded pair of black eyeglasses. Keep the right item as in the reference.",
+    "candidates": [
+      "020b9012f5793428bb3466ba.png",
+      "8e9726de405f82dd9bfd5b80.png"
+    ]
+  },
+  {
+    "qid": "reading-0-scope0-1",
+    "split": "train",
+    "reference": "31c0e4d35752ccc34463f1ab.png",
+    "instruction": "Show a folded pair of black eyeglasses. Also show a yellow alarm clock.",
+    "candidates": [
+      "020b9012f5793428bb3466ba.png",
+      "8e9726de405f82dd9bfd5b80.png"
+    ]
+  },
+  {
+    "qid": "reading-0-scope1-0",
+    "split": "train",
+    "reference": "31c0e4d35752ccc34463f1ab.png",
+    "instruction": "Show a yellow alarm clock. Keep the left item as in the reference.",
+    "candidates": [
+      "667cd0e2dc26068fd1212e4e.png",
+      "020b9012f5793428bb3466ba.png"
+    ]
+  },
+  {
+    "qid": "reading-0-scope1-1",
+    "split": "train",
+    "reference": "31c0e4d35752ccc34463f1ab.png",
+    "instruction": "Show a yellow alarm clock. Also show a folded pair of black eyeglasses.",
+    "candidates": [
+      "667cd0e2dc26068fd1212e4e.png",
+      "020b9012f5793428bb3466ba.png"
+    ]
+  },
+  {
+    "qid": "reading-0-which-0",
+    "split": "train",
+    "reference": "31c0e4d35752ccc34463f1ab.png",
+    "instruction": "Show a folded pair of black eyeglasses. Keep the right item as in the reference.",
+    "candidates": [
+      "8e9726de405f82dd9bfd5b80.png",
+      "667cd0e2dc26068fd1212e4e.png"
+    ]
+  },
+  {
+    "qid": "reading-0-which-1",
+    "split": "train",
+    "reference": "31c0e4d35752ccc34463f1ab.png",
+    "instruction": "Show a yellow alarm clock. Keep the left item as in the reference.",
+    "candidates": [
+      "8e9726de405f82dd9bfd5b80.png",
+      "667cd0e2dc26068fd1212e4e.png"
+    ]
+  },
+  {
+    "qid": "reading-1-scope0-0",
+    "split": "train",
+    "reference": "667cd0e2dc26068fd1212e4e.png",
+    "instruction": "Show a folded pair of black eyeglasses. Keep the right item as in the reference.",
+    "candidates": [
+      "020b9012f5793428bb3466ba.png",
+      "8e9726de405f82dd9bfd5b80.png"
+    ]
+  },
+  {
+    "qid": "reading-1-scope0-1",
+    "split": "train",
+    "reference": "667cd0e2dc26068fd1212e4e.png",
+    "instruction": "Show a folded pair of black eyeglasses. Also show a white candle in a holder.",
+    "candidates": [
+      "020b9012f5793428bb3466ba.png",
+      "8e9726de405f82dd9bfd5b80.png"
+    ]
+  },
+  {
+    "qid": "reading-1-scope1-0",
+    "split": "train",
+    "reference": "667cd0e2dc26068fd1212e4e.png",
+    "instruction": "Show a white candle in a holder. Keep the left item as in the reference.",
+    "candidates": [
+      "31c0e4d35752ccc34463f1ab.png",
+      "8e9726de405f82dd9bfd5b80.png"
+    ]
+  },
+  {
+    "qid": "reading-1-scope1-1",
+    "split": "train",
+    "reference": "667cd0e2dc26068fd1212e4e.png",
+    "instruction": "Show a white candle in a holder. Also show a folded pair of black eyeglasses.",
+    "candidates": [
+      "31c0e4d35752ccc34463f1ab.png",
+      "8e9726de405f82dd9bfd5b80.png"
+    ]
+  },
+  {
+    "qid": "reading-1-which-0",
+    "split": "train",
+    "reference": "667cd0e2dc26068fd1212e4e.png",
+    "instruction": "Show a folded pair of black eyeglasses. Keep the right item as in the reference.",
+    "candidates": [
+      "020b9012f5793428bb3466ba.png",
+      "31c0e4d35752ccc34463f1ab.png"
+    ]
+  },
+  {
+    "qid": "reading-1-which-1",
+    "split": "train",
+    "reference": "667cd0e2dc26068fd1212e4e.png",
+    "instruction": "Show a white candle in a holder. Keep the left item as in the reference.",
+    "candidates": [
+      "020b9012f5793428bb3466ba.png",
+      "31c0e4d35752ccc34463f1ab.png"
+    ]
+  },
+  {
+    "qid": "reading-2-scope0-0",
+    "split": "train",
+    "reference": "8e9726de405f82dd9bfd5b80.png",
+    "instruction": "Show a closed red book. Keep the right item as in the reference.",
+    "candidates": [
+      "31c0e4d35752ccc34463f1ab.png",
+      "667cd0e2dc26068fd1212e4e.png"
+    ]
+  },
+  {
+    "qid": "reading-2-scope0-1",
+    "split": "train",
+    "reference": "8e9726de405f82dd9bfd5b80.png",
+    "instruction": "Show a closed red book. Also show a yellow alarm clock.",
+    "candidates": [
+      "31c0e4d35752ccc34463f1ab.png",
+      "667cd0e2dc26068fd1212e4e.png"
+    ]
+  },
+  {
+    "qid": "reading-2-scope1-0",
+    "split": "train",
+    "reference": "8e9726de405f82dd9bfd5b80.png",
+    "instruction": "Show a yellow alarm clock. Keep the left item as in the reference.",
+    "candidates": [
+      "020b9012f5793428bb3466ba.png",
+      "667cd0e2dc26068fd1212e4e.png"
+    ]
+  },
+  {
+    "qid": "reading-2-scope1-1",
+    "split": "train",
+    "reference": "8e9726de405f82dd9bfd5b80.png",
+    "instruction": "Show a yellow alarm clock. Also show a closed red book.",
+    "candidates": [
+      "020b9012f5793428bb3466ba.png",
+      "667cd0e2dc26068fd1212e4e.png"
+    ]
+  },
+  {
+    "qid": "reading-2-which-0",
+    "split": "train",
+    "reference": "8e9726de405f82dd9bfd5b80.png",
+    "instruction": "Show a closed red book. Keep the right item as in the reference.",
+    "candidates": [
+      "020b9012f5793428bb3466ba.png",
+      "31c0e4d35752ccc34463f1ab.png"
+    ]
+  },
+  {
+    "qid": "reading-2-which-1",
+    "split": "train",
+    "reference": "8e9726de405f82dd9bfd5b80.png",
+    "instruction": "Show a yellow alarm clock. Keep the left item as in the reference.",
+    "candidates": [
+      "020b9012f5793428bb3466ba.png",
+      "31c0e4d35752ccc34463f1ab.png"
+    ]
+  },
+  {
+    "qid": "reading-3-scope0-0",
+    "split": "train",
+    "reference": "020b9012f5793428bb3466ba.png",
+    "instruction": "Show a closed red book. Keep the right item as in the reference.",
+    "candidates": [
+      "667cd0e2dc26068fd1212e4e.png",
+      "31c0e4d35752ccc34463f1ab.png"
+    ]
+  },
+  {
+    "qid": "reading-3-scope0-1",
+    "split": "train",
+    "reference": "020b9012f5793428bb3466ba.png",
+    "instruction": "Show a closed red book. Also show a white candle in a holder.",
+    "candidates": [
+      "667cd0e2dc26068fd1212e4e.png",
+      "31c0e4d35752ccc34463f1ab.png"
+    ]
+  },
+  {
+    "qid": "reading-3-scope1-0",
+    "split": "train",
+    "reference": "020b9012f5793428bb3466ba.png",
+    "instruction": "Show a white candle in a holder. Keep the left item as in the reference.",
+    "candidates": [
+      "31c0e4d35752ccc34463f1ab.png",
+      "8e9726de405f82dd9bfd5b80.png"
+    ]
+  },
+  {
+    "qid": "reading-3-scope1-1",
+    "split": "train",
+    "reference": "020b9012f5793428bb3466ba.png",
+    "instruction": "Show a white candle in a holder. Also show a closed red book.",
+    "candidates": [
+      "31c0e4d35752ccc34463f1ab.png",
+      "8e9726de405f82dd9bfd5b80.png"
+    ]
+  },
+  {
+    "qid": "reading-3-which-0",
+    "split": "train",
+    "reference": "020b9012f5793428bb3466ba.png",
+    "instruction": "Show a closed red book. Keep the right item as in the reference.",
+    "candidates": [
+      "667cd0e2dc26068fd1212e4e.png",
+      "8e9726de405f82dd9bfd5b80.png"
+    ]
+  },
+  {
+    "qid": "reading-3-which-1",
+    "split": "train",
+    "reference": "020b9012f5793428bb3466ba.png",
+    "instruction": "Show a white candle in a holder. Keep the left item as in the reference.",
+    "candidates": [
+      "667cd0e2dc26068fd1212e4e.png",
+      "8e9726de405f82dd9bfd5b80.png"
+    ]
+  },
+  {
+    "qid": "teapot-0-scope0-0",
+    "split": "train",
+    "reference": "48ba294c0a12a5ab36052e66.png",
+    "instruction": "Show a teal teapot. Keep the lid knob shape as in the reference.",
+    "candidates": [
+      "341b84f13f5e6afb281932eb.png",
+      "f73315705810a903ef4dd9e7.png"
+    ]
+  },
+  {
+    "qid": "teapot-0-scope0-1",
+    "split": "train",
+    "reference": "48ba294c0a12a5ab36052e66.png",
+    "instruction": "Show a teal teapot. Also show a large triangular pyramid knob.",
+    "candidates": [
+      "341b84f13f5e6afb281932eb.png",
+      "f73315705810a903ef4dd9e7.png"
+    ]
+  },
+  {
+    "qid": "teapot-0-scope1-0",
+    "split": "train",
+    "reference": "48ba294c0a12a5ab36052e66.png",
+    "instruction": "Show a large triangular pyramid knob. Keep the teapot body color as in the reference.",
+    "candidates": [
+      "a9551904144f431bad0487f4.png",
+      "f73315705810a903ef4dd9e7.png"
+    ]
+  },
+  {
+    "qid": "teapot-0-scope1-1",
+    "split": "train",
+    "reference": "48ba294c0a12a5ab36052e66.png",
+    "instruction": "Show a large triangular pyramid knob. Also show a teal teapot.",
+    "candidates": [
+      "a9551904144f431bad0487f4.png",
+      "f73315705810a903ef4dd9e7.png"
+    ]
+  },
+  {
+    "qid": "teapot-0-which-0",
+    "split": "train",
+    "reference": "48ba294c0a12a5ab36052e66.png",
+    "instruction": "Show a teal teapot. Keep the lid knob shape as in the reference.",
+    "candidates": [
+      "341b84f13f5e6afb281932eb.png",
+      "a9551904144f431bad0487f4.png"
+    ]
+  },
+  {
+    "qid": "teapot-0-which-1",
+    "split": "train",
+    "reference": "48ba294c0a12a5ab36052e66.png",
+    "instruction": "Show a large triangular pyramid knob. Keep the teapot body color as in the reference.",
+    "candidates": [
+      "341b84f13f5e6afb281932eb.png",
+      "a9551904144f431bad0487f4.png"
+    ]
+  },
+  {
+    "qid": "teapot-1-scope0-0",
+    "split": "train",
+    "reference": "a9551904144f431bad0487f4.png",
+    "instruction": "Show a teal teapot. Keep the lid knob shape as in the reference.",
+    "candidates": [
+      "f73315705810a903ef4dd9e7.png",
+      "341b84f13f5e6afb281932eb.png"
+    ]
+  },
+  {
+    "qid": "teapot-1-scope0-1",
+    "split": "train",
+    "reference": "a9551904144f431bad0487f4.png",
+    "instruction": "Show a teal teapot. Also show a large round sphere knob.",
+    "candidates": [
+      "f73315705810a903ef4dd9e7.png",
+      "341b84f13f5e6afb281932eb.png"
+    ]
+  },
+  {
+    "qid": "teapot-1-scope1-0",
+    "split": "train",
+    "reference": "a9551904144f431bad0487f4.png",
+    "instruction": "Show a large round sphere knob. Keep the teapot body color as in the reference.",
+    "candidates": [
+      "48ba294c0a12a5ab36052e66.png",
+      "341b84f13f5e6afb281932eb.png"
+    ]
+  },
+  {
+    "qid": "teapot-1-scope1-1",
+    "split": "train",
+    "reference": "a9551904144f431bad0487f4.png",
+    "instruction": "Show a large round sphere knob. Also show a teal teapot.",
+    "candidates": [
+      "48ba294c0a12a5ab36052e66.png",
+      "341b84f13f5e6afb281932eb.png"
+    ]
+  },
+  {
+    "qid": "teapot-1-which-0",
+    "split": "train",
+    "reference": "a9551904144f431bad0487f4.png",
+    "instruction": "Show a teal teapot. Keep the lid knob shape as in the reference.",
+    "candidates": [
+      "f73315705810a903ef4dd9e7.png",
+      "48ba294c0a12a5ab36052e66.png"
+    ]
+  },
+  {
+    "qid": "teapot-1-which-1",
+    "split": "train",
+    "reference": "a9551904144f431bad0487f4.png",
+    "instruction": "Show a large round sphere knob. Keep the teapot body color as in the reference.",
+    "candidates": [
+      "f73315705810a903ef4dd9e7.png",
+      "48ba294c0a12a5ab36052e66.png"
+    ]
+  },
+  {
+    "qid": "teapot-2-scope0-0",
+    "split": "train",
+    "reference": "341b84f13f5e6afb281932eb.png",
+    "instruction": "Show a cream teapot. Keep the lid knob shape as in the reference.",
+    "candidates": [
+      "48ba294c0a12a5ab36052e66.png",
+      "a9551904144f431bad0487f4.png"
+    ]
+  },
+  {
+    "qid": "teapot-2-scope0-1",
+    "split": "train",
+    "reference": "341b84f13f5e6afb281932eb.png",
+    "instruction": "Show a cream teapot. Also show a large triangular pyramid knob.",
+    "candidates": [
+      "48ba294c0a12a5ab36052e66.png",
+      "a9551904144f431bad0487f4.png"
+    ]
+  },
+  {
+    "qid": "teapot-2-scope1-0",
+    "split": "train",
+    "reference": "341b84f13f5e6afb281932eb.png",
+    "instruction": "Show a large triangular pyramid knob. Keep the teapot body color as in the reference.",
+    "candidates": [
+      "a9551904144f431bad0487f4.png",
+      "f73315705810a903ef4dd9e7.png"
+    ]
+  },
+  {
+    "qid": "teapot-2-scope1-1",
+    "split": "train",
+    "reference": "341b84f13f5e6afb281932eb.png",
+    "instruction": "Show a large triangular pyramid knob. Also show a cream teapot.",
+    "candidates": [
+      "a9551904144f431bad0487f4.png",
+      "f73315705810a903ef4dd9e7.png"
+    ]
+  },
+  {
+    "qid": "teapot-2-which-0",
+    "split": "train",
+    "reference": "341b84f13f5e6afb281932eb.png",
+    "instruction": "Show a cream teapot. Keep the lid knob shape as in the reference.",
+    "candidates": [
+      "f73315705810a903ef4dd9e7.png",
+      "48ba294c0a12a5ab36052e66.png"
+    ]
+  },
+  {
+    "qid": "teapot-2-which-1",
+    "split": "train",
+    "reference": "341b84f13f5e6afb281932eb.png",
+    "instruction": "Show a large triangular pyramid knob. Keep the teapot body color as in the reference.",
+    "candidates": [
+      "f73315705810a903ef4dd9e7.png",
+      "48ba294c0a12a5ab36052e66.png"
+    ]
+  },
+  {
+    "qid": "teapot-3-scope0-0",
+    "split": "train",
+    "reference": "f73315705810a903ef4dd9e7.png",
+    "instruction": "Show a cream teapot. Keep the lid knob shape as in the reference.",
+    "candidates": [
+      "48ba294c0a12a5ab36052e66.png",
+      "a9551904144f431bad0487f4.png"
+    ]
+  },
+  {
+    "qid": "teapot-3-scope0-1",
+    "split": "train",
+    "reference": "f73315705810a903ef4dd9e7.png",
+    "instruction": "Show a cream teapot. Also show a large round sphere knob.",
+    "candidates": [
+      "48ba294c0a12a5ab36052e66.png",
+      "a9551904144f431bad0487f4.png"
+    ]
+  },
+  {
+    "qid": "teapot-3-scope1-0",
+    "split": "train",
+    "reference": "f73315705810a903ef4dd9e7.png",
+    "instruction": "Show a large round sphere knob. Keep the teapot body color as in the reference.",
+    "candidates": [
+      "341b84f13f5e6afb281932eb.png",
+      "48ba294c0a12a5ab36052e66.png"
+    ]
+  },
+  {
+    "qid": "teapot-3-scope1-1",
+    "split": "train",
+    "reference": "f73315705810a903ef4dd9e7.png",
+    "instruction": "Show a large round sphere knob. Also show a cream teapot.",
+    "candidates": [
+      "341b84f13f5e6afb281932eb.png",
+      "48ba294c0a12a5ab36052e66.png"
+    ]
+  },
+  {
+    "qid": "teapot-3-which-0",
+    "split": "train",
+    "reference": "f73315705810a903ef4dd9e7.png",
+    "instruction": "Show a cream teapot. Keep the lid knob shape as in the reference.",
+    "candidates": [
+      "341b84f13f5e6afb281932eb.png",
+      "a9551904144f431bad0487f4.png"
+    ]
+  },
+  {
+    "qid": "teapot-3-which-1",
+    "split": "train",
+    "reference": "f73315705810a903ef4dd9e7.png",
+    "instruction": "Show a large round sphere knob. Keep the teapot body color as in the reference.",
+    "candidates": [
+      "341b84f13f5e6afb281932eb.png",
+      "a9551904144f431bad0487f4.png"
+    ]
+  },
+  {
+    "qid": "blouse-0-scope0-0",
+    "split": "test",
+    "reference": "21b2d09097a7cc0a08dd1e21.png",
+    "instruction": "I'd like a navy blue blouse, with the sleeve length kept the same.",
+    "candidates": [
+      "275caa933c3a64b3eb0fccfc.png",
+      "8921b4c93dd4f03e5120974d.png"
+    ]
+  },
+  {
+    "qid": "blouse-0-scope0-1",
+    "split": "test",
+    "reference": "21b2d09097a7cc0a08dd1e21.png",
+    "instruction": "I'd like a navy blue blouse, together with long sleeves reaching the wrists.",
+    "candidates": [
+      "275caa933c3a64b3eb0fccfc.png",
+      "8921b4c93dd4f03e5120974d.png"
+    ]
+  },
+  {
+    "qid": "blouse-0-scope1-0",
+    "split": "test",
+    "reference": "21b2d09097a7cc0a08dd1e21.png",
+    "instruction": "I'd like long sleeves reaching the wrists, with the blouse color kept the same.",
+    "candidates": [
+      "e08990e2cd16ca152646d926.png",
+      "8921b4c93dd4f03e5120974d.png"
+    ]
+  },
+  {
+    "qid": "blouse-0-scope1-1",
+    "split": "test",
+    "reference": "21b2d09097a7cc0a08dd1e21.png",
+    "instruction": "I'd like long sleeves reaching the wrists, together with a navy blue blouse.",
+    "candidates": [
+      "e08990e2cd16ca152646d926.png",
+      "8921b4c93dd4f03e5120974d.png"
+    ]
+  },
+  {
+    "qid": "blouse-0-which-0",
+    "split": "test",
+    "reference": "21b2d09097a7cc0a08dd1e21.png",
+    "instruction": "I'd like a navy blue blouse, with the sleeve length kept the same.",
+    "candidates": [
+      "e08990e2cd16ca152646d926.png",
+      "275caa933c3a64b3eb0fccfc.png"
+    ]
+  },
+  {
+    "qid": "blouse-0-which-1",
+    "split": "test",
+    "reference": "21b2d09097a7cc0a08dd1e21.png",
+    "instruction": "I'd like long sleeves reaching the wrists, with the blouse color kept the same.",
+    "candidates": [
+      "e08990e2cd16ca152646d926.png",
+      "275caa933c3a64b3eb0fccfc.png"
+    ]
+  },
+  {
+    "qid": "blouse-1-scope0-0",
+    "split": "test",
+    "reference": "e08990e2cd16ca152646d926.png",
+    "instruction": "I'd like a navy blue blouse, with the sleeve length kept the same.",
+    "candidates": [
+      "8921b4c93dd4f03e5120974d.png",
+      "275caa933c3a64b3eb0fccfc.png"
+    ]
+  },
+  {
+    "qid": "blouse-1-scope0-1",
+    "split": "test",
+    "reference": "e08990e2cd16ca152646d926.png",
+    "instruction": "I'd like a navy blue blouse, together with short sleeves reaching above the elbow.",
+    "candidates": [
+      "8921b4c93dd4f03e5120974d.png",
+      "275caa933c3a64b3eb0fccfc.png"
+    ]
+  },
+  {
+    "qid": "blouse-1-scope1-0",
+    "split": "test",
+    "reference": "e08990e2cd16ca152646d926.png",
+    "instruction": "I'd like short sleeves reaching above the elbow, with the blouse color kept the same.",
+    "candidates": [
+      "275caa933c3a64b3eb0fccfc.png",
+      "21b2d09097a7cc0a08dd1e21.png"
+    ]
+  },
+  {
+    "qid": "blouse-1-scope1-1",
+    "split": "test",
+    "reference": "e08990e2cd16ca152646d926.png",
+    "instruction": "I'd like short sleeves reaching above the elbow, together with a navy blue blouse.",
+    "candidates": [
+      "275caa933c3a64b3eb0fccfc.png",
+      "21b2d09097a7cc0a08dd1e21.png"
+    ]
+  },
+  {
+    "qid": "blouse-1-which-0",
+    "split": "test",
+    "reference": "e08990e2cd16ca152646d926.png",
+    "instruction": "I'd like a navy blue blouse, with the sleeve length kept the same.",
+    "candidates": [
+      "8921b4c93dd4f03e5120974d.png",
+      "21b2d09097a7cc0a08dd1e21.png"
+    ]
+  },
+  {
+    "qid": "blouse-1-which-1",
+    "split": "test",
+    "reference": "e08990e2cd16ca152646d926.png",
+    "instruction": "I'd like short sleeves reaching above the elbow, with the blouse color kept the same.",
+    "candidates": [
+      "8921b4c93dd4f03e5120974d.png",
+      "21b2d09097a7cc0a08dd1e21.png"
+    ]
+  },
+  {
+    "qid": "blouse-2-scope0-0",
+    "split": "test",
+    "reference": "275caa933c3a64b3eb0fccfc.png",
+    "instruction": "I'd like a coral red blouse, with the sleeve length kept the same.",
+    "candidates": [
+      "21b2d09097a7cc0a08dd1e21.png",
+      "e08990e2cd16ca152646d926.png"
+    ]
+  },
+  {
+    "qid": "blouse-2-scope0-1",
+    "split": "test",
+    "reference": "275caa933c3a64b3eb0fccfc.png",
+    "instruction": "I'd like a coral red blouse, together with long sleeves reaching the wrists.",
+    "candidates": [
+      "21b2d09097a7cc0a08dd1e21.png",
+      "e08990e2cd16ca152646d926.png"
+    ]
+  },
+  {
+    "qid": "blouse-2-scope1-0",
+    "split": "test",
+    "reference": "275caa933c3a64b3eb0fccfc.png",
+    "instruction": "I'd like long sleeves reaching the wrists, with the blouse color kept the same.",
+    "candidates": [
+      "e08990e2cd16ca152646d926.png",
+      "8921b4c93dd4f03e5120974d.png"
+    ]
+  },
+  {
+    "qid": "blouse-2-scope1-1",
+    "split": "test",
+    "reference": "275caa933c3a64b3eb0fccfc.png",
+    "instruction": "I'd like long sleeves reaching the wrists, together with a coral red blouse.",
+    "candidates": [
+      "e08990e2cd16ca152646d926.png",
+      "8921b4c93dd4f03e5120974d.png"
+    ]
+  },
+  {
+    "qid": "blouse-2-which-0",
+    "split": "test",
+    "reference": "275caa933c3a64b3eb0fccfc.png",
+    "instruction": "I'd like a coral red blouse, with the sleeve length kept the same.",
+    "candidates": [
+      "21b2d09097a7cc0a08dd1e21.png",
+      "8921b4c93dd4f03e5120974d.png"
+    ]
+  },
+  {
+    "qid": "blouse-2-which-1",
+    "split": "test",
+    "reference": "275caa933c3a64b3eb0fccfc.png",
+    "instruction": "I'd like long sleeves reaching the wrists, with the blouse color kept the same.",
+    "candidates": [
+      "21b2d09097a7cc0a08dd1e21.png",
+      "8921b4c93dd4f03e5120974d.png"
+    ]
+  },
+  {
+    "qid": "blouse-3-scope0-0",
+    "split": "test",
+    "reference": "8921b4c93dd4f03e5120974d.png",
+    "instruction": "I'd like a coral red blouse, with the sleeve length kept the same.",
+    "candidates": [
+      "21b2d09097a7cc0a08dd1e21.png",
+      "e08990e2cd16ca152646d926.png"
+    ]
+  },
+  {
+    "qid": "blouse-3-scope0-1",
+    "split": "test",
+    "reference": "8921b4c93dd4f03e5120974d.png",
+    "instruction": "I'd like a coral red blouse, together with short sleeves reaching above the elbow.",
+    "candidates": [
+      "21b2d09097a7cc0a08dd1e21.png",
+      "e08990e2cd16ca152646d926.png"
+    ]
+  },
+  {
+    "qid": "blouse-3-scope1-0",
+    "split": "test",
+    "reference": "8921b4c93dd4f03e5120974d.png",
+    "instruction": "I'd like short sleeves reaching above the elbow, with the blouse color kept the same.",
+    "candidates": [
+      "275caa933c3a64b3eb0fccfc.png",
+      "21b2d09097a7cc0a08dd1e21.png"
+    ]
+  },
+  {
+    "qid": "blouse-3-scope1-1",
+    "split": "test",
+    "reference": "8921b4c93dd4f03e5120974d.png",
+    "instruction": "I'd like short sleeves reaching above the elbow, together with a coral red blouse.",
+    "candidates": [
+      "275caa933c3a64b3eb0fccfc.png",
+      "21b2d09097a7cc0a08dd1e21.png"
+    ]
+  },
+  {
+    "qid": "blouse-3-which-0",
+    "split": "test",
+    "reference": "8921b4c93dd4f03e5120974d.png",
+    "instruction": "I'd like a coral red blouse, with the sleeve length kept the same.",
+    "candidates": [
+      "275caa933c3a64b3eb0fccfc.png",
+      "e08990e2cd16ca152646d926.png"
+    ]
+  },
+  {
+    "qid": "blouse-3-which-1",
+    "split": "test",
+    "reference": "8921b4c93dd4f03e5120974d.png",
+    "instruction": "I'd like short sleeves reaching above the elbow, with the blouse color kept the same.",
+    "candidates": [
+      "275caa933c3a64b3eb0fccfc.png",
+      "e08990e2cd16ca152646d926.png"
+    ]
+  },
+  {
+    "qid": "gramophone-0-scope0-0",
+    "split": "test",
+    "reference": "fd67d39a479f64c5cfd64260.png",
+    "instruction": "I'd like a bright green painted horn, with the base color kept the same.",
+    "candidates": [
+      "7a2667403981a3b521e0c459.png",
+      "ac0efe366d290aa68cfdb82e.png"
+    ]
+  },
+  {
+    "qid": "gramophone-0-scope0-1",
+    "split": "test",
+    "reference": "fd67d39a479f64c5cfd64260.png",
+    "instruction": "I'd like a bright green painted horn, together with a white turntable base.",
+    "candidates": [
+      "7a2667403981a3b521e0c459.png",
+      "ac0efe366d290aa68cfdb82e.png"
+    ]
+  },
+  {
+    "qid": "gramophone-0-scope1-0",
+    "split": "test",
+    "reference": "fd67d39a479f64c5cfd64260.png",
+    "instruction": "I'd like a white turntable base, with the horn color kept the same.",
+    "candidates": [
+      "78a7e486b78bcae03a1e795d.png",
+      "7a2667403981a3b521e0c459.png"
+    ]
+  },
+  {
+    "qid": "gramophone-0-scope1-1",
+    "split": "test",
+    "reference": "fd67d39a479f64c5cfd64260.png",
+    "instruction": "I'd like a white turntable base, together with a bright green painted horn.",
+    "candidates": [
+      "78a7e486b78bcae03a1e795d.png",
+      "7a2667403981a3b521e0c459.png"
+    ]
+  },
+  {
+    "qid": "gramophone-0-which-0",
+    "split": "test",
+    "reference": "fd67d39a479f64c5cfd64260.png",
+    "instruction": "I'd like a bright green painted horn, with the base color kept the same.",
+    "candidates": [
+      "78a7e486b78bcae03a1e795d.png",
+      "ac0efe366d290aa68cfdb82e.png"
+    ]
+  },
+  {
+    "qid": "gramophone-0-which-1",
+    "split": "test",
+    "reference": "fd67d39a479f64c5cfd64260.png",
+    "instruction": "I'd like a white turntable base, with the horn color kept the same.",
+    "candidates": [
+      "78a7e486b78bcae03a1e795d.png",
+      "ac0efe366d290aa68cfdb82e.png"
+    ]
+  },
+  {
+    "qid": "gramophone-1-scope0-0",
+    "split": "test",
+    "reference": "78a7e486b78bcae03a1e795d.png",
+    "instruction": "I'd like a bright green painted horn, with the base color kept the same.",
+    "candidates": [
+      "ac0efe366d290aa68cfdb82e.png",
+      "7a2667403981a3b521e0c459.png"
+    ]
+  },
+  {
+    "qid": "gramophone-1-scope0-1",
+    "split": "test",
+    "reference": "78a7e486b78bcae03a1e795d.png",
+    "instruction": "I'd like a bright green painted horn, together with a black turntable base.",
+    "candidates": [
+      "ac0efe366d290aa68cfdb82e.png",
+      "7a2667403981a3b521e0c459.png"
+    ]
+  },
+  {
+    "qid": "gramophone-1-scope1-0",
+    "split": "test",
+    "reference": "78a7e486b78bcae03a1e795d.png",
+    "instruction": "I'd like a black turntable base, with the horn color kept the same.",
+    "candidates": [
+      "fd67d39a479f64c5cfd64260.png",
+      "ac0efe366d290aa68cfdb82e.png"
+    ]
+  },
+  {
+    "qid": "gramophone-1-scope1-1",
+    "split": "test",
+    "reference": "78a7e486b78bcae03a1e795d.png",
+    "instruction": "I'd like a black turntable base, together with a bright green painted horn.",
+    "candidates": [
+      "fd67d39a479f64c5cfd64260.png",
+      "ac0efe366d290aa68cfdb82e.png"
+    ]
+  },
+  {
+    "qid": "gramophone-1-which-0",
+    "split": "test",
+    "reference": "78a7e486b78bcae03a1e795d.png",
+    "instruction": "I'd like a bright green painted horn, with the base color kept the same.",
+    "candidates": [
+      "fd67d39a479f64c5cfd64260.png",
+      "7a2667403981a3b521e0c459.png"
+    ]
+  },
+  {
+    "qid": "gramophone-1-which-1",
+    "split": "test",
+    "reference": "78a7e486b78bcae03a1e795d.png",
+    "instruction": "I'd like a black turntable base, with the horn color kept the same.",
+    "candidates": [
+      "fd67d39a479f64c5cfd64260.png",
+      "7a2667403981a3b521e0c459.png"
+    ]
+  },
+  {
+    "qid": "gramophone-2-scope0-0",
+    "split": "test",
+    "reference": "ac0efe366d290aa68cfdb82e.png",
+    "instruction": "I'd like a golden brass horn, with the base color kept the same.",
+    "candidates": [
+      "fd67d39a479f64c5cfd64260.png",
+      "78a7e486b78bcae03a1e795d.png"
+    ]
+  },
+  {
+    "qid": "gramophone-2-scope0-1",
+    "split": "test",
+    "reference": "ac0efe366d290aa68cfdb82e.png",
+    "instruction": "I'd like a golden brass horn, together with a white turntable base.",
+    "candidates": [
+      "fd67d39a479f64c5cfd64260.png",
+      "78a7e486b78bcae03a1e795d.png"
+    ]
+  },
+  {
+    "qid": "gramophone-2-scope1-0",
+    "split": "test",
+    "reference": "ac0efe366d290aa68cfdb82e.png",
+    "instruction": "I'd like a white turntable base, with the horn color kept the same.",
+    "candidates": [
+      "7a2667403981a3b521e0c459.png",
+      "78a7e486b78bcae03a1e795d.png"
+    ]
+  },
+  {
+    "qid": "gramophone-2-scope1-1",
+    "split": "test",
+    "reference": "ac0efe366d290aa68cfdb82e.png",
+    "instruction": "I'd like a white turntable base, together with a golden brass horn.",
+    "candidates": [
+      "7a2667403981a3b521e0c459.png",
+      "78a7e486b78bcae03a1e795d.png"
+    ]
+  },
+  {
+    "qid": "gramophone-2-which-0",
+    "split": "test",
+    "reference": "ac0efe366d290aa68cfdb82e.png",
+    "instruction": "I'd like a golden brass horn, with the base color kept the same.",
+    "candidates": [
+      "7a2667403981a3b521e0c459.png",
+      "fd67d39a479f64c5cfd64260.png"
+    ]
+  },
+  {
+    "qid": "gramophone-2-which-1",
+    "split": "test",
+    "reference": "ac0efe366d290aa68cfdb82e.png",
+    "instruction": "I'd like a white turntable base, with the horn color kept the same.",
+    "candidates": [
+      "7a2667403981a3b521e0c459.png",
+      "fd67d39a479f64c5cfd64260.png"
+    ]
+  },
+  {
+    "qid": "gramophone-3-scope0-0",
+    "split": "test",
+    "reference": "7a2667403981a3b521e0c459.png",
+    "instruction": "I'd like a golden brass horn, with the base color kept the same.",
+    "candidates": [
+      "78a7e486b78bcae03a1e795d.png",
+      "fd67d39a479f64c5cfd64260.png"
+    ]
+  },
+  {
+    "qid": "gramophone-3-scope0-1",
+    "split": "test",
+    "reference": "7a2667403981a3b521e0c459.png",
+    "instruction": "I'd like a golden brass horn, together with a black turntable base.",
+    "candidates": [
+      "78a7e486b78bcae03a1e795d.png",
+      "fd67d39a479f64c5cfd64260.png"
+    ]
+  },
+  {
+    "qid": "gramophone-3-scope1-0",
+    "split": "test",
+    "reference": "7a2667403981a3b521e0c459.png",
+    "instruction": "I'd like a black turntable base, with the horn color kept the same.",
+    "candidates": [
+      "ac0efe366d290aa68cfdb82e.png",
+      "fd67d39a479f64c5cfd64260.png"
+    ]
+  },
+  {
+    "qid": "gramophone-3-scope1-1",
+    "split": "test",
+    "reference": "7a2667403981a3b521e0c459.png",
+    "instruction": "I'd like a black turntable base, together with a golden brass horn.",
+    "candidates": [
+      "ac0efe366d290aa68cfdb82e.png",
+      "fd67d39a479f64c5cfd64260.png"
+    ]
+  },
+  {
+    "qid": "gramophone-3-which-0",
+    "split": "test",
+    "reference": "7a2667403981a3b521e0c459.png",
+    "instruction": "I'd like a golden brass horn, with the base color kept the same.",
+    "candidates": [
+      "ac0efe366d290aa68cfdb82e.png",
+      "78a7e486b78bcae03a1e795d.png"
+    ]
+  },
+  {
+    "qid": "gramophone-3-which-1",
+    "split": "test",
+    "reference": "7a2667403981a3b521e0c459.png",
+    "instruction": "I'd like a black turntable base, with the horn color kept the same.",
+    "candidates": [
+      "ac0efe366d290aa68cfdb82e.png",
+      "78a7e486b78bcae03a1e795d.png"
+    ]
+  },
+  {
+    "qid": "gardening-0-scope0-0",
+    "split": "test",
+    "reference": "003531d06f53f14a31c93e54.png",
+    "instruction": "I'd like a terracotta flowerpot, with the right gardening item kept the same.",
+    "candidates": [
+      "96b2778dd2a3c256eb0d5fb2.png",
+      "2e8baf1e4bb338997357b4cb.png"
+    ]
+  },
+  {
+    "qid": "gardening-0-scope0-1",
+    "split": "test",
+    "reference": "003531d06f53f14a31c93e54.png",
+    "instruction": "I'd like a terracotta flowerpot, together with a yellow gardening glove.",
+    "candidates": [
+      "96b2778dd2a3c256eb0d5fb2.png",
+      "2e8baf1e4bb338997357b4cb.png"
+    ]
+  },
+  {
+    "qid": "gardening-0-scope1-0",
+    "split": "test",
+    "reference": "003531d06f53f14a31c93e54.png",
+    "instruction": "I'd like a yellow gardening glove, with the left gardening item kept the same.",
+    "candidates": [
+      "96b2778dd2a3c256eb0d5fb2.png",
+      "6a5d2e2df10aa13de1eb1413.png"
+    ]
+  },
+  {
+    "qid": "gardening-0-scope1-1",
+    "split": "test",
+    "reference": "003531d06f53f14a31c93e54.png",
+    "instruction": "I'd like a yellow gardening glove, together with a terracotta flowerpot.",
+    "candidates": [
+      "96b2778dd2a3c256eb0d5fb2.png",
+      "6a5d2e2df10aa13de1eb1413.png"
+    ]
+  },
+  {
+    "qid": "gardening-0-which-0",
+    "split": "test",
+    "reference": "003531d06f53f14a31c93e54.png",
+    "instruction": "I'd like a terracotta flowerpot, with the right gardening item kept the same.",
+    "candidates": [
+      "2e8baf1e4bb338997357b4cb.png",
+      "6a5d2e2df10aa13de1eb1413.png"
+    ]
+  },
+  {
+    "qid": "gardening-0-which-1",
+    "split": "test",
+    "reference": "003531d06f53f14a31c93e54.png",
+    "instruction": "I'd like a yellow gardening glove, with the left gardening item kept the same.",
+    "candidates": [
+      "2e8baf1e4bb338997357b4cb.png",
+      "6a5d2e2df10aa13de1eb1413.png"
+    ]
+  },
+  {
+    "qid": "gardening-1-scope0-0",
+    "split": "test",
+    "reference": "6a5d2e2df10aa13de1eb1413.png",
+    "instruction": "I'd like a terracotta flowerpot, with the right gardening item kept the same.",
+    "candidates": [
+      "2e8baf1e4bb338997357b4cb.png",
+      "96b2778dd2a3c256eb0d5fb2.png"
+    ]
+  },
+  {
+    "qid": "gardening-1-scope0-1",
+    "split": "test",
+    "reference": "6a5d2e2df10aa13de1eb1413.png",
+    "instruction": "I'd like a terracotta flowerpot, together with a green hand trowel.",
+    "candidates": [
+      "2e8baf1e4bb338997357b4cb.png",
+      "96b2778dd2a3c256eb0d5fb2.png"
+    ]
+  },
+  {
+    "qid": "gardening-1-scope1-0",
+    "split": "test",
+    "reference": "6a5d2e2df10aa13de1eb1413.png",
+    "instruction": "I'd like a green hand trowel, with the left gardening item kept the same.",
+    "candidates": [
+      "2e8baf1e4bb338997357b4cb.png",
+      "003531d06f53f14a31c93e54.png"
+    ]
+  },
+  {
+    "qid": "gardening-1-scope1-1",
+    "split": "test",
+    "reference": "6a5d2e2df10aa13de1eb1413.png",
+    "instruction": "I'd like a green hand trowel, together with a terracotta flowerpot.",
+    "candidates": [
+      "2e8baf1e4bb338997357b4cb.png",
+      "003531d06f53f14a31c93e54.png"
+    ]
+  },
+  {
+    "qid": "gardening-1-which-0",
+    "split": "test",
+    "reference": "6a5d2e2df10aa13de1eb1413.png",
+    "instruction": "I'd like a terracotta flowerpot, with the right gardening item kept the same.",
+    "candidates": [
+      "96b2778dd2a3c256eb0d5fb2.png",
+      "003531d06f53f14a31c93e54.png"
+    ]
+  },
+  {
+    "qid": "gardening-1-which-1",
+    "split": "test",
+    "reference": "6a5d2e2df10aa13de1eb1413.png",
+    "instruction": "I'd like a green hand trowel, with the left gardening item kept the same.",
+    "candidates": [
+      "96b2778dd2a3c256eb0d5fb2.png",
+      "003531d06f53f14a31c93e54.png"
+    ]
+  },
+  {
+    "qid": "gardening-2-scope0-0",
+    "split": "test",
+    "reference": "2e8baf1e4bb338997357b4cb.png",
+    "instruction": "I'd like a silver watering can, with the right gardening item kept the same.",
+    "candidates": [
+      "6a5d2e2df10aa13de1eb1413.png",
+      "003531d06f53f14a31c93e54.png"
+    ]
+  },
+  {
+    "qid": "gardening-2-scope0-1",
+    "split": "test",
+    "reference": "2e8baf1e4bb338997357b4cb.png",
+    "instruction": "I'd like a silver watering can, together with a yellow gardening glove.",
+    "candidates": [
+      "6a5d2e2df10aa13de1eb1413.png",
+      "003531d06f53f14a31c93e54.png"
+    ]
+  },
+  {
+    "qid": "gardening-2-scope1-0",
+    "split": "test",
+    "reference": "2e8baf1e4bb338997357b4cb.png",
+    "instruction": "I'd like a yellow gardening glove, with the left gardening item kept the same.",
+    "candidates": [
+      "6a5d2e2df10aa13de1eb1413.png",
+      "96b2778dd2a3c256eb0d5fb2.png"
+    ]
+  },
+  {
+    "qid": "gardening-2-scope1-1",
+    "split": "test",
+    "reference": "2e8baf1e4bb338997357b4cb.png",
+    "instruction": "I'd like a yellow gardening glove, together with a silver watering can.",
+    "candidates": [
+      "6a5d2e2df10aa13de1eb1413.png",
+      "96b2778dd2a3c256eb0d5fb2.png"
+    ]
+  },
+  {
+    "qid": "gardening-2-which-0",
+    "split": "test",
+    "reference": "2e8baf1e4bb338997357b4cb.png",
+    "instruction": "I'd like a silver watering can, with the right gardening item kept the same.",
+    "candidates": [
+      "96b2778dd2a3c256eb0d5fb2.png",
+      "003531d06f53f14a31c93e54.png"
+    ]
+  },
+  {
+    "qid": "gardening-2-which-1",
+    "split": "test",
+    "reference": "2e8baf1e4bb338997357b4cb.png",
+    "instruction": "I'd like a yellow gardening glove, with the left gardening item kept the same.",
+    "candidates": [
+      "96b2778dd2a3c256eb0d5fb2.png",
+      "003531d06f53f14a31c93e54.png"
+    ]
+  },
+  {
+    "qid": "gardening-3-scope0-0",
+    "split": "test",
+    "reference": "96b2778dd2a3c256eb0d5fb2.png",
+    "instruction": "I'd like a silver watering can, with the right gardening item kept the same.",
+    "candidates": [
+      "6a5d2e2df10aa13de1eb1413.png",
+      "003531d06f53f14a31c93e54.png"
+    ]
+  },
+  {
+    "qid": "gardening-3-scope0-1",
+    "split": "test",
+    "reference": "96b2778dd2a3c256eb0d5fb2.png",
+    "instruction": "I'd like a silver watering can, together with a green hand trowel.",
+    "candidates": [
+      "6a5d2e2df10aa13de1eb1413.png",
+      "003531d06f53f14a31c93e54.png"
+    ]
+  },
+  {
+    "qid": "gardening-3-scope1-0",
+    "split": "test",
+    "reference": "96b2778dd2a3c256eb0d5fb2.png",
+    "instruction": "I'd like a green hand trowel, with the left gardening item kept the same.",
+    "candidates": [
+      "003531d06f53f14a31c93e54.png",
+      "2e8baf1e4bb338997357b4cb.png"
+    ]
+  },
+  {
+    "qid": "gardening-3-scope1-1",
+    "split": "test",
+    "reference": "96b2778dd2a3c256eb0d5fb2.png",
+    "instruction": "I'd like a green hand trowel, together with a silver watering can.",
+    "candidates": [
+      "003531d06f53f14a31c93e54.png",
+      "2e8baf1e4bb338997357b4cb.png"
+    ]
+  },
+  {
+    "qid": "gardening-3-which-0",
+    "split": "test",
+    "reference": "96b2778dd2a3c256eb0d5fb2.png",
+    "instruction": "I'd like a silver watering can, with the right gardening item kept the same.",
+    "candidates": [
+      "2e8baf1e4bb338997357b4cb.png",
+      "6a5d2e2df10aa13de1eb1413.png"
+    ]
+  },
+  {
+    "qid": "gardening-3-which-1",
+    "split": "test",
+    "reference": "96b2778dd2a3c256eb0d5fb2.png",
+    "instruction": "I'd like a green hand trowel, with the left gardening item kept the same.",
+    "candidates": [
+      "2e8baf1e4bb338997357b4cb.png",
+      "6a5d2e2df10aa13de1eb1413.png"
+    ]
+  },
+  {
+    "qid": "sofa-0-scope0-0",
+    "split": "test",
+    "reference": "affecd8d31bea39b6dfd9806.png",
+    "instruction": "I'd like a dark blue sofa, with the loose cushions kept the same.",
+    "candidates": [
+      "ebeddab4d2a2c13b8e647c83.png",
+      "2b542677ffbabb7029849697.png"
+    ]
+  },
+  {
+    "qid": "sofa-0-scope0-1",
+    "split": "test",
+    "reference": "affecd8d31bea39b6dfd9806.png",
+    "instruction": "I'd like a dark blue sofa, together with no throw pillows at all.",
+    "candidates": [
+      "ebeddab4d2a2c13b8e647c83.png",
+      "2b542677ffbabb7029849697.png"
+    ]
+  },
+  {
+    "qid": "sofa-0-scope1-0",
+    "split": "test",
+    "reference": "affecd8d31bea39b6dfd9806.png",
+    "instruction": "I'd like no throw pillows at all, with the sofa fabric color kept the same.",
+    "candidates": [
+      "e5e30d7302bf99a75efb8408.png",
+      "ebeddab4d2a2c13b8e647c83.png"
+    ]
+  },
+  {
+    "qid": "sofa-0-scope1-1",
+    "split": "test",
+    "reference": "affecd8d31bea39b6dfd9806.png",
+    "instruction": "I'd like no throw pillows at all, together with a dark blue sofa.",
+    "candidates": [
+      "e5e30d7302bf99a75efb8408.png",
+      "ebeddab4d2a2c13b8e647c83.png"
+    ]
+  },
+  {
+    "qid": "sofa-0-which-0",
+    "split": "test",
+    "reference": "affecd8d31bea39b6dfd9806.png",
+    "instruction": "I'd like a dark blue sofa, with the loose cushions kept the same.",
+    "candidates": [
+      "2b542677ffbabb7029849697.png",
+      "e5e30d7302bf99a75efb8408.png"
+    ]
+  },
+  {
+    "qid": "sofa-0-which-1",
+    "split": "test",
+    "reference": "affecd8d31bea39b6dfd9806.png",
+    "instruction": "I'd like no throw pillows at all, with the sofa fabric color kept the same.",
+    "candidates": [
+      "2b542677ffbabb7029849697.png",
+      "e5e30d7302bf99a75efb8408.png"
+    ]
+  },
+  {
+    "qid": "sofa-1-scope0-0",
+    "split": "test",
+    "reference": "e5e30d7302bf99a75efb8408.png",
+    "instruction": "I'd like a dark blue sofa, with the loose cushions kept the same.",
+    "candidates": [
+      "2b542677ffbabb7029849697.png",
+      "ebeddab4d2a2c13b8e647c83.png"
+    ]
+  },
+  {
+    "qid": "sofa-1-scope0-1",
+    "split": "test",
+    "reference": "e5e30d7302bf99a75efb8408.png",
+    "instruction": "I'd like a dark blue sofa, together with two large white throw pillows.",
+    "candidates": [
+      "2b542677ffbabb7029849697.png",
+      "ebeddab4d2a2c13b8e647c83.png"
+    ]
+  },
+  {
+    "qid": "sofa-1-scope1-0",
+    "split": "test",
+    "reference": "e5e30d7302bf99a75efb8408.png",
+    "instruction": "I'd like two large white throw pillows, with the sofa fabric color kept the same.",
+    "candidates": [
+      "affecd8d31bea39b6dfd9806.png",
+      "2b542677ffbabb7029849697.png"
+    ]
+  },
+  {
+    "qid": "sofa-1-scope1-1",
+    "split": "test",
+    "reference": "e5e30d7302bf99a75efb8408.png",
+    "instruction": "I'd like two large white throw pillows, together with a dark blue sofa.",
+    "candidates": [
+      "affecd8d31bea39b6dfd9806.png",
+      "2b542677ffbabb7029849697.png"
+    ]
+  },
+  {
+    "qid": "sofa-1-which-0",
+    "split": "test",
+    "reference": "e5e30d7302bf99a75efb8408.png",
+    "instruction": "I'd like a dark blue sofa, with the loose cushions kept the same.",
+    "candidates": [
+      "ebeddab4d2a2c13b8e647c83.png",
+      "affecd8d31bea39b6dfd9806.png"
+    ]
+  },
+  {
+    "qid": "sofa-1-which-1",
+    "split": "test",
+    "reference": "e5e30d7302bf99a75efb8408.png",
+    "instruction": "I'd like two large white throw pillows, with the sofa fabric color kept the same.",
+    "candidates": [
+      "ebeddab4d2a2c13b8e647c83.png",
+      "affecd8d31bea39b6dfd9806.png"
+    ]
+  },
+  {
+    "qid": "sofa-2-scope0-0",
+    "split": "test",
+    "reference": "2b542677ffbabb7029849697.png",
+    "instruction": "I'd like a burnt orange sofa, with the loose cushions kept the same.",
+    "candidates": [
+      "affecd8d31bea39b6dfd9806.png",
+      "e5e30d7302bf99a75efb8408.png"
+    ]
+  },
+  {
+    "qid": "sofa-2-scope0-1",
+    "split": "test",
+    "reference": "2b542677ffbabb7029849697.png",
+    "instruction": "I'd like a burnt orange sofa, together with no throw pillows at all.",
+    "candidates": [
+      "affecd8d31bea39b6dfd9806.png",
+      "e5e30d7302bf99a75efb8408.png"
+    ]
+  },
+  {
+    "qid": "sofa-2-scope1-0",
+    "split": "test",
+    "reference": "2b542677ffbabb7029849697.png",
+    "instruction": "I'd like no throw pillows at all, with the sofa fabric color kept the same.",
+    "candidates": [
+      "e5e30d7302bf99a75efb8408.png",
+      "ebeddab4d2a2c13b8e647c83.png"
+    ]
+  },
+  {
+    "qid": "sofa-2-scope1-1",
+    "split": "test",
+    "reference": "2b542677ffbabb7029849697.png",
+    "instruction": "I'd like no throw pillows at all, together with a burnt orange sofa.",
+    "candidates": [
+      "e5e30d7302bf99a75efb8408.png",
+      "ebeddab4d2a2c13b8e647c83.png"
+    ]
+  },
+  {
+    "qid": "sofa-2-which-0",
+    "split": "test",
+    "reference": "2b542677ffbabb7029849697.png",
+    "instruction": "I'd like a burnt orange sofa, with the loose cushions kept the same.",
+    "candidates": [
+      "affecd8d31bea39b6dfd9806.png",
+      "ebeddab4d2a2c13b8e647c83.png"
+    ]
+  },
+  {
+    "qid": "sofa-2-which-1",
+    "split": "test",
+    "reference": "2b542677ffbabb7029849697.png",
+    "instruction": "I'd like no throw pillows at all, with the sofa fabric color kept the same.",
+    "candidates": [
+      "affecd8d31bea39b6dfd9806.png",
+      "ebeddab4d2a2c13b8e647c83.png"
+    ]
+  },
+  {
+    "qid": "sofa-3-scope0-0",
+    "split": "test",
+    "reference": "ebeddab4d2a2c13b8e647c83.png",
+    "instruction": "I'd like a burnt orange sofa, with the loose cushions kept the same.",
+    "candidates": [
+      "affecd8d31bea39b6dfd9806.png",
+      "e5e30d7302bf99a75efb8408.png"
+    ]
+  },
+  {
+    "qid": "sofa-3-scope0-1",
+    "split": "test",
+    "reference": "ebeddab4d2a2c13b8e647c83.png",
+    "instruction": "I'd like a burnt orange sofa, together with two large white throw pillows.",
+    "candidates": [
+      "affecd8d31bea39b6dfd9806.png",
+      "e5e30d7302bf99a75efb8408.png"
+    ]
+  },
+  {
+    "qid": "sofa-3-scope1-0",
+    "split": "test",
+    "reference": "ebeddab4d2a2c13b8e647c83.png",
+    "instruction": "I'd like two large white throw pillows, with the sofa fabric color kept the same.",
+    "candidates": [
+      "2b542677ffbabb7029849697.png",
+      "affecd8d31bea39b6dfd9806.png"
+    ]
+  },
+  {
+    "qid": "sofa-3-scope1-1",
+    "split": "test",
+    "reference": "ebeddab4d2a2c13b8e647c83.png",
+    "instruction": "I'd like two large white throw pillows, together with a burnt orange sofa.",
+    "candidates": [
+      "2b542677ffbabb7029849697.png",
+      "affecd8d31bea39b6dfd9806.png"
+    ]
+  },
+  {
+    "qid": "sofa-3-which-0",
+    "split": "test",
+    "reference": "ebeddab4d2a2c13b8e647c83.png",
+    "instruction": "I'd like a burnt orange sofa, with the loose cushions kept the same.",
+    "candidates": [
+      "2b542677ffbabb7029849697.png",
+      "e5e30d7302bf99a75efb8408.png"
+    ]
+  },
+  {
+    "qid": "sofa-3-which-1",
+    "split": "test",
+    "reference": "ebeddab4d2a2c13b8e647c83.png",
+    "instruction": "I'd like two large white throw pillows, with the sofa fabric color kept the same.",
+    "candidates": [
+      "2b542677ffbabb7029849697.png",
+      "e5e30d7302bf99a75efb8408.png"
+    ]
+  },
+  {
+    "qid": "sneaker-0-scope0-0",
+    "split": "test",
+    "reference": "b636b744b11bd0f5f956d67b.png",
+    "instruction": "I'd like a dark green sneaker upper, with the shoe fastening kept the same.",
+    "candidates": [
+      "809f35d5a1d09aaefa45acf8.png",
+      "f5bf28ad1d13a41a6d1860cb.png"
+    ]
+  },
+  {
+    "qid": "sneaker-0-scope0-1",
+    "split": "test",
+    "reference": "b636b744b11bd0f5f956d67b.png",
+    "instruction": "I'd like a dark green sneaker upper, together with broad white hook-and-loop straps.",
+    "candidates": [
+      "809f35d5a1d09aaefa45acf8.png",
+      "f5bf28ad1d13a41a6d1860cb.png"
+    ]
+  },
+  {
+    "qid": "sneaker-0-scope1-0",
+    "split": "test",
+    "reference": "b636b744b11bd0f5f956d67b.png",
+    "instruction": "I'd like broad white hook-and-loop straps, with the upper color kept the same.",
+    "candidates": [
+      "809f35d5a1d09aaefa45acf8.png",
+      "933b1f2f5273627e8fbb2f8a.png"
+    ]
+  },
+  {
+    "qid": "sneaker-0-scope1-1",
+    "split": "test",
+    "reference": "b636b744b11bd0f5f956d67b.png",
+    "instruction": "I'd like broad white hook-and-loop straps, together with a dark green sneaker upper.",
+    "candidates": [
+      "809f35d5a1d09aaefa45acf8.png",
+      "933b1f2f5273627e8fbb2f8a.png"
+    ]
+  },
+  {
+    "qid": "sneaker-0-which-0",
+    "split": "test",
+    "reference": "b636b744b11bd0f5f956d67b.png",
+    "instruction": "I'd like a dark green sneaker upper, with the shoe fastening kept the same.",
+    "candidates": [
+      "933b1f2f5273627e8fbb2f8a.png",
+      "f5bf28ad1d13a41a6d1860cb.png"
+    ]
+  },
+  {
+    "qid": "sneaker-0-which-1",
+    "split": "test",
+    "reference": "b636b744b11bd0f5f956d67b.png",
+    "instruction": "I'd like broad white hook-and-loop straps, with the upper color kept the same.",
+    "candidates": [
+      "933b1f2f5273627e8fbb2f8a.png",
+      "f5bf28ad1d13a41a6d1860cb.png"
+    ]
+  },
+  {
+    "qid": "sneaker-1-scope0-0",
+    "split": "test",
+    "reference": "933b1f2f5273627e8fbb2f8a.png",
+    "instruction": "I'd like a dark green sneaker upper, with the shoe fastening kept the same.",
+    "candidates": [
+      "809f35d5a1d09aaefa45acf8.png",
+      "f5bf28ad1d13a41a6d1860cb.png"
+    ]
+  },
+  {
+    "qid": "sneaker-1-scope0-1",
+    "split": "test",
+    "reference": "933b1f2f5273627e8fbb2f8a.png",
+    "instruction": "I'd like a dark green sneaker upper, together with white crisscross laces.",
+    "candidates": [
+      "809f35d5a1d09aaefa45acf8.png",
+      "f5bf28ad1d13a41a6d1860cb.png"
+    ]
+  },
+  {
+    "qid": "sneaker-1-scope1-0",
+    "split": "test",
+    "reference": "933b1f2f5273627e8fbb2f8a.png",
+    "instruction": "I'd like white crisscross laces, with the upper color kept the same.",
+    "candidates": [
+      "b636b744b11bd0f5f956d67b.png",
+      "f5bf28ad1d13a41a6d1860cb.png"
+    ]
+  },
+  {
+    "qid": "sneaker-1-scope1-1",
+    "split": "test",
+    "reference": "933b1f2f5273627e8fbb2f8a.png",
+    "instruction": "I'd like white crisscross laces, together with a dark green sneaker upper.",
+    "candidates": [
+      "b636b744b11bd0f5f956d67b.png",
+      "f5bf28ad1d13a41a6d1860cb.png"
+    ]
+  },
+  {
+    "qid": "sneaker-1-which-0",
+    "split": "test",
+    "reference": "933b1f2f5273627e8fbb2f8a.png",
+    "instruction": "I'd like a dark green sneaker upper, with the shoe fastening kept the same.",
+    "candidates": [
+      "809f35d5a1d09aaefa45acf8.png",
+      "b636b744b11bd0f5f956d67b.png"
+    ]
+  },
+  {
+    "qid": "sneaker-1-which-1",
+    "split": "test",
+    "reference": "933b1f2f5273627e8fbb2f8a.png",
+    "instruction": "I'd like white crisscross laces, with the upper color kept the same.",
+    "candidates": [
+      "809f35d5a1d09aaefa45acf8.png",
+      "b636b744b11bd0f5f956d67b.png"
+    ]
+  },
+  {
+    "qid": "sneaker-2-scope0-0",
+    "split": "test",
+    "reference": "f5bf28ad1d13a41a6d1860cb.png",
+    "instruction": "I'd like a red sneaker upper, with the shoe fastening kept the same.",
+    "candidates": [
+      "b636b744b11bd0f5f956d67b.png",
+      "933b1f2f5273627e8fbb2f8a.png"
+    ]
+  },
+  {
+    "qid": "sneaker-2-scope0-1",
+    "split": "test",
+    "reference": "f5bf28ad1d13a41a6d1860cb.png",
+    "instruction": "I'd like a red sneaker upper, together with broad white hook-and-loop straps.",
+    "candidates": [
+      "b636b744b11bd0f5f956d67b.png",
+      "933b1f2f5273627e8fbb2f8a.png"
+    ]
+  },
+  {
+    "qid": "sneaker-2-scope1-0",
+    "split": "test",
+    "reference": "f5bf28ad1d13a41a6d1860cb.png",
+    "instruction": "I'd like broad white hook-and-loop straps, with the upper color kept the same.",
+    "candidates": [
+      "809f35d5a1d09aaefa45acf8.png",
+      "933b1f2f5273627e8fbb2f8a.png"
+    ]
+  },
+  {
+    "qid": "sneaker-2-scope1-1",
+    "split": "test",
+    "reference": "f5bf28ad1d13a41a6d1860cb.png",
+    "instruction": "I'd like broad white hook-and-loop straps, together with a red sneaker upper.",
+    "candidates": [
+      "809f35d5a1d09aaefa45acf8.png",
+      "933b1f2f5273627e8fbb2f8a.png"
+    ]
+  },
+  {
+    "qid": "sneaker-2-which-0",
+    "split": "test",
+    "reference": "f5bf28ad1d13a41a6d1860cb.png",
+    "instruction": "I'd like a red sneaker upper, with the shoe fastening kept the same.",
+    "candidates": [
+      "b636b744b11bd0f5f956d67b.png",
+      "809f35d5a1d09aaefa45acf8.png"
+    ]
+  },
+  {
+    "qid": "sneaker-2-which-1",
+    "split": "test",
+    "reference": "f5bf28ad1d13a41a6d1860cb.png",
+    "instruction": "I'd like broad white hook-and-loop straps, with the upper color kept the same.",
+    "candidates": [
+      "b636b744b11bd0f5f956d67b.png",
+      "809f35d5a1d09aaefa45acf8.png"
+    ]
+  },
+  {
+    "qid": "sneaker-3-scope0-0",
+    "split": "test",
+    "reference": "809f35d5a1d09aaefa45acf8.png",
+    "instruction": "I'd like a red sneaker upper, with the shoe fastening kept the same.",
+    "candidates": [
+      "b636b744b11bd0f5f956d67b.png",
+      "933b1f2f5273627e8fbb2f8a.png"
+    ]
+  },
+  {
+    "qid": "sneaker-3-scope0-1",
+    "split": "test",
+    "reference": "809f35d5a1d09aaefa45acf8.png",
+    "instruction": "I'd like a red sneaker upper, together with white crisscross laces.",
+    "candidates": [
+      "b636b744b11bd0f5f956d67b.png",
+      "933b1f2f5273627e8fbb2f8a.png"
+    ]
+  },
+  {
+    "qid": "sneaker-3-scope1-0",
+    "split": "test",
+    "reference": "809f35d5a1d09aaefa45acf8.png",
+    "instruction": "I'd like white crisscross laces, with the upper color kept the same.",
+    "candidates": [
+      "b636b744b11bd0f5f956d67b.png",
+      "f5bf28ad1d13a41a6d1860cb.png"
+    ]
+  },
+  {
+    "qid": "sneaker-3-scope1-1",
+    "split": "test",
+    "reference": "809f35d5a1d09aaefa45acf8.png",
+    "instruction": "I'd like white crisscross laces, together with a red sneaker upper.",
+    "candidates": [
+      "b636b744b11bd0f5f956d67b.png",
+      "f5bf28ad1d13a41a6d1860cb.png"
+    ]
+  },
+  {
+    "qid": "sneaker-3-which-0",
+    "split": "test",
+    "reference": "809f35d5a1d09aaefa45acf8.png",
+    "instruction": "I'd like a red sneaker upper, with the shoe fastening kept the same.",
+    "candidates": [
+      "f5bf28ad1d13a41a6d1860cb.png",
+      "933b1f2f5273627e8fbb2f8a.png"
+    ]
+  },
+  {
+    "qid": "sneaker-3-which-1",
+    "split": "test",
+    "reference": "809f35d5a1d09aaefa45acf8.png",
+    "instruction": "I'd like white crisscross laces, with the upper color kept the same.",
+    "candidates": [
+      "f5bf28ad1d13a41a6d1860cb.png",
+      "933b1f2f5273627e8fbb2f8a.png"
+    ]
+  },
+  {
+    "qid": "service-0-scope0-0",
+    "split": "test",
+    "reference": "94db66db00dfa31fafe4cf77.png",
+    "instruction": "I'd like a blue lampshade, with the base shape kept the same.",
+    "candidates": [
+      "67567b8887c650ac5e5b29d8.png",
+      "05b0a4d86ae6aab1e6f971b0.png"
+    ]
+  },
+  {
+    "qid": "service-0-scope0-1",
+    "split": "test",
+    "reference": "94db66db00dfa31fafe4cf77.png",
+    "instruction": "I'd like a blue lampshade, together with a cubical white base.",
+    "candidates": [
+      "67567b8887c650ac5e5b29d8.png",
+      "05b0a4d86ae6aab1e6f971b0.png"
+    ]
+  },
+  {
+    "qid": "service-0-scope1-0",
+    "split": "test",
+    "reference": "94db66db00dfa31fafe4cf77.png",
+    "instruction": "I'd like a cubical white base, with the lampshade color kept the same.",
+    "candidates": [
+      "05b0a4d86ae6aab1e6f971b0.png",
+      "2748ffcb16b47f75a8696cb2.png"
+    ]
+  },
+  {
+    "qid": "service-0-scope1-1",
+    "split": "test",
+    "reference": "94db66db00dfa31fafe4cf77.png",
+    "instruction": "I'd like a cubical white base, together with a blue lampshade.",
+    "candidates": [
+      "05b0a4d86ae6aab1e6f971b0.png",
+      "2748ffcb16b47f75a8696cb2.png"
+    ]
+  },
+  {
+    "qid": "service-0-which-0",
+    "split": "test",
+    "reference": "94db66db00dfa31fafe4cf77.png",
+    "instruction": "I'd like a blue lampshade, with the base shape kept the same.",
+    "candidates": [
+      "67567b8887c650ac5e5b29d8.png",
+      "2748ffcb16b47f75a8696cb2.png"
+    ]
+  },
+  {
+    "qid": "service-0-which-1",
+    "split": "test",
+    "reference": "94db66db00dfa31fafe4cf77.png",
+    "instruction": "I'd like a cubical white base, with the lampshade color kept the same.",
+    "candidates": [
+      "67567b8887c650ac5e5b29d8.png",
+      "2748ffcb16b47f75a8696cb2.png"
+    ]
+  },
+  {
+    "qid": "service-1-scope0-0",
+    "split": "test",
+    "reference": "2748ffcb16b47f75a8696cb2.png",
+    "instruction": "I'd like a blue lampshade, with the base shape kept the same.",
+    "candidates": [
+      "05b0a4d86ae6aab1e6f971b0.png",
+      "67567b8887c650ac5e5b29d8.png"
+    ]
+  },
+  {
+    "qid": "service-1-scope0-1",
+    "split": "test",
+    "reference": "2748ffcb16b47f75a8696cb2.png",
+    "instruction": "I'd like a blue lampshade, together with a spherical white base.",
+    "candidates": [
+      "05b0a4d86ae6aab1e6f971b0.png",
+      "67567b8887c650ac5e5b29d8.png"
+    ]
+  },
+  {
+    "qid": "service-1-scope1-0",
+    "split": "test",
+    "reference": "2748ffcb16b47f75a8696cb2.png",
+    "instruction": "I'd like a spherical white base, with the lampshade color kept the same.",
+    "candidates": [
+      "67567b8887c650ac5e5b29d8.png",
+      "94db66db00dfa31fafe4cf77.png"
+    ]
+  },
+  {
+    "qid": "service-1-scope1-1",
+    "split": "test",
+    "reference": "2748ffcb16b47f75a8696cb2.png",
+    "instruction": "I'd like a spherical white base, together with a blue lampshade.",
+    "candidates": [
+      "67567b8887c650ac5e5b29d8.png",
+      "94db66db00dfa31fafe4cf77.png"
+    ]
+  },
+  {
+    "qid": "service-1-which-0",
+    "split": "test",
+    "reference": "2748ffcb16b47f75a8696cb2.png",
+    "instruction": "I'd like a blue lampshade, with the base shape kept the same.",
+    "candidates": [
+      "05b0a4d86ae6aab1e6f971b0.png",
+      "94db66db00dfa31fafe4cf77.png"
+    ]
+  },
+  {
+    "qid": "service-1-which-1",
+    "split": "test",
+    "reference": "2748ffcb16b47f75a8696cb2.png",
+    "instruction": "I'd like a spherical white base, with the lampshade color kept the same.",
+    "candidates": [
+      "05b0a4d86ae6aab1e6f971b0.png",
+      "94db66db00dfa31fafe4cf77.png"
+    ]
+  },
+  {
+    "qid": "service-2-scope0-0",
+    "split": "test",
+    "reference": "67567b8887c650ac5e5b29d8.png",
+    "instruction": "I'd like a yellow lampshade, with the base shape kept the same.",
+    "candidates": [
+      "94db66db00dfa31fafe4cf77.png",
+      "2748ffcb16b47f75a8696cb2.png"
+    ]
+  },
+  {
+    "qid": "service-2-scope0-1",
+    "split": "test",
+    "reference": "67567b8887c650ac5e5b29d8.png",
+    "instruction": "I'd like a yellow lampshade, together with a cubical white base.",
+    "candidates": [
+      "94db66db00dfa31fafe4cf77.png",
+      "2748ffcb16b47f75a8696cb2.png"
+    ]
+  },
+  {
+    "qid": "service-2-scope1-0",
+    "split": "test",
+    "reference": "67567b8887c650ac5e5b29d8.png",
+    "instruction": "I'd like a cubical white base, with the lampshade color kept the same.",
+    "candidates": [
+      "2748ffcb16b47f75a8696cb2.png",
+      "05b0a4d86ae6aab1e6f971b0.png"
+    ]
+  },
+  {
+    "qid": "service-2-scope1-1",
+    "split": "test",
+    "reference": "67567b8887c650ac5e5b29d8.png",
+    "instruction": "I'd like a cubical white base, together with a yellow lampshade.",
+    "candidates": [
+      "2748ffcb16b47f75a8696cb2.png",
+      "05b0a4d86ae6aab1e6f971b0.png"
+    ]
+  },
+  {
+    "qid": "service-2-which-0",
+    "split": "test",
+    "reference": "67567b8887c650ac5e5b29d8.png",
+    "instruction": "I'd like a yellow lampshade, with the base shape kept the same.",
+    "candidates": [
+      "94db66db00dfa31fafe4cf77.png",
+      "05b0a4d86ae6aab1e6f971b0.png"
+    ]
+  },
+  {
+    "qid": "service-2-which-1",
+    "split": "test",
+    "reference": "67567b8887c650ac5e5b29d8.png",
+    "instruction": "I'd like a cubical white base, with the lampshade color kept the same.",
+    "candidates": [
+      "94db66db00dfa31fafe4cf77.png",
+      "05b0a4d86ae6aab1e6f971b0.png"
+    ]
+  },
+  {
+    "qid": "service-3-scope0-0",
+    "split": "test",
+    "reference": "05b0a4d86ae6aab1e6f971b0.png",
+    "instruction": "I'd like a yellow lampshade, with the base shape kept the same.",
+    "candidates": [
+      "94db66db00dfa31fafe4cf77.png",
+      "2748ffcb16b47f75a8696cb2.png"
+    ]
+  },
+  {
+    "qid": "service-3-scope0-1",
+    "split": "test",
+    "reference": "05b0a4d86ae6aab1e6f971b0.png",
+    "instruction": "I'd like a yellow lampshade, together with a spherical white base.",
+    "candidates": [
+      "94db66db00dfa31fafe4cf77.png",
+      "2748ffcb16b47f75a8696cb2.png"
+    ]
+  },
+  {
+    "qid": "service-3-scope1-0",
+    "split": "test",
+    "reference": "05b0a4d86ae6aab1e6f971b0.png",
+    "instruction": "I'd like a spherical white base, with the lampshade color kept the same.",
+    "candidates": [
+      "67567b8887c650ac5e5b29d8.png",
+      "94db66db00dfa31fafe4cf77.png"
+    ]
+  },
+  {
+    "qid": "service-3-scope1-1",
+    "split": "test",
+    "reference": "05b0a4d86ae6aab1e6f971b0.png",
+    "instruction": "I'd like a spherical white base, together with a yellow lampshade.",
+    "candidates": [
+      "67567b8887c650ac5e5b29d8.png",
+      "94db66db00dfa31fafe4cf77.png"
+    ]
+  },
+  {
+    "qid": "service-3-which-0",
+    "split": "test",
+    "reference": "05b0a4d86ae6aab1e6f971b0.png",
+    "instruction": "I'd like a yellow lampshade, with the base shape kept the same.",
+    "candidates": [
+      "2748ffcb16b47f75a8696cb2.png",
+      "67567b8887c650ac5e5b29d8.png"
+    ]
+  },
+  {
+    "qid": "service-3-which-1",
+    "split": "test",
+    "reference": "05b0a4d86ae6aab1e6f971b0.png",
+    "instruction": "I'd like a spherical white base, with the lampshade color kept the same.",
+    "candidates": [
+      "2748ffcb16b47f75a8696cb2.png",
+      "67567b8887c650ac5e5b29d8.png"
+    ]
+  },
+  {
+    "qid": "beach-0-scope0-0",
+    "split": "test",
+    "reference": "db1610510686a0f7da9c65f5.png",
+    "instruction": "I'd like a white starfish, with the right beach item kept the same.",
+    "candidates": [
+      "e20b721edaa49b595d333085.png",
+      "b7179ac8e915fa7311b9c05d.png"
+    ]
+  },
+  {
+    "qid": "beach-0-scope0-1",
+    "split": "test",
+    "reference": "db1610510686a0f7da9c65f5.png",
+    "instruction": "I'd like a white starfish, together with a blue toy spade.",
+    "candidates": [
+      "e20b721edaa49b595d333085.png",
+      "b7179ac8e915fa7311b9c05d.png"
+    ]
+  },
+  {
+    "qid": "beach-0-scope1-0",
+    "split": "test",
+    "reference": "db1610510686a0f7da9c65f5.png",
+    "instruction": "I'd like a blue toy spade, with the left beach item kept the same.",
+    "candidates": [
+      "98116f017670e798cff3248b.png",
+      "e20b721edaa49b595d333085.png"
+    ]
+  },
+  {
+    "qid": "beach-0-scope1-1",
+    "split": "test",
+    "reference": "db1610510686a0f7da9c65f5.png",
+    "instruction": "I'd like a blue toy spade, together with a white starfish.",
+    "candidates": [
+      "98116f017670e798cff3248b.png",
+      "e20b721edaa49b595d333085.png"
+    ]
+  },
+  {
+    "qid": "beach-0-which-0",
+    "split": "test",
+    "reference": "db1610510686a0f7da9c65f5.png",
+    "instruction": "I'd like a white starfish, with the right beach item kept the same.",
+    "candidates": [
+      "98116f017670e798cff3248b.png",
+      "b7179ac8e915fa7311b9c05d.png"
+    ]
+  },
+  {
+    "qid": "beach-0-which-1",
+    "split": "test",
+    "reference": "db1610510686a0f7da9c65f5.png",
+    "instruction": "I'd like a blue toy spade, with the left beach item kept the same.",
+    "candidates": [
+      "98116f017670e798cff3248b.png",
+      "b7179ac8e915fa7311b9c05d.png"
+    ]
+  },
+  {
+    "qid": "beach-1-scope0-0",
+    "split": "test",
+    "reference": "98116f017670e798cff3248b.png",
+    "instruction": "I'd like a white starfish, with the right beach item kept the same.",
+    "candidates": [
+      "b7179ac8e915fa7311b9c05d.png",
+      "e20b721edaa49b595d333085.png"
+    ]
+  },
+  {
+    "qid": "beach-1-scope0-1",
+    "split": "test",
+    "reference": "98116f017670e798cff3248b.png",
+    "instruction": "I'd like a white starfish, together with a small red pail.",
+    "candidates": [
+      "b7179ac8e915fa7311b9c05d.png",
+      "e20b721edaa49b595d333085.png"
+    ]
+  },
+  {
+    "qid": "beach-1-scope1-0",
+    "split": "test",
+    "reference": "98116f017670e798cff3248b.png",
+    "instruction": "I'd like a small red pail, with the left beach item kept the same.",
+    "candidates": [
+      "b7179ac8e915fa7311b9c05d.png",
+      "db1610510686a0f7da9c65f5.png"
+    ]
+  },
+  {
+    "qid": "beach-1-scope1-1",
+    "split": "test",
+    "reference": "98116f017670e798cff3248b.png",
+    "instruction": "I'd like a small red pail, together with a white starfish.",
+    "candidates": [
+      "b7179ac8e915fa7311b9c05d.png",
+      "db1610510686a0f7da9c65f5.png"
+    ]
+  },
+  {
+    "qid": "beach-1-which-0",
+    "split": "test",
+    "reference": "98116f017670e798cff3248b.png",
+    "instruction": "I'd like a white starfish, with the right beach item kept the same.",
+    "candidates": [
+      "db1610510686a0f7da9c65f5.png",
+      "e20b721edaa49b595d333085.png"
+    ]
+  },
+  {
+    "qid": "beach-1-which-1",
+    "split": "test",
+    "reference": "98116f017670e798cff3248b.png",
+    "instruction": "I'd like a small red pail, with the left beach item kept the same.",
+    "candidates": [
+      "db1610510686a0f7da9c65f5.png",
+      "e20b721edaa49b595d333085.png"
+    ]
+  },
+  {
+    "qid": "beach-2-scope0-0",
+    "split": "test",
+    "reference": "b7179ac8e915fa7311b9c05d.png",
+    "instruction": "I'd like a pink conch shell, with the right beach item kept the same.",
+    "candidates": [
+      "98116f017670e798cff3248b.png",
+      "db1610510686a0f7da9c65f5.png"
+    ]
+  },
+  {
+    "qid": "beach-2-scope0-1",
+    "split": "test",
+    "reference": "b7179ac8e915fa7311b9c05d.png",
+    "instruction": "I'd like a pink conch shell, together with a blue toy spade.",
+    "candidates": [
+      "98116f017670e798cff3248b.png",
+      "db1610510686a0f7da9c65f5.png"
+    ]
+  },
+  {
+    "qid": "beach-2-scope1-0",
+    "split": "test",
+    "reference": "b7179ac8e915fa7311b9c05d.png",
+    "instruction": "I'd like a blue toy spade, with the left beach item kept the same.",
+    "candidates": [
+      "e20b721edaa49b595d333085.png",
+      "98116f017670e798cff3248b.png"
+    ]
+  },
+  {
+    "qid": "beach-2-scope1-1",
+    "split": "test",
+    "reference": "b7179ac8e915fa7311b9c05d.png",
+    "instruction": "I'd like a blue toy spade, together with a pink conch shell.",
+    "candidates": [
+      "e20b721edaa49b595d333085.png",
+      "98116f017670e798cff3248b.png"
+    ]
+  },
+  {
+    "qid": "beach-2-which-0",
+    "split": "test",
+    "reference": "b7179ac8e915fa7311b9c05d.png",
+    "instruction": "I'd like a pink conch shell, with the right beach item kept the same.",
+    "candidates": [
+      "e20b721edaa49b595d333085.png",
+      "db1610510686a0f7da9c65f5.png"
+    ]
+  },
+  {
+    "qid": "beach-2-which-1",
+    "split": "test",
+    "reference": "b7179ac8e915fa7311b9c05d.png",
+    "instruction": "I'd like a blue toy spade, with the left beach item kept the same.",
+    "candidates": [
+      "e20b721edaa49b595d333085.png",
+      "db1610510686a0f7da9c65f5.png"
+    ]
+  },
+  {
+    "qid": "beach-3-scope0-0",
+    "split": "test",
+    "reference": "e20b721edaa49b595d333085.png",
+    "instruction": "I'd like a pink conch shell, with the right beach item kept the same.",
+    "candidates": [
+      "db1610510686a0f7da9c65f5.png",
+      "98116f017670e798cff3248b.png"
+    ]
+  },
+  {
+    "qid": "beach-3-scope0-1",
+    "split": "test",
+    "reference": "e20b721edaa49b595d333085.png",
+    "instruction": "I'd like a pink conch shell, together with a small red pail.",
+    "candidates": [
+      "db1610510686a0f7da9c65f5.png",
+      "98116f017670e798cff3248b.png"
+    ]
+  },
+  {
+    "qid": "beach-3-scope1-0",
+    "split": "test",
+    "reference": "e20b721edaa49b595d333085.png",
+    "instruction": "I'd like a small red pail, with the left beach item kept the same.",
+    "candidates": [
+      "db1610510686a0f7da9c65f5.png",
+      "b7179ac8e915fa7311b9c05d.png"
+    ]
+  },
+  {
+    "qid": "beach-3-scope1-1",
+    "split": "test",
+    "reference": "e20b721edaa49b595d333085.png",
+    "instruction": "I'd like a small red pail, together with a pink conch shell.",
+    "candidates": [
+      "db1610510686a0f7da9c65f5.png",
+      "b7179ac8e915fa7311b9c05d.png"
+    ]
+  },
+  {
+    "qid": "beach-3-which-0",
+    "split": "test",
+    "reference": "e20b721edaa49b595d333085.png",
+    "instruction": "I'd like a pink conch shell, with the right beach item kept the same.",
+    "candidates": [
+      "98116f017670e798cff3248b.png",
+      "b7179ac8e915fa7311b9c05d.png"
+    ]
+  },
+  {
+    "qid": "beach-3-which-1",
+    "split": "test",
+    "reference": "e20b721edaa49b595d333085.png",
+    "instruction": "I'd like a small red pail, with the left beach item kept the same.",
+    "candidates": [
+      "98116f017670e798cff3248b.png",
+      "b7179ac8e915fa7311b9c05d.png"
+    ]
+  },
+  {
+    "qid": "suitcase-0-scope0-0",
+    "split": "test",
+    "reference": "89f1c9b1b98a271d06236d07.png",
+    "instruction": "I'd like a purple suitcase, with the case surface kept the same.",
+    "candidates": [
+      "05956bce79010c55ce7af702.png",
+      "862fa1903126969d8408d219.png"
+    ]
+  },
+  {
+    "qid": "suitcase-0-scope0-1",
+    "split": "test",
+    "reference": "89f1c9b1b98a271d06236d07.png",
+    "instruction": "I'd like a purple suitcase, together with a completely smooth flat shell.",
+    "candidates": [
+      "05956bce79010c55ce7af702.png",
+      "862fa1903126969d8408d219.png"
+    ]
+  },
+  {
+    "qid": "suitcase-0-scope1-0",
+    "split": "test",
+    "reference": "89f1c9b1b98a271d06236d07.png",
+    "instruction": "I'd like a completely smooth flat shell, with the suitcase color kept the same.",
+    "candidates": [
+      "862fa1903126969d8408d219.png",
+      "aeb6d164c203e3326fae9fda.png"
+    ]
+  },
+  {
+    "qid": "suitcase-0-scope1-1",
+    "split": "test",
+    "reference": "89f1c9b1b98a271d06236d07.png",
+    "instruction": "I'd like a completely smooth flat shell, together with a purple suitcase.",
+    "candidates": [
+      "862fa1903126969d8408d219.png",
+      "aeb6d164c203e3326fae9fda.png"
+    ]
+  },
+  {
+    "qid": "suitcase-0-which-0",
+    "split": "test",
+    "reference": "89f1c9b1b98a271d06236d07.png",
+    "instruction": "I'd like a purple suitcase, with the case surface kept the same.",
+    "candidates": [
+      "aeb6d164c203e3326fae9fda.png",
+      "05956bce79010c55ce7af702.png"
+    ]
+  },
+  {
+    "qid": "suitcase-0-which-1",
+    "split": "test",
+    "reference": "89f1c9b1b98a271d06236d07.png",
+    "instruction": "I'd like a completely smooth flat shell, with the suitcase color kept the same.",
+    "candidates": [
+      "aeb6d164c203e3326fae9fda.png",
+      "05956bce79010c55ce7af702.png"
+    ]
+  },
+  {
+    "qid": "suitcase-1-scope0-0",
+    "split": "test",
+    "reference": "aeb6d164c203e3326fae9fda.png",
+    "instruction": "I'd like a purple suitcase, with the case surface kept the same.",
+    "candidates": [
+      "05956bce79010c55ce7af702.png",
+      "862fa1903126969d8408d219.png"
+    ]
+  },
+  {
+    "qid": "suitcase-1-scope0-1",
+    "split": "test",
+    "reference": "aeb6d164c203e3326fae9fda.png",
+    "instruction": "I'd like a purple suitcase, together with bold deep vertical ridges.",
+    "candidates": [
+      "05956bce79010c55ce7af702.png",
+      "862fa1903126969d8408d219.png"
+    ]
+  },
+  {
+    "qid": "suitcase-1-scope1-0",
+    "split": "test",
+    "reference": "aeb6d164c203e3326fae9fda.png",
+    "instruction": "I'd like bold deep vertical ridges, with the suitcase color kept the same.",
+    "candidates": [
+      "05956bce79010c55ce7af702.png",
+      "89f1c9b1b98a271d06236d07.png"
+    ]
+  },
+  {
+    "qid": "suitcase-1-scope1-1",
+    "split": "test",
+    "reference": "aeb6d164c203e3326fae9fda.png",
+    "instruction": "I'd like bold deep vertical ridges, together with a purple suitcase.",
+    "candidates": [
+      "05956bce79010c55ce7af702.png",
+      "89f1c9b1b98a271d06236d07.png"
+    ]
+  },
+  {
+    "qid": "suitcase-1-which-0",
+    "split": "test",
+    "reference": "aeb6d164c203e3326fae9fda.png",
+    "instruction": "I'd like a purple suitcase, with the case surface kept the same.",
+    "candidates": [
+      "89f1c9b1b98a271d06236d07.png",
+      "862fa1903126969d8408d219.png"
+    ]
+  },
+  {
+    "qid": "suitcase-1-which-1",
+    "split": "test",
+    "reference": "aeb6d164c203e3326fae9fda.png",
+    "instruction": "I'd like bold deep vertical ridges, with the suitcase color kept the same.",
+    "candidates": [
+      "89f1c9b1b98a271d06236d07.png",
+      "862fa1903126969d8408d219.png"
+    ]
+  },
+  {
+    "qid": "suitcase-2-scope0-0",
+    "split": "test",
+    "reference": "05956bce79010c55ce7af702.png",
+    "instruction": "I'd like a lime green suitcase, with the case surface kept the same.",
+    "candidates": [
+      "89f1c9b1b98a271d06236d07.png",
+      "aeb6d164c203e3326fae9fda.png"
+    ]
+  },
+  {
+    "qid": "suitcase-2-scope0-1",
+    "split": "test",
+    "reference": "05956bce79010c55ce7af702.png",
+    "instruction": "I'd like a lime green suitcase, together with a completely smooth flat shell.",
+    "candidates": [
+      "89f1c9b1b98a271d06236d07.png",
+      "aeb6d164c203e3326fae9fda.png"
+    ]
+  },
+  {
+    "qid": "suitcase-2-scope1-0",
+    "split": "test",
+    "reference": "05956bce79010c55ce7af702.png",
+    "instruction": "I'd like a completely smooth flat shell, with the suitcase color kept the same.",
+    "candidates": [
+      "aeb6d164c203e3326fae9fda.png",
+      "862fa1903126969d8408d219.png"
+    ]
+  },
+  {
+    "qid": "suitcase-2-scope1-1",
+    "split": "test",
+    "reference": "05956bce79010c55ce7af702.png",
+    "instruction": "I'd like a completely smooth flat shell, together with a lime green suitcase.",
+    "candidates": [
+      "aeb6d164c203e3326fae9fda.png",
+      "862fa1903126969d8408d219.png"
+    ]
+  },
+  {
+    "qid": "suitcase-2-which-0",
+    "split": "test",
+    "reference": "05956bce79010c55ce7af702.png",
+    "instruction": "I'd like a lime green suitcase, with the case surface kept the same.",
+    "candidates": [
+      "89f1c9b1b98a271d06236d07.png",
+      "862fa1903126969d8408d219.png"
+    ]
+  },
+  {
+    "qid": "suitcase-2-which-1",
+    "split": "test",
+    "reference": "05956bce79010c55ce7af702.png",
+    "instruction": "I'd like a completely smooth flat shell, with the suitcase color kept the same.",
+    "candidates": [
+      "89f1c9b1b98a271d06236d07.png",
+      "862fa1903126969d8408d219.png"
+    ]
+  },
+  {
+    "qid": "suitcase-3-scope0-0",
+    "split": "test",
+    "reference": "862fa1903126969d8408d219.png",
+    "instruction": "I'd like a lime green suitcase, with the case surface kept the same.",
+    "candidates": [
+      "89f1c9b1b98a271d06236d07.png",
+      "aeb6d164c203e3326fae9fda.png"
+    ]
+  },
+  {
+    "qid": "suitcase-3-scope0-1",
+    "split": "test",
+    "reference": "862fa1903126969d8408d219.png",
+    "instruction": "I'd like a lime green suitcase, together with bold deep vertical ridges.",
+    "candidates": [
+      "89f1c9b1b98a271d06236d07.png",
+      "aeb6d164c203e3326fae9fda.png"
+    ]
+  },
+  {
+    "qid": "suitcase-3-scope1-0",
+    "split": "test",
+    "reference": "862fa1903126969d8408d219.png",
+    "instruction": "I'd like bold deep vertical ridges, with the suitcase color kept the same.",
+    "candidates": [
+      "89f1c9b1b98a271d06236d07.png",
+      "05956bce79010c55ce7af702.png"
+    ]
+  },
+  {
+    "qid": "suitcase-3-scope1-1",
+    "split": "test",
+    "reference": "862fa1903126969d8408d219.png",
+    "instruction": "I'd like bold deep vertical ridges, together with a lime green suitcase.",
+    "candidates": [
+      "89f1c9b1b98a271d06236d07.png",
+      "05956bce79010c55ce7af702.png"
+    ]
+  },
+  {
+    "qid": "suitcase-3-which-0",
+    "split": "test",
+    "reference": "862fa1903126969d8408d219.png",
+    "instruction": "I'd like a lime green suitcase, with the case surface kept the same.",
+    "candidates": [
+      "05956bce79010c55ce7af702.png",
+      "aeb6d164c203e3326fae9fda.png"
+    ]
+  },
+  {
+    "qid": "suitcase-3-which-1",
+    "split": "test",
+    "reference": "862fa1903126969d8408d219.png",
+    "instruction": "I'd like bold deep vertical ridges, with the suitcase color kept the same.",
+    "candidates": [
+      "05956bce79010c55ce7af702.png",
+      "aeb6d164c203e3326fae9fda.png"
+    ]
+  }
+]

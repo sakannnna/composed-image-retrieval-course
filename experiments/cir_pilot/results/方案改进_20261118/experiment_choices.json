@@ -1,0 +1,23 @@
+{
+  "scope": "先在已有100条开发问题审查误伤并试方法，再用相同设置扩至完整292条；不是正式测试。",
+  "basis": "100条中的12次首位退化：7条明确操作/指代失败，5条出现目标对象但伴随额外变化，部分有宽松语义解释空间。",
+  "fixed_before_reviewing_additional192_results": true,
+  "candidate_pool": "保持每条LinCIR前10候选；不根据标签加入目标，不按数据集condition_type选择规则。",
+  "conservative_rules": {
+    "logit_gain_thresholds": [0.25, 0.5, 1.0],
+    "logit_definition": "新候选Yes-No logits减原首位Yes-No logits，使用原始logit，至少达到门槛才改排序；不是校准置信度。",
+    "agreement_guard": "LinCIR与SEARLE首位一致时保留Lin，否则允许直接视觉排序。",
+    "combined_guard": "先看两检索器是否一致，再用0.5 logit优势门槛。"
+  },
+  "pairwise_rules": {
+    "when": "纯视觉首位与Lin首位不同时才比较；其他查询保留Lin次序。",
+    "input": "参考图、原首位、纯视觉首位、原始修改句；不给正确目标或类别真值。",
+    "two_prompts": ["generic", "edit-aware"],
+    "generic": "比较谁更满足修改并保留必要参考主体。",
+    "edit_aware": "进一步检查指代对象、删除/替换/属性改变是否真正发生；额外主要内容变化可作为负面证据，不把所有背景差异一律判错。",
+    "order_check": "候选交换位置问两次；分别报告平均logit偏好和两次均赞成新候选两种规则。",
+    "fallback": "不支持新候选或推理失败则整条回原Lin排序，否则接受纯视觉前10顺序。"
+  },
+  "interpretation": "同时看总命中、救回多少误伤、丢掉多少原有收益；100与新增192分别报告。即使最终无提升也保留结果。",
+  "heldout": "1621条留出保持未评价。"
+}

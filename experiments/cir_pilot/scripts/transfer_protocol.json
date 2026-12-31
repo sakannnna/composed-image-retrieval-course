@@ -1,0 +1,6 @@
+{
+  "train":"Toptee 1851 previously analyzed validation records repurposed for training. Connected components grouped by hash modulo 5. Fit only train queries with target in the natural equal standardized score fusion top20. AdamW, seed 41, 40 epochs. Pick minimum development cross entropy separately for each ablation.",
+  "external":"Marqo Fashion200k shard 4, pants only. First unique view per product and title, no byte-identical training image, 3072 hash sampled products before pairing. Exact title matches except one same-type token. Nonoverlapping product pairs and both directions. No test tuning.",
+  "primary":"Full residual model versus direct equal z-score fusion at R@5 over all external queries, not restricted to hits. Paired percentile 95% intervals over product pairs, 10000 draws. R@1 and R@10 secondary. R@20 must not change.",
+  "controls":"No explicit disagreement features, no attributes, two score streams only. Same architecture and epoch selection rule. Product names and target IDs absent at inference. Sleeve length prompt mapped to leg length. Preserve length on color edits and main color on other edits."
+}

@@ -1,0 +1,13 @@
+{
+  "python": "experiments/cir_pilot/.vlm-venv/Scripts/python.exe",
+  "transformers": "4.57.3",
+  "tokenizers": "0.22.1",
+  "torch": "2.6.0+cu124",
+  "torch_reused_from": "experiments/cir_pilot/.venv/Lib/site-packages",
+  "model": "Qwen/Qwen3-VL-2B-Instruct",
+  "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+  "download": "hf-mirror.com first, pinned SHA256 check",
+  "image_max_area": 200704,
+  "inference": "bfloat16 SDPA batch1",
+  "note": "Original CIR environment left unchanged; only transformers and tokenizers installed in VLM venv, shared dependencies via .pth."
+}

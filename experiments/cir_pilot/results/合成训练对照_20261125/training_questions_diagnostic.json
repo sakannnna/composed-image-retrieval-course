@@ -1,0 +1,302 @@
+{
+  "summary": {
+    "text_only": {
+      "strict_hits": 34,
+      "both_correct_families": 16
+    },
+    "frozen_lincir": {
+      "strict_hits": 35,
+      "both_correct_families": 17
+    }
+  },
+  "rows": [
+    {
+      "family": 507105,
+      "text": "shows the same bus on the stone bridge with its body painted bright yellow",
+      "target": "edits/507105_a.png",
+      "foil": "edits/507105_b.png",
+      "text_only": 0.02179485559463501,
+      "frozen_lincir": 0.02587944269180298
+    },
+    {
+      "family": 507105,
+      "text": "shows the same bus on the stone bridge with its body painted dark blue",
+      "target": "edits/507105_b.png",
+      "foil": "edits/507105_a.png",
+      "text_only": 0.001819610595703125,
+      "frozen_lincir": 0.004653215408325195
+    },
+    {
+      "family": 320971,
+      "text": "replaces the brown cow with a single white sheep in the same field",
+      "target": "edits/320971_a.png",
+      "foil": "edits/320971_b.png",
+      "text_only": 0.05215495824813843,
+      "frozen_lincir": 0.11310693621635437
+    },
+    {
+      "family": 320971,
+      "text": "replaces the brown cow with a single white horse in the same field",
+      "target": "edits/320971_b.png",
+      "foil": "edits/320971_a.png",
+      "text_only": 0.0539543479681015,
+      "frozen_lincir": 0.09278132021427155
+    },
+    {
+      "family": 152589,
+      "text": "replaces the water bottle beside the food with a red paper cup",
+      "target": "edits/152589_a.png",
+      "foil": "edits/152589_b.png",
+      "text_only": 0.008037984371185303,
+      "frozen_lincir": 0.0013529062271118164
+    },
+    {
+      "family": 152589,
+      "text": "replaces the water bottle beside the food with a green paper cup",
+      "target": "edits/152589_b.png",
+      "foil": "edits/152589_a.png",
+      "text_only": 0.011520534753799438,
+      "frozen_lincir": 0.03610524535179138
+    },
+    {
+      "family": 365285,
+      "text": "shows the same flying airplane with a yellow fuselage",
+      "target": "edits/365285_a.png",
+      "foil": "edits/365285_b.png",
+      "text_only": 0.03807726502418518,
+      "frozen_lincir": 0.058732688426971436
+    },
+    {
+      "family": 365285,
+      "text": "shows the same flying airplane with a dark green fuselage",
+      "target": "edits/365285_b.png",
+      "foil": "edits/365285_a.png",
+      "text_only": 0.025267332792282104,
+      "frozen_lincir": 0.03302881121635437
+    },
+    {
+      "family": 558727,
+      "text": "replaces the yellow flowers with a bouquet of red tulips",
+      "target": "edits/558727_a.png",
+      "foil": "edits/558727_b.png",
+      "text_only": 0.08738255500793457,
+      "frozen_lincir": 0.19651998579502106
+    },
+    {
+      "family": 558727,
+      "text": "replaces the yellow flowers with a bouquet of white daisies",
+      "target": "edits/558727_b.png",
+      "foil": "edits/558727_a.png",
+      "text_only": 0.07585692405700684,
+      "frozen_lincir": 0.12927979230880737
+    },
+    {
+      "family": 520052,
+      "text": "shows a white cat in the sink in place of the black cat",
+      "target": "edits/520052_a.png",
+      "foil": "edits/520052_b.png",
+      "text_only": 0.04801952838897705,
+      "frozen_lincir": 0.04144936800003052
+    },
+    {
+      "family": 520052,
+      "text": "shows an orange tabby cat in the sink in place of the black cat",
+      "target": "edits/520052_b.png",
+      "foil": "edits/520052_a.png",
+      "text_only": 0.04881277680397034,
+      "frozen_lincir": 0.022829771041870117
+    },
+    {
+      "family": 203192,
+      "text": "shows the fire hydrant painted blue on the same lawn",
+      "target": "edits/203192_a.png",
+      "foil": "edits/203192_b.png",
+      "text_only": 0.020624220371246338,
+      "frozen_lincir": 0.029908061027526855
+    },
+    {
+      "family": 203192,
+      "text": "shows the fire hydrant painted yellow on the same lawn",
+      "target": "edits/203192_b.png",
+      "foil": "edits/203192_a.png",
+      "text_only": 0.010623693466186523,
+      "frozen_lincir": 0.010613203048706055
+    },
+    {
+      "family": 370993,
+      "text": "shows two giraffes standing together in the grass instead of just one",
+      "target": "edits/370993_a.png",
+      "foil": "edits/370993_b.png",
+      "text_only": 0.07272785902023315,
+      "frozen_lincir": 0.07250204682350159
+    },
+    {
+      "family": 370993,
+      "text": "shows one zebra standing in the grass in place of the giraffe",
+      "target": "edits/370993_b.png",
+      "foil": "edits/370993_a.png",
+      "text_only": 0.06725054979324341,
+      "frozen_lincir": 0.029845118522644043
+    },
+    {
+      "family": 411882,
+      "text": "has sliced mushrooms instead of pepperoni on the pizza slice",
+      "target": "edits/411882_a.png",
+      "foil": "edits/411882_b.png",
+      "text_only": 0.0223504900932312,
+      "frozen_lincir": 0.0490725040435791
+    },
+    {
+      "family": 411882,
+      "text": "has black olive rings instead of pepperoni on the pizza slice",
+      "target": "edits/411882_b.png",
+      "foil": "edits/411882_a.png",
+      "text_only": 0.04841962456703186,
+      "frozen_lincir": 0.038707733154296875
+    },
+    {
+      "family": 244681,
+      "text": "shows a red car with two broad white racing stripes on the hood beside the parking meter",
+      "target": "edits/244681_a.png",
+      "foil": "edits/244681_b.png",
+      "text_only": 0.04191069304943085,
+      "frozen_lincir": 0.03626757860183716
+    },
+    {
+      "family": 244681,
+      "text": "shows a solid red car with no stripes on the hood beside the parking meter",
+      "target": "edits/244681_b.png",
+      "foil": "edits/244681_a.png",
+      "text_only": -0.0015397965908050537,
+      "frozen_lincir": 0.024107426404953003
+    },
+    {
+      "family": 379220,
+      "text": "shows a windsurfer with a bright red sail on the same waves",
+      "target": "edits/379220_a.png",
+      "foil": "edits/379220_b.png",
+      "text_only": 0.010809272527694702,
+      "frozen_lincir": 0.010373473167419434
+    },
+    {
+      "family": 379220,
+      "text": "shows a windsurfer with a bright yellow sail on the same waves",
+      "target": "edits/379220_b.png",
+      "foil": "edits/379220_a.png",
+      "text_only": 0.03382965922355652,
+      "frozen_lincir": 0.03965318202972412
+    },
+    {
+      "family": 518739,
+      "text": "shows a stack of logs burning with bright flames in the fireplace",
+      "target": "edits/518739_a.png",
+      "foil": "edits/518739_b.png",
+      "text_only": 0.01687188446521759,
+      "frozen_lincir": 0.005112200975418091
+    },
+    {
+      "family": 518739,
+      "text": "shows a stack of unlit logs in the fireplace with no flames",
+      "target": "edits/518739_b.png",
+      "foil": "edits/518739_a.png",
+      "text_only": -0.007875680923461914,
+      "frozen_lincir": 0.010494053363800049
+    },
+    {
+      "family": 416698,
+      "text": "shows the clock building in bright daylight beneath a clear blue sky",
+      "target": "edits/416698_a.png",
+      "foil": "edits/416698_b.png",
+      "text_only": 0.007331043481826782,
+      "frozen_lincir": -0.008797168731689453
+    },
+    {
+      "family": 416698,
+      "text": "shows the clock building at night with the clock face illuminated",
+      "target": "edits/416698_b.png",
+      "foil": "edits/416698_a.png",
+      "text_only": 0.07404924929141998,
+      "frozen_lincir": 0.08228945732116699
+    },
+    {
+      "family": 200279,
+      "text": "shows the black bear standing on snow instead of the forest floor",
+      "target": "edits/200279_a.png",
+      "foil": "edits/200279_b.png",
+      "text_only": 0.03933112323284149,
+      "frozen_lincir": 0.033408164978027344
+    },
+    {
+      "family": 200279,
+      "text": "shows the black bear standing in shallow water instead of the forest floor",
+      "target": "edits/200279_b.png",
+      "foil": "edits/200279_a.png",
+      "text_only": 0.06555056571960449,
+      "frozen_lincir": 0.07582402229309082
+    },
+    {
+      "family": 199593,
+      "text": "adds a yellow bicycle leaning against the brick wall",
+      "target": "edits/199593_a.png",
+      "foil": "edits/199593_b.png",
+      "text_only": 0.04353107511997223,
+      "frozen_lincir": 0.06297874450683594
+    },
+    {
+      "family": 199593,
+      "text": "adds a red motor scooter parked against the brick wall",
+      "target": "edits/199593_b.png",
+      "foil": "edits/199593_a.png",
+      "text_only": 0.03261472284793854,
+      "frozen_lincir": 0.04249873757362366
+    },
+    {
+      "family": 177396,
+      "text": "replaces the green fruit slices on the plate with sliced red strawberries",
+      "target": "edits/177396_a.png",
+      "foil": "edits/177396_b.png",
+      "text_only": 0.026381447911262512,
+      "frozen_lincir": 0.04325893521308899
+    },
+    {
+      "family": 177396,
+      "text": "replaces the green fruit slices on the plate with orange wedges",
+      "target": "edits/177396_b.png",
+      "foil": "edits/177396_a.png",
+      "text_only": 0.024172767996788025,
+      "frozen_lincir": 0.03935645520687103
+    },
+    {
+      "family": 451042,
+      "text": "replaces the speckled hen with a reddish brown rooster beside the same fence",
+      "target": "edits/451042_a.png",
+      "foil": "edits/451042_b.png",
+      "text_only": 0.07297022640705109,
+      "frozen_lincir": 0.12069875001907349
+    },
+    {
+      "family": 451042,
+      "text": "replaces the speckled hen with a white duck beside the same fence",
+      "target": "edits/451042_b.png",
+      "foil": "edits/451042_a.png",
+      "text_only": 0.04135097563266754,
+      "frozen_lincir": 0.06830139458179474
+    },
+    {
+      "family": 216791,
+      "text": "shows the same player in a solid yellow shirt",
+      "target": "edits/216791_a.png",
+      "foil": "edits/216791_b.png",
+      "text_only": 0.020403623580932617,
+      "frozen_lincir": 0.05082547664642334
+    },
+    {
+      "family": 216791,
+      "text": "shows the same player in a shirt with red and white horizontal stripes",
+      "target": "edits/216791_b.png",
+      "foil": "edits/216791_a.png",
+      "text_only": 0.05652338266372681,
+      "frozen_lincir": 0.07866048812866211
+    }
+  ]
+}

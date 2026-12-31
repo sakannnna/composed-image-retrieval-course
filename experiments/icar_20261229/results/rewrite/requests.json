@@ -1,0 +1,6267 @@
+[
+ {
+  "text": "Put the bread in the same spot relative to the armchair that the laptop occupies now.",
+  "reply": "bread | on",
+  "rule": {
+   "mode": "add",
+   "subject": "",
+   "relation": "",
+   "positive": "bread in the same spot relative to the armchair that the laptop occupies now",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "bread",
+   "relation": "on",
+   "positive": "bread on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "bread",
+   "relation": "on",
+   "positive": "bread on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Could you shift the object over to the armchair's right?",
+  "reply": "armchair | right",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "shift the object over to the armchair's right",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position",
+    "subject"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "armchair",
+   "relation": "right_of",
+   "positive": "armchair right of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "armchair",
+   "relation": "right_of",
+   "positive": "armchair right of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "I'd like the bread instead of the laptop, this time to the right of the armchair.",
+  "reply": "bread | right",
+  "rule": {
+   "mode": "swap",
+   "subject": "",
+   "relation": "",
+   "positive": "i'd like the bread",
+   "negative": "laptop, this time to the right of the armchair",
+   "keep": [],
+   "change": [
+    "subject"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "bread",
+   "relation": "right_of",
+   "positive": "bread right of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "bread",
+   "relation": "right_of",
+   "positive": "bread right of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Put the headphones exactly where the pillow was.",
+  "reply": "pillow | KEEP",
+  "rule": {
+   "mode": "add",
+   "subject": "",
+   "relation": "",
+   "positive": "headphones exactly where the pillow was",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "subject"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "pillow",
+   "relation": "",
+   "positive": "pillow",
+   "negative": "",
+   "change": [
+    "subject"
+   ],
+   "keep": [
+    "position",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "pillow",
+   "relation": "",
+   "positive": "pillow",
+   "negative": "",
+   "change": [
+    "subject"
+   ],
+   "keep": [
+    "position",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Same item, please, only now it should be off to the right of the armchair.",
+  "reply": "KEEP | right",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "please, only now it should be off to the right of the armchair",
+   "negative": "",
+   "keep": [
+    "subject"
+   ],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "right_of",
+   "positive": "right of",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "right_of",
+   "positive": "right of",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Show me the headphones over on the right-hand side of the armchair.",
+  "reply": "headphones | right",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "headphones over on the right-hand side of the armchair",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "headphones",
+   "relation": "right_of",
+   "positive": "headphones right of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "headphones",
+   "relation": "right_of",
+   "positive": "headphones right of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Give the bowl the spot the sunglasses had relative to the armchair.",
+  "reply": "bowl | left",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "give the bowl the spot the sunglasses had relative to the armchair",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "bowl",
+   "relation": "left_of",
+   "positive": "bowl left of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "bowl",
+   "relation": "left_of",
+   "positive": "bowl left of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Can I see that object over to the left of the armchair?",
+  "reply": "KEEP | left",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "can i see that object over to the left of the armchair",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position",
+    "subject"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "left_of",
+   "positive": "left of",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "left_of",
+   "positive": "left of",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Take the sunglasses out of the picture and put the bowl to the armchair's left.",
+  "reply": "sunglasses | KEEP  \nbowl | left",
+  "rule": {
+   "mode": "add",
+   "subject": "",
+   "relation": "",
+   "positive": "take the sunglasses out of the picture, the bowl to the armchair's left",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": null,
+  "hybrid": {
+   "mode": "add",
+   "subject": "",
+   "relation": "",
+   "positive": "take the sunglasses out of the picture, the bowl to the armchair's left",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  }
+ },
+ {
+  "text": "Don't change the placement. Just switch from the scarf to the soda can.",
+  "reply": "soda can | KEEP",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "",
+   "negative": "",
+   "keep": [],
+   "change": []
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "soda can",
+   "relation": "",
+   "positive": "soda can",
+   "negative": "",
+   "change": [
+    "subject"
+   ],
+   "keep": [
+    "position",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "soda can",
+   "relation": "",
+   "positive": "soda can",
+   "negative": "",
+   "change": [
+    "subject"
+   ],
+   "keep": [
+    "position",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Keep the item itself and shift it to the armchair's left.",
+  "reply": "KEEP | left",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "shift it to the armchair's left",
+   "negative": "",
+   "keep": [
+    "subject"
+   ],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "left_of",
+   "positive": "left of",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "left_of",
+   "positive": "left of",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Is there a picture with the soda can to the left of the armchair?",
+  "reply": "soda can | left",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "there a picture with the soda can to the left of the armchair",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "soda can",
+   "relation": "left_of",
+   "positive": "soda can left of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "soda can",
+   "relation": "left_of",
+   "positive": "soda can left of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Have the glove take the can's exact spot.",
+  "reply": "glove | on",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "have the glove take the can's exact spot",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "glove",
+   "relation": "on",
+   "positive": "glove on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "glove",
+   "relation": "on",
+   "positive": "glove on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Show me how it looks with the can underneath the armchair.",
+  "reply": "can | under",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "how it looks with the can underneath the armchair",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "can",
+   "relation": "under",
+   "positive": "can under",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "can",
+   "relation": "under",
+   "positive": "can under",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Take out the can. The glove that replaces it should go under the armchair.",
+  "reply": "can | under",
+  "rule": {
+   "mode": "remove",
+   "subject": "",
+   "relation": "",
+   "positive": "",
+   "negative": "can. the glove that replaces it should go under the armchair",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "can",
+   "relation": "under",
+   "positive": "can under",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "can",
+   "relation": "under",
+   "positive": "can under",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "I'd prefer the orange in place of the rose.",
+  "reply": "orange | KEEP",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "i'd prefer the orange in place of the rose",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "color"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "orange",
+   "relation": "",
+   "positive": "orange",
+   "negative": "",
+   "change": [
+    "subject"
+   ],
+   "keep": [
+    "position",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "orange",
+   "relation": "",
+   "positive": "orange",
+   "negative": "",
+   "change": [
+    "subject"
+   ],
+   "keep": [
+    "position",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Let's get that object under the armchair.",
+  "reply": "object | under",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "let's get that object under the armchair",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position",
+    "subject"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "object",
+   "relation": "under",
+   "positive": "object under",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "object",
+   "relation": "under",
+   "positive": "object under",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Use the orange for this one, replacing the rose, and set it beneath the armchair.",
+  "reply": "orange | beneath the armchair",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "orange for this one, replacing the rose, and set it beneath the armchair",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "color",
+    "count"
+   ]
+  },
+  "llm": null,
+  "hybrid": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "orange for this one, replacing the rose, and set it beneath the armchair",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "color",
+    "count"
+   ]
+  }
+ },
+ {
+  "text": "Where you see the cap, put the beer bottle.",
+  "reply": "cap | on",
+  "rule": {
+   "mode": "add",
+   "subject": "",
+   "relation": "",
+   "positive": "where you see the cap, the beer bottle",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "subject"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "cap",
+   "relation": "on",
+   "positive": "cap on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "cap",
+   "relation": "on",
+   "positive": "cap on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "The cap stays in the picture, but I'd like it resting on the armchair.",
+  "reply": "cap | on",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "cap stays in the picture, but i'd like it resting on the armchair",
+   "negative": "",
+   "keep": [],
+   "change": []
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "cap",
+   "relation": "on",
+   "positive": "cap on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "cap",
+   "relation": "on",
+   "positive": "cap on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Lose the cap and have the beer bottle sitting on the armchair instead.",
+  "reply": "beer bottle | on",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "lose the cap, have the beer bottle sitting on the armchair instead",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "action"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "beer bottle",
+   "relation": "on",
+   "positive": "beer bottle on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "beer bottle",
+   "relation": "on",
+   "positive": "beer bottle on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Substitute the tape for the remote control.",
+  "reply": "remote control | KEEP",
+  "rule": {
+   "mode": "swap",
+   "subject": "",
+   "relation": "",
+   "positive": "remote control",
+   "negative": "tape",
+   "keep": [],
+   "change": [
+    "subject"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "remote control",
+   "relation": "",
+   "positive": "remote control",
+   "negative": "",
+   "change": [
+    "subject"
+   ],
+   "keep": [
+    "position",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "remote control",
+   "relation": "",
+   "positive": "remote control",
+   "negative": "",
+   "change": [
+    "subject"
+   ],
+   "keep": [
+    "position",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "It's the position I'd like changed. Put the object on the armchair.",
+  "reply": "KEEP | on",
+  "rule": {
+   "mode": "add",
+   "subject": "",
+   "relation": "",
+   "positive": "it's the position i'd like changed, the object on the armchair",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position",
+    "subject"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "on",
+   "positive": "on",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "on",
+   "positive": "on",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Instead of seeing the remote control, I want to see the tape on the armchair.",
+  "reply": "tape | on",
+  "rule": {
+   "mode": "swap",
+   "subject": "",
+   "relation": "",
+   "positive": "i want to see the tape on the armchair",
+   "negative": "seeing the remote control",
+   "keep": [],
+   "change": [
+    "subject"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "tape",
+   "relation": "on",
+   "positive": "tape on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "tape",
+   "relation": "on",
+   "positive": "tape on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Switch the cup out for the plate without changing where it sits relative to the armchair.",
+  "reply": "plate | on",
+  "rule": {
+   "mode": "swap",
+   "subject": "",
+   "relation": "",
+   "positive": "switch the cup out for the plate",
+   "negative": "changing where it sits relative to the armchair",
+   "keep": [],
+   "change": [
+    "subject"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "plate",
+   "relation": "on",
+   "positive": "plate on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "plate",
+   "relation": "on",
+   "positive": "plate on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "I'd like the object moved to the right of the armchair, please.",
+  "reply": "KEEP | right",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "i'd like the object moved to the right of the armchair, please",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position",
+    "subject"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "right_of",
+   "positive": "right of",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "right_of",
+   "positive": "right of",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Could the plate replace the cup and end up to the right of the armchair?",
+  "reply": "plate | right",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "could the plate replace the cup, end up to the right of the armchair",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "plate",
+   "relation": "right_of",
+   "positive": "plate right of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "plate",
+   "relation": "right_of",
+   "positive": "plate right of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "The banjo should go where the wine glass is now.",
+  "reply": "KEEP | on",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "banjo should go where the wine glass is now",
+   "negative": "",
+   "keep": [],
+   "change": []
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "on",
+   "positive": "on",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "on",
+   "positive": "on",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Put that same thing over on the right-hand side of the armchair.",
+  "reply": "KEEP | right",
+  "rule": {
+   "mode": "add",
+   "subject": "",
+   "relation": "",
+   "positive": "that same thing over on the right-hand side of the armchair",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "right_of",
+   "positive": "right of",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "right_of",
+   "positive": "right of",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "I'm looking for a shot with the banjo to the armchair's right.",
+  "reply": "banjo | right",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "i'm looking for a shot with the banjo to the armchair's right",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position",
+    "action"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "banjo",
+   "relation": "right_of",
+   "positive": "banjo right of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "banjo",
+   "relation": "right_of",
+   "positive": "banjo right of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Keep the position relative to the armchair fixed as you change the bottle to the mug.",
+  "reply": "mug | KEEP",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "",
+   "negative": "",
+   "keep": [
+    "position"
+   ],
+   "change": []
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "mug",
+   "relation": "",
+   "positive": "mug",
+   "negative": "",
+   "change": [
+    "subject"
+   ],
+   "keep": [
+    "position",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "mug",
+   "relation": "",
+   "positive": "mug",
+   "negative": "",
+   "change": [
+    "subject"
+   ],
+   "keep": [
+    "position",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Over to the armchair's left is where the object should be.",
+  "reply": "KEEP | left",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "over to the armchair's left is where the object should be",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position",
+    "subject"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "left_of",
+   "positive": "left of",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "left_of",
+   "positive": "left of",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Remove the bottle and set the mug off to the left of the armchair.",
+  "reply": "KEEP | left",
+  "rule": {
+   "mode": "remove",
+   "subject": "",
+   "relation": "",
+   "positive": "",
+   "negative": "bottle and set the mug off to the left of the armchair",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "left_of",
+   "positive": "left of",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "left_of",
+   "positive": "left of",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Can you put the water bottle in the exact spot the phone occupies?",
+  "reply": "water bottle | KEEP",
+  "rule": {
+   "mode": "add",
+   "subject": "",
+   "relation": "",
+   "positive": "water bottle in the exact spot the phone occupies",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "water bottle",
+   "relation": "",
+   "positive": "water bottle",
+   "negative": "",
+   "change": [
+    "subject"
+   ],
+   "keep": [
+    "position",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "water bottle",
+   "relation": "",
+   "positive": "water bottle",
+   "negative": "",
+   "change": [
+    "subject"
+   ],
+   "keep": [
+    "position",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "What would this look like with the same item to the left of the armchair?",
+  "reply": "KEEP | left",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "what would this look like with the same item to the left of the armchair",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position",
+    "subject"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "left_of",
+   "positive": "left of",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "left_of",
+   "positive": "left of",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Look for the version that has the water bottle to the armchair's left.",
+  "reply": "water bottle | left",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "look for the version that has the water bottle to the armchair's left",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "water bottle",
+   "relation": "left_of",
+   "positive": "water bottle left of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "water bottle",
+   "relation": "left_of",
+   "positive": "water bottle left of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "I'd like the notepad right where the apple was.",
+  "reply": "apple | right",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "i'd like the notepad right where the apple was",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "apple",
+   "relation": "right_of",
+   "positive": "apple right of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "apple",
+   "relation": "right_of",
+   "positive": "apple right of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Could you keep the apple but move it under the armchair?",
+  "reply": "apple | under",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "move it under the armchair",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "apple",
+   "relation": "under",
+   "positive": "apple under",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "apple",
+   "relation": "under",
+   "positive": "apple under",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "In the new picture the apple should be gone, with the notepad underneath the armchair instead.",
+  "reply": "KEEP | under",
+  "rule": {
+   "mode": "add",
+   "subject": "",
+   "relation": "",
+   "positive": "in the new picture the apple should be gone, the notepad underneath the armchair instead",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "under",
+   "positive": "under",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "under",
+   "positive": "under",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Trade the eyeglasses for the drinking glass.",
+  "reply": "drinking glass | KEEP",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "trade the eyeglasses for the drinking glass",
+   "negative": "",
+   "keep": [],
+   "change": []
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "drinking glass",
+   "relation": "",
+   "positive": "drinking glass",
+   "negative": "",
+   "change": [
+    "subject"
+   ],
+   "keep": [
+    "position",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "drinking glass",
+   "relation": "",
+   "positive": "drinking glass",
+   "negative": "",
+   "change": [
+    "subject"
+   ],
+   "keep": [
+    "position",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "How about moving the object beneath the armchair?",
+  "reply": "KEEP | under",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "how about moving the object beneath the armchair",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "subject"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "under",
+   "positive": "under",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "under",
+   "positive": "under",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Switch from the eyeglasses to the drinking glass and put it under the armchair.",
+  "reply": "drinking glass | under",
+  "rule": {
+   "mode": "swap",
+   "subject": "",
+   "relation": "",
+   "positive": "drinking glass and put it under the armchair",
+   "negative": "from the eyeglasses",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "drinking glass",
+   "relation": "under",
+   "positive": "drinking glass under",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "drinking glass",
+   "relation": "under",
+   "positive": "drinking glass under",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Same spot, but make it the yarn instead of the book.",
+  "reply": "yarn | KEEP",
+  "rule": {
+   "mode": "swap",
+   "subject": "",
+   "relation": "",
+   "positive": "same spot, but make it the yarn",
+   "negative": "book",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "yarn",
+   "relation": "",
+   "positive": "yarn",
+   "negative": "",
+   "change": [
+    "subject"
+   ],
+   "keep": [
+    "position",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "yarn",
+   "relation": "",
+   "positive": "yarn",
+   "negative": "",
+   "change": [
+    "subject"
+   ],
+   "keep": [
+    "position",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "All I'd change is where the book is. It belongs on the armchair.",
+  "reply": "book | on",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "all i'd change is where the book is, it belongs on the armchair",
+   "negative": "",
+   "keep": [],
+   "change": []
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "book",
+   "relation": "on",
+   "positive": "book on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "book",
+   "relation": "on",
+   "positive": "book on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Can you put the yarn on the armchair and leave out the book?",
+  "reply": "yarn | on  \nKEEP | off",
+  "rule": {
+   "mode": "add",
+   "subject": "",
+   "relation": "",
+   "positive": "yarn on the armchair",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "subject"
+   ]
+  },
+  "llm": null,
+  "hybrid": {
+   "mode": "add",
+   "subject": "",
+   "relation": "",
+   "positive": "yarn on the armchair",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "subject"
+   ]
+  }
+ },
+ {
+  "text": "The toilet roll should be in the same position relative to the chair as the water bottle was.",
+  "reply": "toilet roll | on",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "toilet roll should be in the same position relative to the chair as the water bottle was",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "toilet roll",
+   "relation": "on",
+   "positive": "toilet roll on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "toilet roll",
+   "relation": "on",
+   "positive": "toilet roll on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Move that item so it ends up on the chair.",
+  "reply": "KEEP | on",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "move that item so it ends up on the chair",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "subject"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "on",
+   "positive": "on",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "on",
+   "positive": "on",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Get rid of the water bottle and put the toilet roll on the chair.",
+  "reply": "toilet roll | on",
+  "rule": {
+   "mode": "swap",
+   "subject": "",
+   "relation": "",
+   "positive": "toilet roll on the chair",
+   "negative": "water bottle",
+   "keep": [],
+   "change": [
+    "subject"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "toilet roll",
+   "relation": "on",
+   "positive": "toilet roll on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "toilet roll",
+   "relation": "on",
+   "positive": "toilet roll on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Can I have the orange where the wine glass is, with no change in position?",
+  "reply": "orange | KEEP",
+  "rule": {
+   "mode": "swap",
+   "subject": "",
+   "relation": "",
+   "positive": "can i have the orange where the wine glass is",
+   "negative": "change in position",
+   "keep": [],
+   "change": [
+    "color",
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "orange",
+   "relation": "",
+   "positive": "orange",
+   "negative": "",
+   "change": [
+    "subject"
+   ],
+   "keep": [
+    "position",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "orange",
+   "relation": "",
+   "positive": "orange",
+   "negative": "",
+   "change": [
+    "subject"
+   ],
+   "keep": [
+    "position",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Let's move the wine glass over to the right of the chair.",
+  "reply": "wine glass | right",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "let's move the wine glass over to the right of the chair",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "wine glass",
+   "relation": "right_of",
+   "positive": "wine glass right of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "wine glass",
+   "relation": "right_of",
+   "positive": "wine glass right of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "I'd like to see the orange to the right of the chair instead of the wine glass.",
+  "reply": "orange | right",
+  "rule": {
+   "mode": "swap",
+   "subject": "",
+   "relation": "",
+   "positive": "i'd like to see the orange to the right of the chair",
+   "negative": "wine glass",
+   "keep": [],
+   "change": [
+    "color",
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "orange",
+   "relation": "right_of",
+   "positive": "orange right of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "orange",
+   "relation": "right_of",
+   "positive": "orange right of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Could the pot replace the oven mitt?",
+  "reply": "pot | left",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "could the pot replace the oven mitt",
+   "negative": "",
+   "keep": [],
+   "change": []
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "pot",
+   "relation": "left_of",
+   "positive": "pot left of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "pot",
+   "relation": "left_of",
+   "positive": "pot left of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "The only thing to change is the object's location. Move it to the chair's right.",
+  "reply": "KEEP | right",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "only thing to change is the object's location, move it to the chair's right",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position",
+    "subject"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "right_of",
+   "positive": "right of",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "right_of",
+   "positive": "right of",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "To the right of the chair I'd like the pot, with the oven mitt removed.",
+  "reply": "pot | right",
+  "rule": {
+   "mode": "add",
+   "subject": "",
+   "relation": "",
+   "positive": "to the right of the chair i'd like the pot, the oven mitt removed",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "pot",
+   "relation": "right_of",
+   "positive": "pot right of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "pot",
+   "relation": "right_of",
+   "positive": "pot right of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Take the cap out and leave the scarf in that very spot.",
+  "reply": "cap | KEEP\nscarf | KEEP",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "take the cap out",
+   "negative": "",
+   "keep": [
+    "position"
+   ],
+   "change": []
+  },
+  "llm": null,
+  "hybrid": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "take the cap out",
+   "negative": "",
+   "keep": [
+    "position"
+   ],
+   "change": []
+  }
+ },
+ {
+  "text": "The cap is fine. Just move it to the chair's left.",
+  "reply": "cap | left",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "cap is fine, just move it to the chair's left",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "cap",
+   "relation": "left_of",
+   "positive": "cap left of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "cap",
+   "relation": "left_of",
+   "positive": "cap left of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "I'd like to trade the cap for the scarf. Put the scarf to the left of the chair.",
+  "reply": "scarf | left",
+  "rule": {
+   "mode": "add",
+   "subject": "",
+   "relation": "",
+   "positive": "i'd like to trade the cap for the scarf, the scarf to the left of the chair",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "scarf",
+   "relation": "left_of",
+   "positive": "scarf left of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "scarf",
+   "relation": "left_of",
+   "positive": "scarf left of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Let's go with the headphones instead of the laptop.",
+  "reply": "headphones | KEEP",
+  "rule": {
+   "mode": "swap",
+   "subject": "",
+   "relation": "",
+   "positive": "let's go with the headphones",
+   "negative": "laptop",
+   "keep": [],
+   "change": [
+    "subject"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "headphones",
+   "relation": "",
+   "positive": "headphones",
+   "negative": "",
+   "change": [
+    "subject"
+   ],
+   "keep": [
+    "position",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "headphones",
+   "relation": "",
+   "positive": "headphones",
+   "negative": "",
+   "change": [
+    "subject"
+   ],
+   "keep": [
+    "position",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Can the object go to the left of the chair?",
+  "reply": "KEEP | left",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "can the object go to the left of the chair",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position",
+    "subject"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "left_of",
+   "positive": "left of",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "left_of",
+   "positive": "left of",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "I'd like the headphones in the picture instead of the laptop. Place them to the chair's left.",
+  "reply": "headphones | left",
+  "rule": {
+   "mode": "swap",
+   "subject": "",
+   "relation": "",
+   "positive": "i'd like the headphones in the picture",
+   "negative": "laptop. place them to the chair's left",
+   "keep": [],
+   "change": [
+    "subject"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "headphones",
+   "relation": "left_of",
+   "positive": "headphones left of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "headphones",
+   "relation": "left_of",
+   "positive": "headphones left of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Where the ball of yarn is now, I'd like to see the book.",
+  "reply": "book | on",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "where the ball of yarn is now, i'd like to see the book",
+   "negative": "",
+   "keep": [],
+   "change": []
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "book",
+   "relation": "on",
+   "positive": "book on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "book",
+   "relation": "on",
+   "positive": "book on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "I'd like to see the same item again, positioned beneath the chair.",
+  "reply": "KEEP | beneath",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "i'd like to see the same item again, positioned beneath the chair",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "subject"
+   ]
+  },
+  "llm": null,
+  "hybrid": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "i'd like to see the same item again, positioned beneath the chair",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "subject"
+   ]
+  }
+ },
+ {
+  "text": "Could you find one with the book underneath the chair?",
+  "reply": "book | under",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "one with the book underneath the chair",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position",
+    "count"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "book",
+   "relation": "under",
+   "positive": "book under",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "book",
+   "relation": "under",
+   "positive": "book under",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "I'd like the pan replaced by the cup in exactly the same position relative to the chair.",
+  "reply": "cup | on",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "i'd like the pan replaced by the cup in exactly the same position relative to the chair",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "cup",
+   "relation": "on",
+   "positive": "cup on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "cup",
+   "relation": "on",
+   "positive": "cup on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Put that object under the chair for me.",
+  "reply": "KEEP | under",
+  "rule": {
+   "mode": "add",
+   "subject": "",
+   "relation": "",
+   "positive": "that object under the chair for me",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position",
+    "subject"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "under",
+   "positive": "under",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "under",
+   "positive": "under",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Take away the pan. This time, set the cup beneath the chair.",
+  "reply": "KEEP | under",
+  "rule": {
+   "mode": "remove",
+   "subject": "",
+   "relation": "",
+   "positive": "",
+   "negative": "pan. this time, set the cup beneath the chair",
+   "keep": [],
+   "change": [
+    "subject"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "under",
+   "positive": "under",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "under",
+   "positive": "under",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Put the beer bottle exactly where the painting was.",
+  "reply": "KEEP | KEEP",
+  "rule": {
+   "mode": "add",
+   "subject": "",
+   "relation": "",
+   "positive": "beer bottle exactly where the painting was",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "subject"
+   ]
+  },
+  "llm": null,
+  "hybrid": {
+   "mode": "add",
+   "subject": "",
+   "relation": "",
+   "positive": "beer bottle exactly where the painting was",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "subject"
+   ]
+  }
+ },
+ {
+  "text": "What if that same object were on the chair?",
+  "reply": "KEEP | on",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "what if that same object were on the chair",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "subject"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "on",
+   "positive": "on",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "on",
+   "positive": "on",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "I need a photo in which the beer bottle is resting on the chair.",
+  "reply": "beer bottle | on",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "i need a photo in which the beer bottle is resting on the chair",
+   "negative": "",
+   "keep": [],
+   "change": []
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "beer bottle",
+   "relation": "on",
+   "positive": "beer bottle on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "beer bottle",
+   "relation": "on",
+   "positive": "beer bottle on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "When you replace the plate with the bottle of orange juice, keep its position relative to the chair unchanged.",
+  "reply": "bottle of orange juice | on",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "when you replace the plate with the bottle of orange juice",
+   "negative": "",
+   "keep": [
+    "position"
+   ],
+   "change": [
+    "color"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "bottle of orange juice",
+   "relation": "on",
+   "positive": "bottle of orange juice on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "bottle of orange juice",
+   "relation": "on",
+   "positive": "bottle of orange juice on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Please reposition the object so it's on the chair.",
+  "reply": "KEEP | on",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "reposition the object so it's on the chair",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "subject"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "on",
+   "positive": "on",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "on",
+   "positive": "on",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Make it the bottle of orange juice this time, in place of the plate, and have it sitting on the chair.",
+  "reply": "orange juice bottle | on",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "bottle of orange juice this time, in place of the plate, and have it sitting on the chair",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "color",
+    "action"
+   ]
+  },
+  "llm": null,
+  "hybrid": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "bottle of orange juice this time, in place of the plate, and have it sitting on the chair",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "color",
+    "action"
+   ]
+  }
+ },
+ {
+  "text": "In the spot now occupied by the scissors, I'd like the box.",
+  "reply": "box | on",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "in the spot now occupied by the scissors, i'd like the box",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "box",
+   "relation": "on",
+   "positive": "box on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "box",
+   "relation": "on",
+   "positive": "box on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "I'd still like the scissors in the shot, now to the chair's right.",
+  "reply": "scissors | right",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "i'd still like the scissors in the shot, now to the chair's right",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "scissors",
+   "relation": "right_of",
+   "positive": "scissors right of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "scissors",
+   "relation": "right_of",
+   "positive": "scissors right of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Place the box to the right of the chair and leave out the scissors.",
+  "reply": "box | right  \nKEEP | KEEP",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "place the box to the right of the chair",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": null,
+  "hybrid": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "place the box to the right of the chair",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  }
+ },
+ {
+  "text": "Switch out the shoes for the bowl, please.",
+  "reply": "bowl | left",
+  "rule": {
+   "mode": "swap",
+   "subject": "",
+   "relation": "",
+   "positive": "bowl, please",
+   "negative": "out the shoes",
+   "keep": [],
+   "change": [
+    "subject"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "bowl",
+   "relation": "left_of",
+   "positive": "bowl left of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "bowl",
+   "relation": "left_of",
+   "positive": "bowl left of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Could we have the object off to the right of the chair?",
+  "reply": "KEEP | right",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "could we have the object off to the right of the chair",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position",
+    "subject"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "right_of",
+   "positive": "right of",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "right_of",
+   "positive": "right of",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "I'd like the bowl to the right of the chair. Use it instead of the shoes.",
+  "reply": "bowl | right",
+  "rule": {
+   "mode": "scene",
+   "subject": "it",
+   "relation": "right_of",
+   "positive": "it to the right of the chair",
+   "negative": "shoes",
+   "keep": [
+    "anchor"
+   ],
+   "change": [
+    "subject",
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "bowl",
+   "relation": "right_of",
+   "positive": "bowl right of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "it",
+   "relation": "right_of",
+   "positive": "it to the right of the chair",
+   "negative": "shoes",
+   "keep": [
+    "anchor"
+   ],
+   "change": [
+    "subject",
+    "position"
+   ]
+  }
+ },
+ {
+  "text": "Out goes the dragonfruit, and the bottle takes its exact spot.",
+  "reply": "dragonfruit | KEEP  \nbottle | KEEP",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "out goes the dragonfruit, and the bottle takes its exact spot",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": null,
+  "hybrid": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "out goes the dragonfruit, and the bottle takes its exact spot",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  }
+ },
+ {
+  "text": "Can you show me the dragonfruit again, this time off to the left of the chair?",
+  "reply": "dragonfruit | left",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "dragonfruit again, this time off to the left of the chair",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "dragonfruit",
+   "relation": "left_of",
+   "positive": "dragonfruit left of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "dragonfruit",
+   "relation": "left_of",
+   "positive": "dragonfruit left of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "I'd like the dragonfruit replaced with the bottle. The bottle goes to the left of the chair.",
+  "reply": "dragonfruit | KEEP  \nbottle | left",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "i'd like the dragonfruit replaced with the bottle, the bottle goes to the left of the chair",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": null,
+  "hybrid": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "i'd like the dragonfruit replaced with the bottle, the bottle goes to the left of the chair",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  }
+ },
+ {
+  "text": "Have the lamp take the place of the banana.",
+  "reply": "lamp | KEEP",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "have the lamp take the place of the banana",
+   "negative": "",
+   "keep": [],
+   "change": []
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "lamp",
+   "relation": "",
+   "positive": "lamp",
+   "negative": "",
+   "change": [
+    "subject"
+   ],
+   "keep": [
+    "position",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "lamp",
+   "relation": "",
+   "positive": "lamp",
+   "negative": "",
+   "change": [
+    "subject"
+   ],
+   "keep": [
+    "position",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Shift the object across to the left of the chair.",
+  "reply": "KEEP | left",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "shift the object across to the left of the chair",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position",
+    "subject"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "left_of",
+   "positive": "left of",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "left_of",
+   "positive": "left of",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "The lamp should replace the banana and sit to the chair's left.",
+  "reply": "banana | KEEP  \nlamp | left",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "lamp should replace the banana, sit to the chair's left",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position",
+    "action"
+   ]
+  },
+  "llm": null,
+  "hybrid": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "lamp should replace the banana, sit to the chair's left",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position",
+    "action"
+   ]
+  }
+ },
+ {
+  "text": "All I want changed is the lemon. Put the hat in its spot.",
+  "reply": "lemon | KEEP\nhat | on",
+  "rule": {
+   "mode": "add",
+   "subject": "",
+   "relation": "",
+   "positive": "all i want changed is the lemon, the hat in its spot",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": null,
+  "hybrid": {
+   "mode": "add",
+   "subject": "",
+   "relation": "",
+   "positive": "all i want changed is the lemon, the hat in its spot",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  }
+ },
+ {
+  "text": "It's still the same object I want, underneath the chair this time.",
+  "reply": "KEEP | under",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "it's still the same object i want, underneath the chair this time",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "subject",
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "under",
+   "positive": "under",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "under",
+   "positive": "under",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Is there one where the hat is under the chair?",
+  "reply": "hat | under",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "there one where the hat is under the chair",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position",
+    "count"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "hat",
+   "relation": "under",
+   "positive": "hat under",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "hat",
+   "relation": "under",
+   "positive": "hat under",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Use the bottle of mustard in place of the knife, keeping the same position with respect to the chair.",
+  "reply": "bottle of mustard | on",
+  "rule": {
+   "mode": "scene",
+   "subject": "bottle of mustard",
+   "relation": "",
+   "positive": "bottle of mustard",
+   "negative": "knife, keeping the same position with respect to the chair",
+   "keep": [
+    "anchor",
+    "position"
+   ],
+   "change": [
+    "subject"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "bottle of mustard",
+   "relation": "on",
+   "positive": "bottle of mustard on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "bottle of mustard",
+   "relation": "",
+   "positive": "bottle of mustard",
+   "negative": "knife, keeping the same position with respect to the chair",
+   "keep": [
+    "anchor",
+    "position"
+   ],
+   "change": [
+    "subject"
+   ]
+  }
+ },
+ {
+  "text": "How about putting the object under the chair?",
+  "reply": "KEEP | under",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "how about putting the object under the chair",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position",
+    "subject"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "under",
+   "positive": "under",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "under",
+   "positive": "under",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Remove the knife and put the bottle of mustard underneath the chair instead.",
+  "reply": "KEEP | under",
+  "rule": {
+   "mode": "swap",
+   "subject": "",
+   "relation": "",
+   "positive": "bottle of mustard underneath the chair instead",
+   "negative": "knife",
+   "keep": [],
+   "change": [
+    "subject",
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "under",
+   "positive": "under",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "under",
+   "positive": "under",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Leave the placement as it is and change the plant to the photograph.",
+  "reply": "plant | KEEP",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "change the plant to the photograph",
+   "negative": "",
+   "keep": [],
+   "change": []
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "plant",
+   "relation": "",
+   "positive": "plant",
+   "negative": "",
+   "change": [
+    "subject"
+   ],
+   "keep": [
+    "position",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "plant",
+   "relation": "",
+   "positive": "plant",
+   "negative": "",
+   "change": [
+    "subject"
+   ],
+   "keep": [
+    "position",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Change only the location of the item so it's on the chair.",
+  "reply": "KEEP | on",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "change only the location of the item so it's on the chair",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position",
+    "subject"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "on",
+   "positive": "on",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "on",
+   "positive": "on",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Look for a picture of the photograph sitting on the chair.",
+  "reply": "photograph | on",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "look for a picture of the photograph sitting on the chair",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "action"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "photograph",
+   "relation": "on",
+   "positive": "photograph on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "photograph",
+   "relation": "on",
+   "positive": "photograph on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Let the blanket take the place of the sunglasses without changing the position relative to the chair.",
+  "reply": "blanket | on",
+  "rule": {
+   "mode": "swap",
+   "subject": "",
+   "relation": "",
+   "positive": "let the blanket take the place of the sunglasses",
+   "negative": "changing the position relative to the chair",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "blanket",
+   "relation": "on",
+   "positive": "blanket on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "blanket",
+   "relation": "on",
+   "positive": "blanket on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "I'd like the object up on the chair.",
+  "reply": "KEEP | up",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "i'd like the object up on the chair",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "subject"
+   ]
+  },
+  "llm": null,
+  "hybrid": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "i'd like the object up on the chair",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "subject"
+   ]
+  }
+ },
+ {
+  "text": "Put the blanket on the chair. It should replace the sunglasses.",
+  "reply": "blanket | on",
+  "rule": {
+   "mode": "add",
+   "subject": "",
+   "relation": "",
+   "positive": "blanket on the chair, it should replace the sunglasses",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "subject"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "blanket",
+   "relation": "on",
+   "positive": "blanket on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "blanket",
+   "relation": "on",
+   "positive": "blanket on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "I'd like the toy cactus to take the microphone's place, exactly where it was.",
+  "reply": "cactus | KEEP",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "i'd like the toy cactus to take the microphone's place, exactly where it was",
+   "negative": "",
+   "keep": [],
+   "change": []
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "cactus",
+   "relation": "",
+   "positive": "cactus",
+   "negative": "",
+   "change": [
+    "subject"
+   ],
+   "keep": [
+    "position",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "cactus",
+   "relation": "",
+   "positive": "cactus",
+   "negative": "",
+   "change": [
+    "subject"
+   ],
+   "keep": [
+    "position",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "I want to keep the microphone, just over to the right of the chair now.",
+  "reply": "microphone | right",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "to",
+   "negative": "",
+   "keep": [
+    "position"
+   ],
+   "change": []
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "microphone",
+   "relation": "right_of",
+   "positive": "microphone right of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "microphone",
+   "relation": "right_of",
+   "positive": "microphone right of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Could you switch out the microphone for the toy cactus and put it to the chair's right?",
+  "reply": "toy cactus | right",
+  "rule": {
+   "mode": "swap",
+   "subject": "",
+   "relation": "",
+   "positive": "chair's right",
+   "negative": "out the microphone for the toy cactus and put it",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "toy cactus",
+   "relation": "right_of",
+   "positive": "toy cactus right of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "toy cactus",
+   "relation": "right_of",
+   "positive": "toy cactus right of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Change the mug to the pillow.",
+  "reply": "pillow | left",
+  "rule": {
+   "mode": "swap",
+   "subject": "",
+   "relation": "",
+   "positive": "pillow",
+   "negative": "mug",
+   "keep": [],
+   "change": [
+    "subject"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "pillow",
+   "relation": "left_of",
+   "positive": "pillow left of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "pillow",
+   "relation": "left_of",
+   "positive": "pillow left of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "I'd like the position changed so the object is to the chair's right.",
+  "reply": "KEEP | right",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "i'd like the position changed so the object is to the chair's right",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position",
+    "subject"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "right_of",
+   "positive": "right of",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "right_of",
+   "positive": "right of",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Take the mug out of the scene and show the pillow off to the right of the chair.",
+  "reply": "pillow | right",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "take the mug out of the scene, the pillow off to the right of the chair",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "pillow",
+   "relation": "right_of",
+   "positive": "pillow right of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "pillow",
+   "relation": "right_of",
+   "positive": "pillow right of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "The can belongs in the very spot where you see the helmet.",
+  "reply": "KEEP | on",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "can belongs in the very spot where you see the helmet",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "on",
+   "positive": "on",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "on",
+   "positive": "on",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Let's keep the helmet and shift it to a spot to the left of the chair.",
+  "reply": "helmet | left",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "let's",
+   "negative": "",
+   "keep": [
+    "position"
+   ],
+   "change": []
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "helmet",
+   "relation": "left_of",
+   "positive": "helmet left of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "helmet",
+   "relation": "left_of",
+   "positive": "helmet left of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "I want the can over to the left of the chair, replacing the helmet.",
+  "reply": "helmet | left",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "can over to the left of the chair, replacing the helmet",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "helmet",
+   "relation": "left_of",
+   "positive": "helmet left of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "helmet",
+   "relation": "left_of",
+   "positive": "helmet left of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Can I have the spatula in place of the water filter?",
+  "reply": "spatula | KEEP",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "can i have the spatula in place of the water filter",
+   "negative": "",
+   "keep": [],
+   "change": []
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "spatula",
+   "relation": "",
+   "positive": "spatula",
+   "negative": "",
+   "change": [
+    "subject"
+   ],
+   "keep": [
+    "position",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "spatula",
+   "relation": "",
+   "positive": "spatula",
+   "negative": "",
+   "change": [
+    "subject"
+   ],
+   "keep": [
+    "position",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Relocate that object to the left of the chair, please.",
+  "reply": "KEEP | left",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "relocate that object to the left of the chair, please",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position",
+    "subject"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "left_of",
+   "positive": "left of",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "left_of",
+   "positive": "left of",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Instead of the water filter, use the spatula and position it to the chair's left.",
+  "reply": "spatula | left",
+  "rule": {
+   "mode": "swap",
+   "subject": "",
+   "relation": "",
+   "positive": "spatula and position it to the chair's left",
+   "negative": "water filter",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "spatula",
+   "relation": "left_of",
+   "positive": "spatula left of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "spatula",
+   "relation": "left_of",
+   "positive": "spatula left of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Use the vase's current spot for the remote control.",
+  "reply": "KEEP | on",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "vase's current spot for the remote control",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "on",
+   "positive": "on",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "on",
+   "positive": "on",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "It's the same item, only I'd like it under the chair now.",
+  "reply": "KEEP | under",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "it's the same item, only i'd like it under the chair now",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "subject",
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "under",
+   "positive": "under",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "under",
+   "positive": "under",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Find me a shot where the remote control is beneath the chair.",
+  "reply": "remote control | under",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "shot where the remote control is beneath the chair",
+   "negative": "",
+   "keep": [],
+   "change": []
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "remote control",
+   "relation": "under",
+   "positive": "remote control under",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "remote control",
+   "relation": "under",
+   "positive": "remote control under",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Give me the orange in place of the mug, without moving it from that spot.",
+  "reply": "orange | KEEP",
+  "rule": {
+   "mode": "swap",
+   "subject": "",
+   "relation": "",
+   "positive": "orange in place of the mug",
+   "negative": "moving it from that spot",
+   "keep": [],
+   "change": [
+    "color",
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "orange",
+   "relation": "",
+   "positive": "orange",
+   "negative": "",
+   "change": [
+    "subject"
+   ],
+   "keep": [
+    "position",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "orange",
+   "relation": "",
+   "positive": "orange",
+   "negative": "",
+   "change": [
+    "subject"
+   ],
+   "keep": [
+    "position",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "I'd like to see that same object again, this time under the table.",
+  "reply": "KEEP | under",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "i'd like to see that same object again, this time under the table",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "subject",
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "under",
+   "positive": "under",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "under",
+   "positive": "under",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Can you find a photo where the orange is underneath the table?",
+  "reply": "orange | under",
+  "rule": {
+   "mode": "scene",
+   "subject": "photo where the orange is",
+   "relation": "under",
+   "positive": "photo where the orange is underneath the table",
+   "negative": "",
+   "keep": [
+    "anchor"
+   ],
+   "change": [
+    "subject",
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "orange",
+   "relation": "under",
+   "positive": "orange under",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "photo where the orange is",
+   "relation": "under",
+   "positive": "photo where the orange is underneath the table",
+   "negative": "",
+   "keep": [
+    "anchor"
+   ],
+   "change": [
+    "subject",
+    "position"
+   ]
+  }
+ },
+ {
+  "text": "Put the dragonfruit where the toilet roll was in relation to the table.",
+  "reply": "dragonfruit | on",
+  "rule": {
+   "mode": "add",
+   "subject": "",
+   "relation": "",
+   "positive": "dragonfruit where the toilet roll was in relation to the table",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "subject"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "dragonfruit",
+   "relation": "on",
+   "positive": "dragonfruit on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "dragonfruit",
+   "relation": "on",
+   "positive": "dragonfruit on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Set the object down on the table.",
+  "reply": "KEEP | on",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "set the object down on the table",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "subject"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "on",
+   "positive": "on",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "on",
+   "positive": "on",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "I want the toilet roll gone and the dragonfruit sitting on the table instead.",
+  "reply": "dragonfruit | on",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "toilet roll gone, the dragonfruit sitting on the table instead",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "action"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "dragonfruit",
+   "relation": "on",
+   "positive": "dragonfruit on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "dragonfruit",
+   "relation": "on",
+   "positive": "dragonfruit on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "What if the phone took the lemon's spot?",
+  "reply": "lemon | KEEP",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "what if the phone took the lemon's spot",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "lemon",
+   "relation": "",
+   "positive": "lemon",
+   "negative": "",
+   "change": [
+    "subject"
+   ],
+   "keep": [
+    "position",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "lemon",
+   "relation": "",
+   "positive": "lemon",
+   "negative": "",
+   "change": [
+    "subject"
+   ],
+   "keep": [
+    "position",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Keep that item and move it onto the table.",
+  "reply": "KEEP | on",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "move it onto the table",
+   "negative": "",
+   "keep": [
+    "subject"
+   ],
+   "change": []
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "on",
+   "positive": "on",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "on",
+   "positive": "on",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "I'd like one showing the phone resting on the table.",
+  "reply": "phone | on",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "i'd like one showing the phone resting on the table",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "count"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "phone",
+   "relation": "on",
+   "positive": "phone on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "phone",
+   "relation": "on",
+   "positive": "phone on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Put the scarf in place of the scissors, please.",
+  "reply": "scarf | KEEP",
+  "rule": {
+   "mode": "add",
+   "subject": "",
+   "relation": "",
+   "positive": "scarf in place of the scissors, please",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "subject"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "scarf",
+   "relation": "",
+   "positive": "scarf",
+   "negative": "",
+   "change": [
+    "subject"
+   ],
+   "keep": [
+    "position",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "scarf",
+   "relation": "",
+   "positive": "scarf",
+   "negative": "",
+   "change": [
+    "subject"
+   ],
+   "keep": [
+    "position",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "I'd put that object to the right of the table.",
+  "reply": "KEEP | right",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "i'd put that object to the right of the table",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position",
+    "subject"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "right_of",
+   "positive": "right of",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "right_of",
+   "positive": "right of",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "It should be the scarf instead of the scissors, and it should sit to the table's right.",
+  "reply": "scarf | right",
+  "rule": {
+   "mode": "swap",
+   "subject": "",
+   "relation": "",
+   "positive": "it should be the scarf",
+   "negative": "scissors, and it should sit to the table's right",
+   "keep": [],
+   "change": [
+    "subject"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "scarf",
+   "relation": "right_of",
+   "positive": "scarf right of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "scarf",
+   "relation": "right_of",
+   "positive": "scarf right of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Set the lamp in the spot where the bowl used to be.",
+  "reply": "KEEP | on",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "set the lamp in the spot where the bowl used to be",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "on",
+   "positive": "on",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "on",
+   "positive": "on",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "No need to change the bowl itself. Just put it to the right of the table.",
+  "reply": "bowl | right",
+  "rule": {
+   "mode": "remove",
+   "subject": "",
+   "relation": "",
+   "positive": "",
+   "negative": "need to change the bowl itself. just put it to the right of the table",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "bowl",
+   "relation": "right_of",
+   "positive": "bowl right of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "bowl",
+   "relation": "right_of",
+   "positive": "bowl right of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Off to the right of the table, show the lamp as a replacement for the bowl.",
+  "reply": "lamp | right",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "off to the right of the table, the lamp as a replacement for the bowl",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "lamp",
+   "relation": "right_of",
+   "positive": "lamp right of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "lamp",
+   "relation": "right_of",
+   "positive": "lamp right of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Can you change the painting to a dog?",
+  "reply": "dog | KEEP",
+  "rule": {
+   "mode": "swap",
+   "subject": "",
+   "relation": "",
+   "positive": "dog",
+   "negative": "painting",
+   "keep": [],
+   "change": [
+    "subject"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "dog",
+   "relation": "",
+   "positive": "dog",
+   "negative": "",
+   "change": [
+    "subject"
+   ],
+   "keep": [
+    "position",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "dog",
+   "relation": "",
+   "positive": "dog",
+   "negative": "",
+   "change": [
+    "subject"
+   ],
+   "keep": [
+    "position",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "That object should be off to the table's left.",
+  "reply": "KEEP | left",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "that object should be off to the table's left",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position",
+    "subject"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "left_of",
+   "positive": "left of",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "left_of",
+   "positive": "left of",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Leave out the painting and show the dog to the left of the table.",
+  "reply": "dog | left",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "dog to the left of the table",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position",
+    "subject"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "dog",
+   "relation": "left_of",
+   "positive": "dog left of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "dog",
+   "relation": "left_of",
+   "positive": "dog left of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "I'd put the ball of yarn exactly where the bottle is.",
+  "reply": "ball of yarn | on",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "i'd put the ball of yarn exactly where the bottle is",
+   "negative": "",
+   "keep": [],
+   "change": []
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "ball of yarn",
+   "relation": "on",
+   "positive": "ball of yarn on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "ball of yarn",
+   "relation": "on",
+   "positive": "ball of yarn on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Could we move the bottle to the table's left and keep it in the shot?",
+  "reply": "bottle | left",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "could we move the bottle to the table's left and",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "bottle",
+   "relation": "left_of",
+   "positive": "bottle left of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "bottle",
+   "relation": "left_of",
+   "positive": "bottle left of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "The ball of yarn is what I'd like to the left of the table. It replaces the bottle.",
+  "reply": "ball of yarn | left",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "ball of yarn is what i'd like to the left of the table, it replaces the bottle",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "ball of yarn",
+   "relation": "left_of",
+   "positive": "ball of yarn left of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "ball of yarn",
+   "relation": "left_of",
+   "positive": "ball of yarn left of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Use the spatula where the banana was, preserving its position relative to the table.",
+  "reply": "banana | on",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "spatula where the banana was, preserving its position relative to the table",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "banana",
+   "relation": "on",
+   "positive": "banana on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "banana",
+   "relation": "on",
+   "positive": "banana on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "I'd like to see the object beneath the table.",
+  "reply": "KEEP | under",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "i'd like to see the object beneath the table",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "subject"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "under",
+   "positive": "under",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "under",
+   "positive": "under",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Make two changes. Switch the banana out for the spatula and place the spatula under the table.",
+  "reply": "spatula | under",
+  "rule": {
+   "mode": "swap",
+   "subject": "",
+   "relation": "",
+   "positive": "spatula and place the spatula under the table",
+   "negative": "two changes. switch the banana out",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "spatula",
+   "relation": "under",
+   "positive": "spatula under",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "spatula",
+   "relation": "under",
+   "positive": "spatula under",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "There's a kettle there now. I'd like a book in that same spot.",
+  "reply": "book | on",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "there's a kettle there now, i'd like a book in that same spot",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "book",
+   "relation": "on",
+   "positive": "book on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "book",
+   "relation": "on",
+   "positive": "book on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Put the very same object underneath the table.",
+  "reply": "KEEP | under",
+  "rule": {
+   "mode": "scene",
+   "subject": "very same object",
+   "relation": "under",
+   "positive": "very same object underneath the table",
+   "negative": "",
+   "keep": [
+    "anchor"
+   ],
+   "change": [
+    "subject",
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "under",
+   "positive": "under",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "very same object",
+   "relation": "under",
+   "positive": "very same object underneath the table",
+   "negative": "",
+   "keep": [
+    "anchor"
+   ],
+   "change": [
+    "subject",
+    "position"
+   ]
+  }
+ },
+ {
+  "text": "Show me a version where the book is beneath the table.",
+  "reply": "book | under",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "version where the book is beneath the table",
+   "negative": "",
+   "keep": [],
+   "change": []
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "book",
+   "relation": "under",
+   "positive": "book under",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "book",
+   "relation": "under",
+   "positive": "book under",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Keep the same placement relative to the table, but let the plate take the plant's place.",
+  "reply": "plate | on",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "but let the plate take the plant's place",
+   "negative": "",
+   "keep": [],
+   "change": []
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "plate",
+   "relation": "on",
+   "positive": "plate on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "plate",
+   "relation": "on",
+   "positive": "plate on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Can you get that item onto the table?",
+  "reply": "KEEP | on",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "get that item onto the table",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "subject"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "on",
+   "positive": "on",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "on",
+   "positive": "on",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Instead of the plant, I'd like the plate set on the table.",
+  "reply": "plate | on",
+  "rule": {
+   "mode": "swap",
+   "subject": "",
+   "relation": "",
+   "positive": "i'd like the plate set on the table",
+   "negative": "plant",
+   "keep": [],
+   "change": [
+    "subject"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "plate",
+   "relation": "on",
+   "positive": "plate on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "plate",
+   "relation": "on",
+   "positive": "plate on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "The location is fine. Just make it a helmet in place of the pillow.",
+  "reply": "helmet | on",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "location is fine, just make it a helmet in place of the pillow",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "helmet",
+   "relation": "on",
+   "positive": "helmet on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "helmet",
+   "relation": "on",
+   "positive": "helmet on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "On the table is where I'd like that same object now.",
+  "reply": "KEEP | on",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "on the table is where i'd like that same object now",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "subject"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "on",
+   "positive": "on",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "on",
+   "positive": "on",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Can I see the helmet sitting on the table?",
+  "reply": "helmet | on",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "can i see the helmet sitting on the table",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "action"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "helmet",
+   "relation": "on",
+   "positive": "helmet on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "helmet",
+   "relation": "on",
+   "positive": "helmet on",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "I'd like to swap out the cup and use the sunglasses.",
+  "reply": "sunglasses | KEEP",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "i'd like to swap out the cup, the sunglasses",
+   "negative": "",
+   "keep": [],
+   "change": []
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "sunglasses",
+   "relation": "",
+   "positive": "sunglasses",
+   "negative": "",
+   "change": [
+    "subject"
+   ],
+   "keep": [
+    "position",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "sunglasses",
+   "relation": "",
+   "positive": "sunglasses",
+   "negative": "",
+   "change": [
+    "subject"
+   ],
+   "keep": [
+    "position",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Could you put the object off to the right of the table?",
+  "reply": "KEEP | right",
+  "rule": {
+   "mode": "scene",
+   "subject": "object off",
+   "relation": "right_of",
+   "positive": "object off to the right of the table",
+   "negative": "",
+   "keep": [
+    "anchor"
+   ],
+   "change": [
+    "subject",
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "right_of",
+   "positive": "right of",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "object off",
+   "relation": "right_of",
+   "positive": "object off to the right of the table",
+   "negative": "",
+   "keep": [
+    "anchor"
+   ],
+   "change": [
+    "subject",
+    "position"
+   ]
+  }
+ },
+ {
+  "text": "Take away the cup and move the sunglasses into a spot to the right of the table.",
+  "reply": "KEEP | right",
+  "rule": {
+   "mode": "swap",
+   "subject": "",
+   "relation": "",
+   "positive": "move the sunglasses into a spot to the right of the table",
+   "negative": "cup",
+   "keep": [],
+   "change": [
+    "subject",
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "right_of",
+   "positive": "right of",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "",
+   "relation": "right_of",
+   "positive": "right of",
+   "negative": "",
+   "change": [
+    "position"
+   ],
+   "keep": [
+    "subject",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "The cap should replace the knife without any change in location.",
+  "reply": "cap | KEEP",
+  "rule": {
+   "mode": "swap",
+   "subject": "",
+   "relation": "",
+   "positive": "cap should replace the knife",
+   "negative": "any change in location",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "cap",
+   "relation": "",
+   "positive": "cap",
+   "negative": "",
+   "change": [
+    "subject"
+   ],
+   "keep": [
+    "position",
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "cap",
+   "relation": "",
+   "positive": "cap",
+   "negative": "",
+   "change": [
+    "subject"
+   ],
+   "keep": [
+    "position",
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "I'd like the knife to stay in the scene, placed to the table's right.",
+  "reply": "knife | right",
+  "rule": {
+   "mode": "free",
+   "subject": "",
+   "relation": "",
+   "positive": "i'd like the knife to stay in the scene, placed to the table's right",
+   "negative": "",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "knife",
+   "relation": "right_of",
+   "positive": "knife right of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "knife",
+   "relation": "right_of",
+   "positive": "knife right of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ },
+ {
+  "text": "Replace the knife with the cap, then shift the cap to the right of the table.",
+  "reply": "cap | right",
+  "rule": {
+   "mode": "swap",
+   "subject": "",
+   "relation": "",
+   "positive": "right of the table",
+   "negative": "knife with the cap, then shift the cap",
+   "keep": [],
+   "change": [
+    "position"
+   ]
+  },
+  "llm": {
+   "mode": "scene",
+   "subject": "cap",
+   "relation": "right_of",
+   "positive": "cap right of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  },
+  "hybrid": {
+   "mode": "scene",
+   "subject": "cap",
+   "relation": "right_of",
+   "positive": "cap right of",
+   "negative": "",
+   "change": [
+    "subject",
+    "position"
+   ],
+   "keep": [
+    "anchor"
+   ]
+  }
+ }
+]

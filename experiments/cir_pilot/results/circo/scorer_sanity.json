@@ -1,0 +1,16 @@
+{
+  "test": "synthetic perfect ranking of known positives; NOT model results",
+  "official_mAP": {
+    "5": 1.0,
+    "10": 1.0,
+    "25": 1.0,
+    "50": 1.0
+  },
+  "official_single_target_recall": {
+    "5": 1.0,
+    "10": 1.0,
+    "25": 1.0,
+    "50": 1.0
+  },
+  "passed": true
+}

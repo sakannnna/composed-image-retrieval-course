@@ -1,0 +1,226 @@
+{
+  "macir-heldout": {
+    "n": 1621,
+    "positive_in_ten": 1427,
+    "metric": "R@1",
+    "methods": {
+      "original": {
+        "percent": 25.046267735965454,
+        "improved": 0,
+        "worsened": 0,
+        "comparison": {
+          "difference_percentage_points": 0.0,
+          "paired_cluster_bootstrap_95_percentile_interval": [
+            0.0,
+            0.0
+          ],
+          "clusters": 237,
+          "replicates": 10000,
+          "warning": null
+        }
+      },
+      "linear_41": {
+        "percent": 23.442319555829734,
+        "improved": 59,
+        "worsened": 85,
+        "comparison": {
+          "difference_percentage_points": -1.6039481801357187,
+          "paired_cluster_bootstrap_95_percentile_interval": [
+            -3.2475595445861045,
+            -0.05840951100884417
+          ],
+          "clusters": 237,
+          "replicates": 10000,
+          "warning": null
+        }
+      },
+      "linear_42": {
+        "percent": 23.50400987045034,
+        "improved": 60,
+        "worsened": 85,
+        "comparison": {
+          "difference_percentage_points": -1.542257865515114,
+          "paired_cluster_bootstrap_95_percentile_interval": [
+            -3.1941228187234576,
+            0.06097653982946173
+          ],
+          "clusters": 237,
+          "replicates": 10000,
+          "warning": null
+        }
+      },
+      "linear_43": {
+        "percent": 23.812461443553364,
+        "improved": 61,
+        "worsened": 81,
+        "comparison": {
+          "difference_percentage_points": -1.2338062924120914,
+          "paired_cluster_bootstrap_95_percentile_interval": [
+            -2.887022247424829,
+            0.3552767470004198
+          ],
+          "clusters": 237,
+          "replicates": 10000,
+          "warning": null
+        }
+      },
+      "mlp_41": {
+        "percent": 25.046267735965454,
+        "improved": 92,
+        "worsened": 92,
+        "comparison": {
+          "difference_percentage_points": 0.0,
+          "paired_cluster_bootstrap_95_percentile_interval": [
+            -1.8193510110497544,
+            1.7867787613802042
+          ],
+          "clusters": 237,
+          "replicates": 10000,
+          "warning": null
+        }
+      },
+      "mlp_42": {
+        "percent": 25.10795805058606,
+        "improved": 98,
+        "worsened": 97,
+        "comparison": {
+          "difference_percentage_points": 0.061690314620604564,
+          "paired_cluster_bootstrap_95_percentile_interval": [
+            -1.76995204912937,
+            1.8561797705949485
+          ],
+          "clusters": 237,
+          "replicates": 10000,
+          "warning": null
+        }
+      },
+      "mlp_43": {
+        "percent": 24.676125848241824,
+        "improved": 93,
+        "worsened": 99,
+        "comparison": {
+          "difference_percentage_points": -0.3701418877236274,
+          "paired_cluster_bootstrap_95_percentile_interval": [
+            -2.1930214771804954,
+            1.4321965197570858
+          ],
+          "clusters": 237,
+          "replicates": 10000,
+          "warning": null
+        }
+      }
+    }
+  },
+  "circo": {
+    "n": 220,
+    "positive_in_ten": 118,
+    "metric": "mAP@10",
+    "methods": {
+      "original": {
+        "percent": 12.266743326118327,
+        "improved": 0,
+        "worsened": 0,
+        "comparison": {
+          "difference_percentage_points": 0.0,
+          "paired_cluster_bootstrap_95_percentile_interval": [
+            0.0,
+            0.0
+          ],
+          "clusters": 208,
+          "replicates": 10000,
+          "warning": null
+        }
+      },
+      "linear_41": {
+        "percent": 12.580231309695597,
+        "improved": 59,
+        "worsened": 29,
+        "comparison": {
+          "difference_percentage_points": 0.3134879835772692,
+          "paired_cluster_bootstrap_95_percentile_interval": [
+            -0.44287904566985764,
+            1.0671877206688056
+          ],
+          "clusters": 208,
+          "replicates": 10000,
+          "warning": null
+        }
+      },
+      "linear_42": {
+        "percent": 12.580231309695597,
+        "improved": 59,
+        "worsened": 29,
+        "comparison": {
+          "difference_percentage_points": 0.3134879835772692,
+          "paired_cluster_bootstrap_95_percentile_interval": [
+            -0.44287904566985764,
+            1.0671877206688056
+          ],
+          "clusters": 208,
+          "replicates": 10000,
+          "warning": null
+        }
+      },
+      "linear_43": {
+        "percent": 12.575593090771662,
+        "improved": 59,
+        "worsened": 29,
+        "comparison": {
+          "difference_percentage_points": 0.308849764653336,
+          "paired_cluster_bootstrap_95_percentile_interval": [
+            -0.4480404340234036,
+            1.0607859176085594
+          ],
+          "clusters": 208,
+          "replicates": 10000,
+          "warning": null
+        }
+      },
+      "mlp_41": {
+        "percent": 12.523692065209922,
+        "improved": 53,
+        "worsened": 36,
+        "comparison": {
+          "difference_percentage_points": 0.25694873909159627,
+          "paired_cluster_bootstrap_95_percentile_interval": [
+            -0.5129273860806203,
+            1.0081618404879789
+          ],
+          "clusters": 208,
+          "replicates": 10000,
+          "warning": null
+        }
+      },
+      "mlp_42": {
+        "percent": 12.544057926200782,
+        "improved": 55,
+        "worsened": 34,
+        "comparison": {
+          "difference_percentage_points": 0.27731460008245734,
+          "paired_cluster_bootstrap_95_percentile_interval": [
+            -0.5020687463081794,
+            1.0226854814245154
+          ],
+          "clusters": 208,
+          "replicates": 10000,
+          "warning": null
+        }
+      },
+      "mlp_43": {
+        "percent": 12.650312435580291,
+        "improved": 53,
+        "worsened": 34,
+        "comparison": {
+          "difference_percentage_points": 0.3835691094619669,
+          "paired_cluster_bootstrap_95_percentile_interval": [
+            -0.3982161820127112,
+            1.1456933778243492
+          ],
+          "clusters": 208,
+          "replicates": 10000,
+          "warning": null
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "scope": "100条开发查询，63条首位不同的查询，各交换顺序两次。",
+  "generic": {"calls": 126, "A_preferred": 126, "B_preferred": 0, "order_disagree_queries": 63, "mean_R1": 27.0, "both_orders_R1": 25.0, "both_orders_accepted": 0},
+  "edit-aware": {"calls": 126, "A_preferred": 126, "B_preferred": 0, "order_disagree_queries": 63, "mean_R1": 25.0, "both_orders_R1": 25.0, "both_orders_accepted": 0},
+  "decision": "停止扩大当前A/B比较至292，保留全部100条结果与原始logits。",
+  "reason": "当前三图A/B首token评分有严重位置/标签偏好；两序一致规则全部回退，不能称核验成功。不能据此推广为所有成对比较或所有VLM无效。",
+  "next": "将通用操作检查规则移入原两图Yes/No单候选评分，作为独立direct-edit提示词实验，先100再决定扩292。",
+  "development_disclosure": "此调整发生在看到完整292条原始直接重排及保守规则汇总后；提示规则依据先前12条原100误伤审查与A/B失效，不使用留出集。新路线仍是开发探索。"
+}

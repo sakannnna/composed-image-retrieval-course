@@ -1,0 +1,23 @@
+{
+  "source": "https://scidata.sjtu.edu.cn/records/7rp0x-d6e31",
+  "supplementary_download_source": "https://s3.amazonaws.com/images.cocodataset.org/zips/unlabeled2017.zip",
+  "download_strategy": "mirror plus resumable official S3 ranges; assembled file must match published MD5",
+  "files": {
+    "unlabeled2017.zip": {
+      "bytes": 20126613414,
+      "md5": "7ebc562819fdb32847aab79530457326",
+      "sha256": "0a57aa17c76037b304e090d6e09c60e55f2f22bbc754d2f5fc692aca4093ef5c"
+    },
+    "image_info_unlabeled2017.zip": {
+      "bytes": 4902013,
+      "md5": "ede38355d5c3e5251bb7f8b68e2c068f",
+      "sha256": "cb309a407afa544ebf011d2c856258dbd55b6ff899c3b97a11f66696c522601b"
+    }
+  },
+  "metadata_sha256": "659476821f469b90e8e47f44e95aee7afe7d59961bdb8d61418556a31ac5a11d",
+  "annotations_sha256": "b38e464e1ce522b2788bd183a34fd0e16f1c8a012bd7ce58de67824c43f55efe",
+  "images": 123403,
+  "queries": 220,
+  "mean_annotated_positives": 4.163636363636364,
+  "storage": "JPEGs read directly from verified ZIP; CRC and decoding checked during feature extraction"
+}

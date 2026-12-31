@@ -1,0 +1,3464 @@
+{
+  "rows": [
+    {
+      "query_id": "q001",
+      "reference": "e7c3a844b35144817f68.png",
+      "candidates": [
+        "edd331ac21b13df43a82.png",
+        "8b6ab9e678b1b6746fb6.png",
+        "f9df63f7ac4991e42e5d.png"
+      ],
+      "margins": [
+        3.125,
+        0.5,
+        3.875
+      ],
+      "yes_logits": [
+        33.25,
+        32.25,
+        34.25
+      ],
+      "no_logits": [
+        30.125,
+        31.75,
+        30.375
+      ]
+    },
+    {
+      "query_id": "q002",
+      "reference": "e7c3a844b35144817f68.png",
+      "candidates": [
+        "edd331ac21b13df43a82.png",
+        "f9df63f7ac4991e42e5d.png",
+        "8b6ab9e678b1b6746fb6.png"
+      ],
+      "margins": [
+        2.375,
+        -1.625,
+        3.875
+      ],
+      "yes_logits": [
+        32.25,
+        31.375,
+        34.5
+      ],
+      "no_logits": [
+        29.875,
+        33.0,
+        30.625
+      ]
+    },
+    {
+      "query_id": "q003",
+      "reference": "e7c3a844b35144817f68.png",
+      "candidates": [
+        "edd331ac21b13df43a82.png",
+        "8b6ab9e678b1b6746fb6.png",
+        "f9df63f7ac4991e42e5d.png"
+      ],
+      "margins": [
+        3.75,
+        2.25,
+        1.5
+      ],
+      "yes_logits": [
+        33.75,
+        32.75,
+        31.75
+      ],
+      "no_logits": [
+        30.0,
+        30.5,
+        30.25
+      ]
+    },
+    {
+      "query_id": "q004",
+      "reference": "f9df63f7ac4991e42e5d.png",
+      "candidates": [
+        "edd331ac21b13df43a82.png",
+        "8b6ab9e678b1b6746fb6.png",
+        "e7c3a844b35144817f68.png"
+      ],
+      "margins": [
+        1.5,
+        2.875,
+        3.5
+      ],
+      "yes_logits": [
+        32.75,
+        33.25,
+        34.0
+      ],
+      "no_logits": [
+        31.25,
+        30.375,
+        30.5
+      ]
+    },
+    {
+      "query_id": "q005",
+      "reference": "f9df63f7ac4991e42e5d.png",
+      "candidates": [
+        "edd331ac21b13df43a82.png",
+        "8b6ab9e678b1b6746fb6.png",
+        "e7c3a844b35144817f68.png"
+      ],
+      "margins": [
+        4.125,
+        3.0,
+        -1.875
+      ],
+      "yes_logits": [
+        35.0,
+        33.25,
+        31.375
+      ],
+      "no_logits": [
+        30.875,
+        30.25,
+        33.25
+      ]
+    },
+    {
+      "query_id": "q006",
+      "reference": "f9df63f7ac4991e42e5d.png",
+      "candidates": [
+        "e7c3a844b35144817f68.png",
+        "8b6ab9e678b1b6746fb6.png",
+        "edd331ac21b13df43a82.png"
+      ],
+      "margins": [
+        -1.5,
+        1.75,
+        1.25
+      ],
+      "yes_logits": [
+        30.75,
+        31.875,
+        32.25
+      ],
+      "no_logits": [
+        32.25,
+        30.125,
+        31.0
+      ]
+    },
+    {
+      "query_id": "q007",
+      "reference": "8b6ab9e678b1b6746fb6.png",
+      "candidates": [
+        "edd331ac21b13df43a82.png",
+        "f9df63f7ac4991e42e5d.png",
+        "e7c3a844b35144817f68.png"
+      ],
+      "margins": [
+        3.625,
+        3.75,
+        0.875
+      ],
+      "yes_logits": [
+        33.75,
+        34.0,
+        32.5
+      ],
+      "no_logits": [
+        30.125,
+        30.25,
+        31.625
+      ]
+    },
+    {
+      "query_id": "q008",
+      "reference": "8b6ab9e678b1b6746fb6.png",
+      "candidates": [
+        "f9df63f7ac4991e42e5d.png",
+        "e7c3a844b35144817f68.png",
+        "edd331ac21b13df43a82.png"
+      ],
+      "margins": [
+        2.875,
+        2.875,
+        1.75
+      ],
+      "yes_logits": [
+        33.75,
+        33.75,
+        33.0
+      ],
+      "no_logits": [
+        30.875,
+        30.875,
+        31.25
+      ]
+    },
+    {
+      "query_id": "q009",
+      "reference": "8b6ab9e678b1b6746fb6.png",
+      "candidates": [
+        "edd331ac21b13df43a82.png",
+        "f9df63f7ac4991e42e5d.png",
+        "e7c3a844b35144817f68.png"
+      ],
+      "margins": [
+        2.875,
+        3.375,
+        1.0
+      ],
+      "yes_logits": [
+        33.25,
+        33.75,
+        32.25
+      ],
+      "no_logits": [
+        30.375,
+        30.375,
+        31.25
+      ]
+    },
+    {
+      "query_id": "q010",
+      "reference": "edd331ac21b13df43a82.png",
+      "candidates": [
+        "f9df63f7ac4991e42e5d.png",
+        "e7c3a844b35144817f68.png",
+        "8b6ab9e678b1b6746fb6.png"
+      ],
+      "margins": [
+        1.875,
+        3.0,
+        3.25
+      ],
+      "yes_logits": [
+        33.0,
+        33.25,
+        33.75
+      ],
+      "no_logits": [
+        31.125,
+        30.25,
+        30.5
+      ]
+    },
+    {
+      "query_id": "q011",
+      "reference": "edd331ac21b13df43a82.png",
+      "candidates": [
+        "f9df63f7ac4991e42e5d.png",
+        "e7c3a844b35144817f68.png",
+        "8b6ab9e678b1b6746fb6.png"
+      ],
+      "margins": [
+        3.0,
+        2.75,
+        2.25
+      ],
+      "yes_logits": [
+        33.75,
+        33.5,
+        33.25
+      ],
+      "no_logits": [
+        30.75,
+        30.75,
+        31.0
+      ]
+    },
+    {
+      "query_id": "q012",
+      "reference": "edd331ac21b13df43a82.png",
+      "candidates": [
+        "8b6ab9e678b1b6746fb6.png",
+        "f9df63f7ac4991e42e5d.png",
+        "e7c3a844b35144817f68.png"
+      ],
+      "margins": [
+        1.625,
+        1.375,
+        1.875
+      ],
+      "yes_logits": [
+        32.0,
+        32.5,
+        31.75
+      ],
+      "no_logits": [
+        30.375,
+        31.125,
+        29.875
+      ]
+    },
+    {
+      "query_id": "q013",
+      "reference": "0c3a12c08c11e1d9e825.png",
+      "candidates": [
+        "d0e2dfe0ec87ad471c0c.png",
+        "6e6dc4465bdde9dc95ed.png",
+        "393da148d37339b7dc15.png"
+      ],
+      "margins": [
+        2.625,
+        2.0,
+        -1.25
+      ],
+      "yes_logits": [
+        32.5,
+        31.875,
+        31.75
+      ],
+      "no_logits": [
+        29.875,
+        29.875,
+        33.0
+      ]
+    },
+    {
+      "query_id": "q014",
+      "reference": "0c3a12c08c11e1d9e825.png",
+      "candidates": [
+        "6e6dc4465bdde9dc95ed.png",
+        "393da148d37339b7dc15.png",
+        "d0e2dfe0ec87ad471c0c.png"
+      ],
+      "margins": [
+        0.75,
+        2.625,
+        -2.125
+      ],
+      "yes_logits": [
+        31.0,
+        32.75,
+        31.125
+      ],
+      "no_logits": [
+        30.25,
+        30.125,
+        33.25
+      ]
+    },
+    {
+      "query_id": "q015",
+      "reference": "0c3a12c08c11e1d9e825.png",
+      "candidates": [
+        "d0e2dfe0ec87ad471c0c.png",
+        "6e6dc4465bdde9dc95ed.png",
+        "393da148d37339b7dc15.png"
+      ],
+      "margins": [
+        -0.25,
+        2.0,
+        -1.0
+      ],
+      "yes_logits": [
+        30.875,
+        31.875,
+        31.25
+      ],
+      "no_logits": [
+        31.125,
+        29.875,
+        32.25
+      ]
+    },
+    {
+      "query_id": "q016",
+      "reference": "d0e2dfe0ec87ad471c0c.png",
+      "candidates": [
+        "0c3a12c08c11e1d9e825.png",
+        "393da148d37339b7dc15.png",
+        "6e6dc4465bdde9dc95ed.png"
+      ],
+      "margins": [
+        3.125,
+        1.875,
+        -0.5
+      ],
+      "yes_logits": [
+        33.25,
+        32.5,
+        32.0
+      ],
+      "no_logits": [
+        30.125,
+        30.625,
+        32.5
+      ]
+    },
+    {
+      "query_id": "q017",
+      "reference": "d0e2dfe0ec87ad471c0c.png",
+      "candidates": [
+        "6e6dc4465bdde9dc95ed.png",
+        "393da148d37339b7dc15.png",
+        "0c3a12c08c11e1d9e825.png"
+      ],
+      "margins": [
+        2.375,
+        0.75,
+        -1.75
+      ],
+      "yes_logits": [
+        32.5,
+        31.25,
+        31.0
+      ],
+      "no_logits": [
+        30.125,
+        30.5,
+        32.75
+      ]
+    },
+    {
+      "query_id": "q018",
+      "reference": "d0e2dfe0ec87ad471c0c.png",
+      "candidates": [
+        "0c3a12c08c11e1d9e825.png",
+        "393da148d37339b7dc15.png",
+        "6e6dc4465bdde9dc95ed.png"
+      ],
+      "margins": [
+        -1.75,
+        0.625,
+        -1.75
+      ],
+      "yes_logits": [
+        30.25,
+        30.875,
+        30.5
+      ],
+      "no_logits": [
+        32.0,
+        30.25,
+        32.25
+      ]
+    },
+    {
+      "query_id": "q019",
+      "reference": "393da148d37339b7dc15.png",
+      "candidates": [
+        "0c3a12c08c11e1d9e825.png",
+        "6e6dc4465bdde9dc95ed.png",
+        "d0e2dfe0ec87ad471c0c.png"
+      ],
+      "margins": [
+        0.0,
+        2.625,
+        1.75
+      ],
+      "yes_logits": [
+        32.0,
+        32.75,
+        31.75
+      ],
+      "no_logits": [
+        32.0,
+        30.125,
+        30.0
+      ]
+    },
+    {
+      "query_id": "q020",
+      "reference": "393da148d37339b7dc15.png",
+      "candidates": [
+        "6e6dc4465bdde9dc95ed.png",
+        "d0e2dfe0ec87ad471c0c.png",
+        "0c3a12c08c11e1d9e825.png"
+      ],
+      "margins": [
+        1.25,
+        2.375,
+        2.5
+      ],
+      "yes_logits": [
+        32.25,
+        32.5,
+        33.0
+      ],
+      "no_logits": [
+        31.0,
+        30.125,
+        30.5
+      ]
+    },
+    {
+      "query_id": "q021",
+      "reference": "393da148d37339b7dc15.png",
+      "candidates": [
+        "d0e2dfe0ec87ad471c0c.png",
+        "6e6dc4465bdde9dc95ed.png",
+        "0c3a12c08c11e1d9e825.png"
+      ],
+      "margins": [
+        2.5,
+        2.125,
+        0.5
+      ],
+      "yes_logits": [
+        32.5,
+        32.25,
+        32.0
+      ],
+      "no_logits": [
+        30.0,
+        30.125,
+        31.5
+      ]
+    },
+    {
+      "query_id": "q022",
+      "reference": "6e6dc4465bdde9dc95ed.png",
+      "candidates": [
+        "0c3a12c08c11e1d9e825.png",
+        "393da148d37339b7dc15.png",
+        "d0e2dfe0ec87ad471c0c.png"
+      ],
+      "margins": [
+        2.625,
+        3.375,
+        0.25
+      ],
+      "yes_logits": [
+        32.75,
+        34.0,
+        32.25
+      ],
+      "no_logits": [
+        30.125,
+        30.625,
+        32.0
+      ]
+    },
+    {
+      "query_id": "q023",
+      "reference": "6e6dc4465bdde9dc95ed.png",
+      "candidates": [
+        "393da148d37339b7dc15.png",
+        "d0e2dfe0ec87ad471c0c.png",
+        "0c3a12c08c11e1d9e825.png"
+      ],
+      "margins": [
+        1.125,
+        3.75,
+        2.375
+      ],
+      "yes_logits": [
+        32.25,
+        34.25,
+        32.5
+      ],
+      "no_logits": [
+        31.125,
+        30.5,
+        30.125
+      ]
+    },
+    {
+      "query_id": "q024",
+      "reference": "6e6dc4465bdde9dc95ed.png",
+      "candidates": [
+        "d0e2dfe0ec87ad471c0c.png",
+        "393da148d37339b7dc15.png",
+        "0c3a12c08c11e1d9e825.png"
+      ],
+      "margins": [
+        0.0,
+        1.375,
+        2.5
+      ],
+      "yes_logits": [
+        31.5,
+        31.875,
+        32.75
+      ],
+      "no_logits": [
+        31.5,
+        30.5,
+        30.25
+      ]
+    },
+    {
+      "query_id": "q025",
+      "reference": "ae76dc6d3a1dfa3b7012.png",
+      "candidates": [
+        "7b444595a15e2918db63.png",
+        "4800a8a825bf7a1fbb9c.png",
+        "2e72cdd53e50303c7bfe.png"
+      ],
+      "margins": [
+        6.25,
+        5.625,
+        0.25
+      ],
+      "yes_logits": [
+        37.75,
+        37.25,
+        32.5
+      ],
+      "no_logits": [
+        31.5,
+        31.625,
+        32.25
+      ]
+    },
+    {
+      "query_id": "q026",
+      "reference": "ae76dc6d3a1dfa3b7012.png",
+      "candidates": [
+        "2e72cdd53e50303c7bfe.png",
+        "4800a8a825bf7a1fbb9c.png",
+        "7b444595a15e2918db63.png"
+      ],
+      "margins": [
+        6.0,
+        5.5,
+        1.5
+      ],
+      "yes_logits": [
+        38.0,
+        37.0,
+        32.25
+      ],
+      "no_logits": [
+        32.0,
+        31.5,
+        30.75
+      ]
+    },
+    {
+      "query_id": "q027",
+      "reference": "ae76dc6d3a1dfa3b7012.png",
+      "candidates": [
+        "4800a8a825bf7a1fbb9c.png",
+        "2e72cdd53e50303c7bfe.png",
+        "7b444595a15e2918db63.png"
+      ],
+      "margins": [
+        5.625,
+        1.0,
+        2.375
+      ],
+      "yes_logits": [
+        36.75,
+        32.5,
+        33.25
+      ],
+      "no_logits": [
+        31.125,
+        31.5,
+        30.875
+      ]
+    },
+    {
+      "query_id": "q028",
+      "reference": "7b444595a15e2918db63.png",
+      "candidates": [
+        "2e72cdd53e50303c7bfe.png",
+        "ae76dc6d3a1dfa3b7012.png",
+        "4800a8a825bf7a1fbb9c.png"
+      ],
+      "margins": [
+        4.875,
+        4.625,
+        3.875
+      ],
+      "yes_logits": [
+        36.25,
+        36.0,
+        35.0
+      ],
+      "no_logits": [
+        31.375,
+        31.375,
+        31.125
+      ]
+    },
+    {
+      "query_id": "q029",
+      "reference": "7b444595a15e2918db63.png",
+      "candidates": [
+        "ae76dc6d3a1dfa3b7012.png",
+        "2e72cdd53e50303c7bfe.png",
+        "4800a8a825bf7a1fbb9c.png"
+      ],
+      "margins": [
+        0.5,
+        5.25,
+        6.125
+      ],
+      "yes_logits": [
+        31.875,
+        37.0,
+        38.0
+      ],
+      "no_logits": [
+        31.375,
+        31.75,
+        31.875
+      ]
+    },
+    {
+      "query_id": "q030",
+      "reference": "7b444595a15e2918db63.png",
+      "candidates": [
+        "ae76dc6d3a1dfa3b7012.png",
+        "2e72cdd53e50303c7bfe.png",
+        "4800a8a825bf7a1fbb9c.png"
+      ],
+      "margins": [
+        2.0,
+        5.5,
+        5.75
+      ],
+      "yes_logits": [
+        33.25,
+        37.5,
+        37.75
+      ],
+      "no_logits": [
+        31.25,
+        32.0,
+        32.0
+      ]
+    },
+    {
+      "query_id": "q031",
+      "reference": "2e72cdd53e50303c7bfe.png",
+      "candidates": [
+        "4800a8a825bf7a1fbb9c.png",
+        "7b444595a15e2918db63.png",
+        "ae76dc6d3a1dfa3b7012.png"
+      ],
+      "margins": [
+        6.125,
+        6.25,
+        0.125
+      ],
+      "yes_logits": [
+        38.0,
+        38.0,
+        32.0
+      ],
+      "no_logits": [
+        31.875,
+        31.75,
+        31.875
+      ]
+    },
+    {
+      "query_id": "q032",
+      "reference": "2e72cdd53e50303c7bfe.png",
+      "candidates": [
+        "ae76dc6d3a1dfa3b7012.png",
+        "7b444595a15e2918db63.png",
+        "4800a8a825bf7a1fbb9c.png"
+      ],
+      "margins": [
+        3.0,
+        2.875,
+        2.75
+      ],
+      "yes_logits": [
+        34.75,
+        34.75,
+        34.5
+      ],
+      "no_logits": [
+        31.75,
+        31.875,
+        31.75
+      ]
+    },
+    {
+      "query_id": "q033",
+      "reference": "2e72cdd53e50303c7bfe.png",
+      "candidates": [
+        "7b444595a15e2918db63.png",
+        "4800a8a825bf7a1fbb9c.png",
+        "ae76dc6d3a1dfa3b7012.png"
+      ],
+      "margins": [
+        3.875,
+        3.0,
+        -0.25
+      ],
+      "yes_logits": [
+        35.25,
+        34.0,
+        31.625
+      ],
+      "no_logits": [
+        31.375,
+        31.0,
+        31.875
+      ]
+    },
+    {
+      "query_id": "q034",
+      "reference": "4800a8a825bf7a1fbb9c.png",
+      "candidates": [
+        "7b444595a15e2918db63.png",
+        "2e72cdd53e50303c7bfe.png",
+        "ae76dc6d3a1dfa3b7012.png"
+      ],
+      "margins": [
+        3.25,
+        5.0,
+        4.75
+      ],
+      "yes_logits": [
+        34.0,
+        36.5,
+        36.0
+      ],
+      "no_logits": [
+        30.75,
+        31.5,
+        31.25
+      ]
+    },
+    {
+      "query_id": "q035",
+      "reference": "4800a8a825bf7a1fbb9c.png",
+      "candidates": [
+        "2e72cdd53e50303c7bfe.png",
+        "ae76dc6d3a1dfa3b7012.png",
+        "7b444595a15e2918db63.png"
+      ],
+      "margins": [
+        3.375,
+        3.75,
+        3.0
+      ],
+      "yes_logits": [
+        35.25,
+        35.75,
+        34.5
+      ],
+      "no_logits": [
+        31.875,
+        32.0,
+        31.5
+      ]
+    },
+    {
+      "query_id": "q036",
+      "reference": "4800a8a825bf7a1fbb9c.png",
+      "candidates": [
+        "ae76dc6d3a1dfa3b7012.png",
+        "2e72cdd53e50303c7bfe.png",
+        "7b444595a15e2918db63.png"
+      ],
+      "margins": [
+        3.75,
+        3.75,
+        1.0
+      ],
+      "yes_logits": [
+        35.75,
+        36.0,
+        32.75
+      ],
+      "no_logits": [
+        32.0,
+        32.25,
+        31.75
+      ]
+    },
+    {
+      "query_id": "q037",
+      "reference": "9c8268ce49f53f778d40.png",
+      "candidates": [
+        "f16c39b44b07a3eb7d9c.png",
+        "455a757e88c909a9ebf6.png",
+        "4aed1baf30fb9c6ef605.png"
+      ],
+      "margins": [
+        3.125,
+        3.5,
+        1.375
+      ],
+      "yes_logits": [
+        34.0,
+        34.5,
+        32.75
+      ],
+      "no_logits": [
+        30.875,
+        31.0,
+        31.375
+      ]
+    },
+    {
+      "query_id": "q038",
+      "reference": "9c8268ce49f53f778d40.png",
+      "candidates": [
+        "455a757e88c909a9ebf6.png",
+        "f16c39b44b07a3eb7d9c.png",
+        "4aed1baf30fb9c6ef605.png"
+      ],
+      "margins": [
+        4.5,
+        1.625,
+        5.125
+      ],
+      "yes_logits": [
+        35.75,
+        33.0,
+        36.75
+      ],
+      "no_logits": [
+        31.25,
+        31.375,
+        31.625
+      ]
+    },
+    {
+      "query_id": "q039",
+      "reference": "9c8268ce49f53f778d40.png",
+      "candidates": [
+        "4aed1baf30fb9c6ef605.png",
+        "455a757e88c909a9ebf6.png",
+        "f16c39b44b07a3eb7d9c.png"
+      ],
+      "margins": [
+        2.375,
+        4.25,
+        1.0
+      ],
+      "yes_logits": [
+        33.25,
+        35.25,
+        32.0
+      ],
+      "no_logits": [
+        30.875,
+        31.0,
+        31.0
+      ]
+    },
+    {
+      "query_id": "q040",
+      "reference": "f16c39b44b07a3eb7d9c.png",
+      "candidates": [
+        "9c8268ce49f53f778d40.png",
+        "455a757e88c909a9ebf6.png",
+        "4aed1baf30fb9c6ef605.png"
+      ],
+      "margins": [
+        3.375,
+        3.125,
+        3.25
+      ],
+      "yes_logits": [
+        34.25,
+        34.5,
+        34.25
+      ],
+      "no_logits": [
+        30.875,
+        31.375,
+        31.0
+      ]
+    },
+    {
+      "query_id": "q041",
+      "reference": "f16c39b44b07a3eb7d9c.png",
+      "candidates": [
+        "9c8268ce49f53f778d40.png",
+        "455a757e88c909a9ebf6.png",
+        "4aed1baf30fb9c6ef605.png"
+      ],
+      "margins": [
+        1.625,
+        4.875,
+        4.375
+      ],
+      "yes_logits": [
+        33.25,
+        36.25,
+        35.25
+      ],
+      "no_logits": [
+        31.625,
+        31.375,
+        30.875
+      ]
+    },
+    {
+      "query_id": "q042",
+      "reference": "f16c39b44b07a3eb7d9c.png",
+      "candidates": [
+        "4aed1baf30fb9c6ef605.png",
+        "9c8268ce49f53f778d40.png",
+        "455a757e88c909a9ebf6.png"
+      ],
+      "margins": [
+        4.5,
+        2.875,
+        4.75
+      ],
+      "yes_logits": [
+        36.0,
+        34.5,
+        36.5
+      ],
+      "no_logits": [
+        31.5,
+        31.625,
+        31.75
+      ]
+    },
+    {
+      "query_id": "q043",
+      "reference": "4aed1baf30fb9c6ef605.png",
+      "candidates": [
+        "f16c39b44b07a3eb7d9c.png",
+        "455a757e88c909a9ebf6.png",
+        "9c8268ce49f53f778d40.png"
+      ],
+      "margins": [
+        3.25,
+        4.125,
+        1.75
+      ],
+      "yes_logits": [
+        34.0,
+        35.0,
+        32.75
+      ],
+      "no_logits": [
+        30.75,
+        30.875,
+        31.0
+      ]
+    },
+    {
+      "query_id": "q044",
+      "reference": "4aed1baf30fb9c6ef605.png",
+      "candidates": [
+        "f16c39b44b07a3eb7d9c.png",
+        "9c8268ce49f53f778d40.png",
+        "455a757e88c909a9ebf6.png"
+      ],
+      "margins": [
+        3.0,
+        3.125,
+        2.625
+      ],
+      "yes_logits": [
+        34.25,
+        34.75,
+        34.0
+      ],
+      "no_logits": [
+        31.25,
+        31.625,
+        31.375
+      ]
+    },
+    {
+      "query_id": "q045",
+      "reference": "4aed1baf30fb9c6ef605.png",
+      "candidates": [
+        "f16c39b44b07a3eb7d9c.png",
+        "9c8268ce49f53f778d40.png",
+        "455a757e88c909a9ebf6.png"
+      ],
+      "margins": [
+        2.0,
+        0.75,
+        1.875
+      ],
+      "yes_logits": [
+        33.0,
+        32.25,
+        33.0
+      ],
+      "no_logits": [
+        31.0,
+        31.5,
+        31.125
+      ]
+    },
+    {
+      "query_id": "q046",
+      "reference": "455a757e88c909a9ebf6.png",
+      "candidates": [
+        "9c8268ce49f53f778d40.png",
+        "4aed1baf30fb9c6ef605.png",
+        "f16c39b44b07a3eb7d9c.png"
+      ],
+      "margins": [
+        3.5,
+        3.875,
+        3.375
+      ],
+      "yes_logits": [
+        34.25,
+        34.75,
+        34.25
+      ],
+      "no_logits": [
+        30.75,
+        30.875,
+        30.875
+      ]
+    },
+    {
+      "query_id": "q047",
+      "reference": "455a757e88c909a9ebf6.png",
+      "candidates": [
+        "9c8268ce49f53f778d40.png",
+        "f16c39b44b07a3eb7d9c.png",
+        "4aed1baf30fb9c6ef605.png"
+      ],
+      "margins": [
+        3.375,
+        3.0,
+        3.375
+      ],
+      "yes_logits": [
+        35.0,
+        34.75,
+        34.75
+      ],
+      "no_logits": [
+        31.625,
+        31.75,
+        31.375
+      ]
+    },
+    {
+      "query_id": "q048",
+      "reference": "455a757e88c909a9ebf6.png",
+      "candidates": [
+        "f16c39b44b07a3eb7d9c.png",
+        "4aed1baf30fb9c6ef605.png",
+        "9c8268ce49f53f778d40.png"
+      ],
+      "margins": [
+        0.875,
+        2.625,
+        3.0
+      ],
+      "yes_logits": [
+        32.75,
+        34.0,
+        34.75
+      ],
+      "no_logits": [
+        31.875,
+        31.375,
+        31.75
+      ]
+    },
+    {
+      "query_id": "q049",
+      "reference": "f2f0aab139787191cd3f.png",
+      "candidates": [
+        "0e332472431852040930.png",
+        "c2384a2030d9a9c03014.png",
+        "582c8232cab1cd77d2ff.png"
+      ],
+      "margins": [
+        5.875,
+        5.625,
+        -0.375
+      ],
+      "yes_logits": [
+        37.5,
+        37.0,
+        31.625
+      ],
+      "no_logits": [
+        31.625,
+        31.375,
+        32.0
+      ]
+    },
+    {
+      "query_id": "q050",
+      "reference": "f2f0aab139787191cd3f.png",
+      "candidates": [
+        "582c8232cab1cd77d2ff.png",
+        "0e332472431852040930.png",
+        "c2384a2030d9a9c03014.png"
+      ],
+      "margins": [
+        2.5,
+        3.875,
+        2.125
+      ],
+      "yes_logits": [
+        33.0,
+        35.25,
+        33.0
+      ],
+      "no_logits": [
+        30.5,
+        31.375,
+        30.875
+      ]
+    },
+    {
+      "query_id": "q051",
+      "reference": "f2f0aab139787191cd3f.png",
+      "candidates": [
+        "0e332472431852040930.png",
+        "582c8232cab1cd77d2ff.png",
+        "c2384a2030d9a9c03014.png"
+      ],
+      "margins": [
+        5.75,
+        -0.125,
+        5.0
+      ],
+      "yes_logits": [
+        38.0,
+        31.875,
+        37.25
+      ],
+      "no_logits": [
+        32.25,
+        32.0,
+        32.25
+      ]
+    },
+    {
+      "query_id": "q052",
+      "reference": "c2384a2030d9a9c03014.png",
+      "candidates": [
+        "582c8232cab1cd77d2ff.png",
+        "f2f0aab139787191cd3f.png",
+        "0e332472431852040930.png"
+      ],
+      "margins": [
+        6.25,
+        6.0,
+        2.125
+      ],
+      "yes_logits": [
+        38.0,
+        37.5,
+        33.25
+      ],
+      "no_logits": [
+        31.75,
+        31.5,
+        31.125
+      ]
+    },
+    {
+      "query_id": "q053",
+      "reference": "c2384a2030d9a9c03014.png",
+      "candidates": [
+        "582c8232cab1cd77d2ff.png",
+        "f2f0aab139787191cd3f.png",
+        "0e332472431852040930.png"
+      ],
+      "margins": [
+        3.125,
+        2.125,
+        3.375
+      ],
+      "yes_logits": [
+        34.0,
+        32.75,
+        34.25
+      ],
+      "no_logits": [
+        30.875,
+        30.625,
+        30.875
+      ]
+    },
+    {
+      "query_id": "q054",
+      "reference": "c2384a2030d9a9c03014.png",
+      "candidates": [
+        "582c8232cab1cd77d2ff.png",
+        "0e332472431852040930.png",
+        "f2f0aab139787191cd3f.png"
+      ],
+      "margins": [
+        4.875,
+        2.0,
+        4.125
+      ],
+      "yes_logits": [
+        36.25,
+        33.0,
+        35.0
+      ],
+      "no_logits": [
+        31.375,
+        31.0,
+        30.875
+      ]
+    },
+    {
+      "query_id": "q055",
+      "reference": "582c8232cab1cd77d2ff.png",
+      "candidates": [
+        "f2f0aab139787191cd3f.png",
+        "c2384a2030d9a9c03014.png",
+        "0e332472431852040930.png"
+      ],
+      "margins": [
+        -0.5,
+        5.625,
+        5.75
+      ],
+      "yes_logits": [
+        31.5,
+        37.0,
+        37.25
+      ],
+      "no_logits": [
+        32.0,
+        31.375,
+        31.5
+      ]
+    },
+    {
+      "query_id": "q056",
+      "reference": "582c8232cab1cd77d2ff.png",
+      "candidates": [
+        "0e332472431852040930.png",
+        "f2f0aab139787191cd3f.png",
+        "c2384a2030d9a9c03014.png"
+      ],
+      "margins": [
+        1.875,
+        2.25,
+        3.375
+      ],
+      "yes_logits": [
+        32.75,
+        33.0,
+        34.5
+      ],
+      "no_logits": [
+        30.875,
+        30.75,
+        31.125
+      ]
+    },
+    {
+      "query_id": "q057",
+      "reference": "582c8232cab1cd77d2ff.png",
+      "candidates": [
+        "c2384a2030d9a9c03014.png",
+        "0e332472431852040930.png",
+        "f2f0aab139787191cd3f.png"
+      ],
+      "margins": [
+        5.5,
+        5.0,
+        -0.75
+      ],
+      "yes_logits": [
+        37.5,
+        36.75,
+        31.75
+      ],
+      "no_logits": [
+        32.0,
+        31.75,
+        32.5
+      ]
+    },
+    {
+      "query_id": "q058",
+      "reference": "0e332472431852040930.png",
+      "candidates": [
+        "f2f0aab139787191cd3f.png",
+        "c2384a2030d9a9c03014.png",
+        "582c8232cab1cd77d2ff.png"
+      ],
+      "margins": [
+        5.75,
+        2.0,
+        6.25
+      ],
+      "yes_logits": [
+        36.75,
+        33.0,
+        38.0
+      ],
+      "no_logits": [
+        31.0,
+        31.0,
+        31.75
+      ]
+    },
+    {
+      "query_id": "q059",
+      "reference": "0e332472431852040930.png",
+      "candidates": [
+        "582c8232cab1cd77d2ff.png",
+        "c2384a2030d9a9c03014.png",
+        "f2f0aab139787191cd3f.png"
+      ],
+      "margins": [
+        1.0,
+        2.375,
+        2.25
+      ],
+      "yes_logits": [
+        31.75,
+        32.75,
+        32.75
+      ],
+      "no_logits": [
+        30.75,
+        30.375,
+        30.5
+      ]
+    },
+    {
+      "query_id": "q060",
+      "reference": "0e332472431852040930.png",
+      "candidates": [
+        "f2f0aab139787191cd3f.png",
+        "c2384a2030d9a9c03014.png",
+        "582c8232cab1cd77d2ff.png"
+      ],
+      "margins": [
+        3.875,
+        1.125,
+        3.75
+      ],
+      "yes_logits": [
+        34.75,
+        32.0,
+        34.75
+      ],
+      "no_logits": [
+        30.875,
+        30.875,
+        31.0
+      ]
+    },
+    {
+      "query_id": "q061",
+      "reference": "582b8ca9cd152529361c.png",
+      "candidates": [
+        "b9ac20091e3a16175b00.png",
+        "de3637fc80e3b9f02147.png",
+        "a98e18cbff9f85577e99.png"
+      ],
+      "margins": [
+        5.75,
+        1.75,
+        6.0
+      ],
+      "yes_logits": [
+        37.25,
+        33.0,
+        37.75
+      ],
+      "no_logits": [
+        31.5,
+        31.25,
+        31.75
+      ]
+    },
+    {
+      "query_id": "q062",
+      "reference": "582b8ca9cd152529361c.png",
+      "candidates": [
+        "a98e18cbff9f85577e99.png",
+        "b9ac20091e3a16175b00.png",
+        "de3637fc80e3b9f02147.png"
+      ],
+      "margins": [
+        2.875,
+        1.875,
+        2.875
+      ],
+      "yes_logits": [
+        33.75,
+        32.5,
+        33.75
+      ],
+      "no_logits": [
+        30.875,
+        30.625,
+        30.875
+      ]
+    },
+    {
+      "query_id": "q063",
+      "reference": "582b8ca9cd152529361c.png",
+      "candidates": [
+        "de3637fc80e3b9f02147.png",
+        "a98e18cbff9f85577e99.png",
+        "b9ac20091e3a16175b00.png"
+      ],
+      "margins": [
+        1.625,
+        5.75,
+        5.0
+      ],
+      "yes_logits": [
+        33.0,
+        37.75,
+        36.25
+      ],
+      "no_logits": [
+        31.375,
+        32.0,
+        31.25
+      ]
+    },
+    {
+      "query_id": "q064",
+      "reference": "b9ac20091e3a16175b00.png",
+      "candidates": [
+        "582b8ca9cd152529361c.png",
+        "a98e18cbff9f85577e99.png",
+        "de3637fc80e3b9f02147.png"
+      ],
+      "margins": [
+        5.875,
+        0.75,
+        6.5
+      ],
+      "yes_logits": [
+        37.75,
+        32.25,
+        38.75
+      ],
+      "no_logits": [
+        31.875,
+        31.5,
+        32.25
+      ]
+    },
+    {
+      "query_id": "q065",
+      "reference": "b9ac20091e3a16175b00.png",
+      "candidates": [
+        "de3637fc80e3b9f02147.png",
+        "582b8ca9cd152529361c.png",
+        "a98e18cbff9f85577e99.png"
+      ],
+      "margins": [
+        3.5,
+        2.0,
+        2.5
+      ],
+      "yes_logits": [
+        34.5,
+        32.75,
+        33.25
+      ],
+      "no_logits": [
+        31.0,
+        30.75,
+        30.75
+      ]
+    },
+    {
+      "query_id": "q066",
+      "reference": "b9ac20091e3a16175b00.png",
+      "candidates": [
+        "a98e18cbff9f85577e99.png",
+        "de3637fc80e3b9f02147.png",
+        "582b8ca9cd152529361c.png"
+      ],
+      "margins": [
+        0.125,
+        4.625,
+        3.375
+      ],
+      "yes_logits": [
+        31.5,
+        36.0,
+        34.5
+      ],
+      "no_logits": [
+        31.375,
+        31.375,
+        31.125
+      ]
+    },
+    {
+      "query_id": "q067",
+      "reference": "de3637fc80e3b9f02147.png",
+      "candidates": [
+        "582b8ca9cd152529361c.png",
+        "b9ac20091e3a16175b00.png",
+        "a98e18cbff9f85577e99.png"
+      ],
+      "margins": [
+        1.0,
+        5.375,
+        5.5
+      ],
+      "yes_logits": [
+        32.25,
+        36.75,
+        37.0
+      ],
+      "no_logits": [
+        31.25,
+        31.375,
+        31.5
+      ]
+    },
+    {
+      "query_id": "q068",
+      "reference": "de3637fc80e3b9f02147.png",
+      "candidates": [
+        "582b8ca9cd152529361c.png",
+        "b9ac20091e3a16175b00.png",
+        "a98e18cbff9f85577e99.png"
+      ],
+      "margins": [
+        3.0,
+        2.75,
+        1.375
+      ],
+      "yes_logits": [
+        33.5,
+        33.75,
+        32.5
+      ],
+      "no_logits": [
+        30.5,
+        31.0,
+        31.125
+      ]
+    },
+    {
+      "query_id": "q069",
+      "reference": "de3637fc80e3b9f02147.png",
+      "candidates": [
+        "582b8ca9cd152529361c.png",
+        "b9ac20091e3a16175b00.png",
+        "a98e18cbff9f85577e99.png"
+      ],
+      "margins": [
+        0.625,
+        5.5,
+        4.875
+      ],
+      "yes_logits": [
+        32.25,
+        37.0,
+        36.0
+      ],
+      "no_logits": [
+        31.625,
+        31.5,
+        31.125
+      ]
+    },
+    {
+      "query_id": "q070",
+      "reference": "a98e18cbff9f85577e99.png",
+      "candidates": [
+        "582b8ca9cd152529361c.png",
+        "de3637fc80e3b9f02147.png",
+        "b9ac20091e3a16175b00.png"
+      ],
+      "margins": [
+        6.125,
+        6.75,
+        0.25
+      ],
+      "yes_logits": [
+        37.75,
+        38.75,
+        31.875
+      ],
+      "no_logits": [
+        31.625,
+        32.0,
+        31.625
+      ]
+    },
+    {
+      "query_id": "q071",
+      "reference": "a98e18cbff9f85577e99.png",
+      "candidates": [
+        "582b8ca9cd152529361c.png",
+        "de3637fc80e3b9f02147.png",
+        "b9ac20091e3a16175b00.png"
+      ],
+      "margins": [
+        2.875,
+        1.5,
+        2.625
+      ],
+      "yes_logits": [
+        33.75,
+        32.25,
+        33.5
+      ],
+      "no_logits": [
+        30.875,
+        30.75,
+        30.875
+      ]
+    },
+    {
+      "query_id": "q072",
+      "reference": "a98e18cbff9f85577e99.png",
+      "candidates": [
+        "de3637fc80e3b9f02147.png",
+        "582b8ca9cd152529361c.png",
+        "b9ac20091e3a16175b00.png"
+      ],
+      "margins": [
+        3.0,
+        3.75,
+        -0.625
+      ],
+      "yes_logits": [
+        34.0,
+        34.5,
+        31.25
+      ],
+      "no_logits": [
+        31.0,
+        30.75,
+        31.875
+      ]
+    },
+    {
+      "query_id": "q073",
+      "reference": "c1783d0e87881b3ba928.png",
+      "candidates": [
+        "17c78cfa94e5a91cd6b7.png",
+        "d830195fcb4ea34085e1.png",
+        "9f58a10e82fea66806ca.png"
+      ],
+      "margins": [
+        0.5,
+        5.125,
+        3.5
+      ],
+      "yes_logits": [
+        31.75,
+        36.0,
+        34.0
+      ],
+      "no_logits": [
+        31.25,
+        30.875,
+        30.5
+      ]
+    },
+    {
+      "query_id": "q074",
+      "reference": "c1783d0e87881b3ba928.png",
+      "candidates": [
+        "d830195fcb4ea34085e1.png",
+        "17c78cfa94e5a91cd6b7.png",
+        "9f58a10e82fea66806ca.png"
+      ],
+      "margins": [
+        -1.625,
+        5.0,
+        2.25
+      ],
+      "yes_logits": [
+        30.375,
+        35.5,
+        31.75
+      ],
+      "no_logits": [
+        32.0,
+        30.5,
+        29.5
+      ]
+    },
+    {
+      "query_id": "q075",
+      "reference": "c1783d0e87881b3ba928.png",
+      "candidates": [
+        "17c78cfa94e5a91cd6b7.png",
+        "d830195fcb4ea34085e1.png",
+        "9f58a10e82fea66806ca.png"
+      ],
+      "margins": [
+        1.625,
+        0.375,
+        3.25
+      ],
+      "yes_logits": [
+        32.25,
+        31.5,
+        33.5
+      ],
+      "no_logits": [
+        30.625,
+        31.125,
+        30.25
+      ]
+    },
+    {
+      "query_id": "q076",
+      "reference": "d830195fcb4ea34085e1.png",
+      "candidates": [
+        "9f58a10e82fea66806ca.png",
+        "17c78cfa94e5a91cd6b7.png",
+        "c1783d0e87881b3ba928.png"
+      ],
+      "margins": [
+        -1.125,
+        3.25,
+        4.25
+      ],
+      "yes_logits": [
+        31.125,
+        33.25,
+        34.75
+      ],
+      "no_logits": [
+        32.25,
+        30.0,
+        30.5
+      ]
+    },
+    {
+      "query_id": "q077",
+      "reference": "d830195fcb4ea34085e1.png",
+      "candidates": [
+        "17c78cfa94e5a91cd6b7.png",
+        "c1783d0e87881b3ba928.png",
+        "9f58a10e82fea66806ca.png"
+      ],
+      "margins": [
+        1.375,
+        -1.75,
+        4.375
+      ],
+      "yes_logits": [
+        30.625,
+        30.5,
+        34.75
+      ],
+      "no_logits": [
+        29.25,
+        32.25,
+        30.375
+      ]
+    },
+    {
+      "query_id": "q078",
+      "reference": "d830195fcb4ea34085e1.png",
+      "candidates": [
+        "c1783d0e87881b3ba928.png",
+        "9f58a10e82fea66806ca.png",
+        "17c78cfa94e5a91cd6b7.png"
+      ],
+      "margins": [
+        -0.25,
+        0.5,
+        2.25
+      ],
+      "yes_logits": [
+        30.875,
+        31.375,
+        31.5
+      ],
+      "no_logits": [
+        31.125,
+        30.875,
+        29.25
+      ]
+    },
+    {
+      "query_id": "q079",
+      "reference": "17c78cfa94e5a91cd6b7.png",
+      "candidates": [
+        "d830195fcb4ea34085e1.png",
+        "c1783d0e87881b3ba928.png",
+        "9f58a10e82fea66806ca.png"
+      ],
+      "margins": [
+        2.5,
+        -0.625,
+        4.5
+      ],
+      "yes_logits": [
+        32.5,
+        31.25,
+        35.5
+      ],
+      "no_logits": [
+        30.0,
+        31.875,
+        31.0
+      ]
+    },
+    {
+      "query_id": "q080",
+      "reference": "17c78cfa94e5a91cd6b7.png",
+      "candidates": [
+        "9f58a10e82fea66806ca.png",
+        "c1783d0e87881b3ba928.png",
+        "d830195fcb4ea34085e1.png"
+      ],
+      "margins": [
+        -3.0,
+        5.125,
+        2.375
+      ],
+      "yes_logits": [
+        30.5,
+        36.25,
+        32.25
+      ],
+      "no_logits": [
+        33.5,
+        31.125,
+        29.875
+      ]
+    },
+    {
+      "query_id": "q081",
+      "reference": "17c78cfa94e5a91cd6b7.png",
+      "candidates": [
+        "c1783d0e87881b3ba928.png",
+        "d830195fcb4ea34085e1.png",
+        "9f58a10e82fea66806ca.png"
+      ],
+      "margins": [
+        0.75,
+        2.875,
+        -2.375
+      ],
+      "yes_logits": [
+        31.375,
+        32.75,
+        30.375
+      ],
+      "no_logits": [
+        30.625,
+        29.875,
+        32.75
+      ]
+    },
+    {
+      "query_id": "q082",
+      "reference": "9f58a10e82fea66806ca.png",
+      "candidates": [
+        "c1783d0e87881b3ba928.png",
+        "d830195fcb4ea34085e1.png",
+        "17c78cfa94e5a91cd6b7.png"
+      ],
+      "margins": [
+        2.875,
+        -2.375,
+        4.375
+      ],
+      "yes_logits": [
+        32.75,
+        30.875,
+        34.75
+      ],
+      "no_logits": [
+        29.875,
+        33.25,
+        30.375
+      ]
+    },
+    {
+      "query_id": "q083",
+      "reference": "9f58a10e82fea66806ca.png",
+      "candidates": [
+        "17c78cfa94e5a91cd6b7.png",
+        "c1783d0e87881b3ba928.png",
+        "d830195fcb4ea34085e1.png"
+      ],
+      "margins": [
+        -3.0,
+        2.375,
+        5.0
+      ],
+      "yes_logits": [
+        30.5,
+        32.25,
+        35.75
+      ],
+      "no_logits": [
+        33.5,
+        29.875,
+        30.75
+      ]
+    },
+    {
+      "query_id": "q084",
+      "reference": "9f58a10e82fea66806ca.png",
+      "candidates": [
+        "d830195fcb4ea34085e1.png",
+        "17c78cfa94e5a91cd6b7.png",
+        "c1783d0e87881b3ba928.png"
+      ],
+      "margins": [
+        0.375,
+        -1.625,
+        2.625
+      ],
+      "yes_logits": [
+        31.625,
+        30.25,
+        32.5
+      ],
+      "no_logits": [
+        31.25,
+        31.875,
+        29.875
+      ]
+    },
+    {
+      "query_id": "q085",
+      "reference": "bf0534d07a14695c7d15.png",
+      "candidates": [
+        "4f861c2d5d2008fd6f71.png",
+        "532e6ea4357933c60647.png",
+        "1e2e05ae20194735ad6d.png"
+      ],
+      "margins": [
+        4.625,
+        3.125,
+        1.5
+      ],
+      "yes_logits": [
+        35.25,
+        33.25,
+        32.0
+      ],
+      "no_logits": [
+        30.625,
+        30.125,
+        30.5
+      ]
+    },
+    {
+      "query_id": "q086",
+      "reference": "bf0534d07a14695c7d15.png",
+      "candidates": [
+        "532e6ea4357933c60647.png",
+        "4f861c2d5d2008fd6f71.png",
+        "1e2e05ae20194735ad6d.png"
+      ],
+      "margins": [
+        4.25,
+        -1.625,
+        4.5
+      ],
+      "yes_logits": [
+        34.5,
+        31.125,
+        35.0
+      ],
+      "no_logits": [
+        30.25,
+        32.75,
+        30.5
+      ]
+    },
+    {
+      "query_id": "q087",
+      "reference": "bf0534d07a14695c7d15.png",
+      "candidates": [
+        "4f861c2d5d2008fd6f71.png",
+        "1e2e05ae20194735ad6d.png",
+        "532e6ea4357933c60647.png"
+      ],
+      "margins": [
+        -0.5,
+        2.0,
+        2.875
+      ],
+      "yes_logits": [
+        31.125,
+        32.25,
+        33.0
+      ],
+      "no_logits": [
+        31.625,
+        30.25,
+        30.125
+      ]
+    },
+    {
+      "query_id": "q088",
+      "reference": "4f861c2d5d2008fd6f71.png",
+      "candidates": [
+        "1e2e05ae20194735ad6d.png",
+        "bf0534d07a14695c7d15.png",
+        "532e6ea4357933c60647.png"
+      ],
+      "margins": [
+        2.0,
+        3.125,
+        1.5
+      ],
+      "yes_logits": [
+        32.25,
+        33.75,
+        32.0
+      ],
+      "no_logits": [
+        30.25,
+        30.625,
+        30.5
+      ]
+    },
+    {
+      "query_id": "q089",
+      "reference": "4f861c2d5d2008fd6f71.png",
+      "candidates": [
+        "bf0534d07a14695c7d15.png",
+        "532e6ea4357933c60647.png",
+        "1e2e05ae20194735ad6d.png"
+      ],
+      "margins": [
+        -1.5,
+        4.125,
+        4.0
+      ],
+      "yes_logits": [
+        31.25,
+        34.5,
+        34.25
+      ],
+      "no_logits": [
+        32.75,
+        30.375,
+        30.25
+      ]
+    },
+    {
+      "query_id": "q090",
+      "reference": "4f861c2d5d2008fd6f71.png",
+      "candidates": [
+        "bf0534d07a14695c7d15.png",
+        "1e2e05ae20194735ad6d.png",
+        "532e6ea4357933c60647.png"
+      ],
+      "margins": [
+        -1.75,
+        2.375,
+        1.75
+      ],
+      "yes_logits": [
+        31.25,
+        32.75,
+        32.25
+      ],
+      "no_logits": [
+        33.0,
+        30.375,
+        30.5
+      ]
+    },
+    {
+      "query_id": "q091",
+      "reference": "1e2e05ae20194735ad6d.png",
+      "candidates": [
+        "bf0534d07a14695c7d15.png",
+        "532e6ea4357933c60647.png",
+        "4f861c2d5d2008fd6f71.png"
+      ],
+      "margins": [
+        1.375,
+        3.5,
+        2.75
+      ],
+      "yes_logits": [
+        32.0,
+        34.0,
+        33.0
+      ],
+      "no_logits": [
+        30.625,
+        30.5,
+        30.25
+      ]
+    },
+    {
+      "query_id": "q092",
+      "reference": "1e2e05ae20194735ad6d.png",
+      "candidates": [
+        "4f861c2d5d2008fd6f71.png",
+        "bf0534d07a14695c7d15.png",
+        "532e6ea4357933c60647.png"
+      ],
+      "margins": [
+        4.0,
+        4.5,
+        -1.625
+      ],
+      "yes_logits": [
+        34.25,
+        35.0,
+        31.375
+      ],
+      "no_logits": [
+        30.25,
+        30.5,
+        33.0
+      ]
+    },
+    {
+      "query_id": "q093",
+      "reference": "1e2e05ae20194735ad6d.png",
+      "candidates": [
+        "532e6ea4357933c60647.png",
+        "bf0534d07a14695c7d15.png",
+        "4f861c2d5d2008fd6f71.png"
+      ],
+      "margins": [
+        -1.375,
+        2.125,
+        3.0
+      ],
+      "yes_logits": [
+        30.625,
+        32.25,
+        33.0
+      ],
+      "no_logits": [
+        32.0,
+        30.125,
+        30.0
+      ]
+    },
+    {
+      "query_id": "q094",
+      "reference": "532e6ea4357933c60647.png",
+      "candidates": [
+        "bf0534d07a14695c7d15.png",
+        "1e2e05ae20194735ad6d.png",
+        "4f861c2d5d2008fd6f71.png"
+      ],
+      "margins": [
+        2.375,
+        1.875,
+        1.25
+      ],
+      "yes_logits": [
+        32.75,
+        32.75,
+        32.25
+      ],
+      "no_logits": [
+        30.375,
+        30.875,
+        31.0
+      ]
+    },
+    {
+      "query_id": "q095",
+      "reference": "532e6ea4357933c60647.png",
+      "candidates": [
+        "4f861c2d5d2008fd6f71.png",
+        "1e2e05ae20194735ad6d.png",
+        "bf0534d07a14695c7d15.png"
+      ],
+      "margins": [
+        5.0,
+        -1.75,
+        4.0
+      ],
+      "yes_logits": [
+        36.25,
+        31.25,
+        34.5
+      ],
+      "no_logits": [
+        31.25,
+        33.0,
+        30.5
+      ]
+    },
+    {
+      "query_id": "q096",
+      "reference": "532e6ea4357933c60647.png",
+      "candidates": [
+        "4f861c2d5d2008fd6f71.png",
+        "bf0534d07a14695c7d15.png",
+        "1e2e05ae20194735ad6d.png"
+      ],
+      "margins": [
+        2.25,
+        2.875,
+        -1.625
+      ],
+      "yes_logits": [
+        33.5,
+        33.0,
+        31.375
+      ],
+      "no_logits": [
+        31.25,
+        30.125,
+        33.0
+      ]
+    },
+    {
+      "query_id": "q097",
+      "reference": "1d29a2c6ee47487c0448.png",
+      "candidates": [
+        "8a6a612d75ba56419ea9.png",
+        "f46b57b5f53c9b556728.png",
+        "8259b858773381920e72.png"
+      ],
+      "margins": [
+        3.625,
+        -0.25,
+        2.75
+      ],
+      "yes_logits": [
+        34.25,
+        32.25,
+        33.0
+      ],
+      "no_logits": [
+        30.625,
+        32.5,
+        30.25
+      ]
+    },
+    {
+      "query_id": "q098",
+      "reference": "1d29a2c6ee47487c0448.png",
+      "candidates": [
+        "8a6a612d75ba56419ea9.png",
+        "8259b858773381920e72.png",
+        "f46b57b5f53c9b556728.png"
+      ],
+      "margins": [
+        0.5,
+        3.25,
+        4.125
+      ],
+      "yes_logits": [
+        31.875,
+        33.25,
+        34.75
+      ],
+      "no_logits": [
+        31.375,
+        30.0,
+        30.625
+      ]
+    },
+    {
+      "query_id": "q099",
+      "reference": "1d29a2c6ee47487c0448.png",
+      "candidates": [
+        "8259b858773381920e72.png",
+        "f46b57b5f53c9b556728.png",
+        "8a6a612d75ba56419ea9.png"
+      ],
+      "margins": [
+        2.375,
+        0.125,
+        1.5
+      ],
+      "yes_logits": [
+        32.5,
+        31.875,
+        32.0
+      ],
+      "no_logits": [
+        30.125,
+        31.75,
+        30.5
+      ]
+    },
+    {
+      "query_id": "q100",
+      "reference": "8a6a612d75ba56419ea9.png",
+      "candidates": [
+        "f46b57b5f53c9b556728.png",
+        "1d29a2c6ee47487c0448.png",
+        "8259b858773381920e72.png"
+      ],
+      "margins": [
+        2.5,
+        2.875,
+        -0.75
+      ],
+      "yes_logits": [
+        32.75,
+        33.5,
+        32.25
+      ],
+      "no_logits": [
+        30.25,
+        30.625,
+        33.0
+      ]
+    },
+    {
+      "query_id": "q101",
+      "reference": "8a6a612d75ba56419ea9.png",
+      "candidates": [
+        "f46b57b5f53c9b556728.png",
+        "8259b858773381920e72.png",
+        "1d29a2c6ee47487c0448.png"
+      ],
+      "margins": [
+        3.125,
+        3.875,
+        0.125
+      ],
+      "yes_logits": [
+        33.25,
+        34.25,
+        31.5
+      ],
+      "no_logits": [
+        30.125,
+        30.375,
+        31.375
+      ]
+    },
+    {
+      "query_id": "q102",
+      "reference": "8a6a612d75ba56419ea9.png",
+      "candidates": [
+        "1d29a2c6ee47487c0448.png",
+        "f46b57b5f53c9b556728.png",
+        "8259b858773381920e72.png"
+      ],
+      "margins": [
+        -0.625,
+        1.0,
+        -1.25
+      ],
+      "yes_logits": [
+        31.125,
+        31.5,
+        31.5
+      ],
+      "no_logits": [
+        31.75,
+        30.5,
+        32.75
+      ]
+    },
+    {
+      "query_id": "q103",
+      "reference": "f46b57b5f53c9b556728.png",
+      "candidates": [
+        "1d29a2c6ee47487c0448.png",
+        "8259b858773381920e72.png",
+        "8a6a612d75ba56419ea9.png"
+      ],
+      "margins": [
+        0.5,
+        4.0,
+        3.5
+      ],
+      "yes_logits": [
+        32.75,
+        34.75,
+        34.25
+      ],
+      "no_logits": [
+        32.25,
+        30.75,
+        30.75
+      ]
+    },
+    {
+      "query_id": "q104",
+      "reference": "f46b57b5f53c9b556728.png",
+      "candidates": [
+        "8259b858773381920e72.png",
+        "1d29a2c6ee47487c0448.png",
+        "8a6a612d75ba56419ea9.png"
+      ],
+      "margins": [
+        0.75,
+        1.875,
+        1.0
+      ],
+      "yes_logits": [
+        31.625,
+        32.5,
+        31.625
+      ],
+      "no_logits": [
+        30.875,
+        30.625,
+        30.625
+      ]
+    },
+    {
+      "query_id": "q105",
+      "reference": "f46b57b5f53c9b556728.png",
+      "candidates": [
+        "8a6a612d75ba56419ea9.png",
+        "1d29a2c6ee47487c0448.png",
+        "8259b858773381920e72.png"
+      ],
+      "margins": [
+        2.375,
+        0.125,
+        2.5
+      ],
+      "yes_logits": [
+        32.75,
+        32.0,
+        33.0
+      ],
+      "no_logits": [
+        30.375,
+        31.875,
+        30.5
+      ]
+    },
+    {
+      "query_id": "q106",
+      "reference": "8259b858773381920e72.png",
+      "candidates": [
+        "1d29a2c6ee47487c0448.png",
+        "f46b57b5f53c9b556728.png",
+        "8a6a612d75ba56419ea9.png"
+      ],
+      "margins": [
+        2.625,
+        3.25,
+        0.25
+      ],
+      "yes_logits": [
+        33.25,
+        34.0,
+        33.0
+      ],
+      "no_logits": [
+        30.625,
+        30.75,
+        32.75
+      ]
+    },
+    {
+      "query_id": "q107",
+      "reference": "8259b858773381920e72.png",
+      "candidates": [
+        "8a6a612d75ba56419ea9.png",
+        "1d29a2c6ee47487c0448.png",
+        "f46b57b5f53c9b556728.png"
+      ],
+      "margins": [
+        1.625,
+        1.0,
+        1.0
+      ],
+      "yes_logits": [
+        32.5,
+        31.75,
+        31.625
+      ],
+      "no_logits": [
+        30.875,
+        30.75,
+        30.625
+      ]
+    },
+    {
+      "query_id": "q108",
+      "reference": "8259b858773381920e72.png",
+      "candidates": [
+        "1d29a2c6ee47487c0448.png",
+        "f46b57b5f53c9b556728.png",
+        "8a6a612d75ba56419ea9.png"
+      ],
+      "margins": [
+        0.0,
+        0.125,
+        -1.875
+      ],
+      "yes_logits": [
+        31.25,
+        31.25,
+        31.375
+      ],
+      "no_logits": [
+        31.25,
+        31.125,
+        33.25
+      ]
+    },
+    {
+      "query_id": "q109",
+      "reference": "32dec61d323456d14d43.png",
+      "candidates": [
+        "33f3280361c6dc29aff5.png",
+        "04f6166f8d49f02ef5d1.png",
+        "f6404ce97dad589b6ffc.png"
+      ],
+      "margins": [
+        1.375,
+        3.375,
+        3.625
+      ],
+      "yes_logits": [
+        32.5,
+        33.5,
+        34.0
+      ],
+      "no_logits": [
+        31.125,
+        30.125,
+        30.375
+      ]
+    },
+    {
+      "query_id": "q110",
+      "reference": "32dec61d323456d14d43.png",
+      "candidates": [
+        "04f6166f8d49f02ef5d1.png",
+        "f6404ce97dad589b6ffc.png",
+        "33f3280361c6dc29aff5.png"
+      ],
+      "margins": [
+        1.75,
+        1.75,
+        2.25
+      ],
+      "yes_logits": [
+        31.625,
+        32.0,
+        32.0
+      ],
+      "no_logits": [
+        29.875,
+        30.25,
+        29.75
+      ]
+    },
+    {
+      "query_id": "q111",
+      "reference": "32dec61d323456d14d43.png",
+      "candidates": [
+        "f6404ce97dad589b6ffc.png",
+        "33f3280361c6dc29aff5.png",
+        "04f6166f8d49f02ef5d1.png"
+      ],
+      "margins": [
+        2.0,
+        0.5,
+        2.25
+      ],
+      "yes_logits": [
+        32.0,
+        31.5,
+        32.25
+      ],
+      "no_logits": [
+        30.0,
+        31.0,
+        30.0
+      ]
+    },
+    {
+      "query_id": "q112",
+      "reference": "f6404ce97dad589b6ffc.png",
+      "candidates": [
+        "33f3280361c6dc29aff5.png",
+        "32dec61d323456d14d43.png",
+        "04f6166f8d49f02ef5d1.png"
+      ],
+      "margins": [
+        3.5,
+        3.75,
+        1.875
+      ],
+      "yes_logits": [
+        33.75,
+        34.0,
+        33.0
+      ],
+      "no_logits": [
+        30.25,
+        30.25,
+        31.125
+      ]
+    },
+    {
+      "query_id": "q113",
+      "reference": "f6404ce97dad589b6ffc.png",
+      "candidates": [
+        "04f6166f8d49f02ef5d1.png",
+        "33f3280361c6dc29aff5.png",
+        "32dec61d323456d14d43.png"
+      ],
+      "margins": [
+        3.0,
+        2.5,
+        1.75
+      ],
+      "yes_logits": [
+        33.0,
+        32.25,
+        32.0
+      ],
+      "no_logits": [
+        30.0,
+        29.75,
+        30.25
+      ]
+    },
+    {
+      "query_id": "q114",
+      "reference": "f6404ce97dad589b6ffc.png",
+      "candidates": [
+        "32dec61d323456d14d43.png",
+        "33f3280361c6dc29aff5.png",
+        "04f6166f8d49f02ef5d1.png"
+      ],
+      "margins": [
+        0.875,
+        1.25,
+        0.125
+      ],
+      "yes_logits": [
+        31.25,
+        31.375,
+        31.5
+      ],
+      "no_logits": [
+        30.375,
+        30.125,
+        31.375
+      ]
+    },
+    {
+      "query_id": "q115",
+      "reference": "33f3280361c6dc29aff5.png",
+      "candidates": [
+        "04f6166f8d49f02ef5d1.png",
+        "f6404ce97dad589b6ffc.png",
+        "32dec61d323456d14d43.png"
+      ],
+      "margins": [
+        4.0,
+        3.25,
+        1.5
+      ],
+      "yes_logits": [
+        34.25,
+        33.5,
+        32.5
+      ],
+      "no_logits": [
+        30.25,
+        30.25,
+        31.0
+      ]
+    },
+    {
+      "query_id": "q116",
+      "reference": "33f3280361c6dc29aff5.png",
+      "candidates": [
+        "f6404ce97dad589b6ffc.png",
+        "04f6166f8d49f02ef5d1.png",
+        "32dec61d323456d14d43.png"
+      ],
+      "margins": [
+        1.875,
+        -1.25,
+        2.75
+      ],
+      "yes_logits": [
+        32.0,
+        30.625,
+        33.0
+      ],
+      "no_logits": [
+        30.125,
+        31.875,
+        30.25
+      ]
+    },
+    {
+      "query_id": "q117",
+      "reference": "33f3280361c6dc29aff5.png",
+      "candidates": [
+        "f6404ce97dad589b6ffc.png",
+        "04f6166f8d49f02ef5d1.png",
+        "32dec61d323456d14d43.png"
+      ],
+      "margins": [
+        1.875,
+        0.5,
+        0.375
+      ],
+      "yes_logits": [
+        31.875,
+        31.0,
+        31.625
+      ],
+      "no_logits": [
+        30.0,
+        30.5,
+        31.25
+      ]
+    },
+    {
+      "query_id": "q118",
+      "reference": "04f6166f8d49f02ef5d1.png",
+      "candidates": [
+        "33f3280361c6dc29aff5.png",
+        "32dec61d323456d14d43.png",
+        "f6404ce97dad589b6ffc.png"
+      ],
+      "margins": [
+        4.0,
+        3.625,
+        1.125
+      ],
+      "yes_logits": [
+        34.25,
+        33.75,
+        32.75
+      ],
+      "no_logits": [
+        30.25,
+        30.125,
+        31.625
+      ]
+    },
+    {
+      "query_id": "q119",
+      "reference": "04f6166f8d49f02ef5d1.png",
+      "candidates": [
+        "f6404ce97dad589b6ffc.png",
+        "33f3280361c6dc29aff5.png",
+        "32dec61d323456d14d43.png"
+      ],
+      "margins": [
+        3.75,
+        -0.875,
+        2.125
+      ],
+      "yes_logits": [
+        34.5,
+        30.75,
+        32.25
+      ],
+      "no_logits": [
+        30.75,
+        31.625,
+        30.125
+      ]
+    },
+    {
+      "query_id": "q120",
+      "reference": "04f6166f8d49f02ef5d1.png",
+      "candidates": [
+        "33f3280361c6dc29aff5.png",
+        "f6404ce97dad589b6ffc.png",
+        "32dec61d323456d14d43.png"
+      ],
+      "margins": [
+        -0.25,
+        -0.75,
+        2.0
+      ],
+      "yes_logits": [
+        30.75,
+        31.25,
+        32.25
+      ],
+      "no_logits": [
+        31.0,
+        32.0,
+        30.25
+      ]
+    },
+    {
+      "query_id": "q121",
+      "reference": "f6bec1ee4ff1c61d6718.png",
+      "candidates": [
+        "ad3c05d3207be96bde13.png",
+        "7ccca9679e2ef7504e54.png",
+        "e31527b8e1700dabb8ff.png"
+      ],
+      "margins": [
+        2.75,
+        2.375,
+        2.0
+      ],
+      "yes_logits": [
+        33.5,
+        33.0,
+        32.5
+      ],
+      "no_logits": [
+        30.75,
+        30.625,
+        30.5
+      ]
+    },
+    {
+      "query_id": "q122",
+      "reference": "f6bec1ee4ff1c61d6718.png",
+      "candidates": [
+        "e31527b8e1700dabb8ff.png",
+        "ad3c05d3207be96bde13.png",
+        "7ccca9679e2ef7504e54.png"
+      ],
+      "margins": [
+        2.5,
+        -1.125,
+        3.25
+      ],
+      "yes_logits": [
+        33.5,
+        31.375,
+        34.0
+      ],
+      "no_logits": [
+        31.0,
+        32.5,
+        30.75
+      ]
+    },
+    {
+      "query_id": "q123",
+      "reference": "f6bec1ee4ff1c61d6718.png",
+      "candidates": [
+        "ad3c05d3207be96bde13.png",
+        "7ccca9679e2ef7504e54.png",
+        "e31527b8e1700dabb8ff.png"
+      ],
+      "margins": [
+        -2.125,
+        0.875,
+        0.5
+      ],
+      "yes_logits": [
+        31.625,
+        31.75,
+        31.375
+      ],
+      "no_logits": [
+        33.75,
+        30.875,
+        30.875
+      ]
+    },
+    {
+      "query_id": "q124",
+      "reference": "ad3c05d3207be96bde13.png",
+      "candidates": [
+        "f6bec1ee4ff1c61d6718.png",
+        "7ccca9679e2ef7504e54.png",
+        "e31527b8e1700dabb8ff.png"
+      ],
+      "margins": [
+        2.5,
+        1.625,
+        1.625
+      ],
+      "yes_logits": [
+        33.25,
+        32.5,
+        32.5
+      ],
+      "no_logits": [
+        30.75,
+        30.875,
+        30.875
+      ]
+    },
+    {
+      "query_id": "q125",
+      "reference": "ad3c05d3207be96bde13.png",
+      "candidates": [
+        "e31527b8e1700dabb8ff.png",
+        "f6bec1ee4ff1c61d6718.png",
+        "7ccca9679e2ef7504e54.png"
+      ],
+      "margins": [
+        2.625,
+        -1.125,
+        3.125
+      ],
+      "yes_logits": [
+        33.5,
+        31.875,
+        34.25
+      ],
+      "no_logits": [
+        30.875,
+        33.0,
+        31.125
+      ]
+    },
+    {
+      "query_id": "q126",
+      "reference": "ad3c05d3207be96bde13.png",
+      "candidates": [
+        "7ccca9679e2ef7504e54.png",
+        "e31527b8e1700dabb8ff.png",
+        "f6bec1ee4ff1c61d6718.png"
+      ],
+      "margins": [
+        1.0,
+        1.25,
+        -1.625
+      ],
+      "yes_logits": [
+        31.875,
+        32.0,
+        31.375
+      ],
+      "no_logits": [
+        30.875,
+        30.75,
+        33.0
+      ]
+    },
+    {
+      "query_id": "q127",
+      "reference": "e31527b8e1700dabb8ff.png",
+      "candidates": [
+        "f6bec1ee4ff1c61d6718.png",
+        "ad3c05d3207be96bde13.png",
+        "7ccca9679e2ef7504e54.png"
+      ],
+      "margins": [
+        2.0,
+        1.875,
+        2.625
+      ],
+      "yes_logits": [
+        32.5,
+        32.5,
+        33.25
+      ],
+      "no_logits": [
+        30.5,
+        30.625,
+        30.625
+      ]
+    },
+    {
+      "query_id": "q128",
+      "reference": "e31527b8e1700dabb8ff.png",
+      "candidates": [
+        "f6bec1ee4ff1c61d6718.png",
+        "ad3c05d3207be96bde13.png",
+        "7ccca9679e2ef7504e54.png"
+      ],
+      "margins": [
+        2.125,
+        2.125,
+        0.0
+      ],
+      "yes_logits": [
+        33.0,
+        33.25,
+        32.25
+      ],
+      "no_logits": [
+        30.875,
+        31.125,
+        32.25
+      ]
+    },
+    {
+      "query_id": "q129",
+      "reference": "e31527b8e1700dabb8ff.png",
+      "candidates": [
+        "7ccca9679e2ef7504e54.png",
+        "f6bec1ee4ff1c61d6718.png",
+        "ad3c05d3207be96bde13.png"
+      ],
+      "margins": [
+        -0.75,
+        0.75,
+        0.625
+      ],
+      "yes_logits": [
+        31.75,
+        32.25,
+        32.25
+      ],
+      "no_logits": [
+        32.5,
+        31.5,
+        31.625
+      ]
+    },
+    {
+      "query_id": "q130",
+      "reference": "7ccca9679e2ef7504e54.png",
+      "candidates": [
+        "ad3c05d3207be96bde13.png",
+        "f6bec1ee4ff1c61d6718.png",
+        "e31527b8e1700dabb8ff.png"
+      ],
+      "margins": [
+        1.5,
+        1.75,
+        2.375
+      ],
+      "yes_logits": [
+        31.875,
+        32.25,
+        33.0
+      ],
+      "no_logits": [
+        30.375,
+        30.5,
+        30.625
+      ]
+    },
+    {
+      "query_id": "q131",
+      "reference": "7ccca9679e2ef7504e54.png",
+      "candidates": [
+        "ad3c05d3207be96bde13.png",
+        "f6bec1ee4ff1c61d6718.png",
+        "e31527b8e1700dabb8ff.png"
+      ],
+      "margins": [
+        2.125,
+        2.25,
+        -1.0
+      ],
+      "yes_logits": [
+        33.0,
+        33.5,
+        32.0
+      ],
+      "no_logits": [
+        30.875,
+        31.25,
+        33.0
+      ]
+    },
+    {
+      "query_id": "q132",
+      "reference": "7ccca9679e2ef7504e54.png",
+      "candidates": [
+        "e31527b8e1700dabb8ff.png",
+        "ad3c05d3207be96bde13.png",
+        "f6bec1ee4ff1c61d6718.png"
+      ],
+      "margins": [
+        -1.25,
+        0.375,
+        0.625
+      ],
+      "yes_logits": [
+        32.25,
+        32.25,
+        32.5
+      ],
+      "no_logits": [
+        33.5,
+        31.875,
+        31.875
+      ]
+    },
+    {
+      "query_id": "q133",
+      "reference": "96c38cb8ed144ab21a5b.png",
+      "candidates": [
+        "8cb72be81026147f6057.png",
+        "8e9a0bc67d89284d5088.png",
+        "c3dcc4ebaf7df2c232c7.png"
+      ],
+      "margins": [
+        0.0,
+        0.875,
+        0.5
+      ],
+      "yes_logits": [
+        32.0,
+        32.25,
+        32.0
+      ],
+      "no_logits": [
+        32.0,
+        31.375,
+        31.5
+      ]
+    },
+    {
+      "query_id": "q134",
+      "reference": "96c38cb8ed144ab21a5b.png",
+      "candidates": [
+        "8cb72be81026147f6057.png",
+        "c3dcc4ebaf7df2c232c7.png",
+        "8e9a0bc67d89284d5088.png"
+      ],
+      "margins": [
+        4.125,
+        4.125,
+        0.5
+      ],
+      "yes_logits": [
+        35.25,
+        35.0,
+        32.5
+      ],
+      "no_logits": [
+        31.125,
+        30.875,
+        32.0
+      ]
+    },
+    {
+      "query_id": "q135",
+      "reference": "96c38cb8ed144ab21a5b.png",
+      "candidates": [
+        "c3dcc4ebaf7df2c232c7.png",
+        "8e9a0bc67d89284d5088.png",
+        "8cb72be81026147f6057.png"
+      ],
+      "margins": [
+        0.25,
+        -2.75,
+        0.25
+      ],
+      "yes_logits": [
+        31.875,
+        31.75,
+        31.75
+      ],
+      "no_logits": [
+        31.625,
+        34.5,
+        31.5
+      ]
+    },
+    {
+      "query_id": "q136",
+      "reference": "8e9a0bc67d89284d5088.png",
+      "candidates": [
+        "96c38cb8ed144ab21a5b.png",
+        "8cb72be81026147f6057.png",
+        "c3dcc4ebaf7df2c232c7.png"
+      ],
+      "margins": [
+        0.375,
+        0.25,
+        0.0
+      ],
+      "yes_logits": [
+        32.0,
+        32.25,
+        32.25
+      ],
+      "no_logits": [
+        31.625,
+        32.0,
+        32.25
+      ]
+    },
+    {
+      "query_id": "q137",
+      "reference": "8e9a0bc67d89284d5088.png",
+      "candidates": [
+        "c3dcc4ebaf7df2c232c7.png",
+        "8cb72be81026147f6057.png",
+        "96c38cb8ed144ab21a5b.png"
+      ],
+      "margins": [
+        4.25,
+        3.875,
+        0.5
+      ],
+      "yes_logits": [
+        35.5,
+        35.0,
+        32.75
+      ],
+      "no_logits": [
+        31.25,
+        31.125,
+        32.25
+      ]
+    },
+    {
+      "query_id": "q138",
+      "reference": "8e9a0bc67d89284d5088.png",
+      "candidates": [
+        "c3dcc4ebaf7df2c232c7.png",
+        "8cb72be81026147f6057.png",
+        "96c38cb8ed144ab21a5b.png"
+      ],
+      "margins": [
+        1.75,
+        1.25,
+        -0.5
+      ],
+      "yes_logits": [
+        32.75,
+        32.25,
+        32.0
+      ],
+      "no_logits": [
+        31.0,
+        31.0,
+        32.5
+      ]
+    },
+    {
+      "query_id": "q139",
+      "reference": "8cb72be81026147f6057.png",
+      "candidates": [
+        "96c38cb8ed144ab21a5b.png",
+        "c3dcc4ebaf7df2c232c7.png",
+        "8e9a0bc67d89284d5088.png"
+      ],
+      "margins": [
+        0.25,
+        0.625,
+        0.375
+      ],
+      "yes_logits": [
+        32.0,
+        32.25,
+        32.0
+      ],
+      "no_logits": [
+        31.75,
+        31.625,
+        31.625
+      ]
+    },
+    {
+      "query_id": "q140",
+      "reference": "8cb72be81026147f6057.png",
+      "candidates": [
+        "8e9a0bc67d89284d5088.png",
+        "c3dcc4ebaf7df2c232c7.png",
+        "96c38cb8ed144ab21a5b.png"
+      ],
+      "margins": [
+        2.0,
+        0.75,
+        2.125
+      ],
+      "yes_logits": [
+        33.5,
+        33.0,
+        33.75
+      ],
+      "no_logits": [
+        31.5,
+        32.25,
+        31.625
+      ]
+    },
+    {
+      "query_id": "q141",
+      "reference": "8cb72be81026147f6057.png",
+      "candidates": [
+        "c3dcc4ebaf7df2c232c7.png",
+        "8e9a0bc67d89284d5088.png",
+        "96c38cb8ed144ab21a5b.png"
+      ],
+      "margins": [
+        -1.875,
+        -1.0,
+        -0.875
+      ],
+      "yes_logits": [
+        31.625,
+        31.75,
+        31.625
+      ],
+      "no_logits": [
+        33.5,
+        32.75,
+        32.5
+      ]
+    },
+    {
+      "query_id": "q142",
+      "reference": "c3dcc4ebaf7df2c232c7.png",
+      "candidates": [
+        "8cb72be81026147f6057.png",
+        "8e9a0bc67d89284d5088.png",
+        "96c38cb8ed144ab21a5b.png"
+      ],
+      "margins": [
+        0.625,
+        0.625,
+        0.625
+      ],
+      "yes_logits": [
+        32.25,
+        32.25,
+        32.25
+      ],
+      "no_logits": [
+        31.625,
+        31.625,
+        31.625
+      ]
+    },
+    {
+      "query_id": "q143",
+      "reference": "c3dcc4ebaf7df2c232c7.png",
+      "candidates": [
+        "8e9a0bc67d89284d5088.png",
+        "96c38cb8ed144ab21a5b.png",
+        "8cb72be81026147f6057.png"
+      ],
+      "margins": [
+        2.75,
+        2.5,
+        1.0
+      ],
+      "yes_logits": [
+        34.25,
+        34.25,
+        33.5
+      ],
+      "no_logits": [
+        31.5,
+        31.75,
+        32.5
+      ]
+    },
+    {
+      "query_id": "q144",
+      "reference": "c3dcc4ebaf7df2c232c7.png",
+      "candidates": [
+        "8e9a0bc67d89284d5088.png",
+        "96c38cb8ed144ab21a5b.png",
+        "8cb72be81026147f6057.png"
+      ],
+      "margins": [
+        0.375,
+        0.5,
+        -1.0
+      ],
+      "yes_logits": [
+        32.25,
+        32.5,
+        32.25
+      ],
+      "no_logits": [
+        31.875,
+        32.0,
+        33.25
+      ]
+    }
+  ],
+  "new_or_reused_scores": 432,
+  "manifest_sha256": "be34497fefc2703110d0937c43cbc06c1817642dec2778d2eaf6415385a5454f",
+  "original_config_hash": "c423d02baa3cd5a3",
+  "wall_seconds": 207.23818259999098
+}

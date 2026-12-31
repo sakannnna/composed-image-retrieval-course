@@ -1,0 +1,38 @@
+{
+  "splits": {
+    "dev": {
+      "n": 292,
+      "sha256": "ae59328b384c8fd2c2853900b17bb55b302a98391e5bf0239f33af85b51efaca"
+    },
+    "holdout": {
+      "n": 1621,
+      "sha256": "9d99f950bf226e859fb34e65189ada9aa49d2b8f98456f765a42e178b9060ecd"
+    }
+  },
+  "run_both_regardless_of_result": true,
+  "pool": "Original frozen top ten in original LinCIR order, no injection or labels in feature generation.",
+  "mask": {
+    "version": "rgb-difference-v1",
+    "work_pixel_limit": 200704,
+    "work_resample": "PIL BOX on downsample; BILINEAR otherwise",
+    "coordinates": "reference resized directly to candidate working width and height",
+    "difference": "mean absolute RGB channel difference, original 0..255 scale",
+    "smoothing": "GaussianBlur radius 1.5 working pixels on rounded difference",
+    "noise_floor_rgb": 8,
+    "saturation_rgb": 88,
+    "max_alpha_uint8": 96,
+    "color_rgb": [
+      255,
+      103,
+      32
+    ],
+    "mask_upsampling": "BILINEAR to original candidate dimensions",
+    "shifted": "roll the full-resolution alpha mask by floor(width/2) and floor(height/2)"
+  },
+  "box": "Square of max(1, floor(0.45 * min(work width,height)+0.5)) working pixels. Maximize sum of alpha by integral image over every fitting contiguous window. Break ties by smallest squared distance of window center to frame center, then increasing y, x. Includes all-zero center fallback.",
+  "crop": "Use the winning normalized box (half-open edges, [x0,y0,x1,y1]) on both original RGB JPEGs. Bicubic resample each same normalized window to a 224x224 square, then same CLIPImageProcessor as the frozen whole-image gallery.",
+  "features": "openai/clip-vit-large-patch14 fp16 GPU image projection; convert to float32 and L2 normalize. Global features from original gallery file, normalized the same way. Text uses same CLIP tokenizer, max_length=77, fp16 projection then float32 L2.",
+  "cache_key": "a08a1120b3686698",
+  "model_sha256": "a2bf730a0c7debf160f7a6b50b3aaf3703e7e88ac73de7a314903141db026dcb",
+  "overlay_sha256": "4c9c7e275c2377d61fb7c341106257671dc87a4d40fdbe8b3c55809f42ce82bb"
+}

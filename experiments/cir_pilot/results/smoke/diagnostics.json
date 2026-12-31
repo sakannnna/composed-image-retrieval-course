@@ -1,0 +1,33 @@
+{
+  "top1_outcomes": {
+    "both": 2,
+    "lincir_only": 4,
+    "neither": 13,
+    "searle_only": 1
+  },
+  "union_top100_target_coverage_percent": 100.0,
+  "union_top100_is_oracle_coverage_not_achievable_score": true,
+  "image_only": {
+    "top1_correct": 4,
+    "outside_top100": 2,
+    "rank_2_to_100": 14
+  },
+  "text_only": {
+    "rank_2_to_100": 8,
+    "outside_top100": 9,
+    "top1_correct": 3
+  },
+  "equal_image_text": {
+    "top1_correct": 6,
+    "outside_top100": 2,
+    "rank_2_to_100": 12
+  },
+  "lincir": {
+    "top1_correct": 6,
+    "rank_2_to_100": 14
+  },
+  "searle_xl": {
+    "top1_correct": 3,
+    "rank_2_to_100": 17
+  }
+}

@@ -1,0 +1,6914 @@
+{
+  "c8ba832a05802bf8": {
+    "group": "g00",
+    "kind": "move",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 0,
+    "gold": 4,
+    "errors": [
+      "extra",
+      "no_change",
+      "wrong_value",
+      "wrong_axis",
+      "correct",
+      "both_wrong"
+    ]
+  },
+  "cc0c331f0407fd1b": {
+    "group": "g00",
+    "kind": "move",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 1,
+    "gold": 4,
+    "errors": [
+      "extra",
+      "no_change",
+      "wrong_value",
+      "wrong_axis",
+      "correct",
+      "both_wrong"
+    ]
+  },
+  "941479a8ad45731e": {
+    "group": "g00",
+    "kind": "move",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 0,
+    "gold": 2,
+    "errors": [
+      "both_wrong",
+      "no_change",
+      "correct",
+      "wrong_axis",
+      "wrong_value",
+      "extra"
+    ]
+  },
+  "7fab1cb49a4bca71": {
+    "group": "g00",
+    "kind": "move",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 1,
+    "gold": 2,
+    "errors": [
+      "both_wrong",
+      "no_change",
+      "correct",
+      "wrong_axis",
+      "wrong_value",
+      "extra"
+    ]
+  },
+  "d43d69156f0c28ef": {
+    "group": "g00",
+    "kind": "move",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 0,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "wrong_axis",
+      "both_wrong",
+      "no_change",
+      "extra",
+      "wrong_value"
+    ]
+  },
+  "9e831697a35d4d36": {
+    "group": "g00",
+    "kind": "move",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 1,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "wrong_axis",
+      "both_wrong",
+      "no_change",
+      "extra",
+      "wrong_value"
+    ]
+  },
+  "23809fb80eb7a258": {
+    "group": "g00",
+    "kind": "move",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 0,
+    "gold": 5,
+    "errors": [
+      "wrong_value",
+      "wrong_axis",
+      "extra",
+      "no_change",
+      "both_wrong",
+      "correct"
+    ]
+  },
+  "f93a23e2196d4cbf": {
+    "group": "g00",
+    "kind": "move",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 1,
+    "gold": 5,
+    "errors": [
+      "wrong_value",
+      "wrong_axis",
+      "extra",
+      "no_change",
+      "both_wrong",
+      "correct"
+    ]
+  },
+  "def143235861cd89": {
+    "group": "g01",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 0,
+    "gold": 4,
+    "errors": [
+      "wrong_value",
+      "both_wrong",
+      "extra",
+      "wrong_axis",
+      "correct",
+      "no_change"
+    ]
+  },
+  "25456a8ab42a1ed9": {
+    "group": "g01",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 1,
+    "gold": 4,
+    "errors": [
+      "wrong_value",
+      "both_wrong",
+      "extra",
+      "wrong_axis",
+      "correct",
+      "no_change"
+    ]
+  },
+  "e352b3cdaf25bb7f": {
+    "group": "g01",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 0,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "extra",
+      "both_wrong",
+      "wrong_axis",
+      "wrong_value",
+      "no_change"
+    ]
+  },
+  "fe7539621a563cf2": {
+    "group": "g01",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 1,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "extra",
+      "both_wrong",
+      "wrong_axis",
+      "wrong_value",
+      "no_change"
+    ]
+  },
+  "9ea32053c490b4eb": {
+    "group": "g01",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 0,
+    "gold": 2,
+    "errors": [
+      "both_wrong",
+      "wrong_value",
+      "correct",
+      "no_change",
+      "extra",
+      "wrong_axis"
+    ]
+  },
+  "553ccf3211baad24": {
+    "group": "g01",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 1,
+    "gold": 2,
+    "errors": [
+      "both_wrong",
+      "wrong_value",
+      "correct",
+      "no_change",
+      "extra",
+      "wrong_axis"
+    ]
+  },
+  "888da5f9cf402741": {
+    "group": "g01",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 0,
+    "gold": 1,
+    "errors": [
+      "extra",
+      "correct",
+      "wrong_value",
+      "no_change",
+      "both_wrong",
+      "wrong_axis"
+    ]
+  },
+  "c4a12e4f1955ddc9": {
+    "group": "g01",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 1,
+    "gold": 1,
+    "errors": [
+      "extra",
+      "correct",
+      "wrong_value",
+      "no_change",
+      "both_wrong",
+      "wrong_axis"
+    ]
+  },
+  "531669b4f0aa2d7c": {
+    "group": "g02",
+    "kind": "move",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 0,
+    "gold": 3,
+    "errors": [
+      "wrong_axis",
+      "wrong_value",
+      "both_wrong",
+      "correct",
+      "extra",
+      "no_change"
+    ]
+  },
+  "ea0c58f55bfcbeba": {
+    "group": "g02",
+    "kind": "move",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 1,
+    "gold": 3,
+    "errors": [
+      "wrong_axis",
+      "wrong_value",
+      "both_wrong",
+      "correct",
+      "extra",
+      "no_change"
+    ]
+  },
+  "b4280a66e8508ae3": {
+    "group": "g02",
+    "kind": "move",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 0,
+    "gold": 1,
+    "errors": [
+      "wrong_axis",
+      "correct",
+      "extra",
+      "wrong_value",
+      "both_wrong",
+      "no_change"
+    ]
+  },
+  "cb99a06ae4259f03": {
+    "group": "g02",
+    "kind": "move",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 1,
+    "gold": 1,
+    "errors": [
+      "wrong_axis",
+      "correct",
+      "extra",
+      "wrong_value",
+      "both_wrong",
+      "no_change"
+    ]
+  },
+  "874a90be19fe7418": {
+    "group": "g02",
+    "kind": "move",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 0,
+    "gold": 4,
+    "errors": [
+      "no_change",
+      "both_wrong",
+      "wrong_value",
+      "extra",
+      "correct",
+      "wrong_axis"
+    ]
+  },
+  "3accd20cd9177156": {
+    "group": "g02",
+    "kind": "move",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 1,
+    "gold": 4,
+    "errors": [
+      "no_change",
+      "both_wrong",
+      "wrong_value",
+      "extra",
+      "correct",
+      "wrong_axis"
+    ]
+  },
+  "1334c035fb929e05": {
+    "group": "g02",
+    "kind": "move",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 0,
+    "gold": 2,
+    "errors": [
+      "no_change",
+      "extra",
+      "correct",
+      "both_wrong",
+      "wrong_value",
+      "wrong_axis"
+    ]
+  },
+  "ffae9dbdc2ec4700": {
+    "group": "g02",
+    "kind": "move",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 1,
+    "gold": 2,
+    "errors": [
+      "no_change",
+      "extra",
+      "correct",
+      "both_wrong",
+      "wrong_value",
+      "wrong_axis"
+    ]
+  },
+  "bad2d29d07a62890": {
+    "group": "g03",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 0,
+    "gold": 4,
+    "errors": [
+      "both_wrong",
+      "no_change",
+      "wrong_axis",
+      "wrong_value",
+      "correct",
+      "extra"
+    ]
+  },
+  "ef58379108c11a00": {
+    "group": "g03",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 1,
+    "gold": 4,
+    "errors": [
+      "both_wrong",
+      "no_change",
+      "wrong_axis",
+      "wrong_value",
+      "correct",
+      "extra"
+    ]
+  },
+  "89f1e1b1a4cf2e86": {
+    "group": "g03",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 0,
+    "gold": 3,
+    "errors": [
+      "extra",
+      "no_change",
+      "wrong_axis",
+      "correct",
+      "wrong_value",
+      "both_wrong"
+    ]
+  },
+  "842b87642255537b": {
+    "group": "g03",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 1,
+    "gold": 3,
+    "errors": [
+      "extra",
+      "no_change",
+      "wrong_axis",
+      "correct",
+      "wrong_value",
+      "both_wrong"
+    ]
+  },
+  "e7acfae2647b3006": {
+    "group": "g03",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 0,
+    "gold": 5,
+    "errors": [
+      "wrong_value",
+      "wrong_axis",
+      "no_change",
+      "both_wrong",
+      "extra",
+      "correct"
+    ]
+  },
+  "2bd3b1ebd3d8bbe1": {
+    "group": "g03",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 1,
+    "gold": 5,
+    "errors": [
+      "wrong_value",
+      "wrong_axis",
+      "no_change",
+      "both_wrong",
+      "extra",
+      "correct"
+    ]
+  },
+  "0869cabd67cf352a": {
+    "group": "g03",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 0,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "wrong_axis",
+      "no_change",
+      "extra",
+      "both_wrong",
+      "wrong_value"
+    ]
+  },
+  "085c5a8cf797a557": {
+    "group": "g03",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 1,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "wrong_axis",
+      "no_change",
+      "extra",
+      "both_wrong",
+      "wrong_value"
+    ]
+  },
+  "1e703c21d7c82787": {
+    "group": "g04",
+    "kind": "move",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 0,
+    "gold": 2,
+    "errors": [
+      "wrong_axis",
+      "both_wrong",
+      "correct",
+      "no_change",
+      "extra",
+      "wrong_value"
+    ]
+  },
+  "491a3157b2fc8773": {
+    "group": "g04",
+    "kind": "move",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 1,
+    "gold": 2,
+    "errors": [
+      "wrong_axis",
+      "both_wrong",
+      "correct",
+      "no_change",
+      "extra",
+      "wrong_value"
+    ]
+  },
+  "67cf8c5324292330": {
+    "group": "g04",
+    "kind": "move",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 0,
+    "gold": 5,
+    "errors": [
+      "wrong_axis",
+      "extra",
+      "wrong_value",
+      "no_change",
+      "both_wrong",
+      "correct"
+    ]
+  },
+  "2236a3de0f3f9855": {
+    "group": "g04",
+    "kind": "move",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 1,
+    "gold": 5,
+    "errors": [
+      "wrong_axis",
+      "extra",
+      "wrong_value",
+      "no_change",
+      "both_wrong",
+      "correct"
+    ]
+  },
+  "6ea26f2debe2a581": {
+    "group": "g04",
+    "kind": "move",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 0,
+    "gold": 4,
+    "errors": [
+      "no_change",
+      "wrong_value",
+      "extra",
+      "wrong_axis",
+      "correct",
+      "both_wrong"
+    ]
+  },
+  "4dcb9dbd78e09ce7": {
+    "group": "g04",
+    "kind": "move",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 1,
+    "gold": 4,
+    "errors": [
+      "no_change",
+      "wrong_value",
+      "extra",
+      "wrong_axis",
+      "correct",
+      "both_wrong"
+    ]
+  },
+  "59248b9e30d2afa0": {
+    "group": "g04",
+    "kind": "move",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 0,
+    "gold": 1,
+    "errors": [
+      "no_change",
+      "correct",
+      "both_wrong",
+      "wrong_axis",
+      "wrong_value",
+      "extra"
+    ]
+  },
+  "ae7a4a196316207c": {
+    "group": "g04",
+    "kind": "move",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 1,
+    "gold": 1,
+    "errors": [
+      "no_change",
+      "correct",
+      "both_wrong",
+      "wrong_axis",
+      "wrong_value",
+      "extra"
+    ]
+  },
+  "69494f93b04297b4": {
+    "group": "g05",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 0,
+    "gold": 4,
+    "errors": [
+      "no_change",
+      "wrong_axis",
+      "wrong_value",
+      "extra",
+      "correct",
+      "both_wrong"
+    ]
+  },
+  "41d09aa396500f65": {
+    "group": "g05",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 1,
+    "gold": 4,
+    "errors": [
+      "no_change",
+      "wrong_axis",
+      "wrong_value",
+      "extra",
+      "correct",
+      "both_wrong"
+    ]
+  },
+  "97e37b48faef09b5": {
+    "group": "g05",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 0,
+    "gold": 2,
+    "errors": [
+      "no_change",
+      "wrong_axis",
+      "correct",
+      "both_wrong",
+      "wrong_value",
+      "extra"
+    ]
+  },
+  "0a3a437c082cf3e2": {
+    "group": "g05",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 1,
+    "gold": 2,
+    "errors": [
+      "no_change",
+      "wrong_axis",
+      "correct",
+      "both_wrong",
+      "wrong_value",
+      "extra"
+    ]
+  },
+  "3451bae5b5c4483c": {
+    "group": "g05",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 0,
+    "gold": 3,
+    "errors": [
+      "wrong_axis",
+      "no_change",
+      "both_wrong",
+      "correct",
+      "extra",
+      "wrong_value"
+    ]
+  },
+  "ac49bab77f8cac1a": {
+    "group": "g05",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 1,
+    "gold": 3,
+    "errors": [
+      "wrong_axis",
+      "no_change",
+      "both_wrong",
+      "correct",
+      "extra",
+      "wrong_value"
+    ]
+  },
+  "827e43e9c0e978b0": {
+    "group": "g05",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 0,
+    "gold": 5,
+    "errors": [
+      "wrong_axis",
+      "no_change",
+      "extra",
+      "wrong_value",
+      "both_wrong",
+      "correct"
+    ]
+  },
+  "cf511f613d13666b": {
+    "group": "g05",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 1,
+    "gold": 5,
+    "errors": [
+      "wrong_axis",
+      "no_change",
+      "extra",
+      "wrong_value",
+      "both_wrong",
+      "correct"
+    ]
+  },
+  "93c321503f4cb828": {
+    "group": "g06",
+    "kind": "move",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 0,
+    "gold": 3,
+    "errors": [
+      "extra",
+      "both_wrong",
+      "wrong_axis",
+      "correct",
+      "no_change",
+      "wrong_value"
+    ]
+  },
+  "a981ec300c8ee0f4": {
+    "group": "g06",
+    "kind": "move",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 1,
+    "gold": 3,
+    "errors": [
+      "extra",
+      "both_wrong",
+      "wrong_axis",
+      "correct",
+      "no_change",
+      "wrong_value"
+    ]
+  },
+  "8c43628f719a4ac8": {
+    "group": "g06",
+    "kind": "move",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 0,
+    "gold": 5,
+    "errors": [
+      "both_wrong",
+      "extra",
+      "wrong_axis",
+      "wrong_value",
+      "no_change",
+      "correct"
+    ]
+  },
+  "7efa3a69a6441f69": {
+    "group": "g06",
+    "kind": "move",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 1,
+    "gold": 5,
+    "errors": [
+      "both_wrong",
+      "extra",
+      "wrong_axis",
+      "wrong_value",
+      "no_change",
+      "correct"
+    ]
+  },
+  "29ad7cd5e9cd09df": {
+    "group": "g06",
+    "kind": "move",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 0,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "wrong_value",
+      "no_change",
+      "extra",
+      "wrong_axis",
+      "both_wrong"
+    ]
+  },
+  "673b934e67993780": {
+    "group": "g06",
+    "kind": "move",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 1,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "wrong_value",
+      "no_change",
+      "extra",
+      "wrong_axis",
+      "both_wrong"
+    ]
+  },
+  "dfbbd552fa41d03f": {
+    "group": "g06",
+    "kind": "move",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 0,
+    "gold": 1,
+    "errors": [
+      "wrong_value",
+      "correct",
+      "no_change",
+      "both_wrong",
+      "wrong_axis",
+      "extra"
+    ]
+  },
+  "678787fa631ade34": {
+    "group": "g06",
+    "kind": "move",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 1,
+    "gold": 1,
+    "errors": [
+      "wrong_value",
+      "correct",
+      "no_change",
+      "both_wrong",
+      "wrong_axis",
+      "extra"
+    ]
+  },
+  "1a749dd984bc6d50": {
+    "group": "g07",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 0,
+    "gold": 5,
+    "errors": [
+      "extra",
+      "wrong_value",
+      "wrong_axis",
+      "both_wrong",
+      "no_change",
+      "correct"
+    ]
+  },
+  "0b17bbac4f097a28": {
+    "group": "g07",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 1,
+    "gold": 5,
+    "errors": [
+      "extra",
+      "wrong_value",
+      "wrong_axis",
+      "both_wrong",
+      "no_change",
+      "correct"
+    ]
+  },
+  "96d120da7ea61dab": {
+    "group": "g07",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 0,
+    "gold": 1,
+    "errors": [
+      "both_wrong",
+      "correct",
+      "wrong_axis",
+      "extra",
+      "no_change",
+      "wrong_value"
+    ]
+  },
+  "d9019e255dadf5c6": {
+    "group": "g07",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 1,
+    "gold": 1,
+    "errors": [
+      "both_wrong",
+      "correct",
+      "wrong_axis",
+      "extra",
+      "no_change",
+      "wrong_value"
+    ]
+  },
+  "1add41501a5fadeb": {
+    "group": "g07",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 0,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "both_wrong",
+      "no_change",
+      "wrong_value",
+      "wrong_axis",
+      "extra"
+    ]
+  },
+  "7df32fb5207ae6f1": {
+    "group": "g07",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 1,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "both_wrong",
+      "no_change",
+      "wrong_value",
+      "wrong_axis",
+      "extra"
+    ]
+  },
+  "49157e4a6a5e556b": {
+    "group": "g07",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 0,
+    "gold": 3,
+    "errors": [
+      "wrong_value",
+      "extra",
+      "no_change",
+      "correct",
+      "wrong_axis",
+      "both_wrong"
+    ]
+  },
+  "f3b77ebaa299c194": {
+    "group": "g07",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 1,
+    "gold": 3,
+    "errors": [
+      "wrong_value",
+      "extra",
+      "no_change",
+      "correct",
+      "wrong_axis",
+      "both_wrong"
+    ]
+  },
+  "2d759bd954605b5c": {
+    "group": "g08",
+    "kind": "move",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 0,
+    "gold": 1,
+    "errors": [
+      "extra",
+      "correct",
+      "wrong_value",
+      "no_change",
+      "wrong_axis",
+      "both_wrong"
+    ]
+  },
+  "d7506c24b995b8c8": {
+    "group": "g08",
+    "kind": "move",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 1,
+    "gold": 1,
+    "errors": [
+      "extra",
+      "correct",
+      "wrong_value",
+      "no_change",
+      "wrong_axis",
+      "both_wrong"
+    ]
+  },
+  "6e1013e8320d9b9b": {
+    "group": "g08",
+    "kind": "move",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 0,
+    "gold": 2,
+    "errors": [
+      "both_wrong",
+      "wrong_value",
+      "correct",
+      "no_change",
+      "wrong_axis",
+      "extra"
+    ]
+  },
+  "2beb3b2d1dbeecd3": {
+    "group": "g08",
+    "kind": "move",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 1,
+    "gold": 2,
+    "errors": [
+      "both_wrong",
+      "wrong_value",
+      "correct",
+      "no_change",
+      "wrong_axis",
+      "extra"
+    ]
+  },
+  "8ef8da7745727b37": {
+    "group": "g08",
+    "kind": "move",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 0,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "extra",
+      "both_wrong",
+      "wrong_axis",
+      "no_change",
+      "wrong_value"
+    ]
+  },
+  "cec5ab6db43f76da": {
+    "group": "g08",
+    "kind": "move",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 1,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "extra",
+      "both_wrong",
+      "wrong_axis",
+      "no_change",
+      "wrong_value"
+    ]
+  },
+  "cfdbe3d1d8686ba9": {
+    "group": "g08",
+    "kind": "move",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 0,
+    "gold": 5,
+    "errors": [
+      "wrong_value",
+      "both_wrong",
+      "extra",
+      "wrong_axis",
+      "no_change",
+      "correct"
+    ]
+  },
+  "758c23e7d9cd04bf": {
+    "group": "g08",
+    "kind": "move",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 1,
+    "gold": 5,
+    "errors": [
+      "wrong_value",
+      "both_wrong",
+      "extra",
+      "wrong_axis",
+      "no_change",
+      "correct"
+    ]
+  },
+  "8e87408be4f407a6": {
+    "group": "g09",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 0,
+    "gold": 2,
+    "errors": [
+      "both_wrong",
+      "no_change",
+      "correct",
+      "extra",
+      "wrong_axis",
+      "wrong_value"
+    ]
+  },
+  "159afeb8a123cf7d": {
+    "group": "g09",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 1,
+    "gold": 2,
+    "errors": [
+      "both_wrong",
+      "no_change",
+      "correct",
+      "extra",
+      "wrong_axis",
+      "wrong_value"
+    ]
+  },
+  "8aa5257e827d4de7": {
+    "group": "g09",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 0,
+    "gold": 5,
+    "errors": [
+      "extra",
+      "no_change",
+      "wrong_value",
+      "both_wrong",
+      "wrong_axis",
+      "correct"
+    ]
+  },
+  "4db68fbd585d6525": {
+    "group": "g09",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 1,
+    "gold": 5,
+    "errors": [
+      "extra",
+      "no_change",
+      "wrong_value",
+      "both_wrong",
+      "wrong_axis",
+      "correct"
+    ]
+  },
+  "8ace1f82a2fd9d03": {
+    "group": "g09",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 0,
+    "gold": 3,
+    "errors": [
+      "wrong_value",
+      "wrong_axis",
+      "extra",
+      "correct",
+      "no_change",
+      "both_wrong"
+    ]
+  },
+  "5f3142d0e3a55fa3": {
+    "group": "g09",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 1,
+    "gold": 3,
+    "errors": [
+      "wrong_value",
+      "wrong_axis",
+      "extra",
+      "correct",
+      "no_change",
+      "both_wrong"
+    ]
+  },
+  "2dc4274322848043": {
+    "group": "g09",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 0,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "wrong_axis",
+      "both_wrong",
+      "wrong_value",
+      "no_change",
+      "extra"
+    ]
+  },
+  "493ba6b5c582f87d": {
+    "group": "g09",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 1,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "wrong_axis",
+      "both_wrong",
+      "wrong_value",
+      "no_change",
+      "extra"
+    ]
+  },
+  "fede91280047c8d2": {
+    "group": "g10",
+    "kind": "move",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 0,
+    "gold": 1,
+    "errors": [
+      "wrong_value",
+      "correct",
+      "both_wrong",
+      "wrong_axis",
+      "extra",
+      "no_change"
+    ]
+  },
+  "eebab1e4c0b54fb2": {
+    "group": "g10",
+    "kind": "move",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 1,
+    "gold": 1,
+    "errors": [
+      "wrong_value",
+      "correct",
+      "both_wrong",
+      "wrong_axis",
+      "extra",
+      "no_change"
+    ]
+  },
+  "e774d04606b14886": {
+    "group": "g10",
+    "kind": "move",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 0,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "wrong_value",
+      "extra",
+      "wrong_axis",
+      "both_wrong",
+      "no_change"
+    ]
+  },
+  "bd1c79a4ff622200": {
+    "group": "g10",
+    "kind": "move",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 1,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "wrong_value",
+      "extra",
+      "wrong_axis",
+      "both_wrong",
+      "no_change"
+    ]
+  },
+  "1e7459fb9ac216d8": {
+    "group": "g10",
+    "kind": "move",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 0,
+    "gold": 4,
+    "errors": [
+      "both_wrong",
+      "extra",
+      "wrong_value",
+      "no_change",
+      "correct",
+      "wrong_axis"
+    ]
+  },
+  "0820aa410bb3efb8": {
+    "group": "g10",
+    "kind": "move",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 1,
+    "gold": 4,
+    "errors": [
+      "both_wrong",
+      "extra",
+      "wrong_value",
+      "no_change",
+      "correct",
+      "wrong_axis"
+    ]
+  },
+  "34f4620fad47601f": {
+    "group": "g10",
+    "kind": "move",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 0,
+    "gold": 2,
+    "errors": [
+      "extra",
+      "both_wrong",
+      "correct",
+      "no_change",
+      "wrong_value",
+      "wrong_axis"
+    ]
+  },
+  "2f3f5bb6d8a090ef": {
+    "group": "g10",
+    "kind": "move",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 1,
+    "gold": 2,
+    "errors": [
+      "extra",
+      "both_wrong",
+      "correct",
+      "no_change",
+      "wrong_value",
+      "wrong_axis"
+    ]
+  },
+  "da5582b0faa19b98": {
+    "group": "g11",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 0,
+    "gold": 1,
+    "errors": [
+      "both_wrong",
+      "correct",
+      "wrong_value",
+      "extra",
+      "wrong_axis",
+      "no_change"
+    ]
+  },
+  "498cf0943980cfbe": {
+    "group": "g11",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 1,
+    "gold": 1,
+    "errors": [
+      "both_wrong",
+      "correct",
+      "wrong_value",
+      "extra",
+      "wrong_axis",
+      "no_change"
+    ]
+  },
+  "aaba3616e737db51": {
+    "group": "g11",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 0,
+    "gold": 2,
+    "errors": [
+      "extra",
+      "wrong_value",
+      "correct",
+      "both_wrong",
+      "wrong_axis",
+      "no_change"
+    ]
+  },
+  "d5ab22d37bf0b7d3": {
+    "group": "g11",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 1,
+    "gold": 2,
+    "errors": [
+      "extra",
+      "wrong_value",
+      "correct",
+      "both_wrong",
+      "wrong_axis",
+      "no_change"
+    ]
+  },
+  "f67c552e6791f499": {
+    "group": "g11",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 0,
+    "gold": 3,
+    "errors": [
+      "wrong_value",
+      "extra",
+      "both_wrong",
+      "correct",
+      "no_change",
+      "wrong_axis"
+    ]
+  },
+  "f989887712e288c0": {
+    "group": "g11",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 1,
+    "gold": 3,
+    "errors": [
+      "wrong_value",
+      "extra",
+      "both_wrong",
+      "correct",
+      "no_change",
+      "wrong_axis"
+    ]
+  },
+  "b2c80627acb57e66": {
+    "group": "g11",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 0,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "both_wrong",
+      "extra",
+      "wrong_value",
+      "no_change",
+      "wrong_axis"
+    ]
+  },
+  "9e50f974bed500fb": {
+    "group": "g11",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 1,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "both_wrong",
+      "extra",
+      "wrong_value",
+      "no_change",
+      "wrong_axis"
+    ]
+  },
+  "5ed8cf0ab9ae74ea": {
+    "group": "g12",
+    "kind": "move",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 0,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "both_wrong",
+      "wrong_axis",
+      "extra",
+      "no_change",
+      "wrong_value"
+    ]
+  },
+  "627df90d7bc644f9": {
+    "group": "g12",
+    "kind": "move",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 1,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "both_wrong",
+      "wrong_axis",
+      "extra",
+      "no_change",
+      "wrong_value"
+    ]
+  },
+  "8b867dd83ae9c6d6": {
+    "group": "g12",
+    "kind": "move",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 0,
+    "gold": 5,
+    "errors": [
+      "wrong_value",
+      "extra",
+      "wrong_axis",
+      "both_wrong",
+      "no_change",
+      "correct"
+    ]
+  },
+  "4c8c2cca978d47a2": {
+    "group": "g12",
+    "kind": "move",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 1,
+    "gold": 5,
+    "errors": [
+      "wrong_value",
+      "extra",
+      "wrong_axis",
+      "both_wrong",
+      "no_change",
+      "correct"
+    ]
+  },
+  "d8443bfd3a15604f": {
+    "group": "g12",
+    "kind": "move",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 0,
+    "gold": 3,
+    "errors": [
+      "extra",
+      "wrong_value",
+      "no_change",
+      "correct",
+      "wrong_axis",
+      "both_wrong"
+    ]
+  },
+  "63bcdbe3186cfa2d": {
+    "group": "g12",
+    "kind": "move",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 1,
+    "gold": 3,
+    "errors": [
+      "extra",
+      "wrong_value",
+      "no_change",
+      "correct",
+      "wrong_axis",
+      "both_wrong"
+    ]
+  },
+  "f589d0006b85160b": {
+    "group": "g12",
+    "kind": "move",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 0,
+    "gold": 1,
+    "errors": [
+      "both_wrong",
+      "correct",
+      "no_change",
+      "wrong_value",
+      "wrong_axis",
+      "extra"
+    ]
+  },
+  "446a018b319d04e8": {
+    "group": "g12",
+    "kind": "move",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 1,
+    "gold": 1,
+    "errors": [
+      "both_wrong",
+      "correct",
+      "no_change",
+      "wrong_value",
+      "wrong_axis",
+      "extra"
+    ]
+  },
+  "9fdd4b3b5b2d7440": {
+    "group": "g13",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 0,
+    "gold": 4,
+    "errors": [
+      "both_wrong",
+      "wrong_axis",
+      "wrong_value",
+      "extra",
+      "correct",
+      "no_change"
+    ]
+  },
+  "6fbb32b340e04306": {
+    "group": "g13",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 1,
+    "gold": 4,
+    "errors": [
+      "both_wrong",
+      "wrong_axis",
+      "wrong_value",
+      "extra",
+      "correct",
+      "no_change"
+    ]
+  },
+  "0c483fef20943e13": {
+    "group": "g13",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 0,
+    "gold": 2,
+    "errors": [
+      "extra",
+      "wrong_axis",
+      "correct",
+      "both_wrong",
+      "wrong_value",
+      "no_change"
+    ]
+  },
+  "6b41c89b75d03ebf": {
+    "group": "g13",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 1,
+    "gold": 2,
+    "errors": [
+      "extra",
+      "wrong_axis",
+      "correct",
+      "both_wrong",
+      "wrong_value",
+      "no_change"
+    ]
+  },
+  "f6d7938c1bd9f4bc": {
+    "group": "g13",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 0,
+    "gold": 3,
+    "errors": [
+      "wrong_value",
+      "no_change",
+      "both_wrong",
+      "correct",
+      "extra",
+      "wrong_axis"
+    ]
+  },
+  "2c099575cef56c55": {
+    "group": "g13",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 1,
+    "gold": 3,
+    "errors": [
+      "wrong_value",
+      "no_change",
+      "both_wrong",
+      "correct",
+      "extra",
+      "wrong_axis"
+    ]
+  },
+  "02572d62febca4d8": {
+    "group": "g13",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 0,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "no_change",
+      "extra",
+      "wrong_value",
+      "both_wrong",
+      "wrong_axis"
+    ]
+  },
+  "8cadd53450a6faf0": {
+    "group": "g13",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 1,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "no_change",
+      "extra",
+      "wrong_value",
+      "both_wrong",
+      "wrong_axis"
+    ]
+  },
+  "a04b2f2809d1388b": {
+    "group": "g14",
+    "kind": "move",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 0,
+    "gold": 4,
+    "errors": [
+      "wrong_axis",
+      "no_change",
+      "both_wrong",
+      "extra",
+      "correct",
+      "wrong_value"
+    ]
+  },
+  "1e9aa18e64923909": {
+    "group": "g14",
+    "kind": "move",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 1,
+    "gold": 4,
+    "errors": [
+      "wrong_axis",
+      "no_change",
+      "both_wrong",
+      "extra",
+      "correct",
+      "wrong_value"
+    ]
+  },
+  "27c1d4fff530afe5": {
+    "group": "g14",
+    "kind": "move",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 0,
+    "gold": 5,
+    "errors": [
+      "wrong_axis",
+      "no_change",
+      "extra",
+      "both_wrong",
+      "wrong_value",
+      "correct"
+    ]
+  },
+  "a12db48b697ccd5f": {
+    "group": "g14",
+    "kind": "move",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 1,
+    "gold": 5,
+    "errors": [
+      "wrong_axis",
+      "no_change",
+      "extra",
+      "both_wrong",
+      "wrong_value",
+      "correct"
+    ]
+  },
+  "bbd5223e4aef0f72": {
+    "group": "g14",
+    "kind": "move",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 0,
+    "gold": 3,
+    "errors": [
+      "no_change",
+      "wrong_axis",
+      "wrong_value",
+      "correct",
+      "extra",
+      "both_wrong"
+    ]
+  },
+  "7b5b2f85e557ac5b": {
+    "group": "g14",
+    "kind": "move",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 1,
+    "gold": 3,
+    "errors": [
+      "no_change",
+      "wrong_axis",
+      "wrong_value",
+      "correct",
+      "extra",
+      "both_wrong"
+    ]
+  },
+  "47bb9f287833bf7d": {
+    "group": "g14",
+    "kind": "move",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 0,
+    "gold": 2,
+    "errors": [
+      "no_change",
+      "wrong_axis",
+      "correct",
+      "wrong_value",
+      "both_wrong",
+      "extra"
+    ]
+  },
+  "b2a7fdc7497bd24e": {
+    "group": "g14",
+    "kind": "move",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 1,
+    "gold": 2,
+    "errors": [
+      "no_change",
+      "wrong_axis",
+      "correct",
+      "wrong_value",
+      "both_wrong",
+      "extra"
+    ]
+  },
+  "16976e62538ceed3": {
+    "group": "g15",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 0,
+    "gold": 2,
+    "errors": [
+      "wrong_value",
+      "both_wrong",
+      "correct",
+      "no_change",
+      "wrong_axis",
+      "extra"
+    ]
+  },
+  "a3864514d2f86cd3": {
+    "group": "g15",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 1,
+    "gold": 2,
+    "errors": [
+      "wrong_value",
+      "both_wrong",
+      "correct",
+      "no_change",
+      "wrong_axis",
+      "extra"
+    ]
+  },
+  "52402f50caaf64ac": {
+    "group": "g15",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 0,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "extra",
+      "wrong_value",
+      "no_change",
+      "wrong_axis",
+      "both_wrong"
+    ]
+  },
+  "49a31eaafd2e97a6": {
+    "group": "g15",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 1,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "extra",
+      "wrong_value",
+      "no_change",
+      "wrong_axis",
+      "both_wrong"
+    ]
+  },
+  "3b4fd849f34e6c2a": {
+    "group": "g15",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 0,
+    "gold": 5,
+    "errors": [
+      "both_wrong",
+      "wrong_value",
+      "extra",
+      "wrong_axis",
+      "no_change",
+      "correct"
+    ]
+  },
+  "d411072737c30bbb": {
+    "group": "g15",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 1,
+    "gold": 5,
+    "errors": [
+      "both_wrong",
+      "wrong_value",
+      "extra",
+      "wrong_axis",
+      "no_change",
+      "correct"
+    ]
+  },
+  "f8859b78fbe9e396": {
+    "group": "g15",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 0,
+    "gold": 1,
+    "errors": [
+      "extra",
+      "correct",
+      "both_wrong",
+      "wrong_axis",
+      "no_change",
+      "wrong_value"
+    ]
+  },
+  "abb8f065bbc3c9b3": {
+    "group": "g15",
+    "kind": "replace",
+    "src": "chair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 1,
+    "gold": 1,
+    "errors": [
+      "extra",
+      "correct",
+      "both_wrong",
+      "wrong_axis",
+      "no_change",
+      "wrong_value"
+    ]
+  },
+  "cc4074e803d1e6a3": {
+    "group": "g16",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 0,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "extra",
+      "both_wrong",
+      "wrong_axis",
+      "no_change",
+      "wrong_value"
+    ]
+  },
+  "64f494a40cbbeaa1": {
+    "group": "g16",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 1,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "extra",
+      "both_wrong",
+      "wrong_axis",
+      "no_change",
+      "wrong_value"
+    ]
+  },
+  "4c24f2dd3808eb19": {
+    "group": "g16",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 0,
+    "gold": 5,
+    "errors": [
+      "wrong_value",
+      "both_wrong",
+      "extra",
+      "wrong_axis",
+      "no_change",
+      "correct"
+    ]
+  },
+  "a03c80dcd51715fa": {
+    "group": "g16",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 1,
+    "gold": 5,
+    "errors": [
+      "wrong_value",
+      "both_wrong",
+      "extra",
+      "wrong_axis",
+      "no_change",
+      "correct"
+    ]
+  },
+  "ba6ef839fb9d987a": {
+    "group": "g16",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 0,
+    "gold": 1,
+    "errors": [
+      "extra",
+      "correct",
+      "wrong_value",
+      "no_change",
+      "wrong_axis",
+      "both_wrong"
+    ]
+  },
+  "96203730d1242605": {
+    "group": "g16",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 1,
+    "gold": 1,
+    "errors": [
+      "extra",
+      "correct",
+      "wrong_value",
+      "no_change",
+      "wrong_axis",
+      "both_wrong"
+    ]
+  },
+  "b53dd575dcf9da17": {
+    "group": "g16",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 0,
+    "gold": 2,
+    "errors": [
+      "both_wrong",
+      "wrong_value",
+      "correct",
+      "no_change",
+      "wrong_axis",
+      "extra"
+    ]
+  },
+  "abefb51a50e911fe": {
+    "group": "g16",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 1,
+    "gold": 2,
+    "errors": [
+      "both_wrong",
+      "wrong_value",
+      "correct",
+      "no_change",
+      "wrong_axis",
+      "extra"
+    ]
+  },
+  "447a6b5c20a2736a": {
+    "group": "g17",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 0,
+    "gold": 4,
+    "errors": [
+      "extra",
+      "no_change",
+      "wrong_value",
+      "both_wrong",
+      "correct",
+      "wrong_axis"
+    ]
+  },
+  "3b0c46925941a063": {
+    "group": "g17",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 1,
+    "gold": 4,
+    "errors": [
+      "extra",
+      "no_change",
+      "wrong_value",
+      "both_wrong",
+      "correct",
+      "wrong_axis"
+    ]
+  },
+  "50b83bc742ecc640": {
+    "group": "g17",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 0,
+    "gold": 2,
+    "errors": [
+      "both_wrong",
+      "no_change",
+      "correct",
+      "extra",
+      "wrong_value",
+      "wrong_axis"
+    ]
+  },
+  "5661df419cfb29fe": {
+    "group": "g17",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 1,
+    "gold": 2,
+    "errors": [
+      "both_wrong",
+      "no_change",
+      "correct",
+      "extra",
+      "wrong_value",
+      "wrong_axis"
+    ]
+  },
+  "d33ea17e081d6376": {
+    "group": "g17",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 0,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "wrong_axis",
+      "both_wrong",
+      "wrong_value",
+      "extra",
+      "no_change"
+    ]
+  },
+  "ef4cc287ea7d528a": {
+    "group": "g17",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 1,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "wrong_axis",
+      "both_wrong",
+      "wrong_value",
+      "extra",
+      "no_change"
+    ]
+  },
+  "012b8282207591fb": {
+    "group": "g17",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 0,
+    "gold": 3,
+    "errors": [
+      "wrong_value",
+      "wrong_axis",
+      "extra",
+      "correct",
+      "both_wrong",
+      "no_change"
+    ]
+  },
+  "5bfacd2f4d77af18": {
+    "group": "g17",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 1,
+    "gold": 3,
+    "errors": [
+      "wrong_value",
+      "wrong_axis",
+      "extra",
+      "correct",
+      "both_wrong",
+      "no_change"
+    ]
+  },
+  "d36d53a1dc747a31": {
+    "group": "g18",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 0,
+    "gold": 2,
+    "errors": [
+      "both_wrong",
+      "extra",
+      "correct",
+      "wrong_value",
+      "wrong_axis",
+      "no_change"
+    ]
+  },
+  "9ce5470a2d35006c": {
+    "group": "g18",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 1,
+    "gold": 2,
+    "errors": [
+      "both_wrong",
+      "extra",
+      "correct",
+      "wrong_value",
+      "wrong_axis",
+      "no_change"
+    ]
+  },
+  "1470e0481bafc3a6": {
+    "group": "g18",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 0,
+    "gold": 3,
+    "errors": [
+      "extra",
+      "both_wrong",
+      "wrong_value",
+      "correct",
+      "wrong_axis",
+      "no_change"
+    ]
+  },
+  "a949a3e6af6d798d": {
+    "group": "g18",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 1,
+    "gold": 3,
+    "errors": [
+      "extra",
+      "both_wrong",
+      "wrong_value",
+      "correct",
+      "wrong_axis",
+      "no_change"
+    ]
+  },
+  "31198bca70f95f87": {
+    "group": "g18",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 0,
+    "gold": 1,
+    "errors": [
+      "wrong_value",
+      "correct",
+      "extra",
+      "both_wrong",
+      "no_change",
+      "wrong_axis"
+    ]
+  },
+  "e298636c7d4bdbed": {
+    "group": "g18",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 1,
+    "gold": 1,
+    "errors": [
+      "wrong_value",
+      "correct",
+      "extra",
+      "both_wrong",
+      "no_change",
+      "wrong_axis"
+    ]
+  },
+  "5845214445a8c1b1": {
+    "group": "g18",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 0,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "wrong_value",
+      "both_wrong",
+      "extra",
+      "no_change",
+      "wrong_axis"
+    ]
+  },
+  "27e35902e9475abd": {
+    "group": "g18",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 1,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "wrong_value",
+      "both_wrong",
+      "extra",
+      "no_change",
+      "wrong_axis"
+    ]
+  },
+  "7505f4509be37cc3": {
+    "group": "g19",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 0,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "extra",
+      "no_change",
+      "wrong_value",
+      "wrong_axis",
+      "both_wrong"
+    ]
+  },
+  "067582d9500eb366": {
+    "group": "g19",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 1,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "extra",
+      "no_change",
+      "wrong_value",
+      "wrong_axis",
+      "both_wrong"
+    ]
+  },
+  "07c552381bb25169": {
+    "group": "g19",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 0,
+    "gold": 3,
+    "errors": [
+      "wrong_value",
+      "both_wrong",
+      "no_change",
+      "correct",
+      "wrong_axis",
+      "extra"
+    ]
+  },
+  "8267d5478903e290": {
+    "group": "g19",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 1,
+    "gold": 3,
+    "errors": [
+      "wrong_value",
+      "both_wrong",
+      "no_change",
+      "correct",
+      "wrong_axis",
+      "extra"
+    ]
+  },
+  "c25f61ded10b0169": {
+    "group": "g19",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 0,
+    "gold": 1,
+    "errors": [
+      "extra",
+      "correct",
+      "wrong_axis",
+      "both_wrong",
+      "no_change",
+      "wrong_value"
+    ]
+  },
+  "bdf472580c179428": {
+    "group": "g19",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 1,
+    "gold": 1,
+    "errors": [
+      "extra",
+      "correct",
+      "wrong_axis",
+      "both_wrong",
+      "no_change",
+      "wrong_value"
+    ]
+  },
+  "43c664cbba76de01": {
+    "group": "g19",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 0,
+    "gold": 5,
+    "errors": [
+      "both_wrong",
+      "wrong_value",
+      "wrong_axis",
+      "extra",
+      "no_change",
+      "correct"
+    ]
+  },
+  "a55b7100155850ca": {
+    "group": "g19",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 1,
+    "gold": 5,
+    "errors": [
+      "both_wrong",
+      "wrong_value",
+      "wrong_axis",
+      "extra",
+      "no_change",
+      "correct"
+    ]
+  },
+  "820acecc4bbf7479": {
+    "group": "g20",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 0,
+    "gold": 1,
+    "errors": [
+      "extra",
+      "correct",
+      "both_wrong",
+      "wrong_value",
+      "no_change",
+      "wrong_axis"
+    ]
+  },
+  "e39faed74cb51ec8": {
+    "group": "g20",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 1,
+    "gold": 1,
+    "errors": [
+      "extra",
+      "correct",
+      "both_wrong",
+      "wrong_value",
+      "no_change",
+      "wrong_axis"
+    ]
+  },
+  "dbd6ca0743c69451": {
+    "group": "g20",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 0,
+    "gold": 3,
+    "errors": [
+      "both_wrong",
+      "wrong_value",
+      "extra",
+      "correct",
+      "no_change",
+      "wrong_axis"
+    ]
+  },
+  "db50cdb15ec06b43": {
+    "group": "g20",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 1,
+    "gold": 3,
+    "errors": [
+      "both_wrong",
+      "wrong_value",
+      "extra",
+      "correct",
+      "no_change",
+      "wrong_axis"
+    ]
+  },
+  "0172e0b7ef0fe0aa": {
+    "group": "g20",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 0,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "extra",
+      "wrong_value",
+      "both_wrong",
+      "wrong_axis",
+      "no_change"
+    ]
+  },
+  "90b9720444065258": {
+    "group": "g20",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 1,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "extra",
+      "wrong_value",
+      "both_wrong",
+      "wrong_axis",
+      "no_change"
+    ]
+  },
+  "c2557d9c49c48fed": {
+    "group": "g20",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 0,
+    "gold": 2,
+    "errors": [
+      "wrong_value",
+      "both_wrong",
+      "correct",
+      "extra",
+      "wrong_axis",
+      "no_change"
+    ]
+  },
+  "3c915caf455d227a": {
+    "group": "g20",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 1,
+    "gold": 2,
+    "errors": [
+      "wrong_value",
+      "both_wrong",
+      "correct",
+      "extra",
+      "wrong_axis",
+      "no_change"
+    ]
+  },
+  "af872ad6f9184d97": {
+    "group": "g21",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 0,
+    "gold": 4,
+    "errors": [
+      "extra",
+      "both_wrong",
+      "wrong_axis",
+      "no_change",
+      "correct",
+      "wrong_value"
+    ]
+  },
+  "533c32c78c104371": {
+    "group": "g21",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 1,
+    "gold": 4,
+    "errors": [
+      "extra",
+      "both_wrong",
+      "wrong_axis",
+      "no_change",
+      "correct",
+      "wrong_value"
+    ]
+  },
+  "0cf4b1f2c1831c56": {
+    "group": "g21",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 0,
+    "gold": 5,
+    "errors": [
+      "both_wrong",
+      "extra",
+      "wrong_axis",
+      "no_change",
+      "wrong_value",
+      "correct"
+    ]
+  },
+  "860074ad248444f7": {
+    "group": "g21",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 1,
+    "gold": 5,
+    "errors": [
+      "both_wrong",
+      "extra",
+      "wrong_axis",
+      "no_change",
+      "wrong_value",
+      "correct"
+    ]
+  },
+  "e968873830a67fc4": {
+    "group": "g21",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 0,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "wrong_value",
+      "no_change",
+      "wrong_axis",
+      "extra",
+      "both_wrong"
+    ]
+  },
+  "79c3c85a29cecb46": {
+    "group": "g21",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 1,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "wrong_value",
+      "no_change",
+      "wrong_axis",
+      "extra",
+      "both_wrong"
+    ]
+  },
+  "7dbe7e8ca073eba9": {
+    "group": "g21",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 0,
+    "gold": 1,
+    "errors": [
+      "wrong_value",
+      "correct",
+      "no_change",
+      "wrong_axis",
+      "both_wrong",
+      "extra"
+    ]
+  },
+  "10453df0adfaa8dc": {
+    "group": "g21",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 1,
+    "gold": 1,
+    "errors": [
+      "wrong_value",
+      "correct",
+      "no_change",
+      "wrong_axis",
+      "both_wrong",
+      "extra"
+    ]
+  },
+  "eec253489df65d58": {
+    "group": "g22",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 0,
+    "gold": 5,
+    "errors": [
+      "no_change",
+      "extra",
+      "both_wrong",
+      "wrong_axis",
+      "wrong_value",
+      "correct"
+    ]
+  },
+  "4f6477fb0258f2a9": {
+    "group": "g22",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 1,
+    "gold": 5,
+    "errors": [
+      "no_change",
+      "extra",
+      "both_wrong",
+      "wrong_axis",
+      "wrong_value",
+      "correct"
+    ]
+  },
+  "01bda199d23a4fbf": {
+    "group": "g22",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 0,
+    "gold": 4,
+    "errors": [
+      "no_change",
+      "both_wrong",
+      "extra",
+      "wrong_axis",
+      "correct",
+      "wrong_value"
+    ]
+  },
+  "23cf5b7226b1e51e": {
+    "group": "g22",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 1,
+    "gold": 4,
+    "errors": [
+      "no_change",
+      "both_wrong",
+      "extra",
+      "wrong_axis",
+      "correct",
+      "wrong_value"
+    ]
+  },
+  "45deab3b1c2d42d8": {
+    "group": "g22",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 0,
+    "gold": 1,
+    "errors": [
+      "wrong_axis",
+      "correct",
+      "wrong_value",
+      "no_change",
+      "both_wrong",
+      "extra"
+    ]
+  },
+  "6d328ccefaf22f27": {
+    "group": "g22",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 1,
+    "gold": 1,
+    "errors": [
+      "wrong_axis",
+      "correct",
+      "wrong_value",
+      "no_change",
+      "both_wrong",
+      "extra"
+    ]
+  },
+  "09281588f89ddbeb": {
+    "group": "g22",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 0,
+    "gold": 2,
+    "errors": [
+      "wrong_axis",
+      "wrong_value",
+      "correct",
+      "no_change",
+      "extra",
+      "both_wrong"
+    ]
+  },
+  "6d65f47999098f60": {
+    "group": "g22",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 1,
+    "gold": 2,
+    "errors": [
+      "wrong_axis",
+      "wrong_value",
+      "correct",
+      "no_change",
+      "extra",
+      "both_wrong"
+    ]
+  },
+  "450514ff06b2e23f": {
+    "group": "g23",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 0,
+    "gold": 2,
+    "errors": [
+      "both_wrong",
+      "extra",
+      "correct",
+      "no_change",
+      "wrong_value",
+      "wrong_axis"
+    ]
+  },
+  "010ac05103dff829": {
+    "group": "g23",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 1,
+    "gold": 2,
+    "errors": [
+      "both_wrong",
+      "extra",
+      "correct",
+      "no_change",
+      "wrong_value",
+      "wrong_axis"
+    ]
+  },
+  "4517e7215fb2a451": {
+    "group": "g23",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 0,
+    "gold": 4,
+    "errors": [
+      "extra",
+      "both_wrong",
+      "wrong_value",
+      "no_change",
+      "correct",
+      "wrong_axis"
+    ]
+  },
+  "1c7f1db65bd48d8e": {
+    "group": "g23",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 1,
+    "gold": 4,
+    "errors": [
+      "extra",
+      "both_wrong",
+      "wrong_value",
+      "no_change",
+      "correct",
+      "wrong_axis"
+    ]
+  },
+  "14bd8cc39086740c": {
+    "group": "g23",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 0,
+    "gold": 1,
+    "errors": [
+      "wrong_value",
+      "correct",
+      "extra",
+      "wrong_axis",
+      "both_wrong",
+      "no_change"
+    ]
+  },
+  "c7c6b85c0e551afd": {
+    "group": "g23",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 1,
+    "gold": 1,
+    "errors": [
+      "wrong_value",
+      "correct",
+      "extra",
+      "wrong_axis",
+      "both_wrong",
+      "no_change"
+    ]
+  },
+  "a445b84d80f1a65f": {
+    "group": "g23",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 0,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "wrong_value",
+      "both_wrong",
+      "wrong_axis",
+      "extra",
+      "no_change"
+    ]
+  },
+  "c92f70c8176ee756": {
+    "group": "g23",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 1,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "wrong_value",
+      "both_wrong",
+      "wrong_axis",
+      "extra",
+      "no_change"
+    ]
+  },
+  "1e8e68bcc97b7d81": {
+    "group": "g24",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 0,
+    "gold": 3,
+    "errors": [
+      "both_wrong",
+      "no_change",
+      "extra",
+      "correct",
+      "wrong_axis",
+      "wrong_value"
+    ]
+  },
+  "fc9374cac0cfd510": {
+    "group": "g24",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 1,
+    "gold": 3,
+    "errors": [
+      "both_wrong",
+      "no_change",
+      "extra",
+      "correct",
+      "wrong_axis",
+      "wrong_value"
+    ]
+  },
+  "710339729b2cdc56": {
+    "group": "g24",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 0,
+    "gold": 5,
+    "errors": [
+      "extra",
+      "no_change",
+      "both_wrong",
+      "wrong_value",
+      "wrong_axis",
+      "correct"
+    ]
+  },
+  "1c747ce04f5882f3": {
+    "group": "g24",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 1,
+    "gold": 5,
+    "errors": [
+      "extra",
+      "no_change",
+      "both_wrong",
+      "wrong_value",
+      "wrong_axis",
+      "correct"
+    ]
+  },
+  "f39994460ccbae0d": {
+    "group": "g24",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 0,
+    "gold": 2,
+    "errors": [
+      "wrong_value",
+      "wrong_axis",
+      "correct",
+      "extra",
+      "no_change",
+      "both_wrong"
+    ]
+  },
+  "f9b9311f95a59d21": {
+    "group": "g24",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 1,
+    "gold": 2,
+    "errors": [
+      "wrong_value",
+      "wrong_axis",
+      "correct",
+      "extra",
+      "no_change",
+      "both_wrong"
+    ]
+  },
+  "b13a7cbd50ca62c6": {
+    "group": "g24",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 0,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "wrong_axis",
+      "wrong_value",
+      "both_wrong",
+      "no_change",
+      "extra"
+    ]
+  },
+  "6efaac46f72fa38d": {
+    "group": "g24",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 1,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "wrong_axis",
+      "wrong_value",
+      "both_wrong",
+      "no_change",
+      "extra"
+    ]
+  },
+  "7021113c4d603a5d": {
+    "group": "g25",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 0,
+    "gold": 4,
+    "errors": [
+      "wrong_value",
+      "both_wrong",
+      "no_change",
+      "extra",
+      "correct",
+      "wrong_axis"
+    ]
+  },
+  "33fed47c99871a47": {
+    "group": "g25",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 1,
+    "gold": 4,
+    "errors": [
+      "wrong_value",
+      "both_wrong",
+      "no_change",
+      "extra",
+      "correct",
+      "wrong_axis"
+    ]
+  },
+  "453b0de1656cd477": {
+    "group": "g25",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 0,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "extra",
+      "no_change",
+      "both_wrong",
+      "wrong_value",
+      "wrong_axis"
+    ]
+  },
+  "f897e5329be2950a": {
+    "group": "g25",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 1,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "extra",
+      "no_change",
+      "both_wrong",
+      "wrong_value",
+      "wrong_axis"
+    ]
+  },
+  "1bc28d1db24b1b8e": {
+    "group": "g25",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 0,
+    "gold": 3,
+    "errors": [
+      "both_wrong",
+      "wrong_value",
+      "wrong_axis",
+      "correct",
+      "extra",
+      "no_change"
+    ]
+  },
+  "d83e56f159fda22d": {
+    "group": "g25",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 1,
+    "gold": 3,
+    "errors": [
+      "both_wrong",
+      "wrong_value",
+      "wrong_axis",
+      "correct",
+      "extra",
+      "no_change"
+    ]
+  },
+  "4765f72e9b8faac4": {
+    "group": "g25",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 0,
+    "gold": 1,
+    "errors": [
+      "extra",
+      "correct",
+      "wrong_axis",
+      "wrong_value",
+      "both_wrong",
+      "no_change"
+    ]
+  },
+  "f65a2bc8a87c6efe": {
+    "group": "g25",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 1,
+    "gold": 1,
+    "errors": [
+      "extra",
+      "correct",
+      "wrong_axis",
+      "wrong_value",
+      "both_wrong",
+      "no_change"
+    ]
+  },
+  "4e2c8554ed4127a0": {
+    "group": "g26",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 0,
+    "gold": 1,
+    "errors": [
+      "extra",
+      "correct",
+      "both_wrong",
+      "wrong_axis",
+      "no_change",
+      "wrong_value"
+    ]
+  },
+  "938d57c3a5d58690": {
+    "group": "g26",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 1,
+    "gold": 1,
+    "errors": [
+      "extra",
+      "correct",
+      "both_wrong",
+      "wrong_axis",
+      "no_change",
+      "wrong_value"
+    ]
+  },
+  "8c5521c031ba8591": {
+    "group": "g26",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 0,
+    "gold": 5,
+    "errors": [
+      "both_wrong",
+      "wrong_value",
+      "extra",
+      "wrong_axis",
+      "no_change",
+      "correct"
+    ]
+  },
+  "217cc6d5b2d7b2c8": {
+    "group": "g26",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 1,
+    "gold": 5,
+    "errors": [
+      "both_wrong",
+      "wrong_value",
+      "extra",
+      "wrong_axis",
+      "no_change",
+      "correct"
+    ]
+  },
+  "fc6a4319f1172410": {
+    "group": "g26",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 0,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "extra",
+      "wrong_value",
+      "no_change",
+      "wrong_axis",
+      "both_wrong"
+    ]
+  },
+  "4a706d517e932f6b": {
+    "group": "g26",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 1,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "extra",
+      "wrong_value",
+      "no_change",
+      "wrong_axis",
+      "both_wrong"
+    ]
+  },
+  "17a4a29128834ca1": {
+    "group": "g26",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 0,
+    "gold": 2,
+    "errors": [
+      "wrong_value",
+      "both_wrong",
+      "correct",
+      "no_change",
+      "wrong_axis",
+      "extra"
+    ]
+  },
+  "b29958695f419699": {
+    "group": "g26",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 1,
+    "gold": 2,
+    "errors": [
+      "wrong_value",
+      "both_wrong",
+      "correct",
+      "no_change",
+      "wrong_axis",
+      "extra"
+    ]
+  },
+  "22858108d0c756db": {
+    "group": "g27",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 0,
+    "gold": 5,
+    "errors": [
+      "no_change",
+      "both_wrong",
+      "wrong_value",
+      "extra",
+      "wrong_axis",
+      "correct"
+    ]
+  },
+  "8c60809dca18716b": {
+    "group": "g27",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 1,
+    "gold": 5,
+    "errors": [
+      "no_change",
+      "both_wrong",
+      "wrong_value",
+      "extra",
+      "wrong_axis",
+      "correct"
+    ]
+  },
+  "eb8a2ca899c503e0": {
+    "group": "g27",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 0,
+    "gold": 2,
+    "errors": [
+      "no_change",
+      "extra",
+      "correct",
+      "both_wrong",
+      "wrong_axis",
+      "wrong_value"
+    ]
+  },
+  "e1a75eb654237138": {
+    "group": "g27",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 1,
+    "gold": 2,
+    "errors": [
+      "no_change",
+      "extra",
+      "correct",
+      "both_wrong",
+      "wrong_axis",
+      "wrong_value"
+    ]
+  },
+  "8a5b94afa82f59d8": {
+    "group": "g27",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 0,
+    "gold": 3,
+    "errors": [
+      "wrong_axis",
+      "wrong_value",
+      "both_wrong",
+      "correct",
+      "no_change",
+      "extra"
+    ]
+  },
+  "0ff9fd3360de5cdc": {
+    "group": "g27",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 1,
+    "gold": 3,
+    "errors": [
+      "wrong_axis",
+      "wrong_value",
+      "both_wrong",
+      "correct",
+      "no_change",
+      "extra"
+    ]
+  },
+  "d5ac3321458ea1c0": {
+    "group": "g27",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 0,
+    "gold": 1,
+    "errors": [
+      "wrong_axis",
+      "correct",
+      "extra",
+      "wrong_value",
+      "no_change",
+      "both_wrong"
+    ]
+  },
+  "674c437e844cc419": {
+    "group": "g27",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 1,
+    "gold": 1,
+    "errors": [
+      "wrong_axis",
+      "correct",
+      "extra",
+      "wrong_value",
+      "no_change",
+      "both_wrong"
+    ]
+  },
+  "745baa7455c8eba7": {
+    "group": "g28",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 0,
+    "gold": 1,
+    "errors": [
+      "wrong_value",
+      "correct",
+      "extra",
+      "both_wrong",
+      "no_change",
+      "wrong_axis"
+    ]
+  },
+  "00ca193ba8e7869d": {
+    "group": "g28",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 1,
+    "gold": 1,
+    "errors": [
+      "wrong_value",
+      "correct",
+      "extra",
+      "both_wrong",
+      "no_change",
+      "wrong_axis"
+    ]
+  },
+  "6c85f66b7a1a7482": {
+    "group": "g28",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 0,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "wrong_value",
+      "both_wrong",
+      "extra",
+      "no_change",
+      "wrong_axis"
+    ]
+  },
+  "c3a0e1729952a519": {
+    "group": "g28",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 1,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "wrong_value",
+      "both_wrong",
+      "extra",
+      "no_change",
+      "wrong_axis"
+    ]
+  },
+  "0bb565df8983473e": {
+    "group": "g28",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 0,
+    "gold": 2,
+    "errors": [
+      "both_wrong",
+      "extra",
+      "correct",
+      "wrong_value",
+      "wrong_axis",
+      "no_change"
+    ]
+  },
+  "8720b49e7983d3d1": {
+    "group": "g28",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 1,
+    "gold": 2,
+    "errors": [
+      "both_wrong",
+      "extra",
+      "correct",
+      "wrong_value",
+      "wrong_axis",
+      "no_change"
+    ]
+  },
+  "8b879c543cbb1575": {
+    "group": "g28",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 0,
+    "gold": 3,
+    "errors": [
+      "extra",
+      "both_wrong",
+      "wrong_value",
+      "correct",
+      "wrong_axis",
+      "no_change"
+    ]
+  },
+  "e95158893d681196": {
+    "group": "g28",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 1,
+    "gold": 3,
+    "errors": [
+      "extra",
+      "both_wrong",
+      "wrong_value",
+      "correct",
+      "wrong_axis",
+      "no_change"
+    ]
+  },
+  "7a8dd3ecd7ea49bc": {
+    "group": "g29",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 0,
+    "gold": 1,
+    "errors": [
+      "wrong_axis",
+      "correct",
+      "wrong_value",
+      "extra",
+      "both_wrong",
+      "no_change"
+    ]
+  },
+  "6d59ee45c5a13007": {
+    "group": "g29",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 1,
+    "gold": 1,
+    "errors": [
+      "wrong_axis",
+      "correct",
+      "wrong_value",
+      "extra",
+      "both_wrong",
+      "no_change"
+    ]
+  },
+  "1d76a01da3de1645": {
+    "group": "g29",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 0,
+    "gold": 2,
+    "errors": [
+      "wrong_axis",
+      "wrong_value",
+      "correct",
+      "both_wrong",
+      "extra",
+      "no_change"
+    ]
+  },
+  "1ad0e3df906889f8": {
+    "group": "g29",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 1,
+    "gold": 2,
+    "errors": [
+      "wrong_axis",
+      "wrong_value",
+      "correct",
+      "both_wrong",
+      "extra",
+      "no_change"
+    ]
+  },
+  "df90601ffe467bd4": {
+    "group": "g29",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 0,
+    "gold": 3,
+    "errors": [
+      "no_change",
+      "extra",
+      "both_wrong",
+      "correct",
+      "wrong_value",
+      "wrong_axis"
+    ]
+  },
+  "ea0f2032e575d888": {
+    "group": "g29",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 1,
+    "gold": 3,
+    "errors": [
+      "no_change",
+      "extra",
+      "both_wrong",
+      "correct",
+      "wrong_value",
+      "wrong_axis"
+    ]
+  },
+  "e3b4d8b36fbe55c6": {
+    "group": "g29",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 0,
+    "gold": 4,
+    "errors": [
+      "no_change",
+      "both_wrong",
+      "extra",
+      "wrong_value",
+      "correct",
+      "wrong_axis"
+    ]
+  },
+  "4545bcdd4234ee20": {
+    "group": "g29",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 1,
+    "gold": 4,
+    "errors": [
+      "no_change",
+      "both_wrong",
+      "extra",
+      "wrong_value",
+      "correct",
+      "wrong_axis"
+    ]
+  },
+  "c1753c665cb18e6f": {
+    "group": "g30",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 0,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "both_wrong",
+      "wrong_value",
+      "no_change",
+      "wrong_axis",
+      "extra"
+    ]
+  },
+  "19b50e9d80cf6216": {
+    "group": "g30",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 1,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "both_wrong",
+      "wrong_value",
+      "no_change",
+      "wrong_axis",
+      "extra"
+    ]
+  },
+  "214db9e801f54b34": {
+    "group": "g30",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 0,
+    "gold": 2,
+    "errors": [
+      "wrong_value",
+      "extra",
+      "correct",
+      "no_change",
+      "wrong_axis",
+      "both_wrong"
+    ]
+  },
+  "3bc70284ffae1eb7": {
+    "group": "g30",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 1,
+    "gold": 2,
+    "errors": [
+      "wrong_value",
+      "extra",
+      "correct",
+      "no_change",
+      "wrong_axis",
+      "both_wrong"
+    ]
+  },
+  "479eda4fd14f6cc6": {
+    "group": "g30",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 0,
+    "gold": 5,
+    "errors": [
+      "extra",
+      "wrong_value",
+      "both_wrong",
+      "wrong_axis",
+      "no_change",
+      "correct"
+    ]
+  },
+  "72720275d189005a": {
+    "group": "g30",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 1,
+    "gold": 5,
+    "errors": [
+      "extra",
+      "wrong_value",
+      "both_wrong",
+      "wrong_axis",
+      "no_change",
+      "correct"
+    ]
+  },
+  "16739ef865420198": {
+    "group": "g30",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 0,
+    "gold": 1,
+    "errors": [
+      "both_wrong",
+      "correct",
+      "extra",
+      "wrong_axis",
+      "no_change",
+      "wrong_value"
+    ]
+  },
+  "6aedb1036c7ea30f": {
+    "group": "g30",
+    "kind": "move",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 1,
+    "gold": 1,
+    "errors": [
+      "both_wrong",
+      "correct",
+      "extra",
+      "wrong_axis",
+      "no_change",
+      "wrong_value"
+    ]
+  },
+  "8421de0380fbd956": {
+    "group": "g31",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 0,
+    "gold": 3,
+    "errors": [
+      "no_change",
+      "both_wrong",
+      "extra",
+      "correct",
+      "wrong_value",
+      "wrong_axis"
+    ]
+  },
+  "7e4945b7920d4da0": {
+    "group": "g31",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 1,
+    "gold": 3,
+    "errors": [
+      "no_change",
+      "both_wrong",
+      "extra",
+      "correct",
+      "wrong_value",
+      "wrong_axis"
+    ]
+  },
+  "f3550f6b9b31e7cf": {
+    "group": "g31",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 0,
+    "gold": 4,
+    "errors": [
+      "no_change",
+      "extra",
+      "both_wrong",
+      "wrong_value",
+      "correct",
+      "wrong_axis"
+    ]
+  },
+  "3acd762e7c839d50": {
+    "group": "g31",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 1,
+    "gold": 4,
+    "errors": [
+      "no_change",
+      "extra",
+      "both_wrong",
+      "wrong_value",
+      "correct",
+      "wrong_axis"
+    ]
+  },
+  "1e7837a2c0627822": {
+    "group": "g31",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 0,
+    "gold": 2,
+    "errors": [
+      "wrong_axis",
+      "wrong_value",
+      "correct",
+      "extra",
+      "both_wrong",
+      "no_change"
+    ]
+  },
+  "45bdcb0e6f50aa27": {
+    "group": "g31",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 1,
+    "gold": 2,
+    "errors": [
+      "wrong_axis",
+      "wrong_value",
+      "correct",
+      "extra",
+      "both_wrong",
+      "no_change"
+    ]
+  },
+  "708b821c7f9148d9": {
+    "group": "g31",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 0,
+    "gold": 1,
+    "errors": [
+      "wrong_axis",
+      "correct",
+      "wrong_value",
+      "both_wrong",
+      "extra",
+      "no_change"
+    ]
+  },
+  "52fb3b1bb8cab17e": {
+    "group": "g31",
+    "kind": "replace",
+    "src": "armchair",
+    "dst": "table",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 1,
+    "gold": 1,
+    "errors": [
+      "wrong_axis",
+      "correct",
+      "wrong_value",
+      "both_wrong",
+      "extra",
+      "no_change"
+    ]
+  },
+  "39af3a382793f27c": {
+    "group": "g32",
+    "kind": "move",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 0,
+    "gold": 3,
+    "errors": [
+      "wrong_value",
+      "no_change",
+      "wrong_axis",
+      "correct",
+      "both_wrong",
+      "extra"
+    ]
+  },
+  "d947ba825969c350": {
+    "group": "g32",
+    "kind": "move",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 1,
+    "gold": 3,
+    "errors": [
+      "wrong_value",
+      "no_change",
+      "wrong_axis",
+      "correct",
+      "both_wrong",
+      "extra"
+    ]
+  },
+  "96e29cb2d3598abf": {
+    "group": "g32",
+    "kind": "move",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 0,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "no_change",
+      "wrong_axis",
+      "wrong_value",
+      "extra",
+      "both_wrong"
+    ]
+  },
+  "a22d22711966a584": {
+    "group": "g32",
+    "kind": "move",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 1,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "no_change",
+      "wrong_axis",
+      "wrong_value",
+      "extra",
+      "both_wrong"
+    ]
+  },
+  "43731e8528d36176": {
+    "group": "g32",
+    "kind": "move",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 0,
+    "gold": 5,
+    "errors": [
+      "both_wrong",
+      "wrong_axis",
+      "no_change",
+      "extra",
+      "wrong_value",
+      "correct"
+    ]
+  },
+  "5983ec6a5e275f16": {
+    "group": "g32",
+    "kind": "move",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 1,
+    "gold": 5,
+    "errors": [
+      "both_wrong",
+      "wrong_axis",
+      "no_change",
+      "extra",
+      "wrong_value",
+      "correct"
+    ]
+  },
+  "23778a9aeebd21a5": {
+    "group": "g32",
+    "kind": "move",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 0,
+    "gold": 4,
+    "errors": [
+      "extra",
+      "wrong_axis",
+      "no_change",
+      "both_wrong",
+      "correct",
+      "wrong_value"
+    ]
+  },
+  "4e84e477c72d302c": {
+    "group": "g32",
+    "kind": "move",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 1,
+    "gold": 4,
+    "errors": [
+      "extra",
+      "wrong_axis",
+      "no_change",
+      "both_wrong",
+      "correct",
+      "wrong_value"
+    ]
+  },
+  "069538f8f12dcdfe": {
+    "group": "g33",
+    "kind": "replace",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 0,
+    "gold": 1,
+    "errors": [
+      "wrong_axis",
+      "correct",
+      "extra",
+      "wrong_value",
+      "no_change",
+      "both_wrong"
+    ]
+  },
+  "618d5d178dcd362b": {
+    "group": "g33",
+    "kind": "replace",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 1,
+    "gold": 1,
+    "errors": [
+      "wrong_axis",
+      "correct",
+      "extra",
+      "wrong_value",
+      "no_change",
+      "both_wrong"
+    ]
+  },
+  "d40bb0e182d8a187": {
+    "group": "g33",
+    "kind": "replace",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 0,
+    "gold": 3,
+    "errors": [
+      "wrong_axis",
+      "wrong_value",
+      "both_wrong",
+      "correct",
+      "no_change",
+      "extra"
+    ]
+  },
+  "12bff21780ee422a": {
+    "group": "g33",
+    "kind": "replace",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 1,
+    "gold": 3,
+    "errors": [
+      "wrong_axis",
+      "wrong_value",
+      "both_wrong",
+      "correct",
+      "no_change",
+      "extra"
+    ]
+  },
+  "100072169d41048c": {
+    "group": "g33",
+    "kind": "replace",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 0,
+    "gold": 2,
+    "errors": [
+      "no_change",
+      "extra",
+      "correct",
+      "both_wrong",
+      "wrong_axis",
+      "wrong_value"
+    ]
+  },
+  "0d703b01b24667f0": {
+    "group": "g33",
+    "kind": "replace",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 1,
+    "gold": 2,
+    "errors": [
+      "no_change",
+      "extra",
+      "correct",
+      "both_wrong",
+      "wrong_axis",
+      "wrong_value"
+    ]
+  },
+  "f44838a66eac72c4": {
+    "group": "g33",
+    "kind": "replace",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 0,
+    "gold": 5,
+    "errors": [
+      "no_change",
+      "both_wrong",
+      "wrong_value",
+      "extra",
+      "wrong_axis",
+      "correct"
+    ]
+  },
+  "4548f40d1f648ff8": {
+    "group": "g33",
+    "kind": "replace",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 1,
+    "gold": 5,
+    "errors": [
+      "no_change",
+      "both_wrong",
+      "wrong_value",
+      "extra",
+      "wrong_axis",
+      "correct"
+    ]
+  },
+  "fb6c106200515438": {
+    "group": "g34",
+    "kind": "move",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 0,
+    "gold": 5,
+    "errors": [
+      "wrong_axis",
+      "wrong_value",
+      "no_change",
+      "both_wrong",
+      "extra",
+      "correct"
+    ]
+  },
+  "64a6d7892c789c96": {
+    "group": "g34",
+    "kind": "move",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 1,
+    "gold": 5,
+    "errors": [
+      "wrong_axis",
+      "wrong_value",
+      "no_change",
+      "both_wrong",
+      "extra",
+      "correct"
+    ]
+  },
+  "d2d3497c275e6cd3": {
+    "group": "g34",
+    "kind": "move",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 0,
+    "gold": 1,
+    "errors": [
+      "wrong_axis",
+      "correct",
+      "no_change",
+      "extra",
+      "both_wrong",
+      "wrong_value"
+    ]
+  },
+  "fa3f2714eb95ba14": {
+    "group": "g34",
+    "kind": "move",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 1,
+    "gold": 1,
+    "errors": [
+      "wrong_axis",
+      "correct",
+      "no_change",
+      "extra",
+      "both_wrong",
+      "wrong_value"
+    ]
+  },
+  "34309ae0ab165e5c": {
+    "group": "g34",
+    "kind": "move",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 0,
+    "gold": 4,
+    "errors": [
+      "no_change",
+      "both_wrong",
+      "wrong_axis",
+      "wrong_value",
+      "correct",
+      "extra"
+    ]
+  },
+  "70242c35a40d2170": {
+    "group": "g34",
+    "kind": "move",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 1,
+    "gold": 4,
+    "errors": [
+      "no_change",
+      "both_wrong",
+      "wrong_axis",
+      "wrong_value",
+      "correct",
+      "extra"
+    ]
+  },
+  "1c117b9cc3b3f85f": {
+    "group": "g34",
+    "kind": "move",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 0,
+    "gold": 3,
+    "errors": [
+      "no_change",
+      "extra",
+      "wrong_axis",
+      "correct",
+      "wrong_value",
+      "both_wrong"
+    ]
+  },
+  "f9ee115abe0a6586": {
+    "group": "g34",
+    "kind": "move",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 1,
+    "gold": 3,
+    "errors": [
+      "no_change",
+      "extra",
+      "wrong_axis",
+      "correct",
+      "wrong_value",
+      "both_wrong"
+    ]
+  },
+  "e9b3c4d7e8f9f8a6": {
+    "group": "g35",
+    "kind": "replace",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 0,
+    "gold": 2,
+    "errors": [
+      "wrong_value",
+      "both_wrong",
+      "correct",
+      "wrong_axis",
+      "no_change",
+      "extra"
+    ]
+  },
+  "db458a92ac9b9a2c": {
+    "group": "g35",
+    "kind": "replace",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 1,
+    "gold": 2,
+    "errors": [
+      "wrong_value",
+      "both_wrong",
+      "correct",
+      "wrong_axis",
+      "no_change",
+      "extra"
+    ]
+  },
+  "5e324bb86004d654": {
+    "group": "g35",
+    "kind": "replace",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 0,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "extra",
+      "wrong_value",
+      "wrong_axis",
+      "no_change",
+      "both_wrong"
+    ]
+  },
+  "a9272bb26090f1ee": {
+    "group": "g35",
+    "kind": "replace",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 1,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "extra",
+      "wrong_value",
+      "wrong_axis",
+      "no_change",
+      "both_wrong"
+    ]
+  },
+  "92699c47c5565fe1": {
+    "group": "g35",
+    "kind": "replace",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 0,
+    "gold": 5,
+    "errors": [
+      "both_wrong",
+      "wrong_value",
+      "extra",
+      "no_change",
+      "wrong_axis",
+      "correct"
+    ]
+  },
+  "ffc87e6858f67c9e": {
+    "group": "g35",
+    "kind": "replace",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 1,
+    "gold": 5,
+    "errors": [
+      "both_wrong",
+      "wrong_value",
+      "extra",
+      "no_change",
+      "wrong_axis",
+      "correct"
+    ]
+  },
+  "c0818958347fa287": {
+    "group": "g35",
+    "kind": "replace",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 0,
+    "gold": 1,
+    "errors": [
+      "extra",
+      "correct",
+      "both_wrong",
+      "no_change",
+      "wrong_axis",
+      "wrong_value"
+    ]
+  },
+  "e9c17552b2f98b2a": {
+    "group": "g35",
+    "kind": "replace",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 1,
+    "gold": 1,
+    "errors": [
+      "extra",
+      "correct",
+      "both_wrong",
+      "no_change",
+      "wrong_axis",
+      "wrong_value"
+    ]
+  },
+  "993a851b218e97b8": {
+    "group": "g36",
+    "kind": "move",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 0,
+    "gold": 2,
+    "errors": [
+      "extra",
+      "both_wrong",
+      "correct",
+      "no_change",
+      "wrong_axis",
+      "wrong_value"
+    ]
+  },
+  "13dc14ee64f29bc8": {
+    "group": "g36",
+    "kind": "move",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 1,
+    "gold": 2,
+    "errors": [
+      "extra",
+      "both_wrong",
+      "correct",
+      "no_change",
+      "wrong_axis",
+      "wrong_value"
+    ]
+  },
+  "f82fcc480cb85746": {
+    "group": "g36",
+    "kind": "move",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 0,
+    "gold": 5,
+    "errors": [
+      "both_wrong",
+      "extra",
+      "wrong_value",
+      "no_change",
+      "wrong_axis",
+      "correct"
+    ]
+  },
+  "8d10888b6086ac2b": {
+    "group": "g36",
+    "kind": "move",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 1,
+    "gold": 5,
+    "errors": [
+      "both_wrong",
+      "extra",
+      "wrong_value",
+      "no_change",
+      "wrong_axis",
+      "correct"
+    ]
+  },
+  "6fbd7fb47505d755": {
+    "group": "g36",
+    "kind": "move",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 0,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "wrong_value",
+      "extra",
+      "wrong_axis",
+      "no_change",
+      "both_wrong"
+    ]
+  },
+  "c54281cb219f3209": {
+    "group": "g36",
+    "kind": "move",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 1,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "wrong_value",
+      "extra",
+      "wrong_axis",
+      "no_change",
+      "both_wrong"
+    ]
+  },
+  "44d768c1e66e15cd": {
+    "group": "g36",
+    "kind": "move",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 0,
+    "gold": 1,
+    "errors": [
+      "wrong_value",
+      "correct",
+      "both_wrong",
+      "wrong_axis",
+      "no_change",
+      "extra"
+    ]
+  },
+  "7139874bf24e66ff": {
+    "group": "g36",
+    "kind": "move",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 1,
+    "gold": 1,
+    "errors": [
+      "wrong_value",
+      "correct",
+      "both_wrong",
+      "wrong_axis",
+      "no_change",
+      "extra"
+    ]
+  },
+  "652646bd2a860aec": {
+    "group": "g37",
+    "kind": "replace",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 0,
+    "gold": 2,
+    "errors": [
+      "no_change",
+      "both_wrong",
+      "correct",
+      "extra",
+      "wrong_value",
+      "wrong_axis"
+    ]
+  },
+  "c4ddaa137cceb66c": {
+    "group": "g37",
+    "kind": "replace",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 1,
+    "gold": 2,
+    "errors": [
+      "no_change",
+      "both_wrong",
+      "correct",
+      "extra",
+      "wrong_value",
+      "wrong_axis"
+    ]
+  },
+  "c1b323720a19e02f": {
+    "group": "g37",
+    "kind": "replace",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 0,
+    "gold": 4,
+    "errors": [
+      "no_change",
+      "extra",
+      "wrong_value",
+      "both_wrong",
+      "correct",
+      "wrong_axis"
+    ]
+  },
+  "d5beaaa36af9dedd": {
+    "group": "g37",
+    "kind": "replace",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 1,
+    "gold": 4,
+    "errors": [
+      "no_change",
+      "extra",
+      "wrong_value",
+      "both_wrong",
+      "correct",
+      "wrong_axis"
+    ]
+  },
+  "3ae744da9b122acf": {
+    "group": "g37",
+    "kind": "replace",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 0,
+    "gold": 3,
+    "errors": [
+      "wrong_axis",
+      "wrong_value",
+      "extra",
+      "correct",
+      "both_wrong",
+      "no_change"
+    ]
+  },
+  "4a3db7dec708df39": {
+    "group": "g37",
+    "kind": "replace",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 1,
+    "gold": 3,
+    "errors": [
+      "wrong_axis",
+      "wrong_value",
+      "extra",
+      "correct",
+      "both_wrong",
+      "no_change"
+    ]
+  },
+  "56eb4025570010ed": {
+    "group": "g37",
+    "kind": "replace",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 0,
+    "gold": 1,
+    "errors": [
+      "wrong_axis",
+      "correct",
+      "both_wrong",
+      "wrong_value",
+      "extra",
+      "no_change"
+    ]
+  },
+  "169ae499fdc49414": {
+    "group": "g37",
+    "kind": "replace",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 1,
+    "gold": 1,
+    "errors": [
+      "wrong_axis",
+      "correct",
+      "both_wrong",
+      "wrong_value",
+      "extra",
+      "no_change"
+    ]
+  },
+  "7caa0a91e64c35af": {
+    "group": "g38",
+    "kind": "move",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 0,
+    "gold": 2,
+    "errors": [
+      "wrong_axis",
+      "both_wrong",
+      "correct",
+      "wrong_value",
+      "extra",
+      "no_change"
+    ]
+  },
+  "282dc722a51b6edf": {
+    "group": "g38",
+    "kind": "move",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 1,
+    "gold": 2,
+    "errors": [
+      "wrong_axis",
+      "both_wrong",
+      "correct",
+      "wrong_value",
+      "extra",
+      "no_change"
+    ]
+  },
+  "aa16d9ce09a5fdbf": {
+    "group": "g38",
+    "kind": "move",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 0,
+    "gold": 3,
+    "errors": [
+      "wrong_axis",
+      "extra",
+      "wrong_value",
+      "correct",
+      "both_wrong",
+      "no_change"
+    ]
+  },
+  "3a71d64c8f856f7f": {
+    "group": "g38",
+    "kind": "move",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 1,
+    "gold": 3,
+    "errors": [
+      "wrong_axis",
+      "extra",
+      "wrong_value",
+      "correct",
+      "both_wrong",
+      "no_change"
+    ]
+  },
+  "a62f5d39a7b06681": {
+    "group": "g38",
+    "kind": "move",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 0,
+    "gold": 4,
+    "errors": [
+      "no_change",
+      "wrong_value",
+      "extra",
+      "both_wrong",
+      "correct",
+      "wrong_axis"
+    ]
+  },
+  "bc41fcde9a0a269d": {
+    "group": "g38",
+    "kind": "move",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 1,
+    "gold": 4,
+    "errors": [
+      "no_change",
+      "wrong_value",
+      "extra",
+      "both_wrong",
+      "correct",
+      "wrong_axis"
+    ]
+  },
+  "612f478686c08f07": {
+    "group": "g38",
+    "kind": "move",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 0,
+    "gold": 1,
+    "errors": [
+      "no_change",
+      "correct",
+      "both_wrong",
+      "extra",
+      "wrong_value",
+      "wrong_axis"
+    ]
+  },
+  "6fc3c71793258262": {
+    "group": "g38",
+    "kind": "move",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 1,
+    "gold": 1,
+    "errors": [
+      "no_change",
+      "correct",
+      "both_wrong",
+      "extra",
+      "wrong_value",
+      "wrong_axis"
+    ]
+  },
+  "5ed55d3697c6ac67": {
+    "group": "g39",
+    "kind": "replace",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 0,
+    "gold": 4,
+    "errors": [
+      "both_wrong",
+      "wrong_value",
+      "wrong_axis",
+      "extra",
+      "correct",
+      "no_change"
+    ]
+  },
+  "6cb951deb5cb1feb": {
+    "group": "g39",
+    "kind": "replace",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 1,
+    "gold": 4,
+    "errors": [
+      "both_wrong",
+      "wrong_value",
+      "wrong_axis",
+      "extra",
+      "correct",
+      "no_change"
+    ]
+  },
+  "a5682bbd43b92970": {
+    "group": "g39",
+    "kind": "replace",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 0,
+    "gold": 1,
+    "errors": [
+      "extra",
+      "correct",
+      "wrong_axis",
+      "both_wrong",
+      "wrong_value",
+      "no_change"
+    ]
+  },
+  "974506fa5c28014d": {
+    "group": "g39",
+    "kind": "replace",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 1,
+    "gold": 1,
+    "errors": [
+      "extra",
+      "correct",
+      "wrong_axis",
+      "both_wrong",
+      "wrong_value",
+      "no_change"
+    ]
+  },
+  "c92e93d344198d2e": {
+    "group": "g39",
+    "kind": "replace",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 0,
+    "gold": 3,
+    "errors": [
+      "wrong_value",
+      "both_wrong",
+      "no_change",
+      "correct",
+      "extra",
+      "wrong_axis"
+    ]
+  },
+  "8a34f5133a9c19c4": {
+    "group": "g39",
+    "kind": "replace",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 1,
+    "gold": 3,
+    "errors": [
+      "wrong_value",
+      "both_wrong",
+      "no_change",
+      "correct",
+      "extra",
+      "wrong_axis"
+    ]
+  },
+  "813dd76c0479eb24": {
+    "group": "g39",
+    "kind": "replace",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 0,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "extra",
+      "no_change",
+      "wrong_value",
+      "both_wrong",
+      "wrong_axis"
+    ]
+  },
+  "6e0417c82789bad6": {
+    "group": "g39",
+    "kind": "replace",
+    "src": "table",
+    "dst": "chair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 1,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "extra",
+      "no_change",
+      "wrong_value",
+      "both_wrong",
+      "wrong_axis"
+    ]
+  },
+  "2692b3e23d67476a": {
+    "group": "g40",
+    "kind": "move",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 0,
+    "gold": 1,
+    "errors": [
+      "wrong_value",
+      "correct",
+      "extra",
+      "wrong_axis",
+      "both_wrong",
+      "no_change"
+    ]
+  },
+  "5ca3ffad4abe552e": {
+    "group": "g40",
+    "kind": "move",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 1,
+    "gold": 1,
+    "errors": [
+      "wrong_value",
+      "correct",
+      "extra",
+      "wrong_axis",
+      "both_wrong",
+      "no_change"
+    ]
+  },
+  "de581f213044b310": {
+    "group": "g40",
+    "kind": "move",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 0,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "wrong_value",
+      "both_wrong",
+      "wrong_axis",
+      "extra",
+      "no_change"
+    ]
+  },
+  "9a2e1c61797cfa58": {
+    "group": "g40",
+    "kind": "move",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 1,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "wrong_value",
+      "both_wrong",
+      "wrong_axis",
+      "extra",
+      "no_change"
+    ]
+  },
+  "a283bae402450639": {
+    "group": "g40",
+    "kind": "move",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 0,
+    "gold": 2,
+    "errors": [
+      "both_wrong",
+      "extra",
+      "correct",
+      "no_change",
+      "wrong_value",
+      "wrong_axis"
+    ]
+  },
+  "98389f93ab1cb35c": {
+    "group": "g40",
+    "kind": "move",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 1,
+    "gold": 2,
+    "errors": [
+      "both_wrong",
+      "extra",
+      "correct",
+      "no_change",
+      "wrong_value",
+      "wrong_axis"
+    ]
+  },
+  "bada2efaa24f8100": {
+    "group": "g40",
+    "kind": "move",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 0,
+    "gold": 4,
+    "errors": [
+      "extra",
+      "both_wrong",
+      "wrong_value",
+      "no_change",
+      "correct",
+      "wrong_axis"
+    ]
+  },
+  "c00519afd09fbd02": {
+    "group": "g40",
+    "kind": "move",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 1,
+    "gold": 4,
+    "errors": [
+      "extra",
+      "both_wrong",
+      "wrong_value",
+      "no_change",
+      "correct",
+      "wrong_axis"
+    ]
+  },
+  "f9f84eab2579d870": {
+    "group": "g41",
+    "kind": "replace",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 0,
+    "gold": 5,
+    "errors": [
+      "wrong_value",
+      "extra",
+      "wrong_axis",
+      "no_change",
+      "both_wrong",
+      "correct"
+    ]
+  },
+  "79e739bf4920b70b": {
+    "group": "g41",
+    "kind": "replace",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 1,
+    "gold": 5,
+    "errors": [
+      "wrong_value",
+      "extra",
+      "wrong_axis",
+      "no_change",
+      "both_wrong",
+      "correct"
+    ]
+  },
+  "cc146a99be2e2366": {
+    "group": "g41",
+    "kind": "replace",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 0,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "both_wrong",
+      "wrong_axis",
+      "no_change",
+      "extra",
+      "wrong_value"
+    ]
+  },
+  "567bd1ecf232516f": {
+    "group": "g41",
+    "kind": "replace",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 1,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "both_wrong",
+      "wrong_axis",
+      "no_change",
+      "extra",
+      "wrong_value"
+    ]
+  },
+  "5d122e6c57ed86d7": {
+    "group": "g41",
+    "kind": "replace",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 0,
+    "gold": 1,
+    "errors": [
+      "both_wrong",
+      "correct",
+      "no_change",
+      "wrong_axis",
+      "wrong_value",
+      "extra"
+    ]
+  },
+  "c9f41bc3893b9586": {
+    "group": "g41",
+    "kind": "replace",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 1,
+    "gold": 1,
+    "errors": [
+      "both_wrong",
+      "correct",
+      "no_change",
+      "wrong_axis",
+      "wrong_value",
+      "extra"
+    ]
+  },
+  "4873c7c576cdda39": {
+    "group": "g41",
+    "kind": "replace",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 0,
+    "gold": 4,
+    "errors": [
+      "extra",
+      "wrong_value",
+      "no_change",
+      "wrong_axis",
+      "correct",
+      "both_wrong"
+    ]
+  },
+  "5b0beb5a8860f80e": {
+    "group": "g41",
+    "kind": "replace",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 1,
+    "gold": 4,
+    "errors": [
+      "extra",
+      "wrong_value",
+      "no_change",
+      "wrong_axis",
+      "correct",
+      "both_wrong"
+    ]
+  },
+  "f6ded42217b9cab0": {
+    "group": "g42",
+    "kind": "move",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 0,
+    "gold": 5,
+    "errors": [
+      "extra",
+      "both_wrong",
+      "no_change",
+      "wrong_axis",
+      "wrong_value",
+      "correct"
+    ]
+  },
+  "803d089d9ab659aa": {
+    "group": "g42",
+    "kind": "move",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 1,
+    "gold": 5,
+    "errors": [
+      "extra",
+      "both_wrong",
+      "no_change",
+      "wrong_axis",
+      "wrong_value",
+      "correct"
+    ]
+  },
+  "6c43d819171dc11f": {
+    "group": "g42",
+    "kind": "move",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 0,
+    "gold": 4,
+    "errors": [
+      "both_wrong",
+      "extra",
+      "no_change",
+      "wrong_axis",
+      "correct",
+      "wrong_value"
+    ]
+  },
+  "0e390fe77396dda2": {
+    "group": "g42",
+    "kind": "move",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 1,
+    "gold": 4,
+    "errors": [
+      "both_wrong",
+      "extra",
+      "no_change",
+      "wrong_axis",
+      "correct",
+      "wrong_value"
+    ]
+  },
+  "4a90b937ccff0bdc": {
+    "group": "g42",
+    "kind": "move",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 0,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "wrong_value",
+      "wrong_axis",
+      "no_change",
+      "both_wrong",
+      "extra"
+    ]
+  },
+  "379d5ab3735d1ab4": {
+    "group": "g42",
+    "kind": "move",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 1,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "wrong_value",
+      "wrong_axis",
+      "no_change",
+      "both_wrong",
+      "extra"
+    ]
+  },
+  "45e0bac9e69cbd7f": {
+    "group": "g42",
+    "kind": "move",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 0,
+    "gold": 1,
+    "errors": [
+      "wrong_value",
+      "correct",
+      "wrong_axis",
+      "no_change",
+      "extra",
+      "both_wrong"
+    ]
+  },
+  "9af5e7f846eac077": {
+    "group": "g42",
+    "kind": "move",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 1,
+    "gold": 1,
+    "errors": [
+      "wrong_value",
+      "correct",
+      "wrong_axis",
+      "no_change",
+      "extra",
+      "both_wrong"
+    ]
+  },
+  "6df759acd0ab51e1": {
+    "group": "g43",
+    "kind": "replace",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 0,
+    "gold": 5,
+    "errors": [
+      "wrong_value",
+      "no_change",
+      "extra",
+      "wrong_axis",
+      "both_wrong",
+      "correct"
+    ]
+  },
+  "37ae071be3113b1f": {
+    "group": "g43",
+    "kind": "replace",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 1,
+    "gold": 5,
+    "errors": [
+      "wrong_value",
+      "no_change",
+      "extra",
+      "wrong_axis",
+      "both_wrong",
+      "correct"
+    ]
+  },
+  "e7af2b5baaf95182": {
+    "group": "g43",
+    "kind": "replace",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 0,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "no_change",
+      "both_wrong",
+      "wrong_axis",
+      "extra",
+      "wrong_value"
+    ]
+  },
+  "8bd40f9ae8b4e7d3": {
+    "group": "g43",
+    "kind": "replace",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 1,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "no_change",
+      "both_wrong",
+      "wrong_axis",
+      "extra",
+      "wrong_value"
+    ]
+  },
+  "f9acdbbe03bbc9aa": {
+    "group": "g43",
+    "kind": "replace",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 0,
+    "gold": 2,
+    "errors": [
+      "both_wrong",
+      "wrong_axis",
+      "correct",
+      "no_change",
+      "wrong_value",
+      "extra"
+    ]
+  },
+  "7d033391b310fae7": {
+    "group": "g43",
+    "kind": "replace",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 1,
+    "gold": 2,
+    "errors": [
+      "both_wrong",
+      "wrong_axis",
+      "correct",
+      "no_change",
+      "wrong_value",
+      "extra"
+    ]
+  },
+  "4dd2c4c2c3cad468": {
+    "group": "g43",
+    "kind": "replace",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 0,
+    "gold": 4,
+    "errors": [
+      "extra",
+      "wrong_axis",
+      "wrong_value",
+      "no_change",
+      "correct",
+      "both_wrong"
+    ]
+  },
+  "fb787f0b25bf3351": {
+    "group": "g43",
+    "kind": "replace",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 1,
+    "gold": 4,
+    "errors": [
+      "extra",
+      "wrong_axis",
+      "wrong_value",
+      "no_change",
+      "correct",
+      "both_wrong"
+    ]
+  },
+  "02eaf7f3d0570690": {
+    "group": "g44",
+    "kind": "move",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 0,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "no_change",
+      "wrong_axis",
+      "extra",
+      "both_wrong",
+      "wrong_value"
+    ]
+  },
+  "a571f5e0569e0efb": {
+    "group": "g44",
+    "kind": "move",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 1,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "no_change",
+      "wrong_axis",
+      "extra",
+      "both_wrong",
+      "wrong_value"
+    ]
+  },
+  "085bcc2e71a37fff": {
+    "group": "g44",
+    "kind": "move",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 0,
+    "gold": 5,
+    "errors": [
+      "wrong_value",
+      "no_change",
+      "wrong_axis",
+      "both_wrong",
+      "extra",
+      "correct"
+    ]
+  },
+  "7cfaeba2837d1424": {
+    "group": "g44",
+    "kind": "move",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 1,
+    "gold": 5,
+    "errors": [
+      "wrong_value",
+      "no_change",
+      "wrong_axis",
+      "both_wrong",
+      "extra",
+      "correct"
+    ]
+  },
+  "bbf2e87282ff8be5": {
+    "group": "g44",
+    "kind": "move",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 0,
+    "gold": 3,
+    "errors": [
+      "extra",
+      "wrong_axis",
+      "no_change",
+      "correct",
+      "wrong_value",
+      "both_wrong"
+    ]
+  },
+  "9dee7de951d21a47": {
+    "group": "g44",
+    "kind": "move",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 1,
+    "gold": 3,
+    "errors": [
+      "extra",
+      "wrong_axis",
+      "no_change",
+      "correct",
+      "wrong_value",
+      "both_wrong"
+    ]
+  },
+  "ecd7d0517ef4e839": {
+    "group": "g44",
+    "kind": "move",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 0,
+    "gold": 4,
+    "errors": [
+      "both_wrong",
+      "wrong_axis",
+      "no_change",
+      "wrong_value",
+      "correct",
+      "extra"
+    ]
+  },
+  "b4bb811a07002708": {
+    "group": "g44",
+    "kind": "move",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 1,
+    "gold": 4,
+    "errors": [
+      "both_wrong",
+      "wrong_axis",
+      "no_change",
+      "wrong_value",
+      "correct",
+      "extra"
+    ]
+  },
+  "9aca76addf87c3d9": {
+    "group": "g45",
+    "kind": "replace",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 0,
+    "gold": 4,
+    "errors": [
+      "extra",
+      "wrong_value",
+      "wrong_axis",
+      "no_change",
+      "correct",
+      "both_wrong"
+    ]
+  },
+  "27c7965603b575dd": {
+    "group": "g45",
+    "kind": "replace",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 1,
+    "gold": 4,
+    "errors": [
+      "extra",
+      "wrong_value",
+      "wrong_axis",
+      "no_change",
+      "correct",
+      "both_wrong"
+    ]
+  },
+  "4910e1b7660aad2e": {
+    "group": "g45",
+    "kind": "replace",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 0,
+    "gold": 1,
+    "errors": [
+      "both_wrong",
+      "correct",
+      "wrong_axis",
+      "no_change",
+      "wrong_value",
+      "extra"
+    ]
+  },
+  "255d647dda96272d": {
+    "group": "g45",
+    "kind": "replace",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 1,
+    "gold": 1,
+    "errors": [
+      "both_wrong",
+      "correct",
+      "wrong_axis",
+      "no_change",
+      "wrong_value",
+      "extra"
+    ]
+  },
+  "5ffd4e96e98d51d4": {
+    "group": "g45",
+    "kind": "replace",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 0,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "both_wrong",
+      "no_change",
+      "wrong_axis",
+      "extra",
+      "wrong_value"
+    ]
+  },
+  "f7f524d93e7d752b": {
+    "group": "g45",
+    "kind": "replace",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 1,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "both_wrong",
+      "no_change",
+      "wrong_axis",
+      "extra",
+      "wrong_value"
+    ]
+  },
+  "29425eb2554de4ad": {
+    "group": "g45",
+    "kind": "replace",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 0,
+    "gold": 5,
+    "errors": [
+      "wrong_value",
+      "extra",
+      "no_change",
+      "wrong_axis",
+      "both_wrong",
+      "correct"
+    ]
+  },
+  "bcce30a8acd61162": {
+    "group": "g45",
+    "kind": "replace",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 1,
+    "gold": 5,
+    "errors": [
+      "wrong_value",
+      "extra",
+      "no_change",
+      "wrong_axis",
+      "both_wrong",
+      "correct"
+    ]
+  },
+  "d965b7c708a8bda0": {
+    "group": "g46",
+    "kind": "move",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 0,
+    "gold": 2,
+    "errors": [
+      "wrong_value",
+      "no_change",
+      "correct",
+      "wrong_axis",
+      "extra",
+      "both_wrong"
+    ]
+  },
+  "247e5a4ae1c7e526": {
+    "group": "g46",
+    "kind": "move",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 1,
+    "gold": 2,
+    "errors": [
+      "wrong_value",
+      "no_change",
+      "correct",
+      "wrong_axis",
+      "extra",
+      "both_wrong"
+    ]
+  },
+  "2a30d09eb73d5244": {
+    "group": "g46",
+    "kind": "move",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 0,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "no_change",
+      "wrong_value",
+      "wrong_axis",
+      "both_wrong",
+      "extra"
+    ]
+  },
+  "5863c807699f262f": {
+    "group": "g46",
+    "kind": "move",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 1,
+    "gold": 0,
+    "errors": [
+      "correct",
+      "no_change",
+      "wrong_value",
+      "wrong_axis",
+      "both_wrong",
+      "extra"
+    ]
+  },
+  "4a076e6cd4cf6a80": {
+    "group": "g46",
+    "kind": "move",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 0,
+    "gold": 4,
+    "errors": [
+      "both_wrong",
+      "wrong_axis",
+      "extra",
+      "no_change",
+      "correct",
+      "wrong_value"
+    ]
+  },
+  "f998e845bf686904": {
+    "group": "g46",
+    "kind": "move",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 1,
+    "gold": 4,
+    "errors": [
+      "both_wrong",
+      "wrong_axis",
+      "extra",
+      "no_change",
+      "correct",
+      "wrong_value"
+    ]
+  },
+  "6a89b94b6d90ebd1": {
+    "group": "g46",
+    "kind": "move",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 0,
+    "gold": 5,
+    "errors": [
+      "extra",
+      "wrong_axis",
+      "both_wrong",
+      "no_change",
+      "wrong_value",
+      "correct"
+    ]
+  },
+  "1628bfe4c0febc6e": {
+    "group": "g46",
+    "kind": "move",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 1,
+    "gold": 5,
+    "errors": [
+      "extra",
+      "wrong_axis",
+      "both_wrong",
+      "no_change",
+      "wrong_value",
+      "correct"
+    ]
+  },
+  "00a246249f63a925": {
+    "group": "g47",
+    "kind": "replace",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 0,
+    "gold": 2,
+    "errors": [
+      "no_change",
+      "wrong_axis",
+      "correct",
+      "both_wrong",
+      "extra",
+      "wrong_value"
+    ]
+  },
+  "3e44bdc0c3e465cf": {
+    "group": "g47",
+    "kind": "replace",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 0,
+    "order": 1,
+    "gold": 2,
+    "errors": [
+      "no_change",
+      "wrong_axis",
+      "correct",
+      "both_wrong",
+      "extra",
+      "wrong_value"
+    ]
+  },
+  "14a8ae87810e5298": {
+    "group": "g47",
+    "kind": "replace",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 0,
+    "gold": 5,
+    "errors": [
+      "no_change",
+      "wrong_axis",
+      "wrong_value",
+      "extra",
+      "both_wrong",
+      "correct"
+    ]
+  },
+  "50806cd447a62e48": {
+    "group": "g47",
+    "kind": "replace",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 0,
+    "editbit": 1,
+    "order": 1,
+    "gold": 5,
+    "errors": [
+      "no_change",
+      "wrong_axis",
+      "wrong_value",
+      "extra",
+      "both_wrong",
+      "correct"
+    ]
+  },
+  "357894f529215f87": {
+    "group": "g47",
+    "kind": "replace",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 0,
+    "gold": 4,
+    "errors": [
+      "wrong_axis",
+      "no_change",
+      "extra",
+      "wrong_value",
+      "correct",
+      "both_wrong"
+    ]
+  },
+  "d1159ea46053fb19": {
+    "group": "g47",
+    "kind": "replace",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 0,
+    "order": 1,
+    "gold": 4,
+    "errors": [
+      "wrong_axis",
+      "no_change",
+      "extra",
+      "wrong_value",
+      "correct",
+      "both_wrong"
+    ]
+  },
+  "0e44567a728236a0": {
+    "group": "g47",
+    "kind": "replace",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 0,
+    "gold": 3,
+    "errors": [
+      "wrong_axis",
+      "no_change",
+      "both_wrong",
+      "correct",
+      "wrong_value",
+      "extra"
+    ]
+  },
+  "e7a7a4cfcac16db4": {
+    "group": "g47",
+    "kind": "replace",
+    "src": "table",
+    "dst": "armchair",
+    "refbit": 1,
+    "editbit": 1,
+    "order": 1,
+    "gold": 3,
+    "errors": [
+      "wrong_axis",
+      "no_change",
+      "both_wrong",
+      "correct",
+      "wrong_value",
+      "extra"
+    ]
+  }
+}

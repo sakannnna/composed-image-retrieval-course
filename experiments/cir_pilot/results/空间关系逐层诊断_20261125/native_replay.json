@@ -1,0 +1,166 @@
+{
+  "upstream": {
+    "horizontal": {
+      "explicit": {
+        "max_absolute_gap_error": 0.0,
+        "identical_decisions": 206,
+        "metrics": {
+          "correct": 103,
+          "both": 0,
+          "pairs": 103,
+          "right_direction": 50,
+          "right_but_not_both": 50,
+          "mean_shift": 1.6529068696791362e-05,
+          "median_abs_common": 0.006965954347675562,
+          "median_abs_shift": 0.0003331286282336945
+        }
+      },
+      "preserve": {
+        "max_absolute_gap_error": 0.0,
+        "identical_decisions": 206,
+        "metrics": {
+          "correct": 102,
+          "both": 0,
+          "pairs": 103,
+          "right_direction": 56,
+          "right_but_not_both": 56,
+          "mean_shift": 5.998314952912669e-05,
+          "median_abs_common": 0.0053534852024628475,
+          "median_abs_shift": 0.00015604803960220888
+        }
+      }
+    },
+    "support": {
+      "explicit": {
+        "max_absolute_gap_error": 0.0,
+        "identical_decisions": 206,
+        "metrics": {
+          "correct": 112,
+          "both": 11,
+          "pairs": 103,
+          "right_direction": 76,
+          "right_but_not_both": 65,
+          "mean_shift": 0.0018673802464298753,
+          "median_abs_common": 0.011379545334299438,
+          "median_abs_shift": 0.0021906269938679526
+        }
+      },
+      "preserve": {
+        "max_absolute_gap_error": 0.0,
+        "identical_decisions": 206,
+        "metrics": {
+          "correct": 105,
+          "both": 2,
+          "pairs": 103,
+          "right_direction": 89,
+          "right_but_not_both": 87,
+          "mean_shift": 0.0010393539849056514,
+          "median_abs_common": 0.010754299427794003,
+          "median_abs_shift": 0.0008659872284192986
+        }
+      }
+    }
+  },
+  "physical": {
+    "R01-top": {
+      "candidates": [
+        "37113250293068ddd9a86600ae0d7c9d.png",
+        "87a928d94f4fc4bc272649300de3aa69.png",
+        "de612d05db005b64da53dc0404fb5b2e.png"
+      ],
+      "true_index": 0,
+      "addition_index": 2,
+      "demo_crop": {
+        "scores": [
+          0.3752886652946472,
+          0.3516595959663391,
+          0.3699701726436615
+        ],
+        "winner": 0
+      },
+      "square_pad": {
+        "scores": [
+          0.33212557435035706,
+          0.3327736258506775,
+          0.34861379861831665
+        ],
+        "winner": 2
+      }
+    },
+    "R01-bottom": {
+      "candidates": [
+        "37113250293068ddd9a86600ae0d7c9d.png",
+        "87a928d94f4fc4bc272649300de3aa69.png",
+        "de612d05db005b64da53dc0404fb5b2e.png"
+      ],
+      "true_index": 1,
+      "addition_index": 2,
+      "demo_crop": {
+        "scores": [
+          0.37645208835601807,
+          0.35522735118865967,
+          0.3731517791748047
+        ],
+        "winner": 0
+      },
+      "square_pad": {
+        "scores": [
+          0.331429123878479,
+          0.3313053846359253,
+          0.34999191761016846
+        ],
+        "winner": 2
+      }
+    },
+    "R02-left": {
+      "candidates": [
+        "0f20960a208197ef6bd0d0094c3366fd.png",
+        "a86fb8cd101d35b37504333f93f7dfa2.png",
+        "dab1fc09ec080b3ec2482fb43eb59fb3.png"
+      ],
+      "true_index": 2,
+      "addition_index": 0,
+      "demo_crop": {
+        "scores": [
+          0.3607322573661804,
+          0.3450469374656677,
+          0.37218958139419556
+        ],
+        "winner": 2
+      },
+      "square_pad": {
+        "scores": [
+          0.3475393056869507,
+          0.3408339023590088,
+          0.35333961248397827
+        ],
+        "winner": 2
+      }
+    },
+    "R02-right": {
+      "candidates": [
+        "0f20960a208197ef6bd0d0094c3366fd.png",
+        "a86fb8cd101d35b37504333f93f7dfa2.png",
+        "dab1fc09ec080b3ec2482fb43eb59fb3.png"
+      ],
+      "true_index": 1,
+      "addition_index": 0,
+      "demo_crop": {
+        "scores": [
+          0.365248441696167,
+          0.34825628995895386,
+          0.37397605180740356
+        ],
+        "winner": 2
+      },
+      "square_pad": {
+        "scores": [
+          0.3509855270385742,
+          0.34498292207717896,
+          0.35492533445358276
+        ],
+        "winner": 2
+      }
+    }
+  }
+}

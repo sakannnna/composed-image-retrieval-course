@@ -1,0 +1,6 @@
+{
+  "parent_sha256": "e07514ffab00c725669f1ab4a60d79861f2b75578b4974a576d6cecbaa170e84",
+  "status": "Secondary exploratory control specified after observing the new FISD and development primary counts. MA holdout in earlier work had already been studied.",
+  "model": "One scalar t in [0,1]. Score = pixel + t*(noun-plus-outside minus pixel). Optimize ten-candidate cross-entropy on parsed development queries whose annotated target is in the pool; no penalty or rounding.",
+  "splits": "Existing five family folds. For each fold both original global/local weights and t see training families only. Fit t once on all eligible development queries with original full-development weights for both MA holdout and FISD. Report regardless of sign."
+}

@@ -1,0 +1,511 @@
+{
+  "broad_replication": {
+    "n": 144,
+    "single": 96,
+    "double": 48,
+    "groups": 12,
+    "route_counts": {
+      "single": 112,
+      "multi": 32
+    },
+    "single_taken_on_single": 94,
+    "official_taken_on_double": 30,
+    "models": {
+      "clip4cir": {
+        "official": {
+          "correct": 73,
+          "single_correct": 54,
+          "overedit": 16,
+          "wrong_axis": 26,
+          "omissions": 29,
+          "ties": 0
+        },
+        "sum": {
+          "correct": 68,
+          "single_correct": 60,
+          "overedit": 7,
+          "wrong_axis": 29,
+          "omissions": 40,
+          "ties": 0
+        },
+        "routed": {
+          "correct": 77,
+          "single_correct": 60,
+          "overedit": 7,
+          "wrong_axis": 29,
+          "omissions": 31,
+          "ties": 0
+        },
+        "known_count": {
+          "correct": 79,
+          "single_correct": 60,
+          "overedit": 7,
+          "wrong_axis": 29,
+          "omissions": 29,
+          "ties": 0
+        },
+        "vs_official": {
+          "gained": 8,
+          "lost": 4,
+          "difference_percentage_points": 2.7777777777777777,
+          "paired_cluster_bootstrap_95_percentile_interval": [
+            -2.083333333333333,
+            8.333333333333332
+          ],
+          "clusters": 12,
+          "replicates": 10000,
+          "warning": "Few independent annotation components; interval unstable"
+        },
+        "vs_sum": {
+          "gained": 9,
+          "lost": 0,
+          "difference_percentage_points": 6.25,
+          "paired_cluster_bootstrap_95_percentile_interval": [
+            2.7777777777777777,
+            10.416666666666668
+          ],
+          "clusters": 12,
+          "replicates": 10000,
+          "warning": "Few independent annotation components; interval unstable"
+        }
+      },
+      "magiclens": {
+        "official": {
+          "correct": 87,
+          "single_correct": 56,
+          "overedit": 27,
+          "wrong_axis": 13,
+          "omissions": 17,
+          "ties": 0
+        },
+        "sum": {
+          "correct": 91,
+          "single_correct": 73,
+          "overedit": 10,
+          "wrong_axis": 13,
+          "omissions": 30,
+          "ties": 0
+        },
+        "routed": {
+          "correct": 97,
+          "single_correct": 73,
+          "overedit": 10,
+          "wrong_axis": 13,
+          "omissions": 24,
+          "ties": 0
+        },
+        "known_count": {
+          "correct": 104,
+          "single_correct": 73,
+          "overedit": 10,
+          "wrong_axis": 13,
+          "omissions": 17,
+          "ties": 0
+        },
+        "vs_official": {
+          "gained": 18,
+          "lost": 8,
+          "difference_percentage_points": 6.944444444444445,
+          "paired_cluster_bootstrap_95_percentile_interval": [
+            1.3888888888888888,
+            13.194444444444445
+          ],
+          "clusters": 12,
+          "replicates": 10000,
+          "warning": "Few independent annotation components; interval unstable"
+        },
+        "vs_sum": {
+          "gained": 7,
+          "lost": 1,
+          "difference_percentage_points": 4.166666666666666,
+          "paired_cluster_bootstrap_95_percentile_interval": [
+            2.083333333333333,
+            6.25
+          ],
+          "clusters": 12,
+          "replicates": 10000,
+          "warning": "Few independent annotation components; interval unstable"
+        }
+      }
+    },
+    "official_overlap": {
+      "both": 52,
+      "clip_only": 21,
+      "magic_only": 35,
+      "neither": 36
+    }
+  },
+  "broad_fresh": {
+    "n": 144,
+    "single": 96,
+    "double": 48,
+    "groups": 12,
+    "route_counts": {
+      "single": 121,
+      "multi": 23
+    },
+    "single_taken_on_single": 96,
+    "official_taken_on_double": 23,
+    "models": {
+      "clip4cir": {
+        "official": {
+          "correct": 84,
+          "single_correct": 63,
+          "overedit": 16,
+          "wrong_axis": 17,
+          "omissions": 27,
+          "ties": 0
+        },
+        "sum": {
+          "correct": 81,
+          "single_correct": 67,
+          "overedit": 12,
+          "wrong_axis": 17,
+          "omissions": 34,
+          "ties": 0
+        },
+        "routed": {
+          "correct": 82,
+          "single_correct": 67,
+          "overedit": 12,
+          "wrong_axis": 17,
+          "omissions": 33,
+          "ties": 0
+        },
+        "known_count": {
+          "correct": 88,
+          "single_correct": 67,
+          "overedit": 12,
+          "wrong_axis": 17,
+          "omissions": 27,
+          "ties": 0
+        },
+        "vs_official": {
+          "gained": 6,
+          "lost": 8,
+          "difference_percentage_points": -1.3888888888888888,
+          "paired_cluster_bootstrap_95_percentile_interval": [
+            -5.555555555555555,
+            2.7777777777777777
+          ],
+          "clusters": 12,
+          "replicates": 10000,
+          "warning": "Few independent annotation components; interval unstable"
+        },
+        "vs_sum": {
+          "gained": 2,
+          "lost": 1,
+          "difference_percentage_points": 0.6944444444444444,
+          "paired_cluster_bootstrap_95_percentile_interval": [
+            -1.3888888888888888,
+            2.7777777777777777
+          ],
+          "clusters": 12,
+          "replicates": 10000,
+          "warning": "Few independent annotation components; interval unstable"
+        }
+      },
+      "magiclens": {
+        "official": {
+          "correct": 84,
+          "single_correct": 53,
+          "overedit": 31,
+          "wrong_axis": 12,
+          "omissions": 17,
+          "ties": 0
+        },
+        "sum": {
+          "correct": 95,
+          "single_correct": 76,
+          "overedit": 9,
+          "wrong_axis": 11,
+          "omissions": 29,
+          "ties": 0
+        },
+        "routed": {
+          "correct": 96,
+          "single_correct": 76,
+          "overedit": 9,
+          "wrong_axis": 11,
+          "omissions": 28,
+          "ties": 0
+        },
+        "known_count": {
+          "correct": 107,
+          "single_correct": 76,
+          "overedit": 9,
+          "wrong_axis": 11,
+          "omissions": 17,
+          "ties": 0
+        },
+        "vs_official": {
+          "gained": 25,
+          "lost": 13,
+          "difference_percentage_points": 8.333333333333332,
+          "paired_cluster_bootstrap_95_percentile_interval": [
+            0.0,
+            15.972222222222221
+          ],
+          "clusters": 12,
+          "replicates": 10000,
+          "warning": "Few independent annotation components; interval unstable"
+        },
+        "vs_sum": {
+          "gained": 2,
+          "lost": 1,
+          "difference_percentage_points": 0.6944444444444444,
+          "paired_cluster_bootstrap_95_percentile_interval": [
+            0.0,
+            2.083333333333333
+          ],
+          "clusters": 12,
+          "replicates": 10000,
+          "warning": "Few independent annotation components; interval unstable"
+        }
+      }
+    },
+    "official_overlap": {
+      "both": 52,
+      "clip_only": 32,
+      "magic_only": 32,
+      "neither": 28
+    }
+  },
+  "whatsup": {
+    "n": 1200,
+    "single": 800,
+    "double": 400,
+    "groups": 50,
+    "route_counts": {
+      "multi": 478,
+      "single": 707,
+      "unclear": 15
+    },
+    "single_taken_on_single": 596,
+    "official_taken_on_double": 289,
+    "models": {
+      "clip4cir": {
+        "official": {
+          "correct": 520,
+          "single_correct": 402,
+          "overedit": 167,
+          "wrong_axis": 231,
+          "omissions": 282,
+          "ties": 0
+        },
+        "sum": {
+          "correct": 499,
+          "single_correct": 399,
+          "overedit": 145,
+          "wrong_axis": 256,
+          "omissions": 300,
+          "ties": 0
+        },
+        "routed": {
+          "correct": 517,
+          "single_correct": 406,
+          "overedit": 148,
+          "wrong_axis": 246,
+          "omissions": 289,
+          "ties": 0
+        },
+        "known_count": {
+          "correct": 517,
+          "single_correct": 399,
+          "overedit": 145,
+          "wrong_axis": 256,
+          "omissions": 282,
+          "ties": 0
+        },
+        "vs_official": {
+          "gained": 24,
+          "lost": 27,
+          "difference_percentage_points": -0.25,
+          "paired_cluster_bootstrap_95_percentile_interval": [
+            -1.5,
+            0.9166666666666666
+          ],
+          "clusters": 50,
+          "replicates": 10000,
+          "warning": null
+        },
+        "vs_sum": {
+          "gained": 26,
+          "lost": 8,
+          "difference_percentage_points": 1.5,
+          "paired_cluster_bootstrap_95_percentile_interval": [
+            0.5,
+            2.5
+          ],
+          "clusters": 50,
+          "replicates": 10000,
+          "warning": null
+        }
+      },
+      "magiclens": {
+        "official": {
+          "correct": 661,
+          "single_correct": 473,
+          "overedit": 220,
+          "wrong_axis": 107,
+          "omissions": 212,
+          "ties": 0
+        },
+        "sum": {
+          "correct": 649,
+          "single_correct": 488,
+          "overedit": 172,
+          "wrong_axis": 140,
+          "omissions": 239,
+          "ties": 0
+        },
+        "routed": {
+          "correct": 674,
+          "single_correct": 491,
+          "overedit": 180,
+          "wrong_axis": 129,
+          "omissions": 217,
+          "ties": 0
+        },
+        "known_count": {
+          "correct": 676,
+          "single_correct": 488,
+          "overedit": 172,
+          "wrong_axis": 140,
+          "omissions": 212,
+          "ties": 0
+        },
+        "vs_official": {
+          "gained": 62,
+          "lost": 49,
+          "difference_percentage_points": 1.0833333333333335,
+          "paired_cluster_bootstrap_95_percentile_interval": [
+            -0.33333333333333337,
+            2.5
+          ],
+          "clusters": 50,
+          "replicates": 10000,
+          "warning": null
+        },
+        "vs_sum": {
+          "gained": 49,
+          "lost": 24,
+          "difference_percentage_points": 2.083333333333333,
+          "paired_cluster_bootstrap_95_percentile_interval": [
+            0.8333333333333334,
+            3.3333333333333335
+          ],
+          "clusters": 50,
+          "replicates": 10000,
+          "warning": null
+        }
+      }
+    },
+    "official_overlap": {
+      "both": 389,
+      "clip_only": 131,
+      "magic_only": 272,
+      "neither": 408
+    }
+  },
+  "shirt": {
+    "n": 2038,
+    "gallery": 6346,
+    "route_counts": {
+      "single": 812,
+      "multi": 1214,
+      "unclear": 12
+    },
+    "groups": 1072,
+    "models": {
+      "clip4cir": {
+        "official": {
+          "top1": 395,
+          "top10": 921,
+          "top50": 1337
+        },
+        "sum": {
+          "top1": 377,
+          "top10": 899,
+          "top50": 1315
+        },
+        "routed": {
+          "top1": 387,
+          "top10": 918,
+          "top50": 1332
+        },
+        "vs_official": {
+          "gained": 30,
+          "lost": 33,
+          "difference_percentage_points": -0.14720314033366044,
+          "paired_cluster_bootstrap_95_percentile_interval": [
+            -0.9043312708234174,
+            0.610617105116906
+          ],
+          "clusters": 1072,
+          "replicates": 10000,
+          "warning": null
+        },
+        "vs_sum": {
+          "gained": 49,
+          "lost": 30,
+          "difference_percentage_points": 0.9322865554465163,
+          "paired_cluster_bootstrap_95_percentile_interval": [
+            0.0,
+            1.8490997928494368
+          ],
+          "clusters": 1072,
+          "replicates": 10000,
+          "warning": null
+        }
+      },
+      "magiclens": {
+        "official": {
+          "top1": 232,
+          "top10": 670,
+          "top50": 1082
+        },
+        "sum": {
+          "top1": 200,
+          "top10": 602,
+          "top50": 960
+        },
+        "routed": {
+          "top1": 221,
+          "top10": 657,
+          "top50": 1033
+        },
+        "vs_official": {
+          "gained": 53,
+          "lost": 66,
+          "difference_percentage_points": -0.6378802747791953,
+          "paired_cluster_bootstrap_95_percentile_interval": [
+            -1.667504515721642,
+            0.400806625782894
+          ],
+          "clusters": 1072,
+          "replicates": 10000,
+          "warning": null
+        },
+        "vs_sum": {
+          "gained": 115,
+          "lost": 60,
+          "difference_percentage_points": 2.6987242394504416,
+          "paired_cluster_bootstrap_95_percentile_interval": [
+            1.4507253626813406,
+            4.017264695585316
+          ],
+          "clusters": 1072,
+          "replicates": 10000,
+          "warning": null
+        }
+      }
+    },
+    "official_overlap": {
+      "both": 544,
+      "clip_only": 377,
+      "magic_only": 126,
+      "neither": 991
+    }
+  }
+}

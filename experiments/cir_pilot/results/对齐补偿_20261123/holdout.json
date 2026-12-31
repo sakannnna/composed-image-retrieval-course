@@ -1,0 +1,8801 @@
+{
+  "n": 413,
+  "unique_image_pairs": 2017,
+  "wall_seconds": 612.194682699992,
+  "levels": {
+    "0": {
+      "r1": [
+        237,
+        237
+      ],
+      "r5": [
+        350,
+        350
+      ],
+      "gains": 0,
+      "losses": 0,
+      "query_coverage": 0,
+      "interval": {
+        "difference_percentage_points": 0.0,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          0.0,
+          0.0
+        ],
+        "clusters": 74,
+        "replicates": 10000,
+        "warning": null
+      },
+      "candidate_occurrences": {
+        "observations": 4130,
+        "zero_phase": 1617,
+        "weak_phase": 1955,
+        "large_shift": 405,
+        "residual_guard": 153
+      },
+      "unique_candidate_pairs": {
+        "observations": 2017,
+        "zero_phase": 568,
+        "weak_phase": 1133,
+        "large_shift": 235,
+        "residual_guard": 81
+      }
+    },
+    "2": {
+      "r1": [
+        191,
+        236
+      ],
+      "r5": [
+        347,
+        351
+      ],
+      "gains": 55,
+      "losses": 10,
+      "query_coverage": 323,
+      "interval": {
+        "difference_percentage_points": 10.895883777239709,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          6.812523559850588,
+          15.085158150851582
+        ],
+        "clusters": 74,
+        "replicates": 10000,
+        "warning": null
+      },
+      "candidate_occurrences": {
+        "observations": 4130,
+        "accepted": 1350,
+        "accepted_exact": 1350,
+        "accepted_within_one_px": 1350,
+        "residual_guard": 295,
+        "weak_phase": 2041,
+        "large_shift": 444
+      },
+      "unique_candidate_pairs": {
+        "observations": 2017,
+        "accepted": 450,
+        "accepted_exact": 450,
+        "accepted_within_one_px": 450,
+        "residual_guard": 139,
+        "weak_phase": 1181,
+        "large_shift": 247
+      }
+    },
+    "5": {
+      "r1": [
+        174,
+        234
+      ],
+      "r5": [
+        343,
+        350
+      ],
+      "gains": 70,
+      "losses": 10,
+      "query_coverage": 322,
+      "interval": {
+        "difference_percentage_points": 14.527845036319611,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          10.473815461346634,
+          18.7192118226601
+        ],
+        "clusters": 74,
+        "replicates": 10000,
+        "warning": null
+      },
+      "candidate_occurrences": {
+        "observations": 4130,
+        "accepted": 1320,
+        "accepted_exact": 1320,
+        "accepted_within_one_px": 1320,
+        "residual_guard": 300,
+        "weak_phase": 2013,
+        "large_shift": 497
+      },
+      "unique_candidate_pairs": {
+        "observations": 2017,
+        "accepted": 438,
+        "accepted_exact": 438,
+        "accepted_within_one_px": 438,
+        "residual_guard": 137,
+        "weak_phase": 1175,
+        "large_shift": 267
+      }
+    }
+  },
+  "rows": [
+    {
+      "qid": 0,
+      "family": "215155186_5c4ce4fbfc_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 1
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 1
+        }
+      }
+    },
+    {
+      "qid": 2,
+      "family": "8320708182_e2e5586a90_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 4,
+      "family": "4754217517_c6822bdf5d_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 9,
+      "family": "3120458646_0585b01f3d_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 7
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 7
+        }
+      }
+    },
+    {
+      "qid": 11,
+      "family": "7139960799_a70a84d7df_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 14,
+      "family": "2471138966_0611b8f078_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 2
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 2
+        }
+      }
+    },
+    {
+      "qid": 15,
+      "family": "19139336490_031961167b_o",
+      "ranks": {
+        "0": {
+          "untreated": 65,
+          "corrected": 65,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 65,
+          "corrected": 65,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 65,
+          "corrected": 65,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 17,
+      "family": "18582844199_b8e18ce0df_o",
+      "ranks": {
+        "0": {
+          "untreated": 3,
+          "corrected": 3,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 3,
+          "corrected": 3,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 3,
+          "corrected": 3,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 18,
+      "family": "747195586_45a6663fba_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 29,
+      "family": "20007288014_fc2f975bfa_o",
+      "ranks": {
+        "0": {
+          "untreated": 20,
+          "corrected": 20,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 20,
+          "corrected": 20,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 20,
+          "corrected": 20,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 37,
+      "family": "5041421238_2f6222a7c5_o",
+      "ranks": {
+        "0": {
+          "untreated": 4,
+          "corrected": 4,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 4,
+          "corrected": 3,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 5,
+          "corrected": 3,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 39,
+      "family": "2199050997_70181841df_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 41,
+      "family": "15899542340_c148f6651d_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 42,
+      "family": "154893862_73a44c7c0e_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 3,
+          "corrected": 1,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 47,
+      "family": "303152843_1f9ea8f87e_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 3,
+          "corrected": 2,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 52,
+      "family": "19139336490_031961167b_o",
+      "ranks": {
+        "0": {
+          "untreated": 37,
+          "corrected": 37,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 37,
+          "corrected": 37,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 37,
+          "corrected": 37,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 64,
+      "family": "20007288014_fc2f975bfa_o",
+      "ranks": {
+        "0": {
+          "untreated": 53,
+          "corrected": 53,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 53,
+          "corrected": 53,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 53,
+          "corrected": 53,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 74,
+      "family": "2462285958_f2e4222296_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 2,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 2,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 79,
+      "family": "3241320709_82c37830ea_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 87,
+      "family": "14738708728_00f1ccf1c3_o",
+      "ranks": {
+        "0": {
+          "untreated": 19,
+          "corrected": 19,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 19,
+          "corrected": 19,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 19,
+          "corrected": 19,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 89,
+      "family": "5278697924_7565672823_o",
+      "ranks": {
+        "0": {
+          "untreated": 4,
+          "corrected": 4,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 6,
+          "corrected": 4,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 6,
+          "corrected": 5,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 98,
+      "family": "3241320709_82c37830ea_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 100,
+      "family": "15796819179_18daa4aa5a_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 102,
+      "family": "3231048955_c5c15cfc74_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 110,
+      "family": "4171168627_2f42818736_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 111,
+      "family": "6433689_90a600eeae_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 117,
+      "family": "5589209883_d4e85eb8c2_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 118,
+      "family": "16201335060_473511d8bd_o",
+      "ranks": {
+        "0": {
+          "untreated": 5,
+          "corrected": 5,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 6,
+          "corrected": 5,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 6,
+          "corrected": 6,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 119,
+      "family": "9643319089_17ecf98d65_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 125,
+      "family": "880066738_75f182b276_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 3,
+          "corrected": 1,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 3,
+          "corrected": 1,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 129,
+      "family": "301456293_ffc99ac489_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 1
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 1
+        }
+      }
+    },
+    {
+      "qid": 133,
+      "family": "9643319089_17ecf98d65_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 1
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 1
+        }
+      }
+    },
+    {
+      "qid": 136,
+      "family": "3241595365_ef1bc1ace9_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 137,
+      "family": "215155186_5c4ce4fbfc_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 2
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 2
+        }
+      }
+    },
+    {
+      "qid": 141,
+      "family": "5017871533_d0730e19f2_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 147,
+      "family": "18582844199_b8e18ce0df_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 161,
+      "family": "880066738_75f182b276_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 163,
+      "family": "3953466378_3706c60ab0_o",
+      "ranks": {
+        "0": {
+          "untreated": 52,
+          "corrected": 52,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 52,
+          "corrected": 52,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 52,
+          "corrected": 52,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 165,
+      "family": "4233793154_e6301601ba_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 166,
+      "family": "3957332524_b6c5460f5b_o",
+      "ranks": {
+        "0": {
+          "untreated": 18,
+          "corrected": 18,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 18,
+          "corrected": 18,
+          "applications": 2
+        },
+        "5": {
+          "untreated": 18,
+          "corrected": 18,
+          "applications": 2
+        }
+      }
+    },
+    {
+      "qid": 168,
+      "family": "215155186_5c4ce4fbfc_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 2
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 2
+        }
+      }
+    },
+    {
+      "qid": 179,
+      "family": "8320708182_e2e5586a90_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 182,
+      "family": "5604175375_1745e96f25_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 3,
+          "corrected": 1,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 186,
+      "family": "3957332524_b6c5460f5b_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 2
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 2
+        }
+      }
+    },
+    {
+      "qid": 191,
+      "family": "3634015608_bf2e276710_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 197,
+      "family": "16201335060_473511d8bd_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 200,
+      "family": "301456293_ffc99ac489_o",
+      "ranks": {
+        "0": {
+          "untreated": 4,
+          "corrected": 4,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 4,
+          "corrected": 2,
+          "applications": 1
+        },
+        "5": {
+          "untreated": 4,
+          "corrected": 2,
+          "applications": 1
+        }
+      }
+    },
+    {
+      "qid": 205,
+      "family": "4011544282_fd643cf07f_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 2
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 2
+        }
+      }
+    },
+    {
+      "qid": 230,
+      "family": "19139336490_031961167b_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 239,
+      "family": "1435886653_b9e31561db_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 2
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 1
+        }
+      }
+    },
+    {
+      "qid": 240,
+      "family": "6433689_90a600eeae_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 241,
+      "family": "15775095916_0e7830e3f0_o",
+      "ranks": {
+        "0": {
+          "untreated": 13,
+          "corrected": 13,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 13,
+          "corrected": 13,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 13,
+          "corrected": 13,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 246,
+      "family": "6433689_90a600eeae_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 253,
+      "family": "747195586_45a6663fba_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 3,
+          "corrected": 2,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 3,
+          "corrected": 2,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 264,
+      "family": "4171168627_2f42818736_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 266,
+      "family": "8603866360_981c48201b_o",
+      "ranks": {
+        "0": {
+          "untreated": 5,
+          "corrected": 5,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 5,
+          "corrected": 5,
+          "applications": 1
+        },
+        "5": {
+          "untreated": 5,
+          "corrected": 5,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 277,
+      "family": "4625020712_93d93dcab6_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 284,
+      "family": "15202858944_9d55d0e453_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 285,
+      "family": "5278697924_7565672823_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 287,
+      "family": "5278697924_7565672823_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 288,
+      "family": "4257593897_398c8205f3_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 8,
+          "corrected": 1,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 9,
+          "corrected": 1,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 289,
+      "family": "4011544282_fd643cf07f_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 293,
+      "family": "303152843_1f9ea8f87e_o",
+      "ranks": {
+        "0": {
+          "untreated": 3,
+          "corrected": 3,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 3,
+          "corrected": 3,
+          "applications": 7
+        },
+        "5": {
+          "untreated": 4,
+          "corrected": 3,
+          "applications": 7
+        }
+      }
+    },
+    {
+      "qid": 304,
+      "family": "8574607718_4950f0d0d4_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 2,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 3,
+          "corrected": 1,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 305,
+      "family": "154893862_73a44c7c0e_o",
+      "ranks": {
+        "0": {
+          "untreated": 24,
+          "corrected": 24,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 24,
+          "corrected": 24,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 24,
+          "corrected": 24,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 308,
+      "family": "16201335060_473511d8bd_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 7
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 7
+        }
+      }
+    },
+    {
+      "qid": 324,
+      "family": "8603866360_981c48201b_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 3,
+          "corrected": 1,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 3,
+          "corrected": 1,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 327,
+      "family": "20007288014_fc2f975bfa_o",
+      "ranks": {
+        "0": {
+          "untreated": 17,
+          "corrected": 17,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 17,
+          "corrected": 17,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 17,
+          "corrected": 17,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 328,
+      "family": "6386028829_1aa651598e_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 331,
+      "family": "1435886653_b9e31561db_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 333,
+      "family": "4233793154_e6301601ba_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 2
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 2
+        }
+      }
+    },
+    {
+      "qid": 334,
+      "family": "7139960799_a70a84d7df_o",
+      "ranks": {
+        "0": {
+          "untreated": 58,
+          "corrected": 58,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 58,
+          "corrected": 58,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 58,
+          "corrected": 58,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 335,
+      "family": "21382763650_5f545bf75a_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 336,
+      "family": "11285673_cb5e242171_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 340,
+      "family": "1435886653_b9e31561db_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 2
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 1
+        }
+      }
+    },
+    {
+      "qid": 341,
+      "family": "15775095916_0e7830e3f0_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 3,
+          "corrected": 2,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 3,
+          "corrected": 2,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 342,
+      "family": "301456293_ffc99ac489_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 2
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 2
+        }
+      }
+    },
+    {
+      "qid": 351,
+      "family": "15775095916_0e7830e3f0_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 352,
+      "family": "2911211501_8491a7c217_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 3,
+          "corrected": 1,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 353,
+      "family": "8603866360_981c48201b_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 356,
+      "family": "3635119875_a4a248a797_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 3,
+          "corrected": 2,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 3,
+          "corrected": 2,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 359,
+      "family": "15796819179_18daa4aa5a_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 361,
+      "family": "4754217517_c6822bdf5d_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 4,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 4,
+          "corrected": 1,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 372,
+      "family": "47761992_5cb5707d02_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 3,
+          "corrected": 2,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 3,
+          "corrected": 2,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 373,
+      "family": "4625020712_93d93dcab6_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 3,
+          "corrected": 1,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 374,
+      "family": "3635119875_a4a248a797_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 378,
+      "family": "185002970_9b8ee37891_o",
+      "ranks": {
+        "0": {
+          "untreated": 3,
+          "corrected": 3,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 3,
+          "corrected": 3,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 3,
+          "corrected": 3,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 383,
+      "family": "303152843_1f9ea8f87e_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 385,
+      "family": "6244642668_4eaab69b4e_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 386,
+      "family": "880066738_75f182b276_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 389,
+      "family": "3369802942_173d66c4ff_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 2,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 2,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 403,
+      "family": "747195586_45a6663fba_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 404,
+      "family": "21382763650_5f545bf75a_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 406,
+      "family": "4625020712_93d93dcab6_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 410,
+      "family": "3231048955_c5c15cfc74_o",
+      "ranks": {
+        "0": {
+          "untreated": 42,
+          "corrected": 42,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 42,
+          "corrected": 42,
+          "applications": 2
+        },
+        "5": {
+          "untreated": 42,
+          "corrected": 42,
+          "applications": 2
+        }
+      }
+    },
+    {
+      "qid": 412,
+      "family": "7704588078_3d98fbed67_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 414,
+      "family": "18582844199_b8e18ce0df_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 415,
+      "family": "5017871533_d0730e19f2_o",
+      "ranks": {
+        "0": {
+          "untreated": 3,
+          "corrected": 3,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 3,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 3,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 423,
+      "family": "4111539786_aa6640c72c_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 1
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 1
+        }
+      }
+    },
+    {
+      "qid": 428,
+      "family": "4973040389_b710202428_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 3,
+          "corrected": 1,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 442,
+      "family": "5070013914_3ab4b05dd4_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 2,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 2,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 448,
+      "family": "4187972921_f95a0fb57c_o",
+      "ranks": {
+        "0": {
+          "untreated": 3,
+          "corrected": 3,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 5,
+          "corrected": 3,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 7,
+          "corrected": 3,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 450,
+      "family": "21447569378_e5993b6018_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 461,
+      "family": "4754217517_c6822bdf5d_o",
+      "ranks": {
+        "0": {
+          "untreated": 203,
+          "corrected": 203,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 203,
+          "corrected": 203,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 203,
+          "corrected": 203,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 465,
+      "family": "13921288292_c9f6573e43_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 471,
+      "family": "5549931784_b506a253dc_o",
+      "ranks": {
+        "0": {
+          "untreated": 11,
+          "corrected": 11,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 11,
+          "corrected": 11,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 11,
+          "corrected": 11,
+          "applications": 1
+        }
+      }
+    },
+    {
+      "qid": 483,
+      "family": "3241595365_ef1bc1ace9_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 489,
+      "family": "139994906_b5ea95adab_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 500,
+      "family": "11285673_cb5e242171_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 501,
+      "family": "3231048955_c5c15cfc74_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 502,
+      "family": "2471138966_0611b8f078_o",
+      "ranks": {
+        "0": {
+          "untreated": 38,
+          "corrected": 38,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 38,
+          "corrected": 38,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 38,
+          "corrected": 38,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 509,
+      "family": "3635119875_a4a248a797_o",
+      "ranks": {
+        "0": {
+          "untreated": 58,
+          "corrected": 58,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 58,
+          "corrected": 58,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 58,
+          "corrected": 58,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 511,
+      "family": "139994906_b5ea95adab_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 2
+        }
+      }
+    },
+    {
+      "qid": 513,
+      "family": "3241595365_ef1bc1ace9_o",
+      "ranks": {
+        "0": {
+          "untreated": 3,
+          "corrected": 3,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 3,
+          "corrected": 3,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 3,
+          "corrected": 3,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 534,
+      "family": "139994906_b5ea95adab_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 537,
+      "family": "6244642668_4eaab69b4e_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 538,
+      "family": "4972066783_bf8ce9fd4e_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 546,
+      "family": "4449148787_813a4f5ecc_o",
+      "ranks": {
+        "0": {
+          "untreated": 4,
+          "corrected": 4,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 3,
+          "corrected": 4,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 3,
+          "corrected": 4,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 552,
+      "family": "5070013914_3ab4b05dd4_o",
+      "ranks": {
+        "0": {
+          "untreated": 20,
+          "corrected": 20,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 20,
+          "corrected": 20,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 20,
+          "corrected": 20,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 555,
+      "family": "2199050997_70181841df_o",
+      "ranks": {
+        "0": {
+          "untreated": 3,
+          "corrected": 3,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 3,
+          "corrected": 3,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 3,
+          "corrected": 3,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 556,
+      "family": "2316397574_a9af9c4270_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 561,
+      "family": "47761992_5cb5707d02_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 3,
+          "corrected": 1,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 568,
+      "family": "5017871533_d0730e19f2_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 571,
+      "family": "4032405238_0ebb5ce486_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 7
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 7
+        }
+      }
+    },
+    {
+      "qid": 574,
+      "family": "185002970_9b8ee37891_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 583,
+      "family": "6302186_f84314c963_o",
+      "ranks": {
+        "0": {
+          "untreated": 20,
+          "corrected": 20,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 20,
+          "corrected": 20,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 20,
+          "corrected": 20,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 588,
+      "family": "14738708728_00f1ccf1c3_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 597,
+      "family": "4171168627_2f42818736_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 3,
+          "corrected": 1,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 599,
+      "family": "303152843_1f9ea8f87e_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 600,
+      "family": "5278697924_7565672823_o",
+      "ranks": {
+        "0": {
+          "untreated": 11,
+          "corrected": 11,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 11,
+          "corrected": 11,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 11,
+          "corrected": 11,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 616,
+      "family": "5604175375_1745e96f25_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 619,
+      "family": "47761992_5cb5707d02_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 622,
+      "family": "154893862_73a44c7c0e_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 2
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 625,
+      "family": "15899542340_c148f6651d_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 636,
+      "family": "8568929410_7743461956_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 640,
+      "family": "4257593897_398c8205f3_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 3,
+          "corrected": 3,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 6,
+          "corrected": 5,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 642,
+      "family": "4233793154_e6301601ba_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 2
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 2
+        }
+      }
+    },
+    {
+      "qid": 647,
+      "family": "3634015608_bf2e276710_o",
+      "ranks": {
+        "0": {
+          "untreated": 3,
+          "corrected": 3,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 3,
+          "corrected": 3,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 3,
+          "corrected": 3,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 653,
+      "family": "21447569378_e5993b6018_o",
+      "ranks": {
+        "0": {
+          "untreated": 3,
+          "corrected": 3,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 4,
+          "corrected": 3,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 5,
+          "corrected": 3,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 654,
+      "family": "3957332524_b6c5460f5b_o",
+      "ranks": {
+        "0": {
+          "untreated": 3,
+          "corrected": 3,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 3,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 3,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 658,
+      "family": "4111539786_aa6640c72c_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 1
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 1
+        }
+      }
+    },
+    {
+      "qid": 666,
+      "family": "19139336490_031961167b_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 679,
+      "family": "2316397574_a9af9c4270_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 684,
+      "family": "8574607718_4950f0d0d4_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 685,
+      "family": "4754217517_c6822bdf5d_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 5,
+          "corrected": 1,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 690,
+      "family": "5041421238_2f6222a7c5_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 1
+        },
+        "5": {
+          "untreated": 3,
+          "corrected": 2,
+          "applications": 1
+        }
+      }
+    },
+    {
+      "qid": 694,
+      "family": "303152843_1f9ea8f87e_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 7
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 7
+        }
+      }
+    },
+    {
+      "qid": 695,
+      "family": "4973040389_b710202428_o",
+      "ranks": {
+        "0": {
+          "untreated": 15,
+          "corrected": 15,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 15,
+          "corrected": 15,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 15,
+          "corrected": 15,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 696,
+      "family": "8568929410_7743461956_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 3,
+          "corrected": 2,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 707,
+      "family": "15202858944_9d55d0e453_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 1
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 2
+        }
+      }
+    },
+    {
+      "qid": 710,
+      "family": "4187972921_f95a0fb57c_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 1
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 1
+        }
+      }
+    },
+    {
+      "qid": 718,
+      "family": "9269341148_c7483fc994_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 720,
+      "family": "2471138966_0611b8f078_o",
+      "ranks": {
+        "0": {
+          "untreated": 12,
+          "corrected": 12,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 12,
+          "corrected": 12,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 12,
+          "corrected": 12,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 725,
+      "family": "8006948020_cb5d41e426_o",
+      "ranks": {
+        "0": {
+          "untreated": 23,
+          "corrected": 23,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 23,
+          "corrected": 23,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 23,
+          "corrected": 23,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 726,
+      "family": "8006948020_cb5d41e426_o",
+      "ranks": {
+        "0": {
+          "untreated": 11,
+          "corrected": 11,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 11,
+          "corrected": 11,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 11,
+          "corrected": 11,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 728,
+      "family": "3120458646_0585b01f3d_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 740,
+      "family": "3953466378_3706c60ab0_o",
+      "ranks": {
+        "0": {
+          "untreated": 82,
+          "corrected": 82,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 82,
+          "corrected": 82,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 82,
+          "corrected": 82,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 743,
+      "family": "7139960799_a70a84d7df_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 751,
+      "family": "16201335060_473511d8bd_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 4,
+          "corrected": 1,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 5,
+          "corrected": 1,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 764,
+      "family": "9643319089_17ecf98d65_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 4,
+          "corrected": 1,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 765,
+      "family": "8006948020_cb5d41e426_o",
+      "ranks": {
+        "0": {
+          "untreated": 4,
+          "corrected": 4,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 3,
+          "corrected": 4,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 3,
+          "corrected": 4,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 769,
+      "family": "3953466378_3706c60ab0_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 778,
+      "family": "7704588078_3d98fbed67_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 779,
+      "family": "3231048955_c5c15cfc74_o",
+      "ranks": {
+        "0": {
+          "untreated": 22,
+          "corrected": 22,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 22,
+          "corrected": 22,
+          "applications": 2
+        },
+        "5": {
+          "untreated": 22,
+          "corrected": 22,
+          "applications": 2
+        }
+      }
+    },
+    {
+      "qid": 780,
+      "family": "3241320709_82c37830ea_o",
+      "ranks": {
+        "0": {
+          "untreated": 12,
+          "corrected": 12,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 12,
+          "corrected": 12,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 12,
+          "corrected": 12,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 788,
+      "family": "3231048955_c5c15cfc74_o",
+      "ranks": {
+        "0": {
+          "untreated": 51,
+          "corrected": 51,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 51,
+          "corrected": 51,
+          "applications": 2
+        },
+        "5": {
+          "untreated": 51,
+          "corrected": 51,
+          "applications": 2
+        }
+      }
+    },
+    {
+      "qid": 790,
+      "family": "2911211501_8491a7c217_o",
+      "ranks": {
+        "0": {
+          "untreated": 29,
+          "corrected": 29,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 29,
+          "corrected": 29,
+          "applications": 1
+        },
+        "5": {
+          "untreated": 29,
+          "corrected": 29,
+          "applications": 1
+        }
+      }
+    },
+    {
+      "qid": 799,
+      "family": "3120458646_0585b01f3d_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 2
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 2
+        }
+      }
+    },
+    {
+      "qid": 800,
+      "family": "15202858944_9d55d0e453_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 806,
+      "family": "6395167611_1c33d5418f_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 811,
+      "family": "139994906_b5ea95adab_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 818,
+      "family": "4111539786_aa6640c72c_o",
+      "ranks": {
+        "0": {
+          "untreated": 11,
+          "corrected": 11,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 11,
+          "corrected": 11,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 11,
+          "corrected": 11,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 821,
+      "family": "14738708728_00f1ccf1c3_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 826,
+      "family": "13921288292_c9f6573e43_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 1
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 1
+        }
+      }
+    },
+    {
+      "qid": 829,
+      "family": "4972066783_bf8ce9fd4e_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 2,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 2,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 832,
+      "family": "4111539786_aa6640c72c_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 838,
+      "family": "15899542340_c148f6651d_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 843,
+      "family": "3241320709_82c37830ea_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 844,
+      "family": "4011544282_fd643cf07f_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 848,
+      "family": "6302186_f84314c963_o",
+      "ranks": {
+        "0": {
+          "untreated": 16,
+          "corrected": 16,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 16,
+          "corrected": 16,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 16,
+          "corrected": 16,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 850,
+      "family": "16201335060_473511d8bd_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 851,
+      "family": "3346626262_4d5b636821_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 855,
+      "family": "301456293_ffc99ac489_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 856,
+      "family": "6395167611_1c33d5418f_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 3,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 4,
+          "corrected": 1,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 878,
+      "family": "4972066783_bf8ce9fd4e_o",
+      "ranks": {
+        "0": {
+          "untreated": 15,
+          "corrected": 15,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 15,
+          "corrected": 15,
+          "applications": 2
+        },
+        "5": {
+          "untreated": 15,
+          "corrected": 15,
+          "applications": 2
+        }
+      }
+    },
+    {
+      "qid": 884,
+      "family": "5070013914_3ab4b05dd4_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 2,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 886,
+      "family": "6386028829_1aa651598e_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 890,
+      "family": "4111539786_aa6640c72c_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 900,
+      "family": "8603866360_981c48201b_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 901,
+      "family": "15775095916_0e7830e3f0_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 906,
+      "family": "4011544282_fd643cf07f_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 910,
+      "family": "3635119875_a4a248a797_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 911,
+      "family": "747195586_45a6663fba_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 3,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 4,
+          "corrected": 1,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 920,
+      "family": "6395167611_1c33d5418f_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 922,
+      "family": "6386028829_1aa651598e_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 941,
+      "family": "6386028829_1aa651598e_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 948,
+      "family": "8320708182_e2e5586a90_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 952,
+      "family": "4972066783_bf8ce9fd4e_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 953,
+      "family": "7704588078_3d98fbed67_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 956,
+      "family": "1435886653_b9e31561db_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 3,
+          "corrected": 1,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 959,
+      "family": "15899542340_c148f6651d_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 965,
+      "family": "8006948020_cb5d41e426_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 966,
+      "family": "8568929410_7743461956_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 969,
+      "family": "5070013914_3ab4b05dd4_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 971,
+      "family": "18582844199_b8e18ce0df_o",
+      "ranks": {
+        "0": {
+          "untreated": 25,
+          "corrected": 25,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 25,
+          "corrected": 25,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 25,
+          "corrected": 25,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 972,
+      "family": "747195586_45a6663fba_o",
+      "ranks": {
+        "0": {
+          "untreated": 25,
+          "corrected": 25,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 25,
+          "corrected": 25,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 25,
+          "corrected": 25,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 976,
+      "family": "215155186_5c4ce4fbfc_o",
+      "ranks": {
+        "0": {
+          "untreated": 67,
+          "corrected": 67,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 67,
+          "corrected": 67,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 67,
+          "corrected": 67,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 982,
+      "family": "20007288014_fc2f975bfa_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 2
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 2
+        }
+      }
+    },
+    {
+      "qid": 984,
+      "family": "21382763650_5f545bf75a_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 985,
+      "family": "4187972921_f95a0fb57c_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 986,
+      "family": "4973040389_b710202428_o",
+      "ranks": {
+        "0": {
+          "untreated": 13,
+          "corrected": 13,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 13,
+          "corrected": 13,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 13,
+          "corrected": 13,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 1001,
+      "family": "21382763650_5f545bf75a_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 1002,
+      "family": "6395167611_1c33d5418f_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 1006,
+      "family": "16578464617_df1ac5e167_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 1011,
+      "family": "3634015608_bf2e276710_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 2
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 2
+        }
+      }
+    },
+    {
+      "qid": 1017,
+      "family": "21447569378_e5993b6018_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 1020,
+      "family": "3369802942_173d66c4ff_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 2,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 2,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 1024,
+      "family": "3634015608_bf2e276710_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 1042,
+      "family": "16578464617_df1ac5e167_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 1043,
+      "family": "4449148787_813a4f5ecc_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 3,
+          "corrected": 1,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 1046,
+      "family": "15202858944_9d55d0e453_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 1
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 2
+        }
+      }
+    },
+    {
+      "qid": 1062,
+      "family": "5070013914_3ab4b05dd4_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1073,
+      "family": "8320708182_e2e5586a90_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 1076,
+      "family": "4171168627_2f42818736_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 1
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 1
+        }
+      }
+    },
+    {
+      "qid": 1077,
+      "family": "6244642668_4eaab69b4e_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 7
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 7
+        }
+      }
+    },
+    {
+      "qid": 1078,
+      "family": "14738708728_00f1ccf1c3_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1079,
+      "family": "11285673_cb5e242171_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 1097,
+      "family": "4625020712_93d93dcab6_o",
+      "ranks": {
+        "0": {
+          "untreated": 30,
+          "corrected": 30,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 30,
+          "corrected": 30,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 30,
+          "corrected": 30,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1103,
+      "family": "6433689_90a600eeae_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 1108,
+      "family": "6244642668_4eaab69b4e_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 7
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 7
+        }
+      }
+    },
+    {
+      "qid": 1109,
+      "family": "11671154134_dc6583db07_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1110,
+      "family": "4625020712_93d93dcab6_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 1112,
+      "family": "139994906_b5ea95adab_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 2
+        }
+      }
+    },
+    {
+      "qid": 1119,
+      "family": "7704588078_3d98fbed67_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 1132,
+      "family": "3120458646_0585b01f3d_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 3,
+          "corrected": 2,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 3,
+          "corrected": 2,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 1136,
+      "family": "6386028829_1aa651598e_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 1140,
+      "family": "9643319089_17ecf98d65_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 1
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 1
+        }
+      }
+    },
+    {
+      "qid": 1142,
+      "family": "7139960799_a70a84d7df_o",
+      "ranks": {
+        "0": {
+          "untreated": 12,
+          "corrected": 12,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 12,
+          "corrected": 12,
+          "applications": 2
+        },
+        "5": {
+          "untreated": 12,
+          "corrected": 12,
+          "applications": 2
+        }
+      }
+    },
+    {
+      "qid": 1146,
+      "family": "3120458646_0585b01f3d_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 4,
+          "corrected": 2,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 5,
+          "corrected": 2,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 1148,
+      "family": "15796819179_18daa4aa5a_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 1149,
+      "family": "2199050997_70181841df_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 1150,
+      "family": "2316397574_a9af9c4270_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 2
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 2
+        }
+      }
+    },
+    {
+      "qid": 1153,
+      "family": "8603866360_981c48201b_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 4,
+          "corrected": 4,
+          "applications": 1
+        },
+        "5": {
+          "untreated": 4,
+          "corrected": 4,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1160,
+      "family": "15202858944_9d55d0e453_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 3,
+          "corrected": 2,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 5,
+          "corrected": 2,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 1161,
+      "family": "3346626262_4d5b636821_o",
+      "ranks": {
+        "0": {
+          "untreated": 4,
+          "corrected": 4,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 4,
+          "corrected": 4,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 4,
+          "corrected": 4,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 1162,
+      "family": "2911211501_8491a7c217_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 4,
+          "corrected": 2,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 5,
+          "corrected": 2,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 1165,
+      "family": "5041421238_2f6222a7c5_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 1169,
+      "family": "6395167611_1c33d5418f_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 1
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 1
+        }
+      }
+    },
+    {
+      "qid": 1173,
+      "family": "5278697924_7565672823_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 2,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 2,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 1175,
+      "family": "5604175375_1745e96f25_o",
+      "ranks": {
+        "0": {
+          "untreated": 13,
+          "corrected": 13,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 13,
+          "corrected": 13,
+          "applications": 2
+        },
+        "5": {
+          "untreated": 13,
+          "corrected": 13,
+          "applications": 2
+        }
+      }
+    },
+    {
+      "qid": 1176,
+      "family": "4449148787_813a4f5ecc_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1182,
+      "family": "11671154134_dc6583db07_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 1183,
+      "family": "11285673_cb5e242171_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 1189,
+      "family": "3957332524_b6c5460f5b_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1193,
+      "family": "4449148787_813a4f5ecc_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 1200,
+      "family": "13921288292_c9f6573e43_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 1
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 1
+        }
+      }
+    },
+    {
+      "qid": 1206,
+      "family": "5589209883_d4e85eb8c2_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 1213,
+      "family": "3957332524_b6c5460f5b_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 2,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 1219,
+      "family": "2471138966_0611b8f078_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 1227,
+      "family": "4032405238_0ebb5ce486_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 3,
+          "corrected": 1,
+          "applications": 7
+        },
+        "5": {
+          "untreated": 3,
+          "corrected": 1,
+          "applications": 7
+        }
+      }
+    },
+    {
+      "qid": 1234,
+      "family": "15796819179_18daa4aa5a_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 2,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 3,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 1237,
+      "family": "11671154134_dc6583db07_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 3,
+          "corrected": 1,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 5,
+          "corrected": 4,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 1241,
+      "family": "4011544282_fd643cf07f_o",
+      "ranks": {
+        "0": {
+          "untreated": 56,
+          "corrected": 56,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 56,
+          "corrected": 56,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 56,
+          "corrected": 56,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1242,
+      "family": "19139336490_031961167b_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 2
+        }
+      }
+    },
+    {
+      "qid": 1243,
+      "family": "301456293_ffc99ac489_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 2
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 2
+        }
+      }
+    },
+    {
+      "qid": 1253,
+      "family": "13921288292_c9f6573e43_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 1
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 1
+        }
+      }
+    },
+    {
+      "qid": 1271,
+      "family": "5604175375_1745e96f25_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 5,
+          "corrected": 1,
+          "applications": 2
+        },
+        "5": {
+          "untreated": 7,
+          "corrected": 1,
+          "applications": 2
+        }
+      }
+    },
+    {
+      "qid": 1272,
+      "family": "4754217517_c6822bdf5d_o",
+      "ranks": {
+        "0": {
+          "untreated": 639,
+          "corrected": 639,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 639,
+          "corrected": 639,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 639,
+          "corrected": 639,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1273,
+      "family": "6395167611_1c33d5418f_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 1
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 1
+        }
+      }
+    },
+    {
+      "qid": 1274,
+      "family": "20007288014_fc2f975bfa_o",
+      "ranks": {
+        "0": {
+          "untreated": 70,
+          "corrected": 70,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 70,
+          "corrected": 70,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 70,
+          "corrected": 70,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1276,
+      "family": "3241595365_ef1bc1ace9_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1280,
+      "family": "4449148787_813a4f5ecc_o",
+      "ranks": {
+        "0": {
+          "untreated": 3,
+          "corrected": 3,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 3,
+          "corrected": 3,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 4,
+          "corrected": 3,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 1281,
+      "family": "301456293_ffc99ac489_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 3,
+          "corrected": 1,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 3,
+          "corrected": 1,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 1282,
+      "family": "2911211501_8491a7c217_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 1286,
+      "family": "5070013914_3ab4b05dd4_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 1291,
+      "family": "6302186_f84314c963_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 1
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 1
+        }
+      }
+    },
+    {
+      "qid": 1292,
+      "family": "6386028829_1aa651598e_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 5,
+          "corrected": 1,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 1294,
+      "family": "5549931784_b506a253dc_o",
+      "ranks": {
+        "0": {
+          "untreated": 19,
+          "corrected": 19,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 19,
+          "corrected": 19,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 19,
+          "corrected": 19,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1298,
+      "family": "5278697924_7565672823_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 1309,
+      "family": "7139960799_a70a84d7df_o",
+      "ranks": {
+        "0": {
+          "untreated": 60,
+          "corrected": 60,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 60,
+          "corrected": 60,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 60,
+          "corrected": 60,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1317,
+      "family": "4111539786_aa6640c72c_o",
+      "ranks": {
+        "0": {
+          "untreated": 17,
+          "corrected": 17,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 17,
+          "corrected": 17,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 17,
+          "corrected": 17,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 1318,
+      "family": "5653242957_ee17f662a2_o",
+      "ranks": {
+        "0": {
+          "untreated": 6,
+          "corrected": 6,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 4,
+          "corrected": 4,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 4,
+          "corrected": 4,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 1320,
+      "family": "154893862_73a44c7c0e_o",
+      "ranks": {
+        "0": {
+          "untreated": 35,
+          "corrected": 35,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 35,
+          "corrected": 35,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 35,
+          "corrected": 35,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1323,
+      "family": "8574607718_4950f0d0d4_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 1325,
+      "family": "18582844199_b8e18ce0df_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 1331,
+      "family": "4233793154_e6301601ba_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 1343,
+      "family": "5017871533_d0730e19f2_o",
+      "ranks": {
+        "0": {
+          "untreated": 28,
+          "corrected": 28,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 28,
+          "corrected": 28,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 28,
+          "corrected": 28,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1347,
+      "family": "4973040389_b710202428_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 3,
+          "corrected": 1,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 3,
+          "corrected": 1,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 1351,
+      "family": "6302186_f84314c963_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1360,
+      "family": "3369802942_173d66c4ff_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 1361,
+      "family": "2316397574_a9af9c4270_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 2
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 1364,
+      "family": "14738708728_00f1ccf1c3_o",
+      "ranks": {
+        "0": {
+          "untreated": 106,
+          "corrected": 106,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 106,
+          "corrected": 106,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 106,
+          "corrected": 106,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1365,
+      "family": "21382763650_5f545bf75a_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1366,
+      "family": "15899542340_c148f6651d_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 1376,
+      "family": "5604175375_1745e96f25_o",
+      "ranks": {
+        "0": {
+          "untreated": 25,
+          "corrected": 25,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 25,
+          "corrected": 25,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 25,
+          "corrected": 25,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1382,
+      "family": "11671154134_dc6583db07_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1390,
+      "family": "11285673_cb5e242171_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 1392,
+      "family": "6244642668_4eaab69b4e_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 4,
+          "corrected": 2,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 5,
+          "corrected": 2,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 1393,
+      "family": "4257593897_398c8205f3_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 1394,
+      "family": "21382763650_5f545bf75a_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 1401,
+      "family": "21447569378_e5993b6018_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1407,
+      "family": "185002970_9b8ee37891_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1423,
+      "family": "15775095916_0e7830e3f0_o",
+      "ranks": {
+        "0": {
+          "untreated": 3,
+          "corrected": 3,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 3,
+          "corrected": 3,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 3,
+          "corrected": 3,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 1430,
+      "family": "5017871533_d0730e19f2_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 3,
+          "corrected": 2,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 3,
+          "corrected": 2,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 1431,
+      "family": "154893862_73a44c7c0e_o",
+      "ranks": {
+        "0": {
+          "untreated": 11,
+          "corrected": 11,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 11,
+          "corrected": 11,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 11,
+          "corrected": 11,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 1432,
+      "family": "8603866360_981c48201b_o",
+      "ranks": {
+        "0": {
+          "untreated": 3,
+          "corrected": 3,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 3,
+          "corrected": 3,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 4,
+          "corrected": 3,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 1433,
+      "family": "11285673_cb5e242171_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 3,
+          "corrected": 2,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 1435,
+      "family": "4973040389_b710202428_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 1438,
+      "family": "4754217517_c6822bdf5d_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 1441,
+      "family": "3635119875_a4a248a797_o",
+      "ranks": {
+        "0": {
+          "untreated": 263,
+          "corrected": 263,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 263,
+          "corrected": 263,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 263,
+          "corrected": 263,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1443,
+      "family": "47761992_5cb5707d02_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 1448,
+      "family": "4187972921_f95a0fb57c_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 1450,
+      "family": "3957332524_b6c5460f5b_o",
+      "ranks": {
+        "0": {
+          "untreated": 65,
+          "corrected": 65,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 65,
+          "corrected": 65,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 65,
+          "corrected": 65,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1452,
+      "family": "5604175375_1745e96f25_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 1459,
+      "family": "5549931784_b506a253dc_o",
+      "ranks": {
+        "0": {
+          "untreated": 43,
+          "corrected": 43,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 43,
+          "corrected": 43,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 43,
+          "corrected": 43,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1473,
+      "family": "139994906_b5ea95adab_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 1481,
+      "family": "880066738_75f182b276_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 1487,
+      "family": "4973040389_b710202428_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 1488,
+      "family": "13921288292_c9f6573e43_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1492,
+      "family": "154893862_73a44c7c0e_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 3,
+          "corrected": 2,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 1493,
+      "family": "4171168627_2f42818736_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 1494,
+      "family": "3231048955_c5c15cfc74_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 2
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 2
+        }
+      }
+    },
+    {
+      "qid": 1498,
+      "family": "4449148787_813a4f5ecc_o",
+      "ranks": {
+        "0": {
+          "untreated": 6,
+          "corrected": 6,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 6,
+          "corrected": 6,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 7,
+          "corrected": 7,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1501,
+      "family": "8574607718_4950f0d0d4_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 1503,
+      "family": "1435886653_b9e31561db_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 1517,
+      "family": "6302186_f84314c963_o",
+      "ranks": {
+        "0": {
+          "untreated": 24,
+          "corrected": 24,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 24,
+          "corrected": 24,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 24,
+          "corrected": 24,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1523,
+      "family": "185002970_9b8ee37891_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 1524,
+      "family": "8006948020_cb5d41e426_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1529,
+      "family": "4187972921_f95a0fb57c_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 1
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 1
+        }
+      }
+    },
+    {
+      "qid": 1532,
+      "family": "3241320709_82c37830ea_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1534,
+      "family": "5549931784_b506a253dc_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1538,
+      "family": "3635119875_a4a248a797_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 1540,
+      "family": "4233793154_e6301601ba_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 1543,
+      "family": "14738708728_00f1ccf1c3_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 1547,
+      "family": "5041421238_2f6222a7c5_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 1553,
+      "family": "8320708182_e2e5586a90_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 1557,
+      "family": "2199050997_70181841df_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 1558,
+      "family": "3241595365_ef1bc1ace9_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1565,
+      "family": "880066738_75f182b276_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 1567,
+      "family": "4972066783_bf8ce9fd4e_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1569,
+      "family": "4011544282_fd643cf07f_o",
+      "ranks": {
+        "0": {
+          "untreated": 201,
+          "corrected": 201,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 201,
+          "corrected": 201,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 201,
+          "corrected": 201,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1571,
+      "family": "21447569378_e5993b6018_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 2,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 1586,
+      "family": "8320708182_e2e5586a90_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1587,
+      "family": "47761992_5cb5707d02_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 1589,
+      "family": "2471138966_0611b8f078_o",
+      "ranks": {
+        "0": {
+          "untreated": 28,
+          "corrected": 28,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 28,
+          "corrected": 28,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 28,
+          "corrected": 28,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1590,
+      "family": "2316397574_a9af9c4270_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 2
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 2
+        }
+      }
+    },
+    {
+      "qid": 1592,
+      "family": "5549931784_b506a253dc_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1593,
+      "family": "4972066783_bf8ce9fd4e_o",
+      "ranks": {
+        "0": {
+          "untreated": 3,
+          "corrected": 3,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 3,
+          "corrected": 3,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 4,
+          "corrected": 3,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 1594,
+      "family": "15202858944_9d55d0e453_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 1597,
+      "family": "7704588078_3d98fbed67_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 1598,
+      "family": "2199050997_70181841df_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 3,
+          "corrected": 2,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 3,
+          "corrected": 2,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 1601,
+      "family": "2316397574_a9af9c4270_o",
+      "ranks": {
+        "0": {
+          "untreated": 59,
+          "corrected": 59,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 59,
+          "corrected": 59,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 59,
+          "corrected": 59,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1608,
+      "family": "7139960799_a70a84d7df_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 1
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 1
+        }
+      }
+    },
+    {
+      "qid": 1617,
+      "family": "2911211501_8491a7c217_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 1
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 1
+        }
+      }
+    },
+    {
+      "qid": 1623,
+      "family": "5589209883_d4e85eb8c2_o",
+      "ranks": {
+        "0": {
+          "untreated": 3,
+          "corrected": 3,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 6,
+          "corrected": 4,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 6,
+          "corrected": 4,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 1626,
+      "family": "13921288292_c9f6573e43_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1627,
+      "family": "11671154134_dc6583db07_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 3,
+          "corrected": 2,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 1630,
+      "family": "5041421238_2f6222a7c5_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1632,
+      "family": "4257593897_398c8205f3_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1638,
+      "family": "5017871533_d0730e19f2_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1639,
+      "family": "7704588078_3d98fbed67_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1640,
+      "family": "9643319089_17ecf98d65_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 1644,
+      "family": "5041421238_2f6222a7c5_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 1648,
+      "family": "3369802942_173d66c4ff_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 1649,
+      "family": "4187972921_f95a0fb57c_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 1654,
+      "family": "15899542340_c148f6651d_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 1658,
+      "family": "47761992_5cb5707d02_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 1669,
+      "family": "5589209883_d4e85eb8c2_o",
+      "ranks": {
+        "0": {
+          "untreated": 3,
+          "corrected": 3,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 3,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 3,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 1673,
+      "family": "21447569378_e5993b6018_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1681,
+      "family": "20007288014_fc2f975bfa_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 2,
+          "applications": 2
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 2,
+          "applications": 2
+        }
+      }
+    },
+    {
+      "qid": 1690,
+      "family": "4625020712_93d93dcab6_o",
+      "ranks": {
+        "0": {
+          "untreated": 30,
+          "corrected": 30,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 30,
+          "corrected": 30,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 30,
+          "corrected": 30,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1691,
+      "family": "6302186_f84314c963_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 1
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 1
+        }
+      }
+    },
+    {
+      "qid": 1692,
+      "family": "19139336490_031961167b_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 3,
+          "corrected": 1,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 1694,
+      "family": "11671154134_dc6583db07_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 1702,
+      "family": "4257593897_398c8205f3_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1714,
+      "family": "9643319089_17ecf98d65_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 1717,
+      "family": "3241320709_82c37830ea_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 1718,
+      "family": "4233793154_e6301601ba_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 1728,
+      "family": "215155186_5c4ce4fbfc_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 1
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 1
+        }
+      }
+    },
+    {
+      "qid": 1729,
+      "family": "15796819179_18daa4aa5a_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 5,
+          "corrected": 1,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 1735,
+      "family": "8574607718_4950f0d0d4_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 1742,
+      "family": "6433689_90a600eeae_o",
+      "ranks": {
+        "0": {
+          "untreated": 6,
+          "corrected": 6,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 6,
+          "corrected": 6,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 6,
+          "corrected": 6,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 1746,
+      "family": "5653242957_ee17f662a2_o",
+      "ranks": {
+        "0": {
+          "untreated": 5,
+          "corrected": 5,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 5,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 5,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 1766,
+      "family": "9269341148_c7483fc994_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 1768,
+      "family": "4257593897_398c8205f3_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 3
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 3
+        }
+      }
+    },
+    {
+      "qid": 1770,
+      "family": "15775095916_0e7830e3f0_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1772,
+      "family": "3634015608_bf2e276710_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 3,
+          "corrected": 1,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 1780,
+      "family": "6433689_90a600eeae_o",
+      "ranks": {
+        "0": {
+          "untreated": 3,
+          "corrected": 3,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 3,
+          "corrected": 3,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 3,
+          "corrected": 3,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 1781,
+      "family": "8574607718_4950f0d0d4_o",
+      "ranks": {
+        "0": {
+          "untreated": 4,
+          "corrected": 4,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 4,
+          "corrected": 4,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 4,
+          "corrected": 4,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1782,
+      "family": "185002970_9b8ee37891_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1783,
+      "family": "747195586_45a6663fba_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 1791,
+      "family": "6244642668_4eaab69b4e_o",
+      "ranks": {
+        "0": {
+          "untreated": 3,
+          "corrected": 3,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 5,
+          "corrected": 3,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 6,
+          "corrected": 3,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 1801,
+      "family": "18582844199_b8e18ce0df_o",
+      "ranks": {
+        "0": {
+          "untreated": 14,
+          "corrected": 14,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 14,
+          "corrected": 14,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 14,
+          "corrected": 14,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 1808,
+      "family": "3241595365_ef1bc1ace9_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 1810,
+      "family": "3634015608_bf2e276710_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1811,
+      "family": "3953466378_3706c60ab0_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 1812,
+      "family": "8006948020_cb5d41e426_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 1816,
+      "family": "215155186_5c4ce4fbfc_o",
+      "ranks": {
+        "0": {
+          "untreated": 104,
+          "corrected": 104,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 104,
+          "corrected": 104,
+          "applications": 2
+        },
+        "5": {
+          "untreated": 104,
+          "corrected": 104,
+          "applications": 2
+        }
+      }
+    },
+    {
+      "qid": 1819,
+      "family": "15796819179_18daa4aa5a_o",
+      "ranks": {
+        "0": {
+          "untreated": 36,
+          "corrected": 36,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 36,
+          "corrected": 36,
+          "applications": 0
+        },
+        "5": {
+          "untreated": 36,
+          "corrected": 36,
+          "applications": 0
+        }
+      }
+    },
+    {
+      "qid": 1821,
+      "family": "303152843_1f9ea8f87e_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 1829,
+      "family": "2199050997_70181841df_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 1832,
+      "family": "185002970_9b8ee37891_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 1838,
+      "family": "8568929410_7743461956_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 1839,
+      "family": "880066738_75f182b276_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 7
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 7
+        }
+      }
+    },
+    {
+      "qid": 1841,
+      "family": "2911211501_8491a7c217_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 6
+        }
+      }
+    },
+    {
+      "qid": 1851,
+      "family": "4171168627_2f42818736_o",
+      "ranks": {
+        "0": {
+          "untreated": 3,
+          "corrected": 3,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 3,
+          "corrected": 3,
+          "applications": 1
+        },
+        "5": {
+          "untreated": 3,
+          "corrected": 3,
+          "applications": 1
+        }
+      }
+    },
+    {
+      "qid": 1862,
+      "family": "8568929410_7743461956_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 3,
+          "corrected": 2,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 1869,
+      "family": "2471138966_0611b8f078_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 1875,
+      "family": "1435886653_b9e31561db_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 1882,
+      "family": "5549931784_b506a253dc_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 1
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 2
+        }
+      }
+    },
+    {
+      "qid": 1890,
+      "family": "3120458646_0585b01f3d_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 5
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 1,
+          "applications": 5
+        }
+      }
+    },
+    {
+      "qid": 1892,
+      "family": "8568929410_7743461956_o",
+      "ranks": {
+        "0": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 4
+        },
+        "5": {
+          "untreated": 1,
+          "corrected": 1,
+          "applications": 4
+        }
+      }
+    },
+    {
+      "qid": 1904,
+      "family": "16201335060_473511d8bd_o",
+      "ranks": {
+        "0": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 0
+        },
+        "2": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 6
+        },
+        "5": {
+          "untreated": 2,
+          "corrected": 2,
+          "applications": 6
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,2832 @@
+{
+  "manifest_sha256": "a0949242eaa10175286c9f2c492ba91a0c05a4f69ecf43b37b69d9b1621e043e",
+  "protocol_sha256": "8bd6b798b1629ccb141dd48f0ebf3e55d9b1320982754d6eec3d241281ef00d7",
+  "review_sha256": "b8bcd077404308a705d62f5d6e3c2fedbd3a8ec101686a645c9b3c22b0d508e9",
+  "cohorts_sha256": "6cd9b0ccbd0c69221b93b9b09f8ccd17fc203b9f8c8cc3886830fe8fb066fb1e",
+  "addendum_sha256": "8020607935de2c062933ba788f72adfc5a3cca9439dd171707cfc6299250b2bd",
+  "unique_families": 46,
+  "unique_queries": 150,
+  "raw_qwen_pair_scores": 750,
+  "groups": {
+    "natural_confirmed/explicit": {
+      "families": 1,
+      "queries": 2,
+      "methods": {
+        "lincir": {
+          "top1": 1,
+          "top_errors": {
+            "gold": 1,
+            "wrong_side": 1,
+            "addition": 0,
+            "wrong_noun": 0,
+            "both_wrong": 0,
+            "tie": 0
+          },
+          "both": 0,
+          "same_winner": 1,
+          "switched_winner": 0,
+          "pairwise": {
+            "wrong_side": {
+              "win": 1,
+              "tie": 0,
+              "loss": 1
+            },
+            "addition": {
+              "win": 1,
+              "tie": 0,
+              "loss": 1
+            },
+            "wrong_noun": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            },
+            "both_wrong": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0.0
+          },
+          "top1_gains_vs_qwen": 0,
+          "top1_losses_vs_qwen": 0
+        },
+        "qwen": {
+          "top1": 1,
+          "top_errors": {
+            "gold": 1,
+            "wrong_side": 0,
+            "addition": 1,
+            "wrong_noun": 0,
+            "both_wrong": 0,
+            "tie": 0
+          },
+          "both": 0,
+          "same_winner": 0,
+          "switched_winner": 1,
+          "pairwise": {
+            "wrong_side": {
+              "win": 1,
+              "tie": 0,
+              "loss": 1
+            },
+            "addition": {
+              "win": 1,
+              "tie": 0,
+              "loss": 1
+            },
+            "wrong_noun": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            },
+            "both_wrong": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0.0
+          },
+          "top1_gains_vs_qwen": 0,
+          "top1_losses_vs_qwen": 0
+        },
+        "counts": {
+          "top1": 1,
+          "top_errors": {
+            "gold": 1,
+            "wrong_side": 1,
+            "addition": 0,
+            "wrong_noun": 0,
+            "both_wrong": 0,
+            "tie": 0
+          },
+          "both": 0,
+          "same_winner": 1,
+          "switched_winner": 0,
+          "pairwise": {
+            "wrong_side": {
+              "win": 1,
+              "tie": 0,
+              "loss": 1
+            },
+            "addition": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            },
+            "wrong_noun": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            },
+            "both_wrong": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0.0
+          },
+          "top1_gains_vs_qwen": 0,
+          "top1_losses_vs_qwen": 0
+        },
+        "no_order": {
+          "top1": 1,
+          "top_errors": {
+            "gold": 1,
+            "wrong_side": 1,
+            "addition": 0,
+            "wrong_noun": 0,
+            "both_wrong": 0,
+            "tie": 0
+          },
+          "both": 0,
+          "same_winner": 1,
+          "switched_winner": 0,
+          "pairwise": {
+            "wrong_side": {
+              "win": 1,
+              "tie": 0,
+              "loss": 1
+            },
+            "addition": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            },
+            "wrong_noun": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            },
+            "both_wrong": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0.0
+          },
+          "top1_gains_vs_qwen": 0,
+          "top1_losses_vs_qwen": 0
+        },
+        "no_appearance": {
+          "top1": 2,
+          "top_errors": {
+            "gold": 2,
+            "wrong_side": 0,
+            "addition": 0,
+            "wrong_noun": 0,
+            "both_wrong": 0,
+            "tie": 0
+          },
+          "both": 1,
+          "same_winner": 0,
+          "switched_winner": 1,
+          "pairwise": {
+            "wrong_side": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            },
+            "addition": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            },
+            "wrong_noun": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            },
+            "both_wrong": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 1,
+            "lost": 0,
+            "delta": 1.0
+          },
+          "top1_gains_vs_qwen": 1,
+          "top1_losses_vs_qwen": 0
+        },
+        "no_absence": {
+          "top1": 2,
+          "top_errors": {
+            "gold": 2,
+            "wrong_side": 0,
+            "addition": 0,
+            "wrong_noun": 0,
+            "both_wrong": 0,
+            "tie": 0
+          },
+          "both": 1,
+          "same_winner": 0,
+          "switched_winner": 1,
+          "pairwise": {
+            "wrong_side": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            },
+            "addition": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            },
+            "wrong_noun": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            },
+            "both_wrong": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 1,
+            "lost": 0,
+            "delta": 1.0
+          },
+          "top1_gains_vs_qwen": 1,
+          "top1_losses_vs_qwen": 0
+        },
+        "joint": {
+          "top1": 2,
+          "top_errors": {
+            "gold": 2,
+            "wrong_side": 0,
+            "addition": 0,
+            "wrong_noun": 0,
+            "both_wrong": 0,
+            "tie": 0
+          },
+          "both": 1,
+          "same_winner": 0,
+          "switched_winner": 1,
+          "pairwise": {
+            "wrong_side": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            },
+            "addition": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            },
+            "wrong_noun": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            },
+            "both_wrong": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 1,
+            "lost": 0,
+            "delta": 1.0
+          },
+          "top1_gains_vs_qwen": 1,
+          "top1_losses_vs_qwen": 0
+        },
+        "reversed": {
+          "top1": 0,
+          "top_errors": {
+            "gold": 0,
+            "wrong_side": 2,
+            "addition": 0,
+            "wrong_noun": 0,
+            "both_wrong": 0,
+            "tie": 0
+          },
+          "both": 0,
+          "same_winner": 0,
+          "switched_winner": 1,
+          "pairwise": {
+            "wrong_side": {
+              "win": 0,
+              "tie": 0,
+              "loss": 2
+            },
+            "addition": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            },
+            "wrong_noun": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            },
+            "both_wrong": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0.0
+          },
+          "top1_gains_vs_qwen": 0,
+          "top1_losses_vs_qwen": 1
+        },
+        "local": {
+          "top1": 2,
+          "top_errors": {
+            "gold": 2,
+            "wrong_side": 0,
+            "addition": 0,
+            "wrong_noun": 0,
+            "both_wrong": 0,
+            "tie": 0
+          },
+          "both": 1,
+          "same_winner": 0,
+          "switched_winner": 1,
+          "pairwise": {
+            "wrong_side": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            },
+            "addition": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            },
+            "wrong_noun": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            },
+            "both_wrong": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 1,
+            "lost": 0,
+            "delta": 1.0
+          },
+          "top1_gains_vs_qwen": 1,
+          "top1_losses_vs_qwen": 0
+        },
+        "reference_oracle": {
+          "top1": 2,
+          "top_errors": {
+            "gold": 2,
+            "wrong_side": 0,
+            "addition": 0,
+            "wrong_noun": 0,
+            "both_wrong": 0,
+            "tie": 0
+          },
+          "both": 1,
+          "same_winner": 0,
+          "switched_winner": 1,
+          "pairwise": {
+            "wrong_side": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            },
+            "addition": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            },
+            "wrong_noun": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            },
+            "both_wrong": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 1,
+            "lost": 0,
+            "delta": 1.0
+          },
+          "top1_gains_vs_qwen": 1,
+          "top1_losses_vs_qwen": 0
+        }
+      },
+      "explicit_direction_breakdown": {
+        "leftmost": {
+          "queries": 1,
+          "qwen_correct": 1,
+          "qwen_addition_first": 0,
+          "joint_correct": 1,
+          "joint_addition_first": 0
+        },
+        "rightmost": {
+          "queries": 1,
+          "qwen_correct": 0,
+          "qwen_addition_first": 1,
+          "joint_correct": 1,
+          "joint_addition_first": 0
+        }
+      },
+      "grounding": {
+        "covered": 2,
+        "correct_side": 2,
+        "covered_success": 2,
+        "correct_side_success": 2,
+        "fallback_success": 0,
+        "gold_pair_found": 2,
+        "gold_order_satisfied": 2,
+        "extra_old_on_gold": 0,
+        "extra_old_on_addition": 2
+      }
+    },
+    "natural_confirmed/reference": {
+      "families": 1,
+      "queries": 2,
+      "methods": {
+        "lincir": {
+          "top1": 1,
+          "top_errors": {
+            "gold": 1,
+            "wrong_side": 1,
+            "addition": 0,
+            "wrong_noun": 0,
+            "both_wrong": 0,
+            "tie": 0
+          },
+          "both": 0,
+          "same_winner": 1,
+          "switched_winner": 0,
+          "pairwise": {
+            "wrong_side": {
+              "win": 1,
+              "tie": 0,
+              "loss": 1
+            },
+            "addition": {
+              "win": 1,
+              "tie": 0,
+              "loss": 1
+            },
+            "wrong_noun": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            },
+            "both_wrong": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0.0
+          },
+          "top1_gains_vs_qwen": 0,
+          "top1_losses_vs_qwen": 0
+        },
+        "qwen": {
+          "top1": 1,
+          "top_errors": {
+            "gold": 1,
+            "wrong_side": 0,
+            "addition": 0,
+            "wrong_noun": 0,
+            "both_wrong": 0,
+            "tie": 1
+          },
+          "both": 0,
+          "same_winner": 0,
+          "switched_winner": 0,
+          "pairwise": {
+            "wrong_side": {
+              "win": 1,
+              "tie": 0,
+              "loss": 1
+            },
+            "addition": {
+              "win": 1,
+              "tie": 0,
+              "loss": 1
+            },
+            "wrong_noun": {
+              "win": 1,
+              "tie": 0,
+              "loss": 1
+            },
+            "both_wrong": {
+              "win": 1,
+              "tie": 0,
+              "loss": 1
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0.0
+          },
+          "top1_gains_vs_qwen": 0,
+          "top1_losses_vs_qwen": 0
+        },
+        "counts": {
+          "top1": 1,
+          "top_errors": {
+            "gold": 1,
+            "wrong_side": 1,
+            "addition": 0,
+            "wrong_noun": 0,
+            "both_wrong": 0,
+            "tie": 0
+          },
+          "both": 0,
+          "same_winner": 1,
+          "switched_winner": 0,
+          "pairwise": {
+            "wrong_side": {
+              "win": 1,
+              "tie": 0,
+              "loss": 1
+            },
+            "addition": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            },
+            "wrong_noun": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            },
+            "both_wrong": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0.0
+          },
+          "top1_gains_vs_qwen": 0,
+          "top1_losses_vs_qwen": 0
+        },
+        "no_order": {
+          "top1": 1,
+          "top_errors": {
+            "gold": 1,
+            "wrong_side": 1,
+            "addition": 0,
+            "wrong_noun": 0,
+            "both_wrong": 0,
+            "tie": 0
+          },
+          "both": 0,
+          "same_winner": 1,
+          "switched_winner": 0,
+          "pairwise": {
+            "wrong_side": {
+              "win": 1,
+              "tie": 0,
+              "loss": 1
+            },
+            "addition": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            },
+            "wrong_noun": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            },
+            "both_wrong": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0.0
+          },
+          "top1_gains_vs_qwen": 0,
+          "top1_losses_vs_qwen": 0
+        },
+        "no_appearance": {
+          "top1": 1,
+          "top_errors": {
+            "gold": 1,
+            "wrong_side": 1,
+            "addition": 0,
+            "wrong_noun": 0,
+            "both_wrong": 0,
+            "tie": 0
+          },
+          "both": 0,
+          "same_winner": 1,
+          "switched_winner": 0,
+          "pairwise": {
+            "wrong_side": {
+              "win": 1,
+              "tie": 0,
+              "loss": 1
+            },
+            "addition": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            },
+            "wrong_noun": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            },
+            "both_wrong": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0.0
+          },
+          "top1_gains_vs_qwen": 0,
+          "top1_losses_vs_qwen": 0
+        },
+        "no_absence": {
+          "top1": 1,
+          "top_errors": {
+            "gold": 1,
+            "wrong_side": 0,
+            "addition": 1,
+            "wrong_noun": 0,
+            "both_wrong": 0,
+            "tie": 0
+          },
+          "both": 0,
+          "same_winner": 0,
+          "switched_winner": 1,
+          "pairwise": {
+            "wrong_side": {
+              "win": 1,
+              "tie": 0,
+              "loss": 1
+            },
+            "addition": {
+              "win": 1,
+              "tie": 0,
+              "loss": 1
+            },
+            "wrong_noun": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            },
+            "both_wrong": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0.0
+          },
+          "top1_gains_vs_qwen": 0,
+          "top1_losses_vs_qwen": 0
+        },
+        "joint": {
+          "top1": 1,
+          "top_errors": {
+            "gold": 1,
+            "wrong_side": 1,
+            "addition": 0,
+            "wrong_noun": 0,
+            "both_wrong": 0,
+            "tie": 0
+          },
+          "both": 0,
+          "same_winner": 1,
+          "switched_winner": 0,
+          "pairwise": {
+            "wrong_side": {
+              "win": 1,
+              "tie": 0,
+              "loss": 1
+            },
+            "addition": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            },
+            "wrong_noun": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            },
+            "both_wrong": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0.0
+          },
+          "top1_gains_vs_qwen": 0,
+          "top1_losses_vs_qwen": 0
+        },
+        "reversed": {
+          "top1": 1,
+          "top_errors": {
+            "gold": 1,
+            "wrong_side": 1,
+            "addition": 0,
+            "wrong_noun": 0,
+            "both_wrong": 0,
+            "tie": 0
+          },
+          "both": 0,
+          "same_winner": 1,
+          "switched_winner": 0,
+          "pairwise": {
+            "wrong_side": {
+              "win": 1,
+              "tie": 0,
+              "loss": 1
+            },
+            "addition": {
+              "win": 1,
+              "tie": 0,
+              "loss": 1
+            },
+            "wrong_noun": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            },
+            "both_wrong": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0.0
+          },
+          "top1_gains_vs_qwen": 0,
+          "top1_losses_vs_qwen": 0
+        },
+        "local": {
+          "top1": 2,
+          "top_errors": {
+            "gold": 2,
+            "wrong_side": 0,
+            "addition": 0,
+            "wrong_noun": 0,
+            "both_wrong": 0,
+            "tie": 0
+          },
+          "both": 1,
+          "same_winner": 0,
+          "switched_winner": 1,
+          "pairwise": {
+            "wrong_side": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            },
+            "addition": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            },
+            "wrong_noun": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            },
+            "both_wrong": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 1,
+            "lost": 0,
+            "delta": 1.0
+          },
+          "top1_gains_vs_qwen": 1,
+          "top1_losses_vs_qwen": 0
+        },
+        "reference_oracle": {
+          "top1": 1,
+          "top_errors": {
+            "gold": 1,
+            "wrong_side": 1,
+            "addition": 0,
+            "wrong_noun": 0,
+            "both_wrong": 0,
+            "tie": 0
+          },
+          "both": 0,
+          "same_winner": 1,
+          "switched_winner": 0,
+          "pairwise": {
+            "wrong_side": {
+              "win": 1,
+              "tie": 0,
+              "loss": 1
+            },
+            "addition": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            },
+            "wrong_noun": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            },
+            "both_wrong": {
+              "win": 2,
+              "tie": 0,
+              "loss": 0
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0.0
+          },
+          "top1_gains_vs_qwen": 0,
+          "top1_losses_vs_qwen": 0
+        }
+      },
+      "explicit_direction_breakdown": {},
+      "grounding": {
+        "covered": 2,
+        "correct_side": 2,
+        "covered_success": 1,
+        "correct_side_success": 1,
+        "fallback_success": 0,
+        "gold_pair_found": 2,
+        "gold_order_satisfied": 2,
+        "extra_old_on_gold": 0,
+        "extra_old_on_addition": 2
+      }
+    },
+    "natural_annotations/explicit": {
+      "families": 29,
+      "queries": 58,
+      "methods": {
+        "lincir": {
+          "top1": 14,
+          "top_errors": {
+            "gold": 14,
+            "wrong_side": 15,
+            "addition": 22,
+            "wrong_noun": 4,
+            "both_wrong": 3,
+            "tie": 0
+          },
+          "both": 0,
+          "same_winner": 27,
+          "switched_winner": 2,
+          "pairwise": {
+            "wrong_side": {
+              "win": 27,
+              "tie": 0,
+              "loss": 31
+            },
+            "addition": {
+              "win": 25,
+              "tie": 0,
+              "loss": 33
+            },
+            "wrong_noun": {
+              "win": 43,
+              "tie": 0,
+              "loss": 15
+            },
+            "both_wrong": {
+              "win": 41,
+              "tie": 0,
+              "loss": 17
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 0,
+            "lost": 1,
+            "delta": -0.034482758620689655,
+            "interval": [
+              -0.10344827586206896,
+              0.0
+            ]
+          },
+          "top1_gains_vs_qwen": 10,
+          "top1_losses_vs_qwen": 8
+        },
+        "qwen": {
+          "top1": 12,
+          "top_errors": {
+            "gold": 12,
+            "wrong_side": 9,
+            "addition": 25,
+            "wrong_noun": 3,
+            "both_wrong": 1,
+            "tie": 8
+          },
+          "both": 1,
+          "same_winner": 16,
+          "switched_winner": 5,
+          "pairwise": {
+            "wrong_side": {
+              "win": 28,
+              "tie": 8,
+              "loss": 22
+            },
+            "addition": {
+              "win": 14,
+              "tie": 4,
+              "loss": 40
+            },
+            "wrong_noun": {
+              "win": 43,
+              "tie": 4,
+              "loss": 11
+            },
+            "both_wrong": {
+              "win": 40,
+              "tie": 1,
+              "loss": 17
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "top1_gains_vs_qwen": 0,
+          "top1_losses_vs_qwen": 0
+        },
+        "counts": {
+          "top1": 20,
+          "top_errors": {
+            "gold": 20,
+            "wrong_side": 19,
+            "addition": 15,
+            "wrong_noun": 2,
+            "both_wrong": 1,
+            "tie": 1
+          },
+          "both": 1,
+          "same_winner": 26,
+          "switched_winner": 2,
+          "pairwise": {
+            "wrong_side": {
+              "win": 32,
+              "tie": 0,
+              "loss": 26
+            },
+            "addition": {
+              "win": 33,
+              "tie": 1,
+              "loss": 24
+            },
+            "wrong_noun": {
+              "win": 51,
+              "tie": 1,
+              "loss": 6
+            },
+            "both_wrong": {
+              "win": 51,
+              "tie": 0,
+              "loss": 7
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "top1_gains_vs_qwen": 8,
+          "top1_losses_vs_qwen": 0
+        },
+        "no_order": {
+          "top1": 20,
+          "top_errors": {
+            "gold": 20,
+            "wrong_side": 19,
+            "addition": 15,
+            "wrong_noun": 2,
+            "both_wrong": 1,
+            "tie": 1
+          },
+          "both": 1,
+          "same_winner": 26,
+          "switched_winner": 2,
+          "pairwise": {
+            "wrong_side": {
+              "win": 32,
+              "tie": 0,
+              "loss": 26
+            },
+            "addition": {
+              "win": 34,
+              "tie": 1,
+              "loss": 23
+            },
+            "wrong_noun": {
+              "win": 51,
+              "tie": 1,
+              "loss": 6
+            },
+            "both_wrong": {
+              "win": 51,
+              "tie": 0,
+              "loss": 7
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "top1_gains_vs_qwen": 8,
+          "top1_losses_vs_qwen": 0
+        },
+        "no_appearance": {
+          "top1": 34,
+          "top_errors": {
+            "gold": 34,
+            "wrong_side": 4,
+            "addition": 16,
+            "wrong_noun": 2,
+            "both_wrong": 1,
+            "tie": 1
+          },
+          "both": 13,
+          "same_winner": 9,
+          "switched_winner": 19,
+          "pairwise": {
+            "wrong_side": {
+              "win": 48,
+              "tie": 0,
+              "loss": 10
+            },
+            "addition": {
+              "win": 38,
+              "tie": 1,
+              "loss": 19
+            },
+            "wrong_noun": {
+              "win": 51,
+              "tie": 1,
+              "loss": 6
+            },
+            "both_wrong": {
+              "win": 52,
+              "tie": 0,
+              "loss": 6
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 12,
+            "lost": 0,
+            "delta": 0.41379310344827586,
+            "interval": [
+              0.2413793103448276,
+              0.5862068965517241
+            ]
+          },
+          "top1_gains_vs_qwen": 22,
+          "top1_losses_vs_qwen": 0
+        },
+        "no_absence": {
+          "top1": 26,
+          "top_errors": {
+            "gold": 26,
+            "wrong_side": 4,
+            "addition": 25,
+            "wrong_noun": 2,
+            "both_wrong": 0,
+            "tie": 1
+          },
+          "both": 7,
+          "same_winner": 9,
+          "switched_winner": 19,
+          "pairwise": {
+            "wrong_side": {
+              "win": 48,
+              "tie": 0,
+              "loss": 10
+            },
+            "addition": {
+              "win": 28,
+              "tie": 1,
+              "loss": 29
+            },
+            "wrong_noun": {
+              "win": 51,
+              "tie": 1,
+              "loss": 6
+            },
+            "both_wrong": {
+              "win": 52,
+              "tie": 0,
+              "loss": 6
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 6,
+            "lost": 0,
+            "delta": 0.20689655172413793,
+            "interval": [
+              0.06896551724137931,
+              0.3793103448275862
+            ]
+          },
+          "top1_gains_vs_qwen": 15,
+          "top1_losses_vs_qwen": 1
+        },
+        "joint": {
+          "top1": 34,
+          "top_errors": {
+            "gold": 34,
+            "wrong_side": 4,
+            "addition": 16,
+            "wrong_noun": 2,
+            "both_wrong": 1,
+            "tie": 1
+          },
+          "both": 13,
+          "same_winner": 9,
+          "switched_winner": 19,
+          "pairwise": {
+            "wrong_side": {
+              "win": 48,
+              "tie": 0,
+              "loss": 10
+            },
+            "addition": {
+              "win": 38,
+              "tie": 1,
+              "loss": 19
+            },
+            "wrong_noun": {
+              "win": 51,
+              "tie": 1,
+              "loss": 6
+            },
+            "both_wrong": {
+              "win": 52,
+              "tie": 0,
+              "loss": 6
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 12,
+            "lost": 0,
+            "delta": 0.41379310344827586,
+            "interval": [
+              0.2413793103448276,
+              0.5862068965517241
+            ]
+          },
+          "top1_gains_vs_qwen": 22,
+          "top1_losses_vs_qwen": 0
+        },
+        "reversed": {
+          "top1": 1,
+          "top_errors": {
+            "gold": 1,
+            "wrong_side": 35,
+            "addition": 16,
+            "wrong_noun": 3,
+            "both_wrong": 2,
+            "tie": 1
+          },
+          "both": 0,
+          "same_winner": 8,
+          "switched_winner": 20,
+          "pairwise": {
+            "wrong_side": {
+              "win": 10,
+              "tie": 0,
+              "loss": 48
+            },
+            "addition": {
+              "win": 20,
+              "tie": 1,
+              "loss": 37
+            },
+            "wrong_noun": {
+              "win": 49,
+              "tie": 1,
+              "loss": 8
+            },
+            "both_wrong": {
+              "win": 47,
+              "tie": 0,
+              "loss": 11
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 0,
+            "lost": 1,
+            "delta": -0.034482758620689655,
+            "interval": [
+              -0.10344827586206896,
+              0.0
+            ]
+          },
+          "top1_gains_vs_qwen": 0,
+          "top1_losses_vs_qwen": 11
+        },
+        "local": {
+          "top1": 38,
+          "top_errors": {
+            "gold": 38,
+            "wrong_side": 0,
+            "addition": 5,
+            "wrong_noun": 2,
+            "both_wrong": 1,
+            "tie": 12
+          },
+          "both": 16,
+          "same_winner": 1,
+          "switched_winner": 22,
+          "pairwise": {
+            "wrong_side": {
+              "win": 44,
+              "tie": 12,
+              "loss": 2
+            },
+            "addition": {
+              "win": 40,
+              "tie": 12,
+              "loss": 6
+            },
+            "wrong_noun": {
+              "win": 41,
+              "tie": 14,
+              "loss": 3
+            },
+            "both_wrong": {
+              "win": 44,
+              "tie": 13,
+              "loss": 1
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 15,
+            "lost": 0,
+            "delta": 0.5172413793103449,
+            "interval": [
+              0.3448275862068966,
+              0.6896551724137931
+            ]
+          },
+          "top1_gains_vs_qwen": 27,
+          "top1_losses_vs_qwen": 1
+        },
+        "reference_oracle": {
+          "top1": 41,
+          "top_errors": {
+            "gold": 41,
+            "wrong_side": 3,
+            "addition": 12,
+            "wrong_noun": 1,
+            "both_wrong": 1,
+            "tie": 0
+          },
+          "both": 15,
+          "same_winner": 6,
+          "switched_winner": 23,
+          "pairwise": {
+            "wrong_side": {
+              "win": 51,
+              "tie": 0,
+              "loss": 7
+            },
+            "addition": {
+              "win": 44,
+              "tie": 0,
+              "loss": 14
+            },
+            "wrong_noun": {
+              "win": 55,
+              "tie": 0,
+              "loss": 3
+            },
+            "both_wrong": {
+              "win": 56,
+              "tie": 0,
+              "loss": 2
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 14,
+            "lost": 0,
+            "delta": 0.4827586206896552,
+            "interval": [
+              0.3103448275862069,
+              0.6551724137931034
+            ]
+          },
+          "top1_gains_vs_qwen": 29,
+          "top1_losses_vs_qwen": 0
+        }
+      },
+      "explicit_direction_breakdown": {
+        "leftmost": {
+          "queries": 20,
+          "qwen_correct": 4,
+          "qwen_addition_first": 7,
+          "joint_correct": 13,
+          "joint_addition_first": 4
+        },
+        "rightmost": {
+          "queries": 20,
+          "qwen_correct": 5,
+          "qwen_addition_first": 9,
+          "joint_correct": 15,
+          "joint_addition_first": 4
+        },
+        "topmost": {
+          "queries": 9,
+          "qwen_correct": 1,
+          "qwen_addition_first": 5,
+          "joint_correct": 2,
+          "joint_addition_first": 5
+        },
+        "bottommost": {
+          "queries": 9,
+          "qwen_correct": 2,
+          "qwen_addition_first": 4,
+          "joint_correct": 4,
+          "joint_addition_first": 3
+        }
+      },
+      "grounding": {
+        "covered": 46,
+        "correct_side": 46,
+        "covered_success": 33,
+        "correct_side_success": 33,
+        "fallback_success": 1,
+        "gold_pair_found": 44,
+        "gold_order_satisfied": 44,
+        "extra_old_on_gold": 10,
+        "extra_old_on_addition": 35
+      }
+    },
+    "natural_annotations/reference": {
+      "families": 29,
+      "queries": 58,
+      "methods": {
+        "lincir": {
+          "top1": 14,
+          "top_errors": {
+            "gold": 14,
+            "wrong_side": 14,
+            "addition": 18,
+            "wrong_noun": 7,
+            "both_wrong": 5,
+            "tie": 0
+          },
+          "both": 3,
+          "same_winner": 16,
+          "switched_winner": 13,
+          "pairwise": {
+            "wrong_side": {
+              "win": 34,
+              "tie": 0,
+              "loss": 24
+            },
+            "addition": {
+              "win": 23,
+              "tie": 0,
+              "loss": 35
+            },
+            "wrong_noun": {
+              "win": 35,
+              "tie": 0,
+              "loss": 23
+            },
+            "both_wrong": {
+              "win": 37,
+              "tie": 0,
+              "loss": 21
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 3,
+            "lost": 0,
+            "delta": 0.10344827586206896,
+            "interval": [
+              0.0,
+              0.20689655172413793
+            ]
+          },
+          "top1_gains_vs_qwen": 9,
+          "top1_losses_vs_qwen": 6
+        },
+        "qwen": {
+          "top1": 11,
+          "top_errors": {
+            "gold": 11,
+            "wrong_side": 15,
+            "addition": 10,
+            "wrong_noun": 5,
+            "both_wrong": 7,
+            "tie": 10
+          },
+          "both": 0,
+          "same_winner": 11,
+          "switched_winner": 8,
+          "pairwise": {
+            "wrong_side": {
+              "win": 22,
+              "tie": 7,
+              "loss": 29
+            },
+            "addition": {
+              "win": 25,
+              "tie": 6,
+              "loss": 27
+            },
+            "wrong_noun": {
+              "win": 35,
+              "tie": 3,
+              "loss": 20
+            },
+            "both_wrong": {
+              "win": 35,
+              "tie": 2,
+              "loss": 21
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "top1_gains_vs_qwen": 0,
+          "top1_losses_vs_qwen": 0
+        },
+        "counts": {
+          "top1": 25,
+          "top_errors": {
+            "gold": 25,
+            "wrong_side": 21,
+            "addition": 4,
+            "wrong_noun": 2,
+            "both_wrong": 4,
+            "tie": 2
+          },
+          "both": 1,
+          "same_winner": 17,
+          "switched_winner": 10,
+          "pairwise": {
+            "wrong_side": {
+              "win": 29,
+              "tie": 1,
+              "loss": 28
+            },
+            "addition": {
+              "win": 39,
+              "tie": 2,
+              "loss": 17
+            },
+            "wrong_noun": {
+              "win": 49,
+              "tie": 1,
+              "loss": 8
+            },
+            "both_wrong": {
+              "win": 50,
+              "tie": 0,
+              "loss": 8
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 1,
+            "lost": 0,
+            "delta": 0.034482758620689655,
+            "interval": [
+              0.0,
+              0.10344827586206896
+            ]
+          },
+          "top1_gains_vs_qwen": 14,
+          "top1_losses_vs_qwen": 0
+        },
+        "no_order": {
+          "top1": 25,
+          "top_errors": {
+            "gold": 25,
+            "wrong_side": 20,
+            "addition": 5,
+            "wrong_noun": 2,
+            "both_wrong": 4,
+            "tie": 2
+          },
+          "both": 1,
+          "same_winner": 16,
+          "switched_winner": 11,
+          "pairwise": {
+            "wrong_side": {
+              "win": 30,
+              "tie": 1,
+              "loss": 27
+            },
+            "addition": {
+              "win": 38,
+              "tie": 2,
+              "loss": 18
+            },
+            "wrong_noun": {
+              "win": 49,
+              "tie": 1,
+              "loss": 8
+            },
+            "both_wrong": {
+              "win": 50,
+              "tie": 0,
+              "loss": 8
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 1,
+            "lost": 0,
+            "delta": 0.034482758620689655,
+            "interval": [
+              0.0,
+              0.10344827586206896
+            ]
+          },
+          "top1_gains_vs_qwen": 14,
+          "top1_losses_vs_qwen": 0
+        },
+        "no_appearance": {
+          "top1": 29,
+          "top_errors": {
+            "gold": 29,
+            "wrong_side": 10,
+            "addition": 8,
+            "wrong_noun": 4,
+            "both_wrong": 5,
+            "tie": 2
+          },
+          "both": 5,
+          "same_winner": 13,
+          "switched_winner": 14,
+          "pairwise": {
+            "wrong_side": {
+              "win": 36,
+              "tie": 1,
+              "loss": 21
+            },
+            "addition": {
+              "win": 38,
+              "tie": 2,
+              "loss": 18
+            },
+            "wrong_noun": {
+              "win": 48,
+              "tie": 1,
+              "loss": 9
+            },
+            "both_wrong": {
+              "win": 50,
+              "tie": 0,
+              "loss": 8
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 5,
+            "lost": 0,
+            "delta": 0.1724137931034483,
+            "interval": [
+              0.034482758620689655,
+              0.3103448275862069
+            ]
+          },
+          "top1_gains_vs_qwen": 19,
+          "top1_losses_vs_qwen": 1
+        },
+        "no_absence": {
+          "top1": 23,
+          "top_errors": {
+            "gold": 23,
+            "wrong_side": 6,
+            "addition": 19,
+            "wrong_noun": 3,
+            "both_wrong": 5,
+            "tie": 2
+          },
+          "both": 4,
+          "same_winner": 9,
+          "switched_winner": 18,
+          "pairwise": {
+            "wrong_side": {
+              "win": 38,
+              "tie": 1,
+              "loss": 19
+            },
+            "addition": {
+              "win": 27,
+              "tie": 2,
+              "loss": 29
+            },
+            "wrong_noun": {
+              "win": 48,
+              "tie": 1,
+              "loss": 9
+            },
+            "both_wrong": {
+              "win": 50,
+              "tie": 0,
+              "loss": 8
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 4,
+            "lost": 0,
+            "delta": 0.13793103448275862,
+            "interval": [
+              0.034482758620689655,
+              0.27586206896551724
+            ]
+          },
+          "top1_gains_vs_qwen": 13,
+          "top1_losses_vs_qwen": 1
+        },
+        "joint": {
+          "top1": 29,
+          "top_errors": {
+            "gold": 29,
+            "wrong_side": 10,
+            "addition": 8,
+            "wrong_noun": 4,
+            "both_wrong": 5,
+            "tie": 2
+          },
+          "both": 5,
+          "same_winner": 13,
+          "switched_winner": 14,
+          "pairwise": {
+            "wrong_side": {
+              "win": 36,
+              "tie": 1,
+              "loss": 21
+            },
+            "addition": {
+              "win": 38,
+              "tie": 2,
+              "loss": 18
+            },
+            "wrong_noun": {
+              "win": 48,
+              "tie": 1,
+              "loss": 9
+            },
+            "both_wrong": {
+              "win": 50,
+              "tie": 0,
+              "loss": 8
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 5,
+            "lost": 0,
+            "delta": 0.1724137931034483,
+            "interval": [
+              0.034482758620689655,
+              0.3103448275862069
+            ]
+          },
+          "top1_gains_vs_qwen": 19,
+          "top1_losses_vs_qwen": 1
+        },
+        "reversed": {
+          "top1": 16,
+          "top_errors": {
+            "gold": 16,
+            "wrong_side": 26,
+            "addition": 8,
+            "wrong_noun": 2,
+            "both_wrong": 4,
+            "tie": 2
+          },
+          "both": 2,
+          "same_winner": 12,
+          "switched_winner": 15,
+          "pairwise": {
+            "wrong_side": {
+              "win": 24,
+              "tie": 1,
+              "loss": 33
+            },
+            "addition": {
+              "win": 26,
+              "tie": 2,
+              "loss": 30
+            },
+            "wrong_noun": {
+              "win": 49,
+              "tie": 1,
+              "loss": 8
+            },
+            "both_wrong": {
+              "win": 48,
+              "tie": 0,
+              "loss": 10
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 2,
+            "lost": 0,
+            "delta": 0.06896551724137931,
+            "interval": [
+              0.0,
+              0.1724137931034483
+            ]
+          },
+          "top1_gains_vs_qwen": 8,
+          "top1_losses_vs_qwen": 3
+        },
+        "local": {
+          "top1": 29,
+          "top_errors": {
+            "gold": 29,
+            "wrong_side": 7,
+            "addition": 5,
+            "wrong_noun": 2,
+            "both_wrong": 1,
+            "tie": 14
+          },
+          "both": 6,
+          "same_winner": 8,
+          "switched_winner": 8,
+          "pairwise": {
+            "wrong_side": {
+              "win": 33,
+              "tie": 14,
+              "loss": 11
+            },
+            "addition": {
+              "win": 33,
+              "tie": 14,
+              "loss": 11
+            },
+            "wrong_noun": {
+              "win": 38,
+              "tie": 16,
+              "loss": 4
+            },
+            "both_wrong": {
+              "win": 41,
+              "tie": 15,
+              "loss": 2
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 6,
+            "lost": 0,
+            "delta": 0.20689655172413793,
+            "interval": [
+              0.06896551724137931,
+              0.3793103448275862
+            ]
+          },
+          "top1_gains_vs_qwen": 24,
+          "top1_losses_vs_qwen": 6
+        },
+        "reference_oracle": {
+          "top1": 43,
+          "top_errors": {
+            "gold": 43,
+            "wrong_side": 5,
+            "addition": 6,
+            "wrong_noun": 2,
+            "both_wrong": 2,
+            "tie": 0
+          },
+          "both": 15,
+          "same_winner": 6,
+          "switched_winner": 23,
+          "pairwise": {
+            "wrong_side": {
+              "win": 49,
+              "tie": 0,
+              "loss": 9
+            },
+            "addition": {
+              "win": 47,
+              "tie": 0,
+              "loss": 11
+            },
+            "wrong_noun": {
+              "win": 54,
+              "tie": 0,
+              "loss": 4
+            },
+            "both_wrong": {
+              "win": 55,
+              "tie": 0,
+              "loss": 3
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 15,
+            "lost": 0,
+            "delta": 0.5172413793103449,
+            "interval": [
+              0.3448275862068966,
+              0.6896551724137931
+            ]
+          },
+          "top1_gains_vs_qwen": 32,
+          "top1_losses_vs_qwen": 0
+        }
+      },
+      "explicit_direction_breakdown": {},
+      "grounding": {
+        "covered": 44,
+        "correct_side": 35,
+        "covered_success": 24,
+        "correct_side_success": 24,
+        "fallback_success": 5,
+        "gold_pair_found": 42,
+        "gold_order_satisfied": 34,
+        "extra_old_on_gold": 9,
+        "extra_old_on_addition": 33
+      }
+    },
+    "generated/explicit": {
+      "families": 3,
+      "queries": 6,
+      "methods": {
+        "lincir": {
+          "top1": 2,
+          "top_errors": {
+            "gold": 2,
+            "wrong_side": 3,
+            "addition": 1,
+            "wrong_noun": 0,
+            "both_wrong": 0,
+            "tie": 0
+          },
+          "both": 0,
+          "same_winner": 2,
+          "switched_winner": 1,
+          "pairwise": {
+            "wrong_side": {
+              "win": 3,
+              "tie": 0,
+              "loss": 3
+            },
+            "addition": {
+              "win": 4,
+              "tie": 0,
+              "loss": 2
+            },
+            "wrong_noun": {
+              "win": 6,
+              "tie": 0,
+              "loss": 0
+            },
+            "both_wrong": {
+              "win": 6,
+              "tie": 0,
+              "loss": 0
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0.0
+          },
+          "top1_gains_vs_qwen": 2,
+          "top1_losses_vs_qwen": 0
+        },
+        "qwen": {
+          "top1": 0,
+          "top_errors": {
+            "gold": 0,
+            "wrong_side": 0,
+            "addition": 5,
+            "wrong_noun": 0,
+            "both_wrong": 0,
+            "tie": 1
+          },
+          "both": 0,
+          "same_winner": 2,
+          "switched_winner": 0,
+          "pairwise": {
+            "wrong_side": {
+              "win": 5,
+              "tie": 1,
+              "loss": 0
+            },
+            "addition": {
+              "win": 0,
+              "tie": 1,
+              "loss": 5
+            },
+            "wrong_noun": {
+              "win": 6,
+              "tie": 0,
+              "loss": 0
+            },
+            "both_wrong": {
+              "win": 6,
+              "tie": 0,
+              "loss": 0
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0.0
+          },
+          "top1_gains_vs_qwen": 0,
+          "top1_losses_vs_qwen": 0
+        },
+        "counts": {
+          "top1": 4,
+          "top_errors": {
+            "gold": 4,
+            "wrong_side": 2,
+            "addition": 0,
+            "wrong_noun": 0,
+            "both_wrong": 0,
+            "tie": 0
+          },
+          "both": 1,
+          "same_winner": 2,
+          "switched_winner": 1,
+          "pairwise": {
+            "wrong_side": {
+              "win": 4,
+              "tie": 0,
+              "loss": 2
+            },
+            "addition": {
+              "win": 5,
+              "tie": 0,
+              "loss": 1
+            },
+            "wrong_noun": {
+              "win": 6,
+              "tie": 0,
+              "loss": 0
+            },
+            "both_wrong": {
+              "win": 6,
+              "tie": 0,
+              "loss": 0
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 1,
+            "lost": 0,
+            "delta": 0.3333333333333333
+          },
+          "top1_gains_vs_qwen": 4,
+          "top1_losses_vs_qwen": 0
+        },
+        "no_order": {
+          "top1": 4,
+          "top_errors": {
+            "gold": 4,
+            "wrong_side": 2,
+            "addition": 0,
+            "wrong_noun": 0,
+            "both_wrong": 0,
+            "tie": 0
+          },
+          "both": 1,
+          "same_winner": 2,
+          "switched_winner": 1,
+          "pairwise": {
+            "wrong_side": {
+              "win": 4,
+              "tie": 0,
+              "loss": 2
+            },
+            "addition": {
+              "win": 5,
+              "tie": 0,
+              "loss": 1
+            },
+            "wrong_noun": {
+              "win": 6,
+              "tie": 0,
+              "loss": 0
+            },
+            "both_wrong": {
+              "win": 6,
+              "tie": 0,
+              "loss": 0
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 1,
+            "lost": 0,
+            "delta": 0.3333333333333333
+          },
+          "top1_gains_vs_qwen": 4,
+          "top1_losses_vs_qwen": 0
+        },
+        "no_appearance": {
+          "top1": 5,
+          "top_errors": {
+            "gold": 5,
+            "wrong_side": 0,
+            "addition": 1,
+            "wrong_noun": 0,
+            "both_wrong": 0,
+            "tie": 0
+          },
+          "both": 2,
+          "same_winner": 0,
+          "switched_winner": 3,
+          "pairwise": {
+            "wrong_side": {
+              "win": 6,
+              "tie": 0,
+              "loss": 0
+            },
+            "addition": {
+              "win": 5,
+              "tie": 0,
+              "loss": 1
+            },
+            "wrong_noun": {
+              "win": 6,
+              "tie": 0,
+              "loss": 0
+            },
+            "both_wrong": {
+              "win": 6,
+              "tie": 0,
+              "loss": 0
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 2,
+            "lost": 0,
+            "delta": 0.6666666666666666
+          },
+          "top1_gains_vs_qwen": 5,
+          "top1_losses_vs_qwen": 0
+        },
+        "no_absence": {
+          "top1": 3,
+          "top_errors": {
+            "gold": 3,
+            "wrong_side": 0,
+            "addition": 3,
+            "wrong_noun": 0,
+            "both_wrong": 0,
+            "tie": 0
+          },
+          "both": 0,
+          "same_winner": 0,
+          "switched_winner": 3,
+          "pairwise": {
+            "wrong_side": {
+              "win": 6,
+              "tie": 0,
+              "loss": 0
+            },
+            "addition": {
+              "win": 3,
+              "tie": 0,
+              "loss": 3
+            },
+            "wrong_noun": {
+              "win": 6,
+              "tie": 0,
+              "loss": 0
+            },
+            "both_wrong": {
+              "win": 6,
+              "tie": 0,
+              "loss": 0
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0.0
+          },
+          "top1_gains_vs_qwen": 3,
+          "top1_losses_vs_qwen": 0
+        },
+        "joint": {
+          "top1": 5,
+          "top_errors": {
+            "gold": 5,
+            "wrong_side": 0,
+            "addition": 1,
+            "wrong_noun": 0,
+            "both_wrong": 0,
+            "tie": 0
+          },
+          "both": 2,
+          "same_winner": 0,
+          "switched_winner": 3,
+          "pairwise": {
+            "wrong_side": {
+              "win": 6,
+              "tie": 0,
+              "loss": 0
+            },
+            "addition": {
+              "win": 5,
+              "tie": 0,
+              "loss": 1
+            },
+            "wrong_noun": {
+              "win": 6,
+              "tie": 0,
+              "loss": 0
+            },
+            "both_wrong": {
+              "win": 6,
+              "tie": 0,
+              "loss": 0
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 2,
+            "lost": 0,
+            "delta": 0.6666666666666666
+          },
+          "top1_gains_vs_qwen": 5,
+          "top1_losses_vs_qwen": 0
+        },
+        "reversed": {
+          "top1": 0,
+          "top_errors": {
+            "gold": 0,
+            "wrong_side": 5,
+            "addition": 1,
+            "wrong_noun": 0,
+            "both_wrong": 0,
+            "tie": 0
+          },
+          "both": 0,
+          "same_winner": 0,
+          "switched_winner": 3,
+          "pairwise": {
+            "wrong_side": {
+              "win": 0,
+              "tie": 0,
+              "loss": 6
+            },
+            "addition": {
+              "win": 1,
+              "tie": 0,
+              "loss": 5
+            },
+            "wrong_noun": {
+              "win": 6,
+              "tie": 0,
+              "loss": 0
+            },
+            "both_wrong": {
+              "win": 6,
+              "tie": 0,
+              "loss": 0
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0.0
+          },
+          "top1_gains_vs_qwen": 0,
+          "top1_losses_vs_qwen": 0
+        },
+        "local": {
+          "top1": 5,
+          "top_errors": {
+            "gold": 5,
+            "wrong_side": 0,
+            "addition": 1,
+            "wrong_noun": 0,
+            "both_wrong": 0,
+            "tie": 0
+          },
+          "both": 2,
+          "same_winner": 0,
+          "switched_winner": 3,
+          "pairwise": {
+            "wrong_side": {
+              "win": 6,
+              "tie": 0,
+              "loss": 0
+            },
+            "addition": {
+              "win": 5,
+              "tie": 0,
+              "loss": 1
+            },
+            "wrong_noun": {
+              "win": 6,
+              "tie": 0,
+              "loss": 0
+            },
+            "both_wrong": {
+              "win": 6,
+              "tie": 0,
+              "loss": 0
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 2,
+            "lost": 0,
+            "delta": 0.6666666666666666
+          },
+          "top1_gains_vs_qwen": 5,
+          "top1_losses_vs_qwen": 0
+        }
+      },
+      "explicit_direction_breakdown": {
+        "leftmost": {
+          "queries": 1,
+          "qwen_correct": 0,
+          "qwen_addition_first": 0,
+          "joint_correct": 1,
+          "joint_addition_first": 0
+        },
+        "rightmost": {
+          "queries": 1,
+          "qwen_correct": 0,
+          "qwen_addition_first": 1,
+          "joint_correct": 1,
+          "joint_addition_first": 0
+        },
+        "topmost": {
+          "queries": 2,
+          "qwen_correct": 0,
+          "qwen_addition_first": 2,
+          "joint_correct": 1,
+          "joint_addition_first": 1
+        },
+        "bottommost": {
+          "queries": 2,
+          "qwen_correct": 0,
+          "qwen_addition_first": 2,
+          "joint_correct": 2,
+          "joint_addition_first": 0
+        }
+      },
+      "grounding": {
+        "covered": 6,
+        "correct_side": 6,
+        "covered_success": 5,
+        "correct_side_success": 5,
+        "fallback_success": 0,
+        "gold_pair_found": 6,
+        "gold_order_satisfied": 6,
+        "extra_old_on_gold": 0,
+        "extra_old_on_addition": 4
+      }
+    },
+    "composite/explicit": {
+      "families": 14,
+      "queries": 28,
+      "methods": {
+        "lincir": {
+          "top1": 9,
+          "top_errors": {
+            "gold": 9,
+            "wrong_side": 8,
+            "addition": 11,
+            "wrong_noun": 0,
+            "both_wrong": 0,
+            "tie": 0
+          },
+          "both": 0,
+          "same_winner": 13,
+          "switched_winner": 1,
+          "pairwise": {
+            "wrong_side": {
+              "win": 14,
+              "tie": 0,
+              "loss": 14
+            },
+            "addition": {
+              "win": 13,
+              "tie": 0,
+              "loss": 15
+            },
+            "wrong_noun": {
+              "win": 26,
+              "tie": 0,
+              "loss": 2
+            },
+            "both_wrong": {
+              "win": 26,
+              "tie": 0,
+              "loss": 2
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 0,
+            "lost": 2,
+            "delta": -0.14285714285714285,
+            "interval": [
+              -0.35714285714285715,
+              0.0
+            ]
+          },
+          "top1_gains_vs_qwen": 7,
+          "top1_losses_vs_qwen": 5
+        },
+        "qwen": {
+          "top1": 7,
+          "top_errors": {
+            "gold": 7,
+            "wrong_side": 1,
+            "addition": 17,
+            "wrong_noun": 0,
+            "both_wrong": 0,
+            "tie": 3
+          },
+          "both": 2,
+          "same_winner": 8,
+          "switched_winner": 3,
+          "pairwise": {
+            "wrong_side": {
+              "win": 23,
+              "tie": 0,
+              "loss": 5
+            },
+            "addition": {
+              "win": 7,
+              "tie": 3,
+              "loss": 18
+            },
+            "wrong_noun": {
+              "win": 28,
+              "tie": 0,
+              "loss": 0
+            },
+            "both_wrong": {
+              "win": 28,
+              "tie": 0,
+              "loss": 0
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "top1_gains_vs_qwen": 0,
+          "top1_losses_vs_qwen": 0
+        },
+        "counts": {
+          "top1": 17,
+          "top_errors": {
+            "gold": 17,
+            "wrong_side": 8,
+            "addition": 3,
+            "wrong_noun": 0,
+            "both_wrong": 0,
+            "tie": 0
+          },
+          "both": 4,
+          "same_winner": 9,
+          "switched_winner": 5,
+          "pairwise": {
+            "wrong_side": {
+              "win": 20,
+              "tie": 0,
+              "loss": 8
+            },
+            "addition": {
+              "win": 22,
+              "tie": 0,
+              "loss": 6
+            },
+            "wrong_noun": {
+              "win": 28,
+              "tie": 0,
+              "loss": 0
+            },
+            "both_wrong": {
+              "win": 28,
+              "tie": 0,
+              "loss": 0
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 3,
+            "lost": 1,
+            "delta": 0.14285714285714285,
+            "interval": [
+              -0.14285714285714285,
+              0.42857142857142855
+            ]
+          },
+          "top1_gains_vs_qwen": 12,
+          "top1_losses_vs_qwen": 2
+        },
+        "no_order": {
+          "top1": 21,
+          "top_errors": {
+            "gold": 21,
+            "wrong_side": 4,
+            "addition": 3,
+            "wrong_noun": 0,
+            "both_wrong": 0,
+            "tie": 0
+          },
+          "both": 8,
+          "same_winner": 5,
+          "switched_winner": 9,
+          "pairwise": {
+            "wrong_side": {
+              "win": 24,
+              "tie": 0,
+              "loss": 4
+            },
+            "addition": {
+              "win": 22,
+              "tie": 0,
+              "loss": 6
+            },
+            "wrong_noun": {
+              "win": 28,
+              "tie": 0,
+              "loss": 0
+            },
+            "both_wrong": {
+              "win": 28,
+              "tie": 0,
+              "loss": 0
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 7,
+            "lost": 1,
+            "delta": 0.42857142857142855,
+            "interval": [
+              0.07142857142857142,
+              0.7142857142857143
+            ]
+          },
+          "top1_gains_vs_qwen": 15,
+          "top1_losses_vs_qwen": 1
+        },
+        "no_appearance": {
+          "top1": 22,
+          "top_errors": {
+            "gold": 22,
+            "wrong_side": 2,
+            "addition": 4,
+            "wrong_noun": 0,
+            "both_wrong": 0,
+            "tie": 0
+          },
+          "both": 9,
+          "same_winner": 3,
+          "switched_winner": 11,
+          "pairwise": {
+            "wrong_side": {
+              "win": 25,
+              "tie": 0,
+              "loss": 3
+            },
+            "addition": {
+              "win": 22,
+              "tie": 0,
+              "loss": 6
+            },
+            "wrong_noun": {
+              "win": 28,
+              "tie": 0,
+              "loss": 0
+            },
+            "both_wrong": {
+              "win": 28,
+              "tie": 0,
+              "loss": 0
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 8,
+            "lost": 1,
+            "delta": 0.5,
+            "interval": [
+              0.14285714285714285,
+              0.7857142857142857
+            ]
+          },
+          "top1_gains_vs_qwen": 16,
+          "top1_losses_vs_qwen": 1
+        },
+        "no_absence": {
+          "top1": 8,
+          "top_errors": {
+            "gold": 8,
+            "wrong_side": 2,
+            "addition": 18,
+            "wrong_noun": 0,
+            "both_wrong": 0,
+            "tie": 0
+          },
+          "both": 1,
+          "same_winner": 9,
+          "switched_winner": 5,
+          "pairwise": {
+            "wrong_side": {
+              "win": 25,
+              "tie": 0,
+              "loss": 3
+            },
+            "addition": {
+              "win": 8,
+              "tie": 0,
+              "loss": 20
+            },
+            "wrong_noun": {
+              "win": 28,
+              "tie": 0,
+              "loss": 0
+            },
+            "both_wrong": {
+              "win": 28,
+              "tie": 0,
+              "loss": 0
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 0,
+            "lost": 1,
+            "delta": -0.07142857142857142,
+            "interval": [
+              -0.21428571428571427,
+              0.0
+            ]
+          },
+          "top1_gains_vs_qwen": 3,
+          "top1_losses_vs_qwen": 2
+        },
+        "joint": {
+          "top1": 22,
+          "top_errors": {
+            "gold": 22,
+            "wrong_side": 2,
+            "addition": 4,
+            "wrong_noun": 0,
+            "both_wrong": 0,
+            "tie": 0
+          },
+          "both": 9,
+          "same_winner": 3,
+          "switched_winner": 11,
+          "pairwise": {
+            "wrong_side": {
+              "win": 25,
+              "tie": 0,
+              "loss": 3
+            },
+            "addition": {
+              "win": 22,
+              "tie": 0,
+              "loss": 6
+            },
+            "wrong_noun": {
+              "win": 28,
+              "tie": 0,
+              "loss": 0
+            },
+            "both_wrong": {
+              "win": 28,
+              "tie": 0,
+              "loss": 0
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 8,
+            "lost": 1,
+            "delta": 0.5,
+            "interval": [
+              0.14285714285714285,
+              0.7857142857142857
+            ]
+          },
+          "top1_gains_vs_qwen": 16,
+          "top1_losses_vs_qwen": 1
+        },
+        "reversed": {
+          "top1": 3,
+          "top_errors": {
+            "gold": 3,
+            "wrong_side": 21,
+            "addition": 4,
+            "wrong_noun": 0,
+            "both_wrong": 0,
+            "tie": 0
+          },
+          "both": 0,
+          "same_winner": 3,
+          "switched_winner": 11,
+          "pairwise": {
+            "wrong_side": {
+              "win": 7,
+              "tie": 0,
+              "loss": 21
+            },
+            "addition": {
+              "win": 5,
+              "tie": 0,
+              "loss": 23
+            },
+            "wrong_noun": {
+              "win": 28,
+              "tie": 0,
+              "loss": 0
+            },
+            "both_wrong": {
+              "win": 28,
+              "tie": 0,
+              "loss": 0
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 0,
+            "lost": 2,
+            "delta": -0.14285714285714285,
+            "interval": [
+              -0.35714285714285715,
+              0.0
+            ]
+          },
+          "top1_gains_vs_qwen": 1,
+          "top1_losses_vs_qwen": 5
+        },
+        "local": {
+          "top1": 20,
+          "top_errors": {
+            "gold": 20,
+            "wrong_side": 1,
+            "addition": 1,
+            "wrong_noun": 0,
+            "both_wrong": 0,
+            "tie": 6
+          },
+          "both": 9,
+          "same_winner": 1,
+          "switched_winner": 10,
+          "pairwise": {
+            "wrong_side": {
+              "win": 20,
+              "tie": 6,
+              "loss": 2
+            },
+            "addition": {
+              "win": 20,
+              "tie": 7,
+              "loss": 1
+            },
+            "wrong_noun": {
+              "win": 20,
+              "tie": 8,
+              "loss": 0
+            },
+            "both_wrong": {
+              "win": 20,
+              "tie": 8,
+              "loss": 0
+            }
+          },
+          "paired_vs_qwen": {
+            "gained": 8,
+            "lost": 1,
+            "delta": 0.5,
+            "interval": [
+              0.14285714285714285,
+              0.7857142857142857
+            ]
+          },
+          "top1_gains_vs_qwen": 16,
+          "top1_losses_vs_qwen": 3
+        }
+      },
+      "explicit_direction_breakdown": {
+        "topmost": {
+          "queries": 6,
+          "qwen_correct": 0,
+          "qwen_addition_first": 6,
+          "joint_correct": 5,
+          "joint_addition_first": 1
+        },
+        "bottommost": {
+          "queries": 6,
+          "qwen_correct": 0,
+          "qwen_addition_first": 6,
+          "joint_correct": 4,
+          "joint_addition_first": 1
+        },
+        "leftmost": {
+          "queries": 8,
+          "qwen_correct": 2,
+          "qwen_addition_first": 3,
+          "joint_correct": 6,
+          "joint_addition_first": 1
+        },
+        "rightmost": {
+          "queries": 8,
+          "qwen_correct": 5,
+          "qwen_addition_first": 2,
+          "joint_correct": 7,
+          "joint_addition_first": 1
+        }
+      },
+      "grounding": {
+        "covered": 22,
+        "correct_side": 22,
+        "covered_success": 20,
+        "correct_side_success": 20,
+        "fallback_success": 2,
+        "gold_pair_found": 20,
+        "gold_order_satisfied": 20,
+        "extra_old_on_gold": 0,
+        "extra_old_on_addition": 20
+      }
+    }
+  }
+}

@@ -1,0 +1,328 @@
+{
+  "explicit_vs": {
+    "fusion": {
+      "total": {
+        "gain": 176,
+        "loss": 8,
+        "both": 144,
+        "neither": 56
+      },
+      "blocks": [
+        46,
+        2,
+        0
+      ],
+      "by_anchor": {
+        "armchair-chair": {
+          "gain": 32,
+          "loss": 0,
+          "both": 20,
+          "neither": 12
+        },
+        "armchair-table": {
+          "gain": 30,
+          "loss": 0,
+          "both": 22,
+          "neither": 12
+        },
+        "chair-armchair": {
+          "gain": 28,
+          "loss": 2,
+          "both": 24,
+          "neither": 10
+        },
+        "chair-table": {
+          "gain": 34,
+          "loss": 0,
+          "both": 28,
+          "neither": 2
+        },
+        "table-armchair": {
+          "gain": 22,
+          "loss": 2,
+          "both": 24,
+          "neither": 16
+        },
+        "table-chair": {
+          "gain": 30,
+          "loss": 4,
+          "both": 26,
+          "neither": 4
+        }
+      }
+    },
+    "direct": {
+      "total": {
+        "gain": 138,
+        "loss": 27,
+        "both": 182,
+        "neither": 37
+      },
+      "blocks": [
+        35,
+        8,
+        5
+      ],
+      "by_anchor": {
+        "armchair-chair": {
+          "gain": 27,
+          "loss": 6,
+          "both": 25,
+          "neither": 6
+        },
+        "armchair-table": {
+          "gain": 20,
+          "loss": 5,
+          "both": 32,
+          "neither": 7
+        },
+        "chair-armchair": {
+          "gain": 23,
+          "loss": 2,
+          "both": 29,
+          "neither": 10
+        },
+        "chair-table": {
+          "gain": 21,
+          "loss": 0,
+          "both": 41,
+          "neither": 2
+        },
+        "table-armchair": {
+          "gain": 21,
+          "loss": 10,
+          "both": 25,
+          "neither": 8
+        },
+        "table-chair": {
+          "gain": 26,
+          "loss": 4,
+          "both": 30,
+          "neither": 4
+        }
+      }
+    },
+    "target": {
+      "total": {
+        "gain": 164,
+        "loss": 24,
+        "both": 156,
+        "neither": 40
+      },
+      "blocks": [
+        40,
+        6,
+        2
+      ],
+      "by_anchor": {
+        "armchair-chair": {
+          "gain": 26,
+          "loss": 6,
+          "both": 26,
+          "neither": 6
+        },
+        "armchair-table": {
+          "gain": 28,
+          "loss": 4,
+          "both": 24,
+          "neither": 8
+        },
+        "chair-armchair": {
+          "gain": 26,
+          "loss": 2,
+          "both": 26,
+          "neither": 10
+        },
+        "chair-table": {
+          "gain": 32,
+          "loss": 0,
+          "both": 30,
+          "neither": 2
+        },
+        "table-armchair": {
+          "gain": 24,
+          "loss": 8,
+          "both": 22,
+          "neither": 10
+        },
+        "table-chair": {
+          "gain": 28,
+          "loss": 4,
+          "both": 28,
+          "neither": 4
+        }
+      }
+    },
+    "magiclens": {
+      "total": {
+        "gain": 201,
+        "loss": 23,
+        "both": 119,
+        "neither": 41
+      },
+      "blocks": [
+        42,
+        4,
+        2
+      ],
+      "by_anchor": {
+        "armchair-chair": {
+          "gain": 37,
+          "loss": 7,
+          "both": 15,
+          "neither": 5
+        },
+        "armchair-table": {
+          "gain": 36,
+          "loss": 8,
+          "both": 16,
+          "neither": 4
+        },
+        "chair-armchair": {
+          "gain": 32,
+          "loss": 1,
+          "both": 20,
+          "neither": 11
+        },
+        "chair-table": {
+          "gain": 36,
+          "loss": 2,
+          "both": 26,
+          "neither": 0
+        },
+        "table-armchair": {
+          "gain": 26,
+          "loss": 4,
+          "both": 20,
+          "neither": 14
+        },
+        "table-chair": {
+          "gain": 34,
+          "loss": 1,
+          "both": 22,
+          "neither": 7
+        }
+      }
+    },
+    "paired": {
+      "total": {
+        "gain": 205,
+        "loss": 22,
+        "both": 115,
+        "neither": 42
+      },
+      "blocks": [
+        42,
+        4,
+        2
+      ],
+      "by_anchor": {
+        "armchair-chair": {
+          "gain": 30,
+          "loss": 4,
+          "both": 22,
+          "neither": 8
+        },
+        "armchair-table": {
+          "gain": 39,
+          "loss": 6,
+          "both": 13,
+          "neither": 6
+        },
+        "chair-armchair": {
+          "gain": 30,
+          "loss": 5,
+          "both": 22,
+          "neither": 7
+        },
+        "chair-table": {
+          "gain": 46,
+          "loss": 2,
+          "both": 16,
+          "neither": 0
+        },
+        "table-armchair": {
+          "gain": 30,
+          "loss": 4,
+          "both": 16,
+          "neither": 14
+        },
+        "table-chair": {
+          "gain": 30,
+          "loss": 1,
+          "both": 26,
+          "neither": 7
+        }
+      }
+    },
+    "editclip": {
+      "total": {
+        "gain": 257,
+        "loss": 13,
+        "both": 63,
+        "neither": 51
+      },
+      "blocks": [
+        45,
+        3,
+        0
+      ],
+      "by_anchor": {
+        "armchair-chair": {
+          "gain": 42,
+          "loss": 4,
+          "both": 10,
+          "neither": 8
+        },
+        "armchair-table": {
+          "gain": 44,
+          "loss": 1,
+          "both": 8,
+          "neither": 11
+        },
+        "chair-armchair": {
+          "gain": 39,
+          "loss": 2,
+          "both": 13,
+          "neither": 10
+        },
+        "chair-table": {
+          "gain": 45,
+          "loss": 0,
+          "both": 17,
+          "neither": 2
+        },
+        "table-armchair": {
+          "gain": 37,
+          "loss": 4,
+          "both": 9,
+          "neither": 14
+        },
+        "table-chair": {
+          "gain": 50,
+          "loss": 2,
+          "both": 6,
+          "neither": 6
+        }
+      }
+    }
+  },
+  "paired_checks": {
+    "target vs wrong_value": 384,
+    "target vs no_change": 384,
+    "target vs extra": 180,
+    "keep vs wrong_value": 192,
+    "keep vs no_change": 78,
+    "keep vs extra": 356,
+    "direct vs wrong_value": 368,
+    "direct vs no_change": 359,
+    "direct vs extra": 221,
+    "fusion vs wrong_value": 192,
+    "fusion vs no_change": 284,
+    "fusion vs extra": 356,
+    "explicit vs wrong_value": 370,
+    "explicit vs no_change": 356,
+    "explicit vs extra": 350,
+    "target clears four non-targets": 376
+  }
+}

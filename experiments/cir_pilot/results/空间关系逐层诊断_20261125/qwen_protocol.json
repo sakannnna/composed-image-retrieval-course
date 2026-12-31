@@ -1,0 +1,6 @@
+{
+  "cases": "All four original queries from physical scenes 01 and 02, in their archived candidate order. Three candidates per query. Use the existing corrected orientations, prompt, processor, dtype and weights. Verify raw Yes/No logits and image grids against every previous record.",
+  "descriptive": "At each of the 28 language decoder blocks, apply the original model's final norm and Yes/No output head to its last prompt token. Intermediate readouts use an output head trained for the last layer. They are descriptive only.",
+  "intervention": "Each run bypasses one decoder block's update only at the final prompt position. All other positions keep their normal output and later layers run normally. Do this at every block, for all 12 query/candidate inputs. A no-change hook at block 14 must reproduce both original logits exactly.",
+  "evaluation": "Report native and modified within-query ranks for Qwen alone and for its contribution to the archived strong scorer with other terms fixed. Ties are not unique successes. No layer is selected for deployment. These two scenes localize sensitivity but do not validate a general repair."
+}

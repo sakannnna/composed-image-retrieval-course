@@ -1,0 +1,27 @@
+{
+  "manifest": {
+    "train": {
+      "queries.json": "be34497fefc2703110d0937c43cbc06c1817642dec2778d2eaf6415385a5454f",
+      "answers.json": "a07729363d19ff2a3379f5ae6918c80b828798ee1c37a38c898f390d0edd2e55",
+      "design.json": "d7f8b93a499566810c2e58122eb2607e31bc539c468828173a29dfb05a1e18ff"
+    },
+    "test": {
+      "queries.json": "834b67c8c52acbadba93ef7abc56a15426213f3a107bcb939b000b19268814f0",
+      "answers.json": "b686011be52ef1121fe1c09ea61c89cc2c029f66432207e8e5aa3d646f984917",
+      "design.json": "7f6d6a2c08c4fb385acfad0ebd0b60b4608995b09731cacdf3de89a88526d127"
+    }
+  },
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "epochs": 20,
+  "batch": 24,
+  "lr": 0.001,
+  "training": "AdamW defaults with 0.001 LR, 3-way cross entropy with logit scale 30; fit train split only",
+  "score": "normalized query dotted with frozen CLIP CLS image bank, identical for both arms",
+  "pooling": "16 final projected patch averages, attention temperature 0.1; A global-image key, B normalized global image + instruction key",
+  "primary": "first preselected seed 0, including paired single-condition instruction switches on test split",
+  "control": "B_shuffled: use the next instruction from the same reference (cycle singles then double) only in pooling"
+}

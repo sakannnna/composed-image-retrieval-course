@@ -1,0 +1,1200 @@
+{
+  "scene_count": 12,
+  "question_count": 144,
+  "methods": {
+    "clip4cir": {
+      "single": {
+        "correct": 63,
+        "overedit": 16,
+        "wrong_axis": 17,
+        "tie": 0
+      },
+      "double": {
+        "correct": 21,
+        "missing_A": 17,
+        "missing_B": 10,
+        "tie": 0
+      },
+      "total_correct": 84,
+      "reference_count": 48,
+      "same_pick_all_three": 14,
+      "references_with_tie": 0
+    },
+    "clip4cir_sum": {
+      "single": {
+        "correct": 67,
+        "overedit": 12,
+        "wrong_axis": 17,
+        "tie": 0
+      },
+      "double": {
+        "correct": 14,
+        "missing_A": 20,
+        "missing_B": 14,
+        "tie": 0
+      },
+      "total_correct": 81,
+      "reference_count": 48,
+      "same_pick_all_three": 13,
+      "references_with_tie": 0
+    },
+    "magiclens": {
+      "single": {
+        "correct": 53,
+        "overedit": 31,
+        "wrong_axis": 12,
+        "tie": 0
+      },
+      "double": {
+        "correct": 31,
+        "missing_A": 9,
+        "missing_B": 8,
+        "tie": 0
+      },
+      "total_correct": 84,
+      "reference_count": 48,
+      "same_pick_all_three": 10,
+      "references_with_tie": 0
+    },
+    "magiclens_sum": {
+      "single": {
+        "correct": 76,
+        "overedit": 9,
+        "wrong_axis": 11,
+        "tie": 0
+      },
+      "double": {
+        "correct": 19,
+        "missing_A": 22,
+        "missing_B": 7,
+        "tie": 0
+      },
+      "total_correct": 95,
+      "reference_count": 48,
+      "same_pick_all_three": 10,
+      "references_with_tie": 0
+    }
+  },
+  "paired": {
+    "clip4cir_sum -> clip4cir": {
+      "single_accuracy": {
+        "difference_percentage_points": -4.166666666666666,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          -9.375,
+          1.0416666666666665
+        ],
+        "clusters": 12,
+        "replicates": 10000,
+        "warning": "Few independent annotation components; interval unstable"
+      },
+      "overedit": {
+        "difference_percentage_points": 4.166666666666666,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          1.0416666666666665,
+          7.291666666666667
+        ],
+        "clusters": 12,
+        "replicates": 10000,
+        "warning": "Few independent annotation components; interval unstable"
+      },
+      "wrong_axis": {
+        "difference_percentage_points": 0.0,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          -4.166666666666666,
+          4.166666666666666
+        ],
+        "clusters": 12,
+        "replicates": 10000,
+        "warning": "Few independent annotation components; interval unstable"
+      },
+      "double_accuracy": {
+        "difference_percentage_points": 14.583333333333334,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          0.0,
+          33.33333333333333
+        ],
+        "clusters": 12,
+        "replicates": 10000,
+        "warning": "Few independent annotation components; interval unstable"
+      },
+      "omission": {
+        "difference_percentage_points": -14.583333333333334,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          -33.33333333333333,
+          0.0
+        ],
+        "clusters": 12,
+        "replicates": 10000,
+        "warning": "Few independent annotation components; interval unstable"
+      }
+    },
+    "magiclens_sum -> magiclens": {
+      "single_accuracy": {
+        "difference_percentage_points": -23.958333333333336,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          -33.33333333333333,
+          -13.541666666666666
+        ],
+        "clusters": 12,
+        "replicates": 10000,
+        "warning": "Few independent annotation components; interval unstable"
+      },
+      "overedit": {
+        "difference_percentage_points": 22.916666666666664,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          16.666666666666664,
+          29.166666666666668
+        ],
+        "clusters": 12,
+        "replicates": 10000,
+        "warning": "Few independent annotation components; interval unstable"
+      },
+      "wrong_axis": {
+        "difference_percentage_points": 1.0416666666666665,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          -8.333333333333332,
+          9.375
+        ],
+        "clusters": 12,
+        "replicates": 10000,
+        "warning": "Few independent annotation components; interval unstable"
+      },
+      "double_accuracy": {
+        "difference_percentage_points": 25.0,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          14.583333333333334,
+          37.5
+        ],
+        "clusters": 12,
+        "replicates": 10000,
+        "warning": "Few independent annotation components; interval unstable"
+      },
+      "omission": {
+        "difference_percentage_points": -25.0,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          -37.5,
+          -14.583333333333334
+        ],
+        "clusters": 12,
+        "replicates": 10000,
+        "warning": "Few independent annotation components; interval unstable"
+      }
+    },
+    "clip4cir -> magiclens": {
+      "single_accuracy": {
+        "difference_percentage_points": -10.416666666666668,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          -18.75,
+          -1.0416666666666665
+        ],
+        "clusters": 12,
+        "replicates": 10000,
+        "warning": "Few independent annotation components; interval unstable"
+      },
+      "overedit": {
+        "difference_percentage_points": 15.625,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          5.208333333333334,
+          26.041666666666668
+        ],
+        "clusters": 12,
+        "replicates": 10000,
+        "warning": "Few independent annotation components; interval unstable"
+      },
+      "wrong_axis": {
+        "difference_percentage_points": -5.208333333333334,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          -14.583333333333334,
+          3.125
+        ],
+        "clusters": 12,
+        "replicates": 10000,
+        "warning": "Few independent annotation components; interval unstable"
+      },
+      "double_accuracy": {
+        "difference_percentage_points": 20.833333333333336,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          2.083333333333333,
+          41.66666666666667
+        ],
+        "clusters": 12,
+        "replicates": 10000,
+        "warning": "Few independent annotation components; interval unstable"
+      },
+      "omission": {
+        "difference_percentage_points": -20.833333333333336,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          -41.66666666666667,
+          -2.083333333333333
+        ],
+        "clusters": 12,
+        "replicates": 10000,
+        "warning": "Few independent annotation components; interval unstable"
+      }
+    }
+  },
+  "previous_batch": {
+    "clip4cir": {
+      "single": {
+        "correct": 54,
+        "overedit": 16,
+        "wrong_axis": 26,
+        "tie": 0
+      },
+      "double": {
+        "correct": 19,
+        "missing_A": 8,
+        "missing_B": 21,
+        "tie": 0
+      },
+      "total_correct": 73,
+      "reference_count": 48,
+      "same_pick_all_three": 16,
+      "references_with_tie": 0
+    },
+    "clip4cir_sum": {
+      "single": {
+        "correct": 60,
+        "overedit": 7,
+        "wrong_axis": 29,
+        "tie": 0
+      },
+      "double": {
+        "correct": 8,
+        "missing_A": 14,
+        "missing_B": 26,
+        "tie": 0
+      },
+      "total_correct": 68,
+      "reference_count": 48,
+      "same_pick_all_three": 22,
+      "references_with_tie": 0
+    },
+    "magiclens": {
+      "single": {
+        "correct": 56,
+        "overedit": 27,
+        "wrong_axis": 13,
+        "tie": 0
+      },
+      "double": {
+        "correct": 31,
+        "missing_A": 6,
+        "missing_B": 11,
+        "tie": 0
+      },
+      "total_correct": 87,
+      "reference_count": 48,
+      "same_pick_all_three": 8,
+      "references_with_tie": 0
+    },
+    "magiclens_sum": {
+      "single": {
+        "correct": 73,
+        "overedit": 10,
+        "wrong_axis": 13,
+        "tie": 0
+      },
+      "double": {
+        "correct": 18,
+        "missing_A": 9,
+        "missing_B": 21,
+        "tie": 0
+      },
+      "total_correct": 91,
+      "reference_count": 48,
+      "same_pick_all_three": 12,
+      "references_with_tie": 0
+    }
+  },
+  "scene_counts": {
+    "sneaker": {
+      "clip4cir": {
+        "single": {
+          "correct": 5,
+          "overedit": 3,
+          "wrong_axis": 0,
+          "tie": 0
+        },
+        "double": {
+          "correct": 2,
+          "missing_A": 0,
+          "missing_B": 2,
+          "tie": 0
+        },
+        "total_correct": 7,
+        "reference_count": 4,
+        "same_pick_all_three": 1,
+        "references_with_tie": 0
+      },
+      "clip4cir_sum": {
+        "single": {
+          "correct": 6,
+          "overedit": 2,
+          "wrong_axis": 0,
+          "tie": 0
+        },
+        "double": {
+          "correct": 2,
+          "missing_A": 0,
+          "missing_B": 2,
+          "tie": 0
+        },
+        "total_correct": 8,
+        "reference_count": 4,
+        "same_pick_all_three": 0,
+        "references_with_tie": 0
+      },
+      "magiclens": {
+        "single": {
+          "correct": 7,
+          "overedit": 1,
+          "wrong_axis": 0,
+          "tie": 0
+        },
+        "double": {
+          "correct": 4,
+          "missing_A": 0,
+          "missing_B": 0,
+          "tie": 0
+        },
+        "total_correct": 11,
+        "reference_count": 4,
+        "same_pick_all_three": 0,
+        "references_with_tie": 0
+      },
+      "magiclens_sum": {
+        "single": {
+          "correct": 7,
+          "overedit": 1,
+          "wrong_axis": 0,
+          "tie": 0
+        },
+        "double": {
+          "correct": 4,
+          "missing_A": 0,
+          "missing_B": 0,
+          "tie": 0
+        },
+        "total_correct": 11,
+        "reference_count": 4,
+        "same_pick_all_three": 0,
+        "references_with_tie": 0
+      }
+    },
+    "pancake": {
+      "clip4cir": {
+        "single": {
+          "correct": 4,
+          "overedit": 3,
+          "wrong_axis": 1,
+          "tie": 0
+        },
+        "double": {
+          "correct": 3,
+          "missing_A": 0,
+          "missing_B": 1,
+          "tie": 0
+        },
+        "total_correct": 7,
+        "reference_count": 4,
+        "same_pick_all_three": 0,
+        "references_with_tie": 0
+      },
+      "clip4cir_sum": {
+        "single": {
+          "correct": 5,
+          "overedit": 2,
+          "wrong_axis": 1,
+          "tie": 0
+        },
+        "double": {
+          "correct": 2,
+          "missing_A": 0,
+          "missing_B": 2,
+          "tie": 0
+        },
+        "total_correct": 7,
+        "reference_count": 4,
+        "same_pick_all_three": 0,
+        "references_with_tie": 0
+      },
+      "magiclens": {
+        "single": {
+          "correct": 4,
+          "overedit": 3,
+          "wrong_axis": 1,
+          "tie": 0
+        },
+        "double": {
+          "correct": 4,
+          "missing_A": 0,
+          "missing_B": 0,
+          "tie": 0
+        },
+        "total_correct": 8,
+        "reference_count": 4,
+        "same_pick_all_three": 0,
+        "references_with_tie": 0
+      },
+      "magiclens_sum": {
+        "single": {
+          "correct": 8,
+          "overedit": 0,
+          "wrong_axis": 0,
+          "tie": 0
+        },
+        "double": {
+          "correct": 2,
+          "missing_A": 0,
+          "missing_B": 2,
+          "tie": 0
+        },
+        "total_correct": 10,
+        "reference_count": 4,
+        "same_pick_all_three": 0,
+        "references_with_tie": 0
+      }
+    },
+    "mailbox": {
+      "clip4cir": {
+        "single": {
+          "correct": 4,
+          "overedit": 2,
+          "wrong_axis": 2,
+          "tie": 0
+        },
+        "double": {
+          "correct": 1,
+          "missing_A": 1,
+          "missing_B": 2,
+          "tie": 0
+        },
+        "total_correct": 5,
+        "reference_count": 4,
+        "same_pick_all_three": 3,
+        "references_with_tie": 0
+      },
+      "clip4cir_sum": {
+        "single": {
+          "correct": 4,
+          "overedit": 1,
+          "wrong_axis": 3,
+          "tie": 0
+        },
+        "double": {
+          "correct": 1,
+          "missing_A": 1,
+          "missing_B": 2,
+          "tie": 0
+        },
+        "total_correct": 5,
+        "reference_count": 4,
+        "same_pick_all_three": 2,
+        "references_with_tie": 0
+      },
+      "magiclens": {
+        "single": {
+          "correct": 2,
+          "overedit": 2,
+          "wrong_axis": 4,
+          "tie": 0
+        },
+        "double": {
+          "correct": 1,
+          "missing_A": 1,
+          "missing_B": 2,
+          "tie": 0
+        },
+        "total_correct": 3,
+        "reference_count": 4,
+        "same_pick_all_three": 1,
+        "references_with_tie": 0
+      },
+      "magiclens_sum": {
+        "single": {
+          "correct": 4,
+          "overedit": 1,
+          "wrong_axis": 3,
+          "tie": 0
+        },
+        "double": {
+          "correct": 0,
+          "missing_A": 3,
+          "missing_B": 1,
+          "tie": 0
+        },
+        "total_correct": 4,
+        "reference_count": 4,
+        "same_pick_all_three": 3,
+        "references_with_tie": 0
+      }
+    },
+    "lighthouse": {
+      "clip4cir": {
+        "single": {
+          "correct": 5,
+          "overedit": 2,
+          "wrong_axis": 1,
+          "tie": 0
+        },
+        "double": {
+          "correct": 2,
+          "missing_A": 2,
+          "missing_B": 0,
+          "tie": 0
+        },
+        "total_correct": 7,
+        "reference_count": 4,
+        "same_pick_all_three": 0,
+        "references_with_tie": 0
+      },
+      "clip4cir_sum": {
+        "single": {
+          "correct": 5,
+          "overedit": 2,
+          "wrong_axis": 1,
+          "tie": 0
+        },
+        "double": {
+          "correct": 3,
+          "missing_A": 1,
+          "missing_B": 0,
+          "tie": 0
+        },
+        "total_correct": 8,
+        "reference_count": 4,
+        "same_pick_all_three": 0,
+        "references_with_tie": 0
+      },
+      "magiclens": {
+        "single": {
+          "correct": 5,
+          "overedit": 3,
+          "wrong_axis": 0,
+          "tie": 0
+        },
+        "double": {
+          "correct": 3,
+          "missing_A": 1,
+          "missing_B": 0,
+          "tie": 0
+        },
+        "total_correct": 8,
+        "reference_count": 4,
+        "same_pick_all_three": 1,
+        "references_with_tie": 0
+      },
+      "magiclens_sum": {
+        "single": {
+          "correct": 7,
+          "overedit": 0,
+          "wrong_axis": 1,
+          "tie": 0
+        },
+        "double": {
+          "correct": 2,
+          "missing_A": 2,
+          "missing_B": 0,
+          "tie": 0
+        },
+        "total_correct": 9,
+        "reference_count": 4,
+        "same_pick_all_three": 1,
+        "references_with_tie": 0
+      }
+    },
+    "sushi": {
+      "clip4cir": {
+        "single": {
+          "correct": 4,
+          "overedit": 1,
+          "wrong_axis": 3,
+          "tie": 0
+        },
+        "double": {
+          "correct": 0,
+          "missing_A": 2,
+          "missing_B": 2,
+          "tie": 0
+        },
+        "total_correct": 4,
+        "reference_count": 4,
+        "same_pick_all_three": 2,
+        "references_with_tie": 0
+      },
+      "clip4cir_sum": {
+        "single": {
+          "correct": 5,
+          "overedit": 1,
+          "wrong_axis": 2,
+          "tie": 0
+        },
+        "double": {
+          "correct": 0,
+          "missing_A": 2,
+          "missing_B": 2,
+          "tie": 0
+        },
+        "total_correct": 5,
+        "reference_count": 4,
+        "same_pick_all_three": 1,
+        "references_with_tie": 0
+      },
+      "magiclens": {
+        "single": {
+          "correct": 4,
+          "overedit": 4,
+          "wrong_axis": 0,
+          "tie": 0
+        },
+        "double": {
+          "correct": 4,
+          "missing_A": 0,
+          "missing_B": 0,
+          "tie": 0
+        },
+        "total_correct": 8,
+        "reference_count": 4,
+        "same_pick_all_three": 1,
+        "references_with_tie": 0
+      },
+      "magiclens_sum": {
+        "single": {
+          "correct": 5,
+          "overedit": 1,
+          "wrong_axis": 2,
+          "tie": 0
+        },
+        "double": {
+          "correct": 1,
+          "missing_A": 2,
+          "missing_B": 1,
+          "tie": 0
+        },
+        "total_correct": 6,
+        "reference_count": 4,
+        "same_pick_all_three": 1,
+        "references_with_tie": 0
+      }
+    },
+    "pitcher": {
+      "clip4cir": {
+        "single": {
+          "correct": 6,
+          "overedit": 1,
+          "wrong_axis": 1,
+          "tie": 0
+        },
+        "double": {
+          "correct": 1,
+          "missing_A": 2,
+          "missing_B": 1,
+          "tie": 0
+        },
+        "total_correct": 7,
+        "reference_count": 4,
+        "same_pick_all_three": 1,
+        "references_with_tie": 0
+      },
+      "clip4cir_sum": {
+        "single": {
+          "correct": 5,
+          "overedit": 1,
+          "wrong_axis": 2,
+          "tie": 0
+        },
+        "double": {
+          "correct": 1,
+          "missing_A": 2,
+          "missing_B": 1,
+          "tie": 0
+        },
+        "total_correct": 6,
+        "reference_count": 4,
+        "same_pick_all_three": 2,
+        "references_with_tie": 0
+      },
+      "magiclens": {
+        "single": {
+          "correct": 6,
+          "overedit": 2,
+          "wrong_axis": 0,
+          "tie": 0
+        },
+        "double": {
+          "correct": 2,
+          "missing_A": 0,
+          "missing_B": 2,
+          "tie": 0
+        },
+        "total_correct": 8,
+        "reference_count": 4,
+        "same_pick_all_three": 0,
+        "references_with_tie": 0
+      },
+      "magiclens_sum": {
+        "single": {
+          "correct": 5,
+          "overedit": 1,
+          "wrong_axis": 2,
+          "tie": 0
+        },
+        "double": {
+          "correct": 1,
+          "missing_A": 2,
+          "missing_B": 1,
+          "tie": 0
+        },
+        "total_correct": 6,
+        "reference_count": 4,
+        "same_pick_all_three": 2,
+        "references_with_tie": 0
+      }
+    },
+    "washer": {
+      "clip4cir": {
+        "single": {
+          "correct": 4,
+          "overedit": 0,
+          "wrong_axis": 4,
+          "tie": 0
+        },
+        "double": {
+          "correct": 0,
+          "missing_A": 4,
+          "missing_B": 0,
+          "tie": 0
+        },
+        "total_correct": 4,
+        "reference_count": 4,
+        "same_pick_all_three": 4,
+        "references_with_tie": 0
+      },
+      "clip4cir_sum": {
+        "single": {
+          "correct": 4,
+          "overedit": 0,
+          "wrong_axis": 4,
+          "tie": 0
+        },
+        "double": {
+          "correct": 0,
+          "missing_A": 4,
+          "missing_B": 0,
+          "tie": 0
+        },
+        "total_correct": 4,
+        "reference_count": 4,
+        "same_pick_all_three": 4,
+        "references_with_tie": 0
+      },
+      "magiclens": {
+        "single": {
+          "correct": 3,
+          "overedit": 3,
+          "wrong_axis": 2,
+          "tie": 0
+        },
+        "double": {
+          "correct": 2,
+          "missing_A": 2,
+          "missing_B": 0,
+          "tie": 0
+        },
+        "total_correct": 5,
+        "reference_count": 4,
+        "same_pick_all_three": 2,
+        "references_with_tie": 0
+      },
+      "magiclens_sum": {
+        "single": {
+          "correct": 7,
+          "overedit": 1,
+          "wrong_axis": 0,
+          "tie": 0
+        },
+        "double": {
+          "correct": 2,
+          "missing_A": 2,
+          "missing_B": 0,
+          "tie": 0
+        },
+        "total_correct": 9,
+        "reference_count": 4,
+        "same_pick_all_three": 0,
+        "references_with_tie": 0
+      }
+    },
+    "easel": {
+      "clip4cir": {
+        "single": {
+          "correct": 7,
+          "overedit": 1,
+          "wrong_axis": 0,
+          "tie": 0
+        },
+        "double": {
+          "correct": 4,
+          "missing_A": 0,
+          "missing_B": 0,
+          "tie": 0
+        },
+        "total_correct": 11,
+        "reference_count": 4,
+        "same_pick_all_three": 0,
+        "references_with_tie": 0
+      },
+      "clip4cir_sum": {
+        "single": {
+          "correct": 7,
+          "overedit": 1,
+          "wrong_axis": 0,
+          "tie": 0
+        },
+        "double": {
+          "correct": 3,
+          "missing_A": 1,
+          "missing_B": 0,
+          "tie": 0
+        },
+        "total_correct": 10,
+        "reference_count": 4,
+        "same_pick_all_three": 0,
+        "references_with_tie": 0
+      },
+      "magiclens": {
+        "single": {
+          "correct": 6,
+          "overedit": 2,
+          "wrong_axis": 0,
+          "tie": 0
+        },
+        "double": {
+          "correct": 4,
+          "missing_A": 0,
+          "missing_B": 0,
+          "tie": 0
+        },
+        "total_correct": 10,
+        "reference_count": 4,
+        "same_pick_all_three": 0,
+        "references_with_tie": 0
+      },
+      "magiclens_sum": {
+        "single": {
+          "correct": 8,
+          "overedit": 0,
+          "wrong_axis": 0,
+          "tie": 0
+        },
+        "double": {
+          "correct": 4,
+          "missing_A": 0,
+          "missing_B": 0,
+          "tie": 0
+        },
+        "total_correct": 12,
+        "reference_count": 4,
+        "same_pick_all_three": 0,
+        "references_with_tie": 0
+      }
+    },
+    "chess": {
+      "clip4cir": {
+        "single": {
+          "correct": 5,
+          "overedit": 0,
+          "wrong_axis": 3,
+          "tie": 0
+        },
+        "double": {
+          "correct": 1,
+          "missing_A": 2,
+          "missing_B": 1,
+          "tie": 0
+        },
+        "total_correct": 6,
+        "reference_count": 4,
+        "same_pick_all_three": 2,
+        "references_with_tie": 0
+      },
+      "clip4cir_sum": {
+        "single": {
+          "correct": 5,
+          "overedit": 0,
+          "wrong_axis": 3,
+          "tie": 0
+        },
+        "double": {
+          "correct": 0,
+          "missing_A": 4,
+          "missing_B": 0,
+          "tie": 0
+        },
+        "total_correct": 5,
+        "reference_count": 4,
+        "same_pick_all_three": 3,
+        "references_with_tie": 0
+      },
+      "magiclens": {
+        "single": {
+          "correct": 4,
+          "overedit": 1,
+          "wrong_axis": 3,
+          "tie": 0
+        },
+        "double": {
+          "correct": 1,
+          "missing_A": 1,
+          "missing_B": 2,
+          "tie": 0
+        },
+        "total_correct": 5,
+        "reference_count": 4,
+        "same_pick_all_three": 2,
+        "references_with_tie": 0
+      },
+      "magiclens_sum": {
+        "single": {
+          "correct": 6,
+          "overedit": 0,
+          "wrong_axis": 2,
+          "tie": 0
+        },
+        "double": {
+          "correct": 0,
+          "missing_A": 4,
+          "missing_B": 0,
+          "tie": 0
+        },
+        "total_correct": 6,
+        "reference_count": 4,
+        "same_pick_all_three": 2,
+        "references_with_tie": 0
+      }
+    },
+    "tent": {
+      "clip4cir": {
+        "single": {
+          "correct": 7,
+          "overedit": 0,
+          "wrong_axis": 1,
+          "tie": 0
+        },
+        "double": {
+          "correct": 1,
+          "missing_A": 2,
+          "missing_B": 1,
+          "tie": 0
+        },
+        "total_correct": 8,
+        "reference_count": 4,
+        "same_pick_all_three": 1,
+        "references_with_tie": 0
+      },
+      "clip4cir_sum": {
+        "single": {
+          "correct": 7,
+          "overedit": 0,
+          "wrong_axis": 1,
+          "tie": 0
+        },
+        "double": {
+          "correct": 0,
+          "missing_A": 2,
+          "missing_B": 2,
+          "tie": 0
+        },
+        "total_correct": 7,
+        "reference_count": 4,
+        "same_pick_all_three": 1,
+        "references_with_tie": 0
+      },
+      "magiclens": {
+        "single": {
+          "correct": 4,
+          "overedit": 3,
+          "wrong_axis": 1,
+          "tie": 0
+        },
+        "double": {
+          "correct": 2,
+          "missing_A": 2,
+          "missing_B": 0,
+          "tie": 0
+        },
+        "total_correct": 6,
+        "reference_count": 4,
+        "same_pick_all_three": 0,
+        "references_with_tie": 0
+      },
+      "magiclens_sum": {
+        "single": {
+          "correct": 7,
+          "overedit": 1,
+          "wrong_axis": 0,
+          "tie": 0
+        },
+        "double": {
+          "correct": 1,
+          "missing_A": 3,
+          "missing_B": 0,
+          "tie": 0
+        },
+        "total_correct": 8,
+        "reference_count": 4,
+        "same_pick_all_three": 0,
+        "references_with_tie": 0
+      }
+    },
+    "train": {
+      "clip4cir": {
+        "single": {
+          "correct": 6,
+          "overedit": 2,
+          "wrong_axis": 0,
+          "tie": 0
+        },
+        "double": {
+          "correct": 2,
+          "missing_A": 2,
+          "missing_B": 0,
+          "tie": 0
+        },
+        "total_correct": 8,
+        "reference_count": 4,
+        "same_pick_all_three": 0,
+        "references_with_tie": 0
+      },
+      "clip4cir_sum": {
+        "single": {
+          "correct": 6,
+          "overedit": 2,
+          "wrong_axis": 0,
+          "tie": 0
+        },
+        "double": {
+          "correct": 2,
+          "missing_A": 2,
+          "missing_B": 0,
+          "tie": 0
+        },
+        "total_correct": 8,
+        "reference_count": 4,
+        "same_pick_all_three": 0,
+        "references_with_tie": 0
+      },
+      "magiclens": {
+        "single": {
+          "correct": 4,
+          "overedit": 3,
+          "wrong_axis": 1,
+          "tie": 0
+        },
+        "double": {
+          "correct": 2,
+          "missing_A": 2,
+          "missing_B": 0,
+          "tie": 0
+        },
+        "total_correct": 6,
+        "reference_count": 4,
+        "same_pick_all_three": 2,
+        "references_with_tie": 0
+      },
+      "magiclens_sum": {
+        "single": {
+          "correct": 7,
+          "overedit": 1,
+          "wrong_axis": 0,
+          "tie": 0
+        },
+        "double": {
+          "correct": 1,
+          "missing_A": 3,
+          "missing_B": 0,
+          "tie": 0
+        },
+        "total_correct": 8,
+        "reference_count": 4,
+        "same_pick_all_three": 0,
+        "references_with_tie": 0
+      }
+    },
+    "soap": {
+      "clip4cir": {
+        "single": {
+          "correct": 6,
+          "overedit": 1,
+          "wrong_axis": 1,
+          "tie": 0
+        },
+        "double": {
+          "correct": 4,
+          "missing_A": 0,
+          "missing_B": 0,
+          "tie": 0
+        },
+        "total_correct": 10,
+        "reference_count": 4,
+        "same_pick_all_three": 0,
+        "references_with_tie": 0
+      },
+      "clip4cir_sum": {
+        "single": {
+          "correct": 8,
+          "overedit": 0,
+          "wrong_axis": 0,
+          "tie": 0
+        },
+        "double": {
+          "correct": 0,
+          "missing_A": 1,
+          "missing_B": 3,
+          "tie": 0
+        },
+        "total_correct": 8,
+        "reference_count": 4,
+        "same_pick_all_three": 0,
+        "references_with_tie": 0
+      },
+      "magiclens": {
+        "single": {
+          "correct": 4,
+          "overedit": 4,
+          "wrong_axis": 0,
+          "tie": 0
+        },
+        "double": {
+          "correct": 2,
+          "missing_A": 0,
+          "missing_B": 2,
+          "tie": 0
+        },
+        "total_correct": 6,
+        "reference_count": 4,
+        "same_pick_all_three": 1,
+        "references_with_tie": 0
+      },
+      "magiclens_sum": {
+        "single": {
+          "correct": 5,
+          "overedit": 2,
+          "wrong_axis": 1,
+          "tie": 0
+        },
+        "double": {
+          "correct": 1,
+          "missing_A": 1,
+          "missing_B": 2,
+          "tie": 0
+        },
+        "total_correct": 6,
+        "reference_count": 4,
+        "same_pick_all_three": 1,
+        "references_with_tie": 0
+      }
+    }
+  }
+}

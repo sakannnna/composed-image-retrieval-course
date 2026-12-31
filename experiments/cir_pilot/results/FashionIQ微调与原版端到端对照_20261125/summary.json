@@ -1,0 +1,74 @@
+{
+  "metrics": {
+    "covered": {
+      "original": 37,
+      "adapted": 42,
+      "gained": 12,
+      "lost": 7,
+      "interval": {
+        "difference_percentage_points": 2.5,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          -1.5544041450777202,
+          6.796116504854369
+        ],
+        "clusters": 182,
+        "replicates": 10000,
+        "warning": null
+      }
+    },
+    "initial": {
+      "original": 8,
+      "adapted": 10,
+      "gained": 4,
+      "lost": 2,
+      "interval": {
+        "difference_percentage_points": 1.0,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          -1.463593974175036,
+          3.535353535353535
+        ],
+        "clusters": 182,
+        "replicates": 10000,
+        "warning": null
+      }
+    },
+    "final": {
+      "original": 17,
+      "adapted": 19,
+      "gained": 6,
+      "lost": 4,
+      "interval": {
+        "difference_percentage_points": 1.0,
+        "paired_cluster_bootstrap_95_percentile_interval": [
+          -2.0202020202020203,
+          4.081632653061225
+        ],
+        "clusters": 182,
+        "replicates": 10000,
+        "warning": null
+      }
+    }
+  },
+  "coverage_groups": {
+    "仅微调版": {
+      "n": 12,
+      "original": 0,
+      "adapted": 5
+    },
+    "仅原版": {
+      "n": 7,
+      "original": 3,
+      "adapted": 0
+    },
+    "两者都进入": {
+      "n": 30,
+      "original": 14,
+      "adapted": 14
+    },
+    "两者都漏掉": {
+      "n": 151,
+      "original": 0,
+      "adapted": 0
+    }
+  }
+}

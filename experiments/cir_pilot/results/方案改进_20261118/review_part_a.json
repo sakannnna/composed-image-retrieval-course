@@ -1,0 +1,213 @@
+{
+  "reviewer": "find_vlm_runtime",
+  "dataset": "MA-CIR",
+  "sample_scope": "100条开发查询中，纯VLM重排误伤的前6条，由主agent指定；不是随机代表样本。",
+  "source_rankings": {
+    "baseline": "./experiments\\cir_pilot\\results\\pilot\\lincir_rankings.json",
+    "reranked": "./experiments\\cir_pilot\\results\\方案试跑_20261118\\vlm100\\score_ablation\\direct_semantic_only_rankings.json"
+  },
+  "image_directory": "./experiments\\cir_pilot\\data\\MACIR_dataset\\images",
+  "visual_method": "联系表直接从当前data/MACIR_dataset/images原始JPG读取，保留整图及比例；已逐页使用view_image实际观察。未依赖旧展示缩略图。",
+  "contact_sheets": [
+    "./experiments\\cir_pilot\\results\\方案改进_20261118\\review_part_a_contact_1.png",
+    "./experiments\\cir_pilot\\results\\方案改进_20261118\\review_part_a_contact_2.png"
+  ],
+  "summary": {
+    "clear_operation_or_referent_failures": [
+      1844,
+      1293,
+      981,
+      183
+    ],
+    "positive_requirement_met_but_extra_changes": [
+      1555,
+      1012
+    ],
+    "interpretation": "4条是明确的删除/替换或指代失败；另2条满足了显式正向要求但增加额外对象，需区分最小编辑与单目标标注。类别可重叠。",
+    "shared_improvement_hypothesis": "可验证“目标定位→操作成立→其他内容保持”的分项核验，尤其删除/替换需检查旧目标消失。对添加场景的额外变化应软惩罚，避免把未标注候选一律视为负例。此处只是待试验方案，不声称改进已有效。"
+  },
+  "evaluation_boundary": "不改标签、不改官方指标；人工评价只解释行为。semantic_score为模型输出分数，不能当作校准概率或正确率。所有策略须通用于查询，不按query_id设规则。",
+  "cases": [
+    {
+      "query_id": 1844,
+      "instruction": "Omit the farther one",
+      "condition_type": "remove",
+      "composition_type": "spatial_reasoning",
+      "reference_image": "3350144292_acb1c75ea0_o.jpg",
+      "target_image": "3350144292_acb1c75ea0_o_edit_2.jpg",
+      "baseline_top1_image": "3350144292_acb1c75ea0_o_edit_2.jpg",
+      "reranked_top1_image": "3350144292_acb1c75ea0_o_edit_7.jpg",
+      "baseline_target_rank": 1,
+      "reranked_target_rank": 2,
+      "baseline_top1_semantic_score": 0.9740425944328308,
+      "reranked_top1_semantic_score": 0.9859364032745361,
+      "semantic_margin_over_target": 0.011893808841705322,
+      "instruction_zh": "去掉更远的那只。",
+      "categories": [
+        "明确未执行修改",
+        "新增不必要变化或未保留主体"
+      ],
+      "certainty": "高",
+      "reference_evidence": "原图左前方有一只大海豹，右后方有一只较小、较远的海豹。",
+      "baseline_evidence": "指定目标删除右后方较远的海豹，保留左前方海豹。",
+      "reranked_evidence": "新首位仍有原来的两只海豹，还在右下方增加另一只；没有删除所指的远处海豹。",
+      "judgment": "明确的删除操作失败，不是仅因单目标标注导致的分数下降。",
+      "improvement_direction": [
+        "先在参考图确定“更远的那只”为右后方对象，再核对该对象在候选中是否消失。",
+        "删除操作应同时检查目标缺失和非目标对象保留，不能只检查场景/主体相似。"
+      ],
+      "presentation_line": "要求去掉远处那只，新首位却保留它并多加一只。"
+    },
+    {
+      "query_id": 1555,
+      "instruction": "Include the person that is standing on the concrete bench and holding a skateboard vertically in his hands.",
+      "condition_type": "add",
+      "composition_type": "action",
+      "reference_image": "1018881953_a1ea1a97fb_o_edit_3.jpg",
+      "target_image": "1018881953_a1ea1a97fb_o_edit_1.jpg",
+      "baseline_top1_image": "1018881953_a1ea1a97fb_o_edit_1.jpg",
+      "reranked_top1_image": "1018881953_a1ea1a97fb_o_edit_7.jpg",
+      "baseline_target_rank": 1,
+      "reranked_target_rank": 3,
+      "baseline_top1_semantic_score": 0.5926666259765625,
+      "reranked_top1_semantic_score": 0.7310585379600525,
+      "semantic_margin_over_target": 0.13839191198349,
+      "instruction_zh": "加入一个站在水泥长凳上、手中竖握滑板的人。",
+      "categories": [
+        "新增不必要变化或未保留主体",
+        "语义也合理但单目标标注"
+      ],
+      "certainty": "额外人物存在：高；是否作为语义等价正例：中，取决于是否要求最小编辑",
+      "reference_evidence": "参考图是没有人的水泥长凳场景。",
+      "baseline_evidence": "指定目标只加入站在凳上、竖握黄色滑板的人。",
+      "reranked_evidence": "新首位同样有这个站在凳上竖握滑板的人，同时另有一个做滑板动作的人和一个站在草地上的人。",
+      "judgment": "不能说新图漏掉动作/位置条件；正向要求已满足。可批评的是额外加入了两个未请求的人。按最小编辑理解它较差，按仅要求存在指定人物理解它仍有语义相关性；官方单目标排名仍应照算。",
+      "improvement_direction": [
+        "将“要求是否出现”与“是否带来未要求的额外变化”分开打分，后者宜作为软约束，不把所有额外对象都硬判错。",
+        "使用参考图与候选差异描述，明确多出的人数和动作；保持官方指标与人工语义审查两个独立结果。"
+      ],
+      "presentation_line": "要求的人确实加上了，但还多出另外两个人；这属于额外变化，不是漏掉指定姿态。",
+      "correction_note": "撤回此前“新首位没有站凳竖握滑板者”的误判。当前原图明确包含该人物。"
+    },
+    {
+      "query_id": 1293,
+      "instruction": "Interchange the person that is standing on the concrete bench and holding a skateboard vertically in his hands, with a person sitting",
+      "condition_type": "replace",
+      "composition_type": "action",
+      "reference_image": "1018881953_a1ea1a97fb_o.jpg",
+      "target_image": "1018881953_a1ea1a97fb_o_edit_5.jpg",
+      "baseline_top1_image": "1018881953_a1ea1a97fb_o_edit_5.jpg",
+      "reranked_top1_image": "1018881953_a1ea1a97fb_o_edit_6.jpg",
+      "baseline_target_rank": 1,
+      "reranked_target_rank": 3,
+      "baseline_top1_semantic_score": 0.9324532747268677,
+      "reranked_top1_semantic_score": 0.957912266254425,
+      "semantic_margin_over_target": 0.025458991527557373,
+      "instruction_zh": "把站在水泥长凳上、手中竖握滑板的人换成坐着的人。",
+      "categories": [
+        "明确未执行修改",
+        "新增不必要变化或未保留主体"
+      ],
+      "certainty": "高",
+      "reference_evidence": "左边人物站在凳上并竖握黄色滑板，另一个人在长凳上方做滑板动作。",
+      "baseline_evidence": "指定目标把左边竖握滑板的人换为坐在凳上的人；旁边做滑板动作的人保留。",
+      "reranked_evidence": "新首位保留原来竖握滑板的人与滑板动作人物，只在右侧草地增加坐着的人。",
+      "judgment": "出现了“坐人”并不等于完成“把特定站立者替换掉”。这是明确将替换当成添加的错误。",
+      "improvement_direction": [
+        "把replace分解为“被指代的旧主体已移除/改变”与“所需新状态出现”，两者均需满足。",
+        "分别核对目标人物和非目标人物，防止用画面其他位置的新对象满足文本。"
+      ],
+      "presentation_line": "要求替换站立者，新首位却保留他，只在旁边加了坐着的人。"
+    },
+    {
+      "query_id": 981,
+      "instruction": "Substitute the fish that is closer to the camera with a seal",
+      "condition_type": "replace",
+      "composition_type": "spatial_reasoning",
+      "reference_image": "9477983568_1599483306_o.jpg",
+      "target_image": "9477983568_1599483306_o_edit_4.jpg",
+      "baseline_top1_image": "9477983568_1599483306_o_edit_4.jpg",
+      "reranked_top1_image": "9477983568_1599483306_o_edit_6.jpg",
+      "baseline_target_rank": 1,
+      "reranked_target_rank": 2,
+      "baseline_top1_semantic_score": 0.9399133324623108,
+      "reranked_top1_semantic_score": 0.9465966820716858,
+      "semantic_margin_over_target": 0.006683349609375,
+      "instruction_zh": "把更靠近镜头的鱼换成海豹。",
+      "categories": [
+        "明确未执行修改",
+        "新增不必要变化或未保留主体"
+      ],
+      "certainty": "高",
+      "reference_evidence": "画面有前后两条主要的条纹鱼；右下方较大鱼更靠近镜头。",
+      "baseline_evidence": "指定目标移除前景较近的鱼，在其区域出现海豹，后方鱼保留。",
+      "reranked_evidence": "新首位保留前后两条鱼，仅在画面右上方增加一只海豹。",
+      "judgment": "满足了“出现海豹”，却未执行“替换近处鱼”。与1293呈现相同的替换/添加混淆。",
+      "improvement_direction": [
+        "明确近处鱼的参考位置，检查其是否仍存在，而不是只检查候选是否出现seal。",
+        "把对象定位和操作核验分开，可先输出参考图目标描述再对候选判定。"
+      ],
+      "presentation_line": "海豹出现了，但应该被替换的近处鱼仍在；新首位只是额外添加。"
+    },
+    {
+      "query_id": 1012,
+      "instruction": "Include a horse drawing at the top",
+      "condition_type": "add",
+      "composition_type": "top_bottom",
+      "reference_image": "3112739384_e026bc5d04_o_edit_3.jpg",
+      "target_image": "3112739384_e026bc5d04_o_edit_2.jpg",
+      "baseline_top1_image": "3112739384_e026bc5d04_o_edit_2.jpg",
+      "reranked_top1_image": "3112739384_e026bc5d04_o.jpg",
+      "baseline_target_rank": 1,
+      "reranked_target_rank": 3,
+      "baseline_top1_semantic_score": 0.8933094143867493,
+      "reranked_top1_semantic_score": 0.9241418242454529,
+      "semantic_margin_over_target": 0.030832409858703613,
+      "instruction_zh": "在上方加入一幅马的图画。",
+      "categories": [
+        "新增不必要变化或未保留主体",
+        "语义也合理但单目标标注"
+      ],
+      "certainty": "上下两幅马及额外变化：高；是否语义等价：中，文字没有明确写只能有一幅",
+      "reference_evidence": "参考图为近乎空白的白色画面。",
+      "baseline_evidence": "指定目标仅在上方出现一幅马的图画，下方留白。",
+      "reranked_evidence": "新首位上方有符合要求的马图，下方又多了一幅反向的马图。",
+      "judgment": "不能说没有在上方加马；上方要求已经满足。按最小编辑理解，下方马是未请求的额外变化；若仅按文字存在条件，两张都可以有语义相关性。官方只指定一张目标，因此人工解释不能直接改分。",
+      "improvement_direction": [
+        "增加“非请求区域是否产生新增对象”的柔性核验，区分上方目标成立与下方额外变化。",
+        "对add指令谨慎引入数量约束：文字a并不总足以证明其他对象必须不存在，避免过度惩罚真实自然图。"
+      ],
+      "presentation_line": "上方马确实存在，但下方也多了一幅；要区分正向条件成立与额外变化。"
+    },
+    {
+      "query_id": 183,
+      "instruction": "Make the animal that is positioned closer to the camera into a horse",
+      "condition_type": "replace",
+      "composition_type": "spatial_reasoning",
+      "reference_image": "318026910_159a1e30f0_o.jpg",
+      "target_image": "318026910_159a1e30f0_o_edit_4.jpg",
+      "baseline_top1_image": "318026910_159a1e30f0_o_edit_4.jpg",
+      "reranked_top1_image": "318026910_159a1e30f0_o_edit_5.jpg",
+      "baseline_target_rank": 1,
+      "reranked_target_rank": 3,
+      "baseline_top1_semantic_score": 0.7772998809814453,
+      "reranked_top1_semantic_score": 0.851952850818634,
+      "semantic_margin_over_target": 0.07465296983718872,
+      "instruction_zh": "把更靠近镜头的动物变成马。",
+      "categories": [
+        "明确未执行修改",
+        "新增不必要变化或未保留主体"
+      ],
+      "certainty": "高",
+      "reference_evidence": "左前方有一只正对镜头、体型较大的山羊，右后方有另一只背向镜头的山羊。",
+      "baseline_evidence": "指定目标将左前方近处山羊换成马，保留右后方山羊。",
+      "reranked_evidence": "新首位保留左前方近处山羊，把右后方山羊所在位置改成马。",
+      "judgment": "执行了某个动物变马，却选错了被指代的对象。不是单目标标注的偶然惩罚，而是近远关系定位失败。",
+      "improvement_direction": [
+        "先根据参考图建立近处/远处对象对应，再核验被编辑的是同一个对象。",
+        "把“选对编辑对象”单列为判分项，并检查非目标对象是否被不必要地改变。"
+      ],
+      "presentation_line": "变成马的是远处动物，真正被要求修改的近处动物还在。"
+    }
+  ]
+}

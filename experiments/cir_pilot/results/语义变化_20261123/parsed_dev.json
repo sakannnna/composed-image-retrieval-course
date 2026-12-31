@@ -1,0 +1,2046 @@
+[
+  {
+    "qid": 6,
+    "instruction": "Embed the cup.",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of cup"
+  },
+  {
+    "qid": 13,
+    "instruction": "Remove a dog that is ahead of the other dog",
+    "operation": "remove",
+    "old": "a photo of dog",
+    "new": null
+  },
+  {
+    "qid": 21,
+    "instruction": "Reassign the left giraffe to a monkey",
+    "operation": "replace",
+    "old": "a photo of giraffe",
+    "new": "a photo of monkey"
+  },
+  {
+    "qid": 23,
+    "instruction": "Append the container used for holding and drinking liquids.",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of container used for holding and drinking liquids"
+  },
+  {
+    "qid": 26,
+    "instruction": "Change the gray helmet to black",
+    "operation": "replace",
+    "old": "a photo of gray helmet",
+    "new": "a photo of black helmet"
+  },
+  {
+    "qid": 28,
+    "instruction": "Reassign a dog that is ahead of the other dog to an alpaca",
+    "operation": "replace",
+    "old": "a photo of dog",
+    "new": "a photo of alpaca"
+  },
+  {
+    "qid": 31,
+    "instruction": "Remove the flower.",
+    "operation": "remove",
+    "old": "a photo of flower",
+    "new": null
+  },
+  {
+    "qid": 32,
+    "instruction": "Reassign the person that is slower than the other one to a car",
+    "operation": "replace",
+    "old": "a photo of person",
+    "new": "a photo of car"
+  },
+  {
+    "qid": 45,
+    "instruction": "Remove the top rat from the two",
+    "operation": "remove",
+    "old": "a photo of rat",
+    "new": null
+  },
+  {
+    "qid": 48,
+    "instruction": "Reassign the bigger one to a monkey",
+    "operation": "replace",
+    "old": null,
+    "new": "a photo of monkey"
+  },
+  {
+    "qid": 49,
+    "instruction": "Withdraw the smaller one",
+    "operation": "remove",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 51,
+    "instruction": "Interchange the penguin that is in front of the other penguin with a snowman",
+    "operation": "replace",
+    "old": "a photo of penguin",
+    "new": "a photo of snowman"
+  },
+  {
+    "qid": 57,
+    "instruction": "Withdraw the closer one",
+    "operation": "remove",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 58,
+    "instruction": "With a dog in the right side of the image",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of dog"
+  },
+  {
+    "qid": 60,
+    "instruction": "Append the rat at the top",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of rat"
+  },
+  {
+    "qid": 80,
+    "instruction": "With a fish on top",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of fish"
+  },
+  {
+    "qid": 83,
+    "instruction": "Make the person and his skateboard mid-air above the bench, performing a trick, into a person sitting",
+    "operation": "replace",
+    "old": "a photo of person and his skateboard mid air above bench",
+    "new": "a photo of person sitting"
+  },
+  {
+    "qid": 88,
+    "instruction": "Clear the smaller bear",
+    "operation": "remove",
+    "old": "a photo of bear",
+    "new": null
+  },
+  {
+    "qid": 91,
+    "instruction": "Make the guitar into a backpack",
+    "operation": "replace",
+    "old": "a photo of guitar",
+    "new": "a photo of backpack"
+  },
+  {
+    "qid": 93,
+    "instruction": "Append the kitten that is standing and looking to the side",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of kitten"
+  },
+  {
+    "qid": 95,
+    "instruction": "Add a right one",
+    "operation": "add",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 99,
+    "instruction": "Insert a household appliance designed to clean clothes and textiles by agitating them in water with detergent",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of household appliance designed to clean clothes and textiles by agitating them in water with detergent"
+  },
+  {
+    "qid": 101,
+    "instruction": "Extract the fish that is closer to the camera",
+    "operation": "remove",
+    "old": "a photo of fish",
+    "new": null
+  },
+  {
+    "qid": 105,
+    "instruction": "Eliminate the black one",
+    "operation": "remove",
+    "old": "a photo of black object",
+    "new": null
+  },
+  {
+    "qid": 114,
+    "instruction": "Exchange the flower for a trophy",
+    "operation": "replace",
+    "old": "a photo of flower",
+    "new": "a photo of trophy"
+  },
+  {
+    "qid": 128,
+    "instruction": "Alternate a tissue with a sink",
+    "operation": "replace",
+    "old": "a photo of tissue",
+    "new": "a photo of sink"
+  },
+  {
+    "qid": 130,
+    "instruction": "Detach the white ice cream",
+    "operation": "remove",
+    "old": "a photo of white ice cream",
+    "new": null
+  },
+  {
+    "qid": 144,
+    "instruction": "Include the gray helmet",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of gray helmet"
+  },
+  {
+    "qid": 149,
+    "instruction": "Get rid of a slower ship that is slightly behind the other ship",
+    "operation": "remove",
+    "old": "a photo of slower ship",
+    "new": null
+  },
+  {
+    "qid": 159,
+    "instruction": "Substitute the white ice cream with a lemon",
+    "operation": "replace",
+    "old": "a photo of white ice cream",
+    "new": "a photo of lemon"
+  },
+  {
+    "qid": 162,
+    "instruction": "Add a white ice cream",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of white ice cream"
+  },
+  {
+    "qid": 173,
+    "instruction": "Attach the flower.",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of flower"
+  },
+  {
+    "qid": 175,
+    "instruction": "Enclose the dog that is sitting upright",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of dog"
+  },
+  {
+    "qid": 183,
+    "instruction": "Make the animal that is positioned closer to the camera into a horse",
+    "operation": "replace",
+    "old": "a photo of animal",
+    "new": "a photo of horse"
+  },
+  {
+    "qid": 190,
+    "instruction": "Append the deer in the top part of the image",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of deer"
+  },
+  {
+    "qid": 195,
+    "instruction": "Clear the bottom object",
+    "operation": "remove",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 198,
+    "instruction": "Make the bottom knife into chopsticks",
+    "operation": "replace",
+    "old": "a photo of knife",
+    "new": "a photo of chopsticks"
+  },
+  {
+    "qid": 199,
+    "instruction": "Extract the person that is slower than the other one",
+    "operation": "remove",
+    "old": "a photo of person",
+    "new": null
+  },
+  {
+    "qid": 203,
+    "instruction": "Remove a left one",
+    "operation": "remove",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 204,
+    "instruction": "Exchange a plumbing fixture designed for the disposal of human waste, typically featuring a bowl connected to a water system for flushing for a sink",
+    "operation": "replace",
+    "old": "a photo of plumbing fixture designed for disposal of human waste",
+    "new": "a photo of sink"
+  },
+  {
+    "qid": 213,
+    "instruction": "Append the red box",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of red box"
+  },
+  {
+    "qid": 225,
+    "instruction": "Detach the larger bear",
+    "operation": "remove",
+    "old": "a photo of bear",
+    "new": null
+  },
+  {
+    "qid": 233,
+    "instruction": "Alternate the top object with an egg",
+    "operation": "replace",
+    "old": null,
+    "new": "a photo of egg"
+  },
+  {
+    "qid": 237,
+    "instruction": "Delete a red dice",
+    "operation": "remove",
+    "old": "a photo of red dice",
+    "new": null
+  },
+  {
+    "qid": 249,
+    "instruction": "Remove the person that is ahead of the other one",
+    "operation": "remove",
+    "old": "a photo of person",
+    "new": null
+  },
+  {
+    "qid": 255,
+    "instruction": "Detach the white one",
+    "operation": "remove",
+    "old": "a photo of white object",
+    "new": null
+  },
+  {
+    "qid": 259,
+    "instruction": "Discard the larger one",
+    "operation": "remove",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 306,
+    "instruction": "Attach the commemorative object, often awarded as a symbol of achievement or recognition",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of commemorative object"
+  },
+  {
+    "qid": 312,
+    "instruction": "Discard the left giraffe",
+    "operation": "remove",
+    "old": "a photo of giraffe",
+    "new": null
+  },
+  {
+    "qid": 321,
+    "instruction": "Delete a washing machine",
+    "operation": "remove",
+    "old": "a photo of washing machine",
+    "new": null
+  },
+  {
+    "qid": 323,
+    "instruction": "Remove the deer in the bottom part of the image",
+    "operation": "remove",
+    "old": "a photo of deer",
+    "new": null
+  },
+  {
+    "qid": 329,
+    "instruction": "Eliminate the penguin that is located behind the other penguin",
+    "operation": "remove",
+    "old": "a photo of penguin",
+    "new": null
+  },
+  {
+    "qid": 338,
+    "instruction": "Adjust the person who tries to hit the ball to a gorilla",
+    "operation": "replace",
+    "old": "a photo of person",
+    "new": "a photo of gorilla"
+  },
+  {
+    "qid": 339,
+    "instruction": "Adjust the smaller bear to a cat",
+    "operation": "replace",
+    "old": "a photo of bear",
+    "new": "a photo of cat"
+  },
+  {
+    "qid": 343,
+    "instruction": "Displace a right one with a coffee cup",
+    "operation": "replace",
+    "old": null,
+    "new": "a photo of coffee cup"
+  },
+  {
+    "qid": 347,
+    "instruction": "Withdraw the person who is in a defensive stance",
+    "operation": "remove",
+    "old": "a photo of person",
+    "new": null
+  },
+  {
+    "qid": 348,
+    "instruction": "Extract the dog that is positioned beneath other dog",
+    "operation": "remove",
+    "old": "a photo of dog",
+    "new": null
+  },
+  {
+    "qid": 357,
+    "instruction": "Exchange the smaller ship for a brand new one",
+    "operation": "replace",
+    "old": "a photo of ship",
+    "new": "a photo of brand new object"
+  },
+  {
+    "qid": 367,
+    "instruction": "Supplement a refrigerator",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of refrigerator"
+  },
+  {
+    "qid": 371,
+    "instruction": "Attach the bird at the top",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of bird"
+  },
+  {
+    "qid": 381,
+    "instruction": "Get rid of the top object",
+    "operation": "remove",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 382,
+    "instruction": "Withdraw the smaller one",
+    "operation": "remove",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 391,
+    "instruction": "Clear a dog that is behind the other dog",
+    "operation": "remove",
+    "old": "a photo of dog",
+    "new": null
+  },
+  {
+    "qid": 399,
+    "instruction": "Withdraw a tissue",
+    "operation": "remove",
+    "old": "a photo of tissue",
+    "new": null
+  },
+  {
+    "qid": 405,
+    "instruction": "Interchange an orange dice with a pear",
+    "operation": "replace",
+    "old": "a photo of orange dice",
+    "new": "a photo of pear"
+  },
+  {
+    "qid": 408,
+    "instruction": "Insert the bird at the bottom",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of bird"
+  },
+  {
+    "qid": 411,
+    "instruction": "Alternate the kitten that is lying down on its side and its head raised with a monkey",
+    "operation": "replace",
+    "old": "a photo of kitten",
+    "new": "a photo of monkey"
+  },
+  {
+    "qid": 418,
+    "instruction": "Adjust the top rat to a cat",
+    "operation": "replace",
+    "old": "a photo of rat",
+    "new": "a photo of cat"
+  },
+  {
+    "qid": 424,
+    "instruction": "Detach the larger animal",
+    "operation": "remove",
+    "old": "a photo of animal",
+    "new": null
+  },
+  {
+    "qid": 435,
+    "instruction": "Get rid of the fish that is farther away from the camera",
+    "operation": "remove",
+    "old": "a photo of fish",
+    "new": null
+  },
+  {
+    "qid": 436,
+    "instruction": "Supplement a left one",
+    "operation": "add",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 438,
+    "instruction": "Delete the longer object",
+    "operation": "remove",
+    "old": "a photo of longer object",
+    "new": null
+  },
+  {
+    "qid": 444,
+    "instruction": "Modify the deer in the top part into a wolf",
+    "operation": "replace",
+    "old": "a photo of deer",
+    "new": "a photo of wolf"
+  },
+  {
+    "qid": 446,
+    "instruction": "Detach the bottom animal",
+    "operation": "remove",
+    "old": "a photo of animal",
+    "new": null
+  },
+  {
+    "qid": 452,
+    "instruction": "Withdraw the smaller animal",
+    "operation": "remove",
+    "old": "a photo of animal",
+    "new": null
+  },
+  {
+    "qid": 477,
+    "instruction": "Overwrite a top fish with a knife",
+    "operation": "replace",
+    "old": "a photo of fish",
+    "new": "a photo of knife"
+  },
+  {
+    "qid": 484,
+    "instruction": "Clear the bottom object",
+    "operation": "remove",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 492,
+    "instruction": "Overwrite the larger animal with an otter",
+    "operation": "replace",
+    "old": "a photo of animal",
+    "new": "a photo of otter"
+  },
+  {
+    "qid": 493,
+    "instruction": "Append a signboard at the bottom",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of signboard"
+  },
+  {
+    "qid": 503,
+    "instruction": "Extract the bottom knife from two",
+    "operation": "remove",
+    "old": "a photo of knife from two",
+    "new": null
+  },
+  {
+    "qid": 506,
+    "instruction": "Exchange the shorter object for a ladder",
+    "operation": "replace",
+    "old": null,
+    "new": "a photo of ladder"
+  },
+  {
+    "qid": 510,
+    "instruction": "Exclude the audio device used to amplify the speaker's voice during the presentation.",
+    "operation": "remove",
+    "old": "a photo of audio device used to amplify speaker s voice during presentation",
+    "new": null
+  },
+  {
+    "qid": 518,
+    "instruction": "Clear the dog that is positioned on top of the other dog",
+    "operation": "remove",
+    "old": "a photo of dog",
+    "new": null
+  },
+  {
+    "qid": 523,
+    "instruction": "Change the color of a blue one to red",
+    "operation": "replace",
+    "old": "a photo of blue object",
+    "new": "a photo of red"
+  },
+  {
+    "qid": 531,
+    "instruction": "Detach the white one",
+    "operation": "remove",
+    "old": "a photo of white object",
+    "new": null
+  },
+  {
+    "qid": 536,
+    "instruction": "Discard the larger one",
+    "operation": "remove",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 544,
+    "instruction": "Substitute the left object with a lamp",
+    "operation": "replace",
+    "old": null,
+    "new": "a photo of lamp"
+  },
+  {
+    "qid": 545,
+    "instruction": "Overwrite the farther one with a lobster",
+    "operation": "replace",
+    "old": null,
+    "new": "a photo of lobster"
+  },
+  {
+    "qid": 553,
+    "instruction": "Embed the yellow helmet",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of yellow helmet"
+  },
+  {
+    "qid": 554,
+    "instruction": "Attach a boat at the top",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of boat"
+  },
+  {
+    "qid": 559,
+    "instruction": "Include a black ice cream",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of black ice cream"
+  },
+  {
+    "qid": 562,
+    "instruction": "Remove the animal that is positioned closer to the camera",
+    "operation": "remove",
+    "old": "a photo of animal",
+    "new": null
+  },
+  {
+    "qid": 563,
+    "instruction": "Swap the larger bear for a cat",
+    "operation": "replace",
+    "old": "a photo of bear",
+    "new": "a photo of cat"
+  },
+  {
+    "qid": 566,
+    "instruction": "Adjust the audio device used to amplify the speaker's voice during the presentation to a trophy",
+    "operation": "replace",
+    "old": "a photo of audio device used to amplify speaker s voice during presentation",
+    "new": "a photo of trophy"
+  },
+  {
+    "qid": 578,
+    "instruction": "Get rid of the bottom vehicle",
+    "operation": "remove",
+    "old": "a photo of vehicle",
+    "new": null
+  },
+  {
+    "qid": 590,
+    "instruction": "Change the red one to purple one",
+    "operation": "replace",
+    "old": "a photo of red object",
+    "new": "a photo of purple object"
+  },
+  {
+    "qid": 598,
+    "instruction": "Get rid of the top object",
+    "operation": "remove",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 606,
+    "instruction": "Erase towels",
+    "operation": "remove",
+    "old": "a photo of towels",
+    "new": null
+  },
+  {
+    "qid": 613,
+    "instruction": "Overwrite the celebratory arrangement placed on the podium, typically used for aesthetic purposes or as a gesture of appreciation with a trophy",
+    "operation": "replace",
+    "old": "a photo of celebratory arrangement placed",
+    "new": "a photo of trophy"
+  },
+  {
+    "qid": 617,
+    "instruction": "Change the yellow helmet to gray",
+    "operation": "replace",
+    "old": "a photo of yellow helmet",
+    "new": "a photo of gray helmet"
+  },
+  {
+    "qid": 620,
+    "instruction": "Embed a red dice",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of red dice"
+  },
+  {
+    "qid": 628,
+    "instruction": "Change the color of a red one to blue",
+    "operation": "replace",
+    "old": "a photo of red object",
+    "new": "a photo of blue"
+  },
+  {
+    "qid": 657,
+    "instruction": "Extract a right dog",
+    "operation": "remove",
+    "old": "a photo of dog",
+    "new": null
+  },
+  {
+    "qid": 661,
+    "instruction": "Reassign the fish that is farther away from the camera to a seal",
+    "operation": "replace",
+    "old": "a photo of fish",
+    "new": "a photo of seal"
+  },
+  {
+    "qid": 664,
+    "instruction": "Insert a blue motorcycle",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of blue motorcycle"
+  },
+  {
+    "qid": 670,
+    "instruction": "Delete the dog that is lying down on the grass in a relaxed posture",
+    "operation": "remove",
+    "old": "a photo of dog",
+    "new": null
+  },
+  {
+    "qid": 672,
+    "instruction": "Get rid of the black ice cream",
+    "operation": "remove",
+    "old": "a photo of black ice cream",
+    "new": null
+  },
+  {
+    "qid": 682,
+    "instruction": "Interchange the cup with a backpack",
+    "operation": "replace",
+    "old": "a photo of cup",
+    "new": "a photo of backpack"
+  },
+  {
+    "qid": 693,
+    "instruction": "Detach the larger animal",
+    "operation": "remove",
+    "old": "a photo of animal",
+    "new": null
+  },
+  {
+    "qid": 698,
+    "instruction": "Put a red motorcycle",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of red motorcycle"
+  },
+  {
+    "qid": 706,
+    "instruction": "Remove the microphone",
+    "operation": "remove",
+    "old": "a photo of microphone",
+    "new": null
+  },
+  {
+    "qid": 715,
+    "instruction": "Alternate the dog that is sitting upright with a sheep",
+    "operation": "replace",
+    "old": "a photo of dog",
+    "new": "a photo of sheep"
+  },
+  {
+    "qid": 719,
+    "instruction": "Exchange the top vehicle for a parachute",
+    "operation": "replace",
+    "old": "a photo of vehicle",
+    "new": "a photo of parachute"
+  },
+  {
+    "qid": 731,
+    "instruction": "Exclude the gray helmet",
+    "operation": "remove",
+    "old": "a photo of gray helmet",
+    "new": null
+  },
+  {
+    "qid": 737,
+    "instruction": "Append a fish on bottom",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of fish"
+  },
+  {
+    "qid": 738,
+    "instruction": "Exchange the black one for a fire hydrant",
+    "operation": "replace",
+    "old": "a photo of black object",
+    "new": "a photo of fire hydrant"
+  },
+  {
+    "qid": 748,
+    "instruction": "Swap the smaller one for a trumpet",
+    "operation": "replace",
+    "old": null,
+    "new": "a photo of trumpet"
+  },
+  {
+    "qid": 749,
+    "instruction": "Displace the container used for holding and drinking liquids. with a backpack",
+    "operation": "replace",
+    "old": "a photo of container used for holding and drinking liquids",
+    "new": "a photo of backpack"
+  },
+  {
+    "qid": 760,
+    "instruction": "Detach a blue one",
+    "operation": "remove",
+    "old": "a photo of blue object",
+    "new": null
+  },
+  {
+    "qid": 762,
+    "instruction": "Overwrite the larger animal with a tiger",
+    "operation": "replace",
+    "old": "a photo of animal",
+    "new": "a photo of tiger"
+  },
+  {
+    "qid": 772,
+    "instruction": "Modify the person that is ahead of the other one into a car",
+    "operation": "replace",
+    "old": "a photo of person",
+    "new": "a photo of car"
+  },
+  {
+    "qid": 775,
+    "instruction": "Substitute a green dice with a pear",
+    "operation": "replace",
+    "old": "a photo of green dice",
+    "new": "a photo of pear"
+  },
+  {
+    "qid": 781,
+    "instruction": "Delete the person who tries to hit the ball",
+    "operation": "remove",
+    "old": "a photo of person",
+    "new": null
+  },
+  {
+    "qid": 792,
+    "instruction": "Withdraw the smaller animal",
+    "operation": "remove",
+    "old": "a photo of animal",
+    "new": null
+  },
+  {
+    "qid": 793,
+    "instruction": "Exchange the top object for a ship",
+    "operation": "replace",
+    "old": null,
+    "new": "a photo of ship"
+  },
+  {
+    "qid": 797,
+    "instruction": "With a scuplture in the right",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of scuplture"
+  },
+  {
+    "qid": 803,
+    "instruction": "Enclose a giraffe in the right",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of giraffe"
+  },
+  {
+    "qid": 804,
+    "instruction": "Eliminate the bigger bison",
+    "operation": "remove",
+    "old": "a photo of bison",
+    "new": null
+  },
+  {
+    "qid": 813,
+    "instruction": "Reassign a slower ship that is behind the other ship to a helicopter",
+    "operation": "replace",
+    "old": "a photo of slower ship",
+    "new": "a photo of helicopter"
+  },
+  {
+    "qid": 815,
+    "instruction": "Withdraw a green dice",
+    "operation": "remove",
+    "old": "a photo of green dice",
+    "new": null
+  },
+  {
+    "qid": 824,
+    "instruction": "Make the smaller object into a box",
+    "operation": "replace",
+    "old": null,
+    "new": "a photo of box"
+  },
+  {
+    "qid": 830,
+    "instruction": "Adjust a toilet to a sink",
+    "operation": "replace",
+    "old": "a photo of toilet",
+    "new": "a photo of sink"
+  },
+  {
+    "qid": 831,
+    "instruction": "Reassign the top knife to chopsticks",
+    "operation": "replace",
+    "old": "a photo of knife",
+    "new": "a photo of chopsticks"
+  },
+  {
+    "qid": 836,
+    "instruction": "Remove the guitar.",
+    "operation": "remove",
+    "old": "a photo of guitar",
+    "new": null
+  },
+  {
+    "qid": 837,
+    "instruction": "With the white box",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of white box"
+  },
+  {
+    "qid": 841,
+    "instruction": "Withdraw the larger object",
+    "operation": "remove",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 854,
+    "instruction": "Modify a faster ship that is ahead of other ship into a helicopter",
+    "operation": "replace",
+    "old": "a photo of faster ship",
+    "new": "a photo of helicopter"
+  },
+  {
+    "qid": 869,
+    "instruction": "Swap the person who is in a defensive stance for a gorilla",
+    "operation": "replace",
+    "old": "a photo of person",
+    "new": "a photo of gorilla"
+  },
+  {
+    "qid": 877,
+    "instruction": "With a bird at the top",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of bird"
+  },
+  {
+    "qid": 879,
+    "instruction": "Alternate the kitten that is standing and looking to the sided with a monkey",
+    "operation": "replace",
+    "old": "a photo of kitten",
+    "new": "a photo of monkey"
+  },
+  {
+    "qid": 883,
+    "instruction": "Modify a red dice into a pear",
+    "operation": "replace",
+    "old": "a photo of red dice",
+    "new": "a photo of pear"
+  },
+  {
+    "qid": 885,
+    "instruction": "Attach a helicopter at the bottom",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of helicopter"
+  },
+  {
+    "qid": 889,
+    "instruction": "Interchange the dog that is positioned on top of the other dog with a tiger",
+    "operation": "replace",
+    "old": "a photo of dog",
+    "new": "a photo of tiger"
+  },
+  {
+    "qid": 891,
+    "instruction": "Reassign the dog that is lying down on the grass in a relaxed posture to a sheep",
+    "operation": "replace",
+    "old": "a photo of dog",
+    "new": "a photo of sheep"
+  },
+  {
+    "qid": 907,
+    "instruction": "Remove the top knife from two",
+    "operation": "remove",
+    "old": "a photo of knife from two",
+    "new": null
+  },
+  {
+    "qid": 908,
+    "instruction": "Adjust a piece of absorbent fabric used for drying or wiping the body, hands, or objects, often made of cotton or microfiber to a refrigerator",
+    "operation": "replace",
+    "old": "a photo of piece of absorbent fabric used for drying or wiping body",
+    "new": "a photo of refrigerator"
+  },
+  {
+    "qid": 912,
+    "instruction": "Insert a scuplture in the left",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of scuplture"
+  },
+  {
+    "qid": 928,
+    "instruction": "Withdraw the right giraffe",
+    "operation": "remove",
+    "old": "a photo of giraffe",
+    "new": null
+  },
+  {
+    "qid": 937,
+    "instruction": "Detach a right scuplture",
+    "operation": "remove",
+    "old": "a photo of scuplture",
+    "new": null
+  },
+  {
+    "qid": 942,
+    "instruction": "Withdraw the deer in the top part of the image",
+    "operation": "remove",
+    "old": "a photo of deer",
+    "new": null
+  },
+  {
+    "qid": 946,
+    "instruction": "Adjust a right dog to a cat",
+    "operation": "replace",
+    "old": "a photo of dog",
+    "new": "a photo of cat"
+  },
+  {
+    "qid": 955,
+    "instruction": "Change the gray helmet to yellow",
+    "operation": "replace",
+    "old": "a photo of gray helmet",
+    "new": "a photo of yellow helmet"
+  },
+  {
+    "qid": 962,
+    "instruction": "Remove a plumbing fixture designed for the disposal of human waste, typically featuring a bowl connected to a water system for flushing.",
+    "operation": "remove",
+    "old": "a photo of plumbing fixture designed for disposal of human waste",
+    "new": null
+  },
+  {
+    "qid": 963,
+    "instruction": "Exclude the bird at the top",
+    "operation": "remove",
+    "old": "a photo of bird",
+    "new": null
+  },
+  {
+    "qid": 964,
+    "instruction": "Replace a household appliance designed to clean clothes and textiles by agitating them in water with detergent with a refrigerator",
+    "operation": "replace",
+    "old": "a photo of household appliance designed to clean clothes and textiles by agitating them in water with detergent",
+    "new": "a photo of refrigerator"
+  },
+  {
+    "qid": 978,
+    "instruction": "Modify the bird at the top into a banana",
+    "operation": "replace",
+    "old": "a photo of bird",
+    "new": "a photo of banana"
+  },
+  {
+    "qid": 981,
+    "instruction": "Substitute the fish that is closer to the camera with a seal",
+    "operation": "replace",
+    "old": "a photo of fish",
+    "new": "a photo of seal"
+  },
+  {
+    "qid": 991,
+    "instruction": "Clear the bottom object",
+    "operation": "remove",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 993,
+    "instruction": "Make the dog that is positioned beneath other dog into a tiger",
+    "operation": "replace",
+    "old": "a photo of dog",
+    "new": "a photo of tiger"
+  },
+  {
+    "qid": 1004,
+    "instruction": "Displace the closer one with a lobster",
+    "operation": "replace",
+    "old": null,
+    "new": "a photo of lobster"
+  },
+  {
+    "qid": 1012,
+    "instruction": "Include a horse drawing at the top",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of horse drawing"
+  },
+  {
+    "qid": 1019,
+    "instruction": "Detach a fish on top",
+    "operation": "remove",
+    "old": "a photo of fish",
+    "new": null
+  },
+  {
+    "qid": 1021,
+    "instruction": "Interchange the top object with a carrot",
+    "operation": "replace",
+    "old": null,
+    "new": "a photo of carrot"
+  },
+  {
+    "qid": 1027,
+    "instruction": "Swap the bottom rat for a cat",
+    "operation": "replace",
+    "old": "a photo of rat",
+    "new": "a photo of cat"
+  },
+  {
+    "qid": 1034,
+    "instruction": "Overwrite the bottom object with a carrot",
+    "operation": "replace",
+    "old": null,
+    "new": "a photo of carrot"
+  },
+  {
+    "qid": 1036,
+    "instruction": "Enclose a sink.",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of sink"
+  },
+  {
+    "qid": 1039,
+    "instruction": "Supplement a bird at the bottom",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of bird"
+  },
+  {
+    "qid": 1040,
+    "instruction": "With a dog in the left side of the image",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of dog"
+  },
+  {
+    "qid": 1065,
+    "instruction": "Swap towels for a refrigerator",
+    "operation": "replace",
+    "old": "a photo of towels",
+    "new": "a photo of refrigerator"
+  },
+  {
+    "qid": 1070,
+    "instruction": "Substitute the bottom object with a ship",
+    "operation": "replace",
+    "old": null,
+    "new": "a photo of ship"
+  },
+  {
+    "qid": 1081,
+    "instruction": "Append a giraffe in the left",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of giraffe"
+  },
+  {
+    "qid": 1084,
+    "instruction": "Modify the bottom object into a construction",
+    "operation": "replace",
+    "old": null,
+    "new": "a photo of construction"
+  },
+  {
+    "qid": 1096,
+    "instruction": "Embed the guitar.",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of guitar"
+  },
+  {
+    "qid": 1098,
+    "instruction": "Detach the bottom object with an egg",
+    "operation": "remove",
+    "old": "a photo of object with egg",
+    "new": null
+  },
+  {
+    "qid": 1104,
+    "instruction": "Get rid of the right object",
+    "operation": "remove",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 1105,
+    "instruction": "Omit the person that is standing on the concrete bench and holding a skateboard vertically in his hands.",
+    "operation": "remove",
+    "old": "a photo of person",
+    "new": null
+  },
+  {
+    "qid": 1114,
+    "instruction": "Swap the bigger ship for a brand new one",
+    "operation": "replace",
+    "old": "a photo of ship",
+    "new": "a photo of brand new object"
+  },
+  {
+    "qid": 1115,
+    "instruction": "Displace the deer in the bottom part with a wolf",
+    "operation": "replace",
+    "old": "a photo of deer",
+    "new": "a photo of wolf"
+  },
+  {
+    "qid": 1121,
+    "instruction": "Make the bottom vehicle into a parachute",
+    "operation": "replace",
+    "old": "a photo of vehicle",
+    "new": "a photo of parachute"
+  },
+  {
+    "qid": 1130,
+    "instruction": "Clear a red one",
+    "operation": "remove",
+    "old": "a photo of red object",
+    "new": null
+  },
+  {
+    "qid": 1135,
+    "instruction": "Reassign the larger one to an apple",
+    "operation": "replace",
+    "old": null,
+    "new": "a photo of apple"
+  },
+  {
+    "qid": 1157,
+    "instruction": "Incorporate a white bird",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of white bird"
+  },
+  {
+    "qid": 1158,
+    "instruction": "Remove a right one",
+    "operation": "remove",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 1174,
+    "instruction": "Add a washing machine",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of washing machine"
+  },
+  {
+    "qid": 1194,
+    "instruction": "Erase the bottom rat from the two",
+    "operation": "remove",
+    "old": "a photo of rat",
+    "new": null
+  },
+  {
+    "qid": 1195,
+    "instruction": "Incorporate the celebratory arrangement placed on the podium, typically used for aesthetic purposes or as a gesture of appreciation.",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of celebratory arrangement placed"
+  },
+  {
+    "qid": 1199,
+    "instruction": "Append the toy helicopter at the top",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of toy helicopter"
+  },
+  {
+    "qid": 1207,
+    "instruction": "Add a black bird",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of black bird"
+  },
+  {
+    "qid": 1218,
+    "instruction": "Put a toilet.",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of toilet"
+  },
+  {
+    "qid": 1222,
+    "instruction": "Withdraw the smaller one",
+    "operation": "remove",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 1249,
+    "instruction": "Embed the audio device used to amplify the speaker's voice during the presentation.",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of audio device used to amplify speaker s voice during presentation"
+  },
+  {
+    "qid": 1252,
+    "instruction": "Put the flowers in the left",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of flowers"
+  },
+  {
+    "qid": 1269,
+    "instruction": "Discard the left object",
+    "operation": "remove",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 1275,
+    "instruction": "Embed the kitten that is lying down on its side and its head raised",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of kitten"
+  },
+  {
+    "qid": 1279,
+    "instruction": "Append a person who is in a defensive stance",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of person"
+  },
+  {
+    "qid": 1284,
+    "instruction": "Eliminate a household appliance designed to clean clothes and textiles by agitating them in water with detergent",
+    "operation": "remove",
+    "old": "a photo of household appliance designed to clean clothes and textiles by agitating them in water with detergent",
+    "new": null
+  },
+  {
+    "qid": 1285,
+    "instruction": "Replace the stringed musical instrument with a hollow body and a neck with a backpack",
+    "operation": "replace",
+    "old": "a photo of stringed musical instrument with hollow body and neck",
+    "new": "a photo of backpack"
+  },
+  {
+    "qid": 1287,
+    "instruction": "Overwrite the microphone with a trophy",
+    "operation": "replace",
+    "old": "a photo of microphone",
+    "new": "a photo of trophy"
+  },
+  {
+    "qid": 1289,
+    "instruction": "Change the white one to purple one",
+    "operation": "replace",
+    "old": "a photo of white object",
+    "new": "a photo of purple object"
+  },
+  {
+    "qid": 1293,
+    "instruction": "Interchange the person that is standing on the concrete bench and holding a skateboard vertically in his hands, with a person sitting",
+    "operation": "replace",
+    "old": "a photo of person",
+    "new": "a photo of person sitting"
+  },
+  {
+    "qid": 1295,
+    "instruction": "Remove the celebratory arrangement placed on the podium, typically used for aesthetic purposes or as a gesture of appreciation.",
+    "operation": "remove",
+    "old": "a photo of celebratory arrangement placed",
+    "new": null
+  },
+  {
+    "qid": 1303,
+    "instruction": "Append an appliance used for storing food and beverages at low temperatures to preserve freshness and prevent spoilage.",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of appliance used for storing food and beverages at low temperatures to preserve freshness and prevent spoilage"
+  },
+  {
+    "qid": 1308,
+    "instruction": "Adjust the larger animal to a bear",
+    "operation": "replace",
+    "old": "a photo of animal",
+    "new": "a photo of bear"
+  },
+  {
+    "qid": 1349,
+    "instruction": "Change the color of a blue one to green",
+    "operation": "replace",
+    "old": "a photo of blue object",
+    "new": "a photo of green"
+  },
+  {
+    "qid": 1350,
+    "instruction": "Exclude the penguin that is in front of the other penguin",
+    "operation": "remove",
+    "old": "a photo of penguin",
+    "new": null
+  },
+  {
+    "qid": 1355,
+    "instruction": "Incorporate a horse drawing at the bottom",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of horse drawing"
+  },
+  {
+    "qid": 1371,
+    "instruction": "Make a bottom fish into a knife",
+    "operation": "replace",
+    "old": "a photo of fish",
+    "new": "a photo of knife"
+  },
+  {
+    "qid": 1377,
+    "instruction": "Get rid of an orange dice",
+    "operation": "remove",
+    "old": "a photo of orange dice",
+    "new": null
+  },
+  {
+    "qid": 1383,
+    "instruction": "Remove the stringed musical instrument with a hollow body and a neck.",
+    "operation": "remove",
+    "old": "a photo of stringed musical instrument with hollow body and neck",
+    "new": null
+  },
+  {
+    "qid": 1386,
+    "instruction": "Reassign the longer object to a ladder",
+    "operation": "replace",
+    "old": "a photo of longer object",
+    "new": "a photo of ladder"
+  },
+  {
+    "qid": 1387,
+    "instruction": "Modify a washing machine into a refrigerator",
+    "operation": "replace",
+    "old": "a photo of washing machine",
+    "new": "a photo of refrigerator"
+  },
+  {
+    "qid": 1388,
+    "instruction": "Substitute the black ice cream with a lemon",
+    "operation": "replace",
+    "old": "a photo of black ice cream",
+    "new": "a photo of lemon"
+  },
+  {
+    "qid": 1397,
+    "instruction": "Erase a soft, disposable paper product used for hygiene purposes, such as wiping or cleaning.",
+    "operation": "remove",
+    "old": "a photo of soft",
+    "new": null
+  },
+  {
+    "qid": 1404,
+    "instruction": "Change the yellow helmet to green",
+    "operation": "replace",
+    "old": "a photo of yellow helmet",
+    "new": "a photo of green helmet"
+  },
+  {
+    "qid": 1412,
+    "instruction": "Enclose a orange dice",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of orange dice"
+  },
+  {
+    "qid": 1416,
+    "instruction": "Adjust a left one to a coffee cup",
+    "operation": "replace",
+    "old": null,
+    "new": "a photo of coffee cup"
+  },
+  {
+    "qid": 1418,
+    "instruction": "With a boat at the bottom",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of boat"
+  },
+  {
+    "qid": 1421,
+    "instruction": "Add the microphone",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of microphone"
+  },
+  {
+    "qid": 1427,
+    "instruction": "Detach a toilet.",
+    "operation": "remove",
+    "old": "a photo of toilet",
+    "new": null
+  },
+  {
+    "qid": 1434,
+    "instruction": "Interchange the smaller animal with a tiger",
+    "operation": "replace",
+    "old": "a photo of animal",
+    "new": "a photo of tiger"
+  },
+  {
+    "qid": 1437,
+    "instruction": "Withdraw the smaller ship",
+    "operation": "remove",
+    "old": "a photo of ship",
+    "new": null
+  },
+  {
+    "qid": 1453,
+    "instruction": "With the flowers in the right",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of flowers"
+  },
+  {
+    "qid": 1461,
+    "instruction": "Erase the red one",
+    "operation": "remove",
+    "old": "a photo of red object",
+    "new": null
+  },
+  {
+    "qid": 1462,
+    "instruction": "Attach a helicopter at the top",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of helicopter"
+  },
+  {
+    "qid": 1463,
+    "instruction": "Append the dog that is lying down on the grass in a relaxed posture",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of dog"
+  },
+  {
+    "qid": 1476,
+    "instruction": "Discard the larger one",
+    "operation": "remove",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 1477,
+    "instruction": "Modify the bird at the bottom into a banana",
+    "operation": "replace",
+    "old": "a photo of bird",
+    "new": "a photo of banana"
+  },
+  {
+    "qid": 1478,
+    "instruction": "Append the portable carry-on used for holding personal items, designed to be worn on the back",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of portable carry on used for holding personal items"
+  },
+  {
+    "qid": 1495,
+    "instruction": "Reassign the smaller one to an apple",
+    "operation": "replace",
+    "old": null,
+    "new": "a photo of apple"
+  },
+  {
+    "qid": 1500,
+    "instruction": "Remove the container used for holding and drinking liquids.",
+    "operation": "remove",
+    "old": "a photo of container used for holding and drinking liquids",
+    "new": null
+  },
+  {
+    "qid": 1502,
+    "instruction": "Delete the smaller object",
+    "operation": "remove",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 1508,
+    "instruction": "Exclude a left dog",
+    "operation": "remove",
+    "old": "a photo of dog",
+    "new": null
+  },
+  {
+    "qid": 1509,
+    "instruction": "Change the color of a red one to green",
+    "operation": "replace",
+    "old": "a photo of red object",
+    "new": "a photo of green"
+  },
+  {
+    "qid": 1521,
+    "instruction": "Reassign a left panda scuplture to a human scuplture",
+    "operation": "replace",
+    "old": "a photo of panda scuplture",
+    "new": "a photo of human scuplture"
+  },
+  {
+    "qid": 1525,
+    "instruction": "Remove the cup.",
+    "operation": "remove",
+    "old": "a photo of cup",
+    "new": null
+  },
+  {
+    "qid": 1530,
+    "instruction": "Overwrite the penguin that is located behind the other penguin with a snowman",
+    "operation": "replace",
+    "old": "a photo of penguin",
+    "new": "a photo of snowman"
+  },
+  {
+    "qid": 1550,
+    "instruction": "Extract the yellow helmet",
+    "operation": "remove",
+    "old": "a photo of yellow helmet",
+    "new": null
+  },
+  {
+    "qid": 1552,
+    "instruction": "Erase the top vehicle",
+    "operation": "remove",
+    "old": "a photo of vehicle",
+    "new": null
+  },
+  {
+    "qid": 1555,
+    "instruction": "Include the person that is standing on the concrete bench and holding a skateboard vertically in his hands.",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of person"
+  },
+  {
+    "qid": 1559,
+    "instruction": "Exchange a dog that is behind the other dog for an alpaca",
+    "operation": "replace",
+    "old": "a photo of dog",
+    "new": "a photo of alpaca"
+  },
+  {
+    "qid": 1560,
+    "instruction": "Clear the bottom object",
+    "operation": "remove",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 1572,
+    "instruction": "Swap the top object for a stop sign",
+    "operation": "replace",
+    "old": null,
+    "new": "a photo of stop sign"
+  },
+  {
+    "qid": 1576,
+    "instruction": "Substitute the bottom object with a stop sign",
+    "operation": "replace",
+    "old": null,
+    "new": "a photo of stop sign"
+  },
+  {
+    "qid": 1584,
+    "instruction": "Reassign the right object to a lamp",
+    "operation": "replace",
+    "old": null,
+    "new": "a photo of lamp"
+  },
+  {
+    "qid": 1599,
+    "instruction": "Reassign the larger one to a trumpet",
+    "operation": "replace",
+    "old": null,
+    "new": "a photo of trumpet"
+  },
+  {
+    "qid": 1600,
+    "instruction": "Substitute a left dog with a cat",
+    "operation": "replace",
+    "old": "a photo of dog",
+    "new": "a photo of cat"
+  },
+  {
+    "qid": 1604,
+    "instruction": "Exchange the smaller one for a pig",
+    "operation": "replace",
+    "old": null,
+    "new": "a photo of pig"
+  },
+  {
+    "qid": 1615,
+    "instruction": "Embed the toy helicopter at the bottom",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of toy helicopter"
+  },
+  {
+    "qid": 1634,
+    "instruction": "Alternate the top object with a construction",
+    "operation": "replace",
+    "old": null,
+    "new": "a photo of construction"
+  },
+  {
+    "qid": 1636,
+    "instruction": "Reassign the white one to a fire hydrant",
+    "operation": "replace",
+    "old": "a photo of white object",
+    "new": "a photo of fire hydrant"
+  },
+  {
+    "qid": 1641,
+    "instruction": "Displace the smaller animal with an otter",
+    "operation": "replace",
+    "old": "a photo of animal",
+    "new": "a photo of otter"
+  },
+  {
+    "qid": 1642,
+    "instruction": "Include a plumbing fixture designed for the disposal of human waste, typically featuring a bowl connected to a water system for flushing.",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of plumbing fixture designed for disposal of human waste"
+  },
+  {
+    "qid": 1668,
+    "instruction": "Attach a piece of absorbent fabric used for drying or wiping the body, hands, or objects, often made of cotton or microfiber.",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of piece of absorbent fabric used for drying or wiping body"
+  },
+  {
+    "qid": 1675,
+    "instruction": "Discard a left scuplture",
+    "operation": "remove",
+    "old": "a photo of scuplture",
+    "new": null
+  },
+  {
+    "qid": 1685,
+    "instruction": "Clear the shorter object",
+    "operation": "remove",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 1687,
+    "instruction": "Get rid of the top object",
+    "operation": "remove",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 1699,
+    "instruction": "Append a person who tries to hit the ball",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of person"
+  },
+  {
+    "qid": 1707,
+    "instruction": "Detach the kitten that is lying down on its side and its head raised",
+    "operation": "remove",
+    "old": "a photo of kitten",
+    "new": null
+  },
+  {
+    "qid": 1710,
+    "instruction": "Alternate the right giraffe with a monkey",
+    "operation": "replace",
+    "old": "a photo of giraffe",
+    "new": "a photo of monkey"
+  },
+  {
+    "qid": 1712,
+    "instruction": "Enclose a soft, disposable paper product used for hygiene purposes, such as wiping or cleaning.",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of soft"
+  },
+  {
+    "qid": 1721,
+    "instruction": "Erase the kitten that is standing and looking to the side",
+    "operation": "remove",
+    "old": "a photo of kitten",
+    "new": null
+  },
+  {
+    "qid": 1724,
+    "instruction": "Eliminate the person and his skateboard mid-air above the bench, performing a trick",
+    "operation": "remove",
+    "old": "a photo of person and his skateboard mid air above bench",
+    "new": null
+  },
+  {
+    "qid": 1731,
+    "instruction": "Reassign the bigger one to a pig",
+    "operation": "replace",
+    "old": null,
+    "new": "a photo of pig"
+  },
+  {
+    "qid": 1736,
+    "instruction": "Withdraw the bird at the bottom",
+    "operation": "remove",
+    "old": "a photo of bird",
+    "new": null
+  },
+  {
+    "qid": 1755,
+    "instruction": "Adjust the smaller animal to a bear",
+    "operation": "replace",
+    "old": "a photo of animal",
+    "new": "a photo of bear"
+  },
+  {
+    "qid": 1756,
+    "instruction": "Enclose a tissue.",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of tissue"
+  },
+  {
+    "qid": 1757,
+    "instruction": "Incorporate a signboard at the top",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of signboard"
+  },
+  {
+    "qid": 1764,
+    "instruction": "Reassign a soft, disposable paper product used for hygiene purposes, such as wiping or cleaning to a sink",
+    "operation": "replace",
+    "old": "a photo of soft",
+    "new": "a photo of sink"
+  },
+  {
+    "qid": 1771,
+    "instruction": "Erase the top animal",
+    "operation": "remove",
+    "old": "a photo of animal",
+    "new": null
+  },
+  {
+    "qid": 1775,
+    "instruction": "Withdraw the smaller animal",
+    "operation": "remove",
+    "old": "a photo of animal",
+    "new": null
+  },
+  {
+    "qid": 1779,
+    "instruction": "Enclose a basin with a faucet, used for washing hands, face, or other small items, often installed in bathrooms or kitchens.",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of basin with faucet"
+  },
+  {
+    "qid": 1789,
+    "instruction": "Incorporate a person who is sitting",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of person"
+  },
+  {
+    "qid": 1790,
+    "instruction": "Withdraw the animal that is positioned further back from the camera",
+    "operation": "remove",
+    "old": "a photo of animal",
+    "new": null
+  },
+  {
+    "qid": 1794,
+    "instruction": "Make the animal that is positioned further back from the camera into a horse",
+    "operation": "replace",
+    "old": "a photo of animal",
+    "new": "a photo of horse"
+  },
+  {
+    "qid": 1796,
+    "instruction": "Include a green dice",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of green dice"
+  },
+  {
+    "qid": 1798,
+    "instruction": "Interchange the larger object with a box",
+    "operation": "replace",
+    "old": null,
+    "new": "a photo of box"
+  },
+  {
+    "qid": 1802,
+    "instruction": "Add the rat at the bottom",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of rat"
+  },
+  {
+    "qid": 1823,
+    "instruction": "Overwrite the smaller one with a monkey",
+    "operation": "replace",
+    "old": null,
+    "new": "a photo of monkey"
+  },
+  {
+    "qid": 1830,
+    "instruction": "Delete the dog that is sitting upright",
+    "operation": "remove",
+    "old": "a photo of dog",
+    "new": null
+  },
+  {
+    "qid": 1833,
+    "instruction": "Clear a piece of absorbent fabric used for drying or wiping the body, hands, or objects, often made of cotton or microfiber.",
+    "operation": "remove",
+    "old": "a photo of piece of absorbent fabric used for drying or wiping body",
+    "new": null
+  },
+  {
+    "qid": 1835,
+    "instruction": "Attach the deer in the bottom part of the image",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of deer"
+  },
+  {
+    "qid": 1844,
+    "instruction": "Omit the farther one",
+    "operation": "remove",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 1846,
+    "instruction": "Eliminate the bigger ship",
+    "operation": "remove",
+    "old": "a photo of ship",
+    "new": null
+  },
+  {
+    "qid": 1847,
+    "instruction": "Detach the larger animal",
+    "operation": "remove",
+    "old": "a photo of animal",
+    "new": null
+  },
+  {
+    "qid": 1854,
+    "instruction": "Withdraw the smaller one",
+    "operation": "remove",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 1859,
+    "instruction": "Include the person and his skateboard mid-air above the bench, performing a trick",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of person and his skateboard mid air above bench"
+  },
+  {
+    "qid": 1877,
+    "instruction": "Interchange a right panda scuplture with a human scuplture",
+    "operation": "replace",
+    "old": "a photo of panda scuplture",
+    "new": "a photo of human scuplture"
+  },
+  {
+    "qid": 1884,
+    "instruction": "Extract a fish on bottom",
+    "operation": "remove",
+    "old": "a photo of fish",
+    "new": null
+  },
+  {
+    "qid": 1886,
+    "instruction": "Add the stringed musical instrument with a hollow body and a neck.",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of stringed musical instrument with hollow body and neck"
+  },
+  {
+    "qid": 1893,
+    "instruction": "Get rid of the top object",
+    "operation": "remove",
+    "old": null,
+    "new": null
+  },
+  {
+    "qid": 1897,
+    "instruction": "With towels",
+    "operation": "add",
+    "old": null,
+    "new": "a photo of towels"
+  },
+  {
+    "qid": 1902,
+    "instruction": "Delete a faster ship that is ahead of other ship",
+    "operation": "remove",
+    "old": "a photo of faster ship",
+    "new": null
+  }
+]

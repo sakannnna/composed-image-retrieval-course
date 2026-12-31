@@ -1,0 +1,1271 @@
+{
+  "methods": {
+    "lincir": {
+      "totals": {
+        "all": 152,
+        "questions": 192,
+        "pairs": 56,
+        "scope_pairs": 33,
+        "which_pairs": 23,
+        "multiedit_errors": 20,
+        "omission_errors": 11,
+        "ref_pairs": 12
+      },
+      "by_scene": {
+        "blouse": {
+          "all": 17,
+          "questions": 24,
+          "pairs": 5,
+          "scope_pairs": 2,
+          "which_pairs": 3,
+          "multiedit_errors": 4,
+          "omission_errors": 2,
+          "ref_pairs": 0
+        },
+        "gramophone": {
+          "all": 16,
+          "questions": 24,
+          "pairs": 4,
+          "scope_pairs": 3,
+          "which_pairs": 1,
+          "multiedit_errors": 2,
+          "omission_errors": 3,
+          "ref_pairs": 2
+        },
+        "gardening": {
+          "all": 17,
+          "questions": 24,
+          "pairs": 5,
+          "scope_pairs": 3,
+          "which_pairs": 2,
+          "multiedit_errors": 4,
+          "omission_errors": 1,
+          "ref_pairs": 0
+        },
+        "sofa": {
+          "all": 19,
+          "questions": 24,
+          "pairs": 7,
+          "scope_pairs": 3,
+          "which_pairs": 4,
+          "multiedit_errors": 3,
+          "omission_errors": 2,
+          "ref_pairs": 1
+        },
+        "sneaker": {
+          "all": 19,
+          "questions": 24,
+          "pairs": 7,
+          "scope_pairs": 5,
+          "which_pairs": 2,
+          "multiedit_errors": 1,
+          "omission_errors": 2,
+          "ref_pairs": 3
+        },
+        "service": {
+          "all": 22,
+          "questions": 24,
+          "pairs": 10,
+          "scope_pairs": 7,
+          "which_pairs": 3,
+          "multiedit_errors": 1,
+          "omission_errors": 0,
+          "ref_pairs": 3
+        },
+        "beach": {
+          "all": 21,
+          "questions": 24,
+          "pairs": 9,
+          "scope_pairs": 5,
+          "which_pairs": 4,
+          "multiedit_errors": 3,
+          "omission_errors": 0,
+          "ref_pairs": 1
+        },
+        "suitcase": {
+          "all": 21,
+          "questions": 24,
+          "pairs": 9,
+          "scope_pairs": 5,
+          "which_pairs": 4,
+          "multiedit_errors": 2,
+          "omission_errors": 1,
+          "ref_pairs": 2
+        }
+      },
+      "ties": 0
+    },
+    "text_only": {
+      "totals": {
+        "all": 138,
+        "questions": 192,
+        "pairs": 45,
+        "scope_pairs": 24,
+        "which_pairs": 21,
+        "multiedit_errors": 32,
+        "omission_errors": 11,
+        "ref_pairs": 0
+      },
+      "by_scene": {
+        "blouse": {
+          "all": 17,
+          "questions": 24,
+          "pairs": 5,
+          "scope_pairs": 2,
+          "which_pairs": 3,
+          "multiedit_errors": 4,
+          "omission_errors": 2,
+          "ref_pairs": 0
+        },
+        "gramophone": {
+          "all": 13,
+          "questions": 24,
+          "pairs": 2,
+          "scope_pairs": 1,
+          "which_pairs": 1,
+          "multiedit_errors": 4,
+          "omission_errors": 4,
+          "ref_pairs": 0
+        },
+        "gardening": {
+          "all": 18,
+          "questions": 24,
+          "pairs": 6,
+          "scope_pairs": 4,
+          "which_pairs": 2,
+          "multiedit_errors": 4,
+          "omission_errors": 0,
+          "ref_pairs": 0
+        },
+        "sofa": {
+          "all": 18,
+          "questions": 24,
+          "pairs": 6,
+          "scope_pairs": 3,
+          "which_pairs": 3,
+          "multiedit_errors": 4,
+          "omission_errors": 1,
+          "ref_pairs": 0
+        },
+        "sneaker": {
+          "all": 16,
+          "questions": 24,
+          "pairs": 6,
+          "scope_pairs": 4,
+          "which_pairs": 2,
+          "multiedit_errors": 4,
+          "omission_errors": 2,
+          "ref_pairs": 0
+        },
+        "service": {
+          "all": 20,
+          "questions": 24,
+          "pairs": 8,
+          "scope_pairs": 4,
+          "which_pairs": 4,
+          "multiedit_errors": 4,
+          "omission_errors": 0,
+          "ref_pairs": 0
+        },
+        "beach": {
+          "all": 20,
+          "questions": 24,
+          "pairs": 8,
+          "scope_pairs": 4,
+          "which_pairs": 4,
+          "multiedit_errors": 4,
+          "omission_errors": 0,
+          "ref_pairs": 0
+        },
+        "suitcase": {
+          "all": 16,
+          "questions": 24,
+          "pairs": 4,
+          "scope_pairs": 2,
+          "which_pairs": 2,
+          "multiedit_errors": 4,
+          "omission_errors": 2,
+          "ref_pairs": 0
+        }
+      },
+      "ties": 0
+    },
+    "distance_by_scope": {
+      "totals": {
+        "all": 154,
+        "questions": 192,
+        "pairs": 61,
+        "scope_pairs": 61,
+        "which_pairs": 0,
+        "multiedit_errors": 3,
+        "omission_errors": 3,
+        "ref_pairs": 29
+      },
+      "by_scene": {
+        "blouse": {
+          "all": 20,
+          "questions": 24,
+          "pairs": 8,
+          "scope_pairs": 8,
+          "which_pairs": 0,
+          "multiedit_errors": 0,
+          "omission_errors": 0,
+          "ref_pairs": 4
+        },
+        "gramophone": {
+          "all": 16,
+          "questions": 24,
+          "pairs": 6,
+          "scope_pairs": 6,
+          "which_pairs": 0,
+          "multiedit_errors": 2,
+          "omission_errors": 2,
+          "ref_pairs": 2
+        },
+        "gardening": {
+          "all": 18,
+          "questions": 24,
+          "pairs": 7,
+          "scope_pairs": 7,
+          "which_pairs": 0,
+          "multiedit_errors": 1,
+          "omission_errors": 1,
+          "ref_pairs": 3
+        },
+        "sofa": {
+          "all": 20,
+          "questions": 24,
+          "pairs": 8,
+          "scope_pairs": 8,
+          "which_pairs": 0,
+          "multiedit_errors": 0,
+          "omission_errors": 0,
+          "ref_pairs": 4
+        },
+        "sneaker": {
+          "all": 20,
+          "questions": 24,
+          "pairs": 8,
+          "scope_pairs": 8,
+          "which_pairs": 0,
+          "multiedit_errors": 0,
+          "omission_errors": 0,
+          "ref_pairs": 4
+        },
+        "service": {
+          "all": 20,
+          "questions": 24,
+          "pairs": 8,
+          "scope_pairs": 8,
+          "which_pairs": 0,
+          "multiedit_errors": 0,
+          "omission_errors": 0,
+          "ref_pairs": 4
+        },
+        "beach": {
+          "all": 20,
+          "questions": 24,
+          "pairs": 8,
+          "scope_pairs": 8,
+          "which_pairs": 0,
+          "multiedit_errors": 0,
+          "omission_errors": 0,
+          "ref_pairs": 4
+        },
+        "suitcase": {
+          "all": 20,
+          "questions": 24,
+          "pairs": 8,
+          "scope_pairs": 8,
+          "which_pairs": 0,
+          "multiedit_errors": 0,
+          "omission_errors": 0,
+          "ref_pairs": 4
+        }
+      },
+      "ties": 0
+    },
+    "clauses_fixed": {
+      "totals": {
+        "all": 167,
+        "questions": 192,
+        "pairs": 72,
+        "scope_pairs": 50,
+        "which_pairs": 22,
+        "multiedit_errors": 5,
+        "omission_errors": 9,
+        "ref_pairs": 27
+      },
+      "by_scene": {
+        "blouse": {
+          "all": 22,
+          "questions": 24,
+          "pairs": 10,
+          "scope_pairs": 6,
+          "which_pairs": 4,
+          "multiedit_errors": 0,
+          "omission_errors": 2,
+          "ref_pairs": 4
+        },
+        "gramophone": {
+          "all": 17,
+          "questions": 24,
+          "pairs": 6,
+          "scope_pairs": 4,
+          "which_pairs": 2,
+          "multiedit_errors": 2,
+          "omission_errors": 2,
+          "ref_pairs": 2
+        },
+        "gardening": {
+          "all": 17,
+          "questions": 24,
+          "pairs": 5,
+          "scope_pairs": 4,
+          "which_pairs": 1,
+          "multiedit_errors": 2,
+          "omission_errors": 2,
+          "ref_pairs": 2
+        },
+        "sofa": {
+          "all": 24,
+          "questions": 24,
+          "pairs": 12,
+          "scope_pairs": 8,
+          "which_pairs": 4,
+          "multiedit_errors": 0,
+          "omission_errors": 0,
+          "ref_pairs": 4
+        },
+        "sneaker": {
+          "all": 20,
+          "questions": 24,
+          "pairs": 8,
+          "scope_pairs": 6,
+          "which_pairs": 2,
+          "multiedit_errors": 0,
+          "omission_errors": 2,
+          "ref_pairs": 4
+        },
+        "service": {
+          "all": 22,
+          "questions": 24,
+          "pairs": 10,
+          "scope_pairs": 7,
+          "which_pairs": 3,
+          "multiedit_errors": 1,
+          "omission_errors": 0,
+          "ref_pairs": 3
+        },
+        "beach": {
+          "all": 24,
+          "questions": 24,
+          "pairs": 12,
+          "scope_pairs": 8,
+          "which_pairs": 4,
+          "multiedit_errors": 0,
+          "omission_errors": 0,
+          "ref_pairs": 4
+        },
+        "suitcase": {
+          "all": 21,
+          "questions": 24,
+          "pairs": 9,
+          "scope_pairs": 7,
+          "which_pairs": 2,
+          "multiedit_errors": 0,
+          "omission_errors": 1,
+          "ref_pairs": 4
+        }
+      },
+      "ties": 3
+    },
+    "old_41": {
+      "totals": {
+        "all": 154,
+        "questions": 192,
+        "pairs": 59,
+        "scope_pairs": 35,
+        "which_pairs": 24,
+        "multiedit_errors": 17,
+        "omission_errors": 12,
+        "ref_pairs": 16
+      },
+      "by_scene": {
+        "blouse": {
+          "all": 18,
+          "questions": 24,
+          "pairs": 6,
+          "scope_pairs": 3,
+          "which_pairs": 3,
+          "multiedit_errors": 3,
+          "omission_errors": 2,
+          "ref_pairs": 1
+        },
+        "gramophone": {
+          "all": 16,
+          "questions": 24,
+          "pairs": 5,
+          "scope_pairs": 4,
+          "which_pairs": 1,
+          "multiedit_errors": 2,
+          "omission_errors": 2,
+          "ref_pairs": 2
+        },
+        "gardening": {
+          "all": 18,
+          "questions": 24,
+          "pairs": 6,
+          "scope_pairs": 3,
+          "which_pairs": 3,
+          "multiedit_errors": 3,
+          "omission_errors": 2,
+          "ref_pairs": 1
+        },
+        "sofa": {
+          "all": 19,
+          "questions": 24,
+          "pairs": 7,
+          "scope_pairs": 4,
+          "which_pairs": 3,
+          "multiedit_errors": 2,
+          "omission_errors": 2,
+          "ref_pairs": 2
+        },
+        "sneaker": {
+          "all": 21,
+          "questions": 24,
+          "pairs": 9,
+          "scope_pairs": 6,
+          "which_pairs": 3,
+          "multiedit_errors": 0,
+          "omission_errors": 2,
+          "ref_pairs": 4
+        },
+        "service": {
+          "all": 19,
+          "questions": 24,
+          "pairs": 7,
+          "scope_pairs": 4,
+          "which_pairs": 3,
+          "multiedit_errors": 3,
+          "omission_errors": 1,
+          "ref_pairs": 1
+        },
+        "beach": {
+          "all": 23,
+          "questions": 24,
+          "pairs": 11,
+          "scope_pairs": 7,
+          "which_pairs": 4,
+          "multiedit_errors": 1,
+          "omission_errors": 0,
+          "ref_pairs": 3
+        },
+        "suitcase": {
+          "all": 20,
+          "questions": 24,
+          "pairs": 8,
+          "scope_pairs": 4,
+          "which_pairs": 4,
+          "multiedit_errors": 3,
+          "omission_errors": 1,
+          "ref_pairs": 2
+        }
+      },
+      "ties": 0
+    },
+    "paired_41": {
+      "totals": {
+        "all": 161,
+        "questions": 192,
+        "pairs": 65,
+        "scope_pairs": 40,
+        "which_pairs": 25,
+        "multiedit_errors": 10,
+        "omission_errors": 14,
+        "ref_pairs": 22
+      },
+      "by_scene": {
+        "blouse": {
+          "all": 19,
+          "questions": 24,
+          "pairs": 7,
+          "scope_pairs": 4,
+          "which_pairs": 3,
+          "multiedit_errors": 2,
+          "omission_errors": 2,
+          "ref_pairs": 2
+        },
+        "gramophone": {
+          "all": 18,
+          "questions": 24,
+          "pairs": 6,
+          "scope_pairs": 3,
+          "which_pairs": 3,
+          "multiedit_errors": 2,
+          "omission_errors": 3,
+          "ref_pairs": 2
+        },
+        "gardening": {
+          "all": 17,
+          "questions": 24,
+          "pairs": 5,
+          "scope_pairs": 3,
+          "which_pairs": 2,
+          "multiedit_errors": 4,
+          "omission_errors": 1,
+          "ref_pairs": 0
+        },
+        "sofa": {
+          "all": 20,
+          "questions": 24,
+          "pairs": 8,
+          "scope_pairs": 4,
+          "which_pairs": 4,
+          "multiedit_errors": 1,
+          "omission_errors": 3,
+          "ref_pairs": 3
+        },
+        "sneaker": {
+          "all": 20,
+          "questions": 24,
+          "pairs": 8,
+          "scope_pairs": 6,
+          "which_pairs": 2,
+          "multiedit_errors": 0,
+          "omission_errors": 2,
+          "ref_pairs": 4
+        },
+        "service": {
+          "all": 21,
+          "questions": 24,
+          "pairs": 9,
+          "scope_pairs": 6,
+          "which_pairs": 3,
+          "multiedit_errors": 1,
+          "omission_errors": 1,
+          "ref_pairs": 3
+        },
+        "beach": {
+          "all": 24,
+          "questions": 24,
+          "pairs": 12,
+          "scope_pairs": 8,
+          "which_pairs": 4,
+          "multiedit_errors": 0,
+          "omission_errors": 0,
+          "ref_pairs": 4
+        },
+        "suitcase": {
+          "all": 22,
+          "questions": 24,
+          "pairs": 10,
+          "scope_pairs": 6,
+          "which_pairs": 4,
+          "multiedit_errors": 0,
+          "omission_errors": 2,
+          "ref_pairs": 4
+        }
+      },
+      "ties": 0
+    },
+    "clauses_41": {
+      "totals": {
+        "all": 172,
+        "questions": 192,
+        "pairs": 76,
+        "scope_pairs": 50,
+        "which_pairs": 26,
+        "multiedit_errors": 7,
+        "omission_errors": 7,
+        "ref_pairs": 25
+      },
+      "by_scene": {
+        "blouse": {
+          "all": 21,
+          "questions": 24,
+          "pairs": 9,
+          "scope_pairs": 6,
+          "which_pairs": 3,
+          "multiedit_errors": 0,
+          "omission_errors": 2,
+          "ref_pairs": 4
+        },
+        "gramophone": {
+          "all": 19,
+          "questions": 24,
+          "pairs": 7,
+          "scope_pairs": 4,
+          "which_pairs": 3,
+          "multiedit_errors": 2,
+          "omission_errors": 2,
+          "ref_pairs": 2
+        },
+        "gardening": {
+          "all": 19,
+          "questions": 24,
+          "pairs": 7,
+          "scope_pairs": 4,
+          "which_pairs": 3,
+          "multiedit_errors": 4,
+          "omission_errors": 0,
+          "ref_pairs": 0
+        },
+        "sofa": {
+          "all": 24,
+          "questions": 24,
+          "pairs": 12,
+          "scope_pairs": 8,
+          "which_pairs": 4,
+          "multiedit_errors": 0,
+          "omission_errors": 0,
+          "ref_pairs": 4
+        },
+        "sneaker": {
+          "all": 20,
+          "questions": 24,
+          "pairs": 8,
+          "scope_pairs": 6,
+          "which_pairs": 2,
+          "multiedit_errors": 0,
+          "omission_errors": 2,
+          "ref_pairs": 4
+        },
+        "service": {
+          "all": 22,
+          "questions": 24,
+          "pairs": 10,
+          "scope_pairs": 7,
+          "which_pairs": 3,
+          "multiedit_errors": 1,
+          "omission_errors": 0,
+          "ref_pairs": 3
+        },
+        "beach": {
+          "all": 24,
+          "questions": 24,
+          "pairs": 12,
+          "scope_pairs": 8,
+          "which_pairs": 4,
+          "multiedit_errors": 0,
+          "omission_errors": 0,
+          "ref_pairs": 4
+        },
+        "suitcase": {
+          "all": 23,
+          "questions": 24,
+          "pairs": 11,
+          "scope_pairs": 7,
+          "which_pairs": 4,
+          "multiedit_errors": 0,
+          "omission_errors": 1,
+          "ref_pairs": 4
+        }
+      },
+      "ties": 0
+    },
+    "old_42": {
+      "totals": {
+        "all": 152,
+        "questions": 192,
+        "pairs": 58,
+        "scope_pairs": 35,
+        "which_pairs": 23,
+        "multiedit_errors": 17,
+        "omission_errors": 13,
+        "ref_pairs": 16
+      },
+      "by_scene": {
+        "blouse": {
+          "all": 19,
+          "questions": 24,
+          "pairs": 7,
+          "scope_pairs": 4,
+          "which_pairs": 3,
+          "multiedit_errors": 2,
+          "omission_errors": 2,
+          "ref_pairs": 2
+        },
+        "gramophone": {
+          "all": 15,
+          "questions": 24,
+          "pairs": 4,
+          "scope_pairs": 3,
+          "which_pairs": 1,
+          "multiedit_errors": 3,
+          "omission_errors": 2,
+          "ref_pairs": 1
+        },
+        "gardening": {
+          "all": 17,
+          "questions": 24,
+          "pairs": 5,
+          "scope_pairs": 2,
+          "which_pairs": 3,
+          "multiedit_errors": 3,
+          "omission_errors": 3,
+          "ref_pairs": 1
+        },
+        "sofa": {
+          "all": 20,
+          "questions": 24,
+          "pairs": 8,
+          "scope_pairs": 5,
+          "which_pairs": 3,
+          "multiedit_errors": 2,
+          "omission_errors": 1,
+          "ref_pairs": 2
+        },
+        "sneaker": {
+          "all": 21,
+          "questions": 24,
+          "pairs": 9,
+          "scope_pairs": 6,
+          "which_pairs": 3,
+          "multiedit_errors": 0,
+          "omission_errors": 2,
+          "ref_pairs": 4
+        },
+        "service": {
+          "all": 18,
+          "questions": 24,
+          "pairs": 6,
+          "scope_pairs": 4,
+          "which_pairs": 2,
+          "multiedit_errors": 3,
+          "omission_errors": 1,
+          "ref_pairs": 1
+        },
+        "beach": {
+          "all": 23,
+          "questions": 24,
+          "pairs": 11,
+          "scope_pairs": 7,
+          "which_pairs": 4,
+          "multiedit_errors": 1,
+          "omission_errors": 0,
+          "ref_pairs": 3
+        },
+        "suitcase": {
+          "all": 19,
+          "questions": 24,
+          "pairs": 8,
+          "scope_pairs": 4,
+          "which_pairs": 4,
+          "multiedit_errors": 3,
+          "omission_errors": 2,
+          "ref_pairs": 2
+        }
+      },
+      "ties": 0
+    },
+    "paired_42": {
+      "totals": {
+        "all": 161,
+        "questions": 192,
+        "pairs": 65,
+        "scope_pairs": 40,
+        "which_pairs": 25,
+        "multiedit_errors": 10,
+        "omission_errors": 14,
+        "ref_pairs": 22
+      },
+      "by_scene": {
+        "blouse": {
+          "all": 19,
+          "questions": 24,
+          "pairs": 7,
+          "scope_pairs": 4,
+          "which_pairs": 3,
+          "multiedit_errors": 2,
+          "omission_errors": 2,
+          "ref_pairs": 2
+        },
+        "gramophone": {
+          "all": 18,
+          "questions": 24,
+          "pairs": 6,
+          "scope_pairs": 3,
+          "which_pairs": 3,
+          "multiedit_errors": 2,
+          "omission_errors": 3,
+          "ref_pairs": 2
+        },
+        "gardening": {
+          "all": 17,
+          "questions": 24,
+          "pairs": 5,
+          "scope_pairs": 3,
+          "which_pairs": 2,
+          "multiedit_errors": 4,
+          "omission_errors": 1,
+          "ref_pairs": 0
+        },
+        "sofa": {
+          "all": 20,
+          "questions": 24,
+          "pairs": 8,
+          "scope_pairs": 4,
+          "which_pairs": 4,
+          "multiedit_errors": 1,
+          "omission_errors": 3,
+          "ref_pairs": 3
+        },
+        "sneaker": {
+          "all": 20,
+          "questions": 24,
+          "pairs": 8,
+          "scope_pairs": 6,
+          "which_pairs": 2,
+          "multiedit_errors": 0,
+          "omission_errors": 2,
+          "ref_pairs": 4
+        },
+        "service": {
+          "all": 21,
+          "questions": 24,
+          "pairs": 9,
+          "scope_pairs": 6,
+          "which_pairs": 3,
+          "multiedit_errors": 1,
+          "omission_errors": 1,
+          "ref_pairs": 3
+        },
+        "beach": {
+          "all": 24,
+          "questions": 24,
+          "pairs": 12,
+          "scope_pairs": 8,
+          "which_pairs": 4,
+          "multiedit_errors": 0,
+          "omission_errors": 0,
+          "ref_pairs": 4
+        },
+        "suitcase": {
+          "all": 22,
+          "questions": 24,
+          "pairs": 10,
+          "scope_pairs": 6,
+          "which_pairs": 4,
+          "multiedit_errors": 0,
+          "omission_errors": 2,
+          "ref_pairs": 4
+        }
+      },
+      "ties": 0
+    },
+    "clauses_42": {
+      "totals": {
+        "all": 172,
+        "questions": 192,
+        "pairs": 76,
+        "scope_pairs": 50,
+        "which_pairs": 26,
+        "multiedit_errors": 7,
+        "omission_errors": 7,
+        "ref_pairs": 25
+      },
+      "by_scene": {
+        "blouse": {
+          "all": 21,
+          "questions": 24,
+          "pairs": 9,
+          "scope_pairs": 6,
+          "which_pairs": 3,
+          "multiedit_errors": 0,
+          "omission_errors": 2,
+          "ref_pairs": 4
+        },
+        "gramophone": {
+          "all": 19,
+          "questions": 24,
+          "pairs": 7,
+          "scope_pairs": 4,
+          "which_pairs": 3,
+          "multiedit_errors": 2,
+          "omission_errors": 2,
+          "ref_pairs": 2
+        },
+        "gardening": {
+          "all": 19,
+          "questions": 24,
+          "pairs": 7,
+          "scope_pairs": 4,
+          "which_pairs": 3,
+          "multiedit_errors": 4,
+          "omission_errors": 0,
+          "ref_pairs": 0
+        },
+        "sofa": {
+          "all": 24,
+          "questions": 24,
+          "pairs": 12,
+          "scope_pairs": 8,
+          "which_pairs": 4,
+          "multiedit_errors": 0,
+          "omission_errors": 0,
+          "ref_pairs": 4
+        },
+        "sneaker": {
+          "all": 20,
+          "questions": 24,
+          "pairs": 8,
+          "scope_pairs": 6,
+          "which_pairs": 2,
+          "multiedit_errors": 0,
+          "omission_errors": 2,
+          "ref_pairs": 4
+        },
+        "service": {
+          "all": 22,
+          "questions": 24,
+          "pairs": 10,
+          "scope_pairs": 7,
+          "which_pairs": 3,
+          "multiedit_errors": 1,
+          "omission_errors": 0,
+          "ref_pairs": 3
+        },
+        "beach": {
+          "all": 24,
+          "questions": 24,
+          "pairs": 12,
+          "scope_pairs": 8,
+          "which_pairs": 4,
+          "multiedit_errors": 0,
+          "omission_errors": 0,
+          "ref_pairs": 4
+        },
+        "suitcase": {
+          "all": 23,
+          "questions": 24,
+          "pairs": 11,
+          "scope_pairs": 7,
+          "which_pairs": 4,
+          "multiedit_errors": 0,
+          "omission_errors": 1,
+          "ref_pairs": 4
+        }
+      },
+      "ties": 0
+    },
+    "old_43": {
+      "totals": {
+        "all": 152,
+        "questions": 192,
+        "pairs": 58,
+        "scope_pairs": 34,
+        "which_pairs": 24,
+        "multiedit_errors": 20,
+        "omission_errors": 11,
+        "ref_pairs": 13
+      },
+      "by_scene": {
+        "blouse": {
+          "all": 18,
+          "questions": 24,
+          "pairs": 6,
+          "scope_pairs": 3,
+          "which_pairs": 3,
+          "multiedit_errors": 3,
+          "omission_errors": 2,
+          "ref_pairs": 1
+        },
+        "gramophone": {
+          "all": 15,
+          "questions": 24,
+          "pairs": 4,
+          "scope_pairs": 3,
+          "which_pairs": 1,
+          "multiedit_errors": 3,
+          "omission_errors": 2,
+          "ref_pairs": 1
+        },
+        "gardening": {
+          "all": 18,
+          "questions": 24,
+          "pairs": 6,
+          "scope_pairs": 3,
+          "which_pairs": 3,
+          "multiedit_errors": 3,
+          "omission_errors": 2,
+          "ref_pairs": 1
+        },
+        "sofa": {
+          "all": 20,
+          "questions": 24,
+          "pairs": 8,
+          "scope_pairs": 5,
+          "which_pairs": 3,
+          "multiedit_errors": 2,
+          "omission_errors": 1,
+          "ref_pairs": 2
+        },
+        "sneaker": {
+          "all": 20,
+          "questions": 24,
+          "pairs": 8,
+          "scope_pairs": 5,
+          "which_pairs": 3,
+          "multiedit_errors": 1,
+          "omission_errors": 2,
+          "ref_pairs": 3
+        },
+        "service": {
+          "all": 18,
+          "questions": 24,
+          "pairs": 7,
+          "scope_pairs": 4,
+          "which_pairs": 3,
+          "multiedit_errors": 4,
+          "omission_errors": 1,
+          "ref_pairs": 0
+        },
+        "beach": {
+          "all": 23,
+          "questions": 24,
+          "pairs": 11,
+          "scope_pairs": 7,
+          "which_pairs": 4,
+          "multiedit_errors": 1,
+          "omission_errors": 0,
+          "ref_pairs": 3
+        },
+        "suitcase": {
+          "all": 20,
+          "questions": 24,
+          "pairs": 8,
+          "scope_pairs": 4,
+          "which_pairs": 4,
+          "multiedit_errors": 3,
+          "omission_errors": 1,
+          "ref_pairs": 2
+        }
+      },
+      "ties": 0
+    },
+    "paired_43": {
+      "totals": {
+        "all": 160,
+        "questions": 192,
+        "pairs": 64,
+        "scope_pairs": 39,
+        "which_pairs": 25,
+        "multiedit_errors": 10,
+        "omission_errors": 15,
+        "ref_pairs": 22
+      },
+      "by_scene": {
+        "blouse": {
+          "all": 19,
+          "questions": 24,
+          "pairs": 7,
+          "scope_pairs": 4,
+          "which_pairs": 3,
+          "multiedit_errors": 2,
+          "omission_errors": 2,
+          "ref_pairs": 2
+        },
+        "gramophone": {
+          "all": 18,
+          "questions": 24,
+          "pairs": 6,
+          "scope_pairs": 3,
+          "which_pairs": 3,
+          "multiedit_errors": 2,
+          "omission_errors": 3,
+          "ref_pairs": 2
+        },
+        "gardening": {
+          "all": 17,
+          "questions": 24,
+          "pairs": 5,
+          "scope_pairs": 3,
+          "which_pairs": 2,
+          "multiedit_errors": 4,
+          "omission_errors": 1,
+          "ref_pairs": 0
+        },
+        "sofa": {
+          "all": 20,
+          "questions": 24,
+          "pairs": 8,
+          "scope_pairs": 4,
+          "which_pairs": 4,
+          "multiedit_errors": 1,
+          "omission_errors": 3,
+          "ref_pairs": 3
+        },
+        "sneaker": {
+          "all": 20,
+          "questions": 24,
+          "pairs": 8,
+          "scope_pairs": 6,
+          "which_pairs": 2,
+          "multiedit_errors": 0,
+          "omission_errors": 2,
+          "ref_pairs": 4
+        },
+        "service": {
+          "all": 20,
+          "questions": 24,
+          "pairs": 8,
+          "scope_pairs": 5,
+          "which_pairs": 3,
+          "multiedit_errors": 1,
+          "omission_errors": 2,
+          "ref_pairs": 3
+        },
+        "beach": {
+          "all": 24,
+          "questions": 24,
+          "pairs": 12,
+          "scope_pairs": 8,
+          "which_pairs": 4,
+          "multiedit_errors": 0,
+          "omission_errors": 0,
+          "ref_pairs": 4
+        },
+        "suitcase": {
+          "all": 22,
+          "questions": 24,
+          "pairs": 10,
+          "scope_pairs": 6,
+          "which_pairs": 4,
+          "multiedit_errors": 0,
+          "omission_errors": 2,
+          "ref_pairs": 4
+        }
+      },
+      "ties": 0
+    },
+    "clauses_43": {
+      "totals": {
+        "all": 173,
+        "questions": 192,
+        "pairs": 77,
+        "scope_pairs": 50,
+        "which_pairs": 27,
+        "multiedit_errors": 7,
+        "omission_errors": 7,
+        "ref_pairs": 25
+      },
+      "by_scene": {
+        "blouse": {
+          "all": 22,
+          "questions": 24,
+          "pairs": 10,
+          "scope_pairs": 6,
+          "which_pairs": 4,
+          "multiedit_errors": 0,
+          "omission_errors": 2,
+          "ref_pairs": 4
+        },
+        "gramophone": {
+          "all": 19,
+          "questions": 24,
+          "pairs": 7,
+          "scope_pairs": 4,
+          "which_pairs": 3,
+          "multiedit_errors": 2,
+          "omission_errors": 2,
+          "ref_pairs": 2
+        },
+        "gardening": {
+          "all": 19,
+          "questions": 24,
+          "pairs": 7,
+          "scope_pairs": 4,
+          "which_pairs": 3,
+          "multiedit_errors": 4,
+          "omission_errors": 0,
+          "ref_pairs": 0
+        },
+        "sofa": {
+          "all": 24,
+          "questions": 24,
+          "pairs": 12,
+          "scope_pairs": 8,
+          "which_pairs": 4,
+          "multiedit_errors": 0,
+          "omission_errors": 0,
+          "ref_pairs": 4
+        },
+        "sneaker": {
+          "all": 20,
+          "questions": 24,
+          "pairs": 8,
+          "scope_pairs": 6,
+          "which_pairs": 2,
+          "multiedit_errors": 0,
+          "omission_errors": 2,
+          "ref_pairs": 4
+        },
+        "service": {
+          "all": 22,
+          "questions": 24,
+          "pairs": 10,
+          "scope_pairs": 7,
+          "which_pairs": 3,
+          "multiedit_errors": 1,
+          "omission_errors": 0,
+          "ref_pairs": 3
+        },
+        "beach": {
+          "all": 24,
+          "questions": 24,
+          "pairs": 12,
+          "scope_pairs": 8,
+          "which_pairs": 4,
+          "multiedit_errors": 0,
+          "omission_errors": 0,
+          "ref_pairs": 4
+        },
+        "suitcase": {
+          "all": 23,
+          "questions": 24,
+          "pairs": 11,
+          "scope_pairs": 7,
+          "which_pairs": 4,
+          "multiedit_errors": 0,
+          "omission_errors": 1,
+          "ref_pairs": 4
+        }
+      },
+      "ties": 0
+    }
+  },
+  "paired_differences": {
+    "paired_41 minus old_41": {
+      "difference_percentage_points": 6.25,
+      "paired_cluster_bootstrap_95_percentile_interval": [
+        0.0,
+        12.5
+      ],
+      "clusters": 8,
+      "replicates": 10000,
+      "warning": "Few independent annotation components; interval unstable"
+    },
+    "clauses_41 minus clauses_fixed": {
+      "difference_percentage_points": 4.166666666666666,
+      "paired_cluster_bootstrap_95_percentile_interval": [
+        -1.0416666666666665,
+        10.416666666666668
+      ],
+      "clusters": 8,
+      "replicates": 10000,
+      "warning": "Few independent annotation components; interval unstable"
+    },
+    "clauses_41 minus old_41": {
+      "difference_percentage_points": 17.708333333333336,
+      "paired_cluster_bootstrap_95_percentile_interval": [
+        8.333333333333332,
+        27.083333333333332
+      ],
+      "clusters": 8,
+      "replicates": 10000,
+      "warning": "Few independent annotation components; interval unstable"
+    }
+  }
+}

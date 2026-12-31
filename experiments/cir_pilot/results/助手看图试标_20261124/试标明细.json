@@ -1,0 +1,561 @@
+{
+  "annotation_source": "Assistant visual choices; user review pending. MA-CIR development scenes only.",
+  "candidate_protocol": "All same-family images except reference, shuffled per scene.",
+  "samples": [
+    {
+      "id": "S01",
+      "reference_image": "2066042092_26a78de4e9_o.jpg",
+      "candidates": {
+        "A": "2066042092_26a78de4e9_o_edit_7.jpg",
+        "B": "2066042092_26a78de4e9_o_edit_2.jpg",
+        "C": "2066042092_26a78de4e9_o_edit_6.jpg",
+        "D": "2066042092_26a78de4e9_o_edit_4.jpg",
+        "E": "2066042092_26a78de4e9_o_edit_1.jpg",
+        "F": "2066042092_26a78de4e9_o_edit_3.jpg",
+        "G": "2066042092_26a78de4e9_o_edit_5.jpg"
+      },
+      "title": "两只狗与一只猫",
+      "questions": [
+        {
+          "instruction": "Add a cat and keep both dogs.",
+          "instruction_zh": "加一只猫，两只狗都保留。",
+          "operation": "add",
+          "selected": "C",
+          "target_image": "2066042092_26a78de4e9_o_edit_6.jpg",
+          "evidence": "两只狗仍在原位，左侧多了一只黑白猫。",
+          "official_same_edge_captions": []
+        },
+        {
+          "instruction": "Replace the dog on the left with a cat.",
+          "instruction_zh": "把左边的狗换成猫。",
+          "operation": "replace",
+          "selected": "D",
+          "target_image": "2066042092_26a78de4e9_o_edit_4.jpg",
+          "evidence": "左边的狗消失，右后方的狗仍在。",
+          "official_same_edge_captions": [
+            "Substitute a left dog with a cat"
+          ]
+        },
+        {
+          "instruction": "Replace the dog on the right with a cat.",
+          "instruction_zh": "把右边的狗换成猫。",
+          "operation": "replace",
+          "selected": "G",
+          "target_image": "2066042092_26a78de4e9_o_edit_5.jpg",
+          "evidence": "前方的狗仍在，右后方变成一只黑猫。",
+          "official_same_edge_captions": [
+            "Adjust a right dog to a cat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "reference_image": "4857389063_5ea27080bd_o.jpg",
+      "candidates": {
+        "A": "4857389063_5ea27080bd_o_edit_3.jpg",
+        "B": "4857389063_5ea27080bd_o_edit_6.jpg",
+        "C": "4857389063_5ea27080bd_o_edit_7.jpg",
+        "D": "4857389063_5ea27080bd_o_edit_4.jpg",
+        "E": "4857389063_5ea27080bd_o_edit_9.jpg",
+        "F": "4857389063_5ea27080bd_o_edit_2.jpg",
+        "G": "4857389063_5ea27080bd_o_edit_11.jpg",
+        "H": "4857389063_5ea27080bd_o_edit_1.jpg",
+        "I": "4857389063_5ea27080bd_o_edit_10.jpg",
+        "J": "4857389063_5ea27080bd_o_edit_8.jpg",
+        "K": "4857389063_5ea27080bd_o_edit_5.jpg"
+      },
+      "title": "三颗骰子与一个梨",
+      "questions": [
+        {
+          "instruction": "Add a pear and keep all three dice.",
+          "instruction_zh": "加一个梨，三颗骰子都保留。",
+          "operation": "add",
+          "selected": "C",
+          "target_image": "4857389063_5ea27080bd_o_edit_7.jpg",
+          "evidence": "三颗骰子都在，梨出现在红、橙两颗骰子之间的后方。",
+          "official_same_edge_captions": []
+        },
+        {
+          "instruction": "Replace the red die on the left with a pear.",
+          "instruction_zh": "把左边的红骰子换成梨。",
+          "operation": "replace",
+          "selected": "D",
+          "target_image": "4857389063_5ea27080bd_o_edit_4.jpg",
+          "evidence": "梨占据红骰子的位置，橙色和深色骰子仍在。",
+          "official_same_edge_captions": [
+            "Modify a red dice into a pear"
+          ]
+        },
+        {
+          "instruction": "Replace the orange die at the back with a pear.",
+          "instruction_zh": "把后面的橙色骰子换成梨。",
+          "operation": "replace",
+          "selected": "K",
+          "target_image": "4857389063_5ea27080bd_o_edit_5.jpg",
+          "evidence": "梨在右后方，左边的红骰子和前面的深色骰子仍在。",
+          "official_same_edge_captions": [
+            "Interchange an orange dice with a pear"
+          ]
+        },
+        {
+          "instruction": "Replace the dark die in front with a pear.",
+          "instruction_zh": "把前面的深色骰子换成梨。",
+          "operation": "replace",
+          "selected": "B",
+          "target_image": "4857389063_5ea27080bd_o_edit_6.jpg",
+          "evidence": "前景深色骰子消失，红色和橙色骰子都在。",
+          "official_same_edge_captions": [
+            "Substitute a green dice with a pear"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "reference_image": "3112739384_e026bc5d04_o.jpg",
+      "candidates": {
+        "A": "3112739384_e026bc5d04_o_edit_3.jpg",
+        "B": "3112739384_e026bc5d04_o_edit_5.jpg",
+        "C": "3112739384_e026bc5d04_o_edit_1.jpg",
+        "D": "3112739384_e026bc5d04_o_edit_6.jpg",
+        "E": "3112739384_e026bc5d04_o_edit_4.jpg",
+        "F": "3112739384_e026bc5d04_o_edit_7.jpg",
+        "G": "3112739384_e026bc5d04_o_edit_2.jpg"
+      },
+      "title": "两匹马的插画与胡萝卜",
+      "questions": [
+        {
+          "instruction": "Add a carrot and keep both horse illustrations.",
+          "instruction_zh": "加一根胡萝卜，上下两匹马都保留。",
+          "operation": "add",
+          "selected": "D",
+          "target_image": "3112739384_e026bc5d04_o_edit_6.jpg",
+          "evidence": "两匹马的图案仍完整，可见一根横放的胡萝卜。",
+          "official_same_edge_captions": []
+        },
+        {
+          "instruction": "Replace the horse at the top with a carrot.",
+          "instruction_zh": "把上方的马换成胡萝卜。",
+          "operation": "replace",
+          "selected": "E",
+          "target_image": "3112739384_e026bc5d04_o_edit_4.jpg",
+          "evidence": "胡萝卜在上方，下方那匹马保留。",
+          "official_same_edge_captions": [
+            "Interchange the top object with a carrot"
+          ]
+        },
+        {
+          "instruction": "Replace the horse at the bottom with a carrot.",
+          "instruction_zh": "把下方的马换成胡萝卜。",
+          "operation": "replace",
+          "selected": "B",
+          "target_image": "3112739384_e026bc5d04_o_edit_5.jpg",
+          "evidence": "上方的马保留，胡萝卜占据下方。",
+          "official_same_edge_captions": [
+            "Overwrite the bottom object with a carrot"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "reference_image": "107705750_4447689a3a_o.jpg",
+      "candidates": {
+        "A": "107705750_4447689a3a_o_edit_2.jpg",
+        "B": "107705750_4447689a3a_o_edit_3.jpg",
+        "C": "107705750_4447689a3a_o_edit_6.jpg",
+        "D": "107705750_4447689a3a_o_edit_1.jpg",
+        "E": "107705750_4447689a3a_o_edit_7.jpg",
+        "F": "107705750_4447689a3a_o_edit_4.jpg",
+        "G": "107705750_4447689a3a_o_edit_5.jpg"
+      },
+      "title": "弦乐器、杯子与背包",
+      "questions": [
+        {
+          "instruction": "Add a backpack and keep the stringed instrument and the mug.",
+          "instruction_zh": "加一个背包，保留弦乐器和杯子。",
+          "operation": "add",
+          "selected": "C",
+          "target_image": "107705750_4447689a3a_o_edit_6.jpg",
+          "evidence": "右上角的杯子和中间的弦乐器都在，左下方多了背包。",
+          "official_same_edge_captions": [
+            "Append the portable carry-on used for holding personal items, designed to be worn on the back"
+          ]
+        },
+        {
+          "instruction": "Replace the stringed instrument with a backpack.",
+          "instruction_zh": "把弦乐器换成背包。",
+          "operation": "replace",
+          "selected": "F",
+          "target_image": "107705750_4447689a3a_o_edit_4.jpg",
+          "evidence": "地上的弦乐器消失，杯子仍在右上方。",
+          "official_same_edge_captions": [
+            "Make the guitar into a backpack",
+            "Replace the stringed musical instrument with a hollow body and a neck with a backpack"
+          ]
+        },
+        {
+          "instruction": "Replace the mug with a backpack.",
+          "instruction_zh": "把杯子换成背包。",
+          "operation": "replace",
+          "selected": "G",
+          "target_image": "107705750_4447689a3a_o_edit_5.jpg",
+          "evidence": "弦乐器仍在，背包占据原来杯子的位置。",
+          "official_same_edge_captions": [
+            "Interchange the cup with a backpack",
+            "Displace the container used for holding and drinking liquids. with a backpack"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "reference_image": "13917318906_9c51002d7a_o.jpg",
+      "candidates": {
+        "A": "13917318906_9c51002d7a_o_edit_4.jpg",
+        "B": "13917318906_9c51002d7a_o_edit_6.jpg",
+        "C": "13917318906_9c51002d7a_o_edit_7.jpg",
+        "D": "13917318906_9c51002d7a_o_edit_3.jpg",
+        "E": "13917318906_9c51002d7a_o_edit_5.jpg",
+        "F": "13917318906_9c51002d7a_o_edit_1.jpg",
+        "G": "13917318906_9c51002d7a_o_edit_2.jpg"
+      },
+      "title": "两束花与一盏台灯",
+      "questions": [
+        {
+          "instruction": "Add a table lamp and keep both bouquets.",
+          "instruction_zh": "加一盏台灯，两束花都保留。",
+          "operation": "add",
+          "selected": "B",
+          "target_image": "13917318906_9c51002d7a_o_edit_6.jpg",
+          "evidence": "灯在两束花之间，两边的花束都在。",
+          "official_same_edge_captions": []
+        },
+        {
+          "instruction": "Replace the bouquet on the left with a table lamp.",
+          "instruction_zh": "把左边那束花换成台灯。",
+          "operation": "replace",
+          "selected": "A",
+          "target_image": "13917318906_9c51002d7a_o_edit_4.jpg",
+          "evidence": "白色台灯在左侧，右侧花束保留。",
+          "official_same_edge_captions": [
+            "Substitute the left object with a lamp"
+          ]
+        },
+        {
+          "instruction": "Replace the bouquet on the right with a table lamp.",
+          "instruction_zh": "把右边那束花换成台灯。",
+          "operation": "replace",
+          "selected": "E",
+          "target_image": "13917318906_9c51002d7a_o_edit_5.jpg",
+          "evidence": "左侧花束保留，右侧变成黄色台灯。",
+          "official_same_edge_captions": [
+            "Reassign the right object to a lamp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S06",
+      "reference_image": "521907607_acea1d92ca_o.jpg",
+      "candidates": {
+        "A": "521907607_acea1d92ca_o_edit_6.jpg",
+        "B": "521907607_acea1d92ca_o_edit_7.jpg",
+        "C": "521907607_acea1d92ca_o_edit_2.jpg",
+        "D": "521907607_acea1d92ca_o_edit_4.jpg",
+        "E": "521907607_acea1d92ca_o_edit_3.jpg",
+        "F": "521907607_acea1d92ca_o_edit_5.jpg",
+        "G": "521907607_acea1d92ca_o_edit_1.jpg"
+      },
+      "title": "两个金属球与一杯咖啡",
+      "questions": [
+        {
+          "instruction": "Add a coffee cup and keep both metal spheres.",
+          "instruction_zh": "加一个咖啡杯，两个金属球都保留。",
+          "operation": "add",
+          "selected": "A",
+          "target_image": "521907607_acea1d92ca_o_edit_6.jpg",
+          "evidence": "杯子在前方，后方两个金属球都在。",
+          "official_same_edge_captions": []
+        },
+        {
+          "instruction": "Replace the metal sphere on the left with a coffee cup.",
+          "instruction_zh": "把左边的金属球换成咖啡杯。",
+          "operation": "replace",
+          "selected": "D",
+          "target_image": "521907607_acea1d92ca_o_edit_4.jpg",
+          "evidence": "左侧变成杯子，右侧的球保留。",
+          "official_same_edge_captions": [
+            "Adjust a left one to a coffee cup"
+          ]
+        },
+        {
+          "instruction": "Replace the metal sphere on the right with a coffee cup.",
+          "instruction_zh": "把右边的金属球换成咖啡杯。",
+          "operation": "replace",
+          "selected": "F",
+          "target_image": "521907607_acea1d92ca_o_edit_5.jpg",
+          "evidence": "左侧的球保留，杯子在右侧。",
+          "official_same_edge_captions": [
+            "Displace a right one with a coffee cup"
+          ]
+        }
+      ]
+    }
+  ],
+  "official_control": [
+    {
+      "id": "T01",
+      "reference_image": "6372707471_23fe613331_o_edit_3.jpg",
+      "candidates": {
+        "A": "6372707471_23fe613331_o_edit_1.jpg",
+        "B": "6372707471_23fe613331_o_edit_7.jpg",
+        "C": "6372707471_23fe613331_o_edit_4.jpg",
+        "D": "6372707471_23fe613331_o_edit_6.jpg",
+        "E": "6372707471_23fe613331_o_edit_2.jpg",
+        "F": "6372707471_23fe613331_o_edit_5.jpg",
+        "G": "6372707471_23fe613331_o.jpg"
+      },
+      "instruction": "Append a person who is in a defensive stance",
+      "instruction_zh": "加一名处于防守姿势的人。",
+      "operation": "add",
+      "selected": "A",
+      "target_image": "6372707471_23fe613331_o_edit_1.jpg",
+      "official_target": "6372707471_23fe613331_o_edit_1.jpg",
+      "correct": true,
+      "note": "后场人物符合防守站姿。原句对动作的描述略主观。"
+    },
+    {
+      "id": "T02",
+      "reference_image": "2770851915_3e7c76fa2d_o.jpg",
+      "candidates": {
+        "A": "2770851915_3e7c76fa2d_o_edit_3.jpg",
+        "B": "2770851915_3e7c76fa2d_o_edit_1.jpg",
+        "C": "2770851915_3e7c76fa2d_o_edit_5.jpg",
+        "D": "2770851915_3e7c76fa2d_o_edit_2.jpg",
+        "E": "2770851915_3e7c76fa2d_o_edit_6.jpg",
+        "F": "2770851915_3e7c76fa2d_o_edit_7.jpg",
+        "G": "2770851915_3e7c76fa2d_o_edit_4.jpg"
+      },
+      "instruction": "Modify the bird at the top into a banana",
+      "instruction_zh": "把上方的鸟换成香蕉。",
+      "operation": "replace",
+      "selected": "G",
+      "target_image": "2770851915_3e7c76fa2d_o_edit_4.jpg",
+      "official_target": "2770851915_3e7c76fa2d_o_edit_4.jpg",
+      "correct": true,
+      "note": ""
+    },
+    {
+      "id": "T03",
+      "reference_image": "20440427275_4329d2bf42_o_edit_3.jpg",
+      "candidates": {
+        "A": "20440427275_4329d2bf42_o_edit_5.jpg",
+        "B": "20440427275_4329d2bf42_o_edit_4.jpg",
+        "C": "20440427275_4329d2bf42_o_edit_6.jpg",
+        "D": "20440427275_4329d2bf42_o_edit_2.jpg",
+        "E": "20440427275_4329d2bf42_o_edit_1.jpg",
+        "F": "20440427275_4329d2bf42_o_edit_7.jpg",
+        "G": "20440427275_4329d2bf42_o.jpg"
+      },
+      "instruction": "Include a black ice cream",
+      "instruction_zh": "加一份黑色冰淇淋。",
+      "operation": "add",
+      "selected": "E",
+      "target_image": "20440427275_4329d2bf42_o_edit_1.jpg",
+      "official_target": "20440427275_4329d2bf42_o_edit_1.jpg",
+      "correct": true,
+      "note": "图中更接近巧克力棕色。在候选中，它是唯一只增加一份深色冰淇淋的图。"
+    },
+    {
+      "id": "T04",
+      "reference_image": "14212780326_7d0fe56618_o.jpg",
+      "candidates": {
+        "A": "14212780326_7d0fe56618_o_edit_5.jpg",
+        "B": "14212780326_7d0fe56618_o_edit_3.jpg",
+        "C": "14212780326_7d0fe56618_o_edit_7.jpg",
+        "D": "14212780326_7d0fe56618_o_edit_2.jpg",
+        "E": "14212780326_7d0fe56618_o_edit_6.jpg",
+        "F": "14212780326_7d0fe56618_o_edit_4.jpg",
+        "G": "14212780326_7d0fe56618_o_edit_1.jpg"
+      },
+      "instruction": "Displace the smaller animal with an otter",
+      "instruction_zh": "把较小的动物换成水獭。",
+      "operation": "replace",
+      "selected": "A",
+      "target_image": "14212780326_7d0fe56618_o_edit_5.jpg",
+      "official_target": "14212780326_7d0fe56618_o_edit_5.jpg",
+      "correct": true,
+      "note": ""
+    },
+    {
+      "id": "T05",
+      "reference_image": "1018881953_a1ea1a97fb_o_edit_3.jpg",
+      "candidates": {
+        "A": "1018881953_a1ea1a97fb_o_edit_6.jpg",
+        "B": "1018881953_a1ea1a97fb_o.jpg",
+        "C": "1018881953_a1ea1a97fb_o_edit_7.jpg",
+        "D": "1018881953_a1ea1a97fb_o_edit_5.jpg",
+        "E": "1018881953_a1ea1a97fb_o_edit_4.jpg",
+        "F": "1018881953_a1ea1a97fb_o_edit_1.jpg",
+        "G": "1018881953_a1ea1a97fb_o_edit_2.jpg"
+      },
+      "instruction": "Include the person and his skateboard mid-air above the bench, performing a trick",
+      "instruction_zh": "加一名正在长椅上方腾空做动作的滑板手和他的滑板。",
+      "operation": "add",
+      "selected": "G",
+      "target_image": "1018881953_a1ea1a97fb_o_edit_2.jpg",
+      "official_target": "1018881953_a1ea1a97fb_o_edit_2.jpg",
+      "correct": true,
+      "note": ""
+    },
+    {
+      "id": "T06",
+      "reference_image": "3327552902_be45b31796_o.jpg",
+      "candidates": {
+        "A": "3327552902_be45b31796_o_edit_5.jpg",
+        "B": "3327552902_be45b31796_o_edit_6.jpg",
+        "C": "3327552902_be45b31796_o_edit_1.jpg",
+        "D": "3327552902_be45b31796_o_edit_7.jpg",
+        "E": "3327552902_be45b31796_o_edit_2.jpg",
+        "F": "3327552902_be45b31796_o_edit_3.jpg",
+        "G": "3327552902_be45b31796_o_edit_4.jpg"
+      },
+      "instruction": "Alternate the top object with an egg",
+      "instruction_zh": "把上方物体换成蛋。",
+      "operation": "replace",
+      "selected": "G",
+      "target_image": "3327552902_be45b31796_o_edit_4.jpg",
+      "official_target": "3327552902_be45b31796_o_edit_4.jpg",
+      "correct": true,
+      "note": "原图与部分候选的显示朝向有差异，需要按两只鸟的对应位置判断。"
+    },
+    {
+      "id": "T07",
+      "reference_image": "4471217462_08a17391f1_o.jpg",
+      "candidates": {
+        "A": "4471217462_08a17391f1_o_edit_7.jpg",
+        "B": "4471217462_08a17391f1_o_edit_2.jpg",
+        "C": "4471217462_08a17391f1_o_edit_6.jpg",
+        "D": "4471217462_08a17391f1_o_edit_1.jpg",
+        "E": "4471217462_08a17391f1_o_edit_4.jpg",
+        "F": "4471217462_08a17391f1_o_edit_3.jpg",
+        "G": "4471217462_08a17391f1_o_edit_5.jpg"
+      },
+      "instruction": "Enclose a basin with a faucet, used for washing hands, face, or other small items, often installed in bathrooms or kitchens.",
+      "instruction_zh": "加一个带龙头的洗手盆。",
+      "operation": "add",
+      "selected": "C",
+      "target_image": "4471217462_08a17391f1_o_edit_6.jpg",
+      "official_target": "4471217462_08a17391f1_o_edit_6.jpg",
+      "correct": true,
+      "note": ""
+    },
+    {
+      "id": "T08",
+      "reference_image": "6110284999_bdf7887b72_o.jpg",
+      "candidates": {
+        "A": "6110284999_bdf7887b72_o_edit_7.jpg",
+        "B": "6110284999_bdf7887b72_o_edit_5.jpg",
+        "C": "6110284999_bdf7887b72_o_edit_6.jpg",
+        "D": "6110284999_bdf7887b72_o_edit_1.jpg",
+        "E": "6110284999_bdf7887b72_o_edit_2.jpg",
+        "F": "6110284999_bdf7887b72_o_edit_4.jpg",
+        "G": "6110284999_bdf7887b72_o_edit_3.jpg"
+      },
+      "instruction": "Alternate the kitten that is standing and looking to the sided with a monkey",
+      "instruction_zh": "把站着、侧头看的幼猫换成猴子。",
+      "operation": "replace",
+      "selected": "F",
+      "target_image": "6110284999_bdf7887b72_o_edit_4.jpg",
+      "official_target": "6110284999_bdf7887b72_o_edit_4.jpg",
+      "correct": true,
+      "note": ""
+    },
+    {
+      "id": "T09",
+      "reference_image": "2667276253_e762b7db41_o_edit_3.jpg",
+      "candidates": {
+        "A": "2667276253_e762b7db41_o.jpg",
+        "B": "2667276253_e762b7db41_o_edit_5.jpg",
+        "C": "2667276253_e762b7db41_o_edit_7.jpg",
+        "D": "2667276253_e762b7db41_o_edit_2.jpg",
+        "E": "2667276253_e762b7db41_o_edit_6.jpg",
+        "F": "2667276253_e762b7db41_o_edit_4.jpg",
+        "G": "2667276253_e762b7db41_o_edit_1.jpg"
+      },
+      "instruction": "Insert a blue motorcycle",
+      "instruction_zh": "加一辆蓝色摩托车。",
+      "operation": "add",
+      "selected": "D",
+      "target_image": "2667276253_e762b7db41_o_edit_2.jpg",
+      "official_target": "2667276253_e762b7db41_o_edit_2.jpg",
+      "correct": true,
+      "note": ""
+    },
+    {
+      "id": "T10",
+      "reference_image": "8560038139_1d69eb4571_o.jpg",
+      "candidates": {
+        "A": "8560038139_1d69eb4571_o_edit_1.jpg",
+        "B": "8560038139_1d69eb4571_o_edit_5.jpg",
+        "C": "8560038139_1d69eb4571_o_edit_4.jpg",
+        "D": "8560038139_1d69eb4571_o_edit_2.jpg",
+        "E": "8560038139_1d69eb4571_o_edit_7.jpg",
+        "F": "8560038139_1d69eb4571_o_edit_6.jpg",
+        "G": "8560038139_1d69eb4571_o_edit_3.jpg"
+      },
+      "instruction": "Interchange the dog that is positioned on top of the other dog with a tiger",
+      "instruction_zh": "把趴在另一只狗身上的狗换成老虎。",
+      "operation": "replace",
+      "selected": "C",
+      "target_image": "8560038139_1d69eb4571_o_edit_4.jpg",
+      "official_target": "8560038139_1d69eb4571_o_edit_4.jpg",
+      "correct": true,
+      "note": "能看清哪只狗消失，但新增的老虎只有部分身体入镜。"
+    },
+    {
+      "id": "T11",
+      "reference_image": "5497433341_8320f65620_o.jpg",
+      "candidates": {
+        "A": "5497433341_8320f65620_o_edit_1.jpg",
+        "B": "5497433341_8320f65620_o_edit_5.jpg",
+        "C": "5497433341_8320f65620_o_edit_6.jpg",
+        "D": "5497433341_8320f65620_o_edit_4.jpg",
+        "E": "5497433341_8320f65620_o_edit_2.jpg",
+        "F": "5497433341_8320f65620_o_edit_3.jpg",
+        "G": "5497433341_8320f65620_o_edit_7.jpg"
+      },
+      "instruction": "Supplement a refrigerator",
+      "instruction_zh": "加一台冰箱。",
+      "operation": "add",
+      "selected": "C",
+      "target_image": "5497433341_8320f65620_o_edit_6.jpg",
+      "official_target": "5497433341_8320f65620_o_edit_6.jpg",
+      "correct": true,
+      "note": "洗衣机和架上物品均保留。右下角新家电被裁切，单凭外形较难确认是冰箱。"
+    },
+    {
+      "id": "T12",
+      "reference_image": "15140241655_eb7c0a42ca_o.jpg",
+      "candidates": {
+        "A": "15140241655_eb7c0a42ca_o_edit_7.jpg",
+        "B": "15140241655_eb7c0a42ca_o_edit_6.jpg",
+        "C": "15140241655_eb7c0a42ca_o_edit_5.jpg",
+        "D": "15140241655_eb7c0a42ca_o_edit_1.jpg",
+        "E": "15140241655_eb7c0a42ca_o_edit_3.jpg",
+        "F": "15140241655_eb7c0a42ca_o_edit_2.jpg",
+        "G": "15140241655_eb7c0a42ca_o_edit_4.jpg"
+      },
+      "instruction": "Change the gray helmet to yellow",
+      "instruction_zh": "把灰色头盔改成黄色。",
+      "operation": "replace",
+      "selected": "C",
+      "target_image": "15140241655_eb7c0a42ca_o_edit_5.jpg",
+      "official_target": "15140241655_eb7c0a42ca_o_edit_5.jpg",
+      "correct": true,
+      "note": ""
+    }
+  ]
+}
